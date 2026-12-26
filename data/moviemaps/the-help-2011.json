@@ -1,0 +1,51 @@
+{
+  "id": "the-help-2011",
+  "film": "The Help",
+  "year": 2011,
+  "imdb": "tt1454029",
+  "credits": {
+    "cinematography": [
+      "Stephen Goldblatt"
+    ],
+    "production": [
+      "DreamWorks Pictures",
+      "Reliance Entertainment",
+      "Participant Media",
+      "Image Nation",
+      "1492 Pictures",
+      "Harbinger Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Help_(film)"
+    ]
+  },
+  "place": "Mayflower Cafe",
+  "city": "Jackson",
+  "country": "United States",
+  "lat": 32.300177,
+  "lon": -90.189305,
+  "scene": "Dinner at the Mayflower",
+  "description": "A couple approaches the Mayflower Cafe at night. Green and orange neon wraps around the curved awning above the entrance.",
+  "analysis": "Most of the sidewalk is in shadow. The lit canopy traces a bright arc around the couple, with the painted parking notice bright enough to read on the wall behind.",
+  "hint": "From the opposite sidewalk, find the parking lettering to the right of the door. Frame the canopy near the middle and ask two friends to approach together. At dusk, reduce exposure until the colored lights separate.",
+  "caution": "Use a public sidewalk and keep clear of driveways. Stay at street level for this version of the elevated shot.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/ch#1qe",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1ml.c4rk2h.940.jpg",
+    "source": "https://moviemaps.org/images/1ml",
+    "credit": "© Touchstone Pictures · MovieMaps",
+    "kind": "frame",
+    "alt": "A couple approaches the Mayflower Cafe at night. Green and orange neon wraps around the curved awning above the entrance."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mayflower_Cafe_Jackson_MS.jpg/960px-Mayflower_Cafe_Jackson_MS.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mayflower_Cafe_Jackson_MS.jpg",
+    "credit": "Thomas Robertson · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "Mayflower Cafe with a glowing canopy, a vertical sign and a painted notice on the side wall.",
+    "note": "The entrance and lettering match. The photograph looks across the street at eye level and shows more of the tall sign."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "le-maitre-d-ecole-1981",
+  "film": "Le Maître d'école",
+  "year": 1981,
+  "imdb": "tt0082726",
+  "credits": {
+    "cinematography": [
+      "Colin Mounier"
+    ],
+    "production": [
+      "Renn Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1200175",
+      "https://en.wikipedia.org/wiki/Le_Maître_d'école"
+    ]
+  },
+  "place": "Rue Foyatier steps in Montmartre",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.884673,
+  "lon": 2.342494,
+  "scene": "A new school in Montmartre",
+  "description": "A tall streetlamp stands between the window and the green school door, with the first steps of Rue Foyatier visible on the right.",
+  "analysis": "Each upright divides the façade into a smaller panel. The stair rail breaks that regular spacing as it climbs out of the picture.",
+  "hint": "Stay on the public pavement by the foot of the steps. Face the stone wall and line up the lamppost just left of centre. Keep one window on the left and the bottom of the stairs at the right edge.",
+  "caution": "Choose a quiet time outside school hours. Keep children, staff and the inside of the building out of your photograph.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://www.lieuxtournage.fr/10306-Le-Maitre-d-ecole#snapshot-129368",
+  "cue": {
+    "time": "01:33:31",
+    "source": "https://www.lieuxtournage.fr/10306-Le-Maitre-d-ecole#snapshot-129368"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4481-Le-Maitre-d-ecole/142346-Rentree-des-classes@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/10306-Le-Maitre-d-ecole#snapshot-129368",
+    "credit": "Le Maître d'école (1981) via LieuxTournage.fr",
+    "kind": "frame",
+    "alt": "A tall streetlamp stands between the window and the green school door, with the first steps of Rue Foyatier visible on the right."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4481-Le-Maitre-d-ecole/1737700850-20@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/10306-Le-Maitre-d-ecole#snapshot-129368",
+    "credit": "Steev · LieuxTournage.fr",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "A dark green door and tall window beside the lamp at the foot of the Montmartre steps.",
+    "note": "The lamp, stonework and stairs line up. The doorway is closed in the later photo."
+  }
+}

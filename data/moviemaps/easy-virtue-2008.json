@@ -1,0 +1,52 @@
+{
+  "id": "easy-virtue-2008",
+  "film": "Easy Virtue",
+  "year": 2008,
+  "imdb": "tt0808244",
+  "credits": {
+    "cinematography": [
+      "Martin Kenzie"
+    ],
+    "production": [
+      "Ealing Studios",
+      "Endgame Entertainment",
+      "Odyssey Entertainment",
+      "BBC Films",
+      "Fragile Films",
+      "Joe Abrams Productions",
+      "Prescience Film Partnerships"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Easy_Virtue_(2008_film)"
+    ]
+  },
+  "place": "Wimpole Hall",
+  "city": "Arrington",
+  "country": "United Kingdom",
+  "lat": 52.141062,
+  "lon": -0.049788,
+  "scene": "A view of the Hurst estate",
+  "description": "A straight path runs through the lawn to the front door of Wimpole Hall. The red brick house stretches across the picture under a clear blue sky.",
+  "analysis": "The path and triangular pediment share a centre line. The balanced wings leave the tiny doorway as the one place the eye can rest.",
+  "hint": "From the visitor path in front of the house, line the door up under the pediment. Move back until both wings fit and the roof falls halfway down the image. Keep the path in the bottom centre.",
+  "caution": "Check estate admission and garden hours. Keep to open visitor paths and leave the steps clear.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/89#ltj",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1sm5.3wuxj8.940.jpg",
+    "source": "https://moviemaps.org/images/1sm5",
+    "credit": "© Easy Virtue Films Ltd. · MovieMaps",
+    "kind": "frame",
+    "alt": "A straight path runs through the lawn to the front door of Wimpole Hall. The red brick house stretches across the picture under a clear blue sky."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/The_south_facade%2C_Wimpole_Hall_-_geograph.org.uk_-_7645901.jpg/960px-The_south_facade%2C_Wimpole_Hall_-_geograph.org.uk_-_7645901.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_south_facade,_Wimpole_Hall_-_geograph.org.uk_-_7645901.jpg",
+    "credit": "David Smith · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "alt": "South front of Wimpole Hall seen from one side, showing the pediment and red brick bays.",
+    "note": "The photograph looks across the façade from an angle. The movie centres the doorway and steps back across the lawn."
+  }
+}

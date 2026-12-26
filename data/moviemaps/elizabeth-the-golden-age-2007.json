@@ -1,0 +1,47 @@
+{
+  "id": "elizabeth-the-golden-age-2007",
+  "film": "Elizabeth: The Golden Age",
+  "year": 2007,
+  "imdb": "tt0414055",
+  "credits": {
+    "cinematography": [
+      "Remi Adefarasin"
+    ],
+    "production": [
+      "StudioCanal",
+      "Working Title Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elizabeth:_The_Golden_Age"
+    ]
+  },
+  "place": "Eilean Donan Castle",
+  "city": "Dornie",
+  "country": "United Kingdom",
+  "lat": 57.273896,
+  "lon": -5.516158,
+  "scene": "The castle reflected at dusk",
+  "description": "A strip of pale sky separates the hills from the water. On the right, the dark outline of the castle repeats in the still loch.",
+  "analysis": "The reflection is almost as dark as the walls. Together they form a solid block on the right, balanced by the last light in the gap between the hills.",
+  "hint": "From a mainland viewing point, keep the waterline near the centre and the castle on the right third. Choose a still evening and expose for the sky. Leave enough room below the tower for its full reflection.",
+  "caution": "Watch from a dry public path away from the road. Check access hours and keep back from tidal rocks.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/8a#lrn",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1rfd.7rqo7m.940.jpg",
+    "source": "https://moviemaps.org/images/1rfd",
+    "credit": "© Universal Studios and Motion Picture Zeta Produktionsgesellschaft mbH & Co. KG. · MovieMaps",
+    "kind": "frame",
+    "alt": "A strip of pale sky separates the hills from the water. On the right, the dark outline of the castle repeats in the still loch."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Eilean_Donan_at_Dusk.jpg/960px-Eilean_Donan_at_Dusk.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Eilean_Donan_at_Dusk.jpg",
+    "credit": "Syxaxis Photography · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Eilean Donan Castle reflected in the loch at sunset with hills in the distance.",
+    "note": "The film uses the castle for Fotheringhay. The photograph shows more of the bridge and catches the sun beside the walls."
+  }
+}

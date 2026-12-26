@@ -1,0 +1,48 @@
+{
+  "id": "offering-to-the-storm-2020",
+  "film": "Offering to the Storm",
+  "year": 2020,
+  "imdb": "tt7304824",
+  "credits": {
+    "cinematography": [
+      "Xavi Giménez"
+    ],
+    "production": [
+      "ARTE",
+      "Atresmedia Cine",
+      "Nadcon Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Offering_to_the_Storm"
+    ]
+  },
+  "place": "Bridge over the Baztan River",
+  "city": "Elizondo",
+  "country": "Spain",
+  "lat": 43.145444,
+  "lon": -1.518906,
+  "scene": "At the iron railing",
+  "description": "A woman pauses at the bridge railing with the river stretching out behind her between the buildings of Elizondo.",
+  "analysis": "The low top rail cuts horizontally across the two converging riverbanks. Where those lines meet, the figure stands clear against a patch of pale water.",
+  "hint": "From the pedestrian side of the bridge, line up the river between the façades. Place a friend facing you by the rail just right of centre. Keep the top rail level across the middle and crop the sky down to a narrow strip.",
+  "caution": "Keep to the pedestrian space and leave room for others. Stay on the bridge deck and away from the water.",
+  "ease": 5,
+  "angle": "aligned",
+  "source": "https://moviemaps.org/movies/4p8#o55",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/22kn.9cm0xa.940.jpg",
+    "source": "https://moviemaps.org/images/22kn",
+    "credit": "© Nostromo Pictures SL / Mantecadas Salazar AIE · MovieMaps",
+    "kind": "frame",
+    "alt": "A woman pauses at the bridge railing with the river stretching out behind her between the buildings of Elizondo."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Elizondo_-_Elizondo_-_Tagzania_-_1778345094774.jpg/960px-Elizondo_-_Elizondo_-_Tagzania_-_1778345094774.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Elizondo_-_Elizondo_-_Tagzania_-_1778345094774.jpg",
+    "credit": "Mikel (Tagzania user ID: 11476) · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "A visitor at the patterned iron rail looks along the river towards the hills of Elizondo.",
+    "note": "The riverbanks and decorative bars match the shot closely. In the photograph the visitor faces away from the camera."
+  }
+}

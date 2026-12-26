@@ -1,0 +1,48 @@
+{
+  "id": "crazy-about-her-2021",
+  "film": "Crazy About Her",
+  "year": 2021,
+  "imdb": "tt11698630",
+  "credits": {
+    "cinematography": [
+      "Daniel Aranyó"
+    ],
+    "production": [
+      "Playtime Movies",
+      "Sábado Películas",
+      "Loco Por Ti la Película"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crazy_About_Her_(film)"
+    ]
+  },
+  "place": "Platja de Sant Miquel promenade",
+  "city": "Barcelona",
+  "country": "Spain",
+  "lat": 41.376778,
+  "lon": 2.191274,
+  "scene": "Along the beach at dusk",
+  "description": "A lone figure moves along the promenade. The sail-shaped hotel rises behind them and a palm stands to the right against the evening sky.",
+  "analysis": "The hotel and the palm form a pair of vertical silhouettes. The row of short posts below them points straight to the moving figure.",
+  "hint": "Face the W Barcelona hotel with the sea on your left. Stand on the pedestrian promenade and shift until a palm sits just to the right of the hotel. Have a friend walk towards you with the tower directly behind them.",
+  "caution": "Stay in the walking area and keep cycle lanes clear. Use the last daylight to keep the path visible.",
+  "ease": 5,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/4ns#nyf",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/21pc.5si7l9.940.jpg",
+    "source": "https://moviemaps.org/images/21pc",
+    "credit": "© Netflix · MovieMaps",
+    "kind": "frame",
+    "alt": "A lone figure moves along the promenade. The sail-shaped hotel rises behind them and a palm stands to the right against the evening sky."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Barcelona_W_by_Nevestv_20161231.jpg/960px-Barcelona_W_by_Nevestv_20161231.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Barcelona_W_by_Nevestv_20161231.jpg",
+    "credit": "O. Nevestveit · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Lights along Barcelona’s beach promenade with the hotel in the distance and a palm tree beside the sand.",
+    "note": "The night view follows the same shore. The film moves closer to the tower and keeps more of the sky."
+  }
+}

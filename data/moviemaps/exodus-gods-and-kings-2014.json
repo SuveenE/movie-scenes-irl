@@ -1,0 +1,50 @@
+{
+  "id": "exodus-gods-and-kings-2014",
+  "film": "Exodus: Gods and Kings",
+  "year": 2014,
+  "imdb": "tt1528100",
+  "credits": {
+    "cinematography": [
+      "Dariusz Wolski"
+    ],
+    "production": [
+      "Chernin Entertainment",
+      "Scott Free Productions",
+      "Babieka",
+      "Volcano Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Exodus:_Gods_and_Kings"
+    ]
+  },
+  "place": "El Chorrillo, Sierra Alhamilla",
+  "city": "Pechina",
+  "country": "Spain",
+  "lat": 36.947557,
+  "lon": -2.409234,
+  "scene": "Building an Egyptian city",
+  "description": "Workers crowd the ground below a monumental pale building. Its flat roof runs across the shot in front of the hills of Almería.",
+  "analysis": "The high camera puts the small figures and the huge wall on top of one another. The difference in scale makes a short stretch of set feel like a city.",
+  "hint": "Use a distant public view of the valley. Keep the ridge across the top and place low buildings in the middle. To recover the scale of the vanished set, try a small card model close to the lens with tiny figures below it.",
+  "caution": "Most sets were dismantled. Check local access before visiting and keep out of structures and active production areas.",
+  "ease": 1,
+  "angle": "different",
+  "source": "https://moviemaps.org/movies/4lj#ofd",
+  "reference": "https://turismoalmeria.com/interes/el-chorrillo",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/23m1.3i2vq4.940.jpg",
+    "source": "https://moviemaps.org/images/23m1",
+    "credit": "© Twentieth Century Fox Film Corporation, Producciones Ramses, A.I.E., and TSG Entertainment Finance LLC · MovieMaps",
+    "kind": "frame",
+    "alt": "Workers crowd the ground below a monumental pale building. Its flat roof runs across the shot in front of the hills of Almería."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Exodus_04.PNG/960px-Exodus_04.PNG",
+    "source": "https://commons.wikimedia.org/wiki/File:Exodus_04.PNG",
+    "credit": "David Luque from Pechina, Almería · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "alt": "A distant view across the dry landscape towards the Exodus set below the hills at El Chorrillo.",
+    "note": "The photograph documents the film set from a distance. It shows the site during production and does not represent what survives today."
+  }
+}

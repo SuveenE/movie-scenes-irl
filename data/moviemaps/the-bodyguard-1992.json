@@ -1,0 +1,47 @@
+{
+  "id": "the-bodyguard-1992",
+  "film": "The Bodyguard",
+  "year": 1992,
+  "imdb": "tt0103855",
+  "credits": {
+    "cinematography": [
+      "Andrew Dunn"
+    ],
+    "production": [
+      "Tig Productions",
+      "Kasdan Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Bodyguard_(1992_film)"
+    ]
+  },
+  "place": "The MacArthur, former Park Plaza Hotel",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.060992,
+  "lon": -118.279106,
+  "scene": "Arrivals at the Academy Awards",
+  "description": "Floodlights illuminate a tall arch above a crowd of guests and cars arriving for the awards ceremony.",
+  "analysis": "The cars almost merge into a dark band across the bottom. The reflected blue light on the stonework makes the narrow entrance look even taller.",
+  "hint": "Face the main arch from across the street, with the long wall receding to your right. Zoom until the top of the building drops out. Use a friend on the far sidewalk to show the scale of the door.",
+  "caution": "Stay on the public sidewalk, outside the venue and clear of event queues. Cross only at marked crossings.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/iq#2fe",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1hdh.7nc1re.940.jpg",
+    "source": "https://moviemaps.org/images/1hdh",
+    "credit": "© Warner Bros. · MovieMaps",
+    "kind": "frame",
+    "alt": "Floodlights illuminate a tall arch above a crowd of guests and cars arriving for the awards ceremony."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Park_Plaza_Hotel_Los_Angeles_1.jpg/960px-Park_Plaza_Hotel_Los_Angeles_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Park_Plaza_Hotel_Los_Angeles_1.jpg",
+    "credit": "Downtowngal · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Daylight view of the former Park Plaza Hotel, showing its deep entrance arch and row of tall windows.",
+    "note": "The photograph approaches the arch more obliquely. The night scene cuts away the upper floors and adds the ceremony lighting."
+  }
+}

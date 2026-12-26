@@ -1,0 +1,51 @@
+{
+  "id": "madame-2017",
+  "film": "Madame",
+  "year": 2017,
+  "imdb": "tt6045466",
+  "credits": {
+    "cinematography": [
+      "Régis Blondeau"
+    ],
+    "production": [
+      "LGM",
+      "StudioCanal"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Madame_(2017_film)"
+    ]
+  },
+  "place": "Boulangerie Moderne, Rue des Fossés Saint-Jacques",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.845587,
+  "lon": 2.344334,
+  "scene": "Passing the bakery",
+  "description": "A man approaches the bakery from the right, his back to the camera beneath the gold letters of the shop sign.",
+  "analysis": "The gold bands meet above his head at the corner of the storefront. Their change of direction draws attention to his turn towards the entrance.",
+  "hint": "From the opposite pavement, face the corner of the shop. Keep the long sign across the top third and the shorter sign angling away on the right. Wait until your companion walks under their junction.",
+  "caution": "Stay on the pavement and leave room for customers to enter. Aim away from people in the shop.",
+  "ease": 5,
+  "angle": "similar",
+  "source": "https://movieloci.com/5137-Madame#snapshot-69084",
+  "cue": {
+    "time": "01:01:16",
+    "source": "https://movieloci.com/5137-Madame#snapshot-69084"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2797-Madame/75309-Pekarna@thumb.webp",
+    "source": "https://movieloci.com/5137-Madame#snapshot-69084",
+    "credit": "Madame (2017) via Movieloci",
+    "kind": "frame",
+    "alt": "A man approaches the bakery from the right, his back to the camera beneath the gold letters of the shop sign."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2797-Madame/1735835520-20@thumb.webp",
+    "source": "https://movieloci.com/5137-Madame#snapshot-69084",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Closed shutters beneath the bakery’s black and gold lettering, with the entrance at the corner.",
+    "note": "The open windows in the film are shuttered in the photo. The bend in the sign gives the same point to aim for."
+  }
+}

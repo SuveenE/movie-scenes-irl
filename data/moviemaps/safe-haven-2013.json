@@ -1,0 +1,47 @@
+{
+  "id": "safe-haven-2013",
+  "film": "Safe Haven",
+  "year": 2013,
+  "imdb": "tt1702439",
+  "credits": {
+    "cinematography": [
+      "Terry Stacey"
+    ],
+    "production": [
+      "Relativity Media",
+      "Temple Hill Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Safe_Haven_(film)"
+    ]
+  },
+  "place": "Fort Fisher State Recreation Area",
+  "city": "Kure Beach",
+  "country": "United States",
+  "lat": 33.967318,
+  "lon": -77.919672,
+  "scene": "Together on the beach",
+  "description": "Two people lie side by side on the sand facing the water, propped up on their elbows. The surf stretches across the picture behind them.",
+  "analysis": "The low angle places their shoulders just below the horizon. The wide strip of bare sand on the left gives the pair room to look out to sea.",
+  "hint": "Use the marked beach access, then find dry sand with a clear view of the ocean. Place two friends side by side facing the water and crouch several steps behind them. Keep their heads low against the band of waves.",
+  "caution": "Stay off the dunes and well clear of incoming waves. Follow posted beach access rules.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/ob#31d",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3lr.1brait.940.jpg",
+    "source": "https://moviemaps.org/images/3lr",
+    "credit": "© Relativity Media · MovieMaps",
+    "kind": "frame",
+    "alt": "Two people lie side by side on the sand facing the water, propped up on their elbows. The surf stretches across the picture behind them."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Fort_Fisher_State_Recreation_Area.JPG/960px-Fort_Fisher_State_Recreation_Area.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Fort_Fisher_State_Recreation_Area.JPG",
+    "credit": "Eric T. Gunther · Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "alt": "View past beach grass and sand towards the ocean at Fort Fisher State Recreation Area.",
+    "note": "The photograph looks seaward from farther back. Move onto the open beach for the lower view in the film."
+  }
+}

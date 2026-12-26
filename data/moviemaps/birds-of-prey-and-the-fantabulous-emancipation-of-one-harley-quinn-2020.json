@@ -1,0 +1,48 @@
+{
+  "id": "birds-of-prey-and-the-fantabulous-emancipation-of-one-harley-quinn-2020",
+  "film": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
+  "year": 2020,
+  "imdb": "tt7713068",
+  "credits": {
+    "cinematography": [
+      "Matthew Libatique"
+    ],
+    "production": [
+      "DC Studios",
+      "LuckyChap Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q57177410",
+      "https://en.wikipedia.org/wiki/Birds_of_Prey_(2020_film)"
+    ]
+  },
+  "place": "Indian Alley at Winston Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.046752,
+  "lon": -118.247696,
+  "scene": "Harley looks up",
+  "description": "Harley looks up with a tilted smile after escaping through a back door. A painted wall runs along the left side of the frame towards the sunlight at the far end of the alley.",
+  "analysis": "Her face sits exactly where the wall changes from dark to light. The bright end of the alley pulls the eye past her, leaving room for the next surprise.",
+  "hint": "From the public sidewalk at Winston Street, frame the length of the alley with the painted brick on the left. Ask a friend to tip their chin up and look just above your phone. Crop to the shoulders and leave the sunlit end visible beside them.",
+  "caution": "Stay outside the gates and ask permission before any closer view of the artwork. Use a nearby public wall if the sightline is closed.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/43c#lbb",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1ow3.8eeldn.940.jpg",
+    "source": "https://moviemaps.org/images/1ow3",
+    "credit": "© Warner Bros. Entertainment Inc. · MovieMaps",
+    "kind": "frame",
+    "alt": "Harley looks up with a tilted smile after escaping through a back door. A painted wall runs along the left side of the frame towards the sunlight at the far end of the alley."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Indian_Alley.jpg/960px-Indian_Alley.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_Alley.jpg",
+    "credit": "Stephen zeigler · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "A narrow lane with painted brickwork along the left wall and a bright opening at the far end.",
+    "note": "The alley recedes in the same direction in both views. The murals and access gates can change."
+  }
+}

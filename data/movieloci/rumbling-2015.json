@@ -1,0 +1,52 @@
+{
+  "id": "rumbling-2015",
+  "film": "Rumbling",
+  "year": 2015,
+  "imdb": "tt3622134",
+  "credits": {
+    "cinematography": [
+      "Jan Cabalka",
+      "Mark Bliss"
+    ],
+    "production": [
+      "ZIPO Film Production"
+    ],
+    "sources": [
+      "https://www.filmcenter.gov.cz/cs/filmy-tvurci/3291-rumbling",
+      "https://www.cinemart.cz/wp-content/uploads/download-manager-files/DL%20Buraceni.pdf#page=1"
+    ]
+  },
+  "place": "Main railway station, historic façade",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.083368,
+  "lon": 14.434659,
+  "scene": "Light in the station windows",
+  "description": "A row of five arched station windows glows orange against the dark street as Adam is released.",
+  "analysis": "The night exposure hides the stonework. Only the bright panes remain, turning the long façade into a sequence of nearly identical rectangles.",
+  "hint": "Find a pedestrian view square to the row of arches. Centre the middle opening and crop to five bays. At dusk, tap a lit pane and lower the exposure until detail returns to the window frames.",
+  "caution": "Use pedestrian areas only. Keep clear of station traffic and avoid photographing passengers through the glass.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://movieloci.com/7966-Rumbling#snapshot-108096",
+  "cue": {
+    "time": "00:09:22",
+    "source": "https://movieloci.com/7966-Rumbling#snapshot-108096"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3802-Buraceni/118370-Nadrazi@thumb.webp",
+    "source": "https://movieloci.com/7966-Rumbling#snapshot-108096",
+    "credit": "Rumbling (2015) via Movieloci",
+    "kind": "frame",
+    "alt": "A row of five arched station windows glows orange against the dark street as Adam is released."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3802-Buraceni/1622998120-5245@thumb.webp",
+    "source": "https://movieloci.com/7966-Rumbling#snapshot-108096",
+    "credit": "ladak1 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Five arched openings under the canopy of Prague’s historic station building in daylight.",
+    "note": "The daylight comparison shows the canopy above the same five bays. The film lets the roof and pavement disappear into shadow."
+  }
+}

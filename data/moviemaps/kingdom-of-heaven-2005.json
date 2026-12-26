@@ -1,0 +1,48 @@
+{
+  "id": "kingdom-of-heaven-2005",
+  "film": "Kingdom of Heaven",
+  "year": 2005,
+  "imdb": "tt0320661",
+  "credits": {
+    "cinematography": [
+      "John Mathieson"
+    ],
+    "production": [
+      "Scott Free Productions",
+      "Inside Track",
+      "Studio Babelsberg"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kingdom_of_Heaven_(film)"
+    ]
+  },
+  "place": "Castillo de Loarre",
+  "city": "Loarre",
+  "country": "Spain",
+  "lat": 42.325504,
+  "lon": -0.612492,
+  "scene": "The fortress above the hillside",
+  "description": "A cluster of square towers rises above a blue hillside as a small procession approaches along the slope to the right.",
+  "analysis": "The tall keep is close to the left edge, leaving a broad gap between the castle and the rising ground. That gap makes the approach look long even from a distance.",
+  "hint": "From a marked approach path, find a clear outline of the keep above the trees. Move it onto the left third and leave the slope on the right in view. Try a cooler white balance to suggest twilight.",
+  "caution": "Stay on signed paths and check opening times. Use daylight for the walk and adjust the color afterwards.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/v7#n0r",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1ygu.62iyuu.940.jpg",
+    "source": "https://moviemaps.org/images/1ygu",
+    "credit": "© Twentieth Century Fox Film Corporation · MovieMaps",
+    "kind": "frame",
+    "alt": "A cluster of square towers rises above a blue hillside as a small procession approaches along the slope to the right."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Castillo_de_Loarre%2C_Loarre%2C_Huesca%2C_Espa%C3%B1a%2C_2015-01-06%2C_DD_05.JPG/960px-Castillo_de_Loarre%2C_Loarre%2C_Huesca%2C_Espa%C3%B1a%2C_2015-01-06%2C_DD_05.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Castillo_de_Loarre,_Loarre,_Huesca,_Espa%C3%B1a,_2015-01-06,_DD_05.JPG",
+    "credit": "Diego Delso · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Sunlit stone towers of Loarre Castle rising above a wooded slope.",
+    "note": "The photo shows the fortress from below in daylight. The trees and hill cover a different part of the lower wall."
+  }
+}

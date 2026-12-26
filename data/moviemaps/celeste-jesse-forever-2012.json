@@ -1,0 +1,47 @@
+{
+  "id": "celeste-jesse-forever-2012",
+  "film": "Celeste & Jesse Forever",
+  "year": 2012,
+  "imdb": "tt1405365",
+  "credits": {
+    "cinematography": [
+      "David Lanzenberg"
+    ],
+    "production": [
+      "Envision Media Arts",
+      "Team Todd"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Celeste_and_Jesse_Forever"
+    ]
+  },
+  "place": "Walt Disney Concert Hall",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.055411,
+  "lon": -118.24991,
+  "scene": "A glimpse through the windshield",
+  "description": "Silver panels curve across the windshield above a strip of downtown traffic. The rearview mirror and side pillar cut into the picture.",
+  "analysis": "The car interior gives the concert hall a dark border. Between the mirror and the pillar, the biggest sheet of metal looks almost weightless.",
+  "hint": "From the public sidewalk facing the hall, tilt up towards the broadest curve. Hold a dark card across the upper left corner to suggest the mirror and a second card diagonally along the right for the pillar.",
+  "caution": "Recreate the view on foot from the pavement. Stay away from traffic and do not handle a camera while driving.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/2vx#cj8",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1f5w.cy8hqg.940.jpg",
+    "source": "https://moviemaps.org/images/1f5w",
+    "credit": "© C & J Forever, LLC · MovieMaps",
+    "kind": "frame",
+    "alt": "Silver panels curve across the windshield above a strip of downtown traffic. The rearview mirror and side pillar cut into the picture."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/01-LAE8_216_-_Carl_Pocket.jpg/960px-01-LAE8_216_-_Carl_Pocket.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:01-LAE8_216_-_Carl_Pocket.jpg",
+    "credit": "Zellified · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Visitors below the silver curves and glass entrance of Walt Disney Concert Hall.",
+    "note": "The daylight photo gives an unobstructed view of the panels. The film sees the hall from farther away through the car window."
+  }
+}

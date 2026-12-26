@@ -1,0 +1,46 @@
+{
+  "id": "repo-man-1984",
+  "film": "Repo Man",
+  "year": 1984,
+  "imdb": "tt0087995",
+  "credits": {
+    "cinematography": [
+      "Robby Müller"
+    ],
+    "production": [
+      "Edge City Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Repo_Man_(film)"
+    ]
+  },
+  "place": "Fourth Street Viaduct",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.041504,
+  "lon": -118.22872,
+  "scene": "Running along Fourth Street",
+  "description": "A runner keeps close to the concrete railing of the viaduct. A car beyond and the lamps along the road shrink to points against the pale sky.",
+  "analysis": "The low viewpoint brings the curb close to the lens. It cuts across the foreground and runs straight towards the crest where the lamps crowd together.",
+  "hint": "On the sidewalk, face up the slope with the concrete rail on your right. Lower your phone to knee height and have a friend jog along the sidewalk. Keep the nearest lamps in view above their head.",
+  "caution": "Keep entirely on the pedestrian path and leave space for passersby. The street was closed to traffic for the cycling event in the comparison.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/c5#2ho",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2lu.byuidb.940.jpg",
+    "source": "https://moviemaps.org/images/2lu",
+    "credit": "© Universal Pictures · MovieMaps",
+    "kind": "frame",
+    "alt": "A runner keeps close to the concrete railing of the viaduct. A car beyond and the lamps along the road shrink to points against the pale sky."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/CicLAvia_2010_Fourth_Street_Bridge_2.jpg/960px-CicLAvia_2010_Fourth_Street_Bridge_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:CicLAvia_2010_Fourth_Street_Bridge_2.jpg",
+    "credit": "Downtowngal · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Cyclists crest the Fourth Street bridge beneath lamps and power lines during CicLAvia.",
+    "note": "The low angle catches the same crest and lamp posts from farther out on the deck. Use the sidewalk to approximate that view."
+  }
+}
