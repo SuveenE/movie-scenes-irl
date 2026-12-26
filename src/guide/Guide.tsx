@@ -1,6 +1,6 @@
 import { useCallback, useState } from 'react'
 import { ArrowLeft, ArrowUpRight, Camera, Check, CircleCheck, Copy, MapPin } from 'lucide-react'
-import { globeLink, newScene, region } from '../atlas/discovery'
+import { cityLink, globeLink, newScene, region } from '../atlas/discovery'
 import { Ease } from '../atlas/Ease'
 import { BookmarkButton } from '../atlas/Explore'
 import type { Selection } from '../atlas/Explore'
@@ -69,7 +69,7 @@ export function Guide(props: Selection & { completed: boolean; toggleDone: () =>
     <div className="guide-heading">
       <div>
         <h1>{scene.film} <span className="year">{scene.year}</span></h1>
-        <p className="address"><MapPin /> {scene.place} · {region(scene)}</p>
+        <p className="address"><MapPin /><span>{scene.place} · <a className="city-link" href={cityLink(scene)} aria-label={'Films shot in ' + region(scene)}>{region(scene)}</a></span></p>
       </div>
       <div className="guide-actions">
         <a className="action" href={mapLink} target="_blank" rel="noreferrer">Open in Google Maps <ArrowUpRight /></a>

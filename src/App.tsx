@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { ArrowLeft, BookOpen, Globe2, Bookmark, Search, Plus, Github } from 'lucide-react'
-import { scenes } from './catalog'
+import { destination, scenes } from './catalog'
 import { countries, filterParams, github, globeLink, region, route, type Filters } from './atlas/discovery'
 import { Explore } from './atlas/Explore'
 import { Index } from './atlas/Index'
@@ -41,9 +41,10 @@ export default function App() {
   }, [])
   useEffect(() => {
     if (view === 'scene' || view === 'globe') remember(scene)
-    const title = view === 'copyright' ? 'Copyright & takedowns' : view === 'add' ? 'Add a scene' : view === 'scene' ? scene.film + ' · ' + region(scene) : done ? 'Recreated' : view === 'saved' ? 'Saved' : popular ? 'Popular reshoots' : view === 'index' ? 'Scene index' : ''
+    const city = view === 'index' && !popular && destination(filters.query)
+    const title = city ? 'Filmed in ' + city.city : view === 'copyright' ? 'Copyright & takedowns' : view === 'add' ? 'Add a scene' : view === 'scene' ? scene.film + ' · ' + region(scene) : done ? 'Recreated' : view === 'saved' ? 'Saved' : popular ? 'Popular reshoots' : view === 'index' ? 'Scene index' : ''
     document.title = (title && title + ' | ') + 'Movie Scenes IRL'
-  }, [scene, view, popular, done])
+  }, [scene, view, popular, done, filters.query])
   useEffect(() => { window.scrollTo(0, 0) }, [view])
 
   const selection = { scene, saved: saved.items.has(scene.id), toggle: () => saved.toggle(scene.id) }
@@ -56,7 +57,7 @@ export default function App() {
         <a href={saved.items.size || !completed.items.size ? '#saved' : '#saved?done=1'} aria-current={view === 'saved' ? 'page' : undefined}><Bookmark /> Saved{total > 0 && ` (${total})`}</a>
       </nav>
       <a className="quick" href="#index" aria-label="Search" onClick={() => document.getElementById('search')?.focus()}>
-        <Search /><span>Search films or places</span><kbd>/</kbd>
+        <Search /><span>Search films or cities</span><kbd>/</kbd>
       </a>
     </header>
     {(saved.temporary || completed.temporary) && <div role="status">Storage unavailable. Changes last until you reload.</div>}
@@ -64,7 +65,7 @@ export default function App() {
       view === 'add' ? <AddScene /> : view === 'scene' ? <Guide key={scene.id} {...selection} completed={completed.items.has(scene.id)} toggleDone={() => completed.toggle(scene.id)} /> :
       view === 'globe' ? <Explore {...selection} /> :
       view === 'missing' ? <main className="directory"><h1>Scene unavailable</h1><a href="#index" className="action"><ArrowLeft /> Browse the index</a></main> :
-      <Index saved={saved.items} completed={completed.items} popular={popular} done={done}
+      <Index saved={saved.items} toggleSaved={saved.toggle} completed={completed.items} popular={popular} done={done}
         onlySaved={view === 'saved'} filters={filters} change={change} />}
     <footer>
       <a href="#index">{scenes.length} scenes · {countries.size} countries &amp; territories</a>

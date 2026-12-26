@@ -38,6 +38,12 @@ Start with [*Rocky* (1976)](data/world/rocky-1976.json). On the [Philadelphia Mu
 4. Where filming is allowed, choose **Match the shot** to line up the camera with a translucent guide.
 5. Save your cropped JPEG. Your photos stay on your device. The film image and guide marks stay out of the download.
 
+### Plan a trip
+
+Search for [Chicago](http://localhost:4173/#index?q=Chicago) to see the films shot there. Each film lists its stops. Bookmark a stop and choose **Saved here** to get your list for the city. Your bookmarks stay in this browser. Select the city on the globe preview or a scene guide to get back to all its films.
+
+Try [Batman Chicago](http://localhost:4173/#index?q=Batman+Chicago) to find both *Batman Begins* and *The Dark Knight*. If a film shares a name with a city, add the year to find the [movie](http://localhost:4173/#index?q=Chicago+2002).
+
 ### Popular reshoots
 
 The [12 fan favorites](http://localhost:4173/#index?popular=1) link to visitor accounts, photographs or reporting on real recreations. Open **Index** and choose **Popular reshoots**. **Ease of recreation** estimates the effort needed to recreate the shot safely at the original location. A 5 takes little more than a phone. A 3 calls for planning, and a 1 means the original setup is unavailable or unsafe. [Full scale](CONTRIBUTING.md#rate-the-shot).

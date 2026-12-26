@@ -1,4 +1,4 @@
-import { scenes } from '../catalog'
+import { destination, scenes } from '../catalog'
 import type { Scene } from '../catalog'
 
 export const angleLabels = {
@@ -49,6 +49,31 @@ export const sequence = Array.from(new Set([...featured.flatMap(id => byId.get(i
 export const alphabetical = [...scenes].sort((a, b) => a.film.localeCompare(b.film, 'en'))
 export const countries = new Set(scenes.map(s => s.country))
 export const region = (scene: Scene) => [...new Set([scene.city, scene.country])].join(', ')
+export function cityLink(scene: Scene) {
+  const q = destination(scene.city) ? scene.city : region(scene)
+  return '#index?' + new URLSearchParams({ q })
+}
+
+const cityHighlights = [...featured, 'the-dark-knight-2008', 'batman-begins-2005',
+  'ferris-bueller-s-day-off-1986', 'the-blues-brothers-1980', 'the-untouchables-1987']
+
+export function cityFilms(results: Scene[]) {
+  const films = new Map<string, Scene[]>()
+  for (const scene of results) {
+    const key = scene.imdb ?? scene.film + '|' + scene.year
+    const group = films.get(key)
+    if (group) group.push(scene)
+    else films.set(key, [scene])
+  }
+  const priority = (scene: Scene) => {
+    const pick = cityHighlights.indexOf(scene.id)
+    return pick >= 0 ? pick : cityHighlights.length + 5 - (scene.ease ?? 0)
+  }
+  const groups = [...films.values()]
+  for (const group of groups) group.sort((a, b) => priority(a) - priority(b))
+  return groups.sort((a, b) => priority(a[0]) - priority(b[0]))
+}
+
 export const location = (scene: Scene) => [scene.place, region(scene)].join(' · ')
 export const sceneLink = (scene: Scene) => '#scene/' + scene.id
 export const globeLink = (scene: Scene) => '#globe/' + scene.id

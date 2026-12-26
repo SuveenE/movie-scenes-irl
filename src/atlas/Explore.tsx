@@ -2,7 +2,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, MapPin, Shuffle } from '
 import { useEffect } from 'react'
 import { scenes } from '../catalog'
 import type { Scene } from '../catalog'
-import { globeLink, region, route, sceneLink, sequence } from './discovery'
+import { cityLink, globeLink, region, route, sceneLink, sequence } from './discovery'
 import Globe from './Globe'
 import { Ease } from './Ease'
 import { Preview } from './Media'
@@ -13,8 +13,8 @@ export interface Selection {
   toggle: () => void
 }
 
-export function BookmarkButton({ saved, toggle, scene }: Selection) {
-  return <button className="round save" aria-label={saved ? 'Remove from saved' : 'Save scene'} aria-pressed={saved}
+export function BookmarkButton({ saved, toggle, scene, label }: Selection & { label?: string }) {
+  return <button className="round save" aria-label={label ?? (saved ? 'Remove from saved' : 'Save scene')} aria-pressed={saved}
     title={saved ? 'Unsave ' + scene.film : 'Save ' + scene.film} onClick={toggle}>
     <Bookmark fill={saved ? 'currentColor' : 'none'} />
   </button>
@@ -48,7 +48,7 @@ export function Explore(props: Selection) {
     <Globe scenes={scenes} selected={scene} choose={s => { window.location.hash = sceneLink(s) }} />
     <section className="peek" aria-label="Selected scene">
       <div className="peek-top">
-        <span><MapPin /> {region(scene)}</span>
+        <a href={cityLink(scene)} className="city-link" aria-label={'Films shot in ' + region(scene)}><MapPin /> {region(scene)}</a>
         <BookmarkButton {...props} />
       </div>
       <Preview key={scene.id} scene={scene} />
