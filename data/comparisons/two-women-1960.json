@@ -1,0 +1,49 @@
+{
+  "id": "two-women-1960",
+  "imdb": "tt0054749",
+  "film": "Two Women",
+  "year": 1960,
+  "lat": 41.888476,
+  "lon": 12.474236,
+  "country": "Italy",
+  "place": "Via Giulio Cesare Santini",
+  "city": "Rome",
+  "scene": "Air raid in Trastevere",
+  "description": "A warning siren sends Cesira’s neighbors searching the sky.",
+  "hint": "Look along the street past the heavy masonry at left, leaving a narrow patch of sky above the rooftops.",
+  "analysis": "The high walls hide almost everything overhead. We have to read the danger in the faces turned toward that sliver of sky.",
+  "source": "https://movieloci.com/8325-Two-Women#snapshot-112362",
+  "cue": {
+    "time": "00:02:14",
+    "source": "https://movieloci.com/8325-Two-Women#snapshot-112362"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3915-La-ciociara/122910-Bombardovani@thumb.webp",
+    "source": "https://movieloci.com/8325-Two-Women#snapshot-112362",
+    "credit": "Two Women (1960) · Movieloci",
+    "kind": "frame",
+    "alt": "A warning siren sends Cesira’s neighbors searching the sky."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3915-La-ciociara/1640108500-2196@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/8325-Two-Women#snapshot-112362",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Via Giulio Cesare Santini in Rome."
+  },
+  "credits": {
+    "cinematography": [
+      "Gábor Pogány"
+    ],
+    "production": [
+      "Compagnia Cinematografica Champion",
+      "Les Films Marceau",
+      "Cocinor",
+      "Société Générale de Cinématographie"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Two_Women"
+    ]
+  }
+}

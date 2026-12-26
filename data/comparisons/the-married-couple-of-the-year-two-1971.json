@@ -1,0 +1,48 @@
+{
+  "id": "the-married-couple-of-the-year-two-1971",
+  "imdb": "tt0067397",
+  "film": "The Married Couple of the Year Two",
+  "year": 1971,
+  "lat": 47.213163,
+  "lon": 4.642194,
+  "country": "France",
+  "place": "Château de Châteauneuf",
+  "city": "Châteauneuf",
+  "scene": "A return through smoke",
+  "description": "Nicolas returns in search of Charlotte and finds smoke rising from the castle.",
+  "hint": "From a public path below the village, separate the pointed roofs against open sky.",
+  "analysis": "A long stretch of bare slope keeps the burning castle tantalizingly far away. Smoke almost erases the line between towers and sky.",
+  "source": "https://movieloci.com/7763-The-Married-Couple-of-the-Year-Two#snapshot-105714",
+  "cue": {
+    "time": "01:19:25",
+    "source": "https://movieloci.com/7763-The-Married-Couple-of-the-Year-Two#snapshot-105714"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3750-Francie-Les-maries-de-l-an-II/115638-Hrad-povstalcu@thumb.webp",
+    "source": "https://movieloci.com/7763-The-Married-Couple-of-the-Year-Two#snapshot-105714",
+    "credit": "The Married Couple of the Year Two (1971) · Movieloci",
+    "kind": "frame",
+    "alt": "Nicolas returns in search of Charlotte and finds smoke rising from the castle."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3750-Francie-Les-maries-de-l-an-II/1628800491-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/7763-The-Married-Couple-of-the-Year-Two#snapshot-105714",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Château de Châteauneuf in Châteauneuf."
+  },
+  "credits": {
+    "cinematography": [
+      "Claude Renoir"
+    ],
+    "production": [
+      "Gaumont",
+      "Rizzoli Film",
+      "Studioul Cinematografic Bucuresti"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Married_Couple_of_the_Year_Two"
+    ]
+  }
+}

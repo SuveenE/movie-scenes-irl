@@ -1,0 +1,46 @@
+{
+  "id": "elevator-to-the-gallows-1958",
+  "imdb": "tt0051378",
+  "film": "Elevator to the Gallows",
+  "year": 1958,
+  "lat": 48.874918,
+  "lon": 2.305312,
+  "country": "France",
+  "place": "Boulevard Haussmann at Avenue de Friedland",
+  "city": "Paris",
+  "scene": "A drive through Paris",
+  "description": "Louis and Véronique ride past the corner marked Friedland.",
+  "hint": "From a safe corner, center the shop sign above the meeting of the two streets.",
+  "analysis": "A small dark car cuts across the broad intersection, briefly escaping the lines of parked vehicles that hem in both streets.",
+  "source": "https://www.lieuxtournage.fr/8040-Ascenseur-pour-l-echafaud#snapshot-108520",
+  "cue": {
+    "time": "00:17:21",
+    "source": "https://www.lieuxtournage.fr/8040-Ascenseur-pour-l-echafaud#snapshot-108520"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3825-Ascenseur-pour-l-echafaud/108520-Louis-et-Veronique-en-balade--@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/8040-Ascenseur-pour-l-echafaud#snapshot-108520",
+    "credit": "Elevator to the Gallows (1958) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Louis and Véronique ride past the corner marked Friedland."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3825-Ascenseur-pour-l-echafaud/1760884479-20@thumb.webp",
+    "credit": "Steev · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/8040-Ascenseur-pour-l-echafaud#snapshot-108520",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Boulevard Haussmann at Avenue de Friedland in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Henri Decaë"
+    ],
+    "production": [
+      "Nouvelles Éditions de Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elevator_to_the_Gallows"
+    ]
+  }
+}

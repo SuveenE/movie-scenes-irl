@@ -1,0 +1,43 @@
+{
+  "id": "to-all-the-boys-ive-loved-before-2018",
+  "film": "To All the Boys I've Loved Before",
+  "year": 2018,
+  "place": "Aerospace Technology Campus",
+  "city": "Richmond",
+  "country": "Canada",
+  "lat": 49.184824,
+  "lon": -123.144518,
+  "scene": "An airport goodbye",
+  "description": "The family crosses the departures hall as Margot leaves for college.",
+  "hint": "For a similar shot, look down from a public mezzanine with the people small between two diagonal railings.",
+  "source": "https://moviemaps.org/movies/3v8#htl",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1aw3.cykdu3.940.jpg",
+    "credit": "© Awesomeness, LLC",
+    "alt": "The family crosses the departures hall as Margot leaves for college.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1aw3"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/137.fyawqa.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Aerospace Technology Campus in Richmond.",
+    "source": "https://moviemaps.org/images/137",
+    "note": "The film shows an interior. The location photo identifies the venue from outside."
+  },
+  "imdb": "tt3846674",
+  "filesOnly": true,
+  "analysis": "The two railings converge high above the family, making everyone below look small. From this height a personal farewell becomes one brief pause in the traffic of the hall.",
+  "credits": {
+    "cinematography": [
+      "Michael Fimognari"
+    ],
+    "production": [
+      "Overbrook Entertainment",
+      "Awesomeness Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/To_All_the_Boys_I've_Loved_Before_(film)"
+    ]
+  }
+}

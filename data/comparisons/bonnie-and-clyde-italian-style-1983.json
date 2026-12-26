@@ -1,0 +1,49 @@
+{
+  "id": "bonnie-and-clyde-italian-style-1983",
+  "imdb": "tt0083676",
+  "film": "Bonnie and Clyde Italian Style",
+  "year": 1983,
+  "lat": 41.812896,
+  "lon": 12.474591,
+  "country": "Italy",
+  "place": "Viale Ignazio Silone",
+  "city": "Rome",
+  "scene": "An unplanned taxi ride",
+  "description": "Leo’s encounter with Rosetta lands him in a taxi bound for the airport.",
+  "hint": "From the pavement, keep the towers on the left and follow the road toward the low span.",
+  "analysis": "The bright yellow taxi stands apart from the pale blocks and nearly empty asphalt. We can pick out Leo’s escape route immediately.",
+  "source": "https://movieloci.com/7674-Bonnie-and-Clyde-Italian-Style#snapshot-119378",
+  "cue": {
+    "time": "00:05:39",
+    "source": "https://movieloci.com/7674-Bonnie-and-Clyde-Italian-Style#snapshot-119378"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3715-Bonnie-e-Clyde-all-italiana/130750-Leo-v-taxiku@thumb.webp",
+    "source": "https://movieloci.com/7674-Bonnie-and-Clyde-Italian-Style#snapshot-119378",
+    "credit": "Bonnie and Clyde Italian Style (1983) · Movieloci",
+    "kind": "frame",
+    "alt": "Leo’s encounter with Rosetta lands him in a taxi bound for the airport."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3715-Bonnie-e-Clyde-all-italiana/1636483156-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/7674-Bonnie-and-Clyde-Italian-Style#snapshot-119378",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Viale Ignazio Silone in Rome."
+  },
+  "credits": {
+    "cinematography": [
+      "Franco Di Giacomo",
+      "Alessio Gelsini Torresi"
+    ],
+    "production": [
+      "Faso Film"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3642192",
+      "https://en.wikipedia.org/wiki/Bonnie_and_Clyde_Italian_Style",
+      "https://fr.wikipedia.org/wiki/Les_Aventures_de_Miss_Catastrophe"
+    ]
+  }
+}

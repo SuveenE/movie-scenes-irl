@@ -1,0 +1,52 @@
+{
+  "id": "maggie-s-plan-2015",
+  "film": "Maggie's Plan",
+  "year": 2015,
+  "place": "Washington Square Park",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.731029,
+  "lon": -73.997966,
+  "scene": "Before the meeting",
+  "description": "The park appears before Maggie meets her husband’s former wife.",
+  "hint": "Frame the arch through a gap between the trees.",
+  "source": "https://movieloci.com/5015-Maggie-s-Plan#snapshot-67841",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2740-Maggie-s-Plan/73793-Oblouk@thumb.webp",
+    "source": "https://movieloci.com/5015-Maggie-s-Plan#snapshot-67841",
+    "credit": "Maggie's Plan (2015) via Movieloci",
+    "alt": "The park appears before Maggie meets her husband’s former wife.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2740-Maggie-s-Plan/1556388471-7555@thumb.webp",
+    "source": "https://movieloci.com/5015-Maggie-s-Plan#snapshot-67841",
+    "credit": "PetrJust · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Washington Square Park in New York."
+  },
+  "imdb": "tt3471098",
+  "cue": {
+    "time": "00:56:00",
+    "source": "https://movieloci.com/5015-Maggie-s-Plan#snapshot-67841"
+  },
+  "analysis": "A bare branch cuts across the tall buildings, leaving the white arch visible lower down. Our first glimpse of the park comes through the trees, as if we were already inside it.",
+  "credits": {
+    "cinematography": [
+      "Sam Levy"
+    ],
+    "production": [
+      "Round Films",
+      "Rachael Horovitz Productions",
+      "Freedom Media",
+      "Locomotive",
+      "Hyperion Media",
+      "Franklin Street Capital",
+      "Protagonist Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maggie's_Plan"
+    ]
+  }
+}

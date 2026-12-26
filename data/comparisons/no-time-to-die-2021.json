@@ -1,0 +1,44 @@
+{
+  "id": "no-time-to-die-2021",
+  "imdb": "tt2382320",
+  "film": "No Time to Die",
+  "year": 2021,
+  "lat": 40.667376,
+  "lon": 16.608059,
+  "country": "Italy",
+  "place": "Piazza San Giovanni",
+  "city": "Matera",
+  "scene": "An attack in the piazza",
+  "description": "Bond and Madeleine’s car comes under fire in the square.",
+  "hint": "From ground level use an arch to bracket the square. The film looks down from bell height.",
+  "analysis": "The hanging bells form a heavy foreground curtain. The car seems trapped in the narrow opening beneath them.",
+  "caution": "Use a public viewpoint and stay out of the belfry.",
+  "source": "https://movieloci.com/6779-No-Time-to-Die#snapshot-118344",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3396-No-Time-to-Die/129188-A-car-ambush@thumb.webp",
+    "source": "https://movieloci.com/6779-No-Time-to-Die#snapshot-118344",
+    "credit": "No Time to Die (2021) · Movieloci",
+    "kind": "frame",
+    "alt": "Bond and Madeleine’s car comes under fire in the square."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3396-No-Time-to-Die/1666200603-13185@thumb.webp",
+    "credit": "zvjeducha · Movieloci",
+    "source": "https://movieloci.com/6779-No-Time-to-Die#snapshot-118344",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Piazza San Giovanni in Matera."
+  },
+  "credits": {
+    "cinematography": [
+      "Linus Sandgren"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer Pictures",
+      "Eon Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/No_Time_to_Die"
+    ]
+  }
+}

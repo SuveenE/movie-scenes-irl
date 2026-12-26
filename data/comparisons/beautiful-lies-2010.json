@@ -1,0 +1,48 @@
+{
+  "id": "beautiful-lies-2010",
+  "imdb": "tt1529569",
+  "film": "Beautiful Lies",
+  "year": 2010,
+  "lat": 48.842471,
+  "lon": 2.368885,
+  "country": "France",
+  "place": "Pont Charles-de-Gaulle",
+  "city": "Paris",
+  "scene": "A change of address",
+  "description": "A Métro train crosses the river around the time of Jean’s move.",
+  "hint": "Look toward the railway bridge from the pedestrian side and include a moored boat below the arch.",
+  "analysis": "The train makes a bright horizontal stripe across the dark diagonal of the bridge. The boat below hardly seems to move.",
+  "source": "https://movieloci.com/7420-Beautiful-Lies#snapshot-100847",
+  "cue": {
+    "time": "01:33:08",
+    "source": "https://movieloci.com/7420-Beautiful-Lies#snapshot-100847"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3614-De-vrais-mensonges/110212-Mesto@thumb.webp",
+    "source": "https://movieloci.com/7420-Beautiful-Lies#snapshot-100847",
+    "credit": "Beautiful Lies (2010) · Movieloci",
+    "kind": "frame",
+    "alt": "A Métro train crosses the river around the time of Jean’s move."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3614-De-vrais-mensonges/1734215407-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/7420-Beautiful-Lies#snapshot-100847",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Pont Charles-de-Gaulle in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Gilles Henry"
+    ],
+    "production": [
+      "Les Films Pelléas",
+      "TF1 Films Production",
+      "Tovo Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Beautiful_Lies_(film)"
+    ]
+  }
+}

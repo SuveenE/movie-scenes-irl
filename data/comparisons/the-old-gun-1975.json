@@ -1,0 +1,48 @@
+{
+  "id": "the-old-gun-1975",
+  "imdb": "tt0073864",
+  "film": "The Old Gun",
+  "year": 1975,
+  "lat": 44.016933,
+  "lon": 1.348632,
+  "country": "France",
+  "place": "Pont Vieux",
+  "city": "Montauban",
+  "scene": "Passing the patrol",
+  "description": "Julien crosses the old bridge under the eyes of a German patrol.",
+  "hint": "From the pedestrian walkway, run the parapet into the distance and keep the brick towers above it.",
+  "analysis": "A helmet crowds the near corner, making us feel watched before we even see the checkpoint ahead.",
+  "source": "https://movieloci.com/7948-The-Old-Gun#snapshot-107498",
+  "cue": {
+    "time": "00:25:58",
+    "source": "https://movieloci.com/7948-The-Old-Gun#snapshot-107498"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3799-Le-vieux-fusil/117689-Kontrola-na-moste@thumb.webp",
+    "source": "https://movieloci.com/7948-The-Old-Gun#snapshot-107498",
+    "credit": "The Old Gun (1975) · Movieloci",
+    "kind": "frame",
+    "alt": "Julien crosses the old bridge under the eyes of a German patrol."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3799-Le-vieux-fusil/1693253681-13752@thumb.webp",
+    "credit": "truban · Movieloci",
+    "source": "https://movieloci.com/7948-The-Old-Gun#snapshot-107498",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Pont Vieux in Montauban."
+  },
+  "credits": {
+    "cinematography": [
+      "Étienne Becker"
+    ],
+    "production": [
+      "Les Productions Artistes Associés",
+      "Mercure Productions",
+      "TIT Filmproduktion GmbH"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Le_vieux_fusil"
+    ]
+  }
+}

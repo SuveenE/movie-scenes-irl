@@ -1,0 +1,50 @@
+{
+  "id": "spy-stand-up-1982",
+  "imdb": "tt0082342",
+  "film": "Spy, Stand Up",
+  "year": 1982,
+  "lat": 48.866599,
+  "lon": 2.354877,
+  "country": "France",
+  "place": "Musée des Arts et Métiers",
+  "city": "Paris",
+  "scene": "A meeting among machines",
+  "description": "Alain Richard meets Sébastien Grenier in a Paris museum standing in for Zurich.",
+  "hint": "Use the large flywheel to frame two people from the waist up, without touching the exhibits.",
+  "analysis": "The wheel rises behind the men like a second arch. Their nearly matching raincoats give the exchange an air of deliberate discretion.",
+  "caution": "Check museum photography rules before entering.",
+  "filesOnly": true,
+  "source": "https://www.lieuxtournage.fr/4919-Espion-leve-toi#snapshot-120487",
+  "cue": {
+    "time": "00:55:00",
+    "source": "https://www.lieuxtournage.fr/4919-Espion-leve-toi#snapshot-120487"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2686-Espion--leve-toi/132053-Alain-Richard-rencontre-Sebastien-Grenier@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/4919-Espion-leve-toi#snapshot-120487",
+    "credit": "Spy, Stand Up (1982) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Alain Richard meets Sébastien Grenier in a Paris museum standing in for Zurich."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2686-Espion--leve-toi/1638979300-9780@thumb.webp",
+    "credit": "allec · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/4919-Espion-leve-toi#snapshot-120487",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Musée des Arts et Métiers in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Jean Boffety"
+    ],
+    "production": [
+      "TF1 Films Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q453004",
+      "https://en.wikipedia.org/wiki/Espion,_lève-toi",
+      "https://fr.wikipedia.org/wiki/Espion%2C_l%C3%A8ve-toi"
+    ]
+  }
+}

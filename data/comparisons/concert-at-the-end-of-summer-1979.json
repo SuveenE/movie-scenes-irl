@@ -1,0 +1,46 @@
+{
+  "id": "concert-at-the-end-of-summer-1979",
+  "film": "Concert at the End of Summer",
+  "year": 1979,
+  "place": "Praha-Dejvice station",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.097012,
+  "lon": 14.399691,
+  "scene": "Welcoming Dvořák",
+  "description": "A crowd welcomes Dvořák and Anna.",
+  "hint": "Look along the covered platform from behind the safety line.",
+  "source": "https://movieloci.com/2712-Concert-at-the-End-of-Summer#snapshot-32158",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1645-Koncert-na-konci-leta/32158-Pohled-z-vlaku@thumb.webp",
+    "source": "https://movieloci.com/2712-Concert-at-the-End-of-Summer#snapshot-32158",
+    "credit": "Concert at the End of Summer (1979) via Movieloci",
+    "alt": "A crowd welcomes Dvořák and Anna.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1645-Koncert-na-konci-leta/1577433390-5756@thumb.webp",
+    "source": "https://movieloci.com/2712-Concert-at-the-End-of-Summer#snapshot-32158",
+    "credit": "roze · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Praha-Dejvice station in Prague."
+  },
+  "imdb": "tt0175820",
+  "cue": {
+    "time": "01:37:47",
+    "source": "https://movieloci.com/2712-Concert-at-the-End-of-Summer#snapshot-32158"
+  },
+  "analysis": "The platform edge angles away beneath a long line of arches. Each arch frames another little group, so the welcome seems to stretch the full length of the station.",
+  "credits": {
+    "cinematography": [
+      "Jiří Macák"
+    ],
+    "production": [
+      "Barrandov Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Concert_at_the_End_of_Summer"
+    ]
+  }
+}

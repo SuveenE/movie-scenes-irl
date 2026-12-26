@@ -1,0 +1,47 @@
+{
+  "id": "celebrity-1998",
+  "film": "Celebrity",
+  "year": 1998,
+  "place": "Jacqueline Kennedy Onassis Reservoir",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.783953,
+  "lon": -73.964375,
+  "scene": "A message in the sky",
+  "description": "A message appears above Central Park.",
+  "hint": "Leave open sky over the twin towers across the reservoir.",
+  "source": "https://movieloci.com/3603-Celebrity#snapshot-43857",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2174-Celebrity/47267-New-York@thumb.webp",
+    "source": "https://movieloci.com/3603-Celebrity#snapshot-43857",
+    "credit": "Celebrity (1998) via Movieloci",
+    "alt": "A message appears above Central Park.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2174-Celebrity/1462735648-2196@thumb.webp",
+    "source": "https://movieloci.com/3603-Celebrity#snapshot-43857",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Jacqueline Kennedy Onassis Reservoir in New York."
+  },
+  "imdb": "tt0120533",
+  "cue": {
+    "time": "00:01:50",
+    "source": "https://movieloci.com/3603-Celebrity#snapshot-43857"
+  },
+  "analysis": "The towers and treetops occupy the lower part of the picture. A branch at the upper left nudges our attention across the open sky to the faint writing above the city.",
+  "credits": {
+    "cinematography": [
+      "Sven Nykvist"
+    ],
+    "production": [
+      "Sweetland Films",
+      "Magnolia Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Celebrity_(1998_film)"
+    ]
+  }
+}

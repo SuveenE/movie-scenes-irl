@@ -1,0 +1,51 @@
+{
+  "id": "monte-carlo-or-bust-1969",
+  "imdb": "tt0064688",
+  "film": "Monte Carlo or Bust!",
+  "year": 1969,
+  "lat": 48.884265,
+  "lon": 2.343367,
+  "country": "France",
+  "place": "Rue de Steinkerque",
+  "city": "Paris",
+  "scene": "The racers reach Paris",
+  "description": "The English competitors arrive in view of Sacré-Cœur.",
+  "hint": "Look uphill between the shopfronts and center the white dome above the steps.",
+  "analysis": "A narrow slice of bright sky separates the basilica from the dark walls. The view announces Paris in a single glance.",
+  "source": "https://movieloci.com/7833-Those-Daring-Young-Men-in-Their-Jaunty-Jalopies#snapshot-106272",
+  "cue": {
+    "time": "00:57:56",
+    "source": "https://movieloci.com/7833-Those-Daring-Young-Men-in-Their-Jaunty-Jalopies#snapshot-106272"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3769-Those-Daring-Young-Men-in-Their-Jaunty-Jalopies/116314-Pariz@thumb.webp",
+    "source": "https://movieloci.com/7833-Those-Daring-Young-Men-in-Their-Jaunty-Jalopies#snapshot-106272",
+    "credit": "Monte Carlo or Bust! (1969) · Movieloci",
+    "kind": "frame",
+    "alt": "The English competitors arrive in view of Sacré-Cœur."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3769-Those-Daring-Young-Men-in-Their-Jaunty-Jalopies/1737700910-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/7833-Those-Daring-Young-Men-in-Their-Jaunty-Jalopies#snapshot-106272",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rue de Steinkerque in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Bertil Palmgren",
+      "Gábor Pogány",
+      "Walter Wottitz"
+    ],
+    "production": [
+      "Marianne Productions",
+      "Basil Keys Productions",
+      "Les Films Concordia",
+      "Dino De Laurentiis Cinematografica"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Monte_Carlo_or_Bust!"
+    ]
+  }
+}

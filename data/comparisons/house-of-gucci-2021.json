@@ -1,0 +1,48 @@
+{
+  "id": "house-of-gucci-2021",
+  "imdb": "tt11214590",
+  "film": "House of Gucci",
+  "year": 2021,
+  "lat": 45.464657,
+  "lon": 9.189675,
+  "country": "Italy",
+  "place": "Piazza del Duomo",
+  "city": "Milan",
+  "scene": "A small pleasure",
+  "description": "Maurizio and Patrizia lean together at a stand near the cathedral.",
+  "hint": "Use the edge of a kiosk on the left and leave the cathedral visible beyond the pair on the right.",
+  "analysis": "The cool light under the awning makes a small private room in the middle of an enormous public square.",
+  "source": "https://movieloci.com/9260-House-of-Gucci#snapshot-122459",
+  "cue": {
+    "time": "00:12:12",
+    "source": "https://movieloci.com/9260-House-of-Gucci#snapshot-122459"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4166-House-of-Gucci/134484-Stanek@thumb.webp",
+    "source": "https://movieloci.com/9260-House-of-Gucci#snapshot-122459",
+    "credit": "House of Gucci (2021) · Movieloci",
+    "kind": "frame",
+    "alt": "Maurizio and Patrizia lean together at a stand near the cathedral."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4166-House-of-Gucci/1688414194-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/9260-House-of-Gucci#snapshot-122459",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Piazza del Duomo in Milan."
+  },
+  "credits": {
+    "cinematography": [
+      "Dariusz Wolski"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer Pictures",
+      "Bron Creative",
+      "Scott Free Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/House_of_Gucci"
+    ]
+  }
+}

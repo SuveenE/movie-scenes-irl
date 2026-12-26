@@ -1,0 +1,50 @@
+{
+  "id": "g-i-joe-the-rise-of-cobra-2009",
+  "film": "G.I. Joe: The Rise of Cobra",
+  "year": 2009,
+  "place": "Pont Alexandre III",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.8625,
+  "lon": 2.313333,
+  "scene": "The dash across the Seine",
+  "description": "The team races toward the laboratories.",
+  "hint": "Line up a gilded statue in front of the glass dome from the footpath.",
+  "source": "https://movieloci.com/1306-G-I-Joe#snapshot-14487",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/636-G--I--Joe--The-Rise-of-Cobra/14983-Prijezd-G--I--Joe@thumb.webp",
+    "source": "https://movieloci.com/1306-G-I-Joe#snapshot-14487",
+    "credit": "G.I. Joe: The Rise of Cobra (2009) via Movieloci",
+    "alt": "The team races toward the laboratories.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/636-G--I--Joe--The-Rise-of-Cobra/14487-9641-Pariz-Pont-Alexandre-III@thumb.webp",
+    "source": "https://movieloci.com/1306-G-I-Joe#snapshot-14487",
+    "credit": "Kralyk · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Pont Alexandre III in Paris."
+  },
+  "imdb": "tt1046173",
+  "cue": {
+    "time": "00:50:41",
+    "source": "https://movieloci.com/1306-G-I-Joe#snapshot-14487"
+  },
+  "analysis": "The dark edges of the windshield narrow our view of the road. A gilded figure lines up with the distant glass roof, giving us a landmark to watch for as the car advances.",
+  "credits": {
+    "cinematography": [
+      "Mitchell Amundsen"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "Spyglass Entertainment",
+      "Hasbro Studios",
+      "di Bonaventura Pictures",
+      "The Sommers Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "ruby-quentin-2003",
+  "film": "Ruby & Quentin",
+  "year": 2003,
+  "place": "Rue de Thann",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.880928,
+  "lon": 2.309256,
+  "scene": "The journey to Ruby",
+  "description": "The journey to see Ruby passes a domed landmark.",
+  "hint": "From the pavement, put the rotunda in the right third and use the line of parked cars to lead into it.",
+  "source": "https://movieloci.com/4297-Ruby-amp-Quentin#snapshot-56674",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2465-Tais-toi-/61472-Schuzka-s-Vogelem@thumb.webp",
+    "source": "https://movieloci.com/4297-Ruby-amp-Quentin#snapshot-56674",
+    "credit": "Ruby & Quentin (2003) via Movieloci",
+    "alt": "The journey to see Ruby passes a domed landmark.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2465-Tais-toi-/1760565854-20@thumb.webp",
+    "source": "https://movieloci.com/4297-Ruby-amp-Quentin#snapshot-56674",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rue de Thann in Paris."
+  },
+  "imdb": "tt0310203",
+  "cue": {
+    "time": "00:23:50",
+    "source": "https://movieloci.com/4297-Ruby-amp-Quentin#snapshot-56674"
+  },
+  "analysis": "The street ends in a curve of pale columns beyond a row of parked cars. The moving car has a patch of open pavement all to itself just in front of the landmark.",
+  "credits": {
+    "cinematography": [
+      "Luciano Tovoli"
+    ],
+    "production": [
+      "UGC Images",
+      "DD Productions",
+      "EFVE Films",
+      "TF1 Films Production",
+      "Filmauro"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ruby_&_Quentin"
+    ]
+  }
+}

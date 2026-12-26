@@ -1,0 +1,47 @@
+{
+  "id": "last-holiday-2006",
+  "film": "Last Holiday",
+  "year": 2006,
+  "place": "Grandhotel Pupp",
+  "city": "Karlovy Vary",
+  "country": "Czechia",
+  "lat": 50.219843,
+  "lon": 12.878805,
+  "scene": "Georgia’s window",
+  "description": "Georgia appears at a hotel window above the courtyard.",
+  "hint": "From a permitted spot in the courtyard, aim past two silhouettes at the upper windows. Avoid photographing anyone inside.",
+  "source": "https://movieloci.com/83-Last-Holiday#snapshot-480",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/48-Last-Holiday/606-Hotel@thumb.webp",
+    "source": "https://movieloci.com/83-Last-Holiday#snapshot-480",
+    "credit": "Last Holiday (2006) via Movieloci",
+    "alt": "Georgia appears at a hotel window above the courtyard.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/48-Last-Holiday/1326555797-19@thumb.webp",
+    "source": "https://movieloci.com/83-Last-Holiday#snapshot-480",
+    "credit": "caukys · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Grandhotel Pupp in Karlovy Vary."
+  },
+  "imdb": "tt0408985",
+  "cue": {
+    "time": "01:32:40",
+    "source": "https://movieloci.com/83-Last-Holiday#snapshot-480"
+  },
+  "analysis": "Two shoulders and the backs of two heads form a dark ledge across the bottom. We follow their tilted gaze up the pale hotel façade to pick Georgia out among the windows.",
+  "credits": {
+    "cinematography": [
+      "Geoffrey Simpson"
+    ],
+    "production": [
+      "ImageMovers",
+      "Laurence Mark Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Last_Holiday_(2006_film)"
+    ]
+  }
+}

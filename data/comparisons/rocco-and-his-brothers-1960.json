@@ -1,0 +1,49 @@
+{
+  "id": "rocco-and-his-brothers-1960",
+  "imdb": "tt0054248",
+  "film": "Rocco and His Brothers",
+  "year": 1960,
+  "lat": 45.486205,
+  "lon": 9.204659,
+  "country": "Italy",
+  "place": "Milano Centrale",
+  "city": "Milan",
+  "scene": "An arrival from the south",
+  "description": "The Parondi family reaches Milan by train.",
+  "hint": "From the public concourse, center the bright end of the barrel vault and expose for the glass.",
+  "analysis": "The roof ribs close around the bright opening like concentric rings. In silhouette the station becomes a vast tunnel.",
+  "caution": "Check station photography rules.",
+  "filesOnly": true,
+  "source": "https://www.lieuxtournage.fr/9070-Rocco-et-ses-freres#snapshot-121058",
+  "cue": {
+    "time": "00:02:18",
+    "source": "https://www.lieuxtournage.fr/9070-Rocco-et-ses-freres#snapshot-121058"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4122-Rocco-e-i-suoi-fratelli/132722-Nastupiste-c--5@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/9070-Rocco-et-ses-freres#snapshot-121058",
+    "credit": "Rocco and His Brothers (1960) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "The Parondi family reaches Milan by train."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4122-Rocco-e-i-suoi-fratelli/1702847296-20@thumb.webp",
+    "credit": "Steev · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/9070-Rocco-et-ses-freres#snapshot-121058",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Milano Centrale in Milan."
+  },
+  "credits": {
+    "cinematography": [
+      "Giuseppe Rotunno"
+    ],
+    "production": [
+      "Titanus",
+      "Les Films Marceau"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rocco_and_His_Brothers"
+    ]
+  }
+}

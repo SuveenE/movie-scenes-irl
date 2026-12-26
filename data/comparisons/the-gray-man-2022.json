@@ -1,0 +1,48 @@
+{
+  "id": "the-gray-man-2022",
+  "imdb": "tt1649418",
+  "film": "The Gray Man",
+  "year": 2022,
+  "lat": 50.088614,
+  "lon": 14.415322,
+  "country": "Czechia",
+  "place": "Jan Palach Square",
+  "city": "Prague",
+  "scene": "Taking cover",
+  "description": "Two officers advance behind a shield as fighting spreads across the square.",
+  "hint": "Line up the dark lamppost against the pale arches and group two people to its right.",
+  "analysis": "The shield and post form a single dark barrier. Traffic behind the officers looks suddenly exposed.",
+  "caution": "Use everyday clothing and leave out weapons and tactical props.",
+  "source": "https://movieloci.com/9727-The-Gray-Man#snapshot-125955",
+  "cue": {
+    "time": "01:11:05",
+    "source": "https://movieloci.com/9727-The-Gray-Man#snapshot-125955"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4282-The-Gray-Man/138613-Venku@thumb.webp",
+    "source": "https://movieloci.com/9727-The-Gray-Man#snapshot-125955",
+    "credit": "The Gray Man (2022) · Movieloci",
+    "kind": "frame",
+    "alt": "Two officers advance behind a shield as fighting spreads across the square."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4282-The-Gray-Man/1778265975-18580@thumb.webp",
+    "credit": "pd3 · Movieloci",
+    "source": "https://movieloci.com/9727-The-Gray-Man#snapshot-125955",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Jan Palach Square in Prague."
+  },
+  "credits": {
+    "cinematography": [
+      "Stephen F. Windon"
+    ],
+    "production": [
+      "AGBO",
+      "Roth/Kirschenbaum Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Gray_Man_(2022_film)"
+    ]
+  }
+}

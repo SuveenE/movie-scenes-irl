@@ -1,0 +1,46 @@
+{
+  "id": "the-two-popes-2019",
+  "film": "The Two Popes",
+  "year": 2019,
+  "place": "St. Peter’s Square",
+  "city": "Vatican City",
+  "country": "Vatican City",
+  "lat": 41.902531,
+  "lon": 12.457933,
+  "scene": "The crowd gathers",
+  "description": "Red skullcaps punctuate the crowd heading toward the colonnade for the conclave.",
+  "hint": "From the public square, line the columns up across the background. Frame your group from behind at shoulder height.",
+  "source": "https://movieloci.com/6953-The-Two-Popes#snapshot-106866",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3445-The-Two-Popes/106866-Davy@thumb.webp",
+    "source": "https://movieloci.com/6953-The-Two-Popes#snapshot-106866",
+    "credit": "The Two Popes (2019) via Movieloci",
+    "alt": "Red skullcaps punctuate the crowd heading toward the colonnade for the conclave.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3445-The-Two-Popes/1606044381-20@thumb.webp",
+    "source": "https://movieloci.com/6953-The-Two-Popes#snapshot-106866",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Saint Peter’s Square in Vatican City."
+  },
+  "imdb": "tt8404614",
+  "cue": {
+    "time": "00:05:21",
+    "source": "https://movieloci.com/6953-The-Two-Popes#snapshot-106866"
+  },
+  "analysis": "The curve of the colonnade carries the crowd away to the right. Red caps appear at shorter intervals as they recede, letting us measure the length of the procession.",
+  "credits": {
+    "cinematography": [
+      "César Charlone"
+    ],
+    "production": [
+      "Rideback"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Two_Popes"
+    ]
+  }
+}

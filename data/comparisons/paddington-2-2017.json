@@ -1,0 +1,50 @@
+{
+  "id": "paddington-2-2017",
+  "imdb": "tt4468740",
+  "film": "Paddington 2",
+  "year": 2017,
+  "lat": 51.5045,
+  "lon": -0.0865,
+  "country": "United Kingdom",
+  "place": "The Shard",
+  "city": "London",
+  "scene": "Above the rooftops",
+  "description": "The glass spire rises above a bend in the Thames during Paddington’s window-cleaning adventure.",
+  "hint": "In an existing skyline photo, shift the spire to the right third and let the Thames curve away on the left.",
+  "analysis": "The tip of the building almost cuts through the top edge. A soft band of haze separates it from the much smaller towers in the distance.",
+  "caution": "This is an elevated view of the Shard. The street pin cannot reproduce the camera height.",
+  "filesOnly": true,
+  "source": "https://movieloci.com/5054-Paddington-2#snapshot-68179",
+  "cue": {
+    "time": "00:21:12",
+    "source": "https://movieloci.com/5054-Paddington-2#snapshot-68179"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2755-Paddington-2/74191-Mrakodrap@thumb.webp",
+    "source": "https://movieloci.com/5054-Paddington-2#snapshot-68179",
+    "credit": "Paddington 2 (2017) · Movieloci",
+    "kind": "frame",
+    "alt": "The glass spire rises above a bend in the Thames during Paddington’s window-cleaning adventure."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2755-Paddington-2/1689240917-8980@thumb.webp",
+    "credit": "RidleyScott · Movieloci",
+    "source": "https://movieloci.com/5054-Paddington-2#snapshot-68179",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "The Shard in London."
+  },
+  "credits": {
+    "cinematography": [
+      "Erik Alexander Wilson"
+    ],
+    "production": [
+      "StudioCanal",
+      "Heyday Films",
+      "Anton Capital Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paddington_2"
+    ]
+  }
+}

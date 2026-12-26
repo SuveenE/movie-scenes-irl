@@ -1,0 +1,49 @@
+{
+  "id": "all-the-money-in-the-world-2017",
+  "film": "All the Money in the World",
+  "year": 2017,
+  "place": "St. Peter’s Square",
+  "city": "Vatican City",
+  "country": "Vatican City",
+  "lat": 41.902531,
+  "lon": 12.457933,
+  "scene": "On the way to negotiations",
+  "description": "The car passes the Vatican on the way to negotiations.",
+  "hint": "From the public walkway, let a column shade the right edge and line the obelisk up above the front of a passing vehicle.",
+  "source": "https://movieloci.com/4970-All-the-Money-in-the-World#snapshot-66759",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2705-All-the-Money-in-the-World/72340-Na-silnici@thumb.webp",
+    "source": "https://movieloci.com/4970-All-the-Money-in-the-World#snapshot-66759",
+    "credit": "All the Money in the World (2017) via Movieloci",
+    "alt": "The car passes the Vatican on the way to negotiations.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2705-All-the-Money-in-the-World/1612706350-20@thumb.webp",
+    "source": "https://movieloci.com/4970-All-the-Money-in-the-World#snapshot-66759",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "St Peter’s Square in Vatican City."
+  },
+  "imdb": "tt5294550",
+  "cue": {
+    "time": "01:49:07",
+    "source": "https://movieloci.com/4970-All-the-Money-in-the-World#snapshot-66759"
+  },
+  "analysis": "The car runs almost the full width of the picture, its dark body crossing a strip of bright pavement. The thin obelisk behind the hood identifies the square in a glance.",
+  "credits": {
+    "cinematography": [
+      "Dariusz Wolski"
+    ],
+    "production": [
+      "TriStar Pictures",
+      "Imperative Entertainment",
+      "Scott Free Productions",
+      "RedRum Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/All_the_Money_in_the_World"
+    ]
+  }
+}

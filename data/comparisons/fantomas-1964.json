@@ -1,0 +1,46 @@
+{
+  "id": "fantomas-1964",
+  "film": "Fantomas",
+  "year": 1964,
+  "place": "Place de la Concorde",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.864805,
+  "lon": 2.320742,
+  "scene": "The opening fountain",
+  "description": "Water pours from the fountain in the opening sequence.",
+  "hint": "Align the obelisk beside the fountain bowl.",
+  "source": "https://movieloci.com/3600-Fantomas#snapshot-43836",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2171-Fantomas/47233-Pohled-na-kasnu@thumb.webp",
+    "source": "https://movieloci.com/3600-Fantomas#snapshot-43836",
+    "credit": "Fantomas (1964) via Movieloci",
+    "alt": "Water pours from the fountain in the opening sequence.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2171-Fantomas/1456664852-28@thumb.webp",
+    "source": "https://movieloci.com/3600-Fantomas#snapshot-43836",
+    "credit": "jureff · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place de la Concorde in Paris."
+  },
+  "imdb": "tt0058089",
+  "cue": {
+    "time": "00:00:29",
+    "source": "https://movieloci.com/3600-Fantomas#snapshot-43836"
+  },
+  "analysis": "The dark underside of the fountain fills much of the sky. Beyond its falling water the pale obelisk looks thin and remote, giving us two very different scales in a single view.",
+  "credits": {
+    "cinematography": [
+      "Marcel Grignon"
+    ],
+    "production": [
+      "Gaumont"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fantômas_(1964_film)"
+    ]
+  }
+}

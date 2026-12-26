@@ -1,0 +1,51 @@
+{
+  "id": "vidocq-2001",
+  "film": "Vidocq",
+  "year": 2001,
+  "place": "Les Invalides",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.856818,
+  "lon": 2.313057,
+  "scene": "The courtyard pursuit",
+  "description": "Vidocq pursues the phantom across the courtyard.",
+  "hint": "Let the arcades converge behind a lone figure.",
+  "source": "https://movieloci.com/2219-Vidocq#snapshot-31084",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1330-Vidocq/31084-Nadvori@thumb.webp",
+    "source": "https://movieloci.com/2219-Vidocq#snapshot-31084",
+    "credit": "Vidocq (2001) via Movieloci",
+    "alt": "Vidocq pursues the phantom across the courtyard.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1330-Vidocq/1399995976-2196@thumb.webp",
+    "source": "https://movieloci.com/2219-Vidocq#snapshot-31084",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Les Invalides in Paris."
+  },
+  "imdb": "tt0164961",
+  "cue": {
+    "time": "00:32:07",
+    "source": "https://movieloci.com/2219-Vidocq#snapshot-31084"
+  },
+  "analysis": "The paving stones seem to spread out from the running figure toward us. Above the enclosing rows of arches, a sliver of bright sky makes the courtyard look almost sealed shut.",
+  "credits": {
+    "cinematography": [
+      "Jean-Pierre Sauvaire",
+      "Jean-Claude Thibout"
+    ],
+    "production": [
+      "RF2K Productions",
+      "Studiocanal",
+      "TF1 Films Production"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q935331",
+      "https://en.wikipedia.org/wiki/Vidocq_(2001_film)",
+      "https://fr.wikipedia.org/wiki/Vidocq_%28film%2C_2001%29"
+    ]
+  }
+}

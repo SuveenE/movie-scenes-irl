@@ -1,0 +1,46 @@
+{
+  "id": "short-circuit-2-1988",
+  "film": "Short Circuit 2",
+  "year": 1988,
+  "place": "Bloor Street West",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.669385,
+  "lon": -79.391209,
+  "scene": "Johnny Five in the crowd",
+  "description": "Johnny Five peers into the city crowd.",
+  "hint": "Leave a narrow wall on the left to peek around.",
+  "source": "https://movieloci.com/1975-Short-Circuit-2#snapshot-54643",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1139-Short-Circuit-2/59082-Cislo-5-vychazi-na-ulici@thumb.webp",
+    "source": "https://movieloci.com/1975-Short-Circuit-2#snapshot-54643",
+    "credit": "Short Circuit 2 (1988) via Movieloci",
+    "alt": "Johnny Five peers into the city crowd.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1139-Short-Circuit-2/1525015739-6422@thumb.webp",
+    "source": "https://movieloci.com/1975-Short-Circuit-2#snapshot-54643",
+    "credit": "Petr Loch · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Bloor Street West in Toronto."
+  },
+  "imdb": "tt0096101",
+  "cue": {
+    "time": "00:25:46",
+    "source": "https://movieloci.com/1975-Short-Circuit-2#snapshot-54643"
+  },
+  "analysis": "A slab of stone hides most of Johnny Five. The tilt of his two round lenses tells us exactly where he’s looking, even as faces in the crowd slip out of focus.",
+  "credits": {
+    "cinematography": [
+      "John McPherson"
+    ],
+    "production": [
+      "The Turman-Foster Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Short_Circuit_2"
+    ]
+  }
+}

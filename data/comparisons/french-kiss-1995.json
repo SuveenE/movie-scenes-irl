@@ -1,0 +1,47 @@
+{
+  "id": "french-kiss-1995",
+  "film": "French Kiss",
+  "year": 1995,
+  "place": "Abbesses Métro",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.884368,
+  "lon": 2.338578,
+  "scene": "Outside the Métro",
+  "description": "Luc and Kate pass the Métro entrance.",
+  "hint": "Fit the green canopy above two walkers.",
+  "source": "https://movieloci.com/3354-French-Kiss#snapshot-43729",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2060-French-Kiss/47062-Metropolitain@thumb.webp",
+    "source": "https://movieloci.com/3354-French-Kiss#snapshot-43729",
+    "credit": "French Kiss (1995) via Movieloci",
+    "alt": "Luc and Kate pass the Métro entrance.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2060-French-Kiss/1474570908-20@thumb.webp",
+    "source": "https://movieloci.com/3354-French-Kiss#snapshot-43729",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Abbesses Métro in Paris."
+  },
+  "imdb": "tt0113117",
+  "cue": {
+    "time": "00:34:52",
+    "source": "https://movieloci.com/3354-French-Kiss#snapshot-43729"
+  },
+  "analysis": "The green canopy stretches over the walkers like an enormous umbrella. Its fine ribs stand out against the pale buildings, making this particular entrance recognizable even at a distance.",
+  "credits": {
+    "cinematography": [
+      "Owen Roizman"
+    ],
+    "production": [
+      "Working Title Films",
+      "Prufrock Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/French_Kiss_(1995_film)"
+    ]
+  }
+}

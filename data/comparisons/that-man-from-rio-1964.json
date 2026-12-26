@@ -1,0 +1,46 @@
+{
+  "id": "that-man-from-rio-1964",
+  "film": "That Man from Rio",
+  "year": 1964,
+  "place": "Place Louis-Armand",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.845363,
+  "lon": 2.37317,
+  "scene": "Adrien at the station",
+  "description": "Adrien leaves the station carrying his luggage.",
+  "hint": "Look along the forecourt with the station to the left.",
+  "source": "https://movieloci.com/2554-That-Man-from-Rio#snapshot-30595",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1566-L-homme-de-Rio/32316-Vlakove-nadrazi@thumb.webp",
+    "source": "https://movieloci.com/2554-That-Man-from-Rio#snapshot-30595",
+    "credit": "That Man from Rio (1964) via Movieloci",
+    "alt": "Adrien leaves the station carrying his luggage.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1566-L-homme-de-Rio/1474646515-20@thumb.webp",
+    "source": "https://movieloci.com/2554-That-Man-from-Rio#snapshot-30595",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place Louis-Armand in Paris."
+  },
+  "imdb": "tt0058203",
+  "cue": {
+    "time": "00:08:11",
+    "source": "https://movieloci.com/2554-That-Man-from-Rio#snapshot-30595"
+  },
+  "analysis": "Adrien crosses an expanse of pale paving with luggage at his side. The dark line of the station on the left and a car cropped at the bottom put him between two stages of his journey.",
+  "credits": {
+    "cinematography": [
+      "Edmond Séchan"
+    ],
+    "production": [
+      "Les Films Ariane"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/That_Man_from_Rio"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "crocodile-dundee-ii-1988",
+  "film": "Crocodile Dundee II",
+  "year": 1988,
+  "place": "Manhattan Bridge",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.702632,
+  "lon": -73.988009,
+  "scene": "On the way to Sue",
+  "description": "Dundee heads across the bridge to reach Sue.",
+  "hint": "Use the pedestrian path for an evening view along the cables.",
+  "source": "https://movieloci.com/4302-Crocodile-Dundee-II#snapshot-56783",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2470-Crocodile-Dundee-II/56783-Most-na-Long-Island@thumb.webp",
+    "source": "https://movieloci.com/4302-Crocodile-Dundee-II#snapshot-56783",
+    "credit": "Crocodile Dundee II (1988) via Movieloci",
+    "alt": "Dundee heads across the bridge to reach Sue.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2470-Crocodile-Dundee-II/1546016776-6740@thumb.webp",
+    "source": "https://movieloci.com/4302-Crocodile-Dundee-II#snapshot-56783",
+    "credit": "fousekr · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Manhattan Bridge in New York."
+  },
+  "imdb": "tt0092493",
+  "cue": {
+    "time": "00:49:57",
+    "source": "https://movieloci.com/4302-Crocodile-Dundee-II#snapshot-56783"
+  },
+  "analysis": "Two streams of colored light narrow toward a single point in the distance. The dark space on either side makes the crossing feel fast even in a view from far above the road.",
+  "credits": {
+    "cinematography": [
+      "Russell Boyd"
+    ],
+    "production": [
+      "Rimfire Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crocodile_Dundee_II"
+    ]
+  }
+}

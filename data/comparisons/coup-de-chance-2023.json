@@ -1,0 +1,49 @@
+{
+  "id": "coup-de-chance-2023",
+  "imdb": "tt15140278",
+  "film": "Coup de chance",
+  "year": 2023,
+  "lat": 48.868717,
+  "lon": 2.309012,
+  "country": "France",
+  "place": "Artcurial, Rond-Point des Champs-Élysées",
+  "city": "Paris",
+  "scene": "Fanny’s gallery",
+  "description": "Fanny’s workplace appears beyond an ornate pair of gates.",
+  "hint": "Face the gates from the pavement and line up the gilded crest with the doorway behind it.",
+  "analysis": "The ironwork draws a dark ornamental frame around the pale façade. The small figures below give the entrance its scale.",
+  "source": "https://movieloci.com/12577-Coup-de-chance#snapshot-142828",
+  "cue": {
+    "time": "00:13:03",
+    "source": "https://movieloci.com/12577-Coup-de-chance#snapshot-142828"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4922-Coup-de-chance/157336-Galerie@thumb.webp",
+    "source": "https://movieloci.com/12577-Coup-de-chance#snapshot-142828",
+    "credit": "Coup de chance (2023) · Movieloci",
+    "kind": "frame",
+    "alt": "Fanny’s workplace appears beyond an ornate pair of gates."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4922-Coup-de-chance/1759868452-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/12577-Coup-de-chance#snapshot-142828",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Artcurial, Rond-Point des Champs-Élysées in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Vittorio Storaro"
+    ],
+    "production": [
+      "Gravier Productions",
+      "Dippermouth",
+      "Perdido Productions",
+      "Petite Fleur Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coup_de_Chance"
+    ]
+  }
+}

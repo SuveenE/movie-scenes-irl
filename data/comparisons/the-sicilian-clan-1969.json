@@ -1,0 +1,49 @@
+{
+  "id": "the-sicilian-clan-1969",
+  "imdb": "tt0064169",
+  "film": "The Sicilian Clan",
+  "year": 1969,
+  "lat": 48.855455,
+  "lon": 2.345958,
+  "country": "France",
+  "place": "Palais de Justice",
+  "city": "Paris",
+  "scene": "The courthouse gates",
+  "description": "The view opens on the courthouse on the Île de la Cité.",
+  "hint": "Face the gates from the opposite pavement and hold the central pediment above the surrounding wings.",
+  "analysis": "Rows of windows turn inward toward the gate. The severe symmetry makes the courtyard look difficult to escape.",
+  "caution": "Observe courthouse security rules.",
+  "filesOnly": true,
+  "source": "https://www.lieuxtournage.fr/7433-Le-Clan-des-Siciliens#snapshot-100866",
+  "cue": {
+    "time": "00:00:12",
+    "source": "https://www.lieuxtournage.fr/7433-Le-Clan-des-Siciliens#snapshot-100866"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3622-Le-Clan-des-Siciliens/110248-Le-Palais-de-Justice@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/7433-Le-Clan-des-Siciliens#snapshot-100866",
+    "credit": "The Sicilian Clan (1969) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "The view opens on the courthouse on the Île de la Cité."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3622-Le-Clan-des-Siciliens/1736795791-20@thumb.webp",
+    "credit": "Steev · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/7433-Le-Clan-des-Siciliens#snapshot-100866",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Palais de Justice in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Henri Decaë"
+    ],
+    "production": [
+      "Fox Europa",
+      "Paris Films du Siècle"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Sicilian_Clan"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "the-gentlemen-2019",
+  "imdb": "tt8367814",
+  "film": "The Gentlemen",
+  "year": 2019,
+  "lat": 51.507676,
+  "lon": -0.101618,
+  "country": "United Kingdom",
+  "place": "Holland Street, Bankside",
+  "city": "London",
+  "scene": "Fletcher pitches his story",
+  "description": "Fletcher brings his story to a film company on a corner in Bankside.",
+  "hint": "Frame the exposed bracing of the glass corner head on from the opposite pavement, with a strip of the side street on the right.",
+  "analysis": "Red steel cuts diagonally across the grey grid of windows. The corner and its entrance loom over the tiny figure crossing below.",
+  "source": "https://movieloci.com/7284-The-Gentlemen#snapshot-100838",
+  "cue": {
+    "time": "01:47:05",
+    "source": "https://movieloci.com/7284-The-Gentlemen#snapshot-100838"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3567-The-Gentlemen/110194-Taxi@thumb.webp",
+    "source": "https://movieloci.com/7284-The-Gentlemen#snapshot-100838",
+    "credit": "The Gentlemen (2019) · Movieloci",
+    "kind": "frame",
+    "alt": "Fletcher brings his story to a film company on a corner in Bankside."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3567-The-Gentlemen/1693340122-9598@thumb.webp",
+    "credit": "Fatabuna · Movieloci",
+    "source": "https://movieloci.com/7284-The-Gentlemen#snapshot-100838",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Holland Street, Bankside in London."
+  },
+  "credits": {
+    "cinematography": [
+      "Alan Stewart"
+    ],
+    "production": [
+      "Miramax",
+      "Toff Guy Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Gentlemen_(2019_film)"
+    ]
+  }
+}

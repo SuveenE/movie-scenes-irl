@@ -1,0 +1,49 @@
+{
+  "id": "borsalino-1970",
+  "imdb": "tt0065486",
+  "film": "Borsalino",
+  "year": 1970,
+  "lat": 43.294544,
+  "lon": 5.358344,
+  "country": "France",
+  "place": "Palais du Pharo",
+  "city": "Marseille",
+  "scene": "Politics above the harbor",
+  "description": "François and Roch discuss the elections beside the palace steps.",
+  "hint": "Keep the white staircase on the right and place two people against the distant harbor.",
+  "analysis": "The men form dark silhouettes below a thin horizontal span. The hazy port gives their private conversation a citywide backdrop.",
+  "caution": "The old transporter bridge seen in the period setting is gone.",
+  "source": "https://movieloci.com/7757-Borsalino#snapshot-105622",
+  "cue": {
+    "time": "01:24:20",
+    "source": "https://movieloci.com/7757-Borsalino#snapshot-105622"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3746-Borsalino/115499-Nad-mestem@thumb.webp",
+    "source": "https://movieloci.com/7757-Borsalino#snapshot-105622",
+    "credit": "Borsalino (1970) · Movieloci",
+    "kind": "frame",
+    "alt": "François and Roch discuss the elections beside the palace steps."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3746-Borsalino/1690306357-4595@thumb.webp",
+    "credit": "fletnista1 · Movieloci",
+    "source": "https://movieloci.com/7757-Borsalino#snapshot-105622",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Palais du Pharo in Marseille."
+  },
+  "credits": {
+    "cinematography": [
+      "Jean-Jacques Tarbès"
+    ],
+    "production": [
+      "Adel Productions",
+      "Marianne Productions",
+      "Mars Film Produzione"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Borsalino_(film)"
+    ]
+  }
+}

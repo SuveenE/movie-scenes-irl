@@ -1,0 +1,51 @@
+{
+  "id": "blue-moon-2002",
+  "imdb": "tt0328901",
+  "film": "Blue Moon",
+  "year": 2002,
+  "lat": 49.228574,
+  "lon": 18.918221,
+  "country": "Slovakia",
+  "place": "Route 583 between Stráža and Belá",
+  "city": "Stráža",
+  "scene": "The road to Slovakia",
+  "description": "A stretch of country road marks the journey from Austria into Slovakia.",
+  "hint": "From a safe public turnout, aim along the roadside trees toward the notch in the hills.",
+  "analysis": "The intervals between trees shrink toward the horizon. The repeated trunks turn the distant hills into a destination.",
+  "caution": "Use a passenger’s view or a safe pull-off. Stay off the carriageway.",
+  "filesOnly": true,
+  "source": "https://movieloci.com/2462-Blue-Moon#snapshot-29849",
+  "cue": {
+    "time": "00:04:31",
+    "source": "https://movieloci.com/2462-Blue-Moon#snapshot-29849"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1502-Blue-Moon/31408-Na-ceste@thumb.webp",
+    "source": "https://movieloci.com/2462-Blue-Moon#snapshot-29849",
+    "credit": "Blue Moon (2002) · Movieloci",
+    "kind": "frame",
+    "alt": "A stretch of country road marks the journey from Austria into Slovakia."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1502-Blue-Moon/1699347979-226@thumb.webp",
+    "credit": "Milsn · Movieloci",
+    "source": "https://movieloci.com/2462-Blue-Moon#snapshot-29849",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Route 583 between Stráža and Belá in Stráža."
+  },
+  "credits": {
+    "cinematography": [
+      "Wolfgang Thaler"
+    ],
+    "production": [
+      "Interfilm Production Studio",
+      "Lotus Film"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q871852",
+      "https://en.wikipedia.org/wiki/Blue_Moon_(2002_film)",
+      "https://fr.wikipedia.org/wiki/Blue_Moon_%28film%2C_2002%29"
+    ]
+  }
+}

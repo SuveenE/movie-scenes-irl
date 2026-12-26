@@ -1,0 +1,45 @@
+{
+  "id": "batman-1989",
+  "film": "Batman",
+  "year": 1989,
+  "place": "Hatfield House",
+  "city": "Hatfield",
+  "country": "United Kingdom",
+  "lat": 51.760629,
+  "lon": -0.209148,
+  "scene": "A party at Wayne Manor",
+  "description": "Guests fill a long wood-paneled room during the party at Wayne Manor.",
+  "hint": "Where interior photography is allowed, aim down the length of the hall and keep the ceiling detail above the crowd.",
+  "source": "https://moviemaps.org/movies/ih#2e5",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1qxs.epz18u.940.jpg",
+    "credit": "© Warner Bros. Inc",
+    "alt": "Guests fill a long wood-paneled room during the party at Wayne Manor.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1qxs"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Hatfield_House.jpg/960px-Hatfield_House.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hatfield_House.jpg",
+    "credit": "Allan Engelhardt",
+    "alt": "Hatfield House in United Kingdom.",
+    "note": "The film shows an interior. The location photo identifies the venue from outside.",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "imdb": "tt0096895",
+  "analysis": "The nearest guests crowd the bottom of the picture and cut off our view of the floor. Only the lit ceiling gives a clear run to the far end of the hall.",
+  "credits": {
+    "cinematography": [
+      "Roger Pratt"
+    ],
+    "production": [
+      "Warner Bros.",
+      "Guber-Peters Company",
+      "PolyGram Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Batman_(1989_film)"
+    ]
+  }
+}

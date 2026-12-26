@@ -1,0 +1,47 @@
+{
+  "id": "the-wild-goose-chase-1975",
+  "imdb": "tt0072825",
+  "film": "The Wild Goose Chase",
+  "year": 1975,
+  "lat": 48.876357,
+  "lon": 2.301196,
+  "country": "France",
+  "place": "Avenue Hoche",
+  "city": "Paris",
+  "scene": "At the bank",
+  "description": "De Rovère turns into the Century Bank entrance.",
+  "hint": "From across the side street, set the curved corner at the right edge and lead into it with the parked cars.",
+  "analysis": "Heavy horizontal courses of stone wrap around the corner, making the small dark doorway especially conspicuous.",
+  "source": "https://www.lieuxtournage.fr/7947-La-course-a-l-echalote#snapshot-107489",
+  "cue": {
+    "time": "00:06:27",
+    "source": "https://www.lieuxtournage.fr/7947-La-course-a-l-echalote#snapshot-107489"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3798-La-course-a-l-echalote/117659-Banka-Century-Bank@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/7947-La-course-a-l-echalote#snapshot-107489",
+    "credit": "The Wild Goose Chase (1975) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "De Rovère turns into the Century Bank entrance."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3798-La-course-a-l-echalote/1760886965-20@thumb.webp",
+    "credit": "Steev · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/7947-La-course-a-l-echalote#snapshot-107489",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Avenue Hoche in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Henri Decaë"
+    ],
+    "production": [
+      "Les Films Christian Fechner",
+      "Renn Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Wild_Goose_Chase_(1975_film)"
+    ]
+  }
+}

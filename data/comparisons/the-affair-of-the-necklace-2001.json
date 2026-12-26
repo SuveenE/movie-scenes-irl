@@ -1,0 +1,42 @@
+{
+  "id": "the-affair-of-the-necklace-2001",
+  "film": "The Affair of the Necklace",
+  "year": 2001,
+  "place": "Royal Garden",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.093107,
+  "lon": 14.401306,
+  "scene": "Finding a double",
+  "description": "Nicolas approaches the woman who will play the queen.",
+  "hint": "Keep the trees behind a waist-up figure in the center.",
+  "source": "https://movieloci.com/449-The-Affair-of-the-Necklace#snapshot-4814",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/228-The-Affair-of-the-Necklace/5291-V-parku@thumb.webp",
+    "source": "https://movieloci.com/449-The-Affair-of-the-Necklace#snapshot-4814",
+    "credit": "The Affair of the Necklace (2001) via Movieloci",
+    "alt": "Nicolas approaches the woman who will play the queen.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/228-The-Affair-of-the-Necklace/1406300013-188@thumb.webp",
+    "source": "https://movieloci.com/449-The-Affair-of-the-Necklace#snapshot-4814",
+    "credit": "Teoretik · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Royal Garden in Prague."
+  },
+  "imdb": "tt0242252",
+  "analysis": "The wide dark hat and the layers around the shoulders give Nicolas a strong silhouette. A pale strip of garden path leads in from the other figure just at the left edge.",
+  "credits": {
+    "cinematography": [
+      "Ashley Rowe"
+    ],
+    "production": [
+      "Alcon Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Affair_of_the_Necklace"
+    ]
+  }
+}

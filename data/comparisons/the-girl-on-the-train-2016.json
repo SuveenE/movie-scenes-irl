@@ -1,0 +1,50 @@
+{
+  "id": "the-girl-on-the-train-2016",
+  "imdb": "tt3631112",
+  "film": "The Girl on the Train",
+  "year": 2016,
+  "lat": 40.652149,
+  "lon": -73.990432,
+  "country": "United States",
+  "place": "Green-Wood Cemetery, Vista Avenue",
+  "city": "New York City",
+  "scene": "Rachel visits the cemetery",
+  "description": "Rachel walks between the graves with the Manhattan skyline in the distance.",
+  "hint": "In a landscape view, align a gap in the monuments with the distant skyline and frame the walker against the pale stone.",
+  "analysis": "The camera compresses three layers of vertical shapes. Tall monuments on the right echo the skyscrapers and give Rachel a surprisingly narrow space to move through.",
+  "caution": "Respect mourners and cemetery photography rules. Use the reference for comparison only.",
+  "filesOnly": true,
+  "source": "https://movieloci.com/4084-The-Girl-on-the-Train#snapshot-52174",
+  "cue": {
+    "time": "01:44:39",
+    "source": "https://movieloci.com/4084-The-Girl-on-the-Train#snapshot-52174"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2362-The-Girl-on-the-Train/56331-Hrbitov@thumb.webp",
+    "source": "https://movieloci.com/4084-The-Girl-on-the-Train#snapshot-52174",
+    "credit": "The Girl on the Train (2016) · Movieloci",
+    "kind": "frame",
+    "alt": "Rachel walks between the graves with the Manhattan skyline in the distance."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2362-The-Girl-on-the-Train/1525939078-6432@thumb.webp",
+    "credit": "CAMAROTRANSAM · Movieloci",
+    "source": "https://movieloci.com/4084-The-Girl-on-the-Train#snapshot-52174",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Green-Wood Cemetery, Vista Avenue in New York City."
+  },
+  "credits": {
+    "cinematography": [
+      "Charlotte Bruus Christensen"
+    ],
+    "production": [
+      "DreamWorks Pictures",
+      "Reliance Entertainment",
+      "Marc Platt Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Girl_on_the_Train_(2016_film)"
+    ]
+  }
+}

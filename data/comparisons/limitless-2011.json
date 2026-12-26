@@ -1,0 +1,50 @@
+{
+  "id": "limitless-2011",
+  "film": "Limitless",
+  "year": 2011,
+  "place": "Brooklyn Bridge promenade",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.707291,
+  "lon": -73.998325,
+  "scene": "Eddie on the promenade",
+  "description": "Eddie looks across to Manhattan Bridge.",
+  "hint": "Place a silhouette between the cables at sunset.",
+  "source": "https://movieloci.com/2421-Limitless#snapshot-28741",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1473-Limitless/30205-pohled-na-Manhattan-Bridge@thumb.webp",
+    "source": "https://movieloci.com/2421-Limitless#snapshot-28741",
+    "credit": "Limitless (2011) via Movieloci",
+    "alt": "Eddie looks across to Manhattan Bridge.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1473-Limitless/1461524251-2307@thumb.webp",
+    "source": "https://movieloci.com/2421-Limitless#snapshot-28741",
+    "credit": "Editor · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Brooklyn Bridge promenade in New York."
+  },
+  "imdb": "tt1219289",
+  "cue": {
+    "time": "00:44:14",
+    "source": "https://movieloci.com/2421-Limitless#snapshot-28741"
+  },
+  "analysis": "Eddie’s dark outline interrupts the horizontal sweep of the distant bridge. The cables closer to us divide the sunset into thin panels, leaving just enough space for him to stand alone.",
+  "credits": {
+    "cinematography": [
+      "Jo Willems"
+    ],
+    "production": [
+      "Virgin Produced",
+      "Rogue",
+      "Many Rivers Productions",
+      "Boy of the Year",
+      "Intermedia Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Limitless_(film)"
+    ]
+  }
+}

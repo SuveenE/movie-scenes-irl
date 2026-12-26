@@ -1,0 +1,47 @@
+{
+  "id": "autumn-in-new-york-2000",
+  "film": "Autumn in New York",
+  "year": 2000,
+  "place": "National Museum of the American Indian",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.704522,
+  "lon": -74.013806,
+  "scene": "Waiting for Lisa",
+  "description": "Will waits on the steps for Lisa.",
+  "hint": "Frame the red hanging banner above the steps and place one person in the foreground to the left. Leave a gap for people coming down the steps.",
+  "source": "https://movieloci.com/3618-Autumn-in-New-York#snapshot-44036",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2185-Autumn-in-New-York/47524-Pred-knihovnou@thumb.webp",
+    "source": "https://movieloci.com/3618-Autumn-in-New-York#snapshot-44036",
+    "credit": "Autumn in New York (2000) via Movieloci",
+    "alt": "Will waits on the steps for Lisa.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2185-Autumn-in-New-York/1461695533-2196@thumb.webp",
+    "source": "https://movieloci.com/3618-Autumn-in-New-York#snapshot-44036",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "National Museum of the American Indian in New York."
+  },
+  "imdb": "tt0174480",
+  "cue": {
+    "time": "00:46:14",
+    "source": "https://movieloci.com/3618-Autumn-in-New-York#snapshot-44036"
+  },
+  "analysis": "The hanging banner marks the top of the steps while the stone figures keep watch on either side. Against that grand entrance, a man glancing at his wrist looks especially impatient.",
+  "credits": {
+    "cinematography": [
+      "Gu Changwei"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer Pictures",
+      "Lakeshore Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Autumn_in_New_York_(film)"
+    ]
+  }
+}

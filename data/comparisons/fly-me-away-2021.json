@@ -1,0 +1,49 @@
+{
+  "id": "fly-me-away-2021",
+  "imdb": "tt11568322",
+  "film": "Fly Me Away",
+  "year": 2021,
+  "lat": 48.883255,
+  "lon": 2.34209,
+  "country": "France",
+  "place": "Théâtre de l’Atelier",
+  "city": "Paris",
+  "scene": "A meeting in Montmartre",
+  "description": "The square outside the theater becomes a meeting place for Marcus.",
+  "hint": "Line up the three arched doors from across the square with a tree trunk just left of center.",
+  "analysis": "Bright posters enclose a quiet patch of shade. The pattern of doors gives anyone approaching the building three possible entrances.",
+  "source": "https://movieloci.com/9996-Fly-me-away#snapshot-127342",
+  "cue": {
+    "time": "00:18:53",
+    "source": "https://movieloci.com/9996-Fly-me-away#snapshot-127342"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4364-Envole-moi/140095-Obchod@thumb.webp",
+    "source": "https://movieloci.com/9996-Fly-me-away#snapshot-127342",
+    "credit": "Fly Me Away (2021) · Movieloci",
+    "kind": "frame",
+    "alt": "The square outside the theater becomes a meeting place for Marcus."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4364-Envole-moi/1737652159-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/9996-Fly-me-away#snapshot-127342",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Théâtre de l’Atelier in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Jérôme Alméras"
+    ],
+    "production": [
+      "Chapter 2",
+      "France 2 Cinéma",
+      "LDPR II",
+      "Palomar"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fly_Me_Away_(film)"
+    ]
+  }
+}

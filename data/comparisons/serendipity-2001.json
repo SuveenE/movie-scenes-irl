@@ -1,0 +1,46 @@
+{
+  "id": "serendipity-2001",
+  "film": "Serendipity",
+  "year": 2001,
+  "place": "Waldorf Astoria",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.756878,
+  "lon": -73.974221,
+  "scene": "The hotel at dusk",
+  "description": "An evening view establishes the hotel.",
+  "hint": "Center the glowing marquee between the tall windows.",
+  "source": "https://movieloci.com/3615-Serendipity#snapshot-43965",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2182-Serendipity/47434-Hotel@thumb.webp",
+    "source": "https://movieloci.com/3615-Serendipity#snapshot-43965",
+    "credit": "Serendipity (2001) via Movieloci",
+    "alt": "An evening view establishes the hotel.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2182-Serendipity/1462384782-2196@thumb.webp",
+    "source": "https://movieloci.com/3615-Serendipity#snapshot-43965",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Waldorf Astoria in New York."
+  },
+  "imdb": "tt0240890",
+  "cue": {
+    "time": "00:21:05",
+    "source": "https://movieloci.com/3615-Serendipity#snapshot-43965"
+  },
+  "analysis": "A long strip of bulbs runs between three tall window bays and three bright doorways. The repeated pattern makes even the yellow cabs at the edges look like part of the hotel’s decoration.",
+  "credits": {
+    "cinematography": [
+      "John de Borman"
+    ],
+    "production": [
+      "Tapestry Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Serendipity_(film)"
+    ]
+  }
+}

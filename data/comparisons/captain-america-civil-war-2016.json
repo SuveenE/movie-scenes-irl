@@ -1,0 +1,41 @@
+{
+  "id": "captain-america-civil-war-2016",
+  "film": "Captain America: Civil War",
+  "year": 2016,
+  "place": "Hotel Colee",
+  "city": "Atlanta",
+  "country": "United States",
+  "lat": 33.847786,
+  "lon": -84.366298,
+  "scene": "News from Vienna",
+  "description": "The team watches news of the bombing on a hotel television.",
+  "hint": "Recreate this in a room you can use. Center a screen low in the frame and silhouette two people on opposite sides.",
+  "source": "https://moviemaps.org/movies/1db#7rn",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/sfb.bc2v2e.940.jpg",
+    "credit": "© Marvel",
+    "alt": "The team watches news of the bombing on a hotel television.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/sfb"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2atp.a64ph2.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Hotel Colee in Atlanta.",
+    "source": "https://moviemaps.org/images/2atp",
+    "note": "The film shows an interior. The location photo identifies the venue from outside."
+  },
+  "imdb": "tt3498820",
+  "analysis": "Two dark figures bracket a small, bright television. The strip of news text is almost the only color in the room, pulling our attention to the report before we can read either face.",
+  "credits": {
+    "cinematography": [
+      "Trent Opaloch"
+    ],
+    "production": [
+      "Marvel Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
+    ]
+  }
+}

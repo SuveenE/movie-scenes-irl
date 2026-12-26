@@ -1,0 +1,48 @@
+{
+  "id": "the-tall-blond-man-with-one-black-shoe-1972",
+  "film": "The Tall Blond Man with One Black Shoe",
+  "year": 1972,
+  "place": "Place du Général Gouraud",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.857667,
+  "lon": 2.30036,
+  "scene": "Agents in a van",
+  "description": "An officer stops a van full of agents.",
+  "hint": "From the corner, include the traffic light at the right edge.",
+  "source": "https://movieloci.com/4020-The-Tall-Blond-Man-with-One-Black-Shoe#snapshot-50583",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2334-Le-grand-blond-avec-une-chaussure-noire/54568-Krizovatka@thumb.webp",
+    "source": "https://movieloci.com/4020-The-Tall-Blond-Man-with-One-Black-Shoe#snapshot-50583",
+    "credit": "The Tall Blond Man with One Black Shoe (1972) via Movieloci",
+    "alt": "An officer stops a van full of agents.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2334-Le-grand-blond-avec-une-chaussure-noire/1479069642-20@thumb.webp",
+    "source": "https://movieloci.com/4020-The-Tall-Blond-Man-with-One-Black-Shoe#snapshot-50583",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place du Général Gouraud in Paris."
+  },
+  "imdb": "tt0068655",
+  "cue": {
+    "time": "00:33:41",
+    "source": "https://movieloci.com/4020-The-Tall-Blond-Man-with-One-Black-Shoe#snapshot-50583"
+  },
+  "analysis": "A red signal fills the high right corner above the officer. The pale van has already drawn our gaze down the avenue, so the light reads like an abrupt order to stop.",
+  "credits": {
+    "cinematography": [
+      "René Mathelin"
+    ],
+    "production": [
+      "Gaumont International",
+      "La Guéville",
+      "Madeleine Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Tall_Blond_Man_with_One_Black_Shoe"
+    ]
+  }
+}

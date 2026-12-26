@@ -1,0 +1,48 @@
+{
+  "id": "something-s-gotta-give-2003",
+  "film": "Something's Gotta Give",
+  "year": 2003,
+  "place": "Le Grand Colbert",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.866603,
+  "lon": 2.338897,
+  "scene": "Dinner in Paris",
+  "description": "Harry meets Erica for a Paris dinner.",
+  "hint": "Photograph the glowing sign above the glass doors at night.",
+  "source": "https://movieloci.com/1043-Something-s-Gotta-Give#snapshot-11584",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/469-Something-s-Gotta-Give/12062-Vecere-v-Parizi@thumb.webp",
+    "source": "https://movieloci.com/1043-Something-s-Gotta-Give#snapshot-11584",
+    "credit": "Something's Gotta Give (2003) via Movieloci",
+    "alt": "Harry meets Erica for a Paris dinner.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/469-Something-s-Gotta-Give/11584-7990-Pariz-2-rue-Vivienne-Restau@thumb.webp",
+    "source": "https://movieloci.com/1043-Something-s-Gotta-Give#snapshot-11584",
+    "credit": "Kralyk · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Le Grand Colbert in Paris."
+  },
+  "imdb": "tt0337741",
+  "cue": {
+    "time": "01:53:13",
+    "source": "https://movieloci.com/1043-Something-s-Gotta-Give#snapshot-11584"
+  },
+  "analysis": "Gold letters run at a slant above the tall restaurant windows. Through the curtains we catch just enough warm light to imagine dinner before getting a good look inside.",
+  "credits": {
+    "cinematography": [
+      "Michael Ballhaus"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Warner Bros. Pictures",
+      "Waverly Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Something's_Gotta_Give_(film)"
+    ]
+  }
+}

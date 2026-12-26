@@ -1,0 +1,54 @@
+{
+  "id": "love-at-second-sight-2019",
+  "imdb": "tt8265928",
+  "film": "Love at Second Sight",
+  "year": 2019,
+  "lat": 48.844713,
+  "lon": 2.374047,
+  "country": "France",
+  "place": "Gare de Lyon",
+  "city": "Paris",
+  "scene": "The return journey",
+  "description": "A view under the great train shed accompanies the couple’s return to Paris.",
+  "hint": "From the public concourse, align the skylights with the bright opening beyond the platforms.",
+  "analysis": "The roof splits into dark wedges above the waiting trains. The brightest patch sits far beyond the people milling below.",
+  "caution": "Stay within passenger areas and follow station rules.",
+  "filesOnly": true,
+  "source": "https://movieloci.com/6619-Love-at-Second-Sight#snapshot-91338",
+  "cue": {
+    "time": "01:28:33",
+    "source": "https://movieloci.com/6619-Love-at-Second-Sight#snapshot-91338"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3351-Mon-inconnue/91338-Nadrazi@thumb.webp",
+    "source": "https://movieloci.com/6619-Love-at-Second-Sight#snapshot-91338",
+    "credit": "Love at Second Sight (2019) · Movieloci",
+    "kind": "frame",
+    "alt": "A view under the great train shed accompanies the couple’s return to Paris."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3351-Mon-inconnue/1615828019-8980@thumb.webp",
+    "credit": "RidleyScott · Movieloci",
+    "source": "https://movieloci.com/6619-Love-at-Second-Sight#snapshot-91338",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Gare de Lyon in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Nicolas Massart"
+    ],
+    "production": [
+      "Zazi Films",
+      "Mars Films",
+      "Chapka Films",
+      "Belga Productions",
+      "France 3 Cinéma",
+      "C8 Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q60852127",
+      "https://en.wikipedia.org/wiki/Love_at_Second_Sight_(2019_film)"
+    ]
+  }
+}

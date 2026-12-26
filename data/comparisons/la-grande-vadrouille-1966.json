@@ -1,0 +1,50 @@
+{
+  "id": "la-grande-vadrouille-1966",
+  "film": "La Grande Vadrouille",
+  "year": 1966,
+  "place": "Palais Garnier",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.871919,
+  "lon": 2.332254,
+  "scene": "A rooftop landing",
+  "description": "An airman lands on the opera roof.",
+  "hint": "Look up from the square to isolate the rooftop sculptures.",
+  "source": "https://movieloci.com/2691-The-Big-Runaround#snapshot-45903",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1627-La-Grande-Vadrouille/49578-Na-strese-opery@thumb.webp",
+    "source": "https://movieloci.com/2691-The-Big-Runaround#snapshot-45903",
+    "credit": "La Grande Vadrouille (1966) via Movieloci",
+    "alt": "An airman lands on the opera roof.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1627-La-Grande-Vadrouille/1474802807-20@thumb.webp",
+    "source": "https://movieloci.com/2691-The-Big-Runaround#snapshot-45903",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Palais Garnier in Paris."
+  },
+  "imdb": "tt0060474",
+  "cue": {
+    "time": "00:09:39",
+    "source": "https://movieloci.com/2691-The-Big-Runaround#snapshot-45903"
+  },
+  "analysis": "One long roofline drops diagonally from a bronze figure to the group on the other side. The triangle of open sky above leaves room for an arrival from an unlikely direction.",
+  "credits": {
+    "cinematography": [
+      "André Domage",
+      "Alain Douarinou",
+      "Claude Renoir"
+    ],
+    "production": [
+      "Les Films Corona",
+      "Rank Organisation",
+      "La Magie du Cinéma"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/La_Grande_Vadrouille"
+    ]
+  }
+}

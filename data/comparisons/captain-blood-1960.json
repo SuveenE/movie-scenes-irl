@@ -1,0 +1,49 @@
+{
+  "id": "captain-blood-1960",
+  "imdb": "tt0053696",
+  "film": "Captain Blood",
+  "year": 1960,
+  "lat": 44.631844,
+  "lon": 0.872099,
+  "country": "France",
+  "place": "Château de Biron",
+  "city": "Biron",
+  "scene": "Defending the gate",
+  "description": "Capestang comes to the aid of the marquis’s men in the courtyard.",
+  "hint": "Place the open gate behind a group spread across the lawn.",
+  "analysis": "The black doorway divides the sunlit wall in two. The figures crossing in front briefly stand out against it.",
+  "caution": "Check visitor access and keep props out of the courtyard.",
+  "source": "https://www.lieuxtournage.fr/5374-Le-capitan#snapshot-73389",
+  "cue": {
+    "time": "00:01:51",
+    "source": "https://www.lieuxtournage.fr/5374-Le-capitan#snapshot-73389"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2890-Le-capitan/79887-Bitva-na-hrade@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/5374-Le-capitan#snapshot-73389",
+    "credit": "Captain Blood (1960) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Capestang comes to the aid of the marquis’s men in the courtyard."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2890-Le-capitan/1583346503-20@thumb.webp",
+    "credit": "Steev · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/5374-Le-capitan#snapshot-73389",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Château de Biron in Biron."
+  },
+  "credits": {
+    "cinematography": [
+      "Marcel Grignon"
+    ],
+    "production": [
+      "Pathé"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3220825",
+      "https://en.wikipedia.org/wiki/Captain_Blood_(1960_film)",
+      "https://fr.wikipedia.org/wiki/Le_Capitan_%28film%2C_1960%29"
+    ]
+  }
+}

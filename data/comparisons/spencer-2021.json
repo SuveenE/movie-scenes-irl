@@ -1,0 +1,49 @@
+{
+  "id": "spencer-2021",
+  "imdb": "tt12536294",
+  "film": "Spencer",
+  "year": 2021,
+  "lat": 51.503665,
+  "lon": -0.072955,
+  "country": "United Kingdom",
+  "place": "Shad Thames riverside walk",
+  "city": "London",
+  "scene": "A pause beside the Thames",
+  "description": "Diana and her sons pause on the river walk with Tower Bridge behind them.",
+  "hint": "Place a riverside bench low in the middle, with the nearest lamp to its left and the two towers on the right.",
+  "analysis": "The repeated lamps draw a long diagonal down the promenade. The bright patch of red on the bench stops the eye before it reaches the bridge.",
+  "source": "https://movieloci.com/9261-Spencer#snapshot-122452",
+  "cue": {
+    "time": "01:49:50",
+    "source": "https://movieloci.com/9261-Spencer#snapshot-122452"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4167-Spencer/134473-Svoboda@thumb.webp",
+    "source": "https://movieloci.com/9261-Spencer#snapshot-122452",
+    "credit": "Spencer (2021) · Movieloci",
+    "kind": "frame",
+    "alt": "Diana and her sons pause on the river walk with Tower Bridge behind them."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4167-Spencer/1672093938-12465@thumb.webp",
+    "credit": "kathy-so · Movieloci",
+    "source": "https://movieloci.com/9261-Spencer#snapshot-122452",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Shad Thames riverside walk in London."
+  },
+  "credits": {
+    "cinematography": [
+      "Claire Mathon"
+    ],
+    "production": [
+      "Komplizen Film",
+      "Fábula",
+      "Shoebox Films",
+      "FilmNation Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spencer_(film)"
+    ]
+  }
+}

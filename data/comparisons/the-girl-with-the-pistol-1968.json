@@ -1,0 +1,46 @@
+{
+  "id": "the-girl-with-the-pistol-1968",
+  "imdb": "tt0063485",
+  "film": "The Girl with the Pistol",
+  "year": 1968,
+  "lat": 51.456172,
+  "lon": -2.626729,
+  "country": "United Kingdom",
+  "place": "Clifton Suspension Bridge",
+  "city": "Bristol",
+  "scene": "The drive to Bath",
+  "description": "Assunta gets a lift toward the hospital where Vincenzo works.",
+  "hint": "From a public gorge lookout, set the near tower at the left and hold the far tower against the ridge.",
+  "analysis": "The dip of the cables pulls our gaze down toward the river before the far pier carries it back up.",
+  "source": "https://movieloci.com/9611-The-Girl-with-the-Pistol#snapshot-124946",
+  "cue": {
+    "time": "00:46:10",
+    "source": "https://movieloci.com/9611-The-Girl-with-the-Pistol#snapshot-124946"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4240-La-ragazza-con-la-pistola/137347-Most@thumb.webp",
+    "source": "https://movieloci.com/9611-The-Girl-with-the-Pistol#snapshot-124946",
+    "credit": "The Girl with the Pistol (1968) · Movieloci",
+    "kind": "frame",
+    "alt": "Assunta gets a lift toward the hospital where Vincenzo works."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4240-La-ragazza-con-la-pistola/1653253933-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/9611-The-Girl-with-the-Pistol#snapshot-124946",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Clifton Suspension Bridge in Bristol."
+  },
+  "credits": {
+    "cinematography": [
+      "Carlo Di Palma"
+    ],
+    "production": [
+      "Documento Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Girl_with_the_Pistol"
+    ]
+  }
+}

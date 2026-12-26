@@ -1,0 +1,43 @@
+{
+  "id": "the-cabin-in-the-woods-2012",
+  "film": "The Cabin in the Woods",
+  "year": 2012,
+  "place": "Coquihalla Canyon Park",
+  "city": "Hope",
+  "country": "Canada",
+  "lat": 49.36969,
+  "lon": -121.37001,
+  "scene": "Arrival at the cabin",
+  "description": "A windshield frames the friends’ first view of the cabin among trees.",
+  "hint": "The cabin was a set. From an open park trail, use a nearby trunk on the right to echo the windshield pillar.",
+  "source": "https://moviemaps.org/movies/j8#2xg",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/5ug.34xep1.940.jpg",
+    "credit": "© Lions Gate Films Inc.",
+    "alt": "A windshield frames the friends’ first view of the cabin among trees.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/5ug"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1j60.egfu27.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Coquihalla Canyon Park in Hope.",
+    "source": "https://moviemaps.org/images/1j60",
+    "note": "The park is visible here. The cabin was built for filming."
+  },
+  "imdb": "tt1259521",
+  "filesOnly": true,
+  "analysis": "The roof almost disappears into the sunlit trees, but the front of the cabin is in deep shade. The windshield pillar interrupts the view just as we start to inspect the porch.",
+  "credits": {
+    "cinematography": [
+      "Peter Deming"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer",
+      "Mutant Enemy Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Cabin_in_the_Woods"
+    ]
+  }
+}

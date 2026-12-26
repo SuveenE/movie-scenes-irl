@@ -1,0 +1,47 @@
+{
+  "id": "wonder-woman-2017",
+  "film": "Wonder Woman",
+  "year": 2017,
+  "place": "The British Museum",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.51936,
+  "lon": -0.126957,
+  "scene": "Diana at the museum",
+  "description": "Diana moves down a gallery in a red coat as London doubles for Paris.",
+  "hint": "Frame a single figure from behind, centered between two stone walls. Leave space for the coat to swing left.",
+  "source": "https://moviemaps.org/movies/22b#f2d",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/111d.dz13.940.jpg",
+    "credit": "© Warner Bros. Entertainment Inc. and Ratpac-Dune Entertainment LLC",
+    "alt": "Diana moves down a gallery in a red coat as London doubles for Paris.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/111d"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1lwi.afl7fv.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "The British Museum in London.",
+    "source": "https://moviemaps.org/images/1lwi",
+    "note": "The film shows an interior. The location photo identifies the venue from outside."
+  },
+  "imdb": "tt0451279",
+  "analysis": "The red coat flares out into a strip of gray floor. The walls make a still, nearly symmetrical passage around Diana, so even a small swing of fabric registers as movement.",
+  "credits": {
+    "cinematography": [
+      "Matthew Jensen"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "DC Films",
+      "Atlas Entertainment",
+      "Cruel and Unusual Films",
+      "RatPac Entertainment",
+      "Tencent Pictures",
+      "Wanda Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wonder_Woman_(2017_film)"
+    ]
+  }
+}

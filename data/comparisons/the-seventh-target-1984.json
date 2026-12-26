@@ -1,0 +1,48 @@
+{
+  "id": "the-seventh-target-1984",
+  "imdb": "tt0086282",
+  "film": "The Seventh Target",
+  "year": 1984,
+  "lat": 48.851126,
+  "lon": 2.33397,
+  "country": "France",
+  "place": "Place Saint-Sulpice",
+  "city": "Paris",
+  "scene": "A walk with Jean",
+  "description": "Bastien and Jean walk arm in arm past the stone entrance.",
+  "hint": "Crop the pair at the waist and set the shallow arch just behind their heads.",
+  "analysis": "Similar gray jackets blend into the stonework. The turn of one head toward the other draws attention to the exchange.",
+  "source": "https://www.lieuxtournage.fr/7973-La-Septieme-Cible#snapshot-107840",
+  "cue": {
+    "time": "00:34:23",
+    "source": "https://www.lieuxtournage.fr/7973-La-Septieme-Cible#snapshot-107840"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3807-La-Septieme-Cible/107840-Bastien-et-son-ami-Jean@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/7973-La-Septieme-Cible#snapshot-107840",
+    "credit": "The Seventh Target (1984) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Bastien and Jean walk arm in arm past the stone entrance."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3807-La-Septieme-Cible/1735757694-20@thumb.webp",
+    "credit": "Steev · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/7973-La-Septieme-Cible#snapshot-107840",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place Saint-Sulpice in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Edmond Séchan"
+    ],
+    "production": [
+      "Gaumont International",
+      "Production Marcel Dassault"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3212804",
+      "https://fr.wikipedia.org/wiki/La_Septi%C3%A8me_Cible"
+    ]
+  }
+}

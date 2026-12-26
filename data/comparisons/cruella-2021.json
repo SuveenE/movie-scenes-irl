@@ -1,0 +1,49 @@
+{
+  "id": "cruella-2021",
+  "imdb": "tt3228774",
+  "film": "Cruella",
+  "year": 2021,
+  "lat": 51.50626,
+  "lon": -0.07491,
+  "country": "United Kingdom",
+  "place": "Tower Bridge",
+  "city": "London",
+  "scene": "Entering London",
+  "description": "A van heads through the great stone arch as Estella enters the city.",
+  "hint": "From the footway, put the tower opening above the traffic and keep the suspension rods at the edges.",
+  "analysis": "Uprights on both sides lead into a dark arch, making the van look as if it is disappearing into the city.",
+  "caution": "The film uses a road-level viewpoint. Stay on the footway.",
+  "source": "https://movieloci.com/8732-Cruella#snapshot-117938",
+  "cue": {
+    "time": "00:10:40",
+    "source": "https://movieloci.com/8732-Cruella#snapshot-117938"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4023-Cruella/128625-Most@thumb.webp",
+    "source": "https://movieloci.com/8732-Cruella#snapshot-117938",
+    "credit": "Cruella (2021) · Movieloci",
+    "kind": "frame",
+    "alt": "A van heads through the great stone arch as Estella enters the city."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4023-Cruella/1635761353-8980@thumb.webp",
+    "credit": "RidleyScott · Movieloci",
+    "source": "https://movieloci.com/8732-Cruella#snapshot-117938",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Tower Bridge in London."
+  },
+  "credits": {
+    "cinematography": [
+      "Nicolas Karakatsanis"
+    ],
+    "production": [
+      "Walt Disney Pictures",
+      "Marc Platt Productions",
+      "Gunn Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cruella_(film)"
+    ]
+  }
+}

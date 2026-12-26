@@ -1,0 +1,51 @@
+{
+  "id": "romantics-anonymous-2010",
+  "imdb": "tt1565958",
+  "film": "Romantics Anonymous",
+  "year": 2010,
+  "lat": 49.052203,
+  "lon": 1.949803,
+  "country": "France",
+  "place": "Église Saint-Sulpice",
+  "city": "Sagy",
+  "scene": "The meeting place",
+  "description": "A view across the field introduces the setting of the group meetings.",
+  "hint": "From the public roadside, isolate the roofline against a pale evening sky.",
+  "analysis": "Backlight darkens the church into a simple outline, with the bell tower alone breaking the slope of the roof.",
+  "source": "https://movieloci.com/6952-Romantics-Anonymous#snapshot-94358",
+  "cue": {
+    "time": "01:08:01",
+    "source": "https://movieloci.com/6952-Romantics-Anonymous#snapshot-94358"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3444-Les-emotifs-anonymes/103023-Kostel@thumb.webp",
+    "source": "https://movieloci.com/6952-Romantics-Anonymous#snapshot-94358",
+    "credit": "Romantics Anonymous (2010) · Movieloci",
+    "kind": "frame",
+    "alt": "A view across the field introduces the setting of the group meetings."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3444-Les-emotifs-anonymes/1732917332-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/6952-Romantics-Anonymous#snapshot-94358",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Église Saint-Sulpice in Sagy."
+  },
+  "credits": {
+    "cinematography": [
+      "Gérard Simon"
+    ],
+    "production": [
+      "Pan-Européenne",
+      "StudioCanal",
+      "France 3 Cinéma",
+      "Rhône-Alpes Cinéma",
+      "Climax Films",
+      "RTBF"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Romantics_Anonymous"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "flatfoot-in-hong-kong-1975",
+  "imdb": "tt0073541",
+  "film": "Flatfoot in Hong Kong",
+  "year": 1975,
+  "lat": 40.834304,
+  "lon": 14.251007,
+  "country": "Italy",
+  "place": "Via Ammiraglio Ferdinando Acton",
+  "city": "Naples",
+  "scene": "A meeting by the steps",
+  "description": "Rizzo encounters a thief by the steps above the waterfront road.",
+  "hint": "Put one person beside the upper wall on the left and a second partway down on the right.",
+  "analysis": "The stairs turn a difference in height into a joke. Rizzo towers over the smaller man even before they move.",
+  "source": "https://movieloci.com/6729-Flatfoot-in-Hong-Kong#snapshot-91728",
+  "cue": {
+    "time": "00:04:19",
+    "source": "https://movieloci.com/6729-Flatfoot-in-Hong-Kong#snapshot-91728"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3388-Piedone-a-Hong-Kong/100215-Slepec-na-schodech@thumb.webp",
+    "source": "https://movieloci.com/6729-Flatfoot-in-Hong-Kong#snapshot-91728",
+    "credit": "Flatfoot in Hong Kong (1975) · Movieloci",
+    "kind": "frame",
+    "alt": "Rizzo encounters a thief by the steps above the waterfront road."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3388-Piedone-a-Hong-Kong/1695758582-2196@thumb.webp",
+    "credit": "Kocourvbotach · Movieloci",
+    "source": "https://movieloci.com/6729-Flatfoot-in-Hong-Kong#snapshot-91728",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Via Ammiraglio Ferdinando Acton in Naples."
+  },
+  "credits": {
+    "cinematography": [
+      "Giuseppe Ruzzolini"
+    ],
+    "production": [
+      "Mondial Tefi"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q841882",
+      "https://en.wikipedia.org/wiki/Flatfoot_in_Hong_Kong",
+      "https://it.wikipedia.org/wiki/Piedone_a_Hong_Kong"
+    ]
+  }
+}

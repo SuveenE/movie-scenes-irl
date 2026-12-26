@@ -1,0 +1,49 @@
+{
+  "id": "the-fighter-1983",
+  "imdb": "tt0083625",
+  "film": "The Fighter",
+  "year": 1983,
+  "lat": 48.859379,
+  "lon": 2.28502,
+  "country": "France",
+  "place": "Rue Benjamin Franklin",
+  "city": "Paris",
+  "scene": "On the way to Clarisse",
+  "description": "Darnay walks toward Clarisse carrying a bag.",
+  "hint": "From the pavement, place a walker on the shaded left against the sunlit bend in the street.",
+  "analysis": "The man’s shoulders interrupt the line of the buildings. Behind him, the bright façades make the shaded foreground look almost enclosed.",
+  "source": "https://www.lieuxtournage.fr/9310-Le-battant#snapshot-123258",
+  "cue": {
+    "time": "00:04:51",
+    "source": "https://www.lieuxtournage.fr/9310-Le-battant#snapshot-123258"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4184-Le-battant/135584-Darnay-en-route-vers-Clarisse@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/9310-Le-battant#snapshot-123258",
+    "credit": "The Fighter (1983) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Darnay walks toward Clarisse carrying a bag."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4184-Le-battant/1757617572-20@thumb.webp",
+    "credit": "Steev · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/9310-Le-battant#snapshot-123258",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rue Benjamin Franklin in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Jean Tournier"
+    ],
+    "production": [
+      "Adel Productions",
+      "T. Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q691441",
+      "https://en.wikipedia.org/wiki/Le_Battant",
+      "https://fr.wikipedia.org/wiki/Le_Battant"
+    ]
+  }
+}

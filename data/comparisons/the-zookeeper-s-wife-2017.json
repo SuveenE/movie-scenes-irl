@@ -1,0 +1,50 @@
+{
+  "id": "the-zookeeper-s-wife-2017",
+  "film": "The Zookeeper's Wife",
+  "year": 2017,
+  "place": "Prague Main Station",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.083206,
+  "lon": 14.435244,
+  "scene": "After the air raid",
+  "description": "Crowds pack the station after an air raid.",
+  "hint": "Keep the green railing across the foreground of the historic hall.",
+  "source": "https://movieloci.com/5390-The-Zookeeper-s-Wife#snapshot-73712",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2898-The-Zookeeper-s-Wife/80203-Zmatek-po-naletu@thumb.webp",
+    "source": "https://movieloci.com/5390-The-Zookeeper-s-Wife#snapshot-73712",
+    "credit": "The Zookeeper's Wife (2017) via Movieloci",
+    "alt": "Crowds pack the station after an air raid.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2898-The-Zookeeper-s-Wife/1546857295-6562@thumb.webp",
+    "source": "https://movieloci.com/5390-The-Zookeeper-s-Wife#snapshot-73712",
+    "credit": "vv · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Prague Main Station in Prague."
+  },
+  "imdb": "tt1730768",
+  "cue": {
+    "time": "00:18:26",
+    "source": "https://movieloci.com/5390-The-Zookeeper-s-Wife#snapshot-73712"
+  },
+  "analysis": "A green railing separates us from the crowd packed against the station wall. The people spill past both edges of the picture, leaving no clear route through the hall.",
+  "credits": {
+    "cinematography": [
+      "Andrij Parekh"
+    ],
+    "production": [
+      "Scion Films",
+      "Electric City Entertainment",
+      "Tollin Productions",
+      "Rowe/Miller Productions",
+      "Czech Anglo Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Zookeeper's_Wife_(film)"
+    ]
+  }
+}

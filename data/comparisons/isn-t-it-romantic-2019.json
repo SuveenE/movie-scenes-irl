@@ -1,0 +1,50 @@
+{
+  "id": "isn-t-it-romantic-2019",
+  "film": "Isn't It Romantic",
+  "year": 2019,
+  "place": "Bow Bridge",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.775758,
+  "lon": -73.971781,
+  "scene": "Natalie and Josh",
+  "description": "Natalie voices her frustrations to Josh.",
+  "hint": "Frame two walkers waist up with the lake visible behind the railing.",
+  "source": "https://movieloci.com/5670-Isn-t-It-Romantic#snapshot-79716",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3028-Isn-t-It-Romantic/86602-Park-2@thumb.webp",
+    "source": "https://movieloci.com/5670-Isn-t-It-Romantic#snapshot-79716",
+    "credit": "Isn't It Romantic (2019) via Movieloci",
+    "alt": "Natalie voices her frustrations to Josh.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3028-Isn-t-It-Romantic/1553803566-2196@thumb.webp",
+    "source": "https://movieloci.com/5670-Isn-t-It-Romantic#snapshot-79716",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Bow Bridge in New York."
+  },
+  "imdb": "tt2452244",
+  "cue": {
+    "time": "00:25:18",
+    "source": "https://movieloci.com/5670-Isn-t-It-Romantic#snapshot-79716"
+  },
+  "analysis": "Natalie’s yellow jacket stands out immediately against the green of the park. Josh turns toward her as she tips her head back, giving us a clear view of two very different reactions.",
+  "credits": {
+    "cinematography": [
+      "Simon Duggan"
+    ],
+    "production": [
+      "New Line Cinema",
+      "Bron Creative",
+      "Camp Sugar",
+      "Little Engine",
+      "Broken Road Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Isn't_It_Romantic_(2019_film)"
+    ]
+  }
+}

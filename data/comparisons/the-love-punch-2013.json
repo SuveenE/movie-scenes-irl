@@ -1,0 +1,51 @@
+{
+  "id": "the-love-punch-2013",
+  "film": "The Love Punch",
+  "year": 2013,
+  "place": "Rue de la Manutention",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.864326,
+  "lon": 2.295855,
+  "scene": "The staircase shortcut",
+  "description": "A car takes a shortcut down the stairs.",
+  "hint": "Aim uphill along the handrails from the lower landing.",
+  "source": "https://movieloci.com/3896-The-Love-Punch#snapshot-49129",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2296-Duo-d-escrocs/52969-Schody@thumb.webp",
+    "source": "https://movieloci.com/3896-The-Love-Punch#snapshot-49129",
+    "credit": "The Love Punch (2013) via Movieloci",
+    "alt": "A car takes a shortcut down the stairs.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2296-Duo-d-escrocs/1760529236-20@thumb.webp",
+    "source": "https://movieloci.com/3896-The-Love-Punch#snapshot-49129",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rue de la Manutention in Paris."
+  },
+  "imdb": "tt2234261",
+  "cue": {
+    "time": "00:23:15",
+    "source": "https://movieloci.com/3896-The-Love-Punch#snapshot-49129"
+  },
+  "analysis": "The handrails run up the hill in parallel while the red car sits at a conspicuous angle to them. One glance at the rows of shallow steps explains just how bad this shortcut is.",
+  "caution": "Keep the stairs clear and recreate the view on foot.",
+  "credits": {
+    "cinematography": [
+      "Jérôme Alméras"
+    ],
+    "production": [
+      "Process Media",
+      "Love Punch",
+      "Radar Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3264200",
+      "https://en.wikipedia.org/wiki/The_Love_Punch",
+      "https://fr.wikipedia.org/wiki/Duo_d%27escrocs"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "the-town-2010",
+  "imdb": "tt0840361",
+  "film": "The Town",
+  "year": 2010,
+  "lat": 42.374067,
+  "lon": -71.065102,
+  "country": "United States",
+  "place": "Union Street, Charlestown",
+  "city": "Boston",
+  "scene": "A meeting with the crew",
+  "description": "Doug approaches a garage on his way to see the crew.",
+  "hint": "Frame the shutter from a public pavement with the patch of white wall on the right. Leave the entrance and driveway clear.",
+  "analysis": "The figure in black sits entirely inside the pale rectangle of the shutter. That contrast makes the walk toward a blank wall feel purposeful.",
+  "source": "https://movieloci.com/2819-The-Town#snapshot-33806",
+  "cue": {
+    "time": "00:09:07",
+    "source": "https://movieloci.com/2819-The-Town#snapshot-33806"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1738-The-Town/36115-Boys-and-Girls-club@thumb.webp",
+    "source": "https://movieloci.com/2819-The-Town#snapshot-33806",
+    "credit": "The Town (2010) · Movieloci",
+    "kind": "frame",
+    "alt": "Doug approaches a garage on his way to see the crew."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1738-The-Town/1482849428-5821@thumb.webp",
+    "credit": "mittelfrueh · Movieloci",
+    "source": "https://movieloci.com/2819-The-Town#snapshot-33806",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Union Street, Charlestown in Boston."
+  },
+  "credits": {
+    "cinematography": [
+      "Robert Elswit"
+    ],
+    "production": [
+      "Legendary Pictures",
+      "GK Films",
+      "Thunder Road Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Town_(2010_film)"
+    ]
+  }
+}

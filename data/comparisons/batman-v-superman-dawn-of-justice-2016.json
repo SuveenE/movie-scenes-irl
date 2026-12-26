@@ -1,0 +1,47 @@
+{
+  "id": "batman-v-superman-dawn-of-justice-2016",
+  "film": "Batman v Superman: Dawn of Justice",
+  "year": 2016,
+  "place": "Eli and Edythe Broad Art Museum",
+  "city": "East Lansing",
+  "country": "United States",
+  "lat": 42.732735,
+  "lon": -84.476664,
+  "scene": "At Lex’s fundraiser",
+  "description": "Lex steps between Clark and Bruce in a crowded gallery.",
+  "hint": "Where photos are permitted, face a bright part of the facade and put one friend between two taller profiles.",
+  "source": "https://moviemaps.org/movies/1bn#7ii",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/kum.63tzha.940.jpg",
+    "credit": "© Warner Bros. Pictures",
+    "alt": "Lex steps between Clark and Bruce in a crowded gallery.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/kum"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/MSU_Broad_Art_Museum_exterior_5.jpg/960px-MSU_Broad_Art_Museum_exterior_5.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:MSU_Broad_Art_Museum_exterior_5.jpg",
+    "credit": "Dj1997",
+    "alt": "Eli and Edythe Broad Art Museum in United States.",
+    "note": "The film shows an interior. The location photo identifies the venue from outside.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "imdb": "tt2975590",
+  "analysis": "Two tall profiles make a gap in the middle of the party. Lex steps into it at a lower height, forcing both men to look down and breaking their direct line of sight.",
+  "credits": {
+    "cinematography": [
+      "Larry Fong"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "RatPac Entertainment",
+      "DC Entertainment",
+      "Atlas Entertainment",
+      "Cruel and Unusual Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Batman_v_Superman:_Dawn_of_Justice"
+    ]
+  }
+}

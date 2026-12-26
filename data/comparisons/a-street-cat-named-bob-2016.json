@@ -1,0 +1,50 @@
+{
+  "id": "a-street-cat-named-bob-2016",
+  "film": "A Street Cat Named Bob",
+  "year": 2016,
+  "place": "Covent Garden",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.51171,
+  "lon": -0.123416,
+  "scene": "Bob goes busking",
+  "description": "James busks with Bob outside the market.",
+  "hint": "Place the performer between the iron canopies.",
+  "source": "https://movieloci.com/4952-A-Street-Cat-Named-Bob#snapshot-66351",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2695-A-Street-Cat-Named-Bob/71871-Trziste@thumb.webp",
+    "source": "https://movieloci.com/4952-A-Street-Cat-Named-Bob#snapshot-66351",
+    "credit": "A Street Cat Named Bob (2016) via Movieloci",
+    "alt": "James busks with Bob outside the market.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2695-A-Street-Cat-Named-Bob/1688059650-8980@thumb.webp",
+    "source": "https://movieloci.com/4952-A-Street-Cat-Named-Bob#snapshot-66351",
+    "credit": "RidleyScott · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Covent Garden in London."
+  },
+  "imdb": "tt3606888",
+  "cue": {
+    "time": "00:42:39",
+    "source": "https://movieloci.com/4952-A-Street-Cat-Named-Bob#snapshot-66351"
+  },
+  "analysis": "Two iron roofs slope toward the open part of the market. James stands with his back to us at the edge of that space, leaving us to watch the listeners’ faces with him.",
+  "credits": {
+    "cinematography": [
+      "Peter Wunstorf"
+    ],
+    "production": [
+      "Stage 6 Films",
+      "Shooting Script Films",
+      "Prescience",
+      "Iris Productions",
+      "The Exchange"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Street_Cat_Named_Bob_(film)"
+    ]
+  }
+}

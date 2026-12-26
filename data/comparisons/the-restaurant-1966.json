@@ -1,0 +1,47 @@
+{
+  "id": "the-restaurant-1966",
+  "film": "The Restaurant",
+  "year": 1966,
+  "place": "Town Hall, Place d’Italie",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.832397,
+  "lon": 2.355511,
+  "scene": "Leaving the police station",
+  "description": "Septime leaves the building used as the police station.",
+  "hint": "Center the middle arch above the group.",
+  "source": "https://movieloci.com/4054-The-Restaurant#snapshot-51519",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2342-Le-Grand-restaurant/55628-Komisarstvi@thumb.webp",
+    "source": "https://movieloci.com/4054-The-Restaurant#snapshot-51519",
+    "credit": "The Restaurant (1966) via Movieloci",
+    "alt": "Septime leaves the building used as the police station.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2342-Le-Grand-restaurant/1649102662-20@thumb.webp",
+    "source": "https://movieloci.com/4054-The-Restaurant#snapshot-51519",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Town Hall, Place d’Italie in Paris."
+  },
+  "imdb": "tt0061728",
+  "cue": {
+    "time": "00:38:59",
+    "source": "https://movieloci.com/4054-The-Restaurant#snapshot-51519"
+  },
+  "analysis": "The dark opening of the middle arch stands out between two sets of closed doors. People gather on either side of it, leaving the central exit clear for Septime.",
+  "credits": {
+    "cinematography": [
+      "Raymond Lemoigne"
+    ],
+    "production": [
+      "Gaumont"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1575832",
+      "https://en.wikipedia.org/wiki/The_Big_Restaurant"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "from-hell-2001",
+  "film": "From Hell",
+  "year": 2001,
+  "place": "Charles University Faculty of Law",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.091824,
+  "lon": 14.417724,
+  "scene": "The London hospital",
+  "description": "The arcaded façade doubles for a London hospital.",
+  "hint": "Aim across the paving at the row of arches.",
+  "source": "https://movieloci.com/3344-From-Hell#snapshot-43740",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2054-From-Hell/47084-Londynska-kralovska-nemocnice@thumb.webp",
+    "source": "https://movieloci.com/3344-From-Hell#snapshot-43740",
+    "credit": "From Hell (2001) via Movieloci",
+    "alt": "The arcaded façade doubles for a London hospital.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2054-From-Hell/1547370719-5756@thumb.webp",
+    "source": "https://movieloci.com/3344-From-Hell#snapshot-43740",
+    "credit": "roze · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Charles University Faculty of Law in Prague."
+  },
+  "imdb": "tt0120681",
+  "cue": {
+    "time": "00:15:19",
+    "source": "https://movieloci.com/3344-From-Hell#snapshot-43740"
+  },
+  "analysis": "The regular spacing of the arches gives the walkers a rhythm. A figure close to the camera crosses a whole arch in one stride, making the hospital entrance look surprisingly near.",
+  "credits": {
+    "cinematography": [
+      "Peter Deming"
+    ],
+    "production": [
+      "Underworld Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/From_Hell_(film)"
+    ]
+  }
+}

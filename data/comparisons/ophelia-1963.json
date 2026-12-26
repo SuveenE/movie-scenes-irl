@@ -1,0 +1,47 @@
+{
+  "id": "ophelia-1963",
+  "imdb": "tt0056312",
+  "film": "Ophélia",
+  "year": 1963,
+  "lat": 48.776762,
+  "lon": 1.807488,
+  "country": "France",
+  "place": "Église Saint-Pierre",
+  "city": "Montfort-l’Amaury",
+  "scene": "Yvan leaves the church",
+  "description": "Yvan steps out of the church into the square.",
+  "hint": "Stand square to the doorway and catch a figure crossing from shadow to daylight.",
+  "analysis": "The suit disappears into the dark entrance. A small white collar and a pale face seem to float between the stone jambs.",
+  "caution": "Avoid services and leave the doorway clear.",
+  "source": "https://www.lieuxtournage.fr/7219-Ophelia#snapshot-102911",
+  "cue": {
+    "time": "00:04:39",
+    "source": "https://www.lieuxtournage.fr/7219-Ophelia#snapshot-102911"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3548-Ophelia/102911-Yvan-Lesurf-quitte-l-eglise-d-Erneles@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/7219-Ophelia#snapshot-102911",
+    "credit": "Ophélia (1963) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Yvan steps out of the church into the square."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3548-Ophelia/1592478557-9780@thumb.webp",
+    "credit": "allec · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/7219-Ophelia#snapshot-102911",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Église Saint-Pierre in Montfort-l’Amaury."
+  },
+  "credits": {
+    "cinematography": [
+      "Jean Rabier"
+    ],
+    "production": [
+      "Boréal Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ophélia_(1963_film)"
+    ]
+  }
+}

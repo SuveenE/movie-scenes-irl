@@ -1,0 +1,46 @@
+{
+  "id": "those-magnificent-men-in-their-flying-machines-1965",
+  "film": "Those Magnificent Men in Their Flying Machines",
+  "year": 1965,
+  "place": "Pont Mirabeau",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.846742,
+  "lon": 2.275447,
+  "scene": "The finish line",
+  "description": "The aircraft follow the Seine to the finish.",
+  "hint": "Face upstream with the Eiffel Tower on the horizon.",
+  "source": "https://movieloci.com/4200-Those-Magnificent-Men-in-Their-Flying-Machines-or-How-I-Flew-from-London-to-Paris-in-25-hours-11-minutes#snapshot-54552",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2417-Those-Magnificent-Men-in-Their-Flying-Machines--or-How-I-Flew-from-London-to-Paris-in-25-hours-11-minutes/58982-V-Parizi@thumb.webp",
+    "source": "https://movieloci.com/4200-Those-Magnificent-Men-in-Their-Flying-Machines-or-How-I-Flew-from-London-to-Paris-in-25-hours-11-minutes#snapshot-54552",
+    "credit": "Those Magnificent Men in Their Flying Machines (1965) via Movieloci",
+    "alt": "The aircraft follow the Seine to the finish.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2417-Those-Magnificent-Men-in-Their-Flying-Machines--or-How-I-Flew-from-London-to-Paris-in-25-hours-11-minutes/1757357911-20@thumb.webp",
+    "source": "https://movieloci.com/4200-Those-Magnificent-Men-in-Their-Flying-Machines-or-How-I-Flew-from-London-to-Paris-in-25-hours-11-minutes#snapshot-54552",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Pont Mirabeau in Paris."
+  },
+  "imdb": "tt0059797",
+  "cue": {
+    "time": "02:02:15",
+    "source": "https://movieloci.com/4200-Those-Magnificent-Men-in-Their-Flying-Machines-or-How-I-Flew-from-London-to-Paris-in-25-hours-11-minutes#snapshot-54552"
+  },
+  "analysis": "The planes step down in size from the near left toward the distant tower. The widening strip of river below gives the airborne race a course we can follow all the way to the horizon.",
+  "credits": {
+    "cinematography": [
+      "Christopher Challis"
+    ],
+    "production": [
+      "20th Century-Fox"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Those_Magnificent_Men_in_Their_Flying_Machines"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "the-loner-1987",
+  "film": "The Loner",
+  "year": 1987,
+  "place": "Place Saint-Georges",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.87834,
+  "lon": 2.337522,
+  "scene": "Jalard on the case",
+  "description": "Jalard’s investigation leads to the square.",
+  "hint": "Frame two silhouettes against the ornate gate.",
+  "source": "https://movieloci.com/2558-The-Loner#snapshot-30606",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1570-Le-Solitaire/32332-Kasino-Carmoniu@thumb.webp",
+    "source": "https://movieloci.com/2558-The-Loner#snapshot-30606",
+    "credit": "The Loner (1987) via Movieloci",
+    "alt": "Jalard’s investigation leads to the square.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1570-Le-Solitaire/1703108848-2196@thumb.webp",
+    "source": "https://movieloci.com/2558-The-Loner#snapshot-30606",
+    "credit": "Philou623 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place Saint-Georges in Paris."
+  },
+  "imdb": "tt0091982",
+  "cue": {
+    "time": "00:43:39",
+    "source": "https://movieloci.com/2558-The-Loner#snapshot-30606"
+  },
+  "analysis": "Two dark backs fill the approach to the gate. We can see the lit doorway beyond their shoulders, but the ironwork still stands between us and whatever is happening inside.",
+  "credits": {
+    "cinematography": [
+      "Jean-François Robin"
+    ],
+    "production": [
+      "Cérito Films",
+      "Sara Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Le_Solitaire"
+    ]
+  }
+}

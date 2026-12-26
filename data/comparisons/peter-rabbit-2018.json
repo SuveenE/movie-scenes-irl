@@ -1,0 +1,51 @@
+{
+  "id": "peter-rabbit-2018",
+  "film": "Peter Rabbit",
+  "year": 2018,
+  "place": "Tower Bridge",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.505639,
+  "lon": -0.075327,
+  "scene": "A mouse leads the way",
+  "description": "A London mouse guides the animals to McGregor’s.",
+  "hint": "Stay on the pedestrian pavement and aim along the bridge. Center the arch as closely as the path allows, with a sweep of blue cable on either side.",
+  "source": "https://movieloci.com/5393-Peter-Rabbit#snapshot-74040",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2901-Peter-Rabbit/80507-Na-moste@thumb.webp",
+    "source": "https://movieloci.com/5393-Peter-Rabbit#snapshot-74040",
+    "credit": "Peter Rabbit (2018) via Movieloci",
+    "alt": "A London mouse guides the animals to McGregor’s.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2901-Peter-Rabbit/1642526570-2196@thumb.webp",
+    "source": "https://movieloci.com/5393-Peter-Rabbit#snapshot-74040",
+    "credit": "PetrJust · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Tower Bridge in London."
+  },
+  "imdb": "tt5117670",
+  "cue": {
+    "time": "01:14:09",
+    "source": "https://movieloci.com/5393-Peter-Rabbit#snapshot-74040"
+  },
+  "analysis": "The blue suspension cables curve toward a stone arch ahead. We follow a red scooter from low down on the approach, so the tower seems to rise faster with every yard.",
+  "credits": {
+    "cinematography": [
+      "Peter Menzies Jr."
+    ],
+    "production": [
+      "Sony Pictures Animation",
+      "Columbia Pictures",
+      "Olive Bridge Entertainment",
+      "Animal Logic",
+      "2.0 Entertainment",
+      "Screen Australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Rabbit_(film)"
+    ]
+  }
+}

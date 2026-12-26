@@ -1,0 +1,54 @@
+{
+  "id": "the-shooter-1995",
+  "film": "The Shooter",
+  "year": 1995,
+  "place": "Náměstí Republiky",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.087778,
+  "lon": 14.428611,
+  "scene": "Outside Simone’s café",
+  "description": "The pair wait outside Simone’s café.",
+  "hint": "Set two figures against the ground-floor windows after dark.",
+  "source": "https://movieloci.com/1410-The-Shooter#snapshot-15544",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/706-The-Shooter/16040-Cekani-na-zamecnika@thumb.webp",
+    "source": "https://movieloci.com/1410-The-Shooter#snapshot-15544",
+    "credit": "The Shooter (1995) via Movieloci",
+    "alt": "The pair wait outside Simone’s café.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/706-The-Shooter/1514662861-5756@thumb.webp",
+    "source": "https://movieloci.com/1410-The-Shooter#snapshot-15544",
+    "credit": "roze · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Náměstí Republiky in Prague."
+  },
+  "imdb": "tt0114432",
+  "cue": {
+    "time": "00:15:28",
+    "source": "https://movieloci.com/1410-The-Shooter#snapshot-15544"
+  },
+  "analysis": "The pavement catches the light from the café windows. Stretching those reflections into the street makes the dark patch where the two figures wait feel like a deliberate hiding place.",
+  "credits": {
+    "cinematography": [
+      "Fernando Arguelles"
+    ],
+    "production": [
+      "Adelson-Baumgarten Productions",
+      "Muraglia/Sladek Filmworks",
+      "Newmarket Capital Group",
+      "Canal+",
+      "Conquistador Entertainment",
+      "Arco Films S.L.",
+      "Etamp-Netto",
+      "Romivest",
+      "Transatlantique Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Shooter_(1995_film)"
+    ]
+  }
+}

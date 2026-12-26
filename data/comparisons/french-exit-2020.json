@@ -1,0 +1,54 @@
+{
+  "id": "french-exit-2020",
+  "imdb": "tt10279362",
+  "film": "French Exit",
+  "year": 2020,
+  "lat": 48.85542,
+  "lon": 2.365739,
+  "country": "France",
+  "place": "Place des Vosges",
+  "city": "Paris",
+  "scene": "A ride around the fountain",
+  "description": "Malcolm cycles past a fountain in the garden.",
+  "hint": "Stand across the lawn, center the fountain and wait for a passerby on the right.",
+  "analysis": "The sweep of the path carries the bicycle around a still center while the rows of windows hold the view steady.",
+  "caution": "Follow garden rules on cycling and keep to open paths.",
+  "source": "https://movieloci.com/9043-French-Exit#snapshot-121025",
+  "cue": {
+    "time": "00:47:07",
+    "source": "https://movieloci.com/9043-French-Exit#snapshot-121025"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4114-French-Exit/132682-Na-kole-1@thumb.webp",
+    "source": "https://movieloci.com/9043-French-Exit#snapshot-121025",
+    "credit": "French Exit (2020) · Movieloci",
+    "kind": "frame",
+    "alt": "Malcolm cycles past a fountain in the garden."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4114-French-Exit/1697177896-7555@thumb.webp",
+    "credit": "PetrJust · Movieloci",
+    "source": "https://movieloci.com/9043-French-Exit#snapshot-121025",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place des Vosges in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Tobias Datum"
+    ],
+    "production": [
+      "Evolution Entertainment",
+      "Rocket Science",
+      "Screen Siren Pictures",
+      "Elevation Pictures",
+      "Blinder Films",
+      "Terminal City Pictures",
+      "Saalgo Productions",
+      "Telefilm Canada"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/French_Exit_(2020_film)"
+    ]
+  }
+}

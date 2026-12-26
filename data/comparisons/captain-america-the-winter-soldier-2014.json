@@ -1,0 +1,43 @@
+{
+  "id": "captain-america-the-winter-soldier-2014",
+  "film": "Captain America: The Winter Soldier",
+  "year": 2014,
+  "place": "Smithsonian National Air and Space Museum",
+  "city": "Washington, DC",
+  "country": "United States",
+  "lat": 38.888149,
+  "lon": -77.019857,
+  "scene": "A visit to the Smithsonian",
+  "description": "Steve visits an exhibition beneath suspended aircraft.",
+  "hint": "Where permitted, aim above head level. Leave part of a propeller at the right edge and fit a second aircraft in the space to the left.",
+  "source": "https://moviemaps.org/movies/rd#42u",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/5v0.ga3szy.940.jpg",
+    "credit": "© Marvel",
+    "alt": "Steve visits an exhibition beneath suspended aircraft.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/5v0"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/National_Air_and_Space_Museum_%2855256212753%29.jpg/960px-National_Air_and_Space_Museum_%2855256212753%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:National_Air_and_Space_Museum_(55256212753).jpg",
+    "credit": "ajay_suresh",
+    "alt": "Smithsonian National Air and Space Museum in United States.",
+    "note": "The film shows an interior. The location photo identifies the venue from outside.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "imdb": "tt1843866",
+  "analysis": "A propeller takes up much of the near right corner. The biplane behind it appears small enough to pass under the blade, until we spot the visitors far below.",
+  "credits": {
+    "cinematography": [
+      "Trent Opaloch"
+    ],
+    "production": [
+      "Marvel Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
+    ]
+  }
+}

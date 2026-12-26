@@ -1,0 +1,48 @@
+{
+  "id": "up-to-his-ears-1965",
+  "imdb": "tt0059831",
+  "film": "Up to His Ears",
+  "year": 1965,
+  "lat": 27.672627,
+  "lon": 85.32484,
+  "country": "Nepal",
+  "place": "Patan Durbar Square",
+  "city": "Lalitpur",
+  "scene": "Escape between the temples",
+  "description": "Arthur and Léon make a break for freedom amid the crowd.",
+  "hint": "Look along the length of the square with the stone temple on the left and stepped roofs on the right.",
+  "analysis": "Successive roof tiers lead the eye down the square, making it hard to track any one person in the crowd.",
+  "source": "https://movieloci.com/7760-Up-to-His-Ears#snapshot-105674",
+  "cue": {
+    "time": "00:38:19",
+    "source": "https://movieloci.com/7760-Up-to-His-Ears#snapshot-105674"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3748-Les-tribulations-d-un-Chinois-en-Chine/115578-Namesti@thumb.webp",
+    "source": "https://movieloci.com/7760-Up-to-His-Ears#snapshot-105674",
+    "credit": "Up to His Ears (1965) · Movieloci",
+    "kind": "frame",
+    "alt": "Arthur and Léon make a break for freedom amid the crowd."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3748-Les-tribulations-d-un-Chinois-en-Chine/1731004141-7589@thumb.webp",
+    "credit": "alfons10 · Movieloci",
+    "source": "https://movieloci.com/7760-Up-to-His-Ears#snapshot-105674",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Patan Durbar Square in Lalitpur."
+  },
+  "credits": {
+    "cinematography": [
+      "Edmond Séchan"
+    ],
+    "production": [
+      "Les Films Ariane",
+      "Les Productions Artistes Associés",
+      "Vides Cinematografica"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Up_to_His_Ears"
+    ]
+  }
+}

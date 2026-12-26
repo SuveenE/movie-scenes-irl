@@ -1,0 +1,47 @@
+{
+  "id": "you-choose-2017",
+  "imdb": "tt6445396",
+  "film": "You Choose!",
+  "year": 2017,
+  "lat": 48.859697,
+  "lon": 2.404865,
+  "country": "France",
+  "place": "Rue Saint-Blaise",
+  "city": "Paris",
+  "scene": "The family restaurant",
+  "description": "Juliette works at her father’s corner restaurant.",
+  "hint": "Frame the corner door from across the little square and keep the narrow street open on the right.",
+  "analysis": "The awning turns sharply at the doorway. That bend lets us see the busy terrace and the quieter street together.",
+  "source": "https://movieloci.com/7726-You-Choose#snapshot-106254",
+  "cue": {
+    "time": "00:08:34",
+    "source": "https://movieloci.com/7726-You-Choose#snapshot-106254"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3729-L-Embarras-du-choix/116286-Restaurace@thumb.webp",
+    "source": "https://movieloci.com/7726-You-Choose#snapshot-106254",
+    "credit": "You Choose! (2017) · Movieloci",
+    "kind": "frame",
+    "alt": "Juliette works at her father’s corner restaurant."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3729-L-Embarras-du-choix/1738846578-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/7726-You-Choose#snapshot-106254",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rue Saint-Blaise in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "François Hernandez"
+    ],
+    "production": [
+      "Sombrero Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q30727491",
+      "https://fr.wikipedia.org/wiki/L%27Embarras_du_choix"
+    ]
+  }
+}

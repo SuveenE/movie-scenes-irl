@@ -1,0 +1,47 @@
+{
+  "id": "love-affair-s-2020",
+  "imdb": "tt12443930",
+  "film": "Love Affair(s)",
+  "year": 2020,
+  "lat": 48.853541,
+  "lon": 2.353937,
+  "country": "France",
+  "place": "Pont Louis-Philippe",
+  "city": "Paris",
+  "scene": "A confidence by the river",
+  "description": "Gaspard confides in Maxime beneath the bridge.",
+  "hint": "From the open quay, use the arch to frame a second bridge and keep the walkers on the right.",
+  "analysis": "The stone vault presses down on the two men while the river opens out beside them, giving the conversation a secluded corner.",
+  "caution": "Use only dry, open sections of the quay.",
+  "source": "https://www.lieuxtournage.fr/9239-Les-Choses-qu-on-dit-les-choses-qu-on-fait#snapshot-121981",
+  "cue": {
+    "time": "01:02:45",
+    "source": "https://www.lieuxtournage.fr/9239-Les-Choses-qu-on-dit-les-choses-qu-on-fait#snapshot-121981"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4156-Les-Choses-qu-on-dit--les-choses-qu-on-fait/133818-Nabrezi@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/9239-Les-Choses-qu-on-dit-les-choses-qu-on-fait#snapshot-121981",
+    "credit": "Love Affair(s) (2020) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Gaspard confides in Maxime beneath the bridge."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4156-Les-Choses-qu-on-dit--les-choses-qu-on-fait/1736197599-20@thumb.webp",
+    "credit": "Steev · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/9239-Les-Choses-qu-on-dit-les-choses-qu-on-fait#snapshot-121981",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Pont Louis-Philippe in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Laurent Desmet"
+    ],
+    "production": [
+      "Moby Dick Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Love_Affair(s)"
+    ]
+  }
+}

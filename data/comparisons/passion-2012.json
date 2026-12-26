@@ -1,0 +1,54 @@
+{
+  "id": "passion-2012",
+  "imdb": "tt1829012",
+  "film": "Passion",
+  "year": 2012,
+  "lat": 52.513878,
+  "lon": 13.38935,
+  "country": "Germany",
+  "place": "Jägerstraße",
+  "city": "Berlin",
+  "scene": "A phone campaign",
+  "description": "Two figures appear in the street footage made for the company’s phone campaign.",
+  "hint": "Frame two companions from below chest height and keep the glass corner behind them.",
+  "analysis": "The tilted lines of the buildings exaggerate the figures’ lean toward the lens. The image feels like an encounter at arm’s length.",
+  "source": "https://movieloci.com/7496-Passion#snapshot-101861",
+  "cue": {
+    "time": "00:10:14",
+    "source": "https://movieloci.com/7496-Passion#snapshot-101861"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3648-Passion/111348-Reklama@thumb.webp",
+    "source": "https://movieloci.com/7496-Passion#snapshot-101861",
+    "credit": "Passion (2012) · Movieloci",
+    "kind": "frame",
+    "alt": "Two figures appear in the street footage made for the company’s phone campaign."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3648-Passion/1665689602-6693@thumb.webp",
+    "credit": "LuckyLoser · Movieloci",
+    "source": "https://movieloci.com/7496-Passion#snapshot-101861",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Jägerstraße in Berlin."
+  },
+  "credits": {
+    "cinematography": [
+      "José Luis Alcaine"
+    ],
+    "production": [
+      "SBS Productions",
+      "Integral Film",
+      "France 2 Cinéma",
+      "Canal+",
+      "France Télévisions",
+      "Ciné+",
+      "Medienboard Berlin-Brandenburg",
+      "Deutscher Filmförderfonds",
+      "Wild Bunch"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Passion_(2012_film)"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "the-toy-1976",
+  "imdb": "tt0074720",
+  "film": "The Toy",
+  "year": 1976,
+  "lat": 48.85308,
+  "lon": 2.311708,
+  "country": "France",
+  "place": "Place Vauban",
+  "city": "Paris",
+  "scene": "Talk on the terrace",
+  "description": "A conversation about dismissals unfolds around a café table.",
+  "hint": "From a seat at table height, place a standing figure against the pale stonework across the street.",
+  "analysis": "The standing man cuts across the skyline of seated heads. The height difference makes the conversation look decidedly unequal.",
+  "caution": "Ask permission before photographing café patrons.",
+  "source": "https://movieloci.com/8941-The-Toy#snapshot-121429",
+  "cue": {
+    "time": "00:15:26",
+    "source": "https://movieloci.com/8941-The-Toy#snapshot-121429"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4092-Le-Jouet/121429-Kavarna@thumb.webp",
+    "source": "https://movieloci.com/8941-The-Toy#snapshot-121429",
+    "credit": "The Toy (1976) · Movieloci",
+    "kind": "frame",
+    "alt": "A conversation about dismissals unfolds around a café table."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4092-Le-Jouet/1757356758-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/8941-The-Toy#snapshot-121429",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place Vauban in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Étienne Becker"
+    ],
+    "production": [
+      "Andrea Films",
+      "EFVE",
+      "Fideline Films",
+      "Renn Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Toy_(1976_film)"
+    ]
+  }
+}

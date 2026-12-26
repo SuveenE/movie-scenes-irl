@@ -1,0 +1,50 @@
+{
+  "id": "monte-carlo-2011",
+  "film": "Monte Carlo",
+  "year": 2011,
+  "place": "Louvre Pyramid",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.860696,
+  "lon": 2.334641,
+  "scene": "Racing through the Louvre",
+  "description": "The travelers rush through the Louvre.",
+  "hint": "From an upper window where viewing is allowed, center the pyramid below the palace roofline. Include a sliver of the window surround on the right to echo the foreground statue.",
+  "source": "https://movieloci.com/2525-Monte-Carlo#snapshot-29932",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1549-Monte-Carlo/31532-Quick-quick-@thumb.webp",
+    "source": "https://movieloci.com/2525-Monte-Carlo#snapshot-29932",
+    "credit": "Monte Carlo (2011) via Movieloci",
+    "alt": "The travelers rush through the Louvre.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1549-Monte-Carlo/1394884391-2843@thumb.webp",
+    "source": "https://movieloci.com/2525-Monte-Carlo#snapshot-29932",
+    "credit": "trempík · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Louvre Pyramid in Paris."
+  },
+  "imdb": "tt1067774",
+  "cue": {
+    "time": "00:13:49",
+    "source": "https://movieloci.com/2525-Monte-Carlo#snapshot-29932"
+  },
+  "analysis": "Seen from high up, the glass pyramid looks like a small model on the paving. A stone figure on the right leans into the view, as if watching the tiny visitors below.",
+  "credits": {
+    "cinematography": [
+      "Jonathan Brown"
+    ],
+    "production": [
+      "Fox 2000 Pictures",
+      "Regency Enterprises",
+      "Di Novi Pictures",
+      "Dune Entertainment",
+      "Blossom Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Monte_Carlo_(2011_film)"
+    ]
+  }
+}

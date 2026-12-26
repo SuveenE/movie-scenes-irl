@@ -1,0 +1,44 @@
+{
+  "id": "the-daydreamer-1970",
+  "film": "The Daydreamer",
+  "year": 1970,
+  "place": "Place d’Iéna",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.864478,
+  "lon": 2.293599,
+  "scene": "Circling the island",
+  "description": "Pierre circles the traffic island in confusion.",
+  "hint": "From the pavement, let the monument anchor the converging streets.",
+  "source": "https://movieloci.com/2521-The-Daydreamer#snapshot-29892",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1545-Le-distrait/31486-Roundabout@thumb.webp",
+    "source": "https://movieloci.com/2521-The-Daydreamer#snapshot-29892",
+    "credit": "The Daydreamer (1970) via Movieloci",
+    "alt": "Pierre circles the traffic island in confusion.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1545-Le-distrait/1760524331-20@thumb.webp",
+    "source": "https://movieloci.com/2521-The-Daydreamer#snapshot-29892",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place d’Iéna in Paris."
+  },
+  "imdb": "tt0072884",
+  "analysis": "From high above, the streets look like spokes leading to the same small island. We can see all the ways out at once, which makes Pierre’s circling even funnier.",
+  "credits": {
+    "cinematography": [
+      "Daniel Vogel"
+    ],
+    "production": [
+      "Gaumont",
+      "La Guéville",
+      "Madeleine Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Le_Distrait"
+    ]
+  }
+}

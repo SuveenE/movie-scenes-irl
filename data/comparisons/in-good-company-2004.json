@@ -1,0 +1,46 @@
+{
+  "id": "in-good-company-2004",
+  "film": "In Good Company",
+  "year": 2004,
+  "place": "Washington Square West",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.731478,
+  "lon": -73.999317,
+  "scene": "A walk to NYU",
+  "description": "Dan accompanies Alex to NYU.",
+  "hint": "Face down the sidewalk with the purple banner above the walkers.",
+  "source": "https://movieloci.com/24-In-Good-Company#snapshot-93",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/10-In-Good-Company/121-New-York-University@thumb.webp",
+    "source": "https://movieloci.com/24-In-Good-Company#snapshot-93",
+    "credit": "In Good Company (2004) via Movieloci",
+    "alt": "Dan accompanies Alex to NYU.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/10-In-Good-Company/1464293957-1@thumb.webp",
+    "source": "https://movieloci.com/24-In-Good-Company#snapshot-93",
+    "credit": "Redakce · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Washington Square West in New York."
+  },
+  "imdb": "tt0385267",
+  "cue": {
+    "time": "00:42:31",
+    "source": "https://movieloci.com/24-In-Good-Company#snapshot-93"
+  },
+  "analysis": "The NYU banner hangs well ahead of the pair as we follow them along the sidewalk. Even before they reach it, we can see the destination that will separate father and daughter.",
+  "credits": {
+    "cinematography": [
+      "Remi Adefarasin"
+    ],
+    "production": [
+      "Depth of Field"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/In_Good_Company_(2004_film)"
+    ]
+  }
+}

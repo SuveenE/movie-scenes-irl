@@ -1,0 +1,48 @@
+{
+  "id": "cassandra-s-dream-2007",
+  "film": "Cassandra's Dream",
+  "year": 2007,
+  "place": "Shad Thames",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.50336,
+  "lon": -0.072226,
+  "scene": "A riverside conversation",
+  "description": "Ian listens to Angela’s father beside the Thames.",
+  "hint": "Seat two people at the left of the frame with the river behind them.",
+  "source": "https://movieloci.com/5269-Cassandra-s-Dream#snapshot-74558",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2853-Cassandra-s-Dream/74558-U-reky@thumb.webp",
+    "source": "https://movieloci.com/5269-Cassandra-s-Dream#snapshot-74558",
+    "credit": "Cassandra's Dream (2007) via Movieloci",
+    "alt": "Ian listens to Angela’s father beside the Thames.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2853-Cassandra-s-Dream/1672094084-12465@thumb.webp",
+    "source": "https://movieloci.com/5269-Cassandra-s-Dream#snapshot-74558",
+    "credit": "kathy-so · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Shad Thames in London."
+  },
+  "imdb": "tt0795493",
+  "cue": {
+    "time": "01:15:58",
+    "source": "https://movieloci.com/5269-Cassandra-s-Dream#snapshot-74558"
+  },
+  "analysis": "The two men sit close together on one side of the picture. Tower Bridge stands in the gap beyond their shoulders, its open span a measure of the space around this quiet exchange.",
+  "credits": {
+    "cinematography": [
+      "Vilmos Zsigmond"
+    ],
+    "production": [
+      "Iberville Productions",
+      "Virtual Studios",
+      "Wild Bunch"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cassandra's_Dream"
+    ]
+  }
+}

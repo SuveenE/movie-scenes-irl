@@ -1,0 +1,47 @@
+{
+  "id": "army-of-thieves-2021",
+  "imdb": "tt13024674",
+  "film": "Army of Thieves",
+  "year": 2021,
+  "lat": 51.790623,
+  "lon": 11.142338,
+  "country": "Germany",
+  "place": "Kornmarkt",
+  "city": "Quedlinburg",
+  "scene": "Another day at work",
+  "description": "Dieter follows his familiar route to work.",
+  "hint": "Lower the camera to bring out the cobbles and follow the façades toward the brick building at the bend.",
+  "analysis": "An empty stretch of textured paving dwarfs the lone walker. The quiet street makes his commute seem all the more monotonous.",
+  "source": "https://movieloci.com/8887-Army-of-Thieves#snapshot-119047",
+  "cue": {
+    "time": "00:04:58",
+    "source": "https://movieloci.com/8887-Army-of-Thieves#snapshot-119047"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4072-Army-of-Thieves/130273-Ulice@thumb.webp",
+    "source": "https://movieloci.com/8887-Army-of-Thieves#snapshot-119047",
+    "credit": "Army of Thieves (2021) · Movieloci",
+    "kind": "frame",
+    "alt": "Dieter follows his familiar route to work."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4072-Army-of-Thieves/1659260138-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/8887-Army-of-Thieves#snapshot-119047",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Kornmarkt in Quedlinburg."
+  },
+  "credits": {
+    "cinematography": [
+      "Bernhard Jasper"
+    ],
+    "production": [
+      "The Stone Quarry",
+      "Pantaleon Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Army_of_Thieves"
+    ]
+  }
+}

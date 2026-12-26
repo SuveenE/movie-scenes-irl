@@ -1,0 +1,50 @@
+{
+  "id": "the-big-risk-1960",
+  "imdb": "tt0052698",
+  "film": "The Big Risk",
+  "year": 1960,
+  "lat": 45.464201,
+  "lon": 9.187901,
+  "country": "Italy",
+  "place": "Via Orefici at Passaggio Duomo",
+  "city": "Milan",
+  "scene": "Across the tram tracks",
+  "description": "Raymond approaches the money carriers through a busy crossing.",
+  "hint": "From the pavement, put one person with their back to the camera against the crowd across the tracks.",
+  "analysis": "The foreground coat makes a dark, still outline against the shifting crowd. It gives us one person to follow through the confusion.",
+  "caution": "Stay clear of the tracks and photograph from the sidewalk.",
+  "source": "https://movieloci.com/8199-The-Big-Risk#snapshot-139366",
+  "cue": {
+    "time": "00:06:45",
+    "source": "https://movieloci.com/8199-The-Big-Risk#snapshot-139366"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3879-Classe-tous-risques/153795-Akce-zacina@thumb.webp",
+    "source": "https://movieloci.com/8199-The-Big-Risk#snapshot-139366",
+    "credit": "The Big Risk (1960) · Movieloci",
+    "kind": "frame",
+    "alt": "Raymond approaches the money carriers through a busy crossing."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3879-Classe-tous-risques/1703787939-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/8199-The-Big-Risk#snapshot-139366",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Via Orefici at Passaggio Duomo in Milan."
+  },
+  "credits": {
+    "cinematography": [
+      "Ghislain Cloquet"
+    ],
+    "production": [
+      "Mondex Films",
+      "Les Films Odéon",
+      "Filmsonor",
+      "Zebra Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Classe_tous_risques"
+    ]
+  }
+}

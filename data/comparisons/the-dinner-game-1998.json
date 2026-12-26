@@ -1,0 +1,48 @@
+{
+  "id": "the-dinner-game-1998",
+  "imdb": "tt0119038",
+  "film": "The Dinner Game",
+  "year": 1998,
+  "lat": 48.838056,
+  "lon": 2.317778,
+  "country": "France",
+  "place": "Gare Montparnasse",
+  "city": "Paris",
+  "scene": "The call from the station",
+  "description": "An invitation takes shape as one of the dinner guests calls Pierre Brochant.",
+  "hint": "Look down the approach beneath the station lettering, keeping the curved building on the right.",
+  "analysis": "The tall façades squeeze the road into a bright sliver. The letters overhead identify the station before anyone speaks.",
+  "source": "https://www.lieuxtournage.fr/1416-Le-diner-de-cons#snapshot-15618",
+  "cue": {
+    "time": "00:04:56",
+    "source": "https://www.lieuxtournage.fr/1416-Le-diner-de-cons#snapshot-15618"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/712-Le-diner-de-cons/15618-Telefon-Pierrovi@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/1416-Le-diner-de-cons#snapshot-15618",
+    "credit": "The Dinner Game (1998) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "An invitation takes shape as one of the dinner guests calls Pierre Brochant."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/712-Le-diner-de-cons/15618-10271-Pariz-11-Place-des-5-Martyrs-@thumb.webp",
+    "credit": "Kralyk · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/1416-Le-diner-de-cons#snapshot-15618",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Gare Montparnasse in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Luciano Tovoli"
+    ],
+    "production": [
+      "Gaumont",
+      "EFVE",
+      "TF1 Films Production"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Dinner_Game"
+    ]
+  }
+}

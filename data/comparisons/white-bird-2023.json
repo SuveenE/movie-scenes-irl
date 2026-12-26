@@ -1,0 +1,49 @@
+{
+  "id": "white-bird-2023",
+  "imdb": "tt11068094",
+  "film": "White Bird",
+  "year": 2023,
+  "lat": 50.100833,
+  "lon": 14.394167,
+  "country": "Czechia",
+  "place": "Vítězné náměstí metro entrance",
+  "city": "Prague",
+  "scene": "Down to the metro",
+  "description": "Julian descends from the bright square into the station.",
+  "hint": "Look up the stairs from the side of the lower landing. Center the opening between the converging rails.",
+  "analysis": "The daylight at the top silhouettes the people coming down. Each step takes the nearest figure further into shadow.",
+  "caution": "Keep stairs clear and follow transit photography rules.",
+  "filesOnly": true,
+  "source": "https://movieloci.com/13285-White-Bird-A-Wonder-Story#snapshot-148801",
+  "cue": {
+    "time": "00:03:53",
+    "source": "https://movieloci.com/13285-White-Bird-A-Wonder-Story#snapshot-148801"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/5170-White-Bird/163443-Schody-do-metra@thumb.webp",
+    "source": "https://movieloci.com/13285-White-Bird-A-Wonder-Story#snapshot-148801",
+    "credit": "White Bird (2023) · Movieloci",
+    "kind": "frame",
+    "alt": "Julian descends from the bright square into the station."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/5170-White-Bird/1755784452-5245@thumb.webp",
+    "credit": "ladak1 · Movieloci",
+    "source": "https://movieloci.com/13285-White-Bird-A-Wonder-Story#snapshot-148801",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Vítězné náměstí metro entrance in Prague."
+  },
+  "credits": {
+    "cinematography": [
+      "Matthias Koenigswieser"
+    ],
+    "production": [
+      "Lionsgate",
+      "Mandeville Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/White_Bird_(film)"
+    ]
+  }
+}

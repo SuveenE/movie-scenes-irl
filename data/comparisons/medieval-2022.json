@@ -1,0 +1,46 @@
+{
+  "id": "medieval-2022",
+  "imdb": "tt8883486",
+  "film": "Medieval",
+  "year": 2022,
+  "lat": 49.438167,
+  "lon": 14.192926,
+  "country": "Czechia",
+  "place": "Zvíkov Castle",
+  "city": "Zvíkovské Podhradí",
+  "scene": "A guarded crossing",
+  "description": "The guards escort Kateřina toward the castle.",
+  "hint": "From the open castle approach, follow the bridge diagonally across the trees.",
+  "analysis": "The parapets squeeze the escort into single file. The dark woodland almost swallows the far end of the bridge.",
+  "source": "https://movieloci.com/10194-Medieval#snapshot-138410",
+  "cue": {
+    "time": "01:38:14",
+    "source": "https://movieloci.com/10194-Medieval#snapshot-138410"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4436-Jan-Zizka/138410-Na-moste@thumb.webp",
+    "source": "https://movieloci.com/10194-Medieval#snapshot-138410",
+    "credit": "Medieval (2022) · Movieloci",
+    "kind": "frame",
+    "alt": "The guards escort Kateřina toward the castle."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4436-Jan-Zizka/1703607333-4@thumb.webp",
+    "credit": "kacer57 · Movieloci",
+    "source": "https://movieloci.com/10194-Medieval#snapshot-138410",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Zvíkov Castle in Zvíkovské Podhradí."
+  },
+  "credits": {
+    "cinematography": [
+      "Jesper Tøffner"
+    ],
+    "production": [
+      "WOG FILM s.r.o."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Medieval_(film)"
+    ]
+  }
+}

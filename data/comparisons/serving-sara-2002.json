@@ -1,0 +1,46 @@
+{
+  "id": "serving-sara-2002",
+  "film": "Serving Sara",
+  "year": 2002,
+  "place": "West 24th Street",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.74212,
+  "lon": -73.989256,
+  "scene": "Serving the papers",
+  "description": "Joe heads out to deliver papers to Sara.",
+  "hint": "From a clear spot on the sidewalk, frame a walker to the right of the Flatiron Building. Leave a strip of pale sky behind their face.",
+  "source": "https://movieloci.com/3621-Serving-Sara#snapshot-44005",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2188-Serving-Sara/47474-Na-ceste-do-hotelu@thumb.webp",
+    "source": "https://movieloci.com/3621-Serving-Sara#snapshot-44005",
+    "credit": "Serving Sara (2002) via Movieloci",
+    "alt": "Joe heads out to deliver papers to Sara.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2188-Serving-Sara/1466005993-2196@thumb.webp",
+    "source": "https://movieloci.com/3621-Serving-Sara#snapshot-44005",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "West 24th Street in New York."
+  },
+  "imdb": "tt0261289",
+  "cue": {
+    "time": "00:15:30",
+    "source": "https://movieloci.com/3621-Serving-Sara#snapshot-44005"
+  },
+  "analysis": "The pointed end of the Flatiron divides the street into two paths. Joe stands off to one side with his face against bright sky, easy to spot among all those competing lines.",
+  "credits": {
+    "cinematography": [
+      "Robert Brinkmann"
+    ],
+    "production": [
+      "Mandalay Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Serving_Sara"
+    ]
+  }
+}

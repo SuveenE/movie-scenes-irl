@@ -1,0 +1,46 @@
+{
+  "id": "the-marseille-contract-1974",
+  "imdb": "tt0071412",
+  "film": "The Marseille Contract",
+  "year": 1974,
+  "lat": 43.296397,
+  "lon": 5.372658,
+  "country": "France",
+  "place": "Quai du Port",
+  "city": "Marseille",
+  "scene": "Arrival at the Old Port",
+  "description": "John Deray reaches Marseille by the harbor.",
+  "hint": "Look across the quay with the masts at the right and a strip of roadway in the foreground.",
+  "analysis": "Dark cars slide across the luminous harbor. The masts break the distant skyline into glimpses as the traffic passes.",
+  "source": "https://www.lieuxtournage.fr/9932-Marseille-Contrat#snapshot-126661",
+  "cue": {
+    "time": "00:33:36",
+    "source": "https://www.lieuxtournage.fr/9932-Marseille-Contrat#snapshot-126661"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4340-The-Marseille-Contract/139374-Pristav-v-Marseille-2@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/9932-Marseille-Contrat#snapshot-126661",
+    "credit": "The Marseille Contract (1974) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "John Deray reaches Marseille by the harbor."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4340-The-Marseille-Contract/1662830583-2196@thumb.webp",
+    "credit": "Kocourvbotach · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/9932-Marseille-Contrat#snapshot-126661",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Quai du Port in Marseille."
+  },
+  "credits": {
+    "cinematography": [
+      "Douglas Slocombe"
+    ],
+    "production": [
+      "Kettledrum Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Marseille_Contract"
+    ]
+  }
+}

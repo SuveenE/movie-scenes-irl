@@ -1,0 +1,47 @@
+{
+  "id": "the-last-adventure-1967",
+  "imdb": "tt0061376",
+  "film": "The Last Adventure",
+  "year": 1967,
+  "lat": 45.999585,
+  "lon": -1.213989,
+  "country": "France",
+  "place": "Fort Boyard",
+  "city": "Île-d’Aix",
+  "scene": "Inside the sea fort",
+  "description": "Two friends explore the fort with a young guide.",
+  "hint": "The film looks into the courtyard. From a sightseeing boat, match the repeated openings on the outer wall instead.",
+  "analysis": "The two men flank the dark arcades. A tiny spot of sea through the far opening hints at just how isolated they are.",
+  "caution": "The comparison shows the exterior. The fort itself is closed to visitors.",
+  "source": "https://www.lieuxtournage.fr/9416-Les-Aventuriers#snapshot-124347",
+  "cue": {
+    "time": "01:43:00",
+    "source": "https://www.lieuxtournage.fr/9416-Les-Aventuriers#snapshot-124347"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4216-Les-Aventuriers/124347-Arrivee-au-Fort-Boyard@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/9416-Les-Aventuriers#snapshot-124347",
+    "credit": "The Last Adventure (1967) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Two friends explore the fort with a young guide."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4216-Les-Aventuriers/1650246218-12902@thumb.webp",
+    "credit": "Faelan · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/9416-Les-Aventuriers#snapshot-124347",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Fort Boyard in Île-d’Aix."
+  },
+  "credits": {
+    "cinematography": [
+      "Jean Boffety"
+    ],
+    "production": [
+      "Compagnia Generale Finzaiaria Cinematografica"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Last_Adventure_(1967_film)"
+    ]
+  }
+}

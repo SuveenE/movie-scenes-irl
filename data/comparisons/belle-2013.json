@@ -1,0 +1,43 @@
+{
+  "id": "belle-2013",
+  "film": "Belle",
+  "year": 2013,
+  "place": "Old Royal Naval College",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.483279,
+  "lon": -0.005582,
+  "scene": "The great hall",
+  "description": "Light falls across a crowded hall from a row of tall windows.",
+  "hint": "Where permitted, stand near the back of a hall and line up the central aisle with the middle of the frame.",
+  "source": "https://moviemaps.org/movies/4at#mfd",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1uaf.akb4pr.940.jpg",
+    "credit": "© Twentieth Century Fox Film Corporation, The British Film Institute, and TSG Entertainment Finance LLC",
+    "alt": "Light falls across a crowded hall from a row of tall windows.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1uaf"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3u2.drkdld.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Old Royal Naval College in London.",
+    "source": "https://moviemaps.org/images/3u2",
+    "note": "The film shows an interior. The location photo identifies the venue from outside."
+  },
+  "imdb": "tt2404181",
+  "analysis": "A strip of sunlight runs down the aisle between two dark banks of furniture. The people crossing it briefly stand out in outline, giving us a path through a room full of activity.",
+  "credits": {
+    "cinematography": [
+      "Ben Smithard"
+    ],
+    "production": [
+      "DJ Films",
+      "Pinewood Pictures",
+      "BFI"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belle_(2013_film)"
+    ]
+  }
+}

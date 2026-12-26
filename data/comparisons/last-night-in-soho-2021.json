@@ -1,0 +1,49 @@
+{
+  "id": "last-night-in-soho-2021",
+  "imdb": "tt9639470",
+  "film": "Last Night in Soho",
+  "year": 2021,
+  "lat": 51.519331,
+  "lon": -0.136564,
+  "country": "United Kingdom",
+  "place": "Goodge Place and the BT Tower",
+  "city": "London",
+  "scene": "Eloise sets out on her own",
+  "description": "The BT Tower rises at the end of the street as Eloise changes lodgings.",
+  "hint": "Use the public pavement near the bend. Tilt up just enough to clear the tower with a little sky and crop out individual doorways.",
+  "analysis": "The rooflines drop toward the centre, making a shallow V that points directly to the tower. A band of shopfronts anchors the lower edge.",
+  "source": "https://movieloci.com/9264-Last-Night-in-Soho#snapshot-122873",
+  "cue": {
+    "time": "00:19:33",
+    "source": "https://movieloci.com/9264-Last-Night-in-Soho#snapshot-122873"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4170-Last-Night-in-Soho/135150-Byt@thumb.webp",
+    "source": "https://movieloci.com/9264-Last-Night-in-Soho#snapshot-122873",
+    "credit": "Last Night in Soho (2021) · Movieloci",
+    "kind": "frame",
+    "alt": "The BT Tower rises at the end of the street as Eloise changes lodgings."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4170-Last-Night-in-Soho/1671922272-12465@thumb.webp",
+    "credit": "kathy-so · Movieloci",
+    "source": "https://movieloci.com/9264-Last-Night-in-Soho#snapshot-122873",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Goodge Place and the BT Tower in London."
+  },
+  "credits": {
+    "cinematography": [
+      "Chung Chung-hoon"
+    ],
+    "production": [
+      "Focus Features",
+      "Film4",
+      "Working Title Films",
+      "Complete Fiction Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Last_Night_in_Soho"
+    ]
+  }
+}

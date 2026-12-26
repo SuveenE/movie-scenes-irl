@@ -1,0 +1,46 @@
+{
+  "id": "the-professional-1981",
+  "film": "The Professional",
+  "year": 1981,
+  "place": "Pullman Paris Tour Eiffel",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.855636,
+  "lon": 2.292521,
+  "scene": "Doris at the hotel",
+  "description": "Doris arrives at the hotel entrance.",
+  "hint": "Keep the canopy on the right above a parked vehicle.",
+  "source": "https://movieloci.com/3692-The-Professional#snapshot-46046",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2225-Le-professionnel/49740-Hilton-International-Paris@thumb.webp",
+    "source": "https://movieloci.com/3692-The-Professional#snapshot-46046",
+    "credit": "The Professional (1981) via Movieloci",
+    "alt": "Doris arrives at the hotel entrance.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2225-Le-professionnel/1760040588-20@thumb.webp",
+    "source": "https://movieloci.com/3692-The-Professional#snapshot-46046",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Pullman Paris Tour Eiffel in Paris."
+  },
+  "imdb": "tt0082949",
+  "cue": {
+    "time": "00:58:01",
+    "source": "https://movieloci.com/3692-The-Professional#snapshot-46046"
+  },
+  "analysis": "The rear of the dark car fills the lower edge of the frame. A line running from its roof to the glass canopy pulls our attention across to the waiting hotel entrance.",
+  "credits": {
+    "cinematography": [
+      "Henri Decaë"
+    ],
+    "production": [
+      "Les Films Ariane"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Professional_(1981_film)"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "cezanne-and-i-2016",
+  "imdb": "tt5078354",
+  "film": "Cézanne and I",
+  "year": 2016,
+  "lat": 48.851386,
+  "lon": 2.351278,
+  "country": "France",
+  "place": "Pont de l’Archevêché",
+  "city": "Paris",
+  "scene": "On the way to Zola",
+  "description": "Cézanne follows the riverbank beneath the bridge.",
+  "hint": "Look through the arch from the quay and position a figure near the border of shade and sunlight.",
+  "analysis": "A patch of red stands out beneath the low arch, making a lone walker command the entire riverside view.",
+  "caution": "Avoid the quay during high water.",
+  "source": "https://movieloci.com/7371-Cezanne-and-I#snapshot-100356",
+  "cue": {
+    "time": "00:29:55",
+    "source": "https://movieloci.com/7371-Cezanne-and-I#snapshot-100356"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3606-Cezanne-et-moi/109675-Pod-mostem@thumb.webp",
+    "source": "https://movieloci.com/7371-Cezanne-and-I#snapshot-100356",
+    "credit": "Cézanne and I (2016) · Movieloci",
+    "kind": "frame",
+    "alt": "Cézanne follows the riverbank beneath the bridge."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3606-Cezanne-et-moi/1736453766-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/7371-Cezanne-and-I#snapshot-100356",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Pont de l’Archevêché in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Jean-Marie Dreujou"
+    ],
+    "production": [
+      "G Films",
+      "Pathé",
+      "Orange Studio",
+      "France 2 Cinéma",
+      "uMedia",
+      "Alter Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cézanne_and_I"
+    ]
+  }
+}

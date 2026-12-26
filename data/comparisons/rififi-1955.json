@@ -1,0 +1,47 @@
+{
+  "id": "rififi-1955",
+  "imdb": "tt0048021",
+  "film": "Rififi",
+  "year": 1955,
+  "lat": 48.837811,
+  "lon": 2.349434,
+  "country": "France",
+  "place": "Rue Pascal",
+  "city": "Paris",
+  "scene": "Outside Tony’s local",
+  "description": "Tony and Jo pause outside a neighborhood bar.",
+  "hint": "Keep two figures against the wall on the left and allow the pavement to recede behind them on the right.",
+  "analysis": "The shop entrance gives one man a sheltered position while the other stands in the open. Their different stances sharpen the exchange.",
+  "source": "https://www.lieuxtournage.fr/8122-Du-rififi-chez-les-hommes#snapshot-110256",
+  "cue": {
+    "time": "00:05:37",
+    "source": "https://www.lieuxtournage.fr/8122-Du-rififi-chez-les-hommes#snapshot-110256"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3855-Du-rififi-chez-les-hommes/110256-A-l-exterieur-du-pub-local-de-Tony@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/8122-Du-rififi-chez-les-hommes#snapshot-110256",
+    "credit": "Rififi (1955) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Tony and Jo pause outside a neighborhood bar."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3855-Du-rififi-chez-les-hommes/1735921104-20@thumb.webp",
+    "credit": "Steev · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/8122-Du-rififi-chez-les-hommes#snapshot-110256",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rue Pascal in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Philippe Agostini"
+    ],
+    "production": [
+      "Pathé"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1856418",
+      "https://en.wikipedia.org/wiki/Rififi"
+    ]
+  }
+}

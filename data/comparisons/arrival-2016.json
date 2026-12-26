@@ -1,0 +1,45 @@
+{
+  "id": "arrival-2016",
+  "film": "Arrival",
+  "year": 2016,
+  "place": "Place des Arts",
+  "city": "Montreal",
+  "country": "Canada",
+  "lat": 45.508701,
+  "lon": -73.567223,
+  "scene": "The banquet",
+  "description": "Guests descend into a dark hall lit by amber lights.",
+  "hint": "Where photography is allowed, look down from a landing. Expose for the warm lights and keep the stairs on the left.",
+  "source": "https://moviemaps.org/movies/2zt#d7g",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1b8h.svtas.940.jpg",
+    "credit": "© Xenolinguistics, LLC.",
+    "alt": "Guests descend into a dark hall lit by amber lights.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1b8h"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/PlacedesArts_Credit_Caroline_Bergeron.jpg/960px-PlacedesArts_Credit_Caroline_Bergeron.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:PlacedesArts_Credit_Caroline_Bergeron.jpg",
+    "credit": "© Caroline Bergeron",
+    "alt": "Place des Arts in Canada.",
+    "note": "The film shows an interior. The location photo identifies the venue from outside.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "imdb": "tt2543164",
+  "analysis": "A chandelier catches the upper edge of the frame while the stairs drop into darkness. A few points of amber light give us just enough information to trace the guests’ descent.",
+  "credits": {
+    "cinematography": [
+      "Bradford Young"
+    ],
+    "production": [
+      "FilmNation Entertainment",
+      "Lava Bear Films",
+      "21 Laps Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arrival_(film)"
+    ]
+  }
+}

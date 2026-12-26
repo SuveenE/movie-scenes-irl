@@ -1,0 +1,48 @@
+{
+  "id": "rocketman-2019",
+  "imdb": "tt2066051",
+  "film": "Rocketman",
+  "year": 2019,
+  "lat": 51.500776,
+  "lon": -0.176904,
+  "country": "United Kingdom",
+  "place": "Jay Mews, South Kensington",
+  "city": "London",
+  "scene": "A falling-out in London",
+  "description": "A street curves past red-brick buildings around the time of Elton’s clash with his manager.",
+  "hint": "Follow the pavement round the bend until the corner arch sits on the right edge and a small tower appears in the gap ahead.",
+  "analysis": "The curb sweeps in from the right toward the bright distance. The mass of shadow across the foreground makes the bend look deeper than it is.",
+  "source": "https://movieloci.com/6280-Rocketman#snapshot-87281",
+  "cue": {
+    "time": "01:12:04",
+    "source": "https://movieloci.com/6280-Rocketman#snapshot-87281"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3259-Rocketman/95246-Ulice@thumb.webp",
+    "source": "https://movieloci.com/6280-Rocketman#snapshot-87281",
+    "credit": "Rocketman (2019) · Movieloci",
+    "kind": "frame",
+    "alt": "A street curves past red-brick buildings around the time of Elton’s clash with his manager."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3259-Rocketman/1754730653-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/6280-Rocketman#snapshot-87281",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Jay Mews, South Kensington in London."
+  },
+  "credits": {
+    "cinematography": [
+      "George Richmond"
+    ],
+    "production": [
+      "New Republic Pictures",
+      "Marv Films",
+      "Rocket Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rocketman_(film)"
+    ]
+  }
+}
