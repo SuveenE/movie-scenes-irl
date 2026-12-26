@@ -51,6 +51,8 @@ test('turn, zoom, open a cluster and follow its first scene', async ({ page }) =
   await filter.fill('unknown-film-name')
   await dialog.getByText('Clear filter').click()
   await filter.fill('tears 2012')
+  await filter.press('ArrowLeft')
+  await expect(page).toHaveURL(/#globe\/tears-of-steel$/)
   await expect(dialog.locator('.pick-row')).toHaveCount(1)
   await dialog.getByText('Tears of Steel').click()
   await expect(page).toHaveURL(/#scene\/tears-of-steel$/)
@@ -274,6 +276,40 @@ test('globe and menu stay inside a small phone screen for every film', async ({p
     expect(await page.evaluate(() => document.documentElement.scrollWidth), scene.id).toBe(320)
   }
 })
+
+for (const width of [390, 1440]) {
+  test(`scene arrows keep the globe, previews and buttons still at ${width}px`, async ({page}) => {
+    await page.setViewportSize({width, height: 844})
+    await page.goto('/')
+    const next = page.getByLabel('Next scene')
+    const pair = page.locator('.peek .mat')
+    const anchors = [next, page.getByLabel('Previous scene'), page.locator('.globe canvas'), pair.first(), pair.last()]
+    const layout = async film => {
+      await expect(page.locator('h1')).toContainText(film)
+      await expect(page.getByText('Loading frame…')).toHaveCount(0)
+      await page.evaluate(() => document.fonts.ready)
+      return Promise.all(anchors.map(item => item.boundingBox()))
+    }
+
+    await next.scrollIntoViewIfNeeded()
+    const baseline = await layout('Rocky')
+    const button = baseline[0]
+    for (const film of ['The Hangover Part II', 'La La Land']) {
+      await page.mouse.click(button.x + button.width / 2, button.y + button.height / 2)
+      expect(await layout(film), film).toEqual(baseline)
+    }
+    await page.keyboard.press('ArrowLeft')
+    expect(await layout('The Hangover Part II')).toEqual(baseline)
+    await page.keyboard.press('ArrowRight')
+    expect(await layout('La La Land')).toEqual(baseline)
+
+    for (const field of ['film', 'description']) {
+      const longest = catalog.reduce((a, b) => a[field].length > b[field].length ? a : b)
+      await page.goto('/#globe/' + longest.id)
+      expect(await layout(longest.film), longest.id).toEqual(baseline)
+    }
+  })
+}
 
 test('the opening pair shows the entire selected frame beside its location even on a phone', async ({page}) => {
   await page.setViewportSize({width: 375, height: 810})
