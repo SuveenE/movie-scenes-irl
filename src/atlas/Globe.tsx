@@ -14,7 +14,7 @@ interface Props {
 
 export default function Globe({ scenes, selected, choose }: Props) {
   const surface = useRef<HTMLCanvasElement>(null)
-  const drag = useRef<{ x: number; y: number; base: View } | null>(null)
+  const drag = useRef<{ id: number; x: number; y: number; base: View } | null>(null)
   const [turned, turn] = useState(false)
   const [size, setSize] = useState(0)
   const [view, update] = useState(() => centered(selected))
@@ -50,36 +50,44 @@ export default function Globe({ scenes, selected, choose }: Props) {
   const zoom = (factor: number) => update(v => ({ ...v, zoom: Math.max(1, Math.min(8, v.zoom * factor)) }))
 
   return <div className="atlas-map">
-    <div className="globe">
+    <div className="globe"
+      onPointerDown={e => {
+        if (!e.isPrimary || e.button !== 0) return
+        drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY, base: view }
+      }}
+      onPointerMove={e => {
+        if (drag.current?.id !== e.pointerId) return
+        const { x, y, base } = drag.current
+        const dx = e.clientX - x
+        const dy = e.clientY - y
+        // Keep small movements as taps. Capture on the globe once a pin starts moving.
+        if (!e.currentTarget.hasPointerCapture(e.pointerId)) {
+          if (Math.hypot(dx, dy) < 5) return
+          e.currentTarget.setPointerCapture(e.pointerId)
+          turn(true)
+        }
+        const sensitivity = 150 / (size * base.zoom)
+        update({ ...base, lon: base.lon - dx * sensitivity, lat: Math.max(-89, Math.min(89, base.lat + dy * sensitivity)) })
+      }}
+      onPointerUp={e => { if (drag.current?.id === e.pointerId) drag.current = null }}
+      onPointerCancel={() => { drag.current = null }}
+      onPointerLeave={e => { if (!e.currentTarget.hasPointerCapture(e.pointerId)) drag.current = null }}>
       {!turned && <div aria-hidden="true" className="turn-note">Drag to spin
         <svg width="64" height="40" viewBox="0 0 64 40" fill="none" stroke="currentColor" strokeWidth="1.45" strokeLinecap="round">
           <path d="M5 36Q12 10 49 10 M43 4 Q49 9 55 10 L46 16" />
         </svg>
       </div>}
-      <canvas ref={surface} aria-label="World map. Drag to turn or use the controls below."
-        onPointerDown={e => {
-          if (!e.isPrimary) return
-          drag.current = { x: e.clientX, y: e.clientY, base: view }
-          e.currentTarget.setPointerCapture(e.pointerId)
-        }}
-        onPointerMove={e => {
-          if (!drag.current || !e.isPrimary) return
-          const { x, y, base } = drag.current
-          turn(true)
-          const sensitivity = 150 / (size * base.zoom)
-          update({ ...base, lon: base.lon - (e.clientX - x) * sensitivity, lat: Math.max(-89, Math.min(89, base.lat + (e.clientY - y) * sensitivity)) })
-        }}
-        onLostPointerCapture={() => { drag.current = null }} />
+      <canvas ref={surface} aria-label="World map. Drag to turn or use the controls below." />
       {pins.map(pin => {
         const scene = pin.items[0]
         const active = scene.id === selected.id
         const count = pin.items.length
-        const name = count > 1 ? `${count} scenes near ${scene.city}` : scene.film + ', ' + scene.city
+        const name = count > 1 ? `${count} scenes including ${scene.city}` : scene.film + ', ' + scene.city
         return <button key={scene.id} className={`map-pin${active ? ' selected' : ''}`}
           title={name} aria-label={name} style={{ left: pin.x, top: pin.y }}
           onClick={() => count > 1 ? show(pin) : choose(scene)}>
           <span className={count > 1 ? 'pin-count' : 'pin-dot'}>{count > 1 ? count : null}</span>
-          {active && pin.y > 52 && scene.city.length < 22 && <span className={pin.x > size * .63 ? 'callout flipped' : 'callout'}>{scene.city}</span>}
+          {active && pin.y > 52 && scene.city.length < (size < 400 ? 14 : 22) && <span className={pin.x > size * .63 ? 'callout flipped' : 'callout'}>{scene.city}</span>}
         </button>
       })}
     </div>
