@@ -1,0 +1,34 @@
+{
+  "id": "john-wick-2014",
+  "film": "John Wick",
+  "year": 2014,
+  "place": "Bethesda Arcade",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.773807,
+  "lon": -73.97103,
+  "scene": "Ms Perkins faces the men",
+  "description": "Ms Perkins meets the men sent to confront her.",
+  "hint": "Center the fountain in the middle arch behind silhouetted figures.",
+  "source": "https://movieloci.com/3090-John-Wick#snapshot-36853",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1897-John-Wick/39644-Ms--Perkins--Murder@thumb.webp",
+    "source": "https://movieloci.com/3090-John-Wick#snapshot-36853",
+    "credit": "John Wick (2014) via Movieloci",
+    "alt": "Ms Perkins meets the men sent to confront her.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1897-John-Wick/1462613263-2196@thumb.webp",
+    "source": "https://movieloci.com/3090-John-Wick#snapshot-36853",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Bethesda Arcade in New York."
+  },
+  "imdb": "tt2911666",
+  "cue": {
+    "time": "01:23:56",
+    "source": "https://movieloci.com/3090-John-Wick#snapshot-36853"
+  }
+}

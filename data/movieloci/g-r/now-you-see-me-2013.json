@@ -1,0 +1,34 @@
+{
+  "id": "now-you-see-me-2013",
+  "film": "Now You See Me",
+  "year": 2013,
+  "place": "Place de l’Opéra",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.870206,
+  "lon": 2.332736,
+  "scene": "Étienne’s bank",
+  "description": "The opera house doubles for Étienne’s bank.",
+  "hint": "Center the steps with the surrounding boulevards fanning out.",
+  "source": "https://movieloci.com/3001-Now-You-See-Me#snapshot-35852",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1854-Now-You-See-Me/38537-Etienne-s-Bank@thumb.webp",
+    "source": "https://movieloci.com/3001-Now-You-See-Me#snapshot-35852",
+    "credit": "Now You See Me (2013) via Movieloci",
+    "alt": "The opera house doubles for Étienne’s bank.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1854-Now-You-See-Me/1420633132-2196@thumb.webp",
+    "source": "https://movieloci.com/3001-Now-You-See-Me#snapshot-35852",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place de l’Opéra in Paris."
+  },
+  "imdb": "tt1670345",
+  "cue": {
+    "time": "00:19:23",
+    "source": "https://movieloci.com/3001-Now-You-See-Me#snapshot-35852"
+  }
+}

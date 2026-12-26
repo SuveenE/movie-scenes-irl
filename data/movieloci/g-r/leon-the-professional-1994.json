@@ -1,0 +1,34 @@
+{
+  "id": "leon-the-professional-1994",
+  "film": "Léon: The Professional",
+  "year": 1994,
+  "place": "East 97th Street",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.78735,
+  "lon": -73.952227,
+  "scene": "The milk run",
+  "description": "Léon returns from buying milk.",
+  "hint": "Follow the pavement toward the storefront with a walker at left.",
+  "source": "https://movieloci.com/3597-Leon#snapshot-43805",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2168-Leon/47189-Leon-s-appartment@thumb.webp",
+    "source": "https://movieloci.com/3597-Leon#snapshot-43805",
+    "credit": "Léon: The Professional (1994) via Movieloci",
+    "alt": "Léon returns from buying milk.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2168-Leon/1460991993-2196@thumb.webp",
+    "source": "https://movieloci.com/3597-Leon#snapshot-43805",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "East 97th Street in New York."
+  },
+  "imdb": "tt0110413",
+  "cue": {
+    "time": "00:10:22",
+    "source": "https://movieloci.com/3597-Leon#snapshot-43805"
+  }
+}

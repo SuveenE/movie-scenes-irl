@@ -1,0 +1,34 @@
+{
+  "id": "rolling-to-you-2018",
+  "film": "Rolling to You",
+  "year": 2018,
+  "place": "Rudolfinum",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.089277,
+  "lon": 14.414489,
+  "scene": "A concert in Prague",
+  "description": "Jocelyn arranges a surprise at a concert hall overlooking Jan Palach Square.",
+  "hint": "Look across the square at dusk. Align the entrance just right of center and leave the long side wall visible on the left.",
+  "source": "https://movieloci.com/5996-Rolling-to-You#snapshot-82163",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3199-Tout-le-monde-debout/89383-Koncertni-sal@thumb.webp",
+    "source": "https://movieloci.com/5996-Rolling-to-You#snapshot-82163",
+    "credit": "Rolling to You (2018) via Movieloci",
+    "alt": "Jocelyn arranges a surprise at a concert hall overlooking Jan Palach Square.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3199-Tout-le-monde-debout/1596305429-226@thumb.webp",
+    "source": "https://movieloci.com/5996-Rolling-to-You#snapshot-82163",
+    "credit": "Milsn · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rudolfinum in Prague."
+  },
+  "imdb": "tt6838702",
+  "cue": {
+    "time": "00:44:00",
+    "source": "https://movieloci.com/5996-Rolling-to-You#snapshot-82163"
+  }
+}

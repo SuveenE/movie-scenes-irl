@@ -1,0 +1,34 @@
+{
+  "id": "love-wedding-repeat-2020",
+  "film": "Love Wedding Repeat",
+  "year": 2020,
+  "place": "Terrazza del Pincio",
+  "city": "Rome",
+  "country": "Italy",
+  "lat": 41.911037,
+  "lon": 12.478112,
+  "scene": "A wedding in Rome",
+  "description": "A high view establishes Rome with the obelisk of Piazza del Popolo in the foreground.",
+  "hint": "From the terrace, center the obelisk between the two curving sides of the square. Tilt down until the horizon nearly touches the top.",
+  "source": "https://movieloci.com/7353-Love-Wedding-Repeat#snapshot-100043",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3595-Love-Wedding-Repeat/109244-Mesto@thumb.webp",
+    "source": "https://movieloci.com/7353-Love-Wedding-Repeat#snapshot-100043",
+    "credit": "Love Wedding Repeat (2020) via Movieloci",
+    "alt": "A high view establishes Rome with the obelisk of Piazza del Popolo in the foreground.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3595-Love-Wedding-Repeat/1619545459-20@thumb.webp",
+    "source": "https://movieloci.com/7353-Love-Wedding-Repeat#snapshot-100043",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Terrazza del Pincio in Rome."
+  },
+  "imdb": "tt5096470",
+  "cue": {
+    "time": "00:05:37",
+    "source": "https://movieloci.com/7353-Love-Wedding-Repeat#snapshot-100043"
+  }
+}

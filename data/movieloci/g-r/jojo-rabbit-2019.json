@@ -1,0 +1,34 @@
+{
+  "id": "jojo-rabbit-2019",
+  "film": "Jojo Rabbit",
+  "year": 2019,
+  "place": "Chelčického náměstí",
+  "city": "Žatec",
+  "country": "Czechia",
+  "lat": 50.329798,
+  "lon": 13.546471,
+  "scene": "Jojo runs through town",
+  "description": "Jojo races past a line of people in a sloping square.",
+  "hint": "Look down the slope along the left façade. Place a runner on the right third and keep the far rooftops visible.",
+  "source": "https://movieloci.com/7082-Jojo-Rabbit#snapshot-98553",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3496-Jojo-Rabbit/107452-Mestecko@thumb.webp",
+    "source": "https://movieloci.com/7082-Jojo-Rabbit#snapshot-98553",
+    "credit": "Jojo Rabbit (2019) via Movieloci",
+    "alt": "Jojo races past a line of people in a sloping square.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3496-Jojo-Rabbit/1586763830-6187@thumb.webp",
+    "source": "https://movieloci.com/7082-Jojo-Rabbit#snapshot-98553",
+    "credit": "vítek · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Chelčického náměstí in Žatec."
+  },
+  "imdb": "tt2584384",
+  "cue": {
+    "time": "00:03:23",
+    "source": "https://movieloci.com/7082-Jojo-Rabbit#snapshot-98553"
+  }
+}

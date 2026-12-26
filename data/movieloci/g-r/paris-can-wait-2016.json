@@ -1,0 +1,34 @@
+{
+  "id": "paris-can-wait-2016",
+  "film": "Paris Can Wait",
+  "year": 2016,
+  "place": "Pont du Gard",
+  "city": "Vers-Pont-du-Gard",
+  "country": "France",
+  "lat": 43.948149,
+  "lon": 4.53497,
+  "scene": "A Roman detour",
+  "description": "Jacques shows Anne the Roman aqueduct.",
+  "hint": "Frame two visitors beneath the staggered rows of arches.",
+  "source": "https://movieloci.com/4424-Paris-can-wait#snapshot-58333",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2518-Paris-can-wait/63302-Stary-most@thumb.webp",
+    "source": "https://movieloci.com/4424-Paris-can-wait#snapshot-58333",
+    "credit": "Paris Can Wait (2016) via Movieloci",
+    "alt": "Jacques shows Anne the Roman aqueduct.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2518-Paris-can-wait/1507482055-6166@thumb.webp",
+    "source": "https://movieloci.com/4424-Paris-can-wait#snapshot-58333",
+    "credit": "Fajolo · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Pont du Gard in Vers-Pont-du-Gard."
+  },
+  "imdb": "tt4429194",
+  "cue": {
+    "time": "00:16:58",
+    "source": "https://movieloci.com/4424-Paris-can-wait#snapshot-58333"
+  }
+}

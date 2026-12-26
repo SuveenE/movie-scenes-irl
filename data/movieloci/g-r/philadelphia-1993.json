@@ -1,0 +1,34 @@
+{
+  "id": "philadelphia-1993",
+  "film": "Philadelphia",
+  "year": 1993,
+  "place": "City Hall",
+  "city": "Philadelphia",
+  "country": "United States",
+  "lat": 39.9525,
+  "lon": -75.164444,
+  "scene": "The clock tower",
+  "description": "The clock tower appears in a city establishing shot.",
+  "hint": "Center the spire between the office blocks from a public sidewalk.",
+  "source": "https://movieloci.com/60-Philadelphia#snapshot-257",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/26-Philadelphia/327-Hlavni-soud@thumb.webp",
+    "source": "https://movieloci.com/60-Philadelphia#snapshot-257",
+    "credit": "Philadelphia (1993) via Movieloci",
+    "alt": "The clock tower appears in a city establishing shot.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/26-Philadelphia/1726436473-7555@thumb.webp",
+    "source": "https://movieloci.com/60-Philadelphia#snapshot-257",
+    "credit": "PetrJust · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "City Hall in Philadelphia."
+  },
+  "imdb": "tt0107818",
+  "cue": {
+    "time": "00:03:31",
+    "source": "https://movieloci.com/60-Philadelphia#snapshot-257"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "goldfinger-1964",
+  "film": "Goldfinger",
+  "year": 1964,
+  "place": "Hôtel Belvédère, Furka Pass",
+  "city": "Oberwald",
+  "country": "Switzerland",
+  "lat": 46.575316,
+  "lon": 8.390862,
+  "scene": "A mountain drive",
+  "description": "Goldfinger drives into the mountains.",
+  "hint": "From a designated viewpoint, keep the hotel below the glacier.",
+  "source": "https://movieloci.com/2386-Goldfinger#snapshot-28145",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1439-Goldfinger/29539-Svycarsko@thumb.webp",
+    "source": "https://movieloci.com/2386-Goldfinger#snapshot-28145",
+    "credit": "Goldfinger (1964) via Movieloci",
+    "alt": "Goldfinger drives into the mountains.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1439-Goldfinger/1403614176-3884@thumb.webp",
+    "source": "https://movieloci.com/2386-Goldfinger#snapshot-28145",
+    "credit": "MrLocation · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Hôtel Belvédère, Furka Pass in Oberwald."
+  },
+  "imdb": "tt0058150",
+  "caution": "Check current pass conditions before traveling and use a designated stopping area.",
+  "cue": {
+    "time": "00:33:04",
+    "source": "https://movieloci.com/2386-Goldfinger#snapshot-28145"
+  }
+}

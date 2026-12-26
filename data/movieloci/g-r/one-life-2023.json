@@ -1,0 +1,35 @@
+{
+  "id": "one-life-2023",
+  "film": "One Life",
+  "year": 2023,
+  "place": "Prague Main Station",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.083206,
+  "lon": 14.435244,
+  "scene": "Children at the station",
+  "description": "Trevor Chadwick leads a group of children through the historic railway station.",
+  "hint": "From the edge of the public hall, use the tall arched windows as a backdrop. Keep the children’s route clear and use your own group as subjects.",
+  "source": "https://movieloci.com/11967-One-Life#snapshot-151227",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4767-One-Life/165873-Trevor-s-detmi@thumb.webp",
+    "source": "https://movieloci.com/11967-One-Life#snapshot-151227",
+    "credit": "One Life (2023) via Movieloci",
+    "alt": "Trevor Chadwick leads a group of children through the historic railway station.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4767-One-Life/1773173677-5162@thumb.webp",
+    "source": "https://movieloci.com/11967-One-Life#snapshot-151227",
+    "credit": "Ladislav2 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Prague Main Station in Prague."
+  },
+  "imdb": "tt13097932",
+  "cue": {
+    "time": "00:43:27",
+    "source": "https://movieloci.com/11967-One-Life#snapshot-151227"
+  },
+  "filesOnly": true
+}

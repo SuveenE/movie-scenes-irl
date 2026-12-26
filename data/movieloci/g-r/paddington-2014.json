@@ -1,0 +1,34 @@
+{
+  "id": "paddington-2014",
+  "film": "Paddington",
+  "year": 2014,
+  "place": "Natural History Museum",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.495591,
+  "lon": -0.176165,
+  "scene": "The explorer’s daughter",
+  "description": "The explorer’s daughter works at the museum.",
+  "hint": "Shoot across the façade at dusk with the arched entrance on the right.",
+  "source": "https://movieloci.com/5055-Paddington#snapshot-68198",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2756-Paddington/74228-Museum@thumb.webp",
+    "source": "https://movieloci.com/5055-Paddington#snapshot-68198",
+    "credit": "Paddington (2014) via Movieloci",
+    "alt": "The explorer’s daughter works at the museum.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2756-Paddington/1559766955-2196@thumb.webp",
+    "source": "https://movieloci.com/5055-Paddington#snapshot-68198",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Natural History Museum in London."
+  },
+  "imdb": "tt1109624",
+  "cue": {
+    "time": "00:29:09",
+    "source": "https://movieloci.com/5055-Paddington#snapshot-68198"
+  }
+}

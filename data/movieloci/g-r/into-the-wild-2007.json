@@ -1,0 +1,34 @@
+{
+  "id": "into-the-wild-2007",
+  "film": "Into the Wild",
+  "year": 2007,
+  "place": "Hoover Dam",
+  "city": "Boulder City",
+  "country": "United States",
+  "lat": 36.012949,
+  "lon": -114.73524,
+  "scene": "Heading west",
+  "description": "Chris passes the dam on his journey west.",
+  "hint": "Use an approved lookout to align the intake towers against the water.",
+  "source": "https://movieloci.com/2858-Into-the-Wild#snapshot-34339",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1761-Into-the-Wild/36769-The-Hydroelectric-Power-Station@thumb.webp",
+    "source": "https://movieloci.com/2858-Into-the-Wild#snapshot-34339",
+    "credit": "Into the Wild (2007) via Movieloci",
+    "alt": "Chris passes the dam on his journey west.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1761-Into-the-Wild/1725932347-13256@thumb.webp",
+    "source": "https://movieloci.com/2858-Into-the-Wild#snapshot-34339",
+    "credit": "Sazinka · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Hoover Dam in Boulder City."
+  },
+  "imdb": "tt0758758",
+  "cue": {
+    "time": "01:02:52",
+    "source": "https://movieloci.com/2858-Into-the-Wild#snapshot-34339"
+  }
+}

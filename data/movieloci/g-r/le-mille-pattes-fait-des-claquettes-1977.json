@@ -1,0 +1,34 @@
+{
+  "id": "le-mille-pattes-fait-des-claquettes-1977",
+  "film": "Le mille-pattes fait des claquettes",
+  "year": 1977,
+  "place": "Relais Saint-Laurent",
+  "city": "Chevreuse",
+  "country": "France",
+  "lat": 48.719888,
+  "lon": 2.002386,
+  "scene": "Looking for charcoal",
+  "description": "The men stop in search of charcoal.",
+  "hint": "Frame the sign between the upper and lower windows.",
+  "source": "https://movieloci.com/4850-Le-mille-pattes-fait-des-claquettes#snapshot-64117",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2658-Le-mille-pattes-fait-des-claquettes/69382-Auberge-Des-Ronnelles@thumb.webp",
+    "source": "https://movieloci.com/4850-Le-mille-pattes-fait-des-claquettes#snapshot-64117",
+    "credit": "Le mille-pattes fait des claquettes (1977) via Movieloci",
+    "alt": "The men stop in search of charcoal.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2658-Le-mille-pattes-fait-des-claquettes/1666872692-20@thumb.webp",
+    "source": "https://movieloci.com/4850-Le-mille-pattes-fait-des-claquettes#snapshot-64117",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Relais Saint-Laurent in Chevreuse."
+  },
+  "imdb": "tt0254571",
+  "cue": {
+    "time": "00:34:12",
+    "source": "https://movieloci.com/4850-Le-mille-pattes-fait-des-claquettes#snapshot-64117"
+  }
+}

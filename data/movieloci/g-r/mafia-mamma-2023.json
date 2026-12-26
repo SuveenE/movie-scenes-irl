@@ -1,0 +1,34 @@
+{
+  "id": "mafia-mamma-2023",
+  "film": "Mafia Mamma",
+  "year": 2023,
+  "place": "Ponte Sant’Angelo",
+  "city": "Rome",
+  "country": "Italy",
+  "lat": 41.901919,
+  "lon": 12.466425,
+  "scene": "A date on the bridge",
+  "description": "Kristin strolls past the statues on the way to Castel Sant’Angelo.",
+  "hint": "Face the castle from the pedestrian bridge. Set the couple on the left third and let the statues lead toward the round tower.",
+  "source": "https://movieloci.com/11837-Mafia-Mamma#snapshot-136353",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4733-Mafia-Mamma/150297-Rande@thumb.webp",
+    "source": "https://movieloci.com/11837-Mafia-Mamma#snapshot-136353",
+    "credit": "Mafia Mamma (2023) via Movieloci",
+    "alt": "Kristin strolls past the statues on the way to Castel Sant’Angelo.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4733-Mafia-Mamma/1746491088-2843@thumb.webp",
+    "source": "https://movieloci.com/11837-Mafia-Mamma#snapshot-136353",
+    "credit": "jureff · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Ponte Sant’Angelo in Rome."
+  },
+  "imdb": "tt13923456",
+  "cue": {
+    "time": "01:04:15",
+    "source": "https://movieloci.com/11837-Mafia-Mamma#snapshot-136353"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "police-academy-1984",
+  "film": "Police Academy",
+  "year": 1984,
+  "place": "Wellington Street West",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.645994,
+  "lon": -79.385909,
+  "scene": "A parking dispute",
+  "description": "Mahoney argues with a driver about parking.",
+  "hint": "Place two facing profiles against the office blocks.",
+  "source": "https://movieloci.com/2586-Police-Academy#snapshot-30937",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1590-Police-Academy/32758-Parkoviste@thumb.webp",
+    "source": "https://movieloci.com/2586-Police-Academy#snapshot-30937",
+    "credit": "Police Academy (1984) via Movieloci",
+    "alt": "Mahoney argues with a driver about parking.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1590-Police-Academy/1468857194-197@thumb.webp",
+    "source": "https://movieloci.com/2586-Police-Academy#snapshot-30937",
+    "credit": "georgecuthbert · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Wellington Street West in Toronto."
+  },
+  "imdb": "tt0087928",
+  "cue": {
+    "time": "00:04:05",
+    "source": "https://movieloci.com/2586-Police-Academy#snapshot-30937"
+  }
+}

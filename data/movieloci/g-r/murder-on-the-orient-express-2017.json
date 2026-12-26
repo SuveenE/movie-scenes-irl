@@ -1,0 +1,34 @@
+{
+  "id": "murder-on-the-orient-express-2017",
+  "film": "Murder on the Orient Express",
+  "year": 2017,
+  "place": "Fort St Elmo",
+  "city": "Valletta",
+  "country": "Malta",
+  "lat": 35.901453,
+  "lon": 14.518699,
+  "scene": "Waiting for the boat",
+  "description": "Two men stand against a sunlit view of the Grand Harbour as Poirot prepares to travel.",
+  "hint": "From an accessible arch facing the harbour, meter for the sky. Leave the two people in silhouette with the far shore between them.",
+  "source": "https://movieloci.com/10541-Murder-on-the-Orient-Express#snapshot-130761",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4564-Murder-on-the-Orient-Express/144037-Interview@thumb.webp",
+    "source": "https://movieloci.com/10541-Murder-on-the-Orient-Express#snapshot-130761",
+    "credit": "Murder on the Orient Express (2017) via Movieloci",
+    "alt": "Two men stand against a sunlit view of the Grand Harbour as Poirot prepares to travel.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4564-Murder-on-the-Orient-Express/1689248020-7555@thumb.webp",
+    "source": "https://movieloci.com/10541-Murder-on-the-Orient-Express#snapshot-130761",
+    "credit": "PetrJust · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Fort St Elmo in Valletta."
+  },
+  "imdb": "tt3402236",
+  "cue": {
+    "time": "00:08:09",
+    "source": "https://movieloci.com/10541-Murder-on-the-Orient-Express#snapshot-130761"
+  }
+}

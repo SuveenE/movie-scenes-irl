@@ -1,0 +1,34 @@
+{
+  "id": "one-day-2011",
+  "film": "One Day",
+  "year": 2011,
+  "place": "Promenade de la Duchesse Anne",
+  "city": "Dinan",
+  "country": "France",
+  "lat": 48.453695,
+  "lon": -2.0397,
+  "scene": "A trip to Brittany",
+  "description": "Dexter and Emma visit Brittany.",
+  "hint": "From the public walk, frame the bridge above the green valley.",
+  "source": "https://movieloci.com/4930-One-Day#snapshot-65497",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2688-One-Day/70947-Most@thumb.webp",
+    "source": "https://movieloci.com/4930-One-Day#snapshot-65497",
+    "credit": "One Day (2011) via Movieloci",
+    "alt": "Dexter and Emma visit Brittany.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2688-One-Day/1756375991-9941@thumb.webp",
+    "source": "https://movieloci.com/4930-One-Day#snapshot-65497",
+    "credit": "Mário · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Promenade de la Duchesse Anne in Dinan."
+  },
+  "imdb": "tt1563738",
+  "cue": {
+    "time": "00:16:42",
+    "source": "https://movieloci.com/4930-One-Day#snapshot-65497"
+  }
+}

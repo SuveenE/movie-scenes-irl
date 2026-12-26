@@ -1,0 +1,34 @@
+{
+  "id": "lucy-2014",
+  "film": "Lucy",
+  "year": 2014,
+  "place": "Louvre Pyramid",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.861507,
+  "lon": 2.335642,
+  "scene": "Reflections at night",
+  "description": "A night view catches the glass pyramid reflected in the water.",
+  "hint": "Lower the camera to include the full reflection beneath the pyramid.",
+  "source": "https://movieloci.com/3186-Lucy#snapshot-37999",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1950-Lucy/40935-A-Glass-Building@thumb.webp",
+    "source": "https://movieloci.com/3186-Lucy#snapshot-37999",
+    "credit": "Lucy (2014) via Movieloci",
+    "alt": "A night view catches the glass pyramid reflected in the water.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1950-Lucy/1632513207-11305@thumb.webp",
+    "source": "https://movieloci.com/3186-Lucy#snapshot-37999",
+    "credit": "Jarina 64 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Louvre Pyramid in Paris."
+  },
+  "imdb": "tt2872732",
+  "cue": {
+    "time": "00:17:16",
+    "source": "https://movieloci.com/3186-Lucy#snapshot-37999"
+  }
+}

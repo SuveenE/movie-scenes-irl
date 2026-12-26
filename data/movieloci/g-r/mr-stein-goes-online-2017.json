@@ -1,0 +1,34 @@
+{
+  "id": "mr-stein-goes-online-2017",
+  "film": "Mr. Stein Goes Online",
+  "year": 2017,
+  "place": "Cinquantenaire Arcade",
+  "city": "Brussels",
+  "country": "Belgium",
+  "lat": 50.838031,
+  "lon": 4.404923,
+  "scene": "The road into Brussels",
+  "description": "The triumphal arch appears above the tree-lined approach to the city.",
+  "hint": "Use the public park path to frame the middle arch between the trees. Keep the quadriga clear of the top edge.",
+  "source": "https://movieloci.com/7454-Mr-Stein-Goes-Online#snapshot-101148",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3630-Un-Profil-pour-deux/110584-Prijezd@thumb.webp",
+    "source": "https://movieloci.com/7454-Mr-Stein-Goes-Online#snapshot-101148",
+    "credit": "Mr. Stein Goes Online (2017) via Movieloci",
+    "alt": "The triumphal arch appears above the tree-lined approach to the city.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3630-Un-Profil-pour-deux/1756723287-9941@thumb.webp",
+    "source": "https://movieloci.com/7454-Mr-Stein-Goes-Online#snapshot-101148",
+    "credit": "Mário · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Cinquantenaire Arcade in Brussels."
+  },
+  "imdb": "tt4693612",
+  "cue": {
+    "time": "00:37:14",
+    "source": "https://movieloci.com/7454-Mr-Stein-Goes-Online#snapshot-101148"
+  }
+}

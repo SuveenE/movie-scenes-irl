@@ -1,0 +1,30 @@
+{
+  "id": "knock-off-1998",
+  "film": "Knock Off",
+  "year": 1998,
+  "place": "Tian Tan Buddha",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "lat": 22.253985,
+  "lon": 113.904984,
+  "scene": "A confrontation at the monument",
+  "description": "Marcus and Tommy confront the threat at the monument.",
+  "hint": "Aim upward from the terrace with two profiles below the statue.",
+  "source": "https://movieloci.com/4287-Knock-Off#snapshot-56419",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2458-Knock-Off/61172-Marcus-and-Tommy-in-fron-of-Budda@thumb.webp",
+    "source": "https://movieloci.com/4287-Knock-Off#snapshot-56419",
+    "credit": "Knock Off (1998) via Movieloci",
+    "alt": "Marcus and Tommy confront the threat at the monument.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2458-Knock-Off/1496940637-6057@thumb.webp",
+    "source": "https://movieloci.com/4287-Knock-Off#snapshot-56419",
+    "credit": "FilmDuka · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Tian Tan Buddha in Hong Kong."
+  },
+  "imdb": "tt0120724"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "now-where-did-the-seventh-company-get-to-1973",
+  "film": "Now Where Did the Seventh Company Get to?",
+  "year": 1973,
+  "place": "Cerny airfield",
+  "city": "Cerny",
+  "country": "France",
+  "lat": 48.496973,
+  "lon": 2.340155,
+  "scene": "The captain’s orders",
+  "description": "The captain receives his orders in the makeshift headquarters.",
+  "hint": "With permission, face the row of arched windows across the tables.",
+  "source": "https://movieloci.com/3638-Now-Where-Did-the-Seventh-Company-Get-to#snapshot-44194",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2201-Mais-ou-est-donc-passee-la-septieme-compagnie-/47716-Velitelstvi@thumb.webp",
+    "source": "https://movieloci.com/3638-Now-Where-Did-the-Seventh-Company-Get-to#snapshot-44194",
+    "credit": "Now Where Did the Seventh Company Get to? (1973) via Movieloci",
+    "alt": "The captain receives his orders in the makeshift headquarters.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2201-Mais-ou-est-donc-passee-la-septieme-compagnie-/1474704825-20@thumb.webp",
+    "source": "https://movieloci.com/3638-Now-Where-Did-the-Seventh-Company-Get-to#snapshot-44194",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Cerny airfield in Cerny."
+  },
+  "imdb": "tt0070356",
+  "cue": {
+    "time": "00:05:37",
+    "source": "https://movieloci.com/3638-Now-Where-Did-the-Seventh-Company-Get-to#snapshot-44194"
+  }
+}

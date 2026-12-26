@@ -1,0 +1,34 @@
+{
+  "id": "marie-antoinette-2006",
+  "film": "Marie Antoinette",
+  "year": 2006,
+  "place": "Petit Trianon",
+  "city": "Versailles",
+  "country": "France",
+  "lat": 48.815417,
+  "lon": 2.108661,
+  "scene": "The queen’s retreat",
+  "description": "Marie Antoinette walks through the gardens with the Petit Trianon rising behind the party.",
+  "hint": "Face the garden façade from beyond the steps. Center the upper windows and keep the people in the lower half.",
+  "source": "https://movieloci.com/9758-Marie-Antoinette#snapshot-125998",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4291-Marie-Antoinette/138676-Darek-od-Ludvika@thumb.webp",
+    "source": "https://movieloci.com/9758-Marie-Antoinette#snapshot-125998",
+    "credit": "Marie Antoinette (2006) via Movieloci",
+    "alt": "Marie Antoinette walks through the gardens with the Petit Trianon rising behind the party.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4291-Marie-Antoinette/1696824484-7555@thumb.webp",
+    "source": "https://movieloci.com/9758-Marie-Antoinette#snapshot-125998",
+    "credit": "PetrJust · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Petit Trianon in Versailles."
+  },
+  "imdb": "tt0422720",
+  "cue": {
+    "time": "01:18:16",
+    "source": "https://movieloci.com/9758-Marie-Antoinette#snapshot-125998"
+  }
+}

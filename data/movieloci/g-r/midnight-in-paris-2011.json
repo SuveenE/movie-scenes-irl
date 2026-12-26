@@ -1,0 +1,34 @@
+{
+  "id": "midnight-in-paris-2011",
+  "film": "Midnight in Paris",
+  "year": 2011,
+  "place": "Place de la Concorde",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.865353,
+  "lon": 2.320852,
+  "scene": "Morning in Paris",
+  "description": "Morning light falls on the fountain in the opening montage.",
+  "hint": "Place the fountain left of the distant colonnade.",
+  "source": "https://movieloci.com/1775-Midnight-in-Paris#snapshot-20385",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1025-Midnight-in-Paris/21133-Morning-in-Paris@thumb.webp",
+    "source": "https://movieloci.com/1775-Midnight-in-Paris#snapshot-20385",
+    "credit": "Midnight in Paris (2011) via Movieloci",
+    "alt": "Morning light falls on the fountain in the opening montage.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1025-Midnight-in-Paris/1383378233-2196@thumb.webp",
+    "source": "https://movieloci.com/1775-Midnight-in-Paris#snapshot-20385",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place de la Concorde in Paris."
+  },
+  "imdb": "tt1605783",
+  "cue": {
+    "time": "00:01:45",
+    "source": "https://movieloci.com/1775-Midnight-in-Paris#snapshot-20385"
+  }
+}

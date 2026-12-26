@@ -1,0 +1,30 @@
+{
+  "id": "hostel-2005",
+  "film": "Hostel",
+  "year": 2005,
+  "place": "Rybářská",
+  "city": "Český Krumlov",
+  "country": "Czechia",
+  "lat": 48.812294,
+  "lon": 14.313126,
+  "scene": "Across the mill stream",
+  "description": "The scene looks across the river toward the old mill buildings.",
+  "hint": "Center the roof peaks above the riverbank.",
+  "source": "https://movieloci.com/1556-Hostel#snapshot-17845",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/843-Hostel/18341-Most-ve-meste@thumb.webp",
+    "source": "https://movieloci.com/1556-Hostel#snapshot-17845",
+    "credit": "Hostel (2005) via Movieloci",
+    "alt": "The scene looks across the river toward the old mill buildings.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/843-Hostel/1334693917-298@thumb.webp",
+    "source": "https://movieloci.com/1556-Hostel#snapshot-17845",
+    "credit": "milhaushb · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rybářská in Český Krumlov."
+  },
+  "imdb": "tt0450278"
+}

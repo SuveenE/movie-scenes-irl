@@ -1,0 +1,34 @@
+{
+  "id": "roman-holiday-1953",
+  "film": "Roman Holiday",
+  "year": 1953,
+  "place": "St. Peter’s Square",
+  "city": "Vatican City",
+  "country": "Vatican City",
+  "lat": 41.902222,
+  "lon": 12.457222,
+  "scene": "A royal visit",
+  "description": "A broadcast introduces the princess’s visit to Rome.",
+  "hint": "Leave space across the paving under the dome and colonnade.",
+  "source": "https://movieloci.com/1225-Roman-Holiday#snapshot-13424",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/583-Roman-Holiday/13902-Namesti@thumb.webp",
+    "source": "https://movieloci.com/1225-Roman-Holiday#snapshot-13424",
+    "credit": "Roman Holiday (1953) via Movieloci",
+    "alt": "A broadcast introduces the princess’s visit to Rome.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/583-Roman-Holiday/1609536374-20@thumb.webp",
+    "source": "https://movieloci.com/1225-Roman-Holiday#snapshot-13424",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "St Peter’s Square in Vatican City."
+  },
+  "imdb": "tt0046250",
+  "cue": {
+    "time": "00:02:15",
+    "source": "https://movieloci.com/1225-Roman-Holiday#snapshot-13424"
+  }
+}

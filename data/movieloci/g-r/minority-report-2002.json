@@ -1,0 +1,34 @@
+{
+  "id": "minority-report-2002",
+  "film": "Minority Report",
+  "year": 2002,
+  "place": "Ronald Reagan Building",
+  "city": "Washington, DC",
+  "country": "United States",
+  "lat": 38.893824,
+  "lon": -77.030188,
+  "scene": "Precrime headquarters",
+  "description": "Anderton heads to Precrime headquarters.",
+  "hint": "Look through the dark arch toward the curved courtyard.",
+  "source": "https://movieloci.com/4117-Minority-Report#snapshot-52901",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2379-Minority-Report/57160-The-Square@thumb.webp",
+    "source": "https://movieloci.com/4117-Minority-Report#snapshot-52901",
+    "credit": "Minority Report (2002) via Movieloci",
+    "alt": "Anderton heads to Precrime headquarters.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2379-Minority-Report/1499818093-197@thumb.webp",
+    "source": "https://movieloci.com/4117-Minority-Report#snapshot-52901",
+    "credit": "georgecuthbert · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Ronald Reagan Building in Washington, DC."
+  },
+  "imdb": "tt0181689",
+  "cue": {
+    "time": "00:21:26",
+    "source": "https://movieloci.com/4117-Minority-Report#snapshot-52901"
+  }
+}
