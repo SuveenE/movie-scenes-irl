@@ -1,0 +1,48 @@
+{
+  "id": "raise-the-red-lantern-1991",
+  "film": "Raise the Red Lantern",
+  "year": 1991,
+  "imdb": "tt0101640",
+  "credits": {
+    "cinematography": [
+      "Zhao Fei"
+    ],
+    "production": [
+      "Era International",
+      "China Film Co-Production Corporation"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raise_the_Red_Lantern"
+    ]
+  },
+  "country": "China",
+  "city": "Qi County",
+  "place": "Qiao Family Compound",
+  "lat": 37.40607222,
+  "lon": 112.42998056,
+  "scene": "The courtyard from the rooftops",
+  "description": "Two bearers carry a long row of red lanterns between sloping tiled roofs.",
+  "analysis": "The warm roofs fill most of the picture. A narrow stripe of courtyard remains in the middle, so every bright red dot in the procession is easy to follow.",
+  "hint": "Use a permitted visitor viewpoint overlooking a courtyard if available. Aim down the centre between the eaves and keep both roof edges equally far from the frame sides. Look for a small red accent near the central doorway.",
+  "caution": "Stay on marked public routes and never climb roofs or walls. Use a ground-level doorway for a variation when an elevated view is unavailable.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://metatake.net/film/locations/raise-the-red-lantern-1991",
+  "metatake": "raise-the-red-lantern-1991",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_hfoy580zaxrf/i/419_cd9yb8_650.jpg",
+    "source": "https://genery.io/title/raise-the-red-lantern-1991",
+    "credit": "Raise the Red Lantern (1991) · Genery",
+    "kind": "frame",
+    "alt": "Two bearers carry a long row of red lanterns between sloping tiled roofs."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Qiao_Family_Compound%2C_Jinyiyuan.JPG/960px-Qiao_Family_Compound%2C_Jinyiyuan.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Qiao_Family_Compound,_Jinyiyuan.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Underbar dk · Wikimedia Commons",
+    "alt": "Red lanterns hang beneath tiled eaves on opposite sides of a narrow courtyard at the Qiao Family Compound.",
+    "note": "The photograph looks down a courtyard at walking height. The high camera in the film hides the walls behind the roofs. The precise courtyard is unconfirmed."
+  }
+}

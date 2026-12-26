@@ -51,7 +51,13 @@ Seven more films moved from this list into [guides](../data/chart/). *I Swear* s
 
 Five titles still need a match. The Dilli Haat image from *12th Fail* was a photograph of a laptop screen. We could not verify the exact lake in *Children of Heaven*, the stretch of beach in *Maharaja* or the ferry crossing in the 2015 Hindi *Drishyam*. For *Gangs of Wasseypur*, a published disc review has frames but the venue for an individual shot still needs checking.
 
-The [739 film requests](../research/films.json) include 737 gallery or comparison links and two trailer links. For 502 films we also have a tentative filming location. The location and gallery are independent leads. Neither proves that a particular shot shows that place. We matched publisher records by title and release year, checked IDs against the atlas and screened for animation using film type and genre metadata. Some links were found through publisher indexes. We have not checked every image on those sites.
+### Checking the 850 film requests
+
+A title and a venue can both be right while the frame shows a different place. For [Death in Venice](../data/world/death-in-venice-1971.json), the hotel was a lead. The domes and the tower on the point in the frame identify the waterfront at Punta della Dogana. The guide points to that view and explains where to look back across the water.
+
+Prioritize comparisons that show the same viewpoint, such as [Jules and Jim](../data/world/jules-and-jim-1962.json). Compare fixed features like the openings in the railings, the line of the horizon and the buildings on either side. If the surviving photo shows the approach or another part of the site, choose **Context** and explain what the visitor will still have to find. Leave the film in research when the shot or the venue is uncertain. Check each new guide in the built site with `npm run check:pairs -- <scene-id>`. A successful image load only confirms availability.
+
+The [704 film requests](../research/films.json) include 702 gallery or comparison links and two trailer links. For 473 films we also have a tentative filming location. The location and gallery are independent leads. Neither proves that a particular shot shows that place. We matched publisher records by title and release year, checked IDs against the atlas and screened for animation using film type and genre metadata. Some links were found through publisher indexes. We have not checked every image on those sites.
 
 1. Match the release and cut. Find a frame with recognizable landmarks and record the source and timing if known.
 2. Verify the real filming site independently of the story. Check rooflines, doorways and sightlines against a separately credited location photo.

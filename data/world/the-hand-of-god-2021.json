@@ -1,0 +1,47 @@
+{
+  "id": "the-hand-of-god-2021",
+  "film": "The Hand of God",
+  "year": 2021,
+  "imdb": "tt12680684",
+  "credits": {
+    "cinematography": [
+      "Daria D'Antonio"
+    ],
+    "production": [
+      "The Apartment Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hand_of_God_(film)"
+    ]
+  },
+  "city": "Naples",
+  "country": "Italy",
+  "place": "Galleria Umberto I",
+  "lat": 40.838519,
+  "lon": 14.249302,
+  "scene": "A solitary walk through the Galleria",
+  "description": "A woman with a handbag walks towards the centre of the Galleria Umberto I, silhouetted by shop lights against the polished floor.",
+  "analysis": "The central figure covers the point where the arcades meet. The low angle lets reflected light fill the space around her feet.",
+  "hint": "From one arm of the gallery, centre the opposite arch under the dome. Lower the phone to waist height, crop below the roof and have a friend walk towards the round floor mosaic. An evening visit brings out the reflections.",
+  "caution": "Keep shopping routes clear and respect posted photography rules. Leave space around anyone crossing the arcade.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.visitnaples.eu/en/neapolitanity/walk-naples/locations-the-hand-of-god",
+  "reference": "https://en.wikipedia.org/wiki/Galleria_Umberto_I",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_g9d3i88so2wa/i/3234_rno4vs_650.jpg",
+    "source": "https://genery.io/title/the-hand-of-god-2021",
+    "credit": "The Hand of God (2021) · Genery",
+    "kind": "frame",
+    "alt": "A woman with a handbag walks towards the centre of the Galleria Umberto I, silhouetted by shop lights against the polished floor."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/05_2023_Napoli_ITA_Galleria_Umberto_I_%2C_Emanuele_Rocco%2C_Architettura_degli_Ingegneri_Liberty_-_photo_Paolo_Villa_FO231772_privacy_correction_with_gimp.jpg/960px-05_2023_Napoli_ITA_Galleria_Umberto_I_%2C_Emanuele_Rocco%2C_Architettura_degli_Ingegneri_Liberty_-_photo_Paolo_Villa_FO231772_privacy_correction_with_gimp.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:05_2023_Napoli_ITA_Galleria_Umberto_I_,_Emanuele_Rocco,_Architettura_degli_Ingegneri_Liberty_-_photo_Paolo_Villa_FO231772_privacy_correction_with_gimp.jpg",
+    "credit": "Paolo Villa · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The glazed dome rises above the central crossing and four arms of the Galleria Umberto I.",
+    "note": "The daytime photograph shows the whole dome. The film holds on the lower arches and the reflections beneath them."
+  }
+}

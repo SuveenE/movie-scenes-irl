@@ -1,0 +1,49 @@
+{
+  "id": "the-umbrellas-of-cherbourg-1964",
+  "film": "The Umbrellas of Cherbourg",
+  "year": 1964,
+  "imdb": "tt0058450",
+  "credits": {
+    "cinematography": [
+      "Jean Rabier"
+    ],
+    "production": [
+      "Parc Film",
+      "Madeleine Films",
+      "Beta Film GmbH"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Umbrellas_of_Cherbourg"
+    ]
+  },
+  "country": "France",
+  "city": "Cherbourg-en-Cotentin",
+  "place": "Cherbourg station",
+  "lat": 49.63333333,
+  "lon": -1.62138889,
+  "scene": "The receding platform",
+  "description": "A railway worker in a white cap walks away beneath the Cherbourg sign as the train departs.",
+  "analysis": "The sign hangs so close to the camera that the frame cuts through the lettering. Further away, the converging rails and platform pull the eye past the railway worker to the station clock.",
+  "hint": "From an authorised passenger area, face along the platform with a stationary train to the right if possible. Place a friend in a light hat on the right third, walking away. Leave a clock or sign near the top of the frame.",
+  "caution": "Respect ticket requirements and keep everyone well behind the platform edge. Never lean from a moving train.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://metatake.net/film/locations/the-umbrellas-of-cherbourg-1964",
+  "metatake": "the-umbrellas-of-cherbourg-1964",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_aeqafria0lql/i/2533_jjwucn_650.jpg",
+    "source": "https://genery.io/title/the-umbrellas-of-cherbourg-1964",
+    "credit": "The Umbrellas of Cherbourg (1964) · Genery",
+    "kind": "frame",
+    "alt": "A railway worker in a white cap walks away beneath the Cherbourg sign as the train departs."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Gare_de_Cherbourg_03_05_2015_02.JPG/500px-Gare_de_Cherbourg_03_05_2015_02.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Gare_de_Cherbourg_03_05_2015_02.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "Mirek237 · Wikimedia Commons",
+    "alt": "The platform at Cherbourg runs beside a train and a line of overhead wires toward a clock.",
+    "note": "The station has changed since filming. Both shots follow the platform toward a clock, with the train on opposite sides."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "shadow-of-a-doubt-1943",
+  "film": "Shadow of a Doubt",
+  "year": 1943,
+  "imdb": "tt0036342",
+  "credits": {
+    "cinematography": [
+      "Joseph A. Valentine"
+    ],
+    "production": [
+      "Skirball Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shadow_of_a_Doubt"
+    ]
+  },
+  "country": "United States",
+  "city": "Newark",
+  "place": "Pulaski Skyway, Passaic River crossing",
+  "lat": 40.73472,
+  "lon": -74.11917,
+  "scene": "The skyway above the river",
+  "description": "Two figures sit by the water beneath the huge lattice of the Pulaski Skyway.",
+  "analysis": "The bridge enters high at the left and nearly crushes the horizon on the right. A reflection continues the pale concrete pier straight down toward the pair at the water’s edge.",
+  "hint": "Use a monochrome photo of the span and crop around the first two piers. Look for a shoreline in the lower part of the frame. To try the pose near home, seat two friends facing opposite directions beneath a distant bridge.",
+  "caution": "Use existing photographs for this industrial riverbank. Keep away from active docks, highway structures and railway land.",
+  "ease": 1,
+  "angle": "different",
+  "source": "https://en.wikipedia.org/wiki/Shadow_of_a_Doubt",
+  "filesOnly": true,
+  "reference": "https://en.wikipedia.org/wiki/Pulaski_Skyway",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_k7kwyplqcjrx/i/100_sf5pvs_650.jpg",
+    "source": "https://genery.io/title/shadow-of-a-doubt-1943",
+    "credit": "Shadow of a Doubt (1943) · Genery",
+    "kind": "frame",
+    "alt": "Two figures sit by the water beneath the huge lattice of the Pulaski Skyway."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Pulaski_Skyway_full_view.jpg/500px-Pulaski_Skyway_full_view.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pulaski_Skyway_full_view.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Jack Boucher · Wikimedia Commons",
+    "alt": "An archival aerial photograph of the Pulaski Skyway’s steel truss and concrete piers over the Passaic River.",
+    "note": "Both images show the cantilever and open panels of the concrete piers. The photograph looks down on the deck while the film looks up from the water’s edge."
+  }
+}

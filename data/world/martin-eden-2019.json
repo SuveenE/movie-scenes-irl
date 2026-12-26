@@ -1,0 +1,52 @@
+{
+  "id": "martin-eden-2019",
+  "film": "Martin Eden",
+  "year": 2019,
+  "imdb": "tt4516162",
+  "credits": {
+    "cinematography": [
+      "Alessandro Abate",
+      "Franco Di Giacomo"
+    ],
+    "production": [
+      "Avventurosa",
+      "IBC Movie",
+      "Rai Cinema",
+      "Shellac Sud",
+      "The Match Factory"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Martin_Eden_(2019_film)"
+    ]
+  },
+  "city": "Naples",
+  "country": "Italy",
+  "place": "Piazza del Plebiscito",
+  "lat": 40.836314,
+  "lon": 14.248908,
+  "scene": "A wet crossing of Piazza del Plebiscito",
+  "description": "A car and a small figure with an umbrella cross a rain-darkened square in front of San Francesco di Paola.",
+  "analysis": "The street lamp stands just left of the dome, splitting the sweep of the colonnade. A band of shiny paving reflects the sky beneath the car.",
+  "hint": "From the Royal Palace side of the square, face the basilica with its dome just right of centre. Look for a lamp to frame the left of the portico and leave the bottom quarter for the paving. Try a distant friend with an umbrella after rain.",
+  "caution": "Stay on the pedestrian square. The old traffic pattern has changed, so use the umbrella for scale and leave cars out.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://www.italyformovies.it/film-serie-tv-games/detail/6839/martin-eden",
+  "reference": "https://en.wikipedia.org/wiki/Piazza_del_Plebiscito",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_mj3jcroyg15h/i/1729_ovnat6_650.jpg",
+    "source": "https://genery.io/title/martin-eden-2019",
+    "credit": "Martin Eden (2019) · Genery",
+    "kind": "frame",
+    "alt": "A car and a small figure with an umbrella cross a rain-darkened square in front of San Francesco di Paola."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Naples%2C_Italy%2C_Piazza_del_Plebiscito%2C_The_church_of_San_Francesco_di_Paola.jpg/960px-Naples%2C_Italy%2C_Piazza_del_Plebiscito%2C_The_church_of_San_Francesco_di_Paola.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Naples,_Italy,_Piazza_del_Plebiscito,_The_church_of_San_Francesco_di_Paola.jpg",
+    "credit": "Vyacheslav Argenberg · Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "The domed basilica of San Francesco di Paola and curved colonnade across Piazza del Plebiscito.",
+    "note": "Both views face the portico from the far side of the square. Move sideways until a lamp enters the foreground."
+  }
+}

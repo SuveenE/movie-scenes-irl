@@ -1,0 +1,48 @@
+{
+  "id": "a-cure-for-wellness-2016",
+  "film": "A Cure for Wellness",
+  "year": 2016,
+  "imdb": "tt4731136",
+  "credits": {
+    "cinematography": [
+      "Bojan Bazelli"
+    ],
+    "production": [
+      "Regency Enterprises",
+      "Blind Wink Productions",
+      "New Regency Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Cure_for_Wellness"
+    ]
+  },
+  "city": "Beelitz",
+  "country": "Germany",
+  "place": "Beelitz-Heilstätten",
+  "lat": 52.2587,
+  "lon": 12.9303,
+  "source": "https://www.architecturaldigest.com/story/a-cure-for-wellness-set-design-filming-locations",
+  "scene": "The patients on the lawn",
+  "description": "White figures gather on a lawn beside a tall, red-brick sanatorium building. A line of trees disappears into the distance.",
+  "analysis": "The pointed roof on the left is almost as tall as the trees. The small figures dotted across the grass give the building its outsized scale.",
+  "hint": "On a permitted visitor route, look for the tall gable over rows of windows. Keep the brick wall on the left, let the trees fill the right and leave a clear patch of grass at the bottom.",
+  "ease": 2,
+  "angle": "context",
+  "caution": "Take a marked visitor route or a guided tour. Do not enter restricted buildings or grounds.",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_v2or2pouwx1h/i/947_k9vs1o_650.jpg",
+    "source": "https://genery.io/title/a-cure-for-wellness-2016",
+    "credit": "A Cure for Wellness (2016) · Genery",
+    "kind": "frame",
+    "alt": "White figures gather on a lawn beside a tall, red-brick sanatorium building. A line of trees disappears into the distance."
+  },
+  "placeView": {
+    "credit": "Bildarbeiter ( talk ) · Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Beelitz-Heilstaetten-Sanatorium.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Beelitz-Heilstaetten-Sanatorium.jpg/960px-Beelitz-Heilstaetten-Sanatorium.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A brick ward building at Beelitz-Heilstätten with a stepped gable, tall windows and a row of trees.",
+    "note": "The picture shows the architecture of the complex. The film uses more than one site to create the clinic. The exact lawn is unconfirmed."
+  }
+}

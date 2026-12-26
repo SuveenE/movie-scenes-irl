@@ -1,0 +1,48 @@
+{
+  "id": "the-wrestler-2008",
+  "film": "The Wrestler",
+  "year": 2008,
+  "imdb": "tt1125849",
+  "credits": {
+    "cinematography": [
+      "Maryse Alberti"
+    ],
+    "production": [
+      "Wild Bunch",
+      "Protozoa Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Wrestler_(2008_film)"
+    ]
+  },
+  "country": "United States",
+  "city": "Asbury Park",
+  "place": "Asbury Park Casino, Carousel House",
+  "lat": 40.2175,
+  "lon": -74.002,
+  "scene": "An invitation to dance",
+  "description": "Randy and Stephanie stand several paces apart in a cavernous hall at the old Asbury Park Casino.",
+  "analysis": "A band of round windows just above their heads is the brightest thing in the room. The space between their two dark silhouettes makes the invitation to dance feel tentative.",
+  "hint": "From an open section of boardwalk, frame the curved windows of the carousel building. Place two friends a few paces apart, facing each other in profile, and expose for the sunlit glass. Keep both pairs of feet in view.",
+  "caution": "Stay outside closed parts of the casino. Never go through fencing or enter a derelict building for the interior angle.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.combustiblecelluloid.com/interviews/aronofsky.shtml",
+  "reference": "https://njmonthly.com/articles/shore-travel/jersey-shore-movies/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_po3tj4u2kmgl/i/4378_fnxvyz_650.jpg",
+    "source": "https://genery.io/title/the-wrestler-2008",
+    "credit": "The Wrestler (2008) · Genery",
+    "kind": "frame",
+    "alt": "Randy and Stephanie stand several paces apart in a cavernous hall at the old Asbury Park Casino."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Casino_Asbury_Park_NJ2.jpg/500px-Casino_Asbury_Park_NJ2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Casino_Asbury_Park_NJ2.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "Acroterion · Wikimedia Commons",
+    "alt": "The copper roof and round windows of the casino’s carousel house beside the boardwalk.",
+    "note": "The circular window pattern is visible from outside. The film looks toward those windows from the dark floor inside."
+  }
+}

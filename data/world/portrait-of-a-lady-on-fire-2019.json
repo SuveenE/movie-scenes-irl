@@ -1,0 +1,50 @@
+{
+  "id": "portrait-of-a-lady-on-fire-2019",
+  "film": "Portrait of a Lady on Fire",
+  "year": 2019,
+  "imdb": "tt8613070",
+  "credits": {
+    "cinematography": [
+      "Claire Mathon"
+    ],
+    "production": [
+      "Lilies Films",
+      "Arte France Cinéma",
+      "Hold Up Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Portrait_of_a_Lady_on_Fire"
+    ]
+  },
+  "city": "Saint-Pierre-Quiberon",
+  "country": "France",
+  "place": "Port Blanc, Côte Sauvage",
+  "lat": 47.52208,
+  "lon": -3.15375,
+  "scene": "Héloïse faces the surf",
+  "description": "Héloïse stands with her back to the camera while a wave breaks between the rocks on the Quiberon coast.",
+  "analysis": "Her dark cloak forms a solid triangle against the spray. The composition cuts away the sky to keep the white water moving around her outline.",
+  "hint": "From the designated path at Port Blanc, frame a friend in a dark coat from behind with the sea beyond them. Use a little zoom and tilt down to lose the horizon. Wait for a wave to fill the gap between the rocks.",
+  "caution": "Stay on the marked path well back from cliff edges. Keep off rocks and obey coastal closures and warning signs.",
+  "ease": 3,
+  "angle": "similar",
+  "metatake": "portrait-of-a-lady-on-fire-2019",
+  "source": "https://metatake.net/film/locations/portrait-of-a-lady-on-fire-2019",
+  "reference": "https://www.sceen-it.com/sceen/4089/Portrait-of-a-Lady-on-Fire/Arch-de-Port-Blanc",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_cyjfccurps5m/i/1243_nl4dln_650.jpg",
+    "source": "https://genery.io/title/portrait-of-a-lady-on-fire-2019",
+    "credit": "Portrait of a Lady on Fire (2019) · Genery",
+    "kind": "frame",
+    "alt": "Héloïse stands with her back to the camera while a wave breaks between the rocks on the Quiberon coast."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Plagedeportblanc.jpg/960px-Plagedeportblanc.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Plagedeportblanc.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "A2polisci · Wikimedia Commons",
+    "alt": "Dark rock shelves at Port Blanc on the wild coast of the Quiberon peninsula.",
+    "note": "The photograph shows the wider shoreline. The film isolates the surf below the path. The precise outcrop is unconfirmed."
+  }
+}

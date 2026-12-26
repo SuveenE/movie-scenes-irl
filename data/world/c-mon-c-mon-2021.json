@@ -1,0 +1,47 @@
+{
+  "id": "c-mon-c-mon-2021",
+  "film": "C'mon C'mon",
+  "year": 2021,
+  "imdb": "tt10986222",
+  "credits": {
+    "cinematography": [
+      "Robbie Ryan"
+    ],
+    "production": [
+      "Be Funny When You Can"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/C'mon_C'mon_(film)"
+    ]
+  },
+  "country": "United States",
+  "city": "New York City",
+  "place": "Manhattan Bridge",
+  "lat": 40.707,
+  "lon": -73.9905,
+  "scene": "Under the Manhattan Bridge",
+  "description": "Two small figures cross a fenced ball field beneath the great steel tower of the Manhattan Bridge.",
+  "analysis": "The underside of the bridge cuts diagonally across the sky. The two people below the nearest tower are almost as small as its rivets from this distance.",
+  "hint": "For a waterfront variation, face the bridge from an open promenade. Look for an angle with the long span coming in from the upper left. Keep a pair of friends low in the frame under the nearest tower. Use a monochrome setting and leave room for the cloudy sky.",
+  "caution": "Stay on the promenade behind barriers. Avoid railway property and slippery shoreline rocks.",
+  "ease": 5,
+  "angle": "different",
+  "source": "https://metatake.net/film/locations/c-mon-c-mon-2021",
+  "metatake": "c-mon-c-mon-2021",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_lamldzk3gwgt/i/1918_y43jre_650.jpg",
+    "source": "https://genery.io/title/cmon-cmon-2021",
+    "credit": "C'mon C'mon (2021) · Genery",
+    "kind": "frame",
+    "alt": "Two small figures cross a fenced ball field beneath the great steel tower of the Manhattan Bridge."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Manhattan_Bridge%2C_New_York_City%2C_20231001_1051_0959.jpg/960px-Manhattan_Bridge%2C_New_York_City%2C_20231001_1051_0959.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Manhattan_Bridge,_New_York_City,_20231001_1051_0959.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Jakub Hałun · Wikimedia Commons",
+    "alt": "Manhattan Bridge spans the East River above the Brooklyn waterfront, with the Manhattan skyline behind it.",
+    "note": "Both views put the near tower on the right. The movie looks over a ball field. The photograph gives a variation from the waterfront, with the skyline in view."
+  }
+}

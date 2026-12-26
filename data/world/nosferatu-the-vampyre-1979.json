@@ -1,0 +1,48 @@
+{
+  "id": "nosferatu-the-vampyre-1979",
+  "film": "Nosferatu the Vampyre",
+  "year": 1979,
+  "imdb": "tt0079641",
+  "credits": {
+    "cinematography": [
+      "Jörg Schmidt-Reitwein"
+    ],
+    "production": [
+      "Werner Herzog Filmproduktion",
+      "Gaumont",
+      "Zweites Deutsches Fernsehen"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nosferatu_the_Vampyre"
+    ]
+  },
+  "city": "Delft",
+  "country": "Netherlands",
+  "place": "Stadhuis, Markt",
+  "lat": 52.011706,
+  "lon": 4.3593,
+  "source": "https://www.movie-locations.com/movies/n/Nosferatu-1979.php",
+  "scene": "A town asleep in the mist",
+  "description": "Delft Town Hall faces the camera across an empty square. The clock tower rises into the haze above the rooftops.",
+  "analysis": "The tower splits the roofs down the middle. Narrow streets recede on either side of the dark façade until the fog swallows them.",
+  "hint": "Stand on the Nieuwe Kerk side of the Markt facing the town hall. Line the clock up over the central doors. Try an overcast morning and keep the two side streets in the picture.",
+  "ease": 4,
+  "angle": "similar",
+  "caution": "Leave room for passing cyclists and market stalls.",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_a1xz97o6vig4/i/5411_h1caiu_650.jpg",
+    "source": "https://genery.io/title/nosferatu-the-vampyre-1979",
+    "credit": "Nosferatu the Vampyre (1979) · Genery",
+    "kind": "frame",
+    "alt": "Delft Town Hall faces the camera across an empty square. The clock tower rises into the haze above the rooftops."
+  },
+  "placeView": {
+    "credit": "W. Bulach · Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:00_8536_Delft_-_Niederlande.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/00_8536_Delft_-_Niederlande.jpg/960px-00_8536_Delft_-_Niederlande.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The clock tower and red shutters of Delft Town Hall seen straight across the Markt.",
+    "note": "The camera in the film is much higher. The square gives you the same centre line at street level."
+  }
+}

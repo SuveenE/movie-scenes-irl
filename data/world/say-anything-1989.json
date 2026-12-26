@@ -1,0 +1,46 @@
+{
+  "id": "say-anything-1989",
+  "film": "Say Anything...",
+  "year": 1989,
+  "imdb": "tt0098258",
+  "credits": {
+    "cinematography": [
+      "László Kovács"
+    ],
+    "production": [
+      "Gracie Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Say_Anything..."
+    ]
+  },
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "North Hollywood Park, Magnolia and Tujunga",
+  "lat": 34.164208,
+  "lon": -118.37915,
+  "scene": "Lloyd raises the boombox",
+  "description": "Lloyd holds a boombox above his head beneath the trees of North Hollywood Park, with his car just behind him.",
+  "analysis": "The boombox nearly touches the top border. The car and the pale strip of grass separate the outline of his coat from the dark trees.",
+  "hint": "Near the southwest corner of Magnolia and Tujunga, look along the park path towards the lawn. Put a friend in the centre with a light, silent prop overhead. Step back until their shoes and the top of the prop just fit. Try the last light of the day.",
+  "caution": "Stay on park paths during opening hours, away from traffic. Leave cars in designated spaces, keep the prop light and leave music off.",
+  "ease": 4,
+  "angle": "similar",
+  "metatake": "say-anything-1989",
+  "source": "https://metatake.net/film/locations/say-anything-1989",
+  "reference": "https://filmoblivion.com/2017/07/05/say-anything-1989/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_rmu6xqbsplia/i/4618_d32sjn_650.jpg",
+    "source": "https://genery.io/title/say-anything-1989",
+    "credit": "Say Anything... (1989) · Genery",
+    "kind": "frame",
+    "alt": "Lloyd holds a boombox above his head beneath the trees of North Hollywood Park, with his car just behind him."
+  },
+  "placeView": {
+    "url": "https://filmoblivion.com/wp-content/uploads/2017/07/sayanything1.jpg",
+    "source": "https://filmoblivion.com/2017/07/05/say-anything-1989/",
+    "credit": "North Hollywood Park · Film Oblivion",
+    "alt": "A path runs between mature trees towards the grass in North Hollywood Park.",
+    "note": "Look for the strip of open grass between the trees. The location photo shows the park in daylight without the movie car."
+  }
+}
