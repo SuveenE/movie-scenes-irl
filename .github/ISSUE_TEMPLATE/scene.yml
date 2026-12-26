@@ -1,0 +1,32 @@
+name: Suggest a scene or correction
+description: Share a place, improve a shot or flag a problem.
+title: "[Scene] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use your own words. Link to sources. Do not upload movie frames, private addresses or someone else's photo.
+  - type: input
+    id: film
+    attributes:
+      label: Movie and release year
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Landmark, city and country
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Source links
+      description: Include a source for the filming location. Tell us if a listing needs correcting.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Scene details or JSON from the app
+      description: A public viewpoint, identifiable landmarks, time in a specific edition or access notes are especially helpful.
