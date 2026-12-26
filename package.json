@@ -13,6 +13,7 @@
     "typecheck": "npm run catalog && tsc --noEmit",
     "test": "node --experimental-strip-types --test",
     "check": "npm run typecheck && npm test && npm run build",
+    "check:pairs": "node tools/check-pairs.mjs",
     "screenshots": "node tools/screenshots.mjs",
     "e2e": "playwright test",
     "preview": "serve dist -l 4173"

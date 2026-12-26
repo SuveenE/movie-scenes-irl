@@ -2,6 +2,17 @@ import { test, expect } from '@playwright/test'
 import { readFileSync } from 'node:fs'
 
 const catalog = JSON.parse(readFileSync('src/catalog/generated.json','utf8'))
+const referenceFixture = readFileSync('public/frames/tears-of-steel.webp')
+const placeFixture = readFileSync('public/places/equals.webp')
+const views = new Set(catalog.map(s => s.placeView?.url).filter(Boolean))
+
+test.beforeEach(async ({page}) => {
+  await page.route(/^https:\/\//, route => {
+    const request = route.request()
+    if (request.resourceType() !== 'image') return route.abort()
+    return route.fulfill({ contentType: 'image/webp', body: views.has(request.url()) ? placeFixture : referenceFixture })
+  })
+})
 
 test('turn, zoom, open a cluster and follow its first scene', async ({ page }) => {
   await page.goto('/')
@@ -93,7 +104,8 @@ test('every mobile guide fits, loads its media, and has a working map link', asy
     await page.evaluate(id => { location.hash = 'scene/' + id }, scene.id)
     await expect(page.locator('h1')).toContainText(scene.film)
     await expect(page.getByText('Open in Google Maps')).toHaveAttribute('href', /maps\/search/)
-    if (scene.frame || scene.photo) await page.locator('figure img').evaluate(img => img.decode())
+    if (scene.frame || scene.still) await page.locator('img.on-screen').evaluate(img => img.decode())
+    if (scene.photo || scene.placeView) await page.locator('img.in-person').evaluate(img => img.decode())
     else await expect(page.locator('figure svg.locator')).toBeVisible()
     expect(await page.evaluate(() => document.body.scrollWidth), scene.id).toBe(360)
   }
@@ -121,9 +133,34 @@ test('the contributor form downloads a valid scene and preserves edits', async (
   expect(draft).toMatchObject({...values, year:2009, lat:1.23, lon:103.8, id:'test-film-2009-public-square'})
 })
 
-test('a nearby view starts with a personal frame and direct links handle missing IDs', async ({page}) => {
+test('frame-only search filters out stills and preserves the selection in the URL', async ({page}) => {
+  await page.goto('/#index')
+  await page.getByLabel('Film frames only').check()
+  await expect(page.getByRole('listitem')).toHaveCount(catalog.filter(s => s.frame || s.still?.kind === 'frame').length)
+  await page.getByRole('textbox').fill('Bangkok')
+  await page.reload()
+  await expect(page.getByLabel('Film frames only')).toBeChecked()
+  await expect(page.getByRole('textbox')).toHaveValue('Bangkok')
+  const entry = catalog.find(s => s.id === 'the-hangover-part-ii')
+  await expect(page.getByRole('link', {name: /The Hangover Part II/}).locator('img')).toHaveAttribute('src', entry.still.url)
+  await page.getByRole('textbox').fill('The Second Jungle Book')
+  await page.getByText('Include stills').click()
+  await expect(page.getByRole('listitem')).toHaveCount(1)
+})
+
+test('a published still stays labeled when used for alignment', async ({page}) => {
+  await page.goto('/#scene/the-second-jungle-book')
+  await expect(page.getByText('Film still', {exact: true})).toBeVisible()
+  await expect(page.getByText(/exact frame in the released film is unconfirmed/)).toBeVisible()
+  await page.getByText('Match the shot').click()
+  await expect(page.locator('.capture-film')).toHaveAttribute('alt', /Film still/)
+})
+
+test('a failed remote frame offers its source and a private replacement', async ({page}) => {
+  await page.route(/^https:\/\//, route => route.abort())
   await page.goto('/#scene/indiana-jones-and-the-temple-of-doom')
   await expect(page.getByText('Area photo')).toBeVisible()
+  await expect(page.getByText('See the source')).toBeVisible()
   await page.getByText('Match the shot').click()
   await expect(page.getByText('Choose film frame')).toBeVisible()
   await expect(page.getByText('Use my camera')).toHaveCount(0)
@@ -144,4 +181,34 @@ test('globe and menu stay inside a small phone screen for every film', async ({p
     await page.evaluate(() => document.fonts.ready)
     expect(await page.evaluate(() => document.documentElement.scrollWidth), scene.id).toBe(320)
   }
+})
+
+test('a location can never become the film reference by switching previews', async ({page}) => {
+  await page.goto('/#globe/the-hangover-part-ii')
+  const film = page.locator('.mat img')
+  const src = await film.getAttribute('src')
+  await page.getByRole('button', {name:'Location', exact:true}).click()
+  await expect(film).toHaveAttribute('src','/places/the-hangover-part-ii.webp')
+  await page.getByText('View scene').click()
+  await expect(page.locator('img.on-screen')).toHaveAttribute('src',src)
+  const location = page.locator('img.in-person')
+  await expect(location).toHaveAttribute('src','/places/the-hangover-part-ii.webp')
+  const frameBox = await page.locator('.pair-film').boundingBox()
+  const photoBox = await page.locator('.pair-place').boundingBox()
+  expect(frameBox.x + frameBox.width).toBeLessThan(photoBox.x)
+  await page.getByText('Slide to compare').click()
+  await page.getByRole('slider').fill('75')
+  await expect(page.getByRole('slider')).toHaveAttribute('aria-valuetext','75% film image')
+  await page.getByText('Side by side').click()
+  await page.getByText('Compare photos').click()
+  await expect(page.locator('.capture-film')).toHaveAttribute('src', src)
+  await expect(page.getByText('Use my camera')).toHaveCount(0)
+})
+
+test('a blocked location photo keeps the film and a usable map', async ({page}) => {
+  await page.route('https://tong.visitkorea.or.kr/**', route => route.abort())
+  await page.goto('/#scene/oldboy-2003')
+  await expect(page.locator('.on-screen')).toBeVisible()
+  await expect(page.locator('.pair-place .locator')).toBeVisible()
+  await expect(page.getByText('Slide to compare')).toHaveCount(0)
 })

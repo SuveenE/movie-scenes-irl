@@ -20,6 +20,7 @@ export function route(hash: string) {
   return {
     view: view === 'add' ? 'add' : view === 'scene' ? match ? 'scene' : 'missing' : view === 'saved' || view === 'index' ? view : 'globe',
     scene: match ?? sequence[0],
+    framesOnly: params.get('frames') === '1',
     query: params.get('q') || '',
   }
 }

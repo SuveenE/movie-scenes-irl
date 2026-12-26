@@ -17,13 +17,16 @@ function loadBookmarks(): Set<string> {
 }
 
 export default function App() {
-  const [{ view, scene, query }, setRoute] = useState(() => route(location.hash))
+  const [{ view, scene, query, framesOnly }, setRoute] = useState(() => route(location.hash))
   const [saved, store] = useState(loadBookmarks)
   const [volatile, warn] = useState(false)
   const [last, remember] = useState(scene)
 
-  const change = (q: string) => {
-    history.replaceState(null, '', '#' + view + (q ? '?q=' + encodeURIComponent(q) : ''))
+  const change = (q: string, frames = framesOnly) => {
+    const params = new URLSearchParams()
+    if (q) params.set('q', q)
+    if (frames) params.set('frames', '1')
+    history.replaceState(null, '', '#' + view + (params.size ? '?' + params.toString() : ''))
     setRoute(route(location.hash))
   }
   const toggle = () => {
@@ -73,7 +76,7 @@ export default function App() {
     {view === 'add' ? <AddScene /> : view === 'scene' ? <Guide key={scene.id} {...selection} /> :
       view === 'globe' ? <Explore {...selection} /> :
       view === 'missing' ? <main className="directory"><h1>Scene unavailable</h1><a href="#index" className="action"><ArrowLeft /> Browse the index</a></main> :
-      <Index saved={saved} onlySaved={view === 'saved'} query={query} change={change} />}
+      <Index saved={saved} onlySaved={view === 'saved'} query={query} framesOnly={framesOnly} change={change} />}
     <footer>
       <a href="#index">{scenes.length} scenes · {countries.size} countries &amp; territories</a>
       <span>Location data by <a href="https://metatake.net/">Metatake</a> · <a href={github + '/blob/main/ATTRIBUTION.md'}>Credits</a></span>

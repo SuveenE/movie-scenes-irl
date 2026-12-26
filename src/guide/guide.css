@@ -7,15 +7,13 @@
 .guide a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .address { margin-top: 12px; }
 .address svg { color: var(--accent); }
-.spread { margin: 34px auto 42px; display: grid; grid-template-columns: 1.55fr 1fr; align-items: start; gap: clamp(32px, 5vw, 80px); }
-.print { position: relative; }
-.guide .location-photo, .guide .film-frame { aspect-ratio: auto; height: auto; max-height: 59svh; object-fit: contain; background: var(--wash); }
-.guide .film-frame { max-height: none; }
-.guide .metadata { margin: 10px 0; color: var(--ink); }
-.guide .metadata .lucide, .sources .lucide { width: 15px; height: 15px; }
+.spread { padding-top: 28px; border-top: 1px solid var(--rule); margin: 26px auto 36px; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); align-items: start; gap: 24px; }
+.direction { min-width: 0; }
+.direction p { max-width: 58ch; }
+.guide .direction h3 { margin-top: 0; }
+.sources .lucide { width: 15px; height: 15px; }
 .guide figcaption, .guide figcaption p { font-size: 13px; line-height: 1.55; color: var(--muted); }
-.still-link { display: flex; align-items: center; gap: 6px; min-height: 44px; width: fit-content; color: var(--ink); font-size: 15px; font-weight: 600; }
-.guide figcaption > span a { text-decoration: underline; text-underline-offset: 3px; }
+
 .guide h3 { margin: 23px 0 8px; }
 .direction h2 { margin-bottom: 12px; }
 .direction p { font-size: 16px; }
@@ -43,7 +41,7 @@
 .sources { font-size: 14px; flex-wrap: wrap; column-gap: 25px; margin-top: 12px; }
 .sources a { gap: 4px; }
 @media (max-width: 860px) {
-  .guide { max-width: 625px; padding: 12px 0 24px; }
+  .guide { max-width: 740px; padding: 12px 0 24px; }
   .guide-nav { gap: 12px; margin-bottom: 14px; }
   .guide-nav a, .guide-nav button { gap: 5px; }
   .address { font-size: 15px; }

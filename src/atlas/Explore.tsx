@@ -3,7 +3,7 @@ import { scenes } from '../catalog'
 import type { Scene } from '../catalog'
 import { globeLink, region, sceneLink, sequence } from './discovery'
 import Globe from './Globe'
-import { Credit, Media, mediaLabel } from './Media'
+import { Preview } from './Media'
 
 export interface Selection {
   scene: Scene
@@ -31,10 +31,7 @@ export function Explore(props: Selection) {
         <span><MapPin /> {region(scene)}</span>
         <BookmarkButton {...props} />
       </div>
-      <a className="mat" href={sceneLink(scene)} aria-label={'Explore ' + scene.film}>
-        <Media scene={scene} />
-      </a>
-      <div className="metadata"><span>{mediaLabel(scene)} {scene.frame?.time}</span><Credit scene={scene} /></div>
+      <Preview key={scene.id} scene={scene} />
       <div aria-live="polite">
         <h1>{scene.film} <span className="year">{scene.year}</span></h1>
         <p>{scene.description}</p>
