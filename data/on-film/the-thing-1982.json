@@ -1,0 +1,46 @@
+{
+  "id": "the-thing-1982",
+  "film": "The Thing",
+  "year": 1982,
+  "imdb": "tt0084787",
+  "place": "Outpost 31 site, Salmon Glacier Road",
+  "city": "Stewart",
+  "country": "Canada",
+  "lat": 56.188778,
+  "lon": -130.054583,
+  "source": "https://www.outpost31.com/stewartbc",
+  "scene": "An Antarctic outpost in British Columbia",
+  "description": "The low buildings of Outpost 31 sit beneath snowy peaks. The exterior set stood on a remote slope beyond Salmon Glacier.",
+  "analysis": "Keeping the roofline low leaves the mountains looming above the station. The slender radio masts give a sense of scale to the otherwise featureless blue snow.",
+  "hint": "Use a photograph of a small building against a snowy valley. Keep its roof below the center line, let the mountain walls fill both sides and cool the white balance slightly.",
+  "caution": "The set is gone and access crosses remote mining country. Use a photograph you already have.",
+  "filesOnly": true,
+  "still": {
+    "kind": "frame",
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/11%20(1202).jpg?bwg=1547474338",
+    "source": "https://film-grab.com/2011/02/26/the-thing/",
+    "credit": "The Thing (1982) via FilmGrab",
+    "alt": "Low dark buildings and antennas stand against a snow-covered valley in blue light."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Salmon_Glacier_3-2.jpg_%2821567757921%29.jpg/960px-Salmon_Glacier_3-2.jpg_%2821567757921%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Salmon_Glacier_3-2.jpg_(21567757921).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Murray Foubister · Wikimedia Commons",
+    "alt": "The tongue of Salmon Glacier curves between dark mountain slopes.",
+    "note": "The pin marks the former outpost set. The photograph shows the nearby glacier southwest of the site from a different viewpoint."
+  },
+  "credits": {
+    "cinematography": [
+      "Dean Cundey"
+    ],
+    "production": [
+      "Universal Pictures",
+      "The Turman-Foster Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Thing_(1982_film)"
+    ]
+  }
+}

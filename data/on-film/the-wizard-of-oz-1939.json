@@ -1,0 +1,45 @@
+{
+  "id": "the-wizard-of-oz-1939",
+  "film": "The Wizard of Oz",
+  "year": 1939,
+  "imdb": "tt0032138",
+  "place": "Former MGM Studios",
+  "city": "Culver City",
+  "country": "United States",
+  "lat": 34.01722222,
+  "lon": -118.40166667,
+  "source": "https://www.thestudiotour.com/wp/studios/sony-pictures-studios-mgm-studios/soundstages/stage-15/",
+  "scene": "Dorothy starts down the yellow brick road",
+  "description": "Dorothy and Toto follow the spiral out of Munchkinland.",
+  "analysis": "The high angle makes the red and yellow curve easy to follow. Even the crowd follows that curve around the edge, directing attention back to the two travelers.",
+  "hint": "Photograph a toy figure on a paper spiral from above. Put the figure on the left bend, with the center of the spiral just to its right. Fill the corners with small onlookers.",
+  "caution": "The historic set is gone. Recreate the spiral at home.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/17%20(1333).jpg?bwg=1547481861",
+    "source": "https://film-grab.com/2012/12/24/the-wizard-of-oz/",
+    "credit": "The Wizard of Oz (1939) via FilmGrab",
+    "kind": "frame",
+    "alt": "Dorothy and Toto follow a yellow spiral encircled by a crowd."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Sony_Pictures_Studios_Motor_Gate.jpg/960px-Sony_Pictures_Studios_Motor_Gate.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sony_Pictures_Studios_Motor_Gate.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Coolcaesar · Wikimedia Commons",
+    "alt": "A white arch spans the Motor Avenue gate of Sony Pictures Studios.",
+    "note": "MGM built the yellow brick road on the Culver City lot. The photograph shows a current studio gate."
+  },
+  "credits": {
+    "cinematography": [
+      "Harold Rosson"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Wizard_of_Oz"
+    ]
+  }
+}

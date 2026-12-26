@@ -1,0 +1,48 @@
+{
+  "id": "gran-torino-2008",
+  "film": "Gran Torino",
+  "year": 2008,
+  "imdb": "tt1205489",
+  "place": "St. Ambrose Catholic Church",
+  "city": "Grosse Pointe Park",
+  "country": "United States",
+  "lat": 42.376442,
+  "lon": -82.939031,
+  "source": "https://www.michiganbusiness.org/4a84fb/globalassets/documents/film/final_gran_torino_tour.pdf#page=3",
+  "scene": "Walt at his wife’s funeral",
+  "description": "The film opens with the Kowalski family gathered in St. Ambrose Catholic Church for Dorothy’s funeral.",
+  "analysis": "The rows of pews turn the whole congregation toward a single bright point near the altar. From above, the white casket is the first thing to stand out.",
+  "hint": "In an empty church where photography is permitted, stand well back on one side of the nave. Let the pews make diagonals toward the altar while keeping the columns vertical.",
+  "caution": "Use an authorized interior photo. Do not photograph services, mourners or other visitors.",
+  "filesOnly": true,
+  "still": {
+    "kind": "frame",
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/03%20(424).jpg?bwg=1547219070",
+    "source": "https://film-grab.com/2016/08/26/gran-torino/",
+    "credit": "Gran Torino (2008) via FilmGrab",
+    "alt": "An elevated view over a congregation facing a white casket in a long church nave."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/St._Ambrose_Catholic_Church_-_Grosse_Pointe%2C_Michigan.jpg/960px-St._Ambrose_Catholic_Church_-_Grosse_Pointe%2C_Michigan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:St._Ambrose_Catholic_Church_-_Grosse_Pointe,_Michigan.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Karen Breen-Bondie from Ferndale, Michigan, USA · Wikimedia Commons",
+    "alt": "Arches rise over the aisle and stained glass at St. Ambrose Catholic Church.",
+    "note": "The photograph looks along the church at a lower angle than the elevated film camera."
+  },
+  "credits": {
+    "cinematography": [
+      "Tom Stern"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "Village Roadshow Pictures",
+      "Double Nickel Entertainment",
+      "Malpaso Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gran_Torino"
+    ]
+  }
+}

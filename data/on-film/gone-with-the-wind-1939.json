@@ -1,0 +1,46 @@
+{
+  "id": "gone-with-the-wind-1939",
+  "film": "Gone with the Wind",
+  "year": 1939,
+  "imdb": "tt0031381",
+  "place": "Former Forty Acres backlot",
+  "city": "Culver City",
+  "country": "United States",
+  "lat": 34.022,
+  "lon": -118.382,
+  "source": "https://apolloarchive.com/40acres_gwtw.html",
+  "scene": "The burning of Atlanta",
+  "description": "Scarlett and Rhett flee through an inferno. The production burned old scenery on the Forty Acres backlot in Culver City for the sequence.",
+  "analysis": "The black framework divides the bright building into horizontal strips. Flames spilling above the roof make the facade look on the verge of collapse.",
+  "hint": "For a safe study use a small model with dark window frames against an orange lamp. Crop tightly and leave one edge in deep shadow to isolate the lit openings.",
+  "caution": "The backlot has been redeveloped. Use artificial light only and stay off private property.",
+  "filesOnly": true,
+  "still": {
+    "kind": "frame",
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/32%20(428).jpg?bwg=1547218921",
+    "source": "https://film-grab.com/2016/02/18/gone-with-the-wind/",
+    "credit": "Gone with the Wind (1939) via FilmGrab",
+    "alt": "A dark building frame cuts across a wall of orange flames."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Culver_City_buildings_and_structures_2023_March_18_batch_04.jpg/960px-Culver_City_buildings_and_structures_2023_March_18_batch_04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Culver_City_buildings_and_structures_2023_March_18_batch_04.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Jengod · Wikimedia Commons",
+    "alt": "The white entrance arch at the present Culver Studios.",
+    "note": "The pin marks the vanished backlot. The photo shows the separate main studio nearby, where the former Selznick operation was based."
+  },
+  "credits": {
+    "cinematography": [
+      "Ernest Haller"
+    ],
+    "production": [
+      "Selznick International Pictures",
+      "Metro-Goldwyn-Mayer"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film)"
+    ]
+  }
+}

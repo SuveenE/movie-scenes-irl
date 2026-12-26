@@ -1,0 +1,44 @@
+{
+  "id": "rashomon-1950",
+  "film": "Rashomon",
+  "year": 1950,
+  "imdb": "tt0042876",
+  "place": "Okuyama forest area",
+  "city": "Nara",
+  "country": "Japan",
+  "lat": 34.68430556,
+  "lon": 135.86452778,
+  "source": "https://historica-kyoto.com/en/films/15657/",
+  "scene": "Travelers in the woods",
+  "description": "A samurai leads his wife through the trees on horseback. Kurosawa filmed the forest passages in the Nara hills and at Kōmyō-ji near Kyoto.",
+  "analysis": "Closely packed trunks squeeze the travelers into the narrow center of the frame. The bright veil stays visible against both the shaded trail and the darker horse.",
+  "hint": "On a marked woodland path stand where the canopy forms an arch. Position two companions in a patch of light on the right half of the trail, with one wearing a pale scarf.",
+  "caution": "Keep to designated paths in the protected forest.",
+  "still": {
+    "kind": "frame",
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/156.jpg?bwg=1547050730",
+    "source": "https://film-grab.com/2016/07/09/rashomon/",
+    "credit": "Rashomon (1950) via FilmGrab",
+    "alt": "A man walks beside a veiled rider in a corridor of sunlit leaves and dark trunks."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Kasugayama_Primeval_Forest_02.jpg/960px-Kasugayama_Primeval_Forest_02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kasugayama_Primeval_Forest_02.jpg",
+    "license": "CC BY 2.1 JP",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.1/jp/deed.en",
+    "credit": "ミス テルジ · Wikimedia Commons",
+    "alt": "Sunlight catches a tall tree trunk in the Kasugayama forest.",
+    "note": "The pin marks the forest in Nara’s Okuyama area, one of the two shooting areas. The precise trail and which forest appears in this cut are unconfirmed."
+  },
+  "credits": {
+    "cinematography": [
+      "Kazuo Miyagawa"
+    ],
+    "production": [
+      "Daiei Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rashomon"
+    ]
+  }
+}

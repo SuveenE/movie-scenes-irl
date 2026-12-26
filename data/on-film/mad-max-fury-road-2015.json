@@ -1,0 +1,47 @@
+{
+  "id": "mad-max-fury-road-2015",
+  "film": "Mad Max: Fury Road",
+  "year": 2015,
+  "imdb": "tt1392190",
+  "place": "Walvis Bay dune belt",
+  "city": "Walvis Bay",
+  "country": "Namibia",
+  "lat": -22.9697,
+  "lon": 14.5947,
+  "source": "https://www.movie-locations.com/movies/m/Mad-Max-Fury-Road.php",
+  "scene": "What became of the Green Place",
+  "description": "Furiosa sinks to her knees after the Vuvalini tell her what has happened to the home she remembers.",
+  "analysis": "An almost empty frame leaves the kneeling figure caught between two long bands of sand. The ridgeline drops behind her head, letting the profile read against the sky.",
+  "hint": "From an established dune viewpoint, frame a companion in profile just left of center. Crouch until the far ridge falls below their chin and leave the right half of the image clear.",
+  "caution": "Use approved visitor areas and observe local permits and restrictions.",
+  "still": {
+    "kind": "frame",
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/52%20(627).jpg?bwg=1547234460",
+    "source": "https://film-grab.com/2016/01/22/mad-max-fury-road/",
+    "credit": "Mad Max: Fury Road (2015) via FilmGrab",
+    "alt": "A woman kneels in profile in orange sand under a fading pink sky."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Duna_7%2C_Walvis_Bay%2C_Namibia%2C_2018-08-05%2C_DD_18.jpg/960px-Duna_7%2C_Walvis_Bay%2C_Namibia%2C_2018-08-05%2C_DD_18.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Duna_7,_Walvis_Bay,_Namibia,_2018-08-05,_DD_18.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Diego Delso · Wikimedia Commons",
+    "alt": "The broad face of Dune 7 beyond a line of palms near Walvis Bay.",
+    "note": "The production filmed this encounter in the dune belt between Walvis Bay and Swakopmund. Dune 7 is a landmark in that belt. The exact camera dune is unconfirmed."
+  },
+  "credits": {
+    "cinematography": [
+      "John Seale"
+    ],
+    "production": [
+      "Kennedy Miller Mitchell",
+      "RatPac-Dune Entertainment",
+      "Village Roadshow Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1757288",
+      "https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road"
+    ]
+  }
+}

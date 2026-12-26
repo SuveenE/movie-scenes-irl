@@ -1,0 +1,49 @@
+{
+  "id": "logan-2017",
+  "film": "Logan",
+  "year": 2017,
+  "imdb": "tt3315342",
+  "place": "Harrah’s New Orleans hotel and casino",
+  "city": "New Orleans",
+  "country": "United States",
+  "lat": 29.94972222,
+  "lon": -90.06527778,
+  "source": "https://www.atlasofwonders.com/2017/02/logan-filming-locations.html",
+  "scene": "A quiet minute in the hotel",
+  "description": "Charles and Laura sit together in the hotel room during the group’s stop in Oklahoma City.",
+  "analysis": "The headboard runs almost the full width of the image. The warm light at the right end picks out Charles while Laura sits in his shadow.",
+  "hint": "Use a bedroom photo of your own. Keep the headboard horizontal, cluster two people just right of center and leave a single bedside lamp in the right third.",
+  "caution": "Use your own room. No hotel or casino access is needed.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/logan034.jpg?bwg=1551286589",
+    "source": "https://film-grab.com/2019/05/13/logan/",
+    "credit": "Logan (2017) via FilmGrab",
+    "kind": "frame",
+    "alt": "Laura and Charles sit against a wide headboard beneath a lamp."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Harrah%27s_Casino%2C_New_Orleans.jpg/960px-Harrah%27s_Casino%2C_New_Orleans.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Harrah%27s_Casino,_New_Orleans.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "vxla · Wikimedia Commons",
+    "alt": "The lit New Orleans casino complex below downtown towers.",
+    "note": "The New Orleans property played the Oklahoma City stop. The photo shows the complex from above and the room is private."
+  },
+  "credits": {
+    "cinematography": [
+      "John Mathieson"
+    ],
+    "production": [
+      "20th Century Fox",
+      "Marvel Entertainment",
+      "Kinberg Genre",
+      "Hutch Parker Entertainment",
+      "The Donners' Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Logan_(film)"
+    ]
+  }
+}

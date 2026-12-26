@@ -1,0 +1,45 @@
+{
+  "id": "stand-by-me-1986",
+  "film": "Stand by Me",
+  "year": 1986,
+  "imdb": "tt0092005",
+  "place": "Lake Britton railway trestle",
+  "city": "Burney",
+  "country": "United States",
+  "lat": 41.014925,
+  "lon": -121.618497,
+  "source": "https://www.movie-locations.com/movies/s/Stand-By-Me.php",
+  "scene": "The crossing over Lake Britton",
+  "description": "The boys venture onto a long railway trestle high over the water.",
+  "analysis": "As the rails draw together, the figures shrink to a few patches of color. The slice of open water along the right edge makes the crossing feel precarious.",
+  "hint": "Use a photo of a pedestrian boardwalk with two parallel seams. Place the near walkers low on the left and follow the seams to the upper middle, leaving the water visible on the right.",
+  "caution": "Stay off the trestle and railway approaches. Use a separate public boardwalk for the photo.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/30%20(966).jpg?bwg=1547407587",
+    "source": "https://film-grab.com/2013/12/10/stand-by-me/",
+    "credit": "Stand by Me (1986) via FilmGrab",
+    "kind": "frame",
+    "alt": "The boys cross a narrow railway bridge with water below on the right."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Lake_Britton_Bridge.jpg/960px-Lake_Britton_Bridge.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Britton_Bridge.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Larkivist · Wikimedia Commons",
+    "alt": "Weathered planks and rails run toward the trees at the far side of the Lake Britton trestle.",
+    "note": "The archival view looks along the bridge. The pin is for identifying the structure only."
+  },
+  "credits": {
+    "cinematography": [
+      "Thomas Del Ruth"
+    ],
+    "production": [
+      "Act III Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stand_by_Me_(film)"
+    ]
+  }
+}

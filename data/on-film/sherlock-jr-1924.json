@@ -1,0 +1,47 @@
+{
+  "id": "sherlock-jr-1924",
+  "film": "Sherlock Jr.",
+  "year": 1924,
+  "imdb": "tt0015324",
+  "place": "Chatsworth station area",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.25277778,
+  "lon": -118.59944444,
+  "source": "https://silentlocations.com/2011/10/04/busters-trains-one-week-to-speak-easily/",
+  "scene": "The water spout",
+  "description": "Keaton grabs the hanging spout of a water tank by the old Chatsworth rail stop.",
+  "analysis": "The tank cuts off the sky and its supports divide the picture into boxes. Keaton hangs alone in the center box just before the water drops.",
+  "hint": "Use an existing picture with vertical supports. Crop off the top of the structure and center a standing subject in the middle opening. Leave a narrow band of ground across the bottom.",
+  "caution": "Do not enter the tracks or climb any railway structure. Use a photo from elsewhere.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/Sherlock_Jr_012.jpg?bwg=1621933584",
+    "source": "https://film-grab.com/2021/06/10/sherlock-jr/",
+    "credit": "Sherlock Jr. (1924) via FilmGrab",
+    "kind": "frame",
+    "alt": "Keaton hangs under a round water tank between its steel legs."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Chatsworth_Station2.jpg/960px-Chatsworth_Station2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chatsworth_Station2.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "User:Oakshade · Wikimedia Commons",
+    "alt": "A platform, palms and the modern Chatsworth station building.",
+    "note": "The water tower stood north of the old station, across the railway from today’s station. The pin locates the modern stop."
+  },
+  "credits": {
+    "cinematography": [
+      "Elgin Lessley",
+      "Byron Houck"
+    ],
+    "production": [
+      "Buster Keaton Productions"
+    ],
+    "sources": [
+      "https://catalog.afi.com/Film/12044-SHERLOCK-JR",
+      "https://en.wikipedia.org/wiki/Sherlock_Jr."
+    ]
+  }
+}

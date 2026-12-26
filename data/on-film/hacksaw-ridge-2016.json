@@ -1,0 +1,54 @@
+{
+  "id": "hacksaw-ridge-2016",
+  "film": "Hacksaw Ridge",
+  "year": 2016,
+  "imdb": "tt2119532",
+  "place": "Newington Armory",
+  "city": "Sydney",
+  "country": "Australia",
+  "lat": -33.8284,
+  "lon": 151.0657,
+  "source": "https://www.ausfilm.com.au/news/stunning-nsw-landscapes-showcased-to-the-international-film-industry/",
+  "scene": "Inspection at Fort Jackson",
+  "description": "Sergeant Howell addresses the recruits in the barracks. The production turned the former armory at Sydney Olympic Park into a US training camp.",
+  "analysis": "The repeating upright posts on either side draw the eye toward Howell’s face. The recruit just behind his shoulder suggests a full room without needing a wide view.",
+  "hint": "In a permitted interior, line up matching uprights on both sides. Frame the nearest face just left of center and place a second person one step back on the right.",
+  "caution": "Follow visitor signs and use only areas open to the public.",
+  "still": {
+    "kind": "frame",
+    "url": "https://media.doblu.com/wp-content/uploads/2017/02/hacksawridge4223-768x432.jpg",
+    "source": "https://www.doblu.com/2017/02/23/hacksaw-ridge-uhd-blu-ray-review/",
+    "credit": "Hacksaw Ridge (2016) via DoBlu, UHD Blu-ray review",
+    "alt": "A sergeant in a khaki uniform stands between rows of posts with another man behind him."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Newington_Armory_gatehouse_%285714944907%29.jpg/960px-Newington_Armory_gatehouse_%285714944907%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Newington_Armory_gatehouse_(5714944907).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Simon_sees from Australia · Wikimedia Commons",
+    "alt": "Rail tracks run through a brick gatehouse at Newington Armory.",
+    "note": "The photograph shows the gatehouse of the training-camp location. The film frame is an interior, and the exact room is unconfirmed."
+  },
+  "credits": {
+    "cinematography": [
+      "Simon Duggan"
+    ],
+    "production": [
+      "Cross Creek Pictures",
+      "Demarest Films",
+      "Argent Pictures",
+      "Pandemonium Films",
+      "Permut Presentations",
+      "IM Global",
+      "Icon Productions",
+      "AI-Film",
+      "Windy Hill Pictures",
+      "Vendian Entertainment",
+      "Kilburn Media"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hacksaw_Ridge"
+    ]
+  }
+}

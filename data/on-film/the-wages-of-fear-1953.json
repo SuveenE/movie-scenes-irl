@@ -1,0 +1,47 @@
+{
+  "id": "the-wages-of-fear-1953",
+  "film": "The Wages of Fear",
+  "year": 1953,
+  "imdb": "tt0046268",
+  "place": "La Bambouseraie en Cévennes",
+  "city": "Générargues",
+  "country": "France",
+  "lat": 44.07111111,
+  "lon": 3.97777778,
+  "source": "https://www.nimes-metropole.fr/fileadmin/mediatheque/Dossier-commun/Documentations/Accueil/Poulx-un-village-a-decouvrir.pdf#page=17",
+  "scene": "An oasis on the route",
+  "description": "The view opens onto a pool among trees as the trucks cross a landscape filmed in southern France.",
+  "analysis": "Bare branches reach into the picture from the right, drawing the eye down to a pale strip of bank. The people around the pool are almost lost against the foliage.",
+  "hint": "From a visitor path, keep an overhanging branch at upper right. Use a bend in the path as the light patch below it and place a friend near its far edge.",
+  "caution": "Check opening hours and admission. Stay on the visitor paths.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/The_Wages_of_Fear_51.jpg?bwg=1717405105",
+    "source": "https://film-grab.com/2025/02/20/the-wages-of-fear/",
+    "credit": "The Wages of Fear (1953) via FilmGrab",
+    "kind": "frame",
+    "alt": "Small figures stand around a sunlit pool beneath trees."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/All%C3%A9e_de_la_Bambouseraie_d%27Anduze.jpg/960px-All%C3%A9e_de_la_Bambouseraie_d%27Anduze.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:All%C3%A9e_de_la_Bambouseraie_d%27Anduze.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Altahrïm · Wikimedia Commons",
+    "alt": "An arch of woven bamboo curves over a path in the garden.",
+    "note": "The garden hosted the oasis sequence. The photo shows a visitor path elsewhere in the grounds."
+  },
+  "credits": {
+    "cinematography": [
+      "Armand Thirard"
+    ],
+    "production": [
+      "Vera Film",
+      "Filmsonor",
+      "C.I.C.C.",
+      "Fono Roma"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Wages_of_Fear"
+    ]
+  }
+}

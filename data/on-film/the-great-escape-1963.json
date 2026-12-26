@@ -1,0 +1,44 @@
+{
+  "id": "the-great-escape-1963",
+  "film": "The Great Escape",
+  "year": 1963,
+  "imdb": "tt0057115",
+  "place": "Neuschwanstein Castle",
+  "city": "Schwangau",
+  "country": "Germany",
+  "lat": 47.5575,
+  "lon": 10.74944444,
+  "source": "https://www.reelstreets.com/films/great-escape-the/",
+  "scene": "Flying past the castle",
+  "description": "Hendley and Blythe pass Neuschwanstein as they try to escape in a stolen aircraft.",
+  "analysis": "The bright castle gives the eye a fixed point between the two dark slopes. Its small scale makes the gap through the mountains look immense.",
+  "hint": "From a public valley viewpoint, use a wide horizontal crop and keep the castle small below center. Leave enough room to show the dip between the surrounding peaks.",
+  "caution": "Use established viewpoints and paths.",
+  "still": {
+    "kind": "frame",
+    "url": "https://robdavistelford.co.uk/webspace/gt_esc/film-neuschwanstein%20castle.jpg",
+    "source": "https://robdavistelford.co.uk/webspace/gt_esc/fussen_locations.html",
+    "credit": "The Great Escape (1963) via Rob Davis, Füssen film locations",
+    "alt": "The pale turrets of Neuschwanstein stand between a rocky ridge and a tall mountain in the distance."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Schloss_Neuschwanstein_%2845_mm%29.jpg/960px-Schloss_Neuschwanstein_%2845_mm%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "AuHaidhausen · Wikimedia Commons",
+    "alt": "Neuschwanstein seen above the forest with the plain stretching out behind it.",
+    "note": "The reference looks toward the plain from the opposite side of the castle. The film approaches from the valley."
+  },
+  "credits": {
+    "cinematography": [
+      "Daniel L. Fapp"
+    ],
+    "production": [
+      "The Mirisch Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Great_Escape_(film)"
+    ]
+  }
+}

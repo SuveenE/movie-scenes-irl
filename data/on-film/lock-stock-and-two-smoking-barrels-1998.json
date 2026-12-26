@@ -1,0 +1,47 @@
+{
+  "id": "lock-stock-and-two-smoking-barrels-1998",
+  "film": "Lock, Stock and Two Smoking Barrels",
+  "year": 1998,
+  "imdb": "tt0120735",
+  "place": "Battersea Bridge",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.48111111,
+  "lon": -0.1725,
+  "source": "https://londononlocation.co.uk/films/lock-stock-and-two-smoking-barrels/",
+  "scene": "A problem on Battersea Bridge",
+  "description": "Tom visits Battersea Bridge at night with a pair of shotguns he has been told to get rid of.",
+  "analysis": "An oblique view compresses the iron arches into a bright strip across the dark Thames. The row of lamps above it makes the tiny figure easy to miss.",
+  "hint": "From a public riverside path look diagonally along the span. Leave the nearest arch large on the left and follow the lamps down to the far bank on the right.",
+  "caution": "Stay on the public path and away from the water’s edge.",
+  "still": {
+    "kind": "frame",
+    "url": "https://londononlocation.co.uk/wp-content/uploads/2021/06/Lock-Stock-and-Two-Smoking-Barrels-34-600x324.jpg",
+    "source": "https://londononlocation.co.uk/films/lock-stock-and-two-smoking-barrels/",
+    "credit": "Lock, Stock and Two Smoking Barrels (1998) via London on Location",
+    "alt": "The arches and lamps of Battersea Bridge glow above the water at night."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Battersea_bridge_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Battersea_bridge_1.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "credit": "Fin Fahey · Wikimedia Commons",
+    "alt": "A wider daylight view of Battersea Bridge across the Thames.",
+    "note": "The comparison shows the full span from farther along the river."
+  },
+  "credits": {
+    "cinematography": [
+      "Tim Maurice-Jones"
+    ],
+    "production": [
+      "Summit Entertainment",
+      "SKA Films",
+      "The Steve Tisch Company",
+      "HandMade Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lock,_Stock_and_Two_Smoking_Barrels"
+    ]
+  }
+}

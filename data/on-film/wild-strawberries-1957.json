@@ -1,0 +1,46 @@
+{
+  "id": "wild-strawberries-1957",
+  "film": "Wild Strawberries",
+  "year": 1957,
+  "imdb": "tt0050986",
+  "place": "Filmstaden, Råsunda",
+  "city": "Solna",
+  "country": "Sweden",
+  "lat": 59.36694444,
+  "lon": 17.98166667,
+  "source": "https://www.bergmaniskane.se/wild-strawberries/",
+  "scene": "Borg receives his honor",
+  "description": "Professor Borg looks up during the ceremony marking fifty years since he earned his doctorate.",
+  "analysis": "A tall patch of window light balances the old man’s face. Almost everything between the two falls to black, making a crowded ceremony feel like a private moment.",
+  "hint": "Choose a profile taken beside a bright window in a dark room. Crop to the shoulders with the face on the right and a narrow strip of window high on the left.",
+  "caution": "The cathedral set is gone. Use a photo from a room you can light yourself.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/57%20(1216).jpg?bwg=1547481586",
+    "source": "https://film-grab.com/2013/09/23/wild-strawberries/",
+    "credit": "Wild Strawberries (1957) via FilmGrab",
+    "kind": "frame",
+    "alt": "Borg raises his chin toward a bright window against a dark background."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Filmstaden_2008b.jpg/960px-Filmstaden_2008b.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Filmstaden_2008b.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Holger.Ellgaard · Wikimedia Commons",
+    "alt": "The arched Filmstaden gate between brick studio buildings.",
+    "note": "The interior of Lund Cathedral was recreated at the Råsunda studios. The photo shows their entrance."
+  },
+  "credits": {
+    "cinematography": [
+      "Gunnar Fischer"
+    ],
+    "production": [
+      "SF Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q239756",
+      "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)"
+    ]
+  }
+}

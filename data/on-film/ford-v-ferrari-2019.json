@@ -1,0 +1,46 @@
+{
+  "id": "ford-v-ferrari-2019",
+  "film": "Ford v Ferrari",
+  "year": 2019,
+  "imdb": "tt1950186",
+  "place": "Willow Springs International Raceway",
+  "city": "Rosamond",
+  "country": "United States",
+  "lat": 34.875,
+  "lon": -118.26444444,
+  "source": "https://willowspringsraceway.com/production-corporate-events/",
+  "scene": "Two cars run side by side",
+  "description": "Ken Miles battles through traffic on the desert circuit at Willow Springs.",
+  "analysis": "The cars press up against the two bottom corners. Between them a strip of empty track narrows to a point, just wide enough to suggest a way through.",
+  "hint": "On a table, angle two model cars toward the lower corners. Put the lens at bumper height and keep a narrow gap between the nearest wheels.",
+  "caution": "Use a stationary model for the shot. Keep off the circuit.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/Ford_V_Ferrari_008.jpg?bwg=1598953906",
+    "source": "https://film-grab.com/2020/09/18/ford-v-ferrari/",
+    "credit": "Ford v Ferrari (2019) via FilmGrab",
+    "kind": "frame",
+    "alt": "A blue and white car and a red car lead a group of racers on a broad desert track."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Porsche_at_Willow_Springs.jpg/960px-Porsche_at_Willow_Springs.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_at_Willow_Springs.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Darren765 · Wikimedia Commons",
+    "alt": "An orange sports car passes the dry hills at Willow Springs.",
+    "note": "The photo shows the circuit from the side. The moving camera in the film is out on the track."
+  },
+  "credits": {
+    "cinematography": [
+      "Phedon Papamichael"
+    ],
+    "production": [
+      "Chernin Entertainment",
+      "Turnpike Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ford_v_Ferrari"
+    ]
+  }
+}

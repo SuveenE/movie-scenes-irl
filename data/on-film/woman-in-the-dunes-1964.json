@@ -1,0 +1,44 @@
+{
+  "id": "woman-in-the-dunes-1964",
+  "film": "Woman in the Dunes",
+  "year": 1964,
+  "imdb": "tt0058625",
+  "place": "Hamaoka Sand Dunes",
+  "city": "Omaezaki",
+  "country": "Japan",
+  "lat": 34.627333,
+  "lon": 138.124028,
+  "source": "https://jffau.jpf.go.jp/film/woman-in-the-dunes/",
+  "scene": "An insect collector in the dunes",
+  "description": "A schoolteacher crosses the dunes collecting insects, still free to choose a route through the sand.",
+  "analysis": "With the horizon out of sight, the only measure of the slope is the man himself. A line of footprints draws the eye straight up to him.",
+  "hint": "From a higher marked path, aim down across a ridge until the sky disappears. Put a small figure just right of center and let their trail enter from the lower right.",
+  "caution": "Keep to permitted paths and avoid dune vegetation.",
+  "still": {
+    "kind": "frame",
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/The_Woman_in_the_Dunes_04.jpg?bwg=1701090963",
+    "source": "https://film-grab.com/2026/05/12/woman-in-the-dunes/",
+    "credit": "Woman in the Dunes (1964) via FilmGrab",
+    "alt": "A lone man stands amid pale ridges, a curved trail of footprints behind him."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Hamaoka_Dunes_2.jpg/960px-Hamaoka_Dunes_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hamaoka_Dunes_2.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Qurren · Wikimedia Commons",
+    "alt": "A low sandy rise and a sliver of vegetation beneath the sky at Hamaoka.",
+    "note": "The film used the Hamaoka dunes. Their contours shift with the wind, so the reference identifies the area rather than an exact ridge."
+  },
+  "credits": {
+    "cinematography": [
+      "Hiroshi Segawa"
+    ],
+    "production": [
+      "Teshigahara Production"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Woman_in_the_Dunes"
+    ]
+  }
+}
