@@ -26,7 +26,7 @@
   },
   "scene": "The detective’s lookout",
   "description": "Claude Chavasse keeps watch from the column in Place Vendôme.",
-  "hint": "At ground level, line the foot of the column up with the corner of the square. Crop the shaft at the top.",
+  "hint": "From a permitted upper window, center the column’s base and let the shaft run out of the top edge. At street level, match the position of the column against the rows of windows, without the view down onto the cars.",
   "analysis": "The dark column divides two nearly identical stretches of windows. The view invites us to search them as a detective might.",
   "imdb": "tt0050658",
   "credits": {
