@@ -24,7 +24,11 @@
 .target { position: absolute; width: 44px; height: 44px; transform: translate(-50%, -50%); }
 .target span, .instructions button > span:first-child { width: 27px; height: 27px; flex-shrink: 0; display: grid; place-items: center; background: var(--paper); border: 1px solid var(--ink); color: var(--ink); border-radius: 50%; font-size: 14px; font-weight: 600; }
 .target[aria-pressed=true] span, .instructions [aria-pressed=true] > span:first-child { background: var(--accent); color: white; border-color: var(--accent); }
-.target span { box-shadow: 0 0 0 2px white, 0 0 6px #0006; }
+.target::before { content: ''; width: 21px; height: 21px; border-radius: 50%; border: 2px solid white; box-shadow: 0 0 0 1px #142336a8, inset 0 0 0 1px #142336a8; }
+.target[aria-pressed=true]::before { border-color: #ffcf78; }
+.target span { position: absolute; bottom: 68%; right: 68%; width: 24px; height: 24px; box-shadow: 0 0 0 2px white, 0 0 6px #0006; }
+.target.on-left span { right: auto; left: 68%; }
+.target.at-top span { bottom: auto; top: 68%; }
 .instructions { margin-top: 18px; }
 .instructions button { display: flex; align-items: start; justify-content: start; gap: 13px; width: 100%; padding: 13px 0; text-align: left; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px; }
 .instructions button:last-child { padding-bottom: 0; }
