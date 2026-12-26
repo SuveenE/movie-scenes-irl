@@ -1,5 +1,7 @@
 import { geoMercator, geoPath, geoGraticule } from 'd3-geo'
-import { useId, useState } from 'react'
+import { useCallback, useId, useState } from 'react'
+import { ArrowUpRight } from 'lucide-react'
+import FilmReference from '../guide/FilmReference'
 import type { Scene } from '../catalog'
 import land from './land.json'
 import { sceneLink } from './discovery'
@@ -42,20 +44,47 @@ export function locationImage(scene: Scene) {
 }
 
 export function Preview({ scene }: {scene: Scene}) {
-  const [failed, fail] = useState(false)
+  const [viewFailed, loseView] = useState(false)
+  const [frame, setFrame] = useState<HTMLCanvasElement | null>()
+  const onFail = useCallback(() => setFrame(null), [])
+  const film = scene.frame || scene.still
+  const still = filmImage(scene)
   const photo = scene.photo || scene.placeView
-  const url = failed ? undefined : locationImage(scene)
-  return <>
-    <a className="mat" href={sceneLink(scene)} aria-label={'Explore ' + scene.film}>
-      {photo && url ? <img className="location-photo" key={url}
-        alt={photo.alt} src={url} onError={() => fail(true)} /> : <Locator scene={scene} />}
-    </a>
-    <div className="metadata">
-      <span>{!url ? 'Regional map' : scene.photo?.area ? 'Area photo' : 'Location photo'}</span>
-      {photo && url ? <span>
-        <a href={photo.source} target="_blank" rel="noreferrer">{photo.credit}</a>
-        {photo.licenseUrl && <> · <a href={photo.licenseUrl}>{photo.license}</a></>}
-      </span> : <span>Natural Earth</span>}
-    </div>
-  </>
+  const url = viewFailed ? undefined : locationImage(scene)
+  const link = sceneLink(scene)
+  const ratio = frame ? Math.max(1.4, Math.min(2.5, frame.width / frame.height)) : 1.85
+  return <div className="preview-pair">
+    <figure>
+      <a className="mat" style={{ aspectRatio: ratio }} href={scene.still?.linkedPreview ? scene.still.source : link}
+        target={scene.still?.linkedPreview ? '_blank' : undefined} rel="noreferrer"
+        aria-label={(scene.still?.linkedPreview ? 'Watch excerpt from ' : 'Explore ') + scene.film}>
+        {still && film && frame !== null ? <>
+          <FilmReference src={still} alt={film.alt} screenRatio={scene.still?.screenRatio}
+            maxWidth={360} onReady={setFrame} onFail={onFail} />
+          {!frame && <span>Loading frame…</span>}
+        </> : <span>{scene.withheld?.includes('film') ? 'Frame withheld' : 'Frame unavailable'}</span>}
+      </a>
+      <figcaption>
+        {film && <a href={film.source} target="_blank" rel="noreferrer" title={film.credit}>
+          {filmLabel(scene)} <ArrowUpRight />
+        </a>}
+        {film && <small><span title={film.credit}>{film.credit}</span></small>}
+      </figcaption>
+    </figure>
+    <figure>
+      <a className="mat" style={{ aspectRatio: ratio }} href={link} aria-label={'View ' + scene.place}>
+        {photo && url ? <img className="location-photo" alt={photo.alt} src={url} onError={() => loseView(true)} />
+          : <Locator scene={scene} />}
+      </a>
+      <figcaption>
+        {photo && url ? <>
+          <a href={photo.source} target="_blank" rel="noreferrer">{scene.photo?.area ? 'Area photo' : 'Location photo'} <ArrowUpRight /></a>
+          <small>
+            <span title={photo.credit}>{photo.credit}</span>
+            {photo.licenseUrl && <> · <a href={photo.licenseUrl}>{photo.license}</a></>}
+          </small>
+        </> : <>Regional map<small>Natural Earth</small></>}
+      </figcaption>
+    </figure>
+  </div>
 }

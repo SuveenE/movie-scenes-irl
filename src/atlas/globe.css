@@ -19,7 +19,7 @@
 .callout.flipped { left: auto; right: 40px; }
 .callout.flipped::before { left: auto; right: -18px; transform: rotate(42deg); }
 .pin-tip { position: absolute; z-index: 4; transform: translateX(-50%); width: max-content; max-width: min(256px, 100%); border: 1px solid var(--ink); border-radius: 5px; background: var(--paper); padding: 9px 13px; text-align: center; pointer-events: none; font-size: 14px; line-height: 1.35; overflow-wrap: anywhere; box-shadow: 0 3px 10px #1422361a; }
-.pin-tip strong { font-weight: 600; }
+.pin-tip strong { font-weight: 600; white-space: pre-line; }
 .pin-tip span { display: block; color: var(--muted); font-size: 13px; margin-top: 3px; }
 .map-controls { display: flex; justify-content: center; margin-top: 12px; gap: 4px; }
 .map-controls button { width: 44px; height: 44px; border-radius: 50%; }

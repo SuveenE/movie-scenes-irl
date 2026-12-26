@@ -47,7 +47,7 @@ Do not publish the coordinates of a private residence, a restricted viewpoint or
 
 ## Photos and film frames
 
-Use one film reference for analysis per guide. Prefer an explicitly licensed image and the smallest adequate source. The browser renders at up to 720 pixels wide. Keep film references out of preview lists, downloads, marketing art and social cards. For documentation use only images with documented permission to redistribute, with their own credits.
+Use one film reference for analysis per guide. Prefer an explicitly licensed image and the smallest adequate source. The globe displays the selected reference at up to 360 pixels wide. The guide renders it at up to 720 pixels wide. Keep film images out of the index, saved list, downloads, marketing art and social cards. For documentation use only images with documented permission to redistribute, with their own credits.
 
 **Location photos** belong in `public/places/<id>.webp`. Add a JSON object keyed by the scene ID under `data-credits/`. Copy one entry from [the Asia manifest](data-credits/asia-photos.json). Supply the file name, alt text, photographer, license name, license URL and original file page. Use `area: true` for a nearby view that lacks the landmark. Keep the full aspect ratio. The guide crops the place photo for comparison and links the full view.
 
@@ -67,7 +67,7 @@ For the film, supply `kind` as well.
 - Use `still` for a published image of the scene when you cannot confirm that exact frame in the film. A studio can photograph the same moment from another angle.
 - Skip posters, unrelated backdrops, fan art, trailer thumbnails, composites and generated images. Check the visible landmarks and the staging against the guide.
 
-For a recreation, match the people and their poses as well as the location. If the source shows extra space around the same shot, set `screenRatio` on `still` only after verifying the center crop against the film. The [Bangkok guide](data/asia/the-hangover-part-ii.json) uses `2.4` to match the excerpt. Check the bend in the railing and the space above Alan’s head. Omit this field to display the whole image.
+Check the displayed frame against the title, caption, timing and instructions. For a recreation, match the people and their poses as well as the location. Check left and right from the photographer’s point of view. If a viewpoint or set has disappeared, describe an accessible alternative. If the source shows extra space around the same shot, set `screenRatio` on `still` only after verifying the center crop against the film. The [Bangkok guide](data/asia/the-hangover-part-ii.json) uses `2.4` to match the excerpt. Check the bend in the railing and the space above Alan’s head. Omit this field to display the whole image.
 
 For a linked excerpt preview, confirm that the picture actually occurs in the scene, cite the timestamp in the excerpt and set `linkedPreview` to `true` on `still`. The source link should open the clip at that moment. Leave `cue` out unless there is a separately documented timing within the movie. Review the provider’s terms before choosing this format.
 

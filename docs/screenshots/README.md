@@ -1,6 +1,6 @@
 # Screenshot credits
 
-These screenshots show the running web app. Photography in the previews is resized and cropped. Each photo retains the license shown below. Follow the file link for its full title, original and attribution history.
+The current README uses the Amsterdam and Sri Lanka examples. The older Philadelphia, Singapore and Bangkok screenshots document the previous location-only globe. Photography in the previews is resized and cropped. Each photo retains the license shown below. Follow the file link for its full title, original and attribution history.
 
 | Screenshot | Film | Photograph | Author | License |
 | --- | --- | --- | --- | --- |
@@ -11,8 +11,8 @@ These screenshots show the running web app. Photography in the previews is resiz
 | [Bangkok](bangkok.png) | The Hangover Part II | [The Dome Bangkok.jpg](<https://commons.wikimedia.org/wiki/File:The_Dome_Bangkok.jpg>) | César García Pont | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | [Sri Lanka](sri-lanka.png) | The Second Jungle Book: Mowgli & Baloo | [Udawattakele Kandy.JPG](<https://commons.wikimedia.org/wiki/File:Udawattakele_Kandy.JPG>) | Hasindu2008 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | [Sri Lanka](sri-lanka.png) | Water | [Bolgoda Lake, Sri Lanka](https://commons.wikimedia.org/wiki/File:Bolgoda_Lake,_Sri_Lanka.jpg) | Kaveen Weerarathna | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
-| [Amsterdam](amsterdam.png) and [mobile](amsterdam-mobile.png) | Tears of Steel | [Reguliersgracht bridge and canal](<https://commons.wikimedia.org/wiki/File%3ACanal_view_in_Amsterdam_downtown_with_old_brick_bridge_over_the_water_of_Reguliersgracht%3B_free_photo_by_Fons_Heijnsbroek%2C_january_2022.jpg>) | Fons Heijnsbroek | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Globe](globe.png), [mobile globe](globe-mobile.png), [guide](amsterdam.png) and [mobile guide](amsterdam-mobile.png) | Tears of Steel | [Reguliersgracht bridge and canal](<https://commons.wikimedia.org/wiki/File%3ACanal_view_in_Amsterdam_downtown_with_old_brick_bridge_over_the_water_of_Reguliersgracht%3B_free_photo_by_Fons_Heijnsbroek%2C_january_2022.jpg>) | Fons Heijnsbroek | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 
-Both Amsterdam screenshots use [frame 961](https://media.xiph.org/tearsofsteel/tearsofsteel-1080-png/graded_edit_final_00961.png) of *Tears of Steel*, (CC) Blender Foundation | [mango.blender.org](https://mango.blender.org/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). We transcoded it to WebP and drew alignment points over it.
+All four Amsterdam screenshots use [frame 961](https://media.xiph.org/tearsofsteel/tearsofsteel-1080-png/graded_edit_final_00961.png) of *Tears of Steel*, (CC) Blender Foundation | [mango.blender.org](https://mango.blender.org/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). We transcoded it to WebP and drew alignment points on the guide views.
 
 Location data includes [Metatake](https://metatake.net/). The [full credits](../../ATTRIBUTION.md) also cover the globe and typography.

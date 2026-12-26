@@ -28,11 +28,11 @@
 
 Start with [*Rocky* (1976)](data/world/rocky-1976.json). On the [Philadelphia Museum of Art steps](https://www.visitphilly.com/things-to-do/attractions/the-rocky-statue-and-the-rocky-steps/), ask a friend to face the skyline and raise both fists. Stand behind them on the upper landing. Hold the phone sideways and line up the monument just below the right fist. Keep the stairs free for other visitors.
 
-![The globe opens in Philadelphia with runners on the steps facing the skyline](docs/screenshots/rocky.png)
+![The selected frame from Tears of Steel beside the Amsterdam canal on the globe page](docs/screenshots/globe.png)
 
-*Steps photo by [LittleGun](https://commons.wikimedia.org/wiki/File:956_Running_the_stairs_of_Philadelphia_museum_of_fine_art.jpg), cropped, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+*The app opens with Rocky. This screenshot shows the Amsterdam example. Film frame © Blender Foundation, [mango.blender.org](https://mango.blender.org/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Canal photo by Fons Heijnsbroek, CC0.*
 
-1. Spin the globe and pick a pin. When a pin covers several locations, open it to see the list. Large lists have their own search box. Preview the real place on the globe. Press `/` to search by place, movie or year. Choose **Easy shots** for scenes rated 4 or 5 for ease of recreation. Check **Film frames only** to limit the results to sourced screen captures.
+1. Spin the globe. Hover over a pin or focus it with Tab to see the places it covers. Tap a group to choose a scene. Use the search box in larger groups to find a city or country. The globe pairs the selected film frame with a location photo. Press `/` to search by place, movie or year. Choose **Easy shots** for scenes rated 4 or 5 for ease of recreation. Check **Film frames only** to limit the results to sourced screen captures.
 2. Open a guide. Compare the film image with the real location. Read how the composition works and see the cinematography and production credits. Each caption links to its source. You can expand the location photo.
 3. In *Tears of Steel*, tap a numbered point to highlight the matching instruction. Center the railing post between the actors, then check where the next post lands against the right edge.
 4. Where filming is allowed, choose **Match the shot** to line up the camera with a translucent guide.
@@ -40,7 +40,7 @@ Start with [*Rocky* (1976)](data/world/rocky-1976.json). On the [Philadelphia Mu
 
 ### Popular reshoots
 
-The [12 fan favorites](http://localhost:4173/#index?popular=1) link to visitor accounts, photographs or reporting on real recreations. Explore them from the globe or index. **Ease** estimates the effort needed to recreate the shot safely at the original location. A 5 takes little more than a phone. A 3 calls for planning, and a 1 means the original setup is unavailable or unsafe. [Full scale](CONTRIBUTING.md#rate-the-shot).
+The [12 fan favorites](http://localhost:4173/#index?popular=1) link to visitor accounts, photographs or reporting on real recreations. Open **Index** and choose **Popular reshoots**. **Ease** estimates the effort needed to recreate the shot safely at the original location. A 5 takes little more than a phone. A 3 calls for planning, and a 1 means the original setup is unavailable or unsafe. [Full scale](CONTRIBUTING.md#rate-the-shot).
 
 | Shot | Ease | How to start |
 | --- | --- | --- |
@@ -51,8 +51,6 @@ The [12 fan favorites](http://localhost:4173/#index?popular=1) link to visitor a
 
 Bookmark places you want to try. After the shot, select **Mark as recreated**. The **Saved** page keeps separate lists of bookmarks and completed shots in this browser. It stores scene IDs only. Clearing site data removes the lists.
 
-![A hand-hatched globe centered on Southeast Asia with the Bangkok rooftop guide for The Hangover Part II](docs/screenshots/bangkok.png)
-
 ![Tears of Steel beside a present-day photograph of the Amsterdam canal, with two alignment points and framing instructions](docs/screenshots/amsterdam.png)
 
 *Film frame © Blender Foundation, [mango.blender.org](https://mango.blender.org/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Canal photo by Fons Heijnsbroek, CC0. The app overlays the two markers. [Screenshot credits](docs/screenshots/README.md).*
@@ -60,7 +58,7 @@ Bookmark places you want to try. After the shot, select **Mark as recreated**. T
 ## Explore on a phone
 
 <p>
-  <img src="docs/screenshots/singapore.png" width="32%" alt="Globe and Newton Food Centre for Crazy Rich Asians in Singapore">
+  <img src="docs/screenshots/globe-mobile.png" width="32%" alt="The globe with the film frame and location photo side by side on a phone">
   <img src="docs/screenshots/sri-lanka.png" width="32%" alt="Four Sri Lankan filming locations in the index">
   <img src="docs/screenshots/amsterdam-mobile.png" width="32%" alt="The film and location photos stacked on a phone">
 </p>
@@ -95,11 +93,11 @@ Try the [steps in Parasite](data/extstreet/parasite-2019.json), [the ferry in Ja
 
 ## Copyright and takedowns
 
-Movie Scenes IRL is free and ad-free. The globe, index and saved list show locations. A guide displays one film reference at up to 720 pixels wide. The live camera can reuse this reference where the guide permits it. The browser may receive a larger file from its publisher. The app offers no standalone film download.
+Movie Scenes IRL is free and ad-free. The globe shows a single selected film reference at up to 360 pixels wide alongside the location. The guide shows it at up to 720 pixels wide. The index and saved list use location photos only. The live camera can reuse this reference where the guide permits it. The browser may receive a larger file from its publisher. The app offers no standalone film download.
 
 Run `npm run rights` to review the two images in each guide separately. Of 1,093 guides, one frame has a recorded license and 1,092 require an individual assessment for the intended use. Of the location photos, 1,054 have links to terms or public domain designations and 39 need further review. See [how to interpret the report](COPYRIGHT.md#audit-a-release).
 
-[Report a rights concern](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=copyright.yml) or use the link in a guide to include its ID. GitHub issues are public. Leave out personal information. The [policy](COPYRIGHT.md) explains removal requests and provides an alternative for viewers without access.
+[Report a rights concern](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=copyright.yml) or use the link on the globe or in a guide to include the scene ID. GitHub issues are public. Leave out personal information. The [policy](COPYRIGHT.md) explains removal requests and provides an alternative for viewers without access.
 
 The project code is open source under MIT. Review [source terms](ATTRIBUTION.md), [the publication checklist](CONTRIBUTING.md#before-public-release) and the rights to individual images before deploying the site.
 
@@ -160,7 +158,7 @@ npm run check:pairs -- parasite-2019 jaws-1975
 
 The first command checks every guide. The second checks two scene IDs. Chromium checks image requests, rendered dimensions and commentary, then decodes the location photo. It verifies that withheld images stay absent. The report includes every still awaiting confirmation as a frame. Review the linked source and visible landmarks by hand before promoting a still.
 
-To refresh the six README screenshots, run `npm run preview` after building, then `npm run screenshots` in a second terminal. Update [image credits](docs/screenshots/README.md) if the featured scenes change.
+To refresh the five README screenshots, run `npm run preview` after building, then `npm run screenshots` in a second terminal. Update [image credits](docs/screenshots/README.md) if the featured scenes change.
 
 ## Credits and licenses
 

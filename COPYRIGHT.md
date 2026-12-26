@@ -31,7 +31,7 @@ The public form requires a GitHub account. Anyone without an account can copy th
 
 ## Why the images appear
 
-We use a single relevant image for criticism, study and comparison. Film images appear in the guide and its local alignment tool. The guide distinguishes a documented screen capture from a still whose exact appearance in the released film is uncertain. The globe and lists use location views. The app renders each film reference at up to 720 pixels wide, offers no film download and exports only the visitor’s photograph. A remote publisher may deliver a larger file to the browser.
+We use a single relevant image for criticism, study and comparison. The globe pairs the selected film image with a location photo at up to 360 pixels per film frame. The guide includes the commentary and, where available, a local alignment tool. The guide distinguishes a documented screen capture from a still whose exact appearance in the released film is uncertain. The index and saved lists use location views only. The app renders each film reference at up to 720 pixels wide, offers no film download and exports only the visitor’s photograph. A remote publisher may deliver a larger file to the browser.
 
 Some images carry explicit licenses. For others, our rationale is limited use for commentary and teaching where the applicable law allows it. Whether a particular use qualifies depends on the work, purpose, amount, market effect and jurisdiction. Free access, attribution, a small image and a removal policy do not settle that question. See the [U.S. Copyright Office’s overview of fair use](https://www.copyright.gov/fair-use/more-info.html). Assess each use in its intended jurisdiction before publishing or reusing material.
 
