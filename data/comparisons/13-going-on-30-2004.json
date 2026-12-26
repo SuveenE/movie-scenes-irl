@@ -19,10 +19,12 @@
     "source": "https://moviemaps.org/images/1klu"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/27vq.dts1d2.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "alt": "New York Public Library in New York.",
-    "source": "https://moviemaps.org/images/27vq",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Public_Building_Library.jpg/960px-Public_Building_Library.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Public_Building_Library.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Hanzon · Wikimedia Commons",
+    "alt": "New York Public Library.",
     "note": "The film shows an interior. The location photo identifies the venue from outside."
   },
   "imdb": "tt0337563",

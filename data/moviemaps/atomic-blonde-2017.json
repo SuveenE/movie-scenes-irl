@@ -1,0 +1,47 @@
+{
+  "id": "atomic-blonde-2017",
+  "imdb": "tt2406566",
+  "film": "Atomic Blonde",
+  "year": 2017,
+  "lat": 52.482258,
+  "lon": 13.389416,
+  "country": "Germany",
+  "city": "Berlin",
+  "place": "Tempelhof Airport",
+  "scene": "Under the terminal canopy",
+  "description": "Travelers cross the apron beneath Tempelhof’s sweeping roof.",
+  "hint": "From a permitted visitor area, line up the roof curve with the top right corner. Leave people small beneath it.",
+  "analysis": "The dark overhang takes a bite out of the bright sky. Its curve draws us toward the passengers clustered below the aircraft.",
+  "source": "https://moviemaps.org/movies/39y#hxm",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1x1v.cpn96.940.jpg",
+    "source": "https://moviemaps.org/images/1x1v",
+    "credit": "© Coldest City, LLC.",
+    "kind": "frame",
+    "alt": "Travelers cross the apron beneath Tempelhof’s sweeping roof."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Berlin_-_Flughafen_Tempelhof_-_2016.jpg/960px-Berlin_-_Flughafen_Tempelhof_-_2016.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Berlin_-_Flughafen_Tempelhof_-_2016.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Avda · Wikimedia Commons",
+    "alt": "Berlin Tempelhof Airport.",
+    "note": "The aerial photograph shows the scale of the former airport. Follow the tour boundaries."
+  },
+  "credits": {
+    "cinematography": [
+      "Jonathan Sela"
+    ],
+    "production": [
+      "Sierra Pictures",
+      "Denver and Delilah Productions",
+      "Chickie the Cop",
+      "TGIM Films",
+      "87Eleven Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Atomic_Blonde"
+    ]
+  }
+}

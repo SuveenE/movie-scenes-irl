@@ -1,0 +1,46 @@
+{
+  "id": "charlies-angels-2019",
+  "imdb": "tt5033998",
+  "film": "Charlie's Angels",
+  "year": 2019,
+  "lat": 52.520918,
+  "lon": 13.396461,
+  "country": "Germany",
+  "city": "Berlin",
+  "place": "Pergamon Museum",
+  "scene": "The safe house drive",
+  "description": "Bosley turns in as a tram passes the entrance to the safe house.",
+  "hint": "On the pavement near Museum Island, wait until a tram and a car appear side by side. Keep the wet street low in the frame.",
+  "analysis": "The tram towers over the car. A small reflection in the road doubles its headlamp and pulls attention down toward the turning wheels.",
+  "source": "https://moviemaps.org/movies/45g#l3x",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1o7z.lqblh.940.jpg",
+    "source": "https://moviemaps.org/images/1o7z",
+    "credit": "© Columbia Pictures Industries, Inc., and Perfect World Pictures and 2.0 Entertainment",
+    "kind": "frame",
+    "alt": "Bosley turns in as a tram passes the entrance to the safe house."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Pergamonmuseum_Front.jpg/960px-Pergamonmuseum_Front.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pergamonmuseum_Front.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Raimond Spekking · Wikimedia Commons",
+    "alt": "Pergamon Museum.",
+    "note": "The photograph identifies the museum complex. The film looks along the approach from the street."
+  },
+  "credits": {
+    "cinematography": [
+      "Bill Pope"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "2.0 Entertainment",
+      "Brownstone Productions",
+      "Cantillon Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie's_Angels_(2019_film)"
+    ]
+  }
+}

@@ -19,10 +19,12 @@
     "source": "https://moviemaps.org/images/lyo"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/11ot.f21vjz.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "alt": "Sherway Gardens Mall in Toronto.",
-    "source": "https://moviemaps.org/images/11ot",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Sherway_Gardens_Mall_%2837524912122%29.jpg/960px-Sherway_Gardens_Mall_%2837524912122%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sherway_Gardens_Mall_(37524912122).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Jeff Hitchcock from Seattle, WA, USA · Wikimedia Commons",
+    "alt": "Sherway Gardens.",
     "note": "The film shows an interior. The location photo identifies the venue from outside."
   },
   "imdb": "tt0377092",

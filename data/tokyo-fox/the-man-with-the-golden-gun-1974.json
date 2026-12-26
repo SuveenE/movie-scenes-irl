@@ -32,10 +32,12 @@
     "kind": "frame"
   },
   "placeView": {
-    "url": "https://tokyofox.net/wp-content/uploads/2012/05/the-pen3.jpg",
-    "source": "https://tokyofox.net/2012/05/16/hong-kong-2012-pt-iv-james-bond-filming-locations/",
-    "credit": "Tokyo Fox",
-    "alt": "A stone lion and uniformed staff at the Peninsula entrance."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/The_Peninsula_Hong_Kong_%28full_view%29.jpg/960px-The_Peninsula_Hong_Kong_%28full_view%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Hong_Kong_(full_view).jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Exploringlife · Wikimedia Commons",
+    "alt": "The Peninsula Hong Kong."
   },
   "imdb": "tt0071807"
 }

@@ -1,0 +1,40 @@
+{
+  "id": "below-her-mouth-2016",
+  "imdb": "tt5073620",
+  "film": "Below Her Mouth",
+  "year": 2016,
+  "lat": 43.651524,
+  "lon": -79.409215,
+  "country": "Canada",
+  "city": "Toronto",
+  "place": "Dundas Video",
+  "scene": "The bar at night",
+  "description": "A bicycle stands outside the blue glow of the bar.",
+  "hint": "On the opposite sidewalk, shoot straight across after dark. Expose for the doorway and keep a bicycle low on the left.",
+  "analysis": "A warm line of light picks out the wheels in front of the dark storefront. The blue entrance then reads like a second, much deeper frame.",
+  "source": "https://moviemaps.org/movies/3gp#fwk",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1v3a.fhs14a.940.jpg",
+    "source": "https://moviemaps.org/images/1v3a",
+    "credit": "© Serendipity Point Films Inc.",
+    "kind": "frame",
+    "alt": "A bicycle stands outside the blue glow of the bar."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/14d9.4ynuv6.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "source": "https://moviemaps.org/images/14d9",
+    "alt": "Dundas Video in Toronto."
+  },
+  "credits": {
+    "cinematography": [
+      "Maya Bankovic"
+    ],
+    "production": [
+      "Serendipity Point Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Below_Her_Mouth"
+    ]
+  }
+}

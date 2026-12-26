@@ -1,0 +1,44 @@
+{
+  "id": "thor-ragnarok-2017",
+  "imdb": "tt3501632",
+  "film": "Thor: Ragnarok",
+  "year": 2017,
+  "lat": 33.47112,
+  "lon": -84.5128,
+  "country": "United States",
+  "city": "Fayetteville",
+  "place": "Trilith Studios",
+  "scene": "The cliff in Norway",
+  "description": "Loki approaches Odin across a field that appears to end above the sea.",
+  "hint": "Choose an open lawn elsewhere. Put one figure at the bottom edge and another near the horizon, separated by the full width of the lawn.",
+  "analysis": "The grass seems to run directly into the water. The distant figure is the one interruption in that seam, so we notice him before we follow Loki.",
+  "filesOnly": true,
+  "source": "https://moviemaps.org/movies/3fx#gbz",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/15xd.4u2esr.940.jpg",
+    "source": "https://moviemaps.org/images/15xd",
+    "credit": "© Marvel",
+    "kind": "frame",
+    "alt": "Loki approaches Odin across a field that appears to end above the sea."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/TrilithWatertower.jpg/960px-TrilithWatertower.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:TrilithWatertower.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Yoshiman6464 · Wikimedia Commons",
+    "alt": "Trilith Studios.",
+    "note": "The photo identifies the production site. The screen landscape is a composite and the working lot is restricted."
+  },
+  "credits": {
+    "cinematography": [
+      "Javier Aguirresarobe"
+    ],
+    "production": [
+      "Marvel Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thor:_Ragnarok"
+    ]
+  }
+}

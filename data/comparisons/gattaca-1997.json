@@ -19,10 +19,12 @@
     "source": "https://moviemaps.org/images/4cx"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/26h8.czn02s.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "alt": "Los Angeles City Hall in Los Angeles.",
-    "source": "https://moviemaps.org/images/26h8",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Los_Angeles_City_Hall_2013.jpg/960px-Los_Angeles_City_Hall_2013.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_City_Hall_2013.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Michael J Fromholtz · Wikimedia Commons",
+    "alt": "Los Angeles City Hall.",
     "note": "The film shows an interior. The location photo identifies the venue from outside."
   },
   "imdb": "tt0119177",

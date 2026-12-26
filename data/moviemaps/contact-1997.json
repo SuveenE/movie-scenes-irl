@@ -1,0 +1,44 @@
+{
+  "id": "contact-1997",
+  "imdb": "tt0118884",
+  "film": "Contact",
+  "year": 1997,
+  "lat": 18.344253,
+  "lon": -66.752798,
+  "country": "Puerto Rico",
+  "city": "Arecibo",
+  "place": "Arecibo Observatory",
+  "scene": "Ellie at the telescope",
+  "description": "Ellie looks up at the receiver hanging over the dish.",
+  "hint": "For a similar photograph elsewhere, use a large suspended structure and put your subject low on the right with their back to the lens.",
+  "analysis": "The cables pull the eye to the receiver in the upper left. Ellie’s head across the frame gives that enormous assembly a human scale.",
+  "filesOnly": true,
+  "source": "https://moviemaps.org/movies/wg#4so",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1su2.3czeys.940.jpg",
+    "source": "https://moviemaps.org/images/1su2",
+    "credit": "© Warner Bros.",
+    "kind": "frame",
+    "alt": "Ellie looks up at the receiver hanging over the dish."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Arecibo_radio_telescope_SJU_06_2019_6144.jpg/960px-Arecibo_radio_telescope_SJU_06_2019_6144.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Arecibo_radio_telescope_SJU_06_2019_6144.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Mariordo (Mario Roberto Durán Ortiz) · Wikimedia Commons",
+    "alt": "Arecibo Observatory.",
+    "note": "The location photograph predates the 2020 collapse of the telescope. This view can no longer be recreated on site."
+  },
+  "credits": {
+    "cinematography": [
+      "Don Burgess"
+    ],
+    "production": [
+      "South Side Amusement Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Contact_(1997_American_film)"
+    ]
+  }
+}

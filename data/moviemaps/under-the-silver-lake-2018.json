@@ -1,0 +1,50 @@
+{
+  "id": "under-the-silver-lake-2018",
+  "imdb": "tt5691670",
+  "film": "Under the Silver Lake",
+  "year": 2018,
+  "lat": 34.118426,
+  "lon": -118.3004,
+  "country": "United States",
+  "city": "Los Angeles",
+  "place": "Griffith Observatory",
+  "scene": "Uphill to the observatory",
+  "description": "The white observatory peeks over a slope in Griffith Park.",
+  "hint": "From a marked path below the observatory, put a walker low on the slope and leave a strip of sky above the central dome.",
+  "analysis": "At this distance the three domes almost float on the treetops. The tiny walker and the broken slope make the climb feel longer than the clear sky suggests.",
+  "source": "https://moviemaps.org/movies/3zh#ivz",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1k5b.5n7mvn.940.jpg",
+    "source": "https://moviemaps.org/images/1k5b",
+    "credit": "© Under The LL Sea, LLC.",
+    "kind": "frame",
+    "alt": "The white observatory peeks over a slope in Griffith Park."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Griffith_observatory_2006.jpg/960px-Griffith_observatory_2006.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Griffith_observatory_2006.jpg",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "credit": "Matthew Field · Wikimedia Commons",
+    "alt": "Griffith Observatory in Los Angeles."
+  },
+  "credits": {
+    "cinematography": [
+      "Michael Gioulakis"
+    ],
+    "production": [
+      "Vendian Entertainment",
+      "VX119 Media Capital",
+      "Stay Gold Features",
+      "Good Fear",
+      "Michael De Luca Productions",
+      "Pastel Productions",
+      "UnLtd Productions",
+      "Salem Street Entertainment",
+      "Boo Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Under_the_Silver_Lake"
+    ]
+  }
+}

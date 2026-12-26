@@ -1,0 +1,41 @@
+{
+  "id": "a-history-of-violence-2005",
+  "imdb": "tt0399146",
+  "film": "A History of Violence",
+  "year": 2005,
+  "lat": 43.659056,
+  "lon": -79.368423,
+  "country": "Canada",
+  "city": "Toronto",
+  "place": "Royal Oak Inn",
+  "scene": "Outside the Track and Turf",
+  "description": "Two men approach a neon-lit corner entrance.",
+  "hint": "Face the cut corner from the opposite pavement at dusk. Keep the door centered between the converging walls.",
+  "analysis": "The red glow above the window pulls against the cold blue sign over the door. The men pass through a patch of darkness between them.",
+  "source": "https://moviemaps.org/movies/1cq#7ok",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1u89.dvah7x.940.jpg",
+    "source": "https://moviemaps.org/images/1u89",
+    "credit": "© Media I! Filmproduktion München GmbH & co. KG, New Line Cinemas, Inc.",
+    "kind": "frame",
+    "alt": "Two men approach a neon-lit corner entrance."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/110n.fmz5q1.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "source": "https://moviemaps.org/images/110n",
+    "alt": "Royal Oak Inn in Toronto."
+  },
+  "credits": {
+    "cinematography": [
+      "Peter Suschitzky"
+    ],
+    "production": [
+      "BenderSpink",
+      "Media I! Filmproduktion München & Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_History_of_Violence"
+    ]
+  }
+}

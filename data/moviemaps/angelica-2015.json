@@ -1,0 +1,42 @@
+{
+  "id": "angelica-2015",
+  "imdb": "tt2741564",
+  "film": "Angelica",
+  "year": 2015,
+  "lat": 51.511061,
+  "lon": -0.117141,
+  "country": "United Kingdom",
+  "city": "London",
+  "place": "Somerset House",
+  "scene": "Carriages in the square",
+  "description": "Pedestrians weave past the carriages in a cobbled courtyard.",
+  "hint": "At the edge of the courtyard, keep the dome high in the middle and wait for someone to cross close to the lens.",
+  "analysis": "The cropped figure on the left and the distant carriage give two scales for the same square. The low view turns a formal courtyard into a busy street.",
+  "source": "https://moviemaps.org/movies/45v#kji",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1nxd.dp60fq.940.jpg",
+    "source": "https://moviemaps.org/images/1nxd",
+    "credit": "© Angelica Film Holdings, LLC",
+    "kind": "frame",
+    "alt": "Pedestrians weave past the carriages in a cobbled courtyard."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/The_courtyard_of_Somerset_House%2C_Strand%2C_London_-_geograph.org.uk_-_1601172.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_courtyard_of_Somerset_House,_Strand,_London_-_geograph.org.uk_-_1601172.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Anthony O'Neil · Wikimedia Commons",
+    "alt": "Somerset House in London."
+  },
+  "credits": {
+    "cinematography": [
+      "Dick Pope"
+    ],
+    "production": [
+      "Pierpoline Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Angelica_(2015_film)"
+    ]
+  }
+}

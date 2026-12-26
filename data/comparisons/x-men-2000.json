@@ -19,10 +19,12 @@
     "source": "https://moviemaps.org/images/ak9"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/hlc.g5ng9c.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Metro_Hall_2025-04-23.jpg/960px-Metro_Hall_2025-04-23.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Metro_Hall_2025-04-23.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "JK Liu · Wikimedia Commons",
     "alt": "Metro Hall in Toronto.",
-    "source": "https://moviemaps.org/images/hlc",
     "note": "The film shows an interior. The location photo identifies the venue from outside."
   },
   "imdb": "tt0120903",

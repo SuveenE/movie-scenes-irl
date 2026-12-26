@@ -1,0 +1,44 @@
+{
+  "id": "bumblebee-2018",
+  "imdb": "tt4701182",
+  "film": "Bumblebee",
+  "year": 2018,
+  "lat": 36.964444,
+  "lon": -122.016656,
+  "country": "United States",
+  "city": "Santa Cruz",
+  "place": "Santa Cruz Beach Boardwalk",
+  "scene": "A busy afternoon",
+  "description": "Visitors stream down the amusement strip at Brighton Falls.",
+  "hint": "Look along the boardwalk with the wooden coaster on the right. Wait for the low sun to throw long shadows toward you.",
+  "analysis": "The food stands converge on a patch of white light. Shadows point in the opposite direction, making the crowd seem to spread out toward us.",
+  "source": "https://moviemaps.org/movies/3yl#ip7",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1hkv.16oyby.940.jpg",
+    "source": "https://moviemaps.org/images/1hkv",
+    "credit": "© Paramount Pictures Corporation",
+    "kind": "frame",
+    "alt": "Visitors stream down the amusement strip at Brighton Falls."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/25yo.8cfoov.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "source": "https://moviemaps.org/images/25yo",
+    "alt": "Santa Cruz Beach Boardwalk in Santa Cruz.",
+    "note": "The photograph shows the entrance to the same boardwalk."
+  },
+  "credits": {
+    "cinematography": [
+      "Enrique Chediak"
+    ],
+    "production": [
+      "Allspark Pictures",
+      "Di Bonaventura Pictures",
+      "Bay Films",
+      "Tencent Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bumblebee_(film)"
+    ]
+  }
+}

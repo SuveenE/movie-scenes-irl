@@ -34,10 +34,12 @@
     "source": "https://moviemaps.org/images/3rf"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/3fm.7yg5lc.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "alt": "Hobbiton in Matamata.",
-    "source": "https://moviemaps.org/images/3fm"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Waterhouse_Lake_Front.jpg/960px-Waterhouse_Lake_Front.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Waterhouse_Lake_Front.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Harsh.gavhane · Wikimedia Commons",
+    "alt": "Hobbiton Movie Set."
   },
   "imdb": "tt0903624"
 }

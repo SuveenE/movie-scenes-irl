@@ -32,10 +32,12 @@
     "source": "https://moviemaps.org/images/38i"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/3hg.aya79m.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "alt": "Mount Sunday in Canterbury.",
-    "source": "https://moviemaps.org/images/3hg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/EMC_Mt_Sunday_007.jpg/960px-EMC_Mt_Sunday_007.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:EMC_Mt_Sunday_007.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Roady NZ & Experience Mid Canterbury · Wikimedia Commons",
+    "alt": "Mount Sunday in Canterbury."
   },
   "imdb": "tt0167260"
 }

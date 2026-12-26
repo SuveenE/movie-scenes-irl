@@ -1,0 +1,43 @@
+{
+  "id": "500-days-of-summer-2009",
+  "imdb": "tt1022603",
+  "film": "(500) Days of Summer",
+  "year": 2009,
+  "lat": 34.050544,
+  "lon": -118.247861,
+  "country": "United States",
+  "city": "Los Angeles",
+  "place": "Bradbury Building",
+  "scene": "The job interview",
+  "description": "Tom crosses the atrium on his way to an interview.",
+  "hint": "From a permitted visitor area, frame the tiled floor through a gap in the ironwork. Follow the building’s restrictions on photography and upper floors.",
+  "analysis": "The dark iron staircases make a cage around a bright strip of tile. Tom is so small against it that we have to search for him.",
+  "source": "https://moviemaps.org/movies/2o#as",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1gef.ecicuq.940.jpg",
+    "source": "https://moviemaps.org/images/1gef",
+    "credit": "© Twentieth Century Fox Film Corporation and Dune Entertainment III LLC",
+    "kind": "frame",
+    "alt": "Tom crosses the atrium on his way to an interview."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bradbury_building_Los_Angeles_c2005_01383u_crop.jpg/960px-Bradbury_building_Los_Angeles_c2005_01383u_crop.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bradbury_building_Los_Angeles_c2005_01383u_crop.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Carol M. Highsmith · Wikimedia Commons",
+    "alt": "Bradbury Building.",
+    "note": "The photograph shows the street corner outside the atrium."
+  },
+  "credits": {
+    "cinematography": [
+      "Eric Steelberg"
+    ],
+    "production": [
+      "Dune Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/500_Days_of_Summer"
+    ]
+  }
+}

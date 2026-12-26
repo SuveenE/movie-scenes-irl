@@ -1,0 +1,45 @@
+{
+  "id": "outside-the-wire-2021",
+  "imdb": "tt10451914",
+  "film": "Outside the Wire",
+  "year": 2021,
+  "lat": 47.503734,
+  "lon": 19.049178,
+  "country": "Hungary",
+  "city": "Budapest",
+  "place": "Stock Exchange Palace",
+  "scene": "Inside the bank",
+  "description": "Armed figures enter a dim banking hall through a bright doorway.",
+  "hint": "Use a public doorway with permission. Stand well to one side so a friend walking in blocks a strip of daylight.",
+  "analysis": "A narrow blade of light separates the two silhouettes. It is just wide enough to let us read the movement of the second person.",
+  "caution": "The archival view shows the square outside. The interior may be closed to visitors.",
+  "source": "https://moviemaps.org/movies/4ec#mtt",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/20sk.l24n7.940.jpg",
+    "source": "https://moviemaps.org/images/20sk",
+    "credit": "© Netflix US, LLC.",
+    "kind": "frame",
+    "alt": "Armed figures enter a dim banking hall through a bright doorway."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Szabads%C3%A1g_t%C3%A9r_-_Budapest.jpg/960px-Szabads%C3%A1g_t%C3%A9r_-_Budapest.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Szabads%C3%A1g_t%C3%A9r_-_Budapest.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "unknown (scanned by Derzsi Elekes Andor) · Wikimedia Commons",
+    "alt": "Liberty Square (Budapest)."
+  },
+  "credits": {
+    "cinematography": [
+      "Michael Bonvillain"
+    ],
+    "production": [
+      "Automatik Entertainment",
+      "42 Films",
+      "Inspire Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Outside_the_Wire"
+    ]
+  }
+}

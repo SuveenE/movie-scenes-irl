@@ -1,0 +1,44 @@
+{
+  "id": "our-kind-of-traitor-2016",
+  "imdb": "tt1995390",
+  "film": "Our Kind of Traitor",
+  "year": 2016,
+  "lat": 51.506572,
+  "lon": -0.133467,
+  "country": "United Kingdom",
+  "city": "London",
+  "place": "Reform Club",
+  "scene": "At the Foreign Office",
+  "description": "A figure appears on the gallery of the building doubling for the Foreign Office.",
+  "hint": "From the pavement, use the repeating windows to frame a companion beneath the central bay.",
+  "analysis": "The balustrade gives us a long line to scan before we find the figure. The gap between the tall columns makes that person seem almost miniature.",
+  "source": "https://moviemaps.org/movies/2ys#lgh",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1prr.1q90un.940.jpg",
+    "source": "https://moviemaps.org/images/1prr",
+    "credit": "© StudioCanal S.A.",
+    "kind": "frame",
+    "alt": "A figure appears on the gallery of the building doubling for the Foreign Office."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1g5d.ce2nll.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "source": "https://moviemaps.org/images/1g5d",
+    "alt": "Reform Club in London.",
+    "note": "The photograph shows the exterior. The club is private and the gallery is inside."
+  },
+  "credits": {
+    "cinematography": [
+      "Anthony Dod Mantle"
+    ],
+    "production": [
+      "Film4",
+      "The Ink Factory",
+      "Potboiler Productions",
+      "StudioCanal"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Our_Kind_of_Traitor_(film)"
+    ]
+  }
+}

@@ -32,10 +32,12 @@
     "source": "https://moviemaps.org/images/1pfp"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/3u2.drkdld.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "alt": "Old Royal Naval College in London.",
-    "source": "https://moviemaps.org/images/3u2"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Royal_Naval_College_Greenwich_view_from_the_Thames.jpg/960px-Royal_Naval_College_Greenwich_view_from_the_Thames.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Naval_College_Greenwich_view_from_the_Thames.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Dmitry Tonkonog · Wikimedia Commons",
+    "alt": "Old Royal Naval College in London."
   },
   "imdb": "tt1298650"
 }

@@ -1,0 +1,45 @@
+{
+  "id": "the-cold-light-of-day-2012",
+  "imdb": "tt1366365",
+  "film": "The Cold Light of Day",
+  "year": 2012,
+  "lat": 40.415421,
+  "lon": -3.707365,
+  "country": "Spain",
+  "city": "Madrid",
+  "place": "Plaza Mayor",
+  "scene": "Through the shadows",
+  "description": "A figure runs past shop fronts at the edge of the plaza.",
+  "hint": "Work from the shaded edge of the plaza at dusk. Keep the runner against a strip of pale pavement.",
+  "analysis": "Light on the distant upper windows is the first clue to the depth of the street. The darkness at ground level nearly swallows the runner.",
+  "source": "https://moviemaps.org/movies/4pg#o62",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/22y0.adiisp.940.jpg",
+    "source": "https://moviemaps.org/images/22y0",
+    "credit": "© Fría Luz del Día, A.I.E.",
+    "kind": "frame",
+    "alt": "A figure runs past shop fronts at the edge of the plaza."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Madrid_Plaza_Mayor_%2848733706273%29.jpg/960px-Madrid_Plaza_Mayor_%2848733706273%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Madrid_Plaza_Mayor_(48733706273).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Jorge Franganillo · Wikimedia Commons",
+    "alt": "Plaza Mayor, Madrid."
+  },
+  "credits": {
+    "cinematography": [
+      "Remi Adefarasin"
+    ],
+    "production": [
+      "Intrepid Pictures",
+      "Galavis Film",
+      "Film Rites",
+      "Fria Luz Del Dia, A.I.E."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Cold_Light_of_Day_(2012_film)"
+    ]
+  }
+}

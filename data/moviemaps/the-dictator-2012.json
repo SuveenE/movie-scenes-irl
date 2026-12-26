@@ -1,0 +1,46 @@
+{
+  "id": "the-dictator-2012",
+  "imdb": "tt1645170",
+  "film": "The Dictator",
+  "year": 2012,
+  "lat": 40.961902,
+  "lon": -72.86555,
+  "country": "United States",
+  "city": "Shoreham",
+  "place": "Shoreham Nuclear Power Plant",
+  "scene": "The control room",
+  "description": "A group in pale coats stands around a central platform at the plant.",
+  "hint": "Use a permitted indoor space elsewhere. Center a friend under a ceiling light with two onlookers in profile at the edges.",
+  "analysis": "A bright rectangle on the floor singles out the central figure. The surrounding observers turn an industrial room into a stage.",
+  "filesOnly": true,
+  "source": "https://moviemaps.org/movies/c7#2o3",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1z30.4wyp3t.940.jpg",
+    "source": "https://moviemaps.org/images/1z30",
+    "credit": "© Paramount Pictures Corporation",
+    "kind": "frame",
+    "alt": "A group in pale coats stands around a central platform at the plant."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Shoreham_Nuclear_Power_Plant.jpg/960px-Shoreham_Nuclear_Power_Plant.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shoreham_Nuclear_Power_Plant.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "meta nemegi - Paul Searing · Wikimedia Commons",
+    "alt": "Shoreham Nuclear Power Plant.",
+    "note": "The exterior view identifies a restricted site. Use a different venue for the photograph."
+  },
+  "credits": {
+    "cinematography": [
+      "Lawrence Sher"
+    ],
+    "production": [
+      "Four By Two Films",
+      "Berg Mandel Schaffer",
+      "Scott Rudin Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Dictator"
+    ]
+  }
+}

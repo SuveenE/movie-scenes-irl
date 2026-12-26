@@ -1,0 +1,42 @@
+{
+  "id": "darkest-hour-2017",
+  "imdb": "tt4555426",
+  "film": "Darkest Hour",
+  "year": 2017,
+  "lat": 51.51203,
+  "lon": -0.11565,
+  "country": "United Kingdom",
+  "city": "London",
+  "place": "Aldwych Underground station",
+  "scene": "In the crowd",
+  "description": "A crowd fills the ticket hall of the Underground.",
+  "hint": "On the pavement outside, place a pair of friends with their backs to the camera under the station lettering.",
+  "analysis": "The shoulders at the front form a wall of grey cloth. A small patch of illuminated signs above the hats is our only way through it.",
+  "source": "https://moviemaps.org/movies/3it#goy",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/16xm.jm0ut.940.jpg",
+    "source": "https://moviemaps.org/images/16xm",
+    "credit": "© Focus Features LLC",
+    "kind": "frame",
+    "alt": "A crowd fills the ticket hall of the Underground."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1jtb.2byglq.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "source": "https://moviemaps.org/images/1jtb",
+    "alt": "Aldwych Underground station in London.",
+    "note": "The station is closed to regular service. The photograph shows the street entrance."
+  },
+  "credits": {
+    "cinematography": [
+      "Bruno Delbonnel"
+    ],
+    "production": [
+      "Perfect World Pictures",
+      "Working Title Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darkest_Hour_(film)"
+    ]
+  }
+}

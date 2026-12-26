@@ -1,0 +1,43 @@
+{
+  "id": "black-widow-2021",
+  "imdb": "tt3480822",
+  "film": "Black Widow",
+  "year": 2021,
+  "lat": 47.503734,
+  "lon": 19.049178,
+  "country": "Hungary",
+  "city": "Budapest",
+  "place": "Liberty Square",
+  "scene": "Above the safe house",
+  "description": "Ingrid watches from a raised metal platform in Budapest.",
+  "hint": "Keep both feet on the square. Use a low angle on a railing to frame a reclining friend against the sky, with an empty hand near their ear.",
+  "analysis": "The platform leads to a sliver of skyline at the right. The bars break that open sky into small rectangles that echo the limits of Ingrid’s view.",
+  "source": "https://moviemaps.org/movies/436#mss",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1w8p.59be8s.940.jpg",
+    "source": "https://moviemaps.org/images/1w8p",
+    "credit": "© Marvel",
+    "kind": "frame",
+    "alt": "Ingrid watches from a raised metal platform in Budapest."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Szabads%C3%A1g_t%C3%A9r_-_Budapest.jpg/960px-Szabads%C3%A1g_t%C3%A9r_-_Budapest.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Szabads%C3%A1g_t%C3%A9r_-_Budapest.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "unknown (scanned by Derzsi Elekes Andor) · Wikimedia Commons",
+    "alt": "Liberty Square (Budapest).",
+    "note": "The photograph is a historic view of the square. Stay at street level, away from rooftops."
+  },
+  "credits": {
+    "cinematography": [
+      "Gabriel Beristain"
+    ],
+    "production": [
+      "Marvel Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Black_Widow_(2021_film)"
+    ]
+  }
+}

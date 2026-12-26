@@ -1,0 +1,46 @@
+{
+  "id": "smoke-and-mirrors-2016",
+  "imdb": "tt1713440",
+  "film": "Smoke & Mirrors",
+  "year": 2016,
+  "lat": 48.860576,
+  "lon": 2.337629,
+  "country": "France",
+  "city": "Paris",
+  "place": "Louvre Museum",
+  "scene": "Among the columns",
+  "description": "A conversation unfolds between the columns at the Louvre.",
+  "hint": "Look down a permitted public colonnade. Place one friend between two pillars and partly hide a second behind the nearer one.",
+  "analysis": "A soft strip of stone removes much of the right side. It makes the man facing us seem to be speaking across a barrier.",
+  "caution": "The courtyard view identifies the museum complex.",
+  "source": "https://moviemaps.org/movies/4px#oek",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/24b0.bchipb.940.jpg",
+    "source": "https://moviemaps.org/images/24b0",
+    "credit": "© Zeta Audiovisual, Artesmedia Cine, Atípica Films, S.L., Sacromonte Films, DTS Distribuidora de Televisión Digital S.A.U., El Espía de las Mil Caras A.I.E.",
+    "kind": "frame",
+    "alt": "A conversation unfolds between the columns at the Louvre."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/960px-Louvre_Museum_Wikimedia_Commons.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Benh LIEU SONG ( Flickr ) · Wikimedia Commons",
+    "alt": "Louvre."
+  },
+  "credits": {
+    "cinematography": [
+      "Alex Catalán"
+    ],
+    "production": [
+      "Zeta Cinema",
+      "Atresmedia Cine",
+      "Atípica Films",
+      "Sacromonte"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Smoke_&_Mirrors_(2016_film)"
+    ]
+  }
+}

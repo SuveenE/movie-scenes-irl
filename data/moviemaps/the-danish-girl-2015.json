@@ -1,0 +1,48 @@
+{
+  "id": "the-danish-girl-2015",
+  "imdb": "tt0810819",
+  "film": "The Danish Girl",
+  "year": 2015,
+  "lat": 55.680389,
+  "lon": 12.572947,
+  "country": "Denmark",
+  "city": "Copenhagen",
+  "place": "Copenhagen University Library",
+  "scene": "Between the stacks",
+  "description": "A reader stands on the stairs between two walls of books.",
+  "hint": "Where visits and photos are permitted, center a staircase or aisle and use the shelves on either side as dark borders.",
+  "analysis": "The two slivers of light on either side of the stairs make the figure look suspended. Books disappear into shadow before the eye reaches either edge.",
+  "source": "https://moviemaps.org/movies/37d#klb",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1phs.ad7vji.940.jpg",
+    "source": "https://moviemaps.org/images/1phs",
+    "credit": "© Universal Studios",
+    "kind": "frame",
+    "alt": "A reader stands on the stairs between two walls of books."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Fiolstr%C3%A6de2.jpg/960px-Fiolstr%C3%A6de2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fiolstr%C3%A6de2.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "No machine-readable author provided. Thue assumed (based on copyright claims). · Wikimedia Commons",
+    "alt": "Copenhagen University Library.",
+    "note": "The photograph shows the main hall of the library complex. Check access before entering."
+  },
+  "credits": {
+    "cinematography": [
+      "Danny Cohen"
+    ],
+    "production": [
+      "Working Title Films",
+      "Artemis Productions",
+      "Amber Entertainment",
+      "Revision Pictures",
+      "Senator Global Productions",
+      "Pretty Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Danish_Girl_(film)"
+    ]
+  }
+}

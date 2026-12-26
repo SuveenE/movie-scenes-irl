@@ -1,0 +1,43 @@
+{
+  "id": "behind-the-candelabra-2013",
+  "imdb": "tt1291580",
+  "film": "Behind the Candelabra",
+  "year": 2013,
+  "lat": 33.832689,
+  "lon": -116.553914,
+  "country": "United States",
+  "city": "Palm Springs",
+  "place": "Casa de Monte Vista",
+  "scene": "Outside Liberace’s home",
+  "description": "A man stands next to a parked car beneath a line of palms.",
+  "hint": "Use a public sidewalk with a view of the hills. Put a parked car low on the left and include the full height of a palm.",
+  "analysis": "A single patch of shade frames the man and the car. Beyond them the repeating palms make the sunlit road seem almost empty.",
+  "source": "https://moviemaps.org/movies/m1#3qr",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/4if.6vev1c.940.jpg",
+    "source": "https://moviemaps.org/images/4if",
+    "credit": "© HBO",
+    "kind": "frame",
+    "alt": "A man stands next to a parked car beneath a line of palms."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/25wc.cofw3h.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "source": "https://moviemaps.org/images/25wc",
+    "alt": "Casa de Monte Vista in Palm Springs.",
+    "note": "The venue photo shows the entrance. Stay on public ground and respect event closures."
+  },
+  "credits": {
+    "cinematography": [
+      "Peter Andrews"
+    ],
+    "production": [
+      "HBO Films",
+      "Lionsgate Canada"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2893887",
+      "https://en.wikipedia.org/wiki/Behind_the_Candelabra"
+    ]
+  }
+}

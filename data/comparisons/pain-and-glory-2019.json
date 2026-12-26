@@ -19,10 +19,12 @@
     "source": "https://moviemaps.org/images/1yny"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/27ao.9yboah.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Madrid_-_Cine_Dor%C3%A9.jpg/960px-Madrid_-_Cine_Dor%C3%A9.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Madrid_-_Cine_Dor%C3%A9.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Zarateman · Wikimedia Commons",
     "alt": "Cine Doré in Madrid.",
-    "source": "https://moviemaps.org/images/27ao",
     "note": "The film shows an interior. The location photo identifies the venue from outside."
   },
   "imdb": "tt8291806",

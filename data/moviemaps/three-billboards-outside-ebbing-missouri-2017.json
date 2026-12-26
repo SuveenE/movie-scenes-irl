@@ -1,0 +1,44 @@
+{
+  "id": "three-billboards-outside-ebbing-missouri-2017",
+  "imdb": "tt5027774",
+  "film": "Three Billboards Outside Ebbing, Missouri",
+  "year": 2017,
+  "lat": 35.373388,
+  "lon": -83.223459,
+  "country": "United States",
+  "city": "Sylva",
+  "place": "Main Street",
+  "scene": "Across from the police station",
+  "description": "Mildred looks through a window toward the police station across the street.",
+  "hint": "From the public sidewalk, frame the brick frontage over one shoulder. Keep your companion close enough to soften the edge of their profile.",
+  "analysis": "Mildred’s head blocks the near corner of the window. The flat rows of windows opposite fill the rest of the view, leaving almost no distance between the two sides of the dispute.",
+  "source": "https://moviemaps.org/movies/3is#ghq",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/16rt.99s804.940.jpg",
+    "source": "https://moviemaps.org/images/16rt",
+    "credit": "© Twentieth Century Fox Film Corporation, Film4, and TSG Entertainment Finance LLC",
+    "kind": "frame",
+    "alt": "Mildred looks through a window toward the police station across the street."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Aerial_view_of_downtown_Sylva%2C_North_Carolina%2C_in_Jackson_County_03.jpg/960px-Aerial_view_of_downtown_Sylva%2C_North_Carolina%2C_in_Jackson_County_03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_downtown_Sylva,_North_Carolina,_in_Jackson_County_03.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Harrison Keely · Wikimedia Commons",
+    "alt": "Sylva, North Carolina.",
+    "note": "The aerial photograph shows the town center. The police signage was part of the production."
+  },
+  "credits": {
+    "cinematography": [
+      "Ben Davis"
+    ],
+    "production": [
+      "Film4",
+      "Blueprint Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Three_Billboards_Outside_Ebbing,_Missouri"
+    ]
+  }
+}

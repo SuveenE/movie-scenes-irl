@@ -31,10 +31,12 @@
     "kind": "frame"
   },
   "placeView": {
-    "url": "https://tokyofox.net/wp-content/uploads/2010/01/dec-09-jan-10-244.jpg?w=300&h=225",
-    "source": "https://tokyofox.net/2010/01/26/star-wars-filming-locations-naboo-a-k-a-seville-in-spain/",
-    "credit": "Tokyo Fox",
-    "alt": "A canal, balustrades and a tower frame the curved plaza."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg/960px-Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_(Sevilla)_-_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Carlos Delgado · Wikimedia Commons",
+    "alt": "Plaza de España, Seville."
   },
   "caution": "The skyline and symmetry of the palace were altered digitally.",
   "imdb": "tt0121765"

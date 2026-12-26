@@ -1,0 +1,41 @@
+{
+  "id": "broken-embraces-2009",
+  "imdb": "tt0913425",
+  "film": "Broken Embraces",
+  "year": 2009,
+  "lat": 40.419887,
+  "lon": -3.698796,
+  "country": "Spain",
+  "city": "Madrid",
+  "place": "Bar Cock",
+  "scene": "A call in the bar",
+  "description": "A figure in red stands by the window in a nearly empty bar.",
+  "hint": "With the venue’s permission, place a red shirt against a dark wall and use light from the side window.",
+  "analysis": "Warm red is almost the only color in the shadows. A patch of light on the tabletop gives the eye a short path from the window to the caller.",
+  "source": "https://moviemaps.org/movies/4ko#nnq",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/20qu.duaxhx.940.jpg",
+    "source": "https://moviemaps.org/images/20qu",
+    "credit": "© El Deseo, D.A., S.L.U.",
+    "kind": "frame",
+    "alt": "A figure in red stands by the window in a nearly empty bar."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/27cq.dd76lm.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "source": "https://moviemaps.org/images/27cq",
+    "alt": "Bar Cock in Madrid.",
+    "note": "The photograph identifies the bar from the street."
+  },
+  "credits": {
+    "cinematography": [
+      "Rodrigo Prieto"
+    ],
+    "production": [
+      "El Deseo"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Broken_Embraces"
+    ]
+  }
+}

@@ -37,10 +37,13 @@
     "source": "https://moviemaps.org/images/21b"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/2by.b7a0ag.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Nat_Bailey_Stadium_2026.jpg/960px-Nat_Bailey_Stadium_2026.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nat_Bailey_Stadium_2026.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Canmenwalker · Wikimedia Commons",
     "alt": "Nat Bailey Stadium in Vancouver.",
-    "source": "https://moviemaps.org/images/2by"
+    "note": "The aerial photograph shows the present-day stadium."
   },
   "imdb": "tt0409459"
 }
