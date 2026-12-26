@@ -71,6 +71,15 @@ test('film source types are specific to the on-screen reference', () => {
   assert.throws(() => withRemoteImages([lead], { [lead.id]: { ...remote, kind: 'poster' } }, {}))
 })
 
+test('only a film reference accepts a display crop with a valid aspect ratio', () => {
+  const film = { ...remote, kind: 'frame', screenRatio: 2.4 }
+  assert.equal(withRemoteImages([lead], { [lead.id]: film }, {})[0].still.screenRatio, 2.4)
+  for (const screenRatio of [0, -1, Infinity, '2.4']) {
+    assert.throws(() => withRemoteImages([lead], { [lead.id]: { ...film, screenRatio } }, {}))
+  }
+  assert.throws(() => withRemoteImages([lead], {}, { [lead.id]: { ...remote, screenRatio: 2.4 } }))
+})
+
 test('remote manifests reject orphan IDs, local media conflicts and repeated film frames', () => {
   const refs = { [lead.id]: { ...remote, kind: 'frame' } }
   const views = { [lead.id]: remote }
