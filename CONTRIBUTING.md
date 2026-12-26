@@ -4,13 +4,15 @@ A useful guide helps someone recognize the place and stand somewhere safe. A loc
 
 ## Suggest a location without coding
 
-Open [a scene suggestion](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=scene.yml). Include the movie, year, real venue, city and a public source showing that the crew filmed there. Mention any access restrictions. Use your own words and link to any screen comparison.
+In **Explore → Missing frames**, select a decade or an IMDb cutoff. Open the gallery or trailer for a film you know. Choose **Suggest a frame** to start a GitHub form with the available sources. Verify the candidate place and add links to the exact shot and a matching location photo. Keep your own contact information and anyone’s private address out of the issue.
+
+For a different title, open [a scene suggestion](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=scene.yml). Include the movie, year, real venue, city and a public source showing that the crew filmed there. Mention any access restrictions. Use your own words and link to any screen comparison.
 
 For a ready-to-review file, select **Add a scene** in the site footer. Enter the details, preview the scene and download the JSON. Paste the JSON into the suggestion or include it in a pull request. The form never submits on its own.
 
 ## Add a file in a pull request
 
-1. Save the downloaded file under `data/community/`. You can also copy [an existing scene](data/asia/crazy-rich-asians.json) and edit it. Remove values that do not apply to the new scene.
+1. If you are completing a [frame request](research/films.json), keep its IMDb ID and remove the corresponding row from that file. Save the downloaded file under `data/community/`. You can also copy [an existing scene](data/asia/crazy-rich-asians.json) and edit it. Remove values that do not apply to the new scene.
 2. Give the scene a unique lowercase ID and matching filename, such as `film-year-place.json`. Use one file per shot. A second shot in the same movie can have a different ID.
 3. Include an `ease` integer from 1 through 5 in the JSON. The form fills it in for you. For existing guides rated in [data-ease.json](data-ease.json), edit their entry there and avoid duplicating the score. Estimate how easily a visitor with a phone can reproduce this shot on location. Use the scale below.
 4. Run `npm ci` with Node 22.18 or newer and `npm run check`. Run `npm start` to inspect the local build. Restart after changing the JSON so the catalog regenerates.

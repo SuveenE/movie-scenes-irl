@@ -1,0 +1,47 @@
+{
+  "id": "memories-of-murder-2003",
+  "film": "Memories of Murder",
+  "year": 2003,
+  "imdb": "tt0353969",
+  "credits": {
+    "cinematography": [
+      "Kim Hyung-koo"
+    ],
+    "production": [
+      "CJ Entertainment",
+      "Sidus Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Memories_of_Murder"
+    ]
+  },
+  "city": "Jinju",
+  "country": "South Korea",
+  "place": "Jukbong Tunnel",
+  "lat": 35.2,
+  "lon": 128.083,
+  "scene": "Two figures at the tunnel mouth",
+  "description": "At the end of the confrontation, one man stands over another at the bright opening of Jukbong Tunnel. The camera watches from deep in the shadows.",
+  "analysis": "The glint on the left rail leads straight to the man on the ground. The bend hides the rest of the line, leaving the two figures alone in a narrow patch of daylight.",
+  "hint": "Use a pedestrian archway elsewhere. Frame the bright opening in the middle third of a horizontal picture. Ask two friends to stand and crouch side by side in the light, clear of passersby. Tap the daylight to darken their silhouettes.",
+  "caution": "The viewpoint is inside a railway tunnel. Stay off the tracks and out of the tunnel. The pin marks Jinju, away from the railway location.",
+  "ease": 1,
+  "filesOnly": true,
+  "angle": "similar",
+  "source": "https://jinjureview.co.kr/board/storyOfJinju/read/250",
+  "reference": "https://blog.naver.com/thejinjucity/223382918498",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/Memories_of_Murder_58.jpg?bwg=1705677401",
+    "source": "https://film-grab.com/2025/06/05/memories-of-murder/",
+    "credit": "Memories of Murder (2003) · FilmGrab",
+    "kind": "frame",
+    "alt": "Two figures in silhouette at the end of a dark tunnel, with the railway curving left into daylight."
+  },
+  "placeView": {
+    "url": "https://cdn.welfarehello.com/naver-blog/production/thejinjucity/2024-03/223382918498/thejinjucity_223382918498_14.jpg?f=webp&q=80&w=800",
+    "source": "https://www.welfarehello.com/community/hometownNews/08fb1957-6a56-4b24-8476-b332c00cae20",
+    "credit": "김종신 · Jinju City citizen reporter, via Wello",
+    "alt": "An empty railway curves left through the oval of daylight at Jukbong Tunnel.",
+    "note": "The same bend is visible from a slightly different position. More light falls on the right wall in the location photo."
+  }
+}

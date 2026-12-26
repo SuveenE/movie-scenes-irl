@@ -77,8 +77,7 @@ export function cityFilms(results: Scene[]) {
 export const location = (scene: Scene) => [scene.place, region(scene)].join(' · ')
 export const sceneLink = (scene: Scene) => '#scene/' + scene.id
 export const globeLink = (scene: Scene) => '#globe/' + scene.id
-export const github = 'https://github.com/SuveenE/movie-scenes-irl'
-export const newScene = github + '/issues/new?template=scene.yml'
+export { github, newScene } from '../catalog/research'
 export function route(hash: string) {
   const [path, query] = hash.slice(1).split('?')
   const [name, id] = path.split('/')
@@ -89,7 +88,8 @@ export function route(hash: string) {
     report: view === 'copyright' ? match : undefined,
     view: view === 'copyright' ? 'copyright' : view === 'add' ? 'add' : view === 'scene' ? match ? 'scene' : 'missing' : view === 'saved' || view === 'index' || view === 'developer' ? view : 'globe',
     scene: match ?? sequence[0],
-    popular: view === 'index' && params.get('popular') === '1',
+    popular: view === 'index' && params.get('popular') === '1' && params.get('missing') !== '1',
+    research: view === 'index' && params.get('missing') === '1',
     done: view === 'saved' && params.get('done') === '1',
     filters: readFilters(params),
   }

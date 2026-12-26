@@ -1,8 +1,9 @@
-import { ArrowUpRight, Bookmark, CircleCheck, Search, X } from 'lucide-react'
+import { ArrowUpRight, Bookmark, CircleCheck } from 'lucide-react'
 import { destination, normalize, search, seriesName } from '../catalog'
 import type { Scene } from '../catalog'
 import { chartDate, chartSource, imdbRank } from '../catalog/chart'
 import { filterScenes } from '../catalog/filters'
+import { Collections, Finder, missingLink } from './ExploreControls'
 import { FilterBar } from './FilterBar'
 import { locationImage } from './Media'
 import { Ease } from './Ease'
@@ -92,17 +93,9 @@ export function Index({ saved, toggleSaved, completed, onlySaved, done, popular,
       </div>
       <p className="library-note">Kept in this browser. Your photos stay on your device.</p>
     </>}
-    {!onlySaved && (!city || matches.some(s => s.recreation)) && <div className="collections">
-      <a href={remaining ? `#index?${remaining}` : "#index"} aria-current={!popular ? 'page' : undefined}>All scenes</a>
-      <a href={remaining ? `#index?popular=1&${remaining}` : "#index?popular=1"} aria-current={popular ? 'page' : undefined}>Popular reshoots</a>
-    </div>}
+    {!onlySaved && <Collections filters={filters} popular={popular} />}
     {base.length > 0 && <>
-      <div className="finder">
-        <Search />
-        <input id="search" type="text" autoFocus={!onlySaved && !popular} value={query} aria-label="Search films and places"
-          placeholder="Search cities, films or years" onChange={e => change({query: e.target.value})} />
-        {query && <button className="round" aria-label="Clear search" onClick={() => { change({query: ''}); document.getElementById('search')?.focus() }}><X /></button>}
-      </div>
+      <Finder query={query} change={change} autoFocus={!onlySaved && !popular} />
       {title && <div className="suggest">Looking for the film? <a href={sceneLink(title)}>{title.film} ({title.year})</a></div>}
       {!onlySaved && !popular && !city && <div className="suggest">Try {['Chicago', 'Sri Lanka', 'Singapore', 'Bangkok', 'Paris', 'Tokyo'].map(place =>
         <button key={place} onClick={() => change({query: place})} aria-pressed={query === place}>{place}</button>)}
@@ -130,7 +123,7 @@ export function Index({ saved, toggleSaved, completed, onlySaved, done, popular,
     </ul>}
     {!results.length && <div className="empty">
       {matches.length ? <><p>No scenes match these filters.</p><button className="action" onClick={clearFilters}>Show all scenes</button></> :
-        base.length ? <><p>No scenes match “{query}”.</p><button className="action" onClick={() => change({query: ''})}>Clear search</button></> :
+        base.length ? <><p>No scenes match “{query}”.</p>{!onlySaved && !popular && <a className="check-requests" href={missingLink(filters)}>Check missing frames</a>}<button className="action" onClick={() => change({query: ''})}>Clear search</button></> :
         done ? <><p>Choose “Mark as recreated” on a guide after you take the shot.</p><a className="action" href="#index?popular=1">Find a pose</a></> :
         <><p>Use the bookmark on a scene to keep it here.</p><a href="#index" className="action">Browse all scenes</a></>}
     </div>}

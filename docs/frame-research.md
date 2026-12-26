@@ -28,7 +28,7 @@ We reviewed the other 142 titles in the same December 17 snapshot and added 89 d
 
 Of the 53 entries left at that point, 29 are animated works or compilations without a confirmed photographed site for a particular frame. The other 24 needed stronger evidence for the release, the venue or the image pair. In *Memories of Murder*, for example, a photo several kilometers down the railway would miss the shape of the tunnel. In *Hotel Rwanda*, a photo of the actual hotel would misidentify the building used during production.
 
-A [follow-up review](../data/chart/) added 14 guides for 11 more chart films. There are now 169 distinct titles in the first 200, 185 in the first 220 and 208 in the first 250. [Prisoners](../data/chart/prisoners-2013.json) shows the search boat passing Porterdale Mill. [Hotel Rwanda](../data/chart/hotel-rwanda-2004-springkell.json) identifies the actual production site at Springkell. Its location photo shows the property for context. The site is private.
+A [follow-up review](../data/chart/) added 15 guides for 12 more chart films. There are now 170 distinct titles in the first 200, 186 in the first 220 and 209 in the first 250. For *Memories of Murder*, the curve of the track and the bright arch in the [FilmGrab frame](https://film-grab.com/2025/06/05/memories-of-murder/) match a [Jinju correspondent’s photograph](https://www.welfarehello.com/community/hometownNews/08fb1957-6a56-4b24-8476-b332c00cae20). Use the two images for comparison only. Stay off the railway. [Prisoners](../data/chart/prisoners-2013.json) shows the search boat passing Porterdale Mill. [Hotel Rwanda](../data/chart/hotel-rwanda-2004-springkell.json) identifies the actual production site at Springkell. Its location photo shows the property for context. The site is private.
 
 The guides distinguish between a landmark, a wider district and a former set. [Tokyo Story](../data/on-film/tokyo-story-1953.json) identifies the temple in Onomichi. [The General](../data/on-film/the-general-1926.json) uses a historical marker near a destroyed trestle and a view of the river. [The Wizard of Oz](../data/on-film/the-wizard-of-oz-1939.json) shows the studio entrance and gives a tabletop exercise. A studio pin identifies a production site and grants no access.
 
@@ -42,3 +42,14 @@ node tools/coverage.mjs .cache/shortlist.txt
 ```
 
 The first line gives the count. The remaining lines list missing IDs. Multiple guides or translated titles for the same film count once. A withheld image or an unconfirmed still does not count as a frame. Check each remaining film against a shot source and inspect the location view before adding it. A city in the story can be thousands of miles from the shooting location.
+
+## Working through missing frames
+
+[Explore → Missing frames](http://localhost:4173/#index?missing=1) keeps candidate films separate from the globe. Of the 41 remaining chart titles, 29 animated titles were set aside. The other 12 appear first in the list. The chart filter uses the original rankings, so skipping a film never changes another film’s rank.
+
+The [850 film requests](../research/films.json) include 845 gallery or comparison links and five trailer links. For 556 films we also have a tentative filming location. The location and gallery are independent leads. Neither proves that a particular shot shows that place. We matched publisher records by title and release year, checked IDs against the atlas and screened for animation using film type and genre metadata. Some links were found through publisher indexes. We have not checked every image on those sites.
+
+1. Match the release and cut. Find a frame with recognizable landmarks and record the source and timing if known.
+2. Verify the real filming site independently of the story. Check rooflines, doorways and sightlines against a separately credited location photo.
+3. Use **Suggest a frame** to share evidence. Check the prefilled fields, add photo credits and link to the exact shot. Do not upload copyrighted images to the issue.
+4. Follow the [guide checklist](../CONTRIBUTING.md) and remove the completed request in the same change. Run `npm run check` and verify both images in the built guide.
