@@ -1,14 +1,32 @@
-# Movie Scenes IRL
+<p align="center">
+  <img src="assets/cover.png" width="600" alt="Illustration of a visitor raising her arms on the Philadelphia Museum of Art steps while a friend takes the shot" />
+</p>
 
-Spin the globe, find a filming location and line up your own photo with the shot. The atlas covers **1,000 films in 70 countries and territories**, from the rooftop in *The Hangover Part II* to the tea hills that stood in for Mayapore in *Indiana Jones and the Temple of Doom*.
+<h1 align="center">Movie Scenes IRL</h1>
 
-![Tears of Steel beside a present-day photograph of the Amsterdam canal, with two alignment points and framing instructions](docs/screenshots/amsterdam.png)
+<p align="center">
+  <a href="#try-a-shot"><img src="https://img.shields.io/badge/Try_a_shot-4285F4?logo=googlemaps&amp;logoColor=white" alt="Try a shot"></a>
+  <a href="https://github.com/SuveenE/movie-scenes-irl/issues/new?template=scene.yml"><img src="https://img.shields.io/badge/Add_a_scene-FF5722?logo=github&amp;logoColor=white" alt="Add a scene"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Code-MIT-b31b1b.svg" alt="Code license MIT"></a>
+</p>
 
-*Film frame © Blender Foundation, [mango.blender.org](https://mango.blender.org/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Canal photo by Fons Heijnsbroek, CC0. The app overlays the two markers. [Screenshot credits](docs/screenshots/README.md).*
+<p align="center">
+  <b>Find where a movie scene was filmed and recreate the shot with your phone.</b>
+</p>
 
-[Run locally](#run-locally) · [Add a scene](#add-a-scene) · [Photo and film credits](ATTRIBUTION.md) · [Copyright and takedowns](COPYRIGHT.md) · [Suggest a correction](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=scene.yml)
+<p align="center">
+  Explore <b>1,000 films in 70 countries and territories</b> on a hand-drawn globe. Compare a frame with the real place, see where to stand and line up your camera.
+</p>
+
+<p align="center">
+  <a href="#try-a-shot">Try a shot</a> · <a href="#explore-on-a-phone">Mobile</a> · <a href="#what-the-catalog-contains">Catalog</a> · <a href="#run-locally">Quick start</a> · <a href="#add-a-scene">Contribute</a> · <a href="COPYRIGHT.md">Copyright</a>
+</p>
+
+---
 
 ## Try a shot
+
+Start with [*Rocky* (1976)](data/world/rocky-1976.json). On the [Philadelphia Museum of Art steps](https://www.visitphilly.com/things-to-do/attractions/the-rocky-statue-and-the-rocky-steps/), ask a friend to face the skyline and raise both fists. Stand behind them on the upper landing. Hold the phone sideways and lower it until both hands clear the buildings. Keep the stairs free for other visitors.
 
 1. Spin the globe and pick a pin. When a pin covers several locations, open it to see the list. Large lists have their own search box. Preview the real place on the globe. Press `/` to search by place, movie or year. Check **Film frames only** to limit the results to sourced screen captures.
 2. Open a guide. Compare the film image with the real location, or choose **Slide to compare** and drag across the shot. Read how the composition works and see the cinematography and production credits. Each caption links to its source. You can expand the location photo.
@@ -17,6 +35,10 @@ Spin the globe, find a filming location and line up your own photo with the shot
 5. Save your cropped JPEG. Your photos stay on your device. The film image and guide marks stay out of the download.
 
 ![A hand-hatched globe centered on Southeast Asia with the Bangkok rooftop guide for The Hangover Part II](docs/screenshots/bangkok.png)
+
+![Tears of Steel beside a present-day photograph of the Amsterdam canal, with two alignment points and framing instructions](docs/screenshots/amsterdam.png)
+
+*Film frame © Blender Foundation, [mango.blender.org](https://mango.blender.org/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Canal photo by Fons Heijnsbroek, CC0. The app overlays the two markers. [Screenshot credits](docs/screenshots/README.md).*
 
 ## Explore on a phone
 
@@ -60,9 +82,9 @@ Movie Scenes IRL is free and ad-free. The globe, index and saved list show locat
 
 Run `npm run rights` to review the two images in each guide separately. At 1,000 films, one frame has a recorded license and 999 require an individual assessment for the intended use. Of the location photos, 961 have links to terms or public domain designations and 39 need further review. See [how to interpret the report](COPYRIGHT.md#audit-a-release).
 
-[Report a rights concern](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=copyright.yml) or use the link in a guide to include its ID. GitHub requires repository access. The [policy](COPYRIGHT.md) explains removal requests and provides an alternative for viewers without access.
+[Report a rights concern](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=copyright.yml) or use the link in a guide to include its ID. GitHub issues are public. Leave out personal information. The [policy](COPYRIGHT.md) explains removal requests and provides an alternative for viewers without access.
 
-The project code is open source under MIT. The repository is currently private. Review [source terms](ATTRIBUTION.md), [the publication checklist](CONTRIBUTING.md#before-public-release) and the rights to individual images before making a copy public.
+The project code is open source under MIT. Review [source terms](ATTRIBUTION.md), [the publication checklist](CONTRIBUTING.md#before-public-release) and the rights to individual images before deploying the site.
 
 ## Run locally
 

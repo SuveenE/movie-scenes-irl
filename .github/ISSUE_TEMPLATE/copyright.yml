@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        This report is visible to people with repository access and may become public.
+        This report and any replies will be public.
         Please keep personal details, signatures, private documents and image uploads out of the issue.
         We can reply here using your GitHub account.
   - type: input
