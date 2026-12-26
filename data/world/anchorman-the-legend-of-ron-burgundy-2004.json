@@ -1,0 +1,47 @@
+{
+  "id": "anchorman-the-legend-of-ron-burgundy-2004",
+  "film": "Anchorman: The Legend of Ron Burgundy",
+  "year": 2004,
+  "imdb": "tt0357413",
+  "credits": {
+    "cinematography": [
+      "Thomas E. Ackerman"
+    ],
+    "production": [
+      "Apatow Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anchorman:_The_Legend_of_Ron_Burgundy"
+    ]
+  },
+  "city": "San Diego",
+  "country": "United States",
+  "place": "El Prado, Balboa Park",
+  "lat": 32.7316,
+  "lon": -117.1524,
+  "scene": "Ron crosses Balboa Park",
+  "description": "Ron walks towards the camera as late sun silhouettes the California Tower and casts his shadow along El Prado.",
+  "analysis": "The tower and its dome rise behind Ron, turning him into the smallest of three dark verticals. The long shadow brings his solitary walk right up to the camera.",
+  "hint": "Stand on the public walkway along El Prado east of the California Tower. Look towards the tower in late afternoon and keep it just left of the dome. Let a friend walk towards you with the sun behind them and leave space below their shoes for the shadow.",
+  "caution": "Use pedestrian areas and stay clear of road traffic. Shield the sun behind the building or trees.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.movie-locations.com/movies/a/Anchorman.php",
+  "reference": "https://metatake.net/film/locations/anchorman-the-legend-of-ron-burgundy-2004",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_lg13dqhhckqz/i/4376_tamyap_650.jpg",
+    "source": "https://genery.io/title/anchorman-the-legend-of-ron-burgundy-2004",
+    "credit": "Anchorman: The Legend of Ron Burgundy (2004) · Genery",
+    "kind": "frame",
+    "alt": "Ron walks towards the camera as late sun silhouettes the California Tower and casts his shadow along El Prado."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/California_Tower_and_San_Diego_Museum_of_Man.jpg/960px-California_Tower_and_San_Diego_Museum_of_Man.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:California_Tower_and_San_Diego_Museum_of_Man.jpg",
+    "credit": "Intrepid88 · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The California Tower and tiled dome above the Museum of Us in Balboa Park.",
+    "note": "The photo is nearer the tower. Walk back along El Prado until the tower and dome sit above the trees with room for a figure below."
+  }
+}

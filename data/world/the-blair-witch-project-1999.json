@@ -1,0 +1,48 @@
+{
+  "id": "the-blair-witch-project-1999",
+  "film": "The Blair Witch Project",
+  "year": 1999,
+  "imdb": "tt0185937",
+  "credits": {
+    "cinematography": [
+      "Neal Fredericks"
+    ],
+    "production": [
+      "Haxan Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Blair_Witch_Project"
+    ]
+  },
+  "city": "Gaithersburg",
+  "country": "United States",
+  "place": "Seneca Creek State Park",
+  "lat": 39.14222222,
+  "lon": -77.25111111,
+  "scene": "A pause in the Black Hills Forest",
+  "description": "Heather faces the handheld camera between slender trunks with a twig crossing her jacket.",
+  "analysis": "The branch in front of Heather makes the lens feel caught in the thicket with her. A slight tilt leaves each trunk leaning at a different angle.",
+  "hint": "On a marked woodland path, look along a thin branch from a few paces away. Have a friend face the camera beyond it, frame them waist up and let the branch cross below their chin. Leave some of the larger trunk in the left edge.",
+  "caution": "Check park opening times and trail closures. Work in daylight and stay on the marked path.",
+  "ease": 4,
+  "angle": "context",
+  "metatake": "the-blair-witch-project-1999",
+  "source": "https://metatake.net/film/locations/the-blair-witch-project-1999",
+  "reference": "https://dnr.maryland.gov/publiclands/PAGES/CENTRAL/SENECA.ASPX",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_n0fts4b18ftq/i/1092_e0rkg5_650.jpg",
+    "source": "https://genery.io/title/the-blair-witch-project-1999",
+    "credit": "The Blair Witch Project (1999) · Genery",
+    "kind": "frame",
+    "alt": "Heather faces the handheld camera between slender trunks with a twig crossing her jacket."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Seneca_creek_greenway_trail_at_berryville_rd_maryland_20200809_113606_1.jpg/960px-Seneca_creek_greenway_trail_at_berryville_rd_maryland_20200809_113606_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Seneca_creek_greenway_trail_at_berryville_rd_maryland_20200809_113606_1.jpg",
+    "credit": "G. Edward Johnson · Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "alt": "A shaded path along the creek beneath the trees of Seneca Creek State Park.",
+    "note": "The park played the Black Hills Forest. This trail shows the tree cover in summer. The individual trees in the autumn shot have not been identified."
+  }
+}

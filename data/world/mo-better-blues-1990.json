@@ -1,0 +1,48 @@
+{
+  "id": "mo-better-blues-1990",
+  "film": "Mo' Better Blues",
+  "year": 1990,
+  "imdb": "tt0100168",
+  "credits": {
+    "cinematography": [
+      "Ernest Dickerson"
+    ],
+    "production": [
+      "40 Acres and a Mule Filmworks"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mo'_Better_Blues"
+    ]
+  },
+  "country": "United States",
+  "city": "New York City",
+  "place": "Brooklyn Bridge",
+  "lat": 40.7057,
+  "lon": -73.9964,
+  "scene": "Bleek on the Brooklyn Bridge",
+  "description": "Bleek stands in a long red coat with his trumpet on the wooden pedestrian deck.",
+  "analysis": "The red coat nearly disappears into the painted metalwork. A single reflection on the trumpet breaks that broad band of colour.",
+  "hint": "Find an uncrowded stretch of the promenade. Frame a friend in a long coat against the lattice railing, then angle the phone slightly down to include a triangle of timber decking. Let the railing rise toward the right.",
+  "caution": "Keep bags and props out of the path and stay on the pedestrian deck. A quiet pose works without playing an instrument.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://metatake.net/film/locations/mo-better-blues-1990",
+  "metatake": "mo-better-blues-1990",
+  "reference": "https://www.sceen-it.com/sceen/777/Mo-Better-Blues/The-Brooklyn-Bridge",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_tt6ykbc9sbjl/i/5495_h67zeg_650.jpg",
+    "source": "https://genery.io/title/mo-better-blues-1990",
+    "credit": "Mo' Better Blues (1990) · Genery",
+    "kind": "frame",
+    "alt": "Bleek stands in a long red coat with his trumpet on the wooden pedestrian deck."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Brooklyn_Bridge_Upper_Deck_Walkway.jpg/960px-Brooklyn_Bridge_Upper_Deck_Walkway.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_Upper_Deck_Walkway.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "Rodolfo Zosel (Realpicr) · Wikimedia Commons",
+    "alt": "Sunlight falls on the timber walkway and orange metal railings of the Brooklyn Bridge.",
+    "note": "The camera in the film faces the railing at an angle. The photograph looks down the length of the walkway."
+  }
+}

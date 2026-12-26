@@ -1,0 +1,49 @@
+{
+  "id": "they-live-1988",
+  "film": "They Live",
+  "year": 1988,
+  "imdb": "tt0096256",
+  "credits": {
+    "cinematography": [
+      "Gary B. Kibbe"
+    ],
+    "production": [
+      "Alive Films",
+      "Larry Franco Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/They_Live"
+    ]
+  },
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "Downtown Los Angeles",
+  "lat": 34.05,
+  "lon": -118.25,
+  "scene": "Downtown at sundown",
+  "description": "An orange sky silhouettes the Los Angeles skyline behind street lights and passing cars.",
+  "analysis": "The towers form a second horizon above the long dark stretch of road. Thin lamp posts span the distance between the cars and the skyline.",
+  "hint": "Try a west-facing view from a public sidewalk east of downtown at sunset. Aim along the road, zoom slightly to group the towers and expose for the brightest patch of sky. Include a lamp post near each edge.",
+  "caution": "Stay on the sidewalk, clear of the roadway and rail property. Scout a viewpoint in daylight.",
+  "ease": 3,
+  "angle": "different",
+  "metatake": "they-live-1988",
+  "source": "https://metatake.net/film/locations/they-live-1988",
+  "reference": "https://filmoblivion.com/2020/10/08/they-live-1988/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_s04alhh6mg1q/i/4012_bvxfjo_650.jpg",
+    "source": "https://genery.io/title/they-live-1988",
+    "credit": "They Live (1988) · Genery",
+    "kind": "frame",
+    "alt": "An orange sky silhouettes the Los Angeles skyline behind street lights and passing cars."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Skyline_of_Los_Angeles%2C_Downtown_Los_Angeles%2C_California_13.jpg/960px-Skyline_of_Los_Angeles%2C_Downtown_Los_Angeles%2C_California_13.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Los_Angeles,_Downtown_Los_Angeles,_California_13.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Levi Clancy · Wikimedia Commons",
+    "alt": "A closer daylight view of the tall office buildings in downtown Los Angeles.",
+    "note": "The daylight photo identifies the downtown towers. Look from farther east for their silhouettes. New construction has changed the skyline since 1988."
+  }
+}

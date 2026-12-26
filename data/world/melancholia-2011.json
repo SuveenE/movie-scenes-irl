@@ -1,0 +1,64 @@
+{
+  "id": "melancholia-2011",
+  "film": "Melancholia",
+  "year": 2011,
+  "imdb": "tt1527186",
+  "credits": {
+    "cinematography": [
+      "Manuel Alberto Claro"
+    ],
+    "production": [
+      "Zentropa Entertainments",
+      "Memfis Film",
+      "Slot Machine",
+      "Liberator Productions",
+      "Film i Väst",
+      "Danmarks Radio",
+      "Arte France Cinéma",
+      "Sveriges Television",
+      "Canal+",
+      "Centre national du cinéma et de l'image animée",
+      "CinéCinéma",
+      "Edition Video",
+      "Nordisk Film",
+      "Det Danske Filminstitut",
+      "Eurimages",
+      "Swedish Film Institute",
+      "Filmstiftung Nordrhein-Westfalen"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Melancholia_(2011_film)"
+    ]
+  },
+  "country": "Sweden",
+  "city": "Fjärås",
+  "place": "Tjolöholm Castle",
+  "lat": 57.39861111,
+  "lon": 12.10305556,
+  "scene": "The long lawn at Tjolöholm",
+  "description": "A small vehicle crosses the lawn below an estate framed by rows of clipped trees.",
+  "analysis": "The garden narrows to a pale staircase below the house. The vehicle sits just off that central axis, a tiny interruption in an otherwise formal view.",
+  "hint": "Use the open garden path on the seaward side of the castle. Face inland and centre the broad façade above the lawn. Step farther back until the trimmed shrubs enter both edges, then place a friend low on the left.",
+  "caution": "Check estate opening times and event restrictions. Keep to areas open to visitors and leave vehicles outside the garden.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://metatake.net/film/locations/melancholia-2011",
+  "metatake": "melancholia-2011",
+  "reference": "https://www.europeanfilmacademy.org/activity/tjoloholm-castle-halland-sweden/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_llr6q8zd1lyq/i/5058_z1gjtz_650.jpg",
+    "source": "https://genery.io/title/melancholia-2011",
+    "credit": "Melancholia (2011) · Genery",
+    "kind": "frame",
+    "alt": "A small vehicle crosses the lawn below an estate framed by rows of clipped trees."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Castle_of_Tjol%C3%B6holm%2C_seaside_with_garden.jpg/960px-Castle_of_Tjol%C3%B6holm%2C_seaside_with_garden.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Castle_of_Tjol%C3%B6holm,_seaside_with_garden.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Magnus Bäck · Wikimedia Commons",
+    "alt": "Tjolöholm Castle from its seaward lawn with clipped shrubs and long shadows.",
+    "note": "The house and topiary are seen from the garden in both views. The photograph is closer and a little off the centreline."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "milk-2008",
+  "film": "Milk",
+  "year": 2008,
+  "imdb": "tt1013753",
+  "credits": {
+    "cinematography": [
+      "Harris Savides"
+    ],
+    "production": [
+      "Groundswell Productions",
+      "Axon Films",
+      "Jinks/Cohen Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milk_(2008_American_film)"
+    ]
+  },
+  "country": "United States",
+  "city": "San Francisco",
+  "place": "San Francisco City Hall",
+  "lat": 37.77919,
+  "lon": -122.41914,
+  "scene": "Harvey addresses the crowd",
+  "description": "Harvey Milk speaks into a microphone in front of City Hall, his arm raised against a row of columns.",
+  "analysis": "The low camera makes the columns lean away behind the speaker. His outstretched arm interrupts those vertical lines and directs our attention towards a crowd beyond the right edge.",
+  "hint": "From the public plaza side, find an angle where the roofline slopes down to the right. Place a friend on the left in profile, gesturing toward the open side of the picture. Shoot from waist height, cropping below the dome.",
+  "caution": "Use a quiet part of the plaza clear of entrances, demonstrations and public events. A gesture is enough to suggest the speech.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://metatake.net/film/locations/milk-2008",
+  "metatake": "milk-2008",
+  "reference": "https://catalog.afi.com/Film/55492-MILK",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_qomc0awgte39/i/5535_xnqp7p_650.jpg",
+    "source": "https://genery.io/title/milk-2008",
+    "credit": "Milk (2008) · Genery",
+    "kind": "frame",
+    "alt": "Harvey Milk speaks into a microphone in front of City Hall, his arm raised against a row of columns."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/City_Hall_%28San_Francisco%29.jpg/500px-City_Hall_%28San_Francisco%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:City_Hall_(San_Francisco).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "Exprimidor · Wikimedia Commons",
+    "alt": "The dome and colonnaded wings of San Francisco City Hall seen across Civic Center Plaza.",
+    "note": "The photograph shows the building across the plaza. The film uses a far tighter view of the columns and a gilded lamp behind the speaker."
+  }
+}

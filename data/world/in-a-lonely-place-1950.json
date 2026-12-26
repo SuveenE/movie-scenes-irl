@@ -1,0 +1,46 @@
+{
+  "id": "in-a-lonely-place-1950",
+  "film": "In a Lonely Place",
+  "year": 1950,
+  "imdb": "tt0042593",
+  "credits": {
+    "cinematography": [
+      "Burnett Guffey"
+    ],
+    "production": [
+      "Santana Pictures Corporation"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/In_a_Lonely_Place"
+    ]
+  },
+  "country": "United States",
+  "city": "Beverly Hills",
+  "place": "Beverly Hills City Hall",
+  "lat": 34.072787,
+  "lon": -118.400356,
+  "scene": "City Hall beyond the street",
+  "description": "A pale tower rises above parked cars as a man walks towards Beverly Hills City Hall.",
+  "analysis": "The tower almost fills the height of the picture. A dark lamppost on one side and a spray of leaves on the other keep the bright building separate from the silhouettes below.",
+  "hint": "From a public sidewalk across from City Hall, line up a tree at the right and the dome just left of centre. Leave a strip of pavement along the bottom for a friend walking away. Try monochrome with the exposure set for the pale walls.",
+  "caution": "Stay on public sidewalks and use the marked crossings. Avoid including identifiable people or car plates.",
+  "ease": 5,
+  "angle": "different",
+  "source": "https://martinturnbull.com/photo-blog/2024/12/17/beverly-hills-city-hall-451-n-crescent-dr-at-santa-monica-blvd-beverly-hills-circa-1936-2/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_umy6uefemdxj/i/3811_mw9o1s_650.jpg",
+    "source": "https://genery.io/title/in-a-lonely-place-1950",
+    "credit": "In a Lonely Place (1950) · Genery",
+    "kind": "frame",
+    "alt": "A pale tower rises above parked cars as a man walks towards Beverly Hills City Hall."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Beverly_Hills_City_Hall.jpg/960px-Beverly_Hills_City_Hall.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Beverly_Hills_City_Hall.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "Reubenzadeh · Wikimedia Commons",
+    "alt": "The domed tower of Beverly Hills City Hall seen from Santa Monica Boulevard beneath a pink sky.",
+    "note": "The photograph shows the tower from the north. The film is closer and keeps pedestrians and parked cars in the foreground."
+  }
+}

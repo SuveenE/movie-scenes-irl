@@ -1,0 +1,48 @@
+{
+  "id": "rocky-iii-1982",
+  "film": "Rocky III",
+  "year": 1982,
+  "imdb": "tt0084602",
+  "credits": {
+    "cinematography": [
+      "Bill Butler"
+    ],
+    "production": [
+      "United Artists",
+      "Chartoff-Winkler Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rocky_III"
+    ]
+  },
+  "country": "United States",
+  "city": "Philadelphia",
+  "place": "Philadelphia Museum of Art",
+  "lat": 39.966,
+  "lon": -75.181,
+  "scene": "The statue unveiling",
+  "description": "A crowd faces a bronze Rocky with both fists raised against the museum’s stone wings.",
+  "analysis": "The two wings of the building make a shallow V behind the crowd. The fists rise just beyond the roofline, extending the victory pose into open sky.",
+  "hint": "From an open spot near the top of the museum steps, face the building and place a friend with both fists raised against a gap in the skyline. Lower the camera slightly so the hands clear the roof. Include a few consenting friends along the bottom.",
+  "caution": "Keep the stairs and entrances clear. Look for the statue separately at its current posted location, which can change for exhibitions.",
+  "ease": 5,
+  "angle": "different",
+  "source": "https://metatake.net/film/locations/rocky-iii-1982",
+  "metatake": "rocky-iii-1982",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_emj5saenx0os/i/1558_m7a4i5_650.jpg",
+    "source": "https://genery.io/title/rocky-iii-1982",
+    "credit": "Rocky III (1982) · Genery",
+    "kind": "frame",
+    "alt": "A crowd faces a bronze Rocky with both fists raised against the museum’s stone wings."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/PhiladelphiaMuseumOfArt2017.jpg/960px-PhiladelphiaMuseumOfArt2017.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:PhiladelphiaMuseumOfArt2017.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Meihe Chen · Wikimedia Commons",
+    "alt": "A high view of the Philadelphia Museum of Art and its broad paved forecourt.",
+    "note": "The photograph shows the wings of the building around the forecourt. The film camera looks up from inside a crowd, with the statue in its movie position."
+  }
+}

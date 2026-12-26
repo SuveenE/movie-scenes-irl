@@ -1,0 +1,48 @@
+{
+  "id": "how-green-was-my-valley-1941",
+  "film": "How Green Was My Valley",
+  "year": 1941,
+  "imdb": "tt0033729",
+  "credits": {
+    "cinematography": [
+      "Arthur Miller, A.S.C."
+    ],
+    "production": [
+      "20th Century-Fox"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/How_Green_Was_My_Valley_(film)"
+    ]
+  },
+  "city": "Calabasas",
+  "country": "United States",
+  "place": "Malibu Creek State Park",
+  "lat": 34.10083333,
+  "lon": -118.71111111,
+  "scene": "A look across the valley",
+  "description": "Two small figures stand under a broad tree looking across the valley towards the mining village.",
+  "analysis": "A heavy black canopy and a trunk on the left frame a much paler hillside. The pair of figures nearly disappear into the shadow under the tree.",
+  "hint": "From a shaded spot on a designated trail, look towards a sunny slope across the open valley. Place a friend at the left edge under some branches. Set exposure for the hillside and switch to black and white.",
+  "caution": "Check park conditions before a hike and stay on marked trails. The village was a temporary set.",
+  "ease": 3,
+  "angle": "context",
+  "metatake": "how-green-was-my-valley-1941",
+  "source": "https://metatake.net/film/locations/how-green-was-my-valley-1941",
+  "reference": "https://malibucreekstatepark.org/about/movies-tv/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_lfe4e7f8o94p/i/155_d5ovnj_650.jpg",
+    "source": "https://genery.io/title/how-green-was-my-valley-1941",
+    "credit": "How Green Was My Valley (1941) · Genery",
+    "kind": "frame",
+    "alt": "Two small figures stand under a broad tree looking across the valley towards the mining village."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Malibu_creek1.jpg/960px-Malibu_creek1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Malibu_creek1.jpg",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "credit": "Geographer · Wikimedia Commons",
+    "alt": "Green slopes rise above a stretch of water at Malibu Creek State Park.",
+    "note": "The former studio ranch is now a state park. The photo shows the valley terrain. The village buildings in the film were removed after production."
+  }
+}

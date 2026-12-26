@@ -1,0 +1,51 @@
+{
+  "id": "kagemusha-1980",
+  "film": "Kagemusha",
+  "year": 1980,
+  "imdb": "tt0080979",
+  "credits": {
+    "cinematography": [
+      "Takao Saito",
+      "Shoji Ueda"
+    ],
+    "production": [
+      "Kurosawa Production",
+      "Toho"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kagemusha"
+    ]
+  },
+  "country": "Japan",
+  "city": "Kumamoto",
+  "place": "Uto turret, Kumamoto Castle",
+  "lat": 32.806063,
+  "lon": 130.705972,
+  "scene": "The night siege at Noda Castle",
+  "description": "Banners and torchlight fill the slope below a dark tower. Kumamoto Castle’s Uto turret stands in for Noda Castle.",
+  "analysis": "The white edges of the gables form a small staircase of light on the left. Across from them, a much steeper diagonal of flags runs all the way to the top right.",
+  "hint": "Use a photograph of the turret from the castle grounds. Crop so the gables occupy the left third, then look for a section of stone wall that leads up across the lower right. Keep the roof edges brighter than the walls.",
+  "caution": "The turret has been undergoing major repairs. Compare existing photographs and respect all restoration barriers. Leave the fire and weapons in the film.",
+  "ease": 1,
+  "angle": "different",
+  "source": "https://metatake.net/film/locations/kagemusha-1980",
+  "filesOnly": true,
+  "metatake": "kagemusha-1980",
+  "reference": "https://www.takiji05.com/entry/kagemusha",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_h55h3jsqal1b/i/906_nj3gds_650.jpg",
+    "source": "https://genery.io/title/kagemusha-1980",
+    "credit": "Kagemusha (1980) · Genery",
+    "kind": "frame",
+    "alt": "Banners and torchlight fill the slope below a dark tower. Kumamoto Castle’s Uto turret stands in for Noda Castle."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Uto-yagura_of_Kumamoto_Castle_at_dusk.JPG/960px-Uto-yagura_of_Kumamoto_Castle_at_dusk.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Uto-yagura_of_Kumamoto_Castle_at_dusk.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "そらみみ · Wikimedia Commons",
+    "alt": "The Uto turret at dusk with pale gables, a long tiled wall and open ground in front.",
+    "note": "The photograph shows the same turret from across the grounds at dusk. The film looks up at a corner of the building through the crowd."
+  }
+}

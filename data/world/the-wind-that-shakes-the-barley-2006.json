@@ -1,0 +1,49 @@
+{
+  "id": "the-wind-that-shakes-the-barley-2006",
+  "film": "The Wind That Shakes the Barley",
+  "year": 2006,
+  "imdb": "tt0460989",
+  "credits": {
+    "cinematography": [
+      "Barry Ackroyd"
+    ],
+    "production": [
+      "Sixteen Films",
+      "Matador Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Wind_That_Shakes_the_Barley_(film)"
+    ]
+  },
+  "country": "Ireland",
+  "city": "Killarney",
+  "place": "Killarney railway station",
+  "lat": 52.0592,
+  "lon": -9.50264,
+  "scene": "Silhouettes on the railway platform",
+  "description": "Passengers with luggage stand beside a steam train under a suspended exit sign.",
+  "analysis": "The canopy darkens the people closest to us almost to silhouettes. The plume of white steam makes a bright screen behind them at the open end of the platform.",
+  "hint": "From a permitted spot under the roof, point toward daylight along the platform. Keep a post close to the left edge and ask a friend with a bag to stand well back from the track. Lower exposure until the roof turns dark.",
+  "caution": "Follow railway staff instructions and ticket requirements. Remain behind safety markings and keep boarding areas clear.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://metatake.net/film/locations/the-wind-that-shakes-the-barley-2006",
+  "metatake": "the-wind-that-shakes-the-barley-2006",
+  "reference": "https://railwaymoviedatabase.com/the-wind-that-shakes-the-barley/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_mdynd98frhls/i/675_wznko9_650.jpg",
+    "source": "https://genery.io/title/the-wind-that-shakes-the-barley-2006",
+    "credit": "The Wind That Shakes the Barley (2006) · Genery",
+    "kind": "frame",
+    "alt": "Passengers with luggage stand beside a steam train under a suspended exit sign."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Killarney_railway_station.JPG/960px-Killarney_railway_station.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Killarney_railway_station.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "YvonneM · Wikimedia Commons",
+    "alt": "A covered platform at Killarney with a stone wall, steel roof and bright opening at the far end.",
+    "note": "Both views look along a covered platform into the light. The photograph shows the architecture without the period train."
+  }
+}

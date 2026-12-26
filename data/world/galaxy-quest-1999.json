@@ -1,0 +1,47 @@
+{
+  "id": "galaxy-quest-1999",
+  "film": "Galaxy Quest",
+  "year": 1999,
+  "imdb": "tt0177789",
+  "credits": {
+    "cinematography": [
+      "Jerzy Zieliński"
+    ],
+    "production": [
+      "Gran Via Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Galaxy_Quest"
+    ]
+  },
+  "country": "United States",
+  "city": "Green River",
+  "place": "Goblin Valley State Park",
+  "lat": 38.56666667,
+  "lon": -110.71,
+  "scene": "An away team among the hoodoos",
+  "description": "The crew steps out beside a small craft surrounded by rounded sandstone towers.",
+  "analysis": "Nearby rocks hide the bases of the formations behind them. The tiny figures beside the craft give away just how large this maze of stone really is.",
+  "hint": "From the public viewing area, place the far rim across the top third. Look for a clearing with low, rounded rocks in the foreground and ask a friend on a permitted route to stand just right of centre.",
+  "caution": "Check park entry and trail conditions. Avoid climbing on formations, keep clear of fragile soil and bring water for the exposed valley.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://metatake.net/film/locations/galaxy-quest-1999",
+  "metatake": "galaxy-quest-1999",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_p5xi8r1s6gef/i/2946_cvgx88_650.jpg",
+    "source": "https://genery.io/title/galaxy-quest-1999",
+    "credit": "Galaxy Quest (1999) · Genery",
+    "kind": "frame",
+    "alt": "The crew steps out beside a small craft surrounded by rounded sandstone towers."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Utah_-_North_America_-_Goblin_Valley_State_Park_-_Hoodoos_%284892269801%29.jpg/960px-Utah_-_North_America_-_Goblin_Valley_State_Park_-_Hoodoos_%284892269801%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Utah_-_North_America_-_Goblin_Valley_State_Park_-_Hoodoos_(4892269801).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "CGP Grey · Wikimedia Commons",
+    "alt": "Rounded red sandstone formations fill the basin beneath a high pale mesa in Goblin Valley.",
+    "note": "The daylight photograph looks across the same kind of rock field from higher ground. The spacecraft belongs to the film."
+  }
+}

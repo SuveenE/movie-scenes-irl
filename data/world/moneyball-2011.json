@@ -1,0 +1,51 @@
+{
+  "id": "moneyball-2011",
+  "film": "Moneyball",
+  "year": 2011,
+  "imdb": "tt1210166",
+  "credits": {
+    "cinematography": [
+      "Wally Pfister"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Scott Rudin Productions",
+      "Michael De Luca Productions",
+      "Rachael Horovitz Productions",
+      "Plan B Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moneyball_(film)"
+    ]
+  },
+  "country": "United States",
+  "city": "Boston",
+  "place": "Fenway Park",
+  "lat": 42.34638889,
+  "lon": -71.09777778,
+  "scene": "Fenway through the glass",
+  "description": "The red seats sit empty below a long bank of windows overlooking Fenway Park.",
+  "analysis": "The dark window bars turn the outfield into a sequence of small pictures. The green wall cuts across them all, pulling the view toward the corner of the stadium.",
+  "hint": "On a permitted visit, pick a high seat with the left-field wall in view. Aim down along the row, keeping a railing at the left edge and the red seats below the green wall.",
+  "caution": "Use a ticketed seat or a public tour stop. The windowed room in the film may be off limits.",
+  "ease": 2,
+  "angle": "different",
+  "source": "https://metatake.net/film/locations/moneyball-2011",
+  "metatake": "moneyball-2011",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_ls6zv3pj3mtw/i/6924_v5lduz_650.jpg",
+    "source": "https://genery.io/title/moneyball-2011",
+    "credit": "Moneyball (2011) · Genery",
+    "kind": "frame",
+    "alt": "The red seats sit empty below a long bank of windows overlooking Fenway Park."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/131023-F-PR861-033_Hanscom_participates_in_World_Series_pregame_events.jpg/960px-131023-F-PR861-033_Hanscom_participates_in_World_Series_pregame_events.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:131023-F-PR861-033_Hanscom_participates_in_World_Series_pregame_events.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Rick Berry · Wikimedia Commons",
+    "alt": "Fenway Park under floodlights with the Green Monster on the left and a crowd behind home plate.",
+    "note": "The photograph looks across the diamond on game night. The film looks out through glass much closer to the left-field wall."
+  }
+}

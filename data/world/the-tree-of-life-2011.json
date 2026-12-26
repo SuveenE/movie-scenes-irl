@@ -1,0 +1,48 @@
+{
+  "id": "the-tree-of-life-2011",
+  "film": "The Tree of Life",
+  "year": 2011,
+  "imdb": "tt0478304",
+  "credits": {
+    "cinematography": [
+      "Emmanuel Lubezki"
+    ],
+    "production": [
+      "River Road Entertainment",
+      "Plan B Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Tree_of_Life_(film)"
+    ]
+  },
+  "country": "United States",
+  "city": "Dallas",
+  "place": "Chapel of Thanksgiving, Thanks-Giving Square",
+  "lat": 32.78269,
+  "lon": -96.79846,
+  "scene": "The spiral of the Glory Window",
+  "description": "Stained glass winds inward to a bright white centre in the ceiling of the Chapel of Thanksgiving.",
+  "analysis": "Each turn of the spiral narrows the dark gap between colours. With no floor or walls in view, the small circle of white glass looks almost infinitely far away.",
+  "hint": "From beneath the window, point straight up and move until the centre looks circular. Rotate the phone so the large blue panes enter on the left. Reduce exposure until the smallest pale panes have visible edges.",
+  "caution": "Visit when the chapel welcomes visitors, check photo rules and keep quiet. Leave worshippers and services undisturbed.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://metatake.net/film/locations/the-tree-of-life-2011",
+  "metatake": "the-tree-of-life-2011",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_sxc055vktv4q/i/452_q5gbs8_650.jpg",
+    "source": "https://genery.io/title/the-tree-of-life-2011",
+    "credit": "The Tree of Life (2011) · Genery",
+    "kind": "frame",
+    "alt": "Stained glass winds inward to a bright white centre in the ceiling of the Chapel of Thanksgiving."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/The_%27Glory_Window%27_in_the_Chapel_of_Thanksgiving_in_Dallas%2C_Texas.png/960px-The_%27Glory_Window%27_in_the_Chapel_of_Thanksgiving_in_Dallas%2C_Texas.png",
+    "source": "https://commons.wikimedia.org/wiki/File:The_%27Glory_Window%27_in_the_Chapel_of_Thanksgiving_in_Dallas,_Texas.png",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "IcedCowboyCoffee · Wikimedia Commons",
+    "alt": "The spiral of stained glass in the Glory Window seen from directly below.",
+    "note": "Both cameras point up the spiral. Rotate the view to match the outer blue panes and crop a little tighter."
+  }
+}

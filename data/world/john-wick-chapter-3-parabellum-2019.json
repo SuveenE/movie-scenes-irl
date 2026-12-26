@@ -1,0 +1,50 @@
+{
+  "id": "john-wick-chapter-3-parabellum-2019",
+  "film": "John Wick: Chapter 3 - Parabellum",
+  "year": 2019,
+  "imdb": "tt6146586",
+  "credits": {
+    "cinematography": [
+      "Dan Laustsen"
+    ],
+    "production": [
+      "Summit Entertainment",
+      "Thunder Road Films",
+      "87Eleven Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Wick:_Chapter_3_–_Parabellum"
+    ]
+  },
+  "country": "United States",
+  "city": "New York City",
+  "place": "Doyers Street",
+  "lat": 40.714354,
+  "lon": -73.998102,
+  "scene": "A taxi in the Chinatown rain",
+  "description": "Headlights cut through the rain on Doyers Street as John Wick moves past a yellow cab.",
+  "analysis": "The wet surface doubles the blue shop lights and stretches two dots of white into long streaks. At the bend a warm red sign sits directly above the cab.",
+  "hint": "From a clear patch of sidewalk, point toward the bend with the long yellow shop sign on your left if still present. Hold the phone at waist height and fill the bottom third with the pavement. Try just after rain and expose for the lit signs.",
+  "caution": "Keep the whole group on the sidewalk or in a designated pedestrian area and clear of shop doors. Leave moving vehicles out of the recreation.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://metatake.net/film/locations/john-wick-chapter-3-parabellum-2019",
+  "metatake": "john-wick-chapter-3-parabellum-2019",
+  "reference": "https://www.sceen-it.com/sceen/3320/John-Wick-Chapter-3-Parabellum/Doyers-Street",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_tiqzirgt42c2/i/569_gpg2e1_650.jpg",
+    "source": "https://genery.io/title/john-wick-chapter-3-parabellum-2019",
+    "credit": "John Wick: Chapter 3 - Parabellum (2019) · Genery",
+    "kind": "frame",
+    "alt": "Headlights cut through the rain on Doyers Street as John Wick moves past a yellow cab."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Doyers_Street_Chinatown.jpg/960px-Doyers_Street_Chinatown.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Doyers_Street_Chinatown.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "Beyond My Ken · Wikimedia Commons",
+    "alt": "Low storefronts and colourful awnings flank the bend in Doyers Street in Manhattan’s Chinatown.",
+    "note": "The photographs share the curve and yellow awning on the left. The street view is wider, with the signs and upper windows visible by day."
+  }
+}
