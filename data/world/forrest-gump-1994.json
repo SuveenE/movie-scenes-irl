@@ -1,0 +1,16 @@
+{
+  "id": "forrest-gump-1994",
+  "film": "Forrest Gump",
+  "year": 1994,
+  "place": "Chippewa Square",
+  "city": "Savannah",
+  "country": "United States",
+  "lat": 32.0746,
+  "lon": -81.0935,
+  "scene": "A box of chocolates",
+  "description": "Forrest tells his story to strangers waiting for the bus on the edge of the square. The bench was a film prop.",
+  "source": "https://metatake.net/film/locations/forrest-gump-1994",
+  "imdb": "tt0109830",
+  "metatake": "forrest-gump-1994",
+  "hint": "Line up the trees and paths behind the former bench position."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "amelie-2001",
+  "film": "Amélie",
+  "year": 2001,
+  "place": "Café des Deux Moulins",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.8849197,
+  "lon": 2.3336242,
+  "scene": "Amélie at work",
+  "description": "Amélie waits tables and watches the regulars at this corner café in Montmartre.",
+  "source": "https://metatake.net/film/locations/am-lie-2001",
+  "imdb": "tt0211915",
+  "metatake": "am-lie-2001",
+  "hint": "Look for the café name above the red frontage on Rue Lepic."
+}

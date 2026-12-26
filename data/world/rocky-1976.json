@@ -1,0 +1,16 @@
+{
+  "id": "rocky-1976",
+  "film": "Rocky",
+  "year": 1976,
+  "place": "Philadelphia Museum of Art",
+  "city": "Philadelphia",
+  "country": "United States",
+  "lat": 39.9656,
+  "lon": -75.181,
+  "scene": "The training run",
+  "description": "Rocky reaches the top of the museum steps and raises both arms above the city.",
+  "source": "https://metatake.net/film/locations/rocky-1976",
+  "imdb": "tt0075148",
+  "metatake": "rocky-1976",
+  "hint": "From the upper landing, place the runner in front of the avenue leading toward City Hall."
+}

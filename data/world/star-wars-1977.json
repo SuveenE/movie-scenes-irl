@@ -1,0 +1,16 @@
+{
+  "id": "star-wars-1977",
+  "film": "Star Wars",
+  "year": 1977,
+  "place": "Tikal National Park",
+  "city": "Petén",
+  "country": "Guatemala",
+  "lat": 17.222,
+  "lon": -89.6237,
+  "scene": "The Rebel base on Yavin 4",
+  "description": "Maya temples rising above the Guatemalan forest introduce the Rebel base on the moon of Yavin 4.",
+  "source": "https://metatake.net/film/locations/star-wars-1977",
+  "imdb": "tt0076759",
+  "metatake": "star-wars-1977",
+  "hint": "Leave a broad band of forest below the temple roofs."
+}

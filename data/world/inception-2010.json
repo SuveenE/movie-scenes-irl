@@ -1,0 +1,16 @@
+{
+  "id": "inception-2010",
+  "film": "Inception",
+  "year": 2010,
+  "place": "Pont de Bir-Hakeim",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.8556,
+  "lon": 2.2876,
+  "scene": "A lesson in dream architecture",
+  "description": "Cobb and Ariadne walk under the railway on this bridge as she experiments with mirrors inside the dream.",
+  "source": "https://metatake.net/film/locations/inception-2010",
+  "imdb": "tt1375666",
+  "metatake": "inception-2010",
+  "hint": "Center the pedestrian path so the steel columns converge behind the walkers."
+}

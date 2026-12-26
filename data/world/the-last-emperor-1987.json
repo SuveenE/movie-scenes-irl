@@ -1,0 +1,16 @@
+{
+  "id": "the-last-emperor-1987",
+  "film": "The Last Emperor",
+  "year": 1987,
+  "place": "Forbidden City",
+  "city": "Beijing",
+  "country": "China",
+  "lat": 39.9168038,
+  "lon": 116.3971621,
+  "scene": "The child emperor",
+  "description": "A young Puyi looks out over the assembled court at his coronation in the palace complex.",
+  "source": "https://metatake.net/film/locations/the-last-emperor-1987",
+  "imdb": "tt0093389",
+  "metatake": "the-last-emperor-1987",
+  "hint": "Use the centerline of the courtyard to place the palace steps."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "call-me-by-your-name-2017",
+  "film": "Call Me by Your Name",
+  "year": 2017,
+  "place": "Piazza del Duomo",
+  "city": "Crema",
+  "country": "Italy",
+  "lat": 45.3623,
+  "lon": 9.6883,
+  "scene": "An afternoon in the piazza",
+  "description": "Oliver asks Elio how people spend their time as they sit outside a café in Crema's central square.",
+  "source": "https://metatake.net/film/locations/call-me-by-your-name-2017",
+  "imdb": "tt5726616",
+  "metatake": "call-me-by-your-name-2017",
+  "hint": "Look for the café tables with the open piazza beyond."
+}

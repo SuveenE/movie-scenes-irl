@@ -1,0 +1,16 @@
+{
+  "id": "taxi-driver-1976",
+  "film": "Taxi Driver",
+  "year": 1976,
+  "place": "Times Square",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.758,
+  "lon": -73.9855,
+  "scene": "Travis drives through the night",
+  "description": "Travis passes the cinemas and neon signs of 1970s Times Square on his night shifts.",
+  "source": "https://metatake.net/film/locations/taxi-driver-1976",
+  "imdb": "tt0075314",
+  "metatake": "taxi-driver-1976",
+  "hint": "Compare the angle of the intersecting streets. The signs have changed since filming."
+}

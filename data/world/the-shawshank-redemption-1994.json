@@ -1,0 +1,16 @@
+{
+  "id": "the-shawshank-redemption-1994",
+  "film": "The Shawshank Redemption",
+  "year": 1994,
+  "place": "Ohio State Reformatory",
+  "city": "Mansfield",
+  "country": "United States",
+  "lat": 40.784215,
+  "lon": -82.502481,
+  "scene": "Arrival at Shawshank",
+  "description": "The prison gates and stone towers greet Andy Dufresne as the new inmates arrive at Shawshank.",
+  "source": "https://metatake.net/film/locations/the-shawshank-redemption-1994",
+  "imdb": "tt0111161",
+  "metatake": "the-shawshank-redemption-1994",
+  "hint": "Look for the central entrance between the towers in the arrival sequence."
+}

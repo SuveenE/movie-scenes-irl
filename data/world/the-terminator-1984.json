@@ -1,0 +1,16 @@
+{
+  "id": "the-terminator-1984",
+  "film": "The Terminator",
+  "year": 1984,
+  "place": "Griffith Observatory",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.1184,
+  "lon": -118.3004,
+  "scene": "Arrival above Los Angeles",
+  "description": "The Terminator first encounters a group of punks on the observatory grounds at night.",
+  "source": "https://metatake.net/film/locations/the-terminator",
+  "imdb": "tt0088247",
+  "metatake": "the-terminator",
+  "hint": "Use the city lights below the terrace as the background."
+}
