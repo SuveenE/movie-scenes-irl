@@ -1,0 +1,45 @@
+{
+  "id": "in-the-name-of-the-father-1993",
+  "film": "In the Name of the Father",
+  "year": 1993,
+  "imdb": "tt0107207",
+  "place": "Kilmainham Gaol",
+  "city": "Dublin",
+  "country": "Ireland",
+  "lat": 53.34166667,
+  "lon": -6.30944444,
+  "source": "https://www.dublinconventionbureau.com/wp-content/uploads/2020/08/The-Dublin-Directory.pdf#page=9",
+  "scene": "Banners over the galleries",
+  "description": "During the prison protest, inmates hang hand-painted signs from the curved galleries of the cell block. Dublin’s Kilmainham Gaol stood in for an English prison.",
+  "analysis": "The low angle stacks one row of banners above the next. The arch in the middle keeps the speaker visible among the signs and strips of ceiling light.",
+  "hint": "Where the tour allows, look up at the curved end of the hall from floor level. Put the arch between the cells in the middle and crop out the glass roof.",
+  "caution": "This is a historic prison and memorial. Stay with your guide and follow the museum’s photography instructions.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://www.dvdbeaver.com/film4/blu-ray_reviews_59/in_the_name_of_the_father_blu-ray_/800__in_the_name_of_the_father_blu-ray_12_.jpg",
+    "source": "https://www.dvdbeaver.com/film4/blu-ray_reviews_59/in_the_name_of_the_father_blu-ray.htm",
+    "kind": "frame",
+    "credit": "In the Name of the Father (1993) via DVDBeaver Blu-ray review",
+    "alt": "Protest banners hang from two levels of curved railings around a man standing beneath an arch."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Kilmainham_Gaol_Main_Hall_2016-06-03.jpg/960px-Kilmainham_Gaol_Main_Hall_2016-06-03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kilmainham_Gaol_Main_Hall_2016-06-03.jpg",
+    "credit": "Colin · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The central staircase and gallery railings under the glass roof of Kilmainham Gaol.",
+    "note": "The photograph looks along the Victorian wing. The film frames the upper galleries more tightly."
+  },
+  "credits": {
+    "cinematography": [
+      "Peter Biziou"
+    ],
+    "production": [
+      "Hell's Kitchen Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/In_the_Name_of_the_Father"
+    ]
+  }
+}

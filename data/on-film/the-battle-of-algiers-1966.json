@@ -1,0 +1,46 @@
+{
+  "id": "the-battle-of-algiers-1966",
+  "film": "The Battle of Algiers",
+  "year": 1966,
+  "imdb": "tt0058946",
+  "place": "The Casbah",
+  "city": "Algiers",
+  "country": "Algeria",
+  "lat": 36.786944,
+  "lon": 3.060556,
+  "source": "https://filmquarterly.org/2017/01/10/the-battle-of-algiers-at-fifty-end-of-empire-cinema-and-the-first-banlieue-film/",
+  "scene": "A search on the Casbah steps",
+  "description": "French soldiers line residents against the wall on a steep street in the Casbah. A small boy at the foot of the stairs looks back.",
+  "analysis": "The camera looks uphill without showing the roofline. The walls shut out the sky and the line of raised arms leads the eye deeper into the street.",
+  "hint": "From the foot of an empty public stairway, hold the camera low and point uphill. Fit the walls along both edges and crop just below the roofline.",
+  "caution": "Keep doorways clear and avoid photographing residents or staging the search.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://i0.wp.com/filmquarterly.org/wp-content/uploads/2017/01/fq-2016-70-2-17-unf05.jpg?resize=840%2C463&ssl=1",
+    "source": "https://filmquarterly.org/2017/01/10/the-battle-of-algiers-at-fifty-end-of-empire-cinema-and-the-first-banlieue-film/",
+    "kind": "frame",
+    "credit": "The Battle of Algiers (1966) via Film Quarterly",
+    "alt": "A child looks out at the left edge as soldiers stand above a line of residents on the steps."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/A_street_in_the_Casbah_of_Algiers_02.jpg/960px-A_street_in_the_Casbah_of_Algiers_02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:A_street_in_the_Casbah_of_Algiers_02.jpg",
+    "credit": "MohAdm · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A stepped lane between the closely spaced buildings of the Casbah.",
+    "note": "The pin marks the Casbah district. The pictured lane illustrates the local architecture. The precise staircase is unconfirmed."
+  },
+  "credits": {
+    "cinematography": [
+      "Marcello Gatti"
+    ],
+    "production": [
+      "Igor Film",
+      "Casbah Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Battle_of_Algiers"
+    ]
+  }
+}
