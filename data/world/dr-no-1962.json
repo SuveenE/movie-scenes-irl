@@ -7,8 +7,8 @@
   "country": "Jamaica",
   "lat": 18.4228668,
   "lon": -77.1500952,
-  "scene": "Honey Ryder comes ashore",
-  "description": "Bond spots Honey Ryder emerging from the sea on this stretch of the Jamaican coast.",
+  "scene": "Bond meets Honey Ryder",
+  "description": "Bond and Honey Ryder face each other on the sand below the falls at Laughing Waters.",
   "analysis": "The falls draw the eye down to the strip of beach where Bond and Honey face each other. The water keeps moving behind them, making the pause as they take each other in especially noticeable.",
   "credits": {
     "cinematography": [
@@ -24,12 +24,12 @@
   "source": "https://metatake.net/film/locations/dr-no-1962",
   "imdb": "tt0055928",
   "metatake": "dr-no-1962",
-  "hint": "Compare the rocky shoreline with the waterline in the wide shot.",
+  "hint": "With authorized access, face along the sand with the water on your right. Put one friend in the right foreground, back to you, and another facing them farther away on the left near the falls. Keep both figures head to toe.",
   "caution": "Beach access is restricted. Arrange an authorized visit before you travel.",
   "shot": "https://www.sceen-it.com/sceen/586/Dr-No/Laughing-Waters",
   "cue": {
     "time": "01:03:26",
     "source": "https://www.extstreet.com/Dr._No.html",
-    "note": "Honey Ryder comes ashore."
+    "note": "Honey Ryder comes ashore during this sequence. The frame shows the meeting on the beach."
   }
 }
