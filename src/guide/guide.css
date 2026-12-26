@@ -1,0 +1,55 @@
+.guide { width: min(100%, 1210px); margin: 0 auto; padding: 20px 0 48px; }
+.guide-nav, .guide-nav a, .guide-nav button, .address, .sources, .sources a, .directions a, .guide .metadata a { display: flex; align-items: center; gap: 8px; }
+.guide-nav { margin-bottom: 20px; gap: 24px; font-size: 14px; }
+.guide-nav a { margin-right: auto; }
+.guide-nav input { width: min(32vw, 250px); font-size: 14px; }
+.guide-nav a, .guide-nav button, .sources a { min-height: 44px; }
+.guide a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.address { margin-top: 12px; }
+.address svg { color: var(--accent); }
+.spread { margin: 34px auto 42px; display: grid; grid-template-columns: 1.55fr 1fr; align-items: start; gap: clamp(32px, 5vw, 80px); }
+.print { position: relative; }
+.guide .location-photo, .guide .film-frame { aspect-ratio: auto; height: auto; max-height: 59svh; object-fit: contain; background: var(--wash); }
+.guide .film-frame { max-height: none; }
+.guide .metadata { margin: 10px 0; color: var(--ink); }
+.guide .metadata .lucide, .sources .lucide { width: 15px; height: 15px; }
+.guide figcaption, .guide figcaption p { font-size: 13px; line-height: 1.55; color: var(--muted); }
+.still-link { display: flex; align-items: center; gap: 6px; min-height: 44px; width: fit-content; color: var(--ink); font-size: 15px; font-weight: 600; }
+.guide figcaption > span a { text-decoration: underline; text-underline-offset: 3px; }
+.guide h3 { margin: 23px 0 8px; }
+.direction h2 { margin-bottom: 12px; }
+.direction p { font-size: 16px; }
+.direction .action { margin-top: 24px; padding-inline: 22px; }
+.direction .privacy { margin-top: 10px; font-size: 13px; color: var(--muted); max-width: 45ch; }
+.target { position: absolute; width: 44px; height: 44px; transform: translate(-50%, -50%); }
+.target span, .instructions button > span:first-child { width: 27px; height: 27px; flex-shrink: 0; display: grid; place-items: center; background: var(--paper); border: 1px solid var(--ink); color: var(--ink); border-radius: 50%; font-size: 14px; font-weight: 600; }
+.target[aria-pressed=true] span, .instructions [aria-pressed=true] > span:first-child { background: var(--accent); color: white; border-color: var(--accent); }
+.target span { box-shadow: 0 0 0 2px white, 0 0 6px #0006; }
+.instructions { margin-top: 18px; }
+.instructions button { display: flex; align-items: start; justify-content: start; gap: 13px; width: 100%; padding: 13px 0; text-align: left; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px; }
+.instructions button:last-child { padding-bottom: 0; }
+.instructions strong { display: block; color: var(--ink); font-weight: 650; margin-bottom: 2px; }
+.instructions button:hover strong { color: var(--accent); }
+.directions { display: flex; justify-content: space-between; gap: 24px; border-block: 1px solid var(--rule); padding: 28px 0; align-items: center; }
+.directions h3 { margin-top: 0; }
+.directions p { font-size: 15px; max-width: 74ch; }
+.directions p + p { margin-top: 5px; }
+.directions span { display: block; color: var(--muted); font: 13px/1.5 ui-monospace, monospace; white-space: pre; }
+.directions a { margin-top: 6px; font-size: 15px; font-weight: 600; }
+.sources { font-size: 14px; flex-wrap: wrap; column-gap: 25px; margin-top: 12px; }
+.sources a { gap: 4px; }
+@media (max-width: 860px) {
+  .guide { max-width: 625px; padding: 12px 0 24px; }
+  .guide-nav { gap: 12px; margin-bottom: 14px; }
+  .guide-nav a, .guide-nav button { gap: 5px; }
+  .address { font-size: 15px; }
+  .spread { display: flex; flex-direction: column; align-items: stretch; margin: 24px 0; gap: 24px; }
+  .guide h1 { font-size: clamp(32px, 8vw, 44px); }
+  .guide figcaption, .guide figcaption p { font-size: 12px; }
+  .directions { flex-direction: column; align-items: start; }
+  .sources { gap: 0 16px; }
+}
+@media (max-width: 380px) {
+  .guide-nav { gap: 5px; }
+  .guide-nav, .guide-nav button { font-size: 12px; }
+}

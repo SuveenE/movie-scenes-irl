@@ -15,7 +15,7 @@
   color: var(--capture-ink);
   background: #faf9f6;
   border: 0;
-  font: 16px/1.5 system-ui, sans-serif;
+  font: 16px/1.5 var(--sans, system-ui), sans-serif;
 }
 
 .capture[open] { display: flex; }
