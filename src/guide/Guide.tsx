@@ -1,9 +1,10 @@
 import { useState } from 'react'
-import { ArrowLeft, ArrowUpRight, Camera, Check, Copy, MapPin, Maximize2, Scan } from 'lucide-react'
+import { ArrowLeft, ArrowUpRight, Camera, Check, Copy, MapPin, Scan } from 'lucide-react'
 import { globeLink, newScene, region } from '../atlas/discovery'
 import { BookmarkButton } from '../atlas/Explore'
 import type { Selection } from '../atlas/Explore'
-import { Credit, Media, coordinates, mediaLabel } from '../atlas/Media'
+import { coordinates, filmImage, filmLabel } from '../atlas/Media'
+import Pair from './Pair'
 import Capture from '../capture/Capture'
 import type { Scene } from '../catalog'
 import './guide.css'
@@ -21,32 +22,9 @@ function CopyLink() {
     <button onClick={copy}>{state === 'copied' ? <><Check /> Copied</> : <><Copy /> Copy link</>}</button>
 }
 
-function Reference({ scene, focused, focus }: { scene: Scene; focused: number; focus: (i: number) => void }) {
-  const { frame, photo } = scene
-  const image = frame ? '/frames/' + frame.file : photo ? '/places/' + photo.file : null
-  return <figure>
-    <div className="print">
-      <Media scene={scene} />
-      {frame?.anchors.map(({x, y, label}, i) => <button
-        className={`target${x < .18 ? ' on-left' : ''}${y < .28 ? ' at-top' : ''}`} key={i} aria-label={label} aria-pressed={focused === i}
-        style={{left: 100 * x + '%', top: 100 * y + '%'}} onClick={() => focus(i)}>
-        <span>{i + 1}</span>
-      </button>)}
-    </div>
-    <figcaption>
-      <div className="metadata">
-        <span>{mediaLabel(scene)} {frame?.time}</span>
-        {image && <a href={image} target="_blank" rel="noreferrer"><Maximize2 /> Full size</a>}
-      </div>
-      <p>{frame?.edition || photo?.alt}</p>
-      <Credit scene={scene} />
-      {scene.shot && <a className="still-link" href={scene.shot} target="_blank" rel="noreferrer">See this location in the film <ArrowUpRight /></a>}
-    </figcaption>
-  </figure>
-}
-
 function Sources({ scene }: {scene: Scene}) {
   return <div className="sources">
+    {scene.shot && scene.shot !== scene.still?.source && <a href={scene.shot} target="_blank" rel="noreferrer">Scene comparison <ArrowUpRight /></a>}
     {scene.reference && scene.reference !== scene.shot &&
       <a href={scene.reference} target="_blank" rel="noreferrer">Further reading <ArrowUpRight /></a>}
     <a href={scene.source} target="_blank" rel="noreferrer">Location source <ArrowUpRight /></a>
@@ -58,11 +36,12 @@ function Sources({ scene }: {scene: Scene}) {
 
 export function Guide(props: Selection) {
   const { scene } = props
-  const { frame, photo } = scene
+  const { frame } = scene
+  const [failed, fail] = useState(false)
+  const reference = failed ? undefined : filmImage(scene)
   const [focused, focus] = useState(0)
   const [capturing, capture] = useState(false)
   const allowCamera = !scene.filesOnly
-  const usePhoto = !frame && photo && !photo.area
   const mapLink = `https://www.google.com/maps/search/?api=1&query=${scene.lat},${scene.lon}`
 
   return <main className="guide">
@@ -73,8 +52,8 @@ export function Guide(props: Selection) {
     </div>
     <h1>{scene.film} <span className="year">{scene.year}</span></h1>
     <p className="address"><MapPin /> {scene.place} · {region(scene)}</p>
+    <Pair scene={scene} focused={focused} focus={focus} failed={failed} onFail={() => fail(true)} />
     <div className="spread">
-      <Reference scene={scene} focused={focused} focus={focus} />
       <section className="direction">
         <h2>{scene.scene}</h2>
         <p>{scene.description}</p>
@@ -82,6 +61,8 @@ export function Guide(props: Selection) {
           <strong>≈ {scene.cue.time}{scene.cue.time.length === 5 ? ' (h:mm)' : ''}</strong>
           <span>{scene.cue.note} Timing may vary by cut.</span><ArrowUpRight />
         </a>}
+      </section>
+      <section className="direction">
         <h3>How to frame it</h3>
         <p>{scene.hint ?? 'Choose a frame from the film. Start with a fixed point in the background and line up the horizon before placing your subject.'}</p>
         {frame && <div className="instructions">
@@ -93,7 +74,7 @@ export function Guide(props: Selection) {
         <button className="action" onClick={() => capture(true)}>
           {allowCamera ? <Camera /> : <Scan />} {allowCamera ? 'Match the shot' : 'Compare photos'}
         </button>
-        <p className="privacy">{frame ? 'Use this frame or choose your own.' : usePhoto ? 'Start with the location photo or choose a film frame.' : 'Bring a film frame you have permission to use.'} Your photos stay on this device.</p>
+        <p className="privacy">{reference ? 'Use the film image or choose your own.' : 'Choose a film frame to start.'} Your photos stay on this device.</p>
       </section>
     </div>
     <section className="directions">
@@ -109,8 +90,7 @@ export function Guide(props: Selection) {
     </section>
     <Sources scene={scene} />
     {capturing && <Capture
-      frame={frame ? '/frames/' + frame.file : undefined}
-      locationPhoto={usePhoto ? '/places/' + photo.file : undefined}
+      frame={reference} label={filmLabel(scene)}
       film={scene.film} allowCamera={allowCamera} onClose={() => capture(false)}
     />}
   </main>

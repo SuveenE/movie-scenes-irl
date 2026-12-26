@@ -1,13 +1,14 @@
 import { geoMercator, geoPath, geoGraticule } from 'd3-geo'
-import { useId } from 'react'
+import { useId, useState } from 'react'
 import type { Scene } from '../catalog'
 import land from './land.json'
+import { sceneLink } from './discovery'
 
 export function coordinates(s: Scene) {
   return `${Math.abs(s.lat).toFixed(4)}°${s.lat >= 0 ? 'N' : 'S'}  ${Math.abs(s.lon).toFixed(4)}°${s.lon >= 0 ? 'E' : 'W'}`
 }
 
-function Locator({ scene }: { scene: Scene }) {
+export function Locator({ scene }: { scene: Scene }) {
   const hatch = useId()
   const map = geoMercator().rotate([-scene.lon, 0]).center([0, scene.lat]).translate([300, 125])
     .clipExtent([[0, 0], [600, 250]]).scale(600)
@@ -28,22 +29,43 @@ function Locator({ scene }: { scene: Scene }) {
   </svg>
 }
 
-export function Media({ scene }: { scene: Scene }) {
-  const { frame, photo } = scene
-  if (frame) return <img className="film-frame" src={'/frames/' + frame.file} alt={frame.alt} />
-  if (photo) return <img className="location-photo" src={`/places/${photo.file}`} alt={photo.alt} />
-  return <Locator scene={scene} />
+export function filmLabel(scene: Scene) {
+  return scene.frame || scene.still?.kind === 'frame' ? 'Film frame' : 'Film still'
 }
 
-export const mediaLabel = (scene: Scene) => scene.frame ? 'Film frame' : scene.photo ? scene.photo.area ? 'Area photo' : 'Location photo' : 'Regional map'
+export function filmImage(scene: Scene) {
+  return scene.frame ? '/frames/' + scene.frame.file : scene.still?.url
+}
 
-export function Credit({scene}: {scene: Scene}) {
-  if (scene.frame) return <span>
-    <a href={scene.frame.source}>{scene.frame.credit}</a> · <a href={scene.frame.license}>License</a>
-  </span>
-  const p = scene.photo
-  if (!p) return <span>Natural Earth</span>
-  return <span>
-    <a href={p.source}>{p.credit}</a> · <a href={p.licenseUrl}>{p.license}</a>
-  </span>
+export function locationImage(scene: Scene) {
+  return scene.photo ? '/places/' + scene.photo.file : scene.placeView?.url
+}
+
+export function Preview({ scene }: {scene: Scene}) {
+  const [location, switchView] = useState(false)
+  const [lostFilm, hideFilm] = useState(false)
+  const [lostPhoto, hidePhoto] = useState(false)
+  const film = lostFilm ? undefined : filmImage(scene)
+  const place = lostPhoto ? undefined : locationImage(scene)
+  const onScreen = film && !(location && place)
+  const media = onScreen ? scene.frame || scene.still : scene.photo || scene.placeView
+  const url = onScreen ? film : place
+  const caption = onScreen ? filmLabel(scene) : place ? (scene.photo?.area ? 'Area photo' : 'Location photo') : 'Regional map'
+  return <>
+    <a className="mat" href={sceneLink(scene)} aria-label={'Explore ' + scene.film}>
+      {media && url ? <img className={onScreen ? 'film-frame' : 'location-photo'} key={url}
+        alt={media.alt} src={url} onError={() => onScreen ? hideFilm(true) : hidePhoto(true)} /> : <Locator scene={scene} />}
+    </a>
+    <div className="metadata">
+      {film && place ? <div className="preview-choice">
+        <button aria-pressed={!!onScreen} onClick={() => switchView(false)}>Film</button>
+        <button aria-pressed={!onScreen} onClick={() => switchView(true)}>Location</button>
+      </div> : <span>{caption}</span>}
+      {media && url ? <span>
+        <a href={media.source} target="_blank" rel="noreferrer">{media.credit}</a>
+        {onScreen && scene.frame && <> · <a href={scene.frame.license}>License</a></>}
+        {!onScreen && scene.photo && <> · <a href={scene.photo.licenseUrl}>{scene.photo.license}</a></>}
+      </span> : <span>Natural Earth</span>}
+    </div>
+  </>
 }
