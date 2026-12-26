@@ -1,0 +1,44 @@
+{
+  "id": "pool-of-london-1951",
+  "film": "Pool of London",
+  "year": 1951,
+  "imdb": "tt0042851",
+  "credits": {
+    "cinematography": [
+      "Gordon Dines"
+    ],
+    "production": [
+      "Ealing Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pool_of_London_(film)"
+    ]
+  },
+  "city": "London",
+  "country": "United Kingdom",
+  "place": "Tower Bridge pedestrian walkway",
+  "lat": 51.5055,
+  "lon": -0.0754,
+  "scene": "A dash across Tower Bridge",
+  "description": "A man hurries along the pavement beneath one of the stone arches of Tower Bridge.",
+  "analysis": "The dark underside of the arch curves over the brighter tower across the river. A single walker beneath it gives the opening its scale.",
+  "hint": "From the public pavement by one tower, shoot through the arch at the other one. Keep the near wall large on the left. Ask a friend to walk towards you and take the picture as they pass under the curve.",
+  "caution": "Leave space for pedestrians. Stay well back from traffic and observe bridge closures.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://www.bfi.org.uk/features/pool-london-locations",
+  "still": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2021-04/pool-of-london-1951-man-running-tower-bridge.jpeg/1500x0/pool-of-london-1951-man-running-tower-bridge.jpeg",
+    "source": "https://www.bfi.org.uk/features/pool-london-locations",
+    "alt": "A man hurries along the pavement beneath one of the stone arches of Tower Bridge.",
+    "credit": "Pool of London (1951) · British Film Institute",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2021-04/location-pool-of-london-1951-tower-bridge.jpg/1500x0/location-pool-of-london-1951-tower-bridge.jpg",
+    "source": "https://www.bfi.org.uk/features/pool-london-locations",
+    "alt": "The opposite tower of Tower Bridge appears under a stone arch beside a blue suspension chain.",
+    "credit": "Adam Scovell · British Film Institute, Then and now",
+    "note": "Align the upper curve over the distant tower. The vertical edge of the arch fills the left of both frames."
+  }
+}

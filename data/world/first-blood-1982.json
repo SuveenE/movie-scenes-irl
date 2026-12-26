@@ -1,0 +1,48 @@
+{
+  "id": "first-blood-1982",
+  "film": "First Blood",
+  "year": 1982,
+  "imdb": "tt0083944",
+  "metatake": "first-blood-1982",
+  "credits": {
+    "cinematography": [
+      "Andrew Laszlo"
+    ],
+    "production": [
+      "Anabasis Investments, N.V."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/First_Blood"
+    ]
+  },
+  "city": "Hope",
+  "country": "Canada",
+  "place": "Othello Tunnels, Coquihalla Canyon Park",
+  "scene": "The view down the canyon",
+  "description": "Rambo clings to the rock at the right edge of the frame. Two steep canyon walls lead towards a bridge in the distance.",
+  "analysis": "The dark sides of the gorge leave a bright strip of sky between them. The tiny crossing in the gap gives the cliffs their scale.",
+  "hint": "From an open, fenced section of the rail trail, aim along the canyon towards the crossing. Keep both rock walls in view and the bridge near the middle. Use the landscape alone for this shot.",
+  "lat": 49.37,
+  "lon": -121.371111,
+  "ease": 2,
+  "angle": "different",
+  "caution": "Check BC Parks for seasonal closures and trail restrictions. Remain behind barriers. Never climb the cliff or copy the stunt.",
+  "source": "https://www.sceen-it.com/sceen/23/First-Blood/Othello-Tunnels",
+  "reference": "https://bcparks.ca/coquihalla-canyon-park/",
+  "still": {
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/37578.jpg/h/200/crop/false/scalebyheight/true/jpg/true/nos/Rambo%20First%20Blood%2014.jpg",
+    "source": "https://www.sceen-it.com/sceen/23/First-Blood/Othello-Tunnels",
+    "kind": "frame",
+    "alt": "Rambo clings to the rock at the right edge of the frame. Two steep canyon walls lead towards a bridge in the distance.",
+    "credit": "First Blood (1982) · SCEEN IT"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Coquihalla_Canyon_Provincial_Park_04.jpg/960px-Coquihalla_Canyon_Provincial_Park_04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coquihalla_Canyon_Provincial_Park_04.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Natulive Canada · Wikimedia Commons",
+    "alt": "A walkway enters a railway tunnel above the water, with a second crossing deeper in the canyon.",
+    "note": "The photo looks along the trail. The film camera faces the gap between the cliffs from high on the rock."
+  }
+}

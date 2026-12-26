@@ -1,0 +1,45 @@
+{
+  "id": "source-code-2011",
+  "film": "Source Code",
+  "year": 2011,
+  "imdb": "tt0945513",
+  "credits": {
+    "cinematography": [
+      "Don Burgess"
+    ],
+    "production": [
+      "Vendôme Pictures",
+      "The Mark Gordon Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Source_Code"
+    ]
+  },
+  "place": "Cloud Gate, Millennium Park",
+  "city": "Chicago",
+  "country": "United States",
+  "lat": 41.88266,
+  "lon": -87.62331,
+  "scene": "Two figures in the Bean",
+  "description": "Colter and Christina stand with their backs to the camera, looking at their reflections beneath the curved skyline of Chicago.",
+  "analysis": "The pair appears twice in the bottom centre. Above their heads the mirrored buildings fold towards one another, making the city seem to wrap around them.",
+  "hint": "Ask two friends to face the sculpture side by side, leaving a narrow gap between them. Back up and lower your phone until their reflections sit above their shoulders. Keep most of the skyline inside the steel and crop close to the top curve.",
+  "caution": "Choose a quieter visiting time and check current park access. Leave the space beneath the sculpture open to other visitors.",
+  "ease": 5,
+  "angle": "similar",
+  "source": "https://www.sceen-it.com/sceen/1705/Source-Code/Millennium-Park-Cloud-Gate-The-Bean",
+  "still": {
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/18573.jpg/w/600/h/340/crop/true/nos/45612_02_SourceCode_CloudGateatMillenniumPark_01.jpg",
+    "source": "https://www.sceen-it.com/sceen/1705/Source-Code/Millennium-Park-Cloud-Gate-The-Bean",
+    "kind": "frame",
+    "credit": "Source Code (2011) · SCEEN IT",
+    "alt": "Colter and Christina stand with their backs to the camera, looking at their reflections beneath the curved skyline of Chicago."
+  },
+  "placeView": {
+    "url": "https://cdn.choosechicago.com/uploads/2019/07/first-time-bean-1.jpg",
+    "source": "https://www.choosechicago.com/articles/tours-and-attractions/the-bean-chicago/",
+    "alt": "Visitors gathered around the polished steel arch of Cloud Gate in Millennium Park, with buildings lining the plaza.",
+    "credit": "Choose Chicago · Cloud Gate by Anish Kapoor",
+    "note": "The public photograph shows the long arch. Walk towards one rounded end for the closer reflection and the nearly circular outline in the film."
+  }
+}

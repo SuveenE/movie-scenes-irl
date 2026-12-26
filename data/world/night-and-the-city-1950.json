@@ -1,0 +1,44 @@
+{
+  "id": "night-and-the-city-1950",
+  "film": "Night and the City",
+  "year": 1950,
+  "imdb": "tt0042788",
+  "credits": {
+    "cinematography": [
+      "Max Greene"
+    ],
+    "production": [
+      "20th Century Fox"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Night_and_the_City"
+    ]
+  },
+  "city": "London",
+  "country": "United Kingdom",
+  "place": "Trafalgar Square fountains",
+  "lat": 51.50805,
+  "lon": -0.12813,
+  "scene": "A meeting by the fountain",
+  "description": "Two men talk at the rim of a fountain in Trafalgar Square, with a church spire rising behind them.",
+  "analysis": "The arc of the fountain leads from one coat to the other. The spire in the gap behind them sets their small conversation against the scale of the square.",
+  "hint": "Walk around the fountain until St Martin-in-the-Fields appears across the water. Place two friends beside the rim, one in profile and one turned towards you. Crop close enough for the spire to sit between their heads.",
+  "caution": "Keep feet on dry paving and leave the fountain edge clear for others.",
+  "ease": 5,
+  "angle": "similar",
+  "source": "https://www.bfi.org.uk/features/night-city-locations",
+  "still": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2020-08/night-and-the-city-1950-two-men-chatting-next-to-fountain.jpeg/600x0/night-and-the-city-1950-two-men-chatting-next-to-fountain.jpeg",
+    "source": "https://www.bfi.org.uk/features/night-city-locations",
+    "alt": "Two men talk at the rim of a fountain in Trafalgar Square, with a church spire rising behind them.",
+    "credit": "Night and the City (1950) · British Film Institute",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2020-08/night-and-the-city-1950-modern-location-trafalgar-square.jpg/600x0/night-and-the-city-1950-modern-location-trafalgar-square.jpg",
+    "source": "https://www.bfi.org.uk/features/night-city-locations",
+    "alt": "The rounded basin of a Trafalgar Square fountain with St Martin-in-the-Fields in the distance.",
+    "credit": "Adam Scovell · British Film Institute, Then and now",
+    "note": "The photograph is wider than the film. Use the curve of the rim and the church tower to find the position."
+  }
+}

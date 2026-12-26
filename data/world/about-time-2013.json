@@ -1,0 +1,47 @@
+{
+  "id": "about-time-2013",
+  "film": "About Time",
+  "year": 2013,
+  "imdb": "tt2194499",
+  "credits": {
+    "cinematography": [
+      "John Guleserian"
+    ],
+    "production": [
+      "Working Title Films",
+      "Relativity Media"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/About_Time_(2013_film)"
+    ]
+  },
+  "place": "Maida Vale Underground station",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.52989,
+  "lon": -0.18583,
+  "scene": "Passing each other on the stairs",
+  "description": "Commuters use both sides of the staircase during the montage of Tim and Mary’s journeys through the station. The white tiled wall on the right curves beneath a band of dark squares.",
+  "analysis": "Against that checkerboard strip, the diagonal handrail points up to the landing. The alternating light and dark steps break the climb into a series of small beats.",
+  "hint": "Look for the white tiles and dark trim in the station. From a clear landing, point up towards the handrail and place a companion to one side of the stairs. Use a similar public staircase elsewhere if there is no room to stop.",
+  "caution": "Follow station staff instructions, never block passenger flow and avoid flash. The stairs may be busy and access may require a fare.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.sceen-it.com/sceen/3434/About-Time/Maida-Vale",
+  "still": {
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/42072.jpg/h/200/crop/false/scalebyheight/true/jpg/true/nos/Schermafbeelding%202019-07-04%20om%2017.25.07.png",
+    "source": "https://www.sceen-it.com/sceen/3434/About-Time/Maida-Vale",
+    "kind": "frame",
+    "credit": "About Time (2013) · SCEEN IT",
+    "alt": "Commuters use both sides of the staircase during the montage of Tim and Mary’s journeys through the station. The white tiled wall on the right curves beneath a band of dark squares."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Entrance_to_Maida_Vale_tube_station%2C_Randolph_Avenue_-_Elgin_Avenue%2C_W9_%282%29_-_geograph.org.uk_-_4630523.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Maida_Vale_tube_station,_Randolph_Avenue_-_Elgin_Avenue,_W9_(2)_-_geograph.org.uk_-_4630523.jpg",
+    "credit": "Mike Quinn · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "alt": "Maida Vale station’s tiled entrance with paired Underground signs, iron railings and a clock over the stairway.",
+    "note": "The comparison identifies the upper entrance and tiled stairwell. The montage was shot farther down inside the station."
+  }
+}

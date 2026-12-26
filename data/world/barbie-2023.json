@@ -1,0 +1,51 @@
+{
+  "id": "barbie-2023",
+  "film": "Barbie",
+  "year": 2023,
+  "imdb": "tt1517268",
+  "metatake": "barbie-2023",
+  "credits": {
+    "cinematography": [
+      "Rodrigo Prieto"
+    ],
+    "production": [
+      "Mattel Films",
+      "Heyday Films",
+      "LuckyChap Entertainment",
+      "NB/GG Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barbie_(film)"
+    ]
+  },
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "Windward Plaza, Venice Beach",
+  "scene": "Skating into the real world",
+  "description": "Barbie and Ken skate towards the camera in matching neon outfits, with palms and other beachgoers behind them.",
+  "analysis": "The horizontal shadows give the path a rhythm. The pink and yellow outfits stand out from the muted buildings, even with several people moving through the background.",
+  "hint": "Use the wide pedestrian area by Windward Plaza. Put two friends side by side with palms behind them. Step back until you can see both pairs of shoes, then have them take one step towards you.",
+  "lat": 33.986688,
+  "lon": -118.473901,
+  "ease": 5,
+  "angle": "different",
+  "caution": "Stand away from the bike and skate lanes. Bright clothes and a walking pose work without skates.",
+  "source": "https://www.sceen-it.com/sceen/6324/Barbie/Venice-Beach-Recreation-Center-Windward-Plaza",
+  "reference": "https://metatake.net/film/locations/barbie-2023",
+  "still": {
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/96517.jpg/w/600/h/340/crop/true/nos/Barbie-ScreenshotTrailer-3401.jpg",
+    "source": "https://www.sceen-it.com/sceen/6324/Barbie/Venice-Beach-Recreation-Center-Windward-Plaza",
+    "kind": "frame",
+    "alt": "Barbie and Ken skate towards the camera in matching neon outfits, with palms and other beachgoers behind them.",
+    "credit": "Barbie (2023) · SCEEN IT · trailer excerpt"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Venice_Beach_Boardwalk_Los_Angeles_2019_2.jpg/960px-Venice_Beach_Boardwalk_Los_Angeles_2019_2.jpg",
+    "credit": "Steven Lek · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Venice_Beach_Boardwalk_Los_Angeles_2019_2.jpg",
+    "alt": "The promenade at Venice Beach, with shops on the right and palm trees on the left.",
+    "note": "The film faces the palms from farther out towards the beach. The frame comes from the skating sequence as seen in the trailer."
+  }
+}

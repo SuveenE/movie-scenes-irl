@@ -1,0 +1,46 @@
+{
+  "id": "brannigan-1975",
+  "film": "Brannigan",
+  "year": 1975,
+  "imdb": "tt0072732",
+  "credits": {
+    "cinematography": [
+      "Gerry Fisher"
+    ],
+    "production": [
+      "Wellborn Ltd.",
+      "Levy-Gardner-Laven",
+      "Batjac Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brannigan_(film)"
+    ]
+  },
+  "city": "London",
+  "country": "United Kingdom",
+  "place": "The Dorchester, Park Lane",
+  "lat": 51.50754,
+  "lon": -0.15229,
+  "scene": "The hotel on Park Lane",
+  "description": "Vehicles line the entrance canopy as the film introduces the Dorchester in London.",
+  "analysis": "The long horizontal canopy cuts across the whole picture. Car roofs and a strip of planting below it make a second, broken line across the foreground.",
+  "hint": "On a public stretch of pavement facing the hotel, hold the phone level and frame the canopy straight on. Zoom until only a narrow band of windows remains at the top. Let an ordinary passing car briefly enter at the bottom.",
+  "caution": "Stay on the pavement away from the hotel drive and avoid identifiable guests and registration plates.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://www.bfi.org.uk/features/john-waynes-london-search-locations-cult-crime-thriller-brannigan",
+  "still": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2023-07/brannigan-1975-dorchester-hotel.jpg/600x0/brannigan-1975-dorchester-hotel.jpg",
+    "source": "https://www.bfi.org.uk/features/john-waynes-london-search-locations-cult-crime-thriller-brannigan",
+    "alt": "Vehicles line the entrance canopy as the film introduces the Dorchester in London.",
+    "credit": "Brannigan (1975) · British Film Institute",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2023-07/location-brannigan-1975-the-dorchester.jpg/600x0/location-brannigan-1975-the-dorchester.jpg",
+    "source": "https://www.bfi.org.uk/features/john-waynes-london-search-locations-cult-crime-thriller-brannigan",
+    "alt": "The Dorchester entrance beneath decorated windows, with cars and planting in front.",
+    "credit": "Adam Scovell · British Film Institute, Then and now",
+    "note": "The canopy and window bays are the main guides. The façade is dressed in celebratory colours in the photograph."
+  }
+}

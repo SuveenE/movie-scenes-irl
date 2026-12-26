@@ -1,0 +1,46 @@
+{
+  "id": "the-birds-1963",
+  "film": "The Birds",
+  "year": 1963,
+  "imdb": "tt0056869",
+  "credits": {
+    "cinematography": [
+      "Robert Burks"
+    ],
+    "production": [
+      "Alfred J. Hitchcock Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Birds_(film)"
+    ]
+  },
+  "place": "View of Potter Schoolhouse from Bodega Lane",
+  "city": "Bodega",
+  "country": "United States",
+  "lat": 38.3461,
+  "lon": -122.9717,
+  "scene": "Birds gather beside the school",
+  "description": "A line of birds perches on the wires beside the schoolhouse. The pale wooden building stands alone against a blank sky.",
+  "analysis": "The line of tiny black shapes leads straight to the windows. The camera looks up from below the school, leaving a wide wedge of sky for the birds on the left.",
+  "hint": "From a safe public roadside viewpoint, find the corner where the façade meets the right wall. Put the cupola just right of centre and tilt up to keep the overhead wire on the left. Crop out the lower fence.",
+  "caution": "The former schoolhouse is a private home. The pin marks the public street view. Stay well outside the property, avoid windows and driveways and skip the shot if there is no safe pedestrian space.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://www.set-jetter.com/ontheset/thebirds",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1616985414917-K8FJO9TXRCZ2ACDVQD53/The+Birds+%28217%29.png?format=750w",
+    "source": "https://www.set-jetter.com/ontheset/thebirds",
+    "kind": "frame",
+    "credit": "The Birds (1963) · Set-Jetter, Robert Patterson",
+    "alt": "A line of birds perches on the wires beside the schoolhouse. The pale wooden building stands alone against a blank sky."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bodega_Schoolhouse4.JPG/960px-Bodega_Schoolhouse4.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Bodega_Schoolhouse4.JPG",
+    "credit": "Chris06 · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The white former schoolhouse with a small cupola, arched windows and a dark picket fence viewed from the lane.",
+    "note": "The two walls and corner line up closely. A modern fence runs along the bottom of the view, and trees fill the space on the left."
+  }
+}

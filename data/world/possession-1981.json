@@ -1,0 +1,46 @@
+{
+  "id": "possession-1981",
+  "film": "Possession",
+  "year": 1981,
+  "imdb": "tt0082933",
+  "credits": {
+    "cinematography": [
+      "Bruno Nuytten"
+    ],
+    "production": [
+      "Oliane Productions",
+      "Marianne Productions",
+      "Soma Film Produktion"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Possession_(1981_film)"
+    ]
+  },
+  "city": "Berlin",
+  "country": "Germany",
+  "place": "Fehrbelliner Platz U-Bahn entrance",
+  "lat": 52.4903,
+  "lon": 13.31484,
+  "scene": "Mark heads for the U-Bahn",
+  "description": "Mark strides across the square carrying a briefcase towards a red underground station.",
+  "analysis": "The intense red band of the station cuts across a grey square. Its low roof makes the man in the foreground seem taller than the building.",
+  "hint": "Face the curved red entrance across the pedestrian plaza. Hold the phone low, with the station sign on the right, and ask a friend with a bag to walk away from the lower left towards the doors.",
+  "caution": "Keep clear of the station stairs, bicycle routes and other passengers.",
+  "ease": 5,
+  "angle": "aligned",
+  "source": "https://www.bfi.org.uk/features/locations-andrzej-zulawski-possession",
+  "still": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2025-02/possession-1981-film-still-9a.jpg/1440x0/possession-1981-film-still-9a.jpg",
+    "source": "https://www.bfi.org.uk/features/locations-andrzej-zulawski-possession",
+    "alt": "Mark strides across the square carrying a briefcase towards a red underground station.",
+    "credit": "Possession (1981) · British Film Institute",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2025-02/possession-1981-location-still-9a.jpg/1440x0/possession-1981-location-still-9a.jpg",
+    "source": "https://www.bfi.org.uk/features/locations-andrzej-zulawski-possession",
+    "alt": "The red curves of the Fehrbelliner Platz entrance reflect on wet paving.",
+    "credit": "Adam Scovell · British Film Institute, Then and now",
+    "note": "Match the roofline and tall station sign at the right. The tree and pavement furniture have changed."
+  }
+}

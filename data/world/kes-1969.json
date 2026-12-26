@@ -1,0 +1,45 @@
+{
+  "id": "kes-1969",
+  "film": "Kes",
+  "year": 1969,
+  "imdb": "tt0064541",
+  "credits": {
+    "cinematography": [
+      "Chris Menges"
+    ],
+    "production": [
+      "Woodfall Film Productions",
+      "Kestrel Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kes_(film)"
+    ]
+  },
+  "city": "Hoyland",
+  "country": "United Kingdom",
+  "place": "Fitzwilliam Street",
+  "lat": 53.495942,
+  "lon": -1.463035,
+  "scene": "Billy heads up the hill",
+  "description": "Billy walks away from the camera up Fitzwilliam Street with his bag over one shoulder.",
+  "analysis": "Two rows of terraced houses funnel the view towards Billy. His small dark figure is easy to pick out against the pale road.",
+  "hint": "From a public pavement, face uphill and keep both rows of rooflines in view. Ask a friend carrying a bag to walk away on the same pavement. Frame their whole figure near the middle of the picture.",
+  "caution": "Keep everyone on the pavement. This is a residential street, so avoid windows, faces and number plates.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://www.bfi.org.uk/features/search-locations-kes-ken-loach",
+  "still": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2021-11/kes-1969-david-bradley-back-shot-walking-up-the-street.jpg/600x0/kes-1969-david-bradley-back-shot-walking-up-the-street.jpg",
+    "source": "https://www.bfi.org.uk/features/search-locations-kes-ken-loach",
+    "alt": "Billy walks away from the camera up Fitzwilliam Street with his bag over one shoulder.",
+    "credit": "Kes (1969) · British Film Institute",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2021-11/kes-1969-david-bradley-back-shot-walking-up-the-street-modern-location-shot.jpg/600x0/kes-1969-david-bradley-back-shot-walking-up-the-street-modern-location-shot.jpg",
+    "source": "https://www.bfi.org.uk/features/search-locations-kes-ken-loach",
+    "alt": "Parked cars line both sides of Fitzwilliam Street between brick terraces.",
+    "credit": "Adam Scovell · British Film Institute, Then and now",
+    "note": "The street still rises towards the gable at the far end. Cars now fill the space beside each kerb."
+  }
+}
