@@ -49,12 +49,15 @@ export default function Pair(props: Props) {
   const wiping = !!(overlay && still && view)
   const placeLabel = !view ? 'Regional map' : scene.photo?.area ? 'Area photo' : 'Location photo'
   const style = { '--ratio': ratio, '--split': split + '%' } as CSSProperties
+  const image = still && film && <FilmReference src={still} alt={film.alt} onReady={onReady} onFail={onFail} />
   return <section aria-label="Film and location comparison" className={wiping ? 'pair wiping' : 'pair'} style={style}>
     <figure className="pair-film" aria-busy={!!still && !reference}>
       <Label film label={film ? filmLabel(scene) : 'Film reference'} />
       <div className="pair-image">
         {still && film ? <>
-          <FilmReference src={still} alt={film.alt} onReady={onReady} onFail={onFail} />
+          {scene.still?.linkedPreview
+            ? <a href={film.source} target="_blank" rel="noreferrer" aria-label={film.credit}>{image}</a>
+            : image}
           {!reference && <span className="loading" role="status">Loading film image…</span>}
           {reference && !wiping && <Markers {...props} />}
         </> : <div className="absent">
@@ -69,7 +72,7 @@ export default function Pair(props: Props) {
         {scene.still?.note && <p>{scene.still.note}</p>}
       </figcaption>
     </figure>
-    {still && view && <button type="button" className="pair-toggle" aria-pressed={wiping}
+    {still && !scene.still?.linkedPreview && view && <button type="button" className="pair-toggle" aria-pressed={wiping}
       onClick={() => compare(!wiping)}>{wiping ? <><Columns2 /> Side by side</> : <><ArrowLeftRight /> Slide to compare</>}</button>}
     <figure className="pair-place">
       <Label label={placeLabel} image={view} />

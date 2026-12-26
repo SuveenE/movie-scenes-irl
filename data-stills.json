@@ -9,9 +9,10 @@
   "a-real-pain-2024": {
     "url": "https://4filming.com/wp-content/uploads/2024/10/A-Real-Pain-Filming-Locations-2-1024x576.webp",
     "source": "https://4filming.com/a-real-pain-filming-locations-2024/",
-    "credit": "A Real Pain (2024)",
+    "credit": "A Real Pain (2024) · via 4Filming",
     "alt": "Benji poses among the bronze figures of Warsaw’s Uprising Monument.",
-    "kind": "still"
+    "kind": "frame",
+    "note": "The same pose appears about one minute into the Warsaw monument excerpt."
   },
   "amelie-2001": {
     "url": "https://www.extstreet.com/stills/1814418290166783.jpg",
@@ -322,12 +323,12 @@
     "kind": "frame"
   },
   "memories-of-underdevelopment-1968": {
-    "url": "https://img.festival-cannes.com/eyJidWNrZXQiOiJtZWRpYSIsImtleSI6InVwbG9hZHNcLzIwMjNcLzAzXC80NzY0Mi1zY2FsZWQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMzYwLCJmaXQiOiJjb3ZlciJ9fX0%3D",
-    "source": "https://www.festival-cannes.com/en/f/memorias-del-subdesarrollo/",
-    "credit": "Memories of Underdevelopment (1968) · Festival de Cannes",
-    "alt": "Sergio looks up at one of Hemingway’s hunting trophies in the museum.",
-    "note": "Official film still. The source does not identify a time in the released cut.",
-    "kind": "still"
+    "url": "https://cinesavant.com/wp-content/uploads/2018/08/5799g.jpg",
+    "source": "https://trailersfromhell.com/cinesavant/memories-of-underdevelopment/",
+    "kind": "frame",
+    "credit": "Memories of Underdevelopment (1968) · ICAIC, via Glenn Erickson / CineSavant",
+    "alt": "Sergio holds a telescope at his balcony, with the slats of a shutter behind his face and a row of windows below the barrel.",
+    "note": "The same balcony shot appears in the Criterion Collection gallery, image 4 of 8."
   },
   "mission-impossible-1996": {
     "url": "https://www.extstreet.com/stills/51976985953819738673356002854647995.jpg",
@@ -362,9 +363,10 @@
   "pk-2014": {
     "url": "https://filmoffice.visitbruges.be/sites/default/files/styles/media_s/public/media/images/2014-12-29_154151.jpg.webp?h=83a01e9a&itok=1ZJ7i1fZ",
     "source": "https://filmoffice.visitbruges.be/en/filmed/productions/pk",
-    "credit": "PK (2014)",
-    "alt": "Jaggu with her bicycle on a canal bridge in Bruges.",
-    "kind": "still"
+    "kind": "frame",
+    "credit": "© PK (2014) via Visit Bruges Film",
+    "alt": "Jaggu stands between two posts on the bridge with her bicycle against the railing to the left.",
+    "note": "The film office image is cropped at the sides. The same shot appears about 1:30 into the official Chaar Kadam clip."
   },
   "pretty-woman-1990": {
     "url": "https://cdn.genery.online/scene/ttl_g7xjj0jf9zt0/i/5246_ujlq1o_650.jpg",
@@ -591,12 +593,13 @@
     "note": "Fencing and mud transformed the courtyard for the fight."
   },
   "the-second-jungle-book": {
-    "url": "https://www.moriareviews.com/rongulator/wp-content/uploads/Second-Jungle-Book-Mowgli-Baloo-1997-2.jpg",
-    "source": "https://moriareviews.com/fantasy/second-jungle-book-mowgli-balaoo-1997.htm",
-    "credit": "The Second Jungle Book (1997) via Moria",
-    "alt": "Mowgli kneels on the forest floor beside a monkey in a red jacket.",
-    "note": "The exact clearing within the forest is unconfirmed.",
-    "kind": "still"
+    "url": "https://i.ytimg.com/vi/pAkPxkTLSTg/hqdefault.jpg",
+    "linkedPreview": true,
+    "source": "https://www.youtube.com/watch?v=pAkPxkTLSTg&t=97s",
+    "kind": "frame",
+    "credit": "Watch on YouTube · PeteB Productions · © 1997 JB Productions",
+    "alt": "Karait looks up and left under two dark branches, with a gold necklace against his chest.",
+    "note": "This linked preview matches Karait’s reaction at 1:37 in the scene excerpt. The exact tree is unknown."
   },
   "the-secret-in-their-eyes-2009": {
     "url": "https://cdn.genery.online/scene/ttl_g4008zlqc9ja/i/3714_lu9j9p_650.jpg",

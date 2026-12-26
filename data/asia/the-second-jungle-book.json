@@ -7,9 +7,9 @@
   "country": "Sri Lanka",
   "lat": 7.2994,
   "lon": 80.6389,
-  "scene": "Mowgli’s forest",
-  "description": "Mowgli and Baloo roam an Indian jungle on screen. The crew filmed much of their adventure in a forest reserve above Kandy.",
-  "analysis": "At Mowgli’s level, the monkey in the red jacket becomes a companion of comparable size. The patch of dark foliage behind them makes the jacket unusually vivid.",
+  "scene": "Karait looks up",
+  "description": "Mowgli hangs above the forest floor. The scene cuts to Karait watching from below, framed by two branches.",
+  "analysis": "The branches form a narrow opening above Karait. His raised chin and sideways gaze draw us past the top left corner toward Mowgli, who is out of view.",
   "credits": {
     "cinematography": [
       "Adolfo Bartoli"
@@ -26,6 +26,7 @@
   },
   "source": "https://timesofindia.indiatimes.com/entertainment/bengali/movies/news/heres-why-sri-lanka-is-a-favourite-with-filmmakers/articleshow/68992294.cms",
   "imdb": "tt0120087",
-  "hint": "Stay on a marked path. Lower the camera to knee height and place a crouching subject on the left against a dark patch of foliage.",
-  "caution": "The pin marks the reserve. Stay on marked trails and follow staff instructions."
+  "hint": "Stay on the path. Frame a companion from the chest up between two overhanging branches. Ask them to lift their chin toward the upper left and keep the brightest patch of sky on that side.",
+  "caution": "The pin marks the reserve. Stay on marked trails and follow staff instructions.",
+  "reference": "https://srilankafoundation.org/newsfeed/on-the-trail-of-sri-lankas-famous-film-locations/"
 }

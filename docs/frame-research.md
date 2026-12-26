@@ -1,13 +1,13 @@
-# Film frames still to verify
+# How we matched the last four references in the first 500
 
-Each of these guides shows a published image of the scene. The open question is whether the image matches a frame in the released film. Run `npm run check:pairs -- --list-stills` against the local preview for current coverage.
+The times here are offsets in linked excerpts. We have no verified feature timings for these four shots. The matches document what the images show. See [copyright and takedowns](../COPYRIGHT.md) for the separate question of rights.
 
-| Film and reference | Location | What to look for |
+| Guide | Evidence | Scope |
 | --- | --- | --- |
-| [A Real Pain (2024)](<https://4filming.com/a-real-pain-filming-locations-2024/>) | Krasiński Square | Benji imitating the bronze figures in Warsaw. Check the composition against the feature, since the location article also uses promotional imagery. |
-| [Memories of Underdevelopment (1968)](<https://www.festival-cannes.com/en/f/memorias-del-subdesarrollo/>) | Finca Vigía | Sergio looking up at a mounted trophy. The festival gallery image is vertical. Look for the full composition from the museum sequence. |
-| [PK (2014)](<https://filmoffice.visitbruges.be/en/filmed/productions/pk>) | Sint-Annareibrug | Jaggu standing beside her bicycle on the bridge. Check the posts against the Bruges film office image. |
-| [The Second Jungle Book: Mowgli & Baloo (1997)](<https://moriareviews.com/fantasy/second-jungle-book-mowgli-balaoo-1997.htm>) | Udawattakele Sanctuary | Mowgli on the forest floor beside a monkey wearing a red jacket. Check the clearing separately from the shot. |
+| [A Real Pain](https://4filming.com/a-real-pain-filming-locations-2024/) | In the [Warsaw excerpt at 1:00](https://www.youtube.com/watch?v=GmL7FbJ1p1w&t=60s), Benji crouches in the gap between the bronze figures. His red shirt and pose match the location article. | Photograph from the square. Keep off the monument. |
+| [Memories of Underdevelopment](https://trailersfromhell.com/cinesavant/memories-of-underdevelopment/) | The Blu-ray review and [Criterion gallery, image 4](https://www.criterion.com/films/29220-memories-of-underdevelopment) show the telescope against the shutter catch and striped building. | We replaced the museum image with the balcony sequence. The location view shows the outside of the [FOCSA Building](https://en.wikipedia.org/wiki/FOCSA_Building#Penthouses). |
+| [PK](https://filmoffice.visitbruges.be/en/filmed/productions/pk) | At [1:30 in Chaar Kadam](https://www.youtube.com/watch?v=WKbwopSXLWU&t=90s), Jaggu stands between two fluted posts. Her blue bicycle is to her left. | The Bruges film office crops the sides of the shot. |
+| [The Second Jungle Book](https://www.youtube.com/watch?v=pAkPxkTLSTg&t=97s) | At 1:37 in the scene excerpt, Karait looks up between two branches. The chain and reflected light at the fork match the preview supplied by YouTube. | The preview links to the excerpt. It is excluded from the slider and camera. The [reserve](https://srilankafoundation.org/newsfeed/on-the-trail-of-sri-lankas-famous-film-locations/) is a regional reference. We have no exact tree location. |
 
 ## How to close a gap
 
