@@ -7,9 +7,9 @@
   "country": "Austria",
   "lat": 48.2166995,
   "lon": 16.3959008,
-  "scene": "A kiss above Vienna",
-  "description": "Jesse and Céline share a first kiss in a cabin on the giant Ferris wheel at the Prater.",
-  "analysis": "Against the purple sky, the red cabins stand out as separate little rooms around the wheel. Each offers a pocket of privacy in one of the most conspicuous places in Vienna.",
+  "scene": "Just before the kiss",
+  "description": "Jesse and Céline turn toward each other inside a cabin on Vienna’s giant Ferris wheel.",
+  "analysis": "Jesse’s shoulder fills the dark left edge. With the whole city softened behind her, Céline’s face and the small gap between them hold our attention.",
   "credits": {
     "cinematography": [
       "Lee Daniel"
@@ -27,11 +27,11 @@
   "source": "https://metatake.net/film/locations/before-sunrise-1995",
   "imdb": "tt0112471",
   "metatake": "before-sunrise-1995",
-  "hint": "Frame the skyline through the cabin windows behind the two faces.",
+  "hint": "Inside the cabin, frame a close-up over Jesse’s shoulder on the left. Have Céline rest an arm on his shoulder and look up at him. Focus on her eyes, leaving a narrow strip of window and blurred skyline between their faces.",
   "shot": "https://www.sceen-it.com/sceen/6831/Before-Sunrise/Ferris-Wheel",
   "cue": {
     "time": "00:30:49",
     "source": "https://www.extstreet.com/Before_Sunrise.html",
-    "note": "Jesse and Céline ride the Ferris wheel."
+    "note": "The full wheel appears in this sequence. The close-up shows the two passengers inside."
   }
 }

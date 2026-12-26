@@ -7,9 +7,9 @@
   "country": "Germany",
   "lat": 51.152,
   "lon": 14.988,
-  "scene": "Welcome to the Grand Budapest",
-  "description": "A department store supplied the hotel lobby where Gustave puts Zero to work. The crew built the reception desk inside the atrium.",
-  "analysis": "From the balcony we see how each gallery opens onto the same tiled floor. The wide staircase is easy to pick out from above, so we can work out how someone might hurry between floors in this enormous hotel.",
+  "scene": "The concierge desk",
+  "description": "In the hotel’s 1960s lobby, a guest pauses in front of the concierge desk. The crew built the lobby inside a department store in Görlitz.",
+  "analysis": "The railings curve inward on both sides, pointing straight to the concierge. The guest stands a little to one side, leaving the neatly framed clerk in view.",
   "credits": {
     "cinematography": [
       "Robert Yeoman"
@@ -28,7 +28,8 @@
   "source": "https://metatake.net/film/locations/the-grand-budapest-hotel-2014",
   "imdb": "tt2278388",
   "metatake": "the-grand-budapest-hotel-2014",
-  "hint": "Look for the stacked galleries beneath the skylight in the lobby shots.",
+  "hint": "Where photography is allowed, face a split staircase from below. Give both railings equal space and center the landing. Place one friend just right of center looking up, with a second friend a step behind on the left. Keep the stairs clear.",
   "caution": "The lobby was built inside the department store. Check current visitor access before you go.",
-  "shot": "https://www.sceen-it.com/sceen/3147/The-Grand-Budapest-Hotel/Kaufhaus-G-rlitz"
+  "shot": "https://www.sceen-it.com/sceen/3147/The-Grand-Budapest-Hotel/Kaufhaus-G-rlitz",
+  "reference": "https://www.criterion.com/current/posts/6926-the-grand-budapest-hotel-lobby-travels-back-in-time"
 }
