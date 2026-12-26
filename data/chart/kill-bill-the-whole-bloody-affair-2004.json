@@ -1,0 +1,48 @@
+{
+  "id": "kill-bill-the-whole-bloody-affair-2004",
+  "film": "Kill Bill: The Whole Bloody Affair",
+  "year": 2004,
+  "imdb": "tt6019206",
+  "credits": {
+    "cinematography": [
+      "Robert Richardson"
+    ],
+    "production": [
+      "A Band Apart"
+    ],
+    "sources": [
+      "https://www.imdb.com/title/tt6019206/companycredits/",
+      "https://www.thedigitalbits.com/reviews/item/kill-bill-the-whole-bloody-affair-lionsgate-limited-4k-uhd-review"
+    ]
+  },
+  "city": "Hi Vista",
+  "country": "United States",
+  "place": "Sanctuary Adventist Church on East Avenue G",
+  "lat": 34.73531,
+  "lon": -117.77632,
+  "scene": "The Bride at the chapel door",
+  "description": "In the black-and-white wedding rehearsal flashback, the Bride looks out across the desert from the doorway of the Two Pines chapel.",
+  "analysis": "The dark interior turns the porch into a second frame. The Bride stands just inside the right post, leaving most of the pale horizon empty on her left.",
+  "hint": "On an approved tour, ask to stand inside facing the open front doors. Line up the two porch posts, then place a friend with their back to you beside the right one. Tap the bright desert to darken the figure. Try a monochrome crop.",
+  "caution": "The chapel is private and still used for worship. Arrange access with the church and ask before taking photos. Stay out of the road.",
+  "ease": 2,
+  "angle": "different",
+  "source": "https://www.lancastermoah.org/single-post/the-kill-bill-chapel",
+  "reference": "https://thekillbillchurch.org/es/",
+  "still": {
+    "url": "https://www.movieandgame.fr/wp-content/uploads/2026/11/Kill-Bill-The-Whole-Bloody-Affair-Image-4-scaled.jpg",
+    "source": "https://www.movieandgame.fr/le-bazar-des-4k-ultra-hd-volume-35/#Kill%20Bill%3A%20The%20Whole%20Bloody%20Affair",
+    "credit": "Kill Bill: The Whole Bloody Affair · Movie & Game, UHD review, image 4",
+    "kind": "frame",
+    "alt": "The Bride stands with her back to the camera in the open doorway, silhouetted against the desert."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Kill.Bill.Church.Location.Lancaster.JPG/960px-Kill.Bill.Church.Location.Lancaster.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Kill.Bill.Church.Location.Lancaster.JPG",
+    "credit": "JGKlein · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "The white chapel seen from outside with wooden doors, a shaded porch and a Joshua tree.",
+    "note": "The photo faces the closed doors from outside. The film looks back through them towards the road. Look for the diagonal braces above the two inner posts."
+  }
+}

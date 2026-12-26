@@ -1,0 +1,48 @@
+{
+  "id": "jai-bhim-2021",
+  "film": "Jai Bhim",
+  "year": 2021,
+  "imdb": "tt15097216",
+  "credits": {
+    "cinematography": [
+      "S. R. Kathir"
+    ],
+    "production": [
+      "2D Entertainment",
+      "Amazon Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jai_Bhim_(film)"
+    ]
+  },
+  "country": "India",
+  "city": "Madurai",
+  "place": "The American College",
+  "lat": 9.929666,
+  "lon": 78.131086,
+  "scene": "Sengeni on the steps in the rain",
+  "description": "Sengeni folds her hands as she sits with her daughter on the courthouse steps. The production filmed this moment at the American College in Madurai.",
+  "analysis": "The edge of each wet step catches the amber light. Those bright lines draw the eye from the dark shoulder at the left to the two faces huddled close together.",
+  "hint": "Find a sheltered set of public steps with warm light behind a column. Shoot diagonally along the steps at seated eye level. Place two friends close together to the right of the column and let a third friend’s shoulder just enter the left edge.",
+  "caution": "This is a working college. Ask permission before visiting or photographing the campus. Use a public alternative if access is restricted and avoid wet steps.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://www.theweek.in/theweek/cover/2021/11/11/justice-chandru-whose-life-inspired-Jai%20Bhim-was-a-lawyer-who-fought-for-people-rights.html",
+  "reference": "https://americancollege.edu.in/wp-content/uploads/2026/03/Bulletin_ODD2023-24.pdf#page=18",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_n03fc2yy43eg/i/9456_xy7hah_650.jpg",
+    "source": "https://genery.io/title/jai-bhim-2021",
+    "credit": "Jai Bhim (2021) · Genery",
+    "kind": "frame",
+    "alt": "Sengeni sits beside a little girl on the steps, palms together, in the pouring rain."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/The_American_College%2C_Madurai_2.jpg/960px-The_American_College%2C_Madurai_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_American_College,_Madurai_2.jpg",
+    "credit": "எஸ்ஸார் · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Red brick arches and corner towers of the Main Hall at the American College in Madurai.",
+    "note": "The film uses a close view of the college steps. The photograph identifies the campus and its brickwork from across the grounds. The precise staircase is unconfirmed."
+  }
+}

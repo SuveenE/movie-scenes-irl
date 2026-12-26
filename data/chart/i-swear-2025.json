@@ -1,0 +1,49 @@
+{
+  "id": "i-swear-2025",
+  "film": "I Swear",
+  "year": 2025,
+  "imdb": "tt31514146",
+  "credits": {
+    "cinematography": [
+      "James Blann"
+    ],
+    "production": [
+      "Tempo Productions",
+      "One Story High"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/I_Swear_(film)",
+      "https://www.sceen-it.com/sceen/8308/I-Swear/Glasgow-City-Chambers-Banqueting-Hall"
+    ]
+  },
+  "place": "Banqueting Hall, Glasgow City Chambers",
+  "city": "Glasgow",
+  "country": "United Kingdom",
+  "lat": 55.86112,
+  "lon": -4.248145,
+  "scene": "John walks up the red carpet",
+  "description": "At the investiture John walks up the aisle towards the Queen. Glasgow City Chambers stands in for the royal venue.",
+  "analysis": "From high above the audience, the camera sees a single dark suit against an uninterrupted strip of red. The seated guests on either side make the walk feel especially long.",
+  "hint": "On a tour that includes the hall, face the raised platform with the tall windows on your left. Centre the middle wall panel above the stage and line up a friend walking away below it. From floor level, leave extra room for the carpet.",
+  "caution": "Ask your guide about photography. Stay with the tour and keep the aisles clear. The hall may be in use.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://www.sceen-it.com/sceen/8308/I-Swear/Glasgow-City-Chambers-Banqueting-Hall",
+  "reference": "https://sobt.co.uk/glasgow-city-chambers/",
+  "still": {
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/111527.jpg/w/600/h/340/crop/true/nos/8308_i%20swear_glasgow%20city%20chambers%20-%20banqueting%20hall_0.jpeg",
+    "source": "https://www.sceen-it.com/sceen/8308/I-Swear/Glasgow-City-Chambers-Banqueting-Hall",
+    "credit": "I Swear (2025) · SCEEN IT",
+    "kind": "frame",
+    "alt": "John walks alone between two blocks of seated guests towards a woman in white on the steps of a stage."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Glasgow_City_Chambers_-_Banqueting_Hall_-_5.jpg/960px-Glasgow_City_Chambers_-_Banqueting_Hall_-_5.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Glasgow_City_Chambers_-_Banqueting_Hall_-_5.jpg",
+    "credit": "Colin · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The mural above the steps of the Banqueting Hall, with chandeliers and tables below a vaulted gold ceiling.",
+    "note": "The photograph looks towards the same platform from slightly farther left. The tables replace the ceremony seating."
+  }
+}
