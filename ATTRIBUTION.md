@@ -2,6 +2,10 @@
 
 The original application code uses the [MIT license](LICENSE). Original scene descriptions, composition analysis and directions are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credited to Movie Scenes IRL contributors. Linked work and third-party assets keep their own terms.
 
+## Cover
+
+The [cover](assets/cover.png) is an AI-generated travel illustration of visitors on the Philadelphia Museum of Art steps. It appears only in the README. The Rocky guide uses a separate film reference and a credited location photograph.
+
 ## Film frames
 
 *Tears of Steel* (2012), (CC) Blender Foundation | [mango.blender.org](https://mango.blender.org/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). [Frame 961](https://media.xiph.org/tearsofsteel/tearsofsteel-1080-png/graded_edit_final_00961.png) at 24 fps was transcoded to WebP with the full frame intact. The interface and documentation may show markers or transparency over it. See the [original notice](public/frames/tears-of-steel.txt) for excluded logos and retained portrait and privacy rights.

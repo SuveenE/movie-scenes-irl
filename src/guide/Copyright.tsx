@@ -28,7 +28,7 @@ export function Copyright({ scene }: { scene?: Scene }) {
     <a className="action" href={github + '/issues/new?' + params} target="_blank" rel="noreferrer">
       Open the GitHub form <ArrowUpRight />
     </a>
-    <p className="access">The form requires repository access. Reports may become public. If you can’t open it, copy the notice below and send it to the person who shared this copy of the atlas.</p>
+    <p className="access">GitHub issues and replies are public. You need a GitHub account to submit the form. If you can’t open it, copy the notice below and send it to the person who shared this copy of the atlas.</p>
     <details>
       <summary>Copy a notice</summary>
       <textarea aria-label="Rights notice" readOnly value={notice} rows={6} onFocus={e => e.target.select()} />

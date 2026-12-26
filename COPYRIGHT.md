@@ -12,9 +12,9 @@ Include the following information.
 - The name or a short description of the work, your relationship to it and the rights or credit involved. Add a public source if available.
 - The change you’re requesting, including any other appearances to review.
 
-We can reply to your GitHub account. **Leave out personal details, identity documents, private contracts, signatures and uploads of the disputed work.** Other people with repository access can read reports. They could become public later.
+We can reply to your GitHub account. **Leave out personal details, identity documents, private contracts, signatures and uploads of the disputed work.** GitHub issues and replies are public.
 
-The form requires a GitHub account with issue access. While the repository is private, anyone without access can copy the notice from the app’s **Copyright & takedowns** page and send it to the person who provided their copy. If GitHub doesn’t offer forms, [open a plain issue](https://github.com/SuveenE/movie-scenes-irl/issues/new) titled `[Rights]` with the same information. This is a project reporting process. It does not appoint a statutory agent or limit any remedies available to you.
+The public form requires a GitHub account. Anyone without an account can copy the notice from the app’s **Copyright & takedowns** page and send it to the person who provided their copy. If GitHub doesn’t offer forms, [open a plain issue](https://github.com/SuveenE/movie-scenes-irl/issues/new) titled `[Rights]` with the same information. This is a project reporting process. It does not appoint a statutory agent or limit any remedies available to you.
 
 ## How we respond
 
@@ -46,6 +46,6 @@ Run `npm run rights` for a summary or `npm run --silent rights -- --json` for an
 - **Photo review** includes references without explicit terms and incomplete license notices such as CC BY without a version. Obtain a usable grant, document another applicable basis or replace or withhold the photograph before publication.
 - **Withheld** and **missing** identify blocked references and incomplete comparisons respectively. A missing image makes the report command fail.
 
-A successful report measures coverage. It grants no permission. Check source availability with `npm run check:pairs` separately. While the repository is private, the issue form is limited to people with access. Make the reporting channel reachable to your audience before launching a public site.
+A successful report measures coverage. It grants no permission. Check source availability with `npm run check:pairs` separately. If you host your own copy, provide a reporting channel your audience can reach.
 
 Maintainers can follow the [removal procedure](CONTRIBUTING.md#handle-a-rights-report).
