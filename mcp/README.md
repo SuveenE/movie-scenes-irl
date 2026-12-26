@@ -1,6 +1,6 @@
 # Connect an AI client to Movie Scenes IRL
 
-Ask your assistant "Which Batman scenes can I recreate in Chicago? Show me the easier ones and give me a map link." A local [MCP server](https://modelcontextprotocol.io/docs/develop/build-server) searches the same catalog as Explore. It needs no API key, listening port or running website.
+Ask your assistant "I’m going on a trip to Chicago. What interesting places can I visit to recreate scenes from movies? Which shots are easiest?" A local [MCP server](https://modelcontextprotocol.io/docs/develop/build-server) searches the same catalog as Explore. It needs no API key, listening port or running website.
 
 ## Set up the server
 
@@ -31,19 +31,18 @@ Restart the client. Confirm that it lists `search_scenes`, `get_scene` and `sear
 
 ## Find a scene
 
-Call `search_scenes` with any combination of filters. This example asks for Batman scenes filmed in Chicago from the 2000s or 2020s with an ease score of 4 or 5.
+Call `search_scenes` with any combination of filters. This example asks for Chicago filming locations, starting with the easiest shots.
 
 ```json
 {
-  "query": "Batman Chicago",
-  "decades": [2000, 2020],
-  "scores": [4, 5],
-  "imdbTop": 250
+  "query": "Chicago",
+  "sort": "easiest"
 }
 ```
 
 - `query` accepts a film, franchise, place or year. Try `Singapore` or `films shot in Chicago`.
-- `imdbTop` accepts 200, 220 or 250. Results include the chart date and source. Rank filters use that snapshot and sort by rank.
+- `imdbTop` accepts 200, 220 or 250. Results include the chart date and source. Rank filters use that snapshot and sort by rank unless you choose an ease order.
+- `sort` accepts `easiest` or `hardest` to reorder results while keeping every matching score.
 - `scores` measures ease of recreation from 1 to 5. A 5 is easiest.
 - `angles` accepts a list of `aligned`, `similar`, `different` and `context`. The last option shows the location only.
 - `framesOnly` requires a confirmed film frame when set to `true`.

@@ -65,15 +65,15 @@ export function Index({ saved, toggleSaved, completed, onlySaved, done, popular,
   const { query, ease, imdb } = filters
   const ranked = !!imdb
   const remaining = filterParams(filters).toString()
-  const clearFilters = () => change({ ease: [], decade: [], angle: [], imdb: undefined, framesOnly: false })
+  const clearFilters = () => change({ ease: [], decade: [], angle: [], imdb: undefined, sort: undefined, framesOnly: false })
   const library = done ? completed : saved
   const base = onlySaved ? alphabetical.filter(s => library.has(s.id))
     : popular ? sequence.filter(s => s.recreation) : alphabetical
   const matches = search(base, query)
   const results = filterScenes(matches, filters, imdbRank)
   const city = onlySaved || popular ? undefined : destination(query)
-  const films = city && cityFilms(results)
-  if (ranked && films) films.sort(([a], [b]) => imdbRank(a.imdb)! - imdbRank(b.imdb)!)
+  const films = city && cityFilms(results, !!filters.sort)
+  if (!filters.sort && ranked && films) films.sort(([a], [b]) => imdbRank(a.imdb)! - imdbRank(b.imdb)!)
   const chartCount = ranked ? new Set(results.map(s => s.imdb)).size : 0
   const cityName = city && normalize(city.city)
   const title = cityName && !city.term && alphabetical.find(s => normalize(s.film) === cityName && !matches.includes(s))

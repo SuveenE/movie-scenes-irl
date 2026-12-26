@@ -28,9 +28,9 @@ export function createAtlas(catalog, holds, requests = []) {
   const byId = new Map(scenes.map(s => [s.id, s]))
   const { search } = createSearch(scenes)
 
-  function searchScenes({ query = '', scores = [], decades = [], angles = [], imdbTop, framesOnly = false, offset = 0, limit = 10 }) {
+  function searchScenes({ query = '', scores = [], decades = [], angles = [], imdbTop, sort, framesOnly = false, offset = 0, limit = 10 }) {
     const matches = filterScenes(search(scenes, query), {
-      query, ease: scores, decade: decades, angle: angles, imdb: imdbTop, framesOnly,
+      query, ease: scores, decade: decades, angle: angles, imdb: imdbTop, sort, framesOnly,
     }, imdbRank)
     return {
       chart, totalScenes: matches.length,

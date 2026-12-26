@@ -2,7 +2,7 @@ import { Search, X } from 'lucide-react'
 import { filterParams, type Filters } from './discovery'
 
 export function missingLink(filters: Filters) {
-  const params = filterParams({ ...filters, angle: [], ease: [], framesOnly: false })
+  const params = filterParams({ ...filters, sort: undefined, angle: [], ease: [], framesOnly: false })
   return '#index?missing=1' + (params.size ? '&' + params : '')
 }
 

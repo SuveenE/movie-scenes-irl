@@ -57,7 +57,7 @@ export default function App() {
       <a href="#globe" className="brand" aria-label="Movie Scenes IRL home">Movie Scenes <em>irl</em></a>
       <nav aria-label="Browse">
         <a href={globeLink(last)} aria-current={view === 'globe' ? 'page' : undefined}><Globe2 /> Globe</a>
-        <a href="#index" aria-current={view === 'index' ? 'page' : undefined} aria-keyshortcuts="/"><Search /> Explore <kbd aria-hidden="true">/</kbd></a>
+        <a href="#index" aria-current={view === 'index' ? 'page' : undefined} aria-keyshortcuts="/" title="Explore (/)"><Search /> Explore</a>
         <a href={saved.items.size || !completed.items.size ? '#saved' : '#saved?done=1'} aria-current={view === 'saved' ? 'page' : undefined}><Bookmark /> Saved{total > 0 && ` (${total})`}</a>
       </nav>
       <a className="developer-link" href="#developer" aria-current={view === 'developer' ? 'page' : undefined}><CodeXml /> Developer</a>
