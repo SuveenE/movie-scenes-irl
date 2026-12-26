@@ -1,0 +1,48 @@
+{
+  "id": "we-own-the-night-2007",
+  "film": "We Own the Night",
+  "year": 2007,
+  "imdb": "tt0498399",
+  "credits": {
+    "cinematography": [
+      "Joaquín Baca-Asay"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "2929 Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/We_Own_the_Night_(film)"
+    ]
+  },
+  "city": "New York",
+  "country": "United States",
+  "place": "Nathan’s Famous, Surf and Stillwell Avenues",
+  "lat": 40.575195,
+  "lon": -73.981728,
+  "scene": "After dark on Surf Avenue",
+  "description": "The original Nathan’s Famous at Coney Island lights up an almost empty corner at night.",
+  "analysis": "Three white billboards run across the shop like a strip of film. The neon repeats their lettering below, then appears a third time as a small reflection on the wet pavement.",
+  "hint": "From the opposite sidewalk on Surf Avenue, angle slightly towards the Stillwell Avenue corner. Include the full run of roof signs and a strip of pavement. At dusk, tap a white billboard to keep its lettering legible.",
+  "caution": "Stay on the sidewalk and clear of crossings. Avoid photographing customers at close range.",
+  "ease": 5,
+  "angle": "similar",
+  "source": "https://visitbrooklyn.nyc/eatanddrink/nathans-famous-hot-dogs",
+  "reference": "https://www.latlong.net/place/nathan-s-famous-ny-usa-31635.html",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_o0xqkabj88jr/i/3339_efpgie_650.jpg",
+    "source": "https://genery.io/title/we-own-the-night-2007",
+    "credit": "We Own the Night (2007) · Genery",
+    "kind": "frame",
+    "alt": "The original Nathan’s Famous at Coney Island lights up an almost empty corner at night."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Nathan%27s_Famous_Coney_Island.jpg/960px-Nathan%27s_Famous_Coney_Island.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nathan%27s_Famous_Coney_Island.jpg",
+    "credit": "Kidfly182 · Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "The three large Nathan’s Famous signs above the original Coney Island storefront in daylight.",
+    "note": "Look for the central hand pointing to the right. The night shot is farther back, showing the counter windows and the side street as well."
+  }
+}

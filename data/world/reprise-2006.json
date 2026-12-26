@@ -1,0 +1,49 @@
+{
+  "id": "reprise-2006",
+  "film": "Reprise",
+  "year": 2006,
+  "imdb": "tt0827517",
+  "credits": {
+    "cinematography": [
+      "Jakob Ihre"
+    ],
+    "production": [
+      "4½ Entertainment",
+      "Filmlance International"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q499512",
+      "https://en.wikipedia.org/wiki/Reprise_(film)"
+    ]
+  },
+  "country": "Norway",
+  "city": "Oslo",
+  "place": "Vigeland Sculpture Park, Frogner Park",
+  "lat": 59.92666667,
+  "lon": 10.70138889,
+  "scene": "Alone below the Monolith",
+  "description": "A man hunches on a bench below the sloping lawn and stone balustrade in Frogner Park.",
+  "analysis": "The dark shape of the coat echoes the column at the top of the hill. A diagonal band of pale sky keeps the heavy stone railing from closing in on the bench.",
+  "hint": "Walk around the lower path until the Monolith appears to the left of a bench. With your friend seated facing you and leaning forward, lower the lens to bench height. Leave the pillar in the upper left and let the hillside fall away to the right.",
+  "caution": "Use an available bench and leave paths open. Keep off the sculptures and balustrades.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://metatake.net/film/locations/reprise-2006",
+  "metatake": "reprise-2006",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_hvdioypv77s1/i/5319_pg5ly7_650.jpg",
+    "source": "https://genery.io/title/reprise-2006",
+    "credit": "Reprise (2006) · Genery",
+    "kind": "frame",
+    "alt": "A man hunches on a bench below the sloping lawn and stone balustrade in Frogner Park."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Vigeland_Sculpture_Park_-_Panoramic_view_towards_the_Monolith%2C_Oslo%2C_Norway.jpg/960px-Vigeland_Sculpture_Park_-_Panoramic_view_towards_the_Monolith%2C_Oslo%2C_Norway.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vigeland_Sculpture_Park_-_Panoramic_view_towards_the_Monolith,_Oslo,_Norway.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Christian David · Wikimedia Commons",
+    "alt": "The Monolith rises above broad lawns and flights of steps in Vigeland Sculpture Park.",
+    "note": "The photograph looks along the main axis of the garden. The film looks up from beside the mound, with the stone railing in silhouette."
+  }
+}

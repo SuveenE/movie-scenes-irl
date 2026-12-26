@@ -1,0 +1,49 @@
+{
+  "id": "life-of-brian-1979",
+  "film": "Life of Brian",
+  "year": 1979,
+  "imdb": "tt0079470",
+  "credits": {
+    "cinematography": [
+      "Peter Biziou"
+    ],
+    "production": [
+      "HandMade Films",
+      "Python (Monty) Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Monty_Python's_Life_of_Brian"
+    ]
+  },
+  "city": "Monastir",
+  "country": "Tunisia",
+  "place": "Ribat of Monastir",
+  "lat": 35.7761,
+  "lon": 10.8329,
+  "scene": "Brian at the window",
+  "description": "Brian leans out above a crowd in a narrow stone courtyard, with laundry on a line beside him.",
+  "analysis": "Raised hands jut across the bottom of the shot and point straight at the small upper window. The hanging sheets give the fortress wall the look of a neighbourhood street.",
+  "hint": "In the Ribat courtyard, frame an upper window in the top third from the public path below. Have a friend in the foreground raise an open palm towards it. Leave a little space between the fingers and the window ledge.",
+  "caution": "Check admission and accessible areas. Keep everyone on visitor paths and avoid ledges or windows.",
+  "ease": 3,
+  "angle": "different",
+  "metatake": "life-of-brian-1979",
+  "source": "https://metatake.net/film/locations/life-of-brian-1979",
+  "reference": "https://www.travellocal.com/en-gb/articles/the-filming-locations-of-tunisia",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_s2wvv2d23i9t/i/4023_ll4jbo_650.jpg",
+    "source": "https://genery.io/title/life-of-brian-1979",
+    "credit": "Life of Brian (1979) · Genery",
+    "kind": "frame",
+    "alt": "Brian leans out above a crowd in a narrow stone courtyard, with laundry on a line beside him."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Grand_Ribat_Monastir.JPG/960px-Grand_Ribat_Monastir.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Ribat_Monastir.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Mohamed Ezzi · Wikimedia Commons",
+    "alt": "The cylindrical watchtower and long exterior walls of the Ribat in Monastir.",
+    "note": "The exterior identifies the fort. The film looks upwards from within the complex, with clothes and fittings added for the street scene."
+  }
+}

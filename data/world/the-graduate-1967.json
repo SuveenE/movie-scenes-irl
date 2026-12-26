@@ -1,0 +1,47 @@
+{
+  "id": "the-graduate-1967",
+  "film": "The Graduate",
+  "year": 1967,
+  "imdb": "tt0061722",
+  "credits": {
+    "cinematography": [
+      "Robert Surtees"
+    ],
+    "production": [
+      "Lawrence Turman Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Graduate"
+    ]
+  },
+  "country": "United States",
+  "city": "San Francisco",
+  "place": "San Francisco–Oakland Bay Bridge",
+  "lat": 37.81805556,
+  "lon": -122.34666667,
+  "scene": "Benjamin crosses the bay",
+  "description": "Cars travel along the suspended deck of the Bay Bridge above blue water.",
+  "analysis": "The cables sweep down across a hazy horizon while the deck angles up towards the right. Their meeting point makes even a small passing car easy to follow.",
+  "hint": "From an open waterfront viewpoint, zoom in until one suspension cable sweeps from the upper left toward the road. Leave a strip of open water below the dark steelwork and wait for a bright car.",
+  "caution": "Use a designated overlook or waterfront walkway. Never stop on the bridge to take a photograph.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://metatake.net/film/locations/the-graduate-1967",
+  "metatake": "the-graduate-1967",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_oz4uh6uhcqky/i/4453_crhvcl_650.jpg",
+    "source": "https://genery.io/title/the-graduate-1967",
+    "credit": "The Graduate (1967) · Genery",
+    "kind": "frame",
+    "alt": "Cars travel along the suspended deck of the Bay Bridge above blue water."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bay_Bridge_2022.jpg/960px-Bay_Bridge_2022.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bay_Bridge_2022.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "InvadingInvader · Wikimedia Commons",
+    "alt": "An elevated view down the western suspension spans of the Bay Bridge from San Francisco.",
+    "note": "The city view includes the towers and the distant shore. The film crops tightly into a single span."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "the-omen-1976",
+  "film": "The Omen",
+  "year": 1976,
+  "imdb": "tt0075005",
+  "credits": {
+    "cinematography": [
+      "Gilbert Taylor"
+    ],
+    "production": [
+      "20th Century-Fox",
+      "Mace Neufeld Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Omen"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "London",
+  "place": "Bishops Park",
+  "lat": 51.47055556,
+  "lon": -0.21611111,
+  "scene": "A warning by the Thames",
+  "description": "Robert Thorn stands under the trees as Father Brennan sits beside the river railing in Bishops Park.",
+  "analysis": "The shadow of the branches folds over the two men. Between their faces a bright strip of river breaks through the dark bars, making the difference in their heights conspicuous.",
+  "hint": "Find a bench along the Thames Path in the park. Face along the curve with the railing on the right. Place one friend seated in profile and the other a few steps away on the left. Frame both under the same branch.",
+  "caution": "Stay on the path, leave room for walkers and use another bench if the riverside is busy or flooded.",
+  "ease": 5,
+  "angle": "similar",
+  "source": "https://metatake.net/film/locations/the-omen-1976",
+  "metatake": "the-omen-1976",
+  "reference": "https://www.movie-locations.com/movies/o/Omen-1976.php",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_navjplpnx439/i/2492_lp0rhk_650.jpg",
+    "source": "https://genery.io/title/the-omen-1976",
+    "credit": "The Omen (1976) · Genery",
+    "kind": "frame",
+    "alt": "Robert Thorn stands under the trees as Father Brennan sits beside the river railing in Bishops Park."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Autumn_on_the_Thames_Path_-_geograph.org.uk_-_2172613.jpg/500px-Autumn_on_the_Thames_Path_-_geograph.org.uk_-_2172613.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Autumn_on_the_Thames_Path_-_geograph.org.uk_-_2172613.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "credit": "Row17 · Wikimedia Commons",
+    "alt": "Overhanging trees and a long metal railing follow the Thames Path through Bishops Park in autumn.",
+    "note": "The photograph looks along the same shaded path in the opposite direction. The film has the river on the right. The exact bench is uncertain."
+  }
+}

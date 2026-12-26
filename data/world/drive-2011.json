@@ -1,0 +1,51 @@
+{
+  "id": "drive-2011",
+  "film": "Drive",
+  "year": 2011,
+  "imdb": "tt0780504",
+  "credits": {
+    "cinematography": [
+      "Newton Thomas Sigel"
+    ],
+    "production": [
+      "Bold Films",
+      "OddLot Entertainment",
+      "Marc Platt Productions",
+      "Motel Movies"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Drive_(2011_film)"
+    ]
+  },
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "MacArthur Park",
+  "lat": 34.05861111,
+  "lon": -118.2775,
+  "scene": "Driver meets Cook by the lake",
+  "description": "Driver stands in profile in his pale jacket while Cook looks down, palm trees and park lawns behind them.",
+  "analysis": "The gap between the two men leaves room for a skinny palm and a sliver of distant lawn. Cook’s yellow sleeve points straight down to his hand.",
+  "hint": "From the lakeside path, put a friend in a light jacket on the left and a second friend in dark clothes opposite. Hold the phone at chest height, framing from the waist up. Shift sideways until a palm falls between their faces.",
+  "caution": "Visit in daylight, leave the path clear and keep back from the water.",
+  "ease": 4,
+  "angle": "different",
+  "metatake": "drive-2011",
+  "source": "https://metatake.net/film/locations/drive-2011",
+  "reference": "https://www.movie-locations.com/movies/d/Drive.php",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_z2dzdg48ha5n/i/3032_m40okq_650.jpg",
+    "source": "https://genery.io/title/drive-2011",
+    "credit": "Drive (2011) · Genery",
+    "kind": "frame",
+    "alt": "Driver stands in profile in his pale jacket while Cook looks down, palm trees and park lawns behind them."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Macarthur_Park.jpg/960px-Macarthur_Park.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Macarthur_Park.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Wurzeller at English Wikipedia · Wikimedia Commons",
+    "alt": "The paths, lake and palm-fringed slopes of MacArthur Park.",
+    "note": "The photo takes in the whole lake. The camera in the film stays low on the bank, looking across a much narrower strip of park."
+  }
+}

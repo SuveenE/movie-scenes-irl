@@ -1,0 +1,50 @@
+{
+  "id": "paranoid-park-2007",
+  "film": "Paranoid Park",
+  "year": 2007,
+  "imdb": "tt0842929",
+  "credits": {
+    "cinematography": [
+      "Christopher Doyle",
+      "Rain Kathy Li"
+    ],
+    "production": [
+      "MK2 Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1139284",
+      "https://en.wikipedia.org/wiki/Paranoid_Park_(film)"
+    ]
+  },
+  "city": "Portland",
+  "country": "United States",
+  "place": "Burnside Skatepark",
+  "lat": 45.522964,
+  "lon": -122.663555,
+  "scene": "Alex watches the skaters",
+  "description": "Alex sits with his back to the camera, a skateboard across the bottom of the frame and other skaters rolling through a bright patch beyond.",
+  "analysis": "The light under the bridge cuts across the bowl diagonally. The skater in shadow at the centre almost blocks the view of the action beyond him.",
+  "hint": "Look from an approved viewing spot at the edge of the park. Frame a seated friend from behind in the foreground, with daylight falling across the far curve of the bowl. Keep the camera outside the skating area.",
+  "caution": "Ask the skaters before photographing anyone. Keep people, bags and boards entirely out of the bowls and skating lines.",
+  "ease": 3,
+  "angle": "different",
+  "metatake": "paranoid-park-2007",
+  "source": "https://metatake.net/film/locations/paranoid-park-2007",
+  "reference": "https://en.wikipedia.org/wiki/Paranoid_Park_(film)",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_qvzt0mly7zxt/i/1018_a1llt3_650.jpg",
+    "source": "https://genery.io/title/paranoid-park-2007",
+    "credit": "Paranoid Park (2007) · Genery",
+    "kind": "frame",
+    "alt": "Alex sits with his back to the camera, a skateboard across the bottom of the frame and other skaters rolling through a bright patch beyond."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Burnside_Skatepark_May_18%2C_2019_Southeast_corner.jpg/960px-Burnside_Skatepark_May_18%2C_2019_Southeast_corner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Burnside_Skatepark_May_18,_2019_Southeast_corner.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Bentzleyc · Wikimedia Commons",
+    "alt": "The sculpted concrete bowls at Burnside Skatepark wind around the bridge supports.",
+    "note": "The photo shows the curves from above. The film looks across a bowl from a seated height. The concrete and artwork have changed over time."
+  }
+}

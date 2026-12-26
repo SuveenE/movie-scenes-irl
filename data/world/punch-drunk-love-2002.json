@@ -1,0 +1,49 @@
+{
+  "id": "punch-drunk-love-2002",
+  "film": "Punch-Drunk Love",
+  "year": 2002,
+  "imdb": "tt0272338",
+  "credits": {
+    "cinematography": [
+      "Robert Elswit"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Revolution Studios",
+      "New Line Cinema",
+      "Ghoulardi Film Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Punch-Drunk_Love"
+    ]
+  },
+  "city": "Honolulu",
+  "country": "United States",
+  "place": "Royal Hawaiian Hotel",
+  "lat": 21.2775,
+  "lon": -157.82888889,
+  "scene": "Barry and Lena kiss in Waikiki",
+  "description": "Barry and Lena meet in silhouette in the dark lobby of the Royal Hawaiian, with the Pacific bright behind them.",
+  "analysis": "The couple fit inside a second, much brighter rectangle. The flat blue horizon crosses their shoulders and separates their profiles from the busy beach below.",
+  "hint": "With permission, face the lawn from the lobby and line up the ocean-facing opening squarely. Place two friends close together in profile against the light. Tap the bright water to let the foreground fall into shadow.",
+  "caution": "Ask hotel staff about access and photography. Keep the corridor open and leave lobby furniture where it is.",
+  "ease": 3,
+  "angle": "aligned",
+  "metatake": "punch-drunk-love-2002",
+  "source": "https://metatake.net/film/locations/punch-drunk-love-2002",
+  "reference": "https://filmoblivion.com/tag/punch-drunk-love/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_z2q0kssu90k9/i/4043_kljurc_650.jpg",
+    "source": "https://genery.io/title/punch-drunk-love-2002",
+    "credit": "Punch-Drunk Love (2002) · Genery",
+    "kind": "frame",
+    "alt": "Barry and Lena meet in silhouette in the dark lobby of the Royal Hawaiian, with the Pacific bright behind them."
+  },
+  "placeView": {
+    "url": "https://filmoblivion.com/wp-content/uploads/2017/05/punch5.jpg",
+    "source": "https://filmoblivion.com/tag/punch-drunk-love/",
+    "credit": "Film Oblivion · Royal Hawaiian Hotel, Waikiki",
+    "alt": "The Royal Hawaiian’s arched lobby opening frames the lawn and Waikiki Beach beyond a dark table.",
+    "note": "Match the inner square opening and horizon. The table and flowers now occupy part of the space where the two characters stand."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "battleship-potemkin-1925",
+  "film": "Battleship Potemkin",
+  "year": 1925,
+  "imdb": "tt0015648",
+  "credits": {
+    "cinematography": [
+      "Eduard Tisse"
+    ],
+    "production": [
+      "Mosfilm"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Battleship_Potemkin"
+    ]
+  },
+  "country": "Ukraine",
+  "city": "Odesa",
+  "place": "Potemkin Stairs",
+  "lat": 46.48916667,
+  "lon": 30.74333333,
+  "scene": "The crowd on the steps",
+  "description": "A crowd gathers across the upper flights of the great stone staircase overlooking Odesa’s port.",
+  "analysis": "The broad horizontal treads are still visible between clusters of dark coats. With every row of faces at a different height, the staircase lets the eye travel deep into the crowd.",
+  "hint": "Use the archival scene and an existing photograph to study the composition. Crop the photo to one landing and a few steps below it, leaving very little sky. For a local variation, photograph friends on a wide public staircase near home.",
+  "caution": "Use existing photographs only. Do not travel to the site for this recreation or stage any part of the violent sequence.",
+  "ease": 1,
+  "angle": "similar",
+  "source": "https://metatake.net/film/locations/battleship-potemkin-1925",
+  "filesOnly": true,
+  "metatake": "battleship-potemkin-1925",
+  "reference": "https://www.moma.org/collection/works/305815",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_iqy11v6o3858/i/2612_egjofc_650.jpg",
+    "source": "https://genery.io/title/battleship-potemkin-1925",
+    "credit": "Battleship Potemkin (1925) · Genery",
+    "kind": "frame",
+    "alt": "A crowd gathers across the upper flights of the great stone staircase overlooking Odesa’s port."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9F%D0%BE%D1%82%D1%8C%D0%BE%D0%BC%D0%BA%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D1%96_%D1%81%D1%85%D0%BE%D0%B4%D0%B8_11.jpg/960px-%D0%9F%D0%BE%D1%82%D1%8C%D0%BE%D0%BC%D0%BA%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D1%96_%D1%81%D1%85%D0%BE%D0%B4%D0%B8_11.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D1%82%D1%8C%D0%BE%D0%BC%D0%BA%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D1%96_%D1%81%D1%85%D0%BE%D0%B4%D0%B8_11.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Oleksandr Malyon · Wikimedia Commons",
+    "alt": "A view up the long flights and broad landings of the Potemkin Stairs between trees in Odesa.",
+    "note": "The photograph looks up the same steps from near the bottom. The film brings the crowd close and leaves most flights out of view."
+  }
+}

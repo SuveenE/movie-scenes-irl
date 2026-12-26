@@ -1,0 +1,50 @@
+{
+  "id": "paterson-2016",
+  "film": "Paterson",
+  "year": 2016,
+  "imdb": "tt5247022",
+  "credits": {
+    "cinematography": [
+      "Frederick Elmes"
+    ],
+    "production": [
+      "K5 International",
+      "Le Pacte",
+      "Animal Kingdom",
+      "Inkjet Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paterson_(film)"
+    ]
+  },
+  "country": "United States",
+  "city": "Paterson",
+  "place": "Paterson Great Falls National Historical Park",
+  "lat": 40.91611111,
+  "lon": -74.18166667,
+  "scene": "Lunch at the Great Falls",
+  "description": "Paterson sits with his back to us, facing the waterfall through a chain-link fence.",
+  "analysis": "The seated figure fills the gap between the cliffs. The footbridge arches just above his head while the dark bench anchors the bottom of the picture.",
+  "hint": "From an open overlook, place a seated friend directly below the span of the footbridge. Stand a few paces behind them at shoulder height and let a strip of falling water remain visible beside one shoulder.",
+  "caution": "Keep to open park paths and overlooks. Remain behind fencing and leave the footbridge out of the walking route if closed.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://metatake.net/film/locations/paterson-2016",
+  "metatake": "paterson-2016",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_rjd9nznphbdv/i/6239_mcvlo1_650.jpg",
+    "source": "https://genery.io/title/paterson-2016",
+    "credit": "Paterson (2016) · Genery",
+    "kind": "frame",
+    "alt": "Paterson sits with his back to us, facing the waterfall through a chain-link fence."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Great_Falls_of_Paterson_2016.jpg/960px-Great_Falls_of_Paterson_2016.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Falls_of_Paterson_2016.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "FirozAnsari · Wikimedia Commons",
+    "alt": "The footbridge crosses the gorge above the Great Falls beside a brick building.",
+    "note": "The photograph is lower and farther left than the bench view. The cascade and the bridge line up between the same cliff walls."
+  }
+}

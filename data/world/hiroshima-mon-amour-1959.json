@@ -1,0 +1,52 @@
+{
+  "id": "hiroshima-mon-amour-1959",
+  "film": "Hiroshima Mon Amour",
+  "year": 1959,
+  "imdb": "tt0052893",
+  "credits": {
+    "cinematography": [
+      "Sacha Vierny",
+      "Michio Takahashi"
+    ],
+    "production": [
+      "Argos Films",
+      "Como Films",
+      "Daiei",
+      "Pathé Overseas Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hiroshima_mon_amour"
+    ]
+  },
+  "city": "Hiroshima",
+  "country": "Japan",
+  "place": "Hiroshima Peace Memorial, Genbaku Dome",
+  "lat": 34.39556,
+  "lon": 132.45361,
+  "scene": "The skeletal dome",
+  "description": "The camera looks up over a broken wall towards the exposed steel ribs of the Atomic Bomb Dome.",
+  "analysis": "The curved metal tracery stands clear against the open sky. Cropping the masonry at the bottom lets the rim of the dome occupy nearly the entire image.",
+  "hint": "From the public perimeter path, quietly frame the upper windows between the edges of the lower walls. Zoom in on the curve of the exposed dome. A pale, overcast sky will separate the steelwork in a monochrome photograph.",
+  "caution": "This is a place of remembrance. Photograph only the architecture, stay outside the fence and give mourners and ceremonies privacy.",
+  "ease": 4,
+  "angle": "similar",
+  "metatake": "hiroshima-mon-amour-1959",
+  "source": "https://metatake.net/film/locations/hiroshima-mon-amour-1959",
+  "reference": "https://whc.unesco.org/en/list/775/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_usu4yuofdoc6/i/776_baba3l_650.jpg",
+    "source": "https://genery.io/title/hiroshima-mon-amour-1959",
+    "credit": "Hiroshima Mon Amour (1959) · Genery",
+    "kind": "frame",
+    "alt": "The camera looks up over a broken wall towards the exposed steel ribs of the Atomic Bomb Dome."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Genbaku_Dome04-r.JPG/960px-Genbaku_Dome04-r.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Genbaku_Dome04-r.JPG",
+    "credit": "Oilstreet · Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "alt": "The Atomic Bomb Dome seen from a low angle outside the perimeter fence at Hiroshima Peace Memorial.",
+    "note": "The same circle of masonry and exposed metal crown appear above the wall. The site has undergone decades of conservation since the film."
+  }
+}

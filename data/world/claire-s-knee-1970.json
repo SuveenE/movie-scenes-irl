@@ -1,0 +1,46 @@
+{
+  "id": "claire-s-knee-1970",
+  "film": "Claire's Knee",
+  "year": 1970,
+  "imdb": "tt0065772",
+  "credits": {
+    "cinematography": [
+      "Néstor Almendros"
+    ],
+    "production": [
+      "Les Films du Losange"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Claire's_Knee"
+    ]
+  },
+  "country": "France",
+  "city": "Annecy",
+  "place": "Pont des Amours, Canal du Vassé",
+  "lat": 45.9002,
+  "lon": 6.13139,
+  "scene": "Jérôme approaches the footbridge",
+  "description": "A little motorboat heads under the Pont des Amours toward a line of trees on the Canal du Vassé.",
+  "analysis": "The metal arch almost touches the top of the picture. Below it, the wake fans out toward both bottom corners, pointing back to the tiny figure at the wheel.",
+  "hint": "From a public lakeside path, face inland along the canal and frame the bridge just above the middle. Wait for a boat beneath the arch, then crop around the stern with some space below for the ripples.",
+  "caution": "Keep behind waterside railings and leave the moorings clear. The film’s central angle is from the water.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.imdb.com/title/tt0065772/locations/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_lceu6z55pbxj/i/111_tndz3o_650.jpg",
+    "source": "https://genery.io/title/claires-knee-1970",
+    "credit": "Claire's Knee (1970) · Genery",
+    "kind": "frame",
+    "alt": "A little motorboat heads under the Pont des Amours toward a line of trees on the Canal du Vassé."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Annecy-4-Pont_des_Amours.jpg/960px-Annecy-4-Pont_des_Amours.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Annecy-4-Pont_des_Amours.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "Dingy · Wikimedia Commons",
+    "alt": "The curved iron span of the Pont des Amours above moored boats and green canal water in Annecy.",
+    "note": "The photograph looks under the bridge from one side of the canal. The movie camera follows the boat much closer to water level."
+  }
+}

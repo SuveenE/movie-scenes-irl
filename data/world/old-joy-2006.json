@@ -1,0 +1,49 @@
+{
+  "id": "old-joy-2006",
+  "film": "Old Joy",
+  "year": 2006,
+  "imdb": "tt0468526",
+  "credits": {
+    "cinematography": [
+      "Peter Sillen"
+    ],
+    "production": [
+      "Film Science",
+      "Van Hoy/Knudsen Productions",
+      "Washington Square Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Joy"
+    ]
+  },
+  "country": "United States",
+  "city": "Portland",
+  "place": "Fremont Bridge",
+  "lat": 45.5377083,
+  "lon": -122.6825027,
+  "scene": "Leaving Portland over the Fremont Bridge",
+  "description": "Cars approach the white arch of Portland’s Fremont Bridge under a low grey sky.",
+  "analysis": "The white cross braces make a shrinking stack of triangles above the lanes. Even before the arch fills the screen, the road markings lead straight into it.",
+  "hint": "As a passenger on an ordinary crossing, shoot straight ahead through the windshield. Keep the arch in the middle with the road signs below its midpoint. Leave a narrow band of road at the bottom.",
+  "caution": "Only a passenger should take this picture. Never stop on the freeway, distract a driver or obstruct their view.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://metatake.net/film/locations/old-joy-2006",
+  "metatake": "old-joy-2006",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_hmyh60y0sphd/i/647_q75gkm_650.jpg",
+    "source": "https://genery.io/title/old-joy-2006",
+    "credit": "Old Joy (2006) · Genery",
+    "kind": "frame",
+    "alt": "Cars approach the white arch of Portland’s Fremont Bridge under a low grey sky."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/FremontBridgePano.jpg/960px-FremontBridgePano.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:FremontBridgePano.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Cacophony · Wikimedia Commons",
+    "alt": "The white arch of Fremont Bridge in profile above Portland’s industrial waterfront.",
+    "note": "The side view reveals the curve that becomes a series of overhead braces from inside the car."
+  }
+}

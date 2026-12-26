@@ -1,0 +1,49 @@
+{
+  "id": "maborosi-1995",
+  "film": "Maborosi",
+  "year": 1995,
+  "imdb": "tt0113725",
+  "credits": {
+    "cinematography": [
+      "Masao Nakabori"
+    ],
+    "production": [
+      "TV Man Union"
+    ],
+    "sources": [
+      "https://img-lib.musabi.ac.jp/search/document/detail-work/528",
+      "https://catalogues.iksv.org/film_katalog_1996_high_res.pdf#page=156"
+    ]
+  },
+  "city": "Yokohama",
+  "country": "Japan",
+  "place": "Kokudō Station",
+  "lat": 35.5006,
+  "lon": 139.6756,
+  "scene": "The figure under the railway",
+  "description": "A lone figure appears against a white rectangle of daylight at the end of Kokudō Station’s dark passage.",
+  "analysis": "The arches repeat until they merge with the edge of the bright exit. A narrow strip of reflected daylight extends the figure's silhouette along the floor.",
+  "hint": "Look through the station underpass from the public side, with the far exit just right of centre. Have a friend walk near the opening. Tap the lit pavement outside to let the arches recede into darkness.",
+  "caution": "Leave the tactile paving, ticket gates and entrances clear. Respect posted restrictions and avoid photographing commuters.",
+  "ease": 4,
+  "angle": "similar",
+  "metatake": "maborosi-1995",
+  "source": "https://metatake.net/film/locations/maborosi-1995",
+  "reference": "https://www.shunyodo.co.jp/blog/2023/11/fukuramudokusho_15/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_pbgbvgab4kf7/i/71_uy5t24_650.jpg",
+    "source": "https://genery.io/title/maborosi-1995",
+    "credit": "Maborosi (1995) · Genery",
+    "kind": "frame",
+    "alt": "A lone figure appears against a white rectangle of daylight at the end of Kokudō Station’s dark passage."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/JR_Tsurumi_Line_Kokud%C5%8D_Station_Underpass_concourse.jpg/960px-JR_Tsurumi_Line_Kokud%C5%8D_Station_Underpass_concourse.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:JR_Tsurumi_Line_Kokud%C5%8D_Station_Underpass_concourse.jpg",
+    "credit": "Mister0124 · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Arches frame the passage beyond the ticket windows at Kokudō Station.",
+    "note": "The station photo looks along the same row of arches from a little farther back. Reduce the exposure to isolate the bright street at the far end."
+  }
+}

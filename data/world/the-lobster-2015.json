@@ -1,0 +1,53 @@
+{
+  "id": "the-lobster-2015",
+  "film": "The Lobster",
+  "year": 2015,
+  "imdb": "tt3464902",
+  "credits": {
+    "cinematography": [
+      "Thimios Bakatakis"
+    ],
+    "production": [
+      "Element Pictures",
+      "Scarlet Films",
+      "Faliro House Productions",
+      "Haut et Court",
+      "Lemming Film",
+      "Film4",
+      "BFI"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Lobster"
+    ]
+  },
+  "city": "Sneem",
+  "country": "Ireland",
+  "place": "Parknasilla Resort, Kenmare Bay",
+  "lat": 51.8166136,
+  "lon": -9.8735732,
+  "scene": "The hotel on the bay",
+  "description": "The stone hotel occupies the far left of a wide shot across its terrace to the wooded shores of Kenmare Bay.",
+  "analysis": "The straight lines of the terrace break off abruptly at the rocks. Leaving the hotel pressed against one edge gives the stretch of empty water a surprising weight.",
+  "hint": "With hotel permission, look along the seaward side from the guest terrace. Use a wide lens and keep the main stone wing to the left quarter. Let a tree at the far right balance the hotel and place the distant hills near mid-frame.",
+  "caution": "The resort is private. Ask about visitor access before travelling and use guest areas only. The camera in the film sat higher than the terrace.",
+  "ease": 2,
+  "angle": "different",
+  "source": "https://parknasillaresort.com/blog/the-lobster/",
+  "reference": "https://parknasillaresort.com/faq-booking-reservations/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_gvtr8c4k168p/i/2632_gacya3_650.jpg",
+    "source": "https://genery.io/title/the-lobster-2015",
+    "credit": "The Lobster (2015) · Genery",
+    "kind": "frame",
+    "alt": "The stone hotel occupies the far left of a wide shot across its terrace to the wooded shores of Kenmare Bay."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Robert_French%2C_G._S._Hotel%2C_Parknasilla.jpg/960px-Robert_French%2C_G._S._Hotel%2C_Parknasilla.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Robert_French,_G._S._Hotel,_Parknasilla.jpg",
+    "credit": "Robert French · National Library of Ireland · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "Robert French’s historical photograph of the hotel from across the water at Parknasilla.",
+    "note": "This archive photograph shows the original stone hotel before the modern terrace additions. The film looks out along the building towards the bay."
+  }
+}

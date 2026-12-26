@@ -1,0 +1,52 @@
+{
+  "id": "yi-yi-2000",
+  "film": "Yi Yi",
+  "year": 2000,
+  "imdb": "tt0244316",
+  "credits": {
+    "cinematography": [
+      "Yang Wei-han",
+      "Li Long-yu"
+    ],
+    "production": [
+      "1+2 Seisaku Iinkai",
+      "Atom Films",
+      "Pony Canyon",
+      "Omega Project"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yi_Yi"
+    ]
+  },
+  "country": "Taiwan",
+  "city": "Taipei",
+  "place": "Grand Hotel lobby",
+  "lat": 25.07733333,
+  "lon": 121.52578333,
+  "scene": "The red staircase at the wedding",
+  "description": "Yang-Yang crosses a broad expanse of red carpet between flights of stairs at the Grand Hotel.",
+  "analysis": "The carved banister runs from the bottom left to the upper right, cutting a deep triangle of red into the lobby. The small dark suit gives that empty space its scale.",
+  "hint": "With hotel permission, frame the landing diagonally from a higher public level. Place a friend in dark clothing alone against the carpet, keeping the carved rail on the left and a few stair treads at the top right.",
+  "caution": "Ask staff before taking photos and avoid functions and hotel guests. Never block the stairs or lean over a rail.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://metatake.net/film/locations/yi-yi-2000",
+  "metatake": "yi-yi-2000",
+  "reference": "https://www.travel.taipei/en/pictorial/article/27035",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_synyi7goeuii/i/566_qnmtax_650.jpg",
+    "source": "https://genery.io/title/yi-yi-2000",
+    "credit": "Yi Yi (2000) · Genery",
+    "kind": "frame",
+    "alt": "Yang-Yang crosses a broad expanse of red carpet between flights of stairs at the Grand Hotel."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Taipeh_Taipei_Grand_Hotel_Innen_Lobby_1.jpg/500px-Taipeh_Taipei_Grand_Hotel_Innen_Lobby_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Taipeh_Taipei_Grand_Hotel_Innen_Lobby_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "Zairon · Wikimedia Commons",
+    "alt": "Red columns and hanging lanterns lead to the wide carpeted staircase of the Grand Hotel in Taipei.",
+    "note": "The photograph faces the staircase from the lobby floor. The film looks across the landing from higher up and crops out most of the ceiling."
+  }
+}

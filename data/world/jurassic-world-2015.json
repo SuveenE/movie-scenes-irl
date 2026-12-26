@@ -1,0 +1,50 @@
+{
+  "id": "jurassic-world-2015",
+  "film": "Jurassic World",
+  "year": 2015,
+  "imdb": "tt0369610",
+  "credits": {
+    "cinematography": [
+      "John Schwartzman"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Legendary Pictures",
+      "Amblin Entertainment",
+      "The Kennedy/Marshall Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jurassic_World"
+    ]
+  },
+  "country": "United States",
+  "city": "Kauaʻi",
+  "place": "Nā Pali Coast State Park",
+  "lat": 22.17552,
+  "lon": -159.64362,
+  "scene": "The cliffs of Isla Nublar",
+  "description": "A dark wall of fluted coastal cliffs rises straight out of the blue water.",
+  "analysis": "The thin strip of sky leaves almost no room above the ridges. With nothing in sight to give them a human scale, the folds in the rock seem immense.",
+  "hint": "For a land-based variation, use an open, marked lookout over the valley. Turn the phone sideways and crop out nearby foliage. Let a narrow stripe of ocean sit below the ridgeline where the view allows.",
+  "caution": "Use established viewpoints and respect closures. Reaching the movie’s offshore angle requires a different vantage. Never approach a cliff edge for the picture.",
+  "ease": 2,
+  "angle": "different",
+  "source": "https://metatake.net/film/locations/jurassic-world-2015",
+  "metatake": "jurassic-world-2015",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_fsu3xdwpojdp/i/6903_uukuoa_650.jpg",
+    "source": "https://genery.io/title/jurassic-world-2015",
+    "credit": "Jurassic World (2015) · Genery",
+    "kind": "frame",
+    "alt": "A dark wall of fluted coastal cliffs rises straight out of the blue water."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/NaPali_overlook_Kalalau_Valley.jpg/960px-NaPali_overlook_Kalalau_Valley.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:NaPali_overlook_Kalalau_Valley.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Dcrjsr · Wikimedia Commons",
+    "alt": "Sunlight picks out steep green folds in the cliffs above the ocean on Kauaʻi.",
+    "note": "The film looks in from the ocean. The photograph looks down the ridges towards the coast, showing their depth from above."
+  }
+}

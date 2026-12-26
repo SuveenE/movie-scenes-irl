@@ -1,0 +1,52 @@
+{
+  "id": "free-solo-2018",
+  "film": "Free Solo",
+  "year": 2018,
+  "imdb": "tt7775622",
+  "credits": {
+    "cinematography": [
+      "Jimmy Chin",
+      "Clair Popkin",
+      "Mikey Schaefer"
+    ],
+    "production": [
+      "National Geographic Documentary Films",
+      "Parkes+MacDonald Image Nation",
+      "Little Monster Films",
+      "Itinerant Media"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Free_Solo"
+    ]
+  },
+  "city": "Yosemite Valley",
+  "country": "United States",
+  "place": "El Capitan, Yosemite National Park",
+  "lat": 37.74222222,
+  "lon": -119.63583333,
+  "scene": "El Capitan from the valley floor",
+  "description": "Clouds part over the face of El Capitan, leaving a fringe of dark trees at its foot.",
+  "analysis": "A wedge of sunlight separates the sheer left edge of the wall from its darker face. The tiny crown of each pine gives the cliff its scale.",
+  "hint": "Use a signed valley-floor viewpoint near El Capitan Meadow. Aim above the trees and place the top of the sunlit corner a little left of centre. Keep a narrow band of conifers at the bottom and let the rock run out of frame to the right.",
+  "caution": "Use designated paths or viewing areas. Stay out of the meadow and away from cliffs. This is a ground-level landscape photograph.",
+  "ease": 4,
+  "angle": "similar",
+  "metatake": "free-solo-2018",
+  "source": "https://metatake.net/film/locations/free-solo-2018",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_z6b6zx361vyb/i/5707_nq49sm_650.jpg",
+    "source": "https://genery.io/title/free-solo-2018",
+    "credit": "Free Solo (2018) · Genery",
+    "kind": "frame",
+    "alt": "Clouds part over the face of El Capitan, leaving a fringe of dark trees at its foot."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/El_Capitan_en_Californie.jpg/960px-El_Capitan_en_Californie.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:El_Capitan_en_Californie.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Clementp.fr · Wikimedia Commons",
+    "alt": "El Capitan rises behind dark pines and the Merced River.",
+    "note": "The cliff faces the same way across the valley. Tilt above the river and use a wide landscape crop to bring the summit close to the top edge."
+  }
+}

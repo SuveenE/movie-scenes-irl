@@ -1,0 +1,50 @@
+{
+  "id": "john-wick-chapter-4-2023",
+  "film": "John Wick: Chapter 4",
+  "year": 2023,
+  "imdb": "tt10366206",
+  "credits": {
+    "cinematography": [
+      "Dan Laustsen"
+    ],
+    "production": [
+      "Summit Entertainment",
+      "Thunder Road Films",
+      "87Eleven Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Wick:_Chapter_4"
+    ]
+  },
+  "city": "Paris",
+  "country": "France",
+  "place": "Palais Garnier, Grand Escalier",
+  "lat": 48.87194444,
+  "lon": 2.33166667,
+  "scene": "The Marquis on the Grand Staircase",
+  "description": "The Marquis climbs the Palais Garnier staircase between two banks of blazing lights.",
+  "analysis": "The two stone rails fork around the central landing. Their curve leads the eye right to the figure where the flights divide.",
+  "hint": "From the lower steps, line up the middle balcony between the lamps. Keep the banisters the same height on either side and tilt up just enough to include all three arches. Let a companion walk up the centre.",
+  "caution": "Check visiting hours and ticket requirements with the Opéra. Follow staff photography rules and do not stop other visitors on the stairs.",
+  "ease": 3,
+  "angle": "aligned",
+  "metatake": "john-wick-chapter-4-2023",
+  "source": "https://metatake.net/film/locations/john-wick-chapter-4-2023",
+  "reference": "https://blog.turkishairlines.com/en/john-wick-filming-locations/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_pbjw0kwx13bo/i/4106_c75pzr_650.jpg",
+    "source": "https://genery.io/title/john-wick-chapter-4-2023",
+    "credit": "John Wick: Chapter 4 (2023) · Genery",
+    "kind": "frame",
+    "alt": "The Marquis climbs the Palais Garnier staircase between two banks of blazing lights."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Monumental_stairway_of_the_palais_Garnier_opera_in_Paris.jpg/960px-Monumental_stairway_of_the_palais_Garnier_opera_in_Paris.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Monumental_stairway_of_the_palais_Garnier_opera_in_Paris.jpg",
+    "credit": "isogood · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The central flight of the Grand Staircase in the Palais Garnier, with branching rails and gilded arches.",
+    "note": "Both views look up the central flight. Crop a little closer and keep the two large lights just inside the picture."
+  }
+}

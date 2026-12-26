@@ -1,0 +1,54 @@
+{
+  "id": "bridge-of-spies-2015",
+  "film": "Bridge of Spies",
+  "year": 2015,
+  "imdb": "tt3682448",
+  "credits": {
+    "cinematography": [
+      "Janusz Kamiński"
+    ],
+    "production": [
+      "DreamWorks Pictures",
+      "Fox 2000 Pictures",
+      "Reliance Entertainment",
+      "Participant Media",
+      "Afterworks Limited",
+      "Studio Babelsberg",
+      "Amblin Entertainment",
+      "Marc Platt Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bridge_of_Spies_(film)"
+    ]
+  },
+  "country": "Germany",
+  "city": "Potsdam",
+  "place": "Glienicke Bridge",
+  "lat": 52.413431,
+  "lon": 13.090114,
+  "scene": "The exchange on Glienicke Bridge",
+  "description": "Figures gather in pools of lamplight on a snowy bridge over the Havel.",
+  "analysis": "The upper chords of the trusses dip at the centre. From this angle that dip makes the gap between two groups of figures feel especially long.",
+  "hint": "Use a public riverside path near one end of the bridge. Frame both spans on a diagonal, putting the near approach low on the left. Try dusk so the lamps stand out against blue water.",
+  "caution": "Stay on the path and clear of traffic. The film uses a much higher viewpoint.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://metatake.net/film/locations/bridge-of-spies-2015",
+  "metatake": "bridge-of-spies-2015",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_g2fghlm4hxwk/i/6999_to77p7_650.jpg",
+    "source": "https://genery.io/title/bridge-of-spies-2015",
+    "credit": "Bridge of Spies (2015) · Genery",
+    "kind": "frame",
+    "alt": "Figures gather in pools of lamplight on a snowy bridge over the Havel."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Glienicker_Br%C3%BCcke.JPG/960px-Glienicker_Br%C3%BCcke.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Glienicker_Br%C3%BCcke.JPG",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Uwca at German Wikipedia · Wikimedia Commons",
+    "alt": "The two steel spans of Glienicke Bridge seen across the Havel from a grassy bank.",
+    "note": "Both views show the dip between the trusses. The riverside photograph is broadside to the bridge in daylight."
+  }
+}

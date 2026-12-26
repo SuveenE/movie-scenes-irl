@@ -1,0 +1,49 @@
+{
+  "id": "dil-se-1998",
+  "film": "Dil Se",
+  "year": 1998,
+  "imdb": "tt0164538",
+  "credits": {
+    "cinematography": [
+      "Santosh Sivan"
+    ],
+    "production": [
+      "Madras Talkies",
+      "Varma Corporation"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dil_Se.."
+    ]
+  },
+  "city": "Coonoor",
+  "country": "India",
+  "place": "Nilgiri Mountain Railway, Coonoor station",
+  "lat": 11.3441,
+  "lon": 76.7917,
+  "scene": "The train curves into the hills",
+  "description": "A red train carries the dancers across a narrow bridge surrounded by green hills in the Chaiyya Chaiyya sequence.",
+  "analysis": "The carriages make one diagonal line, growing smaller until they almost disappear into the trees. A low patch of steam carries the eye past the locomotive.",
+  "hint": "Book a window seat on the Nilgiri Mountain Railway. From inside the carriage, look along the train as it bends into view. Start the line of windows at a lower corner and leave plenty of forest ahead of the engine.",
+  "caution": "Keep yourself and the camera inside the carriage. Never go on the tracks, bridge or roof. The roof sequence was a film stunt.",
+  "ease": 2,
+  "angle": "context",
+  "metatake": "dil-se-1998",
+  "source": "https://metatake.net/film/locations/dil-se-1998",
+  "reference": "https://www.hollywoodreporterindia.com/features/interviews/santosh-sivan-on-shooting-srk-in-chaiyya-chaiyya-from-dil-se",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_ul1hv8x07fkp/i/782_gsjoho_650.jpg",
+    "source": "https://genery.io/title/dil-se-1998",
+    "credit": "Dil Se (1998) · Genery",
+    "kind": "frame",
+    "alt": "A red train carries the dancers across a narrow bridge surrounded by green hills in the Chaiyya Chaiyya sequence."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Nilgiri_Mountain_Railways-_Tamil_Nadu-India-02.jpg/960px-Nilgiri_Mountain_Railways-_Tamil_Nadu-India-02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nilgiri_Mountain_Railways-_Tamil_Nadu-India-02.jpg",
+    "credit": "Savmasca · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Blue passenger cars curve across a metal bridge on the Nilgiri Mountain Railway.",
+    "note": "The photo shows the same line from a carriage. The exact bridge in the high shot is unconfirmed, so the pin marks Coonoor station for the journey."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "once-2007",
+  "film": "Once",
+  "year": 2007,
+  "imdb": "tt0907657",
+  "credits": {
+    "cinematography": [
+      "Tim Fleming"
+    ],
+    "production": [
+      "Samson Films",
+      "Bórd Scannán na hÉireann/Irish Film Board",
+      "RTÉ"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Once_(film)"
+    ]
+  },
+  "country": "Ireland",
+  "city": "Dublin",
+  "place": "George’s Street Arcade, Drury Street exit",
+  "lat": 53.3425,
+  "lon": -6.26355,
+  "scene": "Leaving the arcade",
+  "description": "Guy and Girl walk out of George’s Street Arcade onto Drury Street with a guitar case and a vacuum cleaner.",
+  "analysis": "The stone columns put a rectangle around the pair as they step forward. The blue vacuum trails behind them like an extra character in the conversation.",
+  "hint": "From the public pavement opposite the Drury Street exit, line up the columns vertically and crop just above the shop awning. Have two friends walk side by side along the pavement, turning toward each other as they pass the doorway.",
+  "caution": "Leave the arcade entrance clear for shoppers, keep off the road and ask before photographing inside the market.",
+  "ease": 5,
+  "angle": "different",
+  "source": "https://shotonlocation-eng.blogspot.com/2024/07/dublin-ireland.html",
+  "reference": "https://www.whereitwas.com/locations/georges-street-arcade-dublin",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_nxgncuy9rv3z/i/721_zbkbj5_650.jpg",
+    "source": "https://genery.io/title/once-2007",
+    "credit": "Once (2007) · Genery",
+    "kind": "frame",
+    "alt": "Guy and Girl walk out of George’s Street Arcade onto Drury Street with a guitar case and a vacuum cleaner."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/South_City_Market_-_Georges_Street_Arcade_-_geograph.org.uk_-_4793853.jpg/500px-South_City_Market_-_Georges_Street_Arcade_-_geograph.org.uk_-_4793853.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:South_City_Market_-_Georges_Street_Arcade_-_geograph.org.uk_-_4793853.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "credit": "Ian S · Wikimedia Commons",
+    "alt": "An aisle lined with stalls reaches the arched doors of George’s Street Arcade in Dublin.",
+    "note": "The photograph shows the iron doors from inside the arcade. The film looks back into the market from Drury Street. Stalls have changed since filming."
+  }
+}
