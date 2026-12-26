@@ -1,0 +1,34 @@
+{
+  "id": "red-sparrow-2018",
+  "film": "Red Sparrow",
+  "year": 2018,
+  "place": "Heroes’ Square",
+  "city": "Budapest",
+  "country": "Hungary",
+  "lat": 47.514964,
+  "lon": 19.077921,
+  "scene": "Before the performance",
+  "description": "Dominika crosses the square on her way to perform.",
+  "hint": "Use a low angle with a lone walker in front of the columns.",
+  "source": "https://movieloci.com/4898-Red-Sparrow#snapshot-65018",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2685-Red-Sparrow/70383-Namesti@thumb.webp",
+    "source": "https://movieloci.com/4898-Red-Sparrow#snapshot-65018",
+    "credit": "Red Sparrow (2018) via Movieloci",
+    "alt": "Dominika crosses the square on her way to perform.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2685-Red-Sparrow/1617376966-8980@thumb.webp",
+    "source": "https://movieloci.com/4898-Red-Sparrow#snapshot-65018",
+    "credit": "RidleyScott · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Heroes’ Square in Budapest."
+  },
+  "imdb": "tt2873282",
+  "cue": {
+    "time": "00:03:24",
+    "source": "https://movieloci.com/4898-Red-Sparrow#snapshot-65018"
+  }
+}

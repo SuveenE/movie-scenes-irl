@@ -1,0 +1,34 @@
+{
+  "id": "plunkett-macleane-1999",
+  "film": "Plunkett & Macleane",
+  "year": 1999,
+  "place": "Chateau garden",
+  "city": "Doksany",
+  "country": "Czechia",
+  "lat": 50.455413,
+  "lon": 14.157233,
+  "scene": "Before the fight",
+  "description": "A horse and rider wait in the shadows before the fight.",
+  "hint": "Frame the distant building beneath an overhanging branch.",
+  "source": "https://movieloci.com/791-Plunkett-and-Macleane#snapshot-8392",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/352-Plunkett-and-Macleane/8870-Pred-soubojem@thumb.webp",
+    "source": "https://movieloci.com/791-Plunkett-and-Macleane#snapshot-8392",
+    "credit": "Plunkett & Macleane (1999) via Movieloci",
+    "alt": "A horse and rider wait in the shadows before the fight.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/352-Plunkett-and-Macleane/8392-6053-altan-v-zahrade-Klaster-Doksa@thumb.webp",
+    "source": "https://movieloci.com/791-Plunkett-and-Macleane#snapshot-8392",
+    "credit": "Anny · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Chateau garden in Doksany."
+  },
+  "imdb": "tt0134033",
+  "cue": {
+    "time": "00:56:05",
+    "source": "https://movieloci.com/791-Plunkett-and-Macleane#snapshot-8392"
+  }
+}

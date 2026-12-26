@@ -1,0 +1,34 @@
+{
+  "id": "life-is-beautiful-1997",
+  "film": "Life Is Beautiful",
+  "year": 1997,
+  "place": "Piazza Grande",
+  "city": "Arezzo",
+  "country": "Italy",
+  "lat": 43.464649,
+  "lon": 11.884844,
+  "scene": "Guido in the piazza",
+  "description": "Guido strolls across the sloping piazza with a friend.",
+  "hint": "Center the doorway above the steps and leave paving below the pair.",
+  "source": "https://movieloci.com/4-Life-Is-Beautiful#snapshot-9",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3-La-Vita-e-Bella/17-Namesti@thumb.webp",
+    "source": "https://movieloci.com/4-Life-Is-Beautiful#snapshot-9",
+    "credit": "Life Is Beautiful (1997) via Movieloci",
+    "alt": "Guido strolls across the sloping piazza with a friend.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3-La-Vita-e-Bella/1405541120-2196@thumb.webp",
+    "source": "https://movieloci.com/4-Life-Is-Beautiful#snapshot-9",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Piazza Grande in Arezzo."
+  },
+  "imdb": "tt0118799",
+  "cue": {
+    "time": "00:07:13",
+    "source": "https://movieloci.com/4-Life-Is-Beautiful#snapshot-9"
+  }
+}

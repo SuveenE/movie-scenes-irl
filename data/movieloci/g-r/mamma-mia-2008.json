@@ -1,0 +1,34 @@
+{
+  "id": "mamma-mia-2008",
+  "film": "Mamma Mia!",
+  "year": 2008,
+  "place": "Old port",
+  "city": "Skiathos",
+  "country": "Greece",
+  "lat": 39.162061,
+  "lon": 23.489317,
+  "scene": "The last boat",
+  "description": "Harry and Sam race to catch the last boat.",
+  "hint": "Center the pier with open water on either side.",
+  "source": "https://movieloci.com/2799-Mamma-Mia#snapshot-33513",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1722-Mamma-Mia-/35722-Pristav@thumb.webp",
+    "source": "https://movieloci.com/2799-Mamma-Mia#snapshot-33513",
+    "credit": "Mamma Mia! (2008) via Movieloci",
+    "alt": "Harry and Sam race to catch the last boat.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1722-Mamma-Mia-/1532288238-6518@thumb.webp",
+    "source": "https://movieloci.com/2799-Mamma-Mia#snapshot-33513",
+    "credit": "Karda · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Old port in Skiathos."
+  },
+  "imdb": "tt0795421",
+  "cue": {
+    "time": "00:07:12",
+    "source": "https://movieloci.com/2799-Mamma-Mia#snapshot-33513"
+  }
+}

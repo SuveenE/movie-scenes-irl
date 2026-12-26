@@ -1,0 +1,35 @@
+{
+  "id": "prometheus-2012",
+  "film": "Prometheus",
+  "year": 2012,
+  "place": "Dettifoss",
+  "city": "Vatnajökull National Park",
+  "country": "Iceland",
+  "lat": 65.815495,
+  "lon": -16.384282,
+  "scene": "Alone beside the falls",
+  "description": "The opening sequence places a lone figure by the waterfall.",
+  "hint": "Stay on the marked lookout and silhouette a figure against the spray.",
+  "source": "https://movieloci.com/2892-Prometheus#snapshot-34783",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1787-Prometheus/37338-U-vodopadu@thumb.webp",
+    "source": "https://movieloci.com/2892-Prometheus#snapshot-34783",
+    "credit": "Prometheus (2012) via Movieloci",
+    "alt": "The opening sequence places a lone figure by the waterfall.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1787-Prometheus/1417682430-2307@thumb.webp",
+    "source": "https://movieloci.com/2892-Prometheus#snapshot-34783",
+    "credit": "Tomas Worick · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Dettifoss in Vatnajökull National Park."
+  },
+  "imdb": "tt1446714",
+  "caution": "Use the designated paths and respect closures around icy or wet sections.",
+  "cue": {
+    "time": "00:03:11",
+    "source": "https://movieloci.com/2892-Prometheus#snapshot-34783"
+  }
+}

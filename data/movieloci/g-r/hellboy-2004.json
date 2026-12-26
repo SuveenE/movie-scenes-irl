@@ -1,0 +1,34 @@
+{
+  "id": "hellboy-2004",
+  "film": "Hellboy",
+  "year": 2004,
+  "place": "National Memorial, Vítkov",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.088851,
+  "lon": 14.451695,
+  "scene": "The paranormal bureau",
+  "description": "The memorial becomes the paranormal bureau in Newark.",
+  "hint": "Center the stepped façade behind the fountain.",
+  "source": "https://movieloci.com/1911-Hellboy#snapshot-43721",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1105-Hellboy/47046-Bureau-for-Paranormal-Research@thumb.webp",
+    "source": "https://movieloci.com/1911-Hellboy#snapshot-43721",
+    "credit": "Hellboy (2004) via Movieloci",
+    "alt": "The memorial becomes the paranormal bureau in Newark.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1105-Hellboy/1577984903-5756@thumb.webp",
+    "source": "https://movieloci.com/1911-Hellboy#snapshot-43721",
+    "credit": "roze · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "National Memorial, Vítkov in Prague."
+  },
+  "imdb": "tt0167190",
+  "cue": {
+    "time": "00:19:22",
+    "source": "https://movieloci.com/1911-Hellboy#snapshot-43721"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "goodfellas-1990",
+  "film": "Goodfellas",
+  "year": 1990,
+  "place": "Jackson Hole Diner",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.767526,
+  "lon": -73.899225,
+  "scene": "Waiting for a truck",
+  "description": "Henry and Tommy wait outside the diner for a truck.",
+  "hint": "Keep two figures left of the neon corner sign.",
+  "source": "https://movieloci.com/2184-Goodfellas#snapshot-25979",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1295-Goodfellas/27008-Airline-Diner@thumb.webp",
+    "source": "https://movieloci.com/2184-Goodfellas#snapshot-25979",
+    "credit": "Goodfellas (1990) via Movieloci",
+    "alt": "Henry and Tommy wait outside the diner for a truck.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1295-Goodfellas/1660605848-13104@thumb.webp",
+    "source": "https://movieloci.com/2184-Goodfellas#snapshot-25979",
+    "credit": "gon2000fr · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Jackson Hole Diner in New York."
+  },
+  "imdb": "tt0099685",
+  "cue": {
+    "time": "00:15:47",
+    "source": "https://movieloci.com/2184-Goodfellas#snapshot-25979"
+  }
+}

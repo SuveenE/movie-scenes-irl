@@ -1,0 +1,35 @@
+{
+  "id": "kill-bill-vol-2-2004",
+  "film": "Kill Bill: Vol. 2",
+  "year": 2004,
+  "place": "Two Pines Chapel",
+  "city": "Lancaster",
+  "country": "United States",
+  "lat": 34.735146,
+  "lon": -117.776281,
+  "scene": "A desert reunion",
+  "description": "The Bride meets Bill outside the desert chapel.",
+  "hint": "From a permitted viewpoint put the bell arch to the left of the tree.",
+  "source": "https://movieloci.com/2192-Kill-Bill-Volume-2#snapshot-26030",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1303-Kill-Bill--Vol--2/27078-The-Bride-s-Wedding@thumb.webp",
+    "source": "https://movieloci.com/2192-Kill-Bill-Volume-2#snapshot-26030",
+    "credit": "Kill Bill: Vol. 2 (2004) via Movieloci",
+    "alt": "The Bride meets Bill outside the desert chapel.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1303-Kill-Bill--Vol--2/1760814714-15763@thumb.webp",
+    "source": "https://movieloci.com/2192-Kill-Bill-Volume-2#snapshot-26030",
+    "credit": "VeruTom · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Two Pines Chapel in Lancaster."
+  },
+  "imdb": "tt0378194",
+  "caution": "Check with the chapel before entering the grounds or arranging a shoot.",
+  "cue": {
+    "time": "00:14:30",
+    "source": "https://movieloci.com/2192-Kill-Bill-Volume-2#snapshot-26030"
+  }
+}

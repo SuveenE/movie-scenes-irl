@@ -1,0 +1,34 @@
+{
+  "id": "inglourious-basterds-2009",
+  "film": "Inglourious Basterds",
+  "year": 2009,
+  "place": "Hohe Straße",
+  "city": "Sebnitz",
+  "country": "Germany",
+  "lat": 50.954558,
+  "lon": 14.292742,
+  "scene": "The hillside farm",
+  "description": "The opening farm sequence unfolds on the grassy ridge.",
+  "hint": "Leave the horizon just above center and the lone tree on the right.",
+  "source": "https://movieloci.com/2185-Inglourious-Basterds#snapshot-26006",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1296-Inglourious-Basterds/27035-Perrier-LaPadite-chops-the-wood@thumb.webp",
+    "source": "https://movieloci.com/2185-Inglourious-Basterds#snapshot-26006",
+    "credit": "Inglourious Basterds (2009) via Movieloci",
+    "alt": "The opening farm sequence unfolds on the grassy ridge.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1296-Inglourious-Basterds/1461044130-5516@thumb.webp",
+    "source": "https://movieloci.com/2185-Inglourious-Basterds#snapshot-26006",
+    "credit": "wLADI.MIR · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Hohe Straße in Sebnitz."
+  },
+  "imdb": "tt0361748",
+  "cue": {
+    "time": "00:02:10",
+    "source": "https://movieloci.com/2185-Inglourious-Basterds#snapshot-26006"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "once-upon-a-time-in-america-1984",
+  "film": "Once Upon a Time in America",
+  "year": 1984,
+  "place": "South 6th Street, Brooklyn",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.711111,
+  "lon": -73.965556,
+  "scene": "The Brooklyn skyline",
+  "description": "The bridge tower rises between the blocks of Brooklyn.",
+  "hint": "From the sidewalk, leave a gap between the rooftops for the steel tower.",
+  "source": "https://movieloci.com/29-Once-Upon-a-Time-in-America#snapshot-103",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/15-Once-Upon-a-Time-in-America/141-Ulice-s-mostem@thumb.webp",
+    "source": "https://movieloci.com/29-Once-Upon-a-Time-in-America#snapshot-103",
+    "credit": "Once Upon a Time in America (1984) via Movieloci",
+    "alt": "The bridge tower rises between the blocks of Brooklyn.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/15-Once-Upon-a-Time-in-America/1556388854-7555@thumb.webp",
+    "source": "https://movieloci.com/29-Once-Upon-a-Time-in-America#snapshot-103",
+    "credit": "PetrJust · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "South 6th Street, Brooklyn in New York."
+  },
+  "imdb": "tt0087843",
+  "cue": {
+    "time": "00:44:58",
+    "source": "https://movieloci.com/29-Once-Upon-a-Time-in-America#snapshot-103"
+  }
+}

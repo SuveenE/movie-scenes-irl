@@ -1,0 +1,34 @@
+{
+  "id": "hunter-will-get-you-1976",
+  "film": "Hunter Will Get You",
+  "year": 1976,
+  "place": "Westhavenkade",
+  "city": "Vlaardingen",
+  "country": "Netherlands",
+  "lat": 51.899586,
+  "lon": 4.34867,
+  "scene": "The port district",
+  "description": "A street view establishes the port district.",
+  "hint": "Frame the line of buildings on the left of the quay.",
+  "source": "https://movieloci.com/3931-Hunter-Will-Get-You#snapshot-146039",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2311-L-alpagueur/160673-Ulice-v-pristavu@thumb.webp",
+    "source": "https://movieloci.com/3931-Hunter-Will-Get-You#snapshot-146039",
+    "credit": "Hunter Will Get You (1976) via Movieloci",
+    "alt": "A street view establishes the port district.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2311-L-alpagueur/1731861853-20@thumb.webp",
+    "source": "https://movieloci.com/3931-Hunter-Will-Get-You#snapshot-146039",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Westhavenkade in Vlaardingen."
+  },
+  "imdb": "tt0074123",
+  "cue": {
+    "time": "00:01:34",
+    "source": "https://movieloci.com/3931-Hunter-Will-Get-You#snapshot-146039"
+  }
+}

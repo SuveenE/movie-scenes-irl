@@ -1,0 +1,34 @@
+{
+  "id": "my-giant-1998",
+  "film": "My Giant",
+  "year": 1998,
+  "place": "Trosky Castle",
+  "city": "Troskovice",
+  "country": "Czechia",
+  "lat": 50.514848,
+  "lon": 15.228864,
+  "scene": "Below the tower",
+  "description": "Sammy passes below the stone tower.",
+  "hint": "Silhouette the tower against the sky on the left.",
+  "source": "https://movieloci.com/2122-My-Giant#snapshot-24879",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1250-My-Giant/25863-Vez-na-skale@thumb.webp",
+    "source": "https://movieloci.com/2122-My-Giant#snapshot-24879",
+    "credit": "My Giant (1998) via Movieloci",
+    "alt": "Sammy passes below the stone tower.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1250-My-Giant/1603641313-4@thumb.webp",
+    "source": "https://movieloci.com/2122-My-Giant#snapshot-24879",
+    "credit": "kacer57 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Trosky Castle in Troskovice."
+  },
+  "imdb": "tt0120765",
+  "cue": {
+    "time": "00:00:20",
+    "source": "https://movieloci.com/2122-My-Giant#snapshot-24879"
+  }
+}

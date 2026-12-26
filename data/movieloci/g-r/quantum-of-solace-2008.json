@@ -1,0 +1,34 @@
+{
+  "id": "quantum-of-solace-2008",
+  "film": "Quantum of Solace",
+  "year": 2008,
+  "place": "Piazza del Campo",
+  "city": "Siena",
+  "country": "Italy",
+  "lat": 43.318325,
+  "lon": 11.331919,
+  "scene": "Through the archway",
+  "description": "Bond chases a double agent through a stone archway.",
+  "hint": "Tilt the frame so the doorway leans left.",
+  "source": "https://movieloci.com/2727-Quantum-of-Solace#snapshot-32374",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1660-Quantum-of-Solace/32374-Pronasledovani@thumb.webp",
+    "source": "https://movieloci.com/2727-Quantum-of-Solace#snapshot-32374",
+    "credit": "Quantum of Solace (2008) via Movieloci",
+    "alt": "Bond chases a double agent through a stone archway.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1660-Quantum-of-Solace/1666110281-13185@thumb.webp",
+    "source": "https://movieloci.com/2727-Quantum-of-Solace#snapshot-32374",
+    "credit": "zvjeducha · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Piazza del Campo in Siena."
+  },
+  "imdb": "tt0830515",
+  "cue": {
+    "time": "00:11:53",
+    "source": "https://movieloci.com/2727-Quantum-of-Solace#snapshot-32374"
+  }
+}

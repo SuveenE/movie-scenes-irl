@@ -1,0 +1,35 @@
+{
+  "id": "puzzle-2018",
+  "film": "Puzzle",
+  "year": 2018,
+  "place": "Grand Central Terminal",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.752726,
+  "lon": -73.977229,
+  "scene": "Above the commuters",
+  "description": "Agnes arrives in New York as a high view takes in the crowd on the main concourse.",
+  "hint": "From an open balcony, aim down past the central clock. Leave the entire lower half to the moving crowd.",
+  "source": "https://movieloci.com/5817-Puzzle#snapshot-80185",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3118-Puzzle/87178-Nadrazi-2@thumb.webp",
+    "source": "https://movieloci.com/5817-Puzzle#snapshot-80185",
+    "credit": "Puzzle (2018) via Movieloci",
+    "alt": "Agnes arrives in New York as a high view takes in the crowd on the main concourse.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3118-Puzzle/1556384013-7555@thumb.webp",
+    "source": "https://movieloci.com/5817-Puzzle#snapshot-80185",
+    "credit": "PetrJust · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Grand Central Terminal in New York."
+  },
+  "imdb": "tt6933454",
+  "cue": {
+    "time": "00:18:07",
+    "source": "https://movieloci.com/5817-Puzzle#snapshot-80185"
+  },
+  "filesOnly": true
+}

@@ -1,0 +1,34 @@
+{
+  "id": "night-train-to-lisbon-2013",
+  "film": "Night Train to Lisbon",
+  "year": 2013,
+  "place": "Verride Palácio Santa Catarina",
+  "city": "Lisbon",
+  "country": "Portugal",
+  "lat": 38.709742,
+  "lon": -9.14747,
+  "scene": "Looking for Prado",
+  "description": "Raimund looks for Amadeu Prado.",
+  "hint": "Frame the walker on the right of the palace railings.",
+  "source": "https://movieloci.com/4106-Night-Train-to-Lisbon#snapshot-52718",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2374-Night-Train-to-Lisbon/56935-An-old-house@thumb.webp",
+    "source": "https://movieloci.com/4106-Night-Train-to-Lisbon#snapshot-52718",
+    "credit": "Night Train to Lisbon (2013) via Movieloci",
+    "alt": "Raimund looks for Amadeu Prado.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2374-Night-Train-to-Lisbon/1722005111-7555@thumb.webp",
+    "source": "https://movieloci.com/4106-Night-Train-to-Lisbon#snapshot-52718",
+    "credit": "PetrJust · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Verride Palácio Santa Catarina in Lisbon."
+  },
+  "imdb": "tt1654523",
+  "cue": {
+    "time": "00:11:47",
+    "source": "https://movieloci.com/4106-Night-Train-to-Lisbon#snapshot-52718"
+  }
+}

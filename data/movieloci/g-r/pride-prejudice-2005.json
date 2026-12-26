@@ -1,0 +1,35 @@
+{
+  "id": "pride-prejudice-2005",
+  "film": "Pride & Prejudice",
+  "year": 2005,
+  "place": "Stanage Edge",
+  "city": "Hathersage",
+  "country": "United Kingdom",
+  "lat": 53.354971,
+  "lon": -1.640302,
+  "scene": "Elizabeth above the moors",
+  "description": "Elizabeth pauses above the open moors.",
+  "hint": "Use a distant viewpoint and keep your subject well back from the drop.",
+  "source": "https://movieloci.com/2423-Pride-amp-Prejudice#snapshot-30095",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1475-Pride---Prejudice/31730-On-the-rock@thumb.webp",
+    "source": "https://movieloci.com/2423-Pride-amp-Prejudice#snapshot-30095",
+    "credit": "Pride & Prejudice (2005) via Movieloci",
+    "alt": "Elizabeth pauses above the open moors.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1475-Pride--amp--Prejudice/1433168182-4643@thumb.webp",
+    "source": "https://movieloci.com/2423-Pride-amp-Prejudice#snapshot-30095",
+    "credit": "Adrien Monk · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Stanage Edge in Hathersage."
+  },
+  "imdb": "tt0414387",
+  "caution": "A telephoto lens lets you keep the subject well inland from the cliff.",
+  "cue": {
+    "time": "01:20:09",
+    "source": "https://movieloci.com/2423-Pride-amp-Prejudice#snapshot-30095"
+  }
+}

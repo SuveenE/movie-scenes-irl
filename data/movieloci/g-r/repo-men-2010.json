@@ -1,0 +1,35 @@
+{
+  "id": "repo-men-2010",
+  "film": "Repo Men",
+  "year": 2010,
+  "place": "Pearson Airport approach",
+  "city": "Mississauga",
+  "country": "Canada",
+  "lat": 43.681593,
+  "lon": -79.610803,
+  "scene": "A plan goes awry",
+  "description": "Remy and Beth make a dash after their plan goes wrong.",
+  "hint": "Where permitted, frame two figures against the striped terminal building.",
+  "source": "https://movieloci.com/3041-Repo-Men#snapshot-36457",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1884-Repo-Men/39207-Toronto-Pearson-International-Airport@thumb.webp",
+    "source": "https://movieloci.com/3041-Repo-Men#snapshot-36457",
+    "credit": "Repo Men (2010) via Movieloci",
+    "alt": "Remy and Beth make a dash after their plan goes wrong.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1884-Repo-Men/1518481936-5583@thumb.webp",
+    "source": "https://movieloci.com/3041-Repo-Men#snapshot-36457",
+    "credit": "tomikz · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Pearson Airport approach in Mississauga."
+  },
+  "imdb": "tt1053424",
+  "caution": "Use only public airport areas that permit photography.",
+  "cue": {
+    "time": "01:15:23",
+    "source": "https://movieloci.com/3041-Repo-Men#snapshot-36457"
+  }
+}

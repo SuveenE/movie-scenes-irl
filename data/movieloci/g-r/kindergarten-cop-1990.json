@@ -1,0 +1,34 @@
+{
+  "id": "kindergarten-cop-1990",
+  "film": "Kindergarten Cop",
+  "year": 1990,
+  "place": "MainPlace Mall",
+  "city": "Santa Ana",
+  "country": "United States",
+  "lat": 33.775447,
+  "lon": -117.870367,
+  "scene": "Following Crisp",
+  "description": "Kimble trails Cullen Crisp through the shopping center.",
+  "hint": "With permission, frame a side profile beside an upper-level column.",
+  "source": "https://movieloci.com/4143-Kindergarten-Cop#snapshot-53842",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2391-Kindergarten-Cop/58174-Obchodni-centrum@thumb.webp",
+    "source": "https://movieloci.com/4143-Kindergarten-Cop#snapshot-53842",
+    "credit": "Kindergarten Cop (1990) via Movieloci",
+    "alt": "Kimble trails Cullen Crisp through the shopping center.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2391-Kindergarten-Cop/1487886814-202@thumb.webp",
+    "source": "https://movieloci.com/4143-Kindergarten-Cop#snapshot-53842",
+    "credit": "georgekkk · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "MainPlace Mall in Santa Ana."
+  },
+  "imdb": "tt0099938",
+  "cue": {
+    "time": "00:01:51",
+    "source": "https://movieloci.com/4143-Kindergarten-Cop#snapshot-53842"
+  }
+}

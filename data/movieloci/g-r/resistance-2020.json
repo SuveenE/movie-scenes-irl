@@ -1,0 +1,34 @@
+{
+  "id": "resistance-2020",
+  "film": "Resistance",
+  "year": 2020,
+  "place": "Weir bridge",
+  "city": "Veltrusy",
+  "country": "Czechia",
+  "lat": 50.275485,
+  "lon": 14.314139,
+  "scene": "The run across the bridge",
+  "description": "Marcel runs toward the camera under the steel trusses.",
+  "hint": "Where pedestrian access is open, center the overhead crossbars and place your subject at the point where the rails converge.",
+  "source": "https://movieloci.com/7302-Resistance#snapshot-104873",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3578-Resistance/114662-Most@thumb.webp",
+    "source": "https://movieloci.com/7302-Resistance#snapshot-104873",
+    "credit": "Resistance (2020) via Movieloci",
+    "alt": "Marcel runs toward the camera under the steel trusses.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3578-Resistance/1691862276-5245@thumb.webp",
+    "source": "https://movieloci.com/7302-Resistance#snapshot-104873",
+    "credit": "ladak1 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Weir bridge in Veltrusy."
+  },
+  "imdb": "tt6914122",
+  "cue": {
+    "time": "00:14:04",
+    "source": "https://movieloci.com/7302-Resistance#snapshot-104873"
+  }
+}

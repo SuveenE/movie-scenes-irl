@@ -1,0 +1,34 @@
+{
+  "id": "hold-up-1985",
+  "film": "Hold-up",
+  "year": 1985,
+  "place": "Customs House, Place d’Youville",
+  "city": "Montréal",
+  "country": "Canada",
+  "lat": 45.500062,
+  "lon": -73.555897,
+  "scene": "The hostage",
+  "description": "Grimm appears outside the bank with a hostage.",
+  "hint": "Frame the front steps beneath the stone columns.",
+  "source": "https://movieloci.com/4968-Hold-up#snapshot-66793",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2704-Hold-up/72406-Banka@thumb.webp",
+    "source": "https://movieloci.com/4968-Hold-up#snapshot-66793",
+    "credit": "Hold-up (1985) via Movieloci",
+    "alt": "Grimm appears outside the bank with a hostage.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2704-Hold-up/1663430455-7555@thumb.webp",
+    "source": "https://movieloci.com/4968-Hold-up#snapshot-66793",
+    "credit": "PetrJust · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Customs House, Place d’Youville in Montréal."
+  },
+  "imdb": "tt0089284",
+  "cue": {
+    "time": "00:25:08",
+    "source": "https://movieloci.com/4968-Hold-up#snapshot-66793"
+  }
+}

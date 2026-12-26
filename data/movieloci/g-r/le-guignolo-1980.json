@@ -1,0 +1,34 @@
+{
+  "id": "le-guignolo-1980",
+  "film": "Le Guignolo",
+  "year": 1980,
+  "place": "Rue Feray",
+  "city": "Corbeil-Essonnes",
+  "country": "France",
+  "lat": 48.610764,
+  "lon": 2.478979,
+  "scene": "Meeting the warden",
+  "description": "Alexander encounters his prison warden.",
+  "hint": "Look down the pavement with the row of trees receding on the right.",
+  "source": "https://movieloci.com/5199-Le-Guignolo#snapshot-70260",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2828-Le-guignolo/76648-U-vezeni@thumb.webp",
+    "source": "https://movieloci.com/5199-Le-Guignolo#snapshot-70260",
+    "credit": "Le Guignolo (1980) via Movieloci",
+    "alt": "Alexander encounters his prison warden.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2828-Le-guignolo/1656621343-20@thumb.webp",
+    "source": "https://movieloci.com/5199-Le-Guignolo#snapshot-70260",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rue Feray in Corbeil-Essonnes."
+  },
+  "imdb": "tt0079252",
+  "cue": {
+    "time": "00:06:01",
+    "source": "https://movieloci.com/5199-Le-Guignolo#snapshot-70260"
+  }
+}

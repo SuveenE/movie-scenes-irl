@@ -1,0 +1,34 @@
+{
+  "id": "national-treasure-2004",
+  "film": "National Treasure",
+  "year": 2004,
+  "place": "Tidal Basin",
+  "city": "Washington, DC",
+  "country": "United States",
+  "lat": 38.884463,
+  "lon": -77.034066,
+  "scene": "A lakeside memorial",
+  "description": "The Jefferson Memorial appears beside the water.",
+  "hint": "Leave the domed memorial on the left across the basin.",
+  "source": "https://movieloci.com/2865-National-Treasure#snapshot-34387",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1768-National-Treasure/36846-The-Building@thumb.webp",
+    "source": "https://movieloci.com/2865-National-Treasure#snapshot-34387",
+    "credit": "National Treasure (2004) via Movieloci",
+    "alt": "The Jefferson Memorial appears beside the water.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1768-National-Treasure/1556224261-7555@thumb.webp",
+    "source": "https://movieloci.com/2865-National-Treasure#snapshot-34387",
+    "credit": "PetrJust · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Tidal Basin in Washington, DC."
+  },
+  "imdb": "tt0368891",
+  "cue": {
+    "time": "00:22:26",
+    "source": "https://movieloci.com/2865-National-Treasure#snapshot-34387"
+  }
+}

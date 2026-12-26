@@ -1,0 +1,30 @@
+{
+  "id": "godzilla-1998",
+  "film": "Godzilla",
+  "year": 1998,
+  "place": "Federal Hall",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.707399,
+  "lon": -74.010209,
+  "scene": "An interrupted speech",
+  "description": "Godzilla interrupts a speech in the financial district.",
+  "hint": "Aim up from the foot of the steps and keep the pediment above the crowd.",
+  "source": "https://movieloci.com/26-Godzilla#snapshot-86163",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/12-Godzilla/93866-Wall-Street@thumb.webp",
+    "source": "https://movieloci.com/26-Godzilla#snapshot-86163",
+    "credit": "Godzilla (1998) via Movieloci",
+    "alt": "Godzilla interrupts a speech in the financial district.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/12-Godzilla/1560944863-5397@thumb.webp",
+    "source": "https://movieloci.com/26-Godzilla#snapshot-86163",
+    "credit": "LukAss · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Federal Hall in New York."
+  },
+  "imdb": "tt0120685"
+}

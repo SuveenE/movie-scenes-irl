@@ -1,0 +1,34 @@
+{
+  "id": "mood-indigo-2013",
+  "film": "Mood Indigo",
+  "year": 2013,
+  "place": "Saint-Eustache from Les Halles",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.862734,
+  "lon": 2.346055,
+  "scene": "A flight above Les Halles",
+  "description": "A suspended capsule carries Colin and Chloé past the roof of Saint-Eustache.",
+  "hint": "Face the church from the gardens at Les Halles. Let the roofline rise from the lower left to the center. The capsule was a screen effect.",
+  "source": "https://movieloci.com/5788-Mood-Indigo#snapshot-79982",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3101-L-Ecume-des-jours/86928-V-kapsli@thumb.webp",
+    "source": "https://movieloci.com/5788-Mood-Indigo#snapshot-79982",
+    "credit": "Mood Indigo (2013) via Movieloci",
+    "alt": "A suspended capsule carries Colin and Chloé past the roof of Saint-Eustache.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3101-L-Ecume-des-jours/1615828071-8980@thumb.webp",
+    "source": "https://movieloci.com/5788-Mood-Indigo#snapshot-79982",
+    "credit": "RidleyScott · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Saint-Eustache from Les Halles in Paris."
+  },
+  "imdb": "tt2027140",
+  "cue": {
+    "time": "00:31:37",
+    "source": "https://movieloci.com/5788-Mood-Indigo#snapshot-79982"
+  }
+}

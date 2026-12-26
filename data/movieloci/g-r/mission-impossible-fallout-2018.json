@@ -1,0 +1,34 @@
+{
+  "id": "mission-impossible-fallout-2018",
+  "film": "Mission: Impossible – Fallout",
+  "year": 2018,
+  "place": "Esplanade du Trocadéro",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.862368,
+  "lon": 2.28813,
+  "scene": "A conversation at dawn",
+  "description": "Walker and his supervisor appear in silhouette opposite the Eiffel Tower.",
+  "hint": "Lower the camera to the level of the paving. Put the tower on the right third and both people on the left. Wet stone will catch their reflections.",
+  "source": "https://movieloci.com/6301-Mission-Impossible-Fallout#snapshot-130952",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3264-Mission--Impossible---Fallout/130952-Walker-s-nadrizenou@thumb.webp",
+    "source": "https://movieloci.com/6301-Mission-Impossible-Fallout#snapshot-130952",
+    "credit": "Mission: Impossible – Fallout (2018) via Movieloci",
+    "alt": "Walker and his supervisor appear in silhouette opposite the Eiffel Tower.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3264-Mission--Impossible---Fallout/1697177780-7555@thumb.webp",
+    "source": "https://movieloci.com/6301-Mission-Impossible-Fallout#snapshot-130952",
+    "credit": "PetrJust · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Esplanade du Trocadéro in Paris."
+  },
+  "imdb": "tt4912910",
+  "cue": {
+    "time": "00:47:02",
+    "source": "https://movieloci.com/6301-Mission-Impossible-Fallout#snapshot-130952"
+  }
+}

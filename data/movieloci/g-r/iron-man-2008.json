@@ -1,0 +1,34 @@
+{
+  "id": "iron-man-2008",
+  "film": "Iron Man",
+  "year": 2008,
+  "place": "Caesars Palace",
+  "city": "Las Vegas",
+  "country": "United States",
+  "lat": 36.115457,
+  "lon": -115.174108,
+  "scene": "Stark and his entourage",
+  "description": "Tony Stark and his bodyguards head to the car.",
+  "hint": "Place the group between the illuminated statues at night.",
+  "source": "https://movieloci.com/2834-Iron-Man#snapshot-34028",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1747-Iron-Man/36395-In-front-of-the-hotel@thumb.webp",
+    "source": "https://movieloci.com/2834-Iron-Man#snapshot-34028",
+    "credit": "Iron Man (2008) via Movieloci",
+    "alt": "Tony Stark and his bodyguards head to the car.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1747-Iron-Man/1532307822-197@thumb.webp",
+    "source": "https://movieloci.com/2834-Iron-Man#snapshot-34028",
+    "credit": "georgecuthbert · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Caesars Palace in Las Vegas."
+  },
+  "imdb": "tt0371746",
+  "cue": {
+    "time": "00:07:40",
+    "source": "https://movieloci.com/2834-Iron-Man#snapshot-34028"
+  }
+}

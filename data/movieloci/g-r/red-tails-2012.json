@@ -1,0 +1,34 @@
+{
+  "id": "red-tails-2012",
+  "film": "Red Tails",
+  "year": 2012,
+  "place": "Karlštejn Castle",
+  "city": "Karlštejn",
+  "country": "Czechia",
+  "lat": 49.935912,
+  "lon": 14.19535,
+  "scene": "An aerial pursuit",
+  "description": "The squadron pursues a German pilot over the castle.",
+  "hint": "Frame the keep above the wooded slope with clear sky overhead.",
+  "source": "https://movieloci.com/5422-Red-Tails#snapshot-105620",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2915-Red-Tails/115496-Hrad@thumb.webp",
+    "source": "https://movieloci.com/5422-Red-Tails#snapshot-105620",
+    "credit": "Red Tails (2012) via Movieloci",
+    "alt": "The squadron pursues a German pilot over the castle.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2915-Red-Tails/1652602919-5245@thumb.webp",
+    "source": "https://movieloci.com/5422-Red-Tails#snapshot-105620",
+    "credit": "ladak1 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Karlštejn Castle in Karlštejn."
+  },
+  "imdb": "tt0485985",
+  "cue": {
+    "time": "00:38:30",
+    "source": "https://movieloci.com/5422-Red-Tails#snapshot-105620"
+  }
+}

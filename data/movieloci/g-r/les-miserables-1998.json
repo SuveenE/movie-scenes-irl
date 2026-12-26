@@ -1,0 +1,34 @@
+{
+  "id": "les-miserables-1998",
+  "film": "Les Misérables",
+  "year": 1998,
+  "place": "Dačického náměstí",
+  "city": "Kutná Hora",
+  "country": "Czechia",
+  "lat": 49.948151,
+  "lon": 15.267037,
+  "scene": "The lane at night",
+  "description": "A night view follows the lane downhill.",
+  "hint": "Use the stone wall on the right to lead toward the distant spires.",
+  "source": "https://movieloci.com/2340-Les-Miserables#snapshot-141583",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1400-Les-Miserables/156036-Na-lavici@thumb.webp",
+    "source": "https://movieloci.com/2340-Les-Miserables#snapshot-141583",
+    "credit": "Les Misérables (1998) via Movieloci",
+    "alt": "A night view follows the lane downhill.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1400-Les-Miserables/1710117574-2843@thumb.webp",
+    "source": "https://movieloci.com/2340-Les-Miserables#snapshot-141583",
+    "credit": "trempík · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Dačického náměstí in Kutná Hora."
+  },
+  "imdb": "tt0119683",
+  "cue": {
+    "time": "00:02:55",
+    "source": "https://movieloci.com/2340-Les-Miserables#snapshot-141583"
+  }
+}

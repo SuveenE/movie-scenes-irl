@@ -1,0 +1,34 @@
+{
+  "id": "mars-attacks-1996",
+  "film": "Mars Attacks!",
+  "year": 1996,
+  "place": "Luxor Hotel",
+  "city": "Las Vegas",
+  "country": "United States",
+  "lat": 36.095524,
+  "lon": -115.173465,
+  "scene": "Byron at work",
+  "description": "The sphinx introduces Byron’s workplace in Las Vegas.",
+  "hint": "Line up the sphinx against the right half of the pyramid.",
+  "source": "https://movieloci.com/3322-Mars-Attacks#snapshot-39899",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2037-Mars-Attacks-/42986-Hotel-in-Las-Vegas@thumb.webp",
+    "source": "https://movieloci.com/3322-Mars-Attacks#snapshot-39899",
+    "credit": "Mars Attacks! (1996) via Movieloci",
+    "alt": "The sphinx introduces Byron’s workplace in Las Vegas.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2037-Mars-Attacks-/1532307524-197@thumb.webp",
+    "source": "https://movieloci.com/3322-Mars-Attacks#snapshot-39899",
+    "credit": "georgecuthbert · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Luxor Hotel in Las Vegas."
+  },
+  "imdb": "tt0116996",
+  "cue": {
+    "time": "00:06:43",
+    "source": "https://movieloci.com/3322-Mars-Attacks#snapshot-39899"
+  }
+}

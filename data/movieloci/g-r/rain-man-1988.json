@@ -1,0 +1,35 @@
+{
+  "id": "rain-man-1988",
+  "film": "Rain Man",
+  "year": 1988,
+  "place": "Saint Anne Drive",
+  "city": "Melbourne, Kentucky",
+  "country": "United States",
+  "lat": 39.03113,
+  "lon": -84.379964,
+  "scene": "Leaving the retreat",
+  "description": "Charlie heads away from the retreat with Raymond.",
+  "hint": "Center two walkers between the rows of trees from a permitted path.",
+  "source": "https://movieloci.com/1226-Rain-Man#snapshot-86086",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/584-Rain-Man/86086-St--Anne-Retreat-center@thumb.webp",
+    "source": "https://movieloci.com/1226-Rain-Man#snapshot-86086",
+    "credit": "Rain Man (1988) via Movieloci",
+    "alt": "Charlie heads away from the retreat with Raymond.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/584-Rain-Man/1560633583-2307@thumb.webp",
+    "source": "https://movieloci.com/1226-Rain-Man#snapshot-86086",
+    "credit": "granadillo84 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Saint Anne Drive in Melbourne, Kentucky."
+  },
+  "imdb": "tt0095953",
+  "caution": "Respect the retreat’s privacy and photograph the tree-lined drive only where permitted.",
+  "cue": {
+    "time": "00:27:45",
+    "source": "https://movieloci.com/1226-Rain-Man#snapshot-86086"
+  }
+}

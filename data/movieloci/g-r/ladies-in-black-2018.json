@@ -1,0 +1,34 @@
+{
+  "id": "ladies-in-black-2018",
+  "film": "Ladies in Black",
+  "year": 2018,
+  "place": "Fort Denison",
+  "city": "Sydney",
+  "country": "Australia",
+  "lat": -33.854688,
+  "lon": 151.224636,
+  "scene": "The boat to Magda’s",
+  "description": "The boat journey to Magda’s takes in a harbour fort.",
+  "hint": "Photograph the island from a public ferry with the tower to the right.",
+  "source": "https://movieloci.com/5566-Ladies-in-Black#snapshot-76850",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2985-Ladies-in-Black/83472-Na-lodi@thumb.webp",
+    "source": "https://movieloci.com/5566-Ladies-in-Black#snapshot-76850",
+    "credit": "Ladies in Black (2018) via Movieloci",
+    "alt": "The boat journey to Magda’s takes in a harbour fort.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2985-Ladies-in-Black/1650226057-20@thumb.webp",
+    "source": "https://movieloci.com/5566-Ladies-in-Black#snapshot-76850",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Fort Denison in Sydney."
+  },
+  "imdb": "tt6684884",
+  "cue": {
+    "time": "00:27:56",
+    "source": "https://movieloci.com/5566-Ladies-in-Black#snapshot-76850"
+  }
+}

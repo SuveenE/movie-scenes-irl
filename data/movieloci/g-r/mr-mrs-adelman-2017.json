@@ -1,0 +1,34 @@
+{
+  "id": "mr-mrs-adelman-2017",
+  "film": "Mr. & Mrs. Adelman",
+  "year": 2017,
+  "place": "Falaise d’Amont",
+  "city": "Étretat",
+  "country": "France",
+  "lat": 49.713949,
+  "lon": 0.206616,
+  "scene": "Two silhouettes by the sea",
+  "description": "The couple stand against the light with the arch and needle of Étretat on the left.",
+  "hint": "Stay well inside the marked path. Expose for the sky and put the pair just to the right of the distant arch.",
+  "source": "https://movieloci.com/5816-Monsieur-amp-Madame-Adelman#snapshot-80099",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3117-Monsieur-et-Madame-Adelman/87068-U-more@thumb.webp",
+    "source": "https://movieloci.com/5816-Monsieur-amp-Madame-Adelman#snapshot-80099",
+    "credit": "Mr. & Mrs. Adelman (2017) via Movieloci",
+    "alt": "The couple stand against the light with the arch and needle of Étretat on the left.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3117-Monsieur-et-Madame-Adelman/1756375061-9941@thumb.webp",
+    "source": "https://movieloci.com/5816-Monsieur-amp-Madame-Adelman#snapshot-80099",
+    "credit": "Mário · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Falaise d’Amont in Étretat."
+  },
+  "imdb": "tt6095616",
+  "cue": {
+    "time": "00:27:14",
+    "source": "https://movieloci.com/5816-Monsieur-amp-Madame-Adelman#snapshot-80099"
+  }
+}

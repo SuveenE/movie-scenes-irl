@@ -1,0 +1,34 @@
+{
+  "id": "lhomme-orchestre-1970",
+  "film": "L’Homme orchestre",
+  "year": 1970,
+  "place": "Piazza di Spagna",
+  "city": "Rome",
+  "country": "Italy",
+  "lat": 41.90577967578395,
+  "lon": 12.48218641748991,
+  "scene": "The troupe in Rome",
+  "description": "The dance troupe passes the Spanish Steps.",
+  "hint": "Align the obelisk between the twin towers.",
+  "source": "https://movieloci.com/2252-L-homme-orchestre#snapshot-26559",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1341-L-homme-orchestre/27692-Stairs-in-Rome@thumb.webp",
+    "source": "https://movieloci.com/2252-L-homme-orchestre#snapshot-26559",
+    "credit": "L’Homme orchestre (1970) via Movieloci",
+    "alt": "The dance troupe passes the Spanish Steps.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1341-L-homme-orchestre/1619980012-20@thumb.webp",
+    "source": "https://movieloci.com/2252-L-homme-orchestre#snapshot-26559",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Piazza di Spagna in Rome."
+  },
+  "imdb": "tt0065848",
+  "cue": {
+    "time": "00:43:51",
+    "source": "https://movieloci.com/2252-L-homme-orchestre#snapshot-26559"
+  }
+}

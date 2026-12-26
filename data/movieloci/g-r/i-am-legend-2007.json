@@ -1,0 +1,34 @@
+{
+  "id": "i-am-legend-2007",
+  "film": "I Am Legend",
+  "year": 2007,
+  "place": "Fifth Avenue Presbyterian Church",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.762092,
+  "lon": -73.97449,
+  "scene": "After the outbreak",
+  "description": "An empty Fifth Avenue appears after the outbreak.",
+  "hint": "Frame the church in shadow against the bright avenue from the sidewalk.",
+  "source": "https://movieloci.com/3668-I-Am-Legend#snapshot-45288",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2217-I-Am-Legend/48933-Ulice@thumb.webp",
+    "source": "https://movieloci.com/3668-I-Am-Legend#snapshot-45288",
+    "credit": "I Am Legend (2007) via Movieloci",
+    "alt": "An empty Fifth Avenue appears after the outbreak.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2217-I-Am-Legend/1460858576-2196@thumb.webp",
+    "source": "https://movieloci.com/3668-I-Am-Legend#snapshot-45288",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Fifth Avenue Presbyterian Church in New York."
+  },
+  "imdb": "tt0480249",
+  "cue": {
+    "time": "00:02:54",
+    "source": "https://movieloci.com/3668-I-Am-Legend#snapshot-45288"
+  }
+}

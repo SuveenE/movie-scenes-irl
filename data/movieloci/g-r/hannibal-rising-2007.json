@@ -1,0 +1,30 @@
+{
+  "id": "hannibal-rising-2007",
+  "film": "Hannibal Rising",
+  "year": 2007,
+  "place": "Kost Castle pond",
+  "city": "Libošovice",
+  "country": "Czechia",
+  "lat": 50.492222,
+  "lon": 15.138889,
+  "scene": "Hannibal and his sister",
+  "description": "Hannibal plays with his sister beside the pond.",
+  "hint": "Place the jetty on the left and the tower above its reflection.",
+  "source": "https://movieloci.com/1334-Hannibal-Rising#snapshot-14729",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/654-Hannibal-Rising/15225-U-rybnika@thumb.webp",
+    "source": "https://movieloci.com/1334-Hannibal-Rising#snapshot-14729",
+    "credit": "Hannibal Rising (2007) via Movieloci",
+    "alt": "Hannibal plays with his sister beside the pond.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/654-Hannibal-Rising/1605617014-4@thumb.webp",
+    "source": "https://movieloci.com/1334-Hannibal-Rising#snapshot-14729",
+    "credit": "kacer57 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Kost Castle pond in Libošovice."
+  },
+  "imdb": "tt0367959"
+}

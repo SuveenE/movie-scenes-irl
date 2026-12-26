@@ -1,0 +1,34 @@
+{
+  "id": "paris-blues-1961",
+  "film": "Paris Blues",
+  "year": 1961,
+  "place": "Place de l’Europe",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.878875,
+  "lon": 2.323493,
+  "scene": "Steam over the tracks",
+  "description": "Steam rises in front of the train sheds as the visitors reach Paris.",
+  "hint": "From the public bridge, look toward the station and align the roof peaks across the upper third. Keep the converging tracks below.",
+  "source": "https://movieloci.com/7336-Paris-Blues#snapshot-100318",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3591-Paris-Blues/109611-Nadrazi@thumb.webp",
+    "source": "https://movieloci.com/7336-Paris-Blues#snapshot-100318",
+    "credit": "Paris Blues (1961) via Movieloci",
+    "alt": "Steam rises in front of the train sheds as the visitors reach Paris.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3591-Paris-Blues/1605996321-5162@thumb.webp",
+    "source": "https://movieloci.com/7336-Paris-Blues#snapshot-100318",
+    "credit": "Ladislav2 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place de l’Europe in Paris."
+  },
+  "imdb": "tt0055278",
+  "cue": {
+    "time": "00:08:40",
+    "source": "https://movieloci.com/7336-Paris-Blues#snapshot-100318"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "man-versus-destruction-1989",
+  "film": "Man versus Destruction",
+  "year": 1989,
+  "place": "Topoľčianky Chateau",
+  "city": "Topoľčianky",
+  "country": "Slovakia",
+  "lat": 48.420479,
+  "lon": 18.412654,
+  "scene": "The president on the lawn",
+  "description": "Čapek talks to President Masaryk on the lawn.",
+  "hint": "Frame the pair between trees with the pediment behind them.",
+  "source": "https://movieloci.com/1434-Man-versus-Destruction#snapshot-15843",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/730-Clovek-proti-zkaze/16339-Rozmluva@thumb.webp",
+    "source": "https://movieloci.com/1434-Man-versus-Destruction#snapshot-15843",
+    "credit": "Man versus Destruction (1989) via Movieloci",
+    "alt": "Čapek talks to President Masaryk on the lawn.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/730-Clovek-proti-zkaze/15843-10388-Zamek-Topo-cianky@thumb.webp",
+    "source": "https://movieloci.com/1434-Man-versus-Destruction#snapshot-15843",
+    "credit": "PC · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Topoľčianky Chateau in Topoľčianky."
+  },
+  "imdb": "tt0097070",
+  "cue": {
+    "time": "00:43:03",
+    "source": "https://movieloci.com/1434-Man-versus-Destruction#snapshot-15843"
+  }
+}

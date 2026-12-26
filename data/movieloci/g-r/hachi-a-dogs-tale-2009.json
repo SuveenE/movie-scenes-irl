@@ -1,0 +1,34 @@
+{
+  "id": "hachi-a-dogs-tale-2009",
+  "film": "Hachi: A Dog’s Tale",
+  "year": 2009,
+  "place": "Hachikō statue",
+  "city": "Tokyo",
+  "country": "Japan",
+  "lat": 35.659065,
+  "lon": 139.700594,
+  "scene": "Hachikō at the station",
+  "description": "The bronze dog stands outside Shibuya station.",
+  "hint": "Photograph the statue in profile against the shopping district.",
+  "source": "https://movieloci.com/2882-Hachi-A-Dog-s-Tale#snapshot-34627",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1777-Hachiko-A-Dog-s-Story/37144-Hacikuv-pamatnik@thumb.webp",
+    "source": "https://movieloci.com/2882-Hachi-A-Dog-s-Tale#snapshot-34627",
+    "credit": "Hachi: A Dog’s Tale (2009) via Movieloci",
+    "alt": "The bronze dog stands outside Shibuya station.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1777-Hachiko-A-Dog-s-Story/1420965929-2196@thumb.webp",
+    "source": "https://movieloci.com/2882-Hachi-A-Dog-s-Tale#snapshot-34627",
+    "credit": "Redakce · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Hachikō statue in Tokyo."
+  },
+  "imdb": "tt1028532",
+  "cue": {
+    "time": "01:28:54",
+    "source": "https://movieloci.com/2882-Hachi-A-Dog-s-Tale#snapshot-34627"
+  }
+}

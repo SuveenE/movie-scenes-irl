@@ -1,0 +1,34 @@
+{
+  "id": "l-ecole-est-finie-2018",
+  "film": "L'école est finie",
+  "year": 2018,
+  "place": "Atomium",
+  "city": "Brussels",
+  "country": "Belgium",
+  "lat": 50.893845,
+  "lon": 4.342507,
+  "scene": "The school outing",
+  "description": "A row of children with matching bags faces the silver spheres of the Atomium.",
+  "hint": "Stand back on the pedestrian plaza and aim straight along the central stairway. Let the group fill the bottom third.",
+  "source": "https://movieloci.com/5984-L-Ecole-est-finie#snapshot-81612",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3191-L-Ecole-est-finie/88763-Brusel-3@thumb.webp",
+    "source": "https://movieloci.com/5984-L-Ecole-est-finie#snapshot-81612",
+    "credit": "L'école est finie (2018) via Movieloci",
+    "alt": "A row of children with matching bags faces the silver spheres of the Atomium.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3191-L-Ecole-est-finie/1604784198-226@thumb.webp",
+    "source": "https://movieloci.com/5984-L-Ecole-est-finie#snapshot-81612",
+    "credit": "Milsn · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Atomium in Brussels."
+  },
+  "imdb": "tt8413714",
+  "cue": {
+    "time": "00:33:00",
+    "source": "https://movieloci.com/5984-L-Ecole-est-finie#snapshot-81612"
+  }
+}
