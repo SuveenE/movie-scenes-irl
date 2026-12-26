@@ -1,0 +1,27 @@
+{
+  "id": "bob-le-flambeur-1956",
+  "film": "Bob le Flambeur",
+  "year": 1956,
+  "place": "Basilique du Sacré-Cœur",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.8867,
+  "lon": 2.3431,
+  "scene": "Montmartre before dawn",
+  "description": "The domes of Sacré-Cœur rise above the street lamps as the film introduces Montmartre.",
+  "source": "https://movie-tourist.blogspot.com/2015/03/bob-le-flambeur-1956.html",
+  "hint": "Face the basilica from below and align the central dome with the middle arch. Try a dark exposure at dusk so the lamps glow against the stone.",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_0BeHpsrL-9sznLbZa8VbgpnZUJsQ8E_g35OA4NeA2a6GVRS4KZqWTyGjoZuQaxi-Lh5Nb9FcrR5MJfLyqUA0JCAwe1xdwIw94FpZSJi8xVFYB-5VlhFFsacIKqA5X2Tjk_vfpw_x9JeC/s1600/SacreCoeur1_BobLeFlambeur.jpg",
+    "source": "https://movie-tourist.blogspot.com/2015/03/bob-le-flambeur-1956.html",
+    "credit": "Bob le Flambeur (1956)",
+    "alt": "The domes of Sacré-Cœur rise above the street lamps as the film introduces Montmartre.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgyLR2c7jhfWoDXXqqjiIzx_0lUFXayiimO0VnthI2NykCIBfRDDpVEvYjIpfyJUxlY0h0RaTmrTW2cnjHPhZWAq86jYBjuizThNDeSZq5LudS_lXtPLD6umVV3L9xf7WCuszZvpv5YiWpl/s1600/SacreCoeur1_Now.jpg",
+    "source": "https://movie-tourist.blogspot.com/2015/03/bob-le-flambeur-1956.html",
+    "credit": "Lois via Movie Tourist",
+    "alt": "The white domes and arches of Sacré-Cœur seen from below in daylight."
+  }
+}

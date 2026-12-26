@@ -1,0 +1,27 @@
+{
+  "id": "happy-new-year-1973",
+  "film": "Happy New Year",
+  "year": 1973,
+  "place": "Le Grand Rex",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.87055,
+  "lon": 2.34775,
+  "scene": "A ride past the cinema",
+  "description": "The gleaming corner marquee of the Grand Rex appears during a shared ride from prison.",
+  "source": "https://movie-tourist.blogspot.com/2025/07/happy-new-year-1973.html",
+  "hint": "From the opposite pavement, aim up at the corner. Put the tip of the marquee in the center and keep the two sloping sides even.",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0fbsXHMBC_TcTbPlQfARfGooq_6MlKxuiEXSJKcZSWWtORSfKGqn0V_EiZvRyLafzRq9f6Pv0sUA-hNeL_RyTQZoSToJcmQzsQ1JxFnYhPeLCOhQ2lnGRT9fT8dGwP-EIaLiwpmcpz-V01MJWdXQQrXafD31RHM1r04AvQtt82v7ZYCdqtND7GGYuJOE/s800/Paris_CinemaRex_Bonne.jpg",
+    "source": "https://movie-tourist.blogspot.com/2025/07/happy-new-year-1973.html",
+    "credit": "Happy New Year (1973)",
+    "alt": "The gleaming corner marquee of the Grand Rex appears during a shared ride from prison.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilN_ebmMKGZTGd_nxH8Q6LgAJljE_SHfbHdOXcZULGNoNvOfNZ_kAI10_3qXNyfV6j1CEyfC222DzAS97Wt8NZ9JPrVGNAovuAI6iXohCUv7ipjF74gWBFx2BTkWe450KPkUhg8Vk46bDcLrgoWZmAH7KGNCWkWoSiZqHxVcKm4Vzr0c0mw2gmKtGXuik/s800/Paris_CinemaRex_Now800.jpg",
+    "source": "https://movie-tourist.blogspot.com/2025/07/happy-new-year-1973.html",
+    "credit": "Lois via Movie Tourist",
+    "alt": "The modern marquee and vertical light strips on the corner of Le Grand Rex."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "three-colors-red-1994",
+  "film": "Three Colors: Red",
+  "year": 1994,
+  "place": "Place des Casemates",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "lat": 46.19847,
+  "lon": 6.14908,
+  "scene": "Passing under the bridge",
+  "description": "Auguste crosses the wet street beneath the bridge as Valentine drives by.",
+  "source": "https://movie-tourist.blogspot.com/2016/08/three-colors-red-1994.html",
+  "hint": "Stay on the pavement and look along the underside of the bridge. Place the walker on the left and let the lamps and reflections fill the right.",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqIjosMD4u69jiHce8cHa1Y94G7h18sL4LO7GdLPPZIRWJ7hxOXc4VXhPa48NupRvldFsiAM7b1Hx0ulilpGO0ATrzbFQZhECiP5rMQayg4xaILd2P4m2yEUbGmDIsXtD1_Qv8jH6dv_Q/s1600/PlaceDesCasemates1_Rouge.jpg",
+    "source": "https://movie-tourist.blogspot.com/2016/08/three-colors-red-1994.html",
+    "credit": "Three Colors: Red (1994)",
+    "alt": "Auguste crosses the wet street beneath the bridge as Valentine drives by.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJd4G-kQjcmoshLxiTtXHOO95lXnOIx2E022_9SJB5PPpQJ5GbfjGFjBCGsrkQtosMv4zobTuuM-e498bkoiTfpT9V3Mt0r_FN5ZKsPlXAp2nGSby3Bl-UBNdL1Ty5-z01oXwvr3MSulY/s1600/PlaceDesCasemates2_Now.jpg",
+    "source": "https://movie-tourist.blogspot.com/2016/08/three-colors-red-1994.html",
+    "credit": "Yuri G. · Movie Tourist",
+    "alt": "The bridge cuts across the street below a pale corner building in daylight."
+  },
+  "imdb": "tt0111495"
+}

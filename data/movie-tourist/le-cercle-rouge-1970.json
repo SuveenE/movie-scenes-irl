@@ -1,0 +1,28 @@
+{
+  "id": "le-cercle-rouge-1970",
+  "film": "Le Cercle Rouge",
+  "year": 1970,
+  "place": "Gare de Marseille-Blancarde",
+  "city": "Marseille",
+  "country": "France",
+  "lat": 43.2962,
+  "lon": 5.40658,
+  "scene": "The night train",
+  "description": "A car stops outside the station where Mattei boards a train with Vogel.",
+  "source": "https://movie-tourist.blogspot.com/2014/04/le-cercle-rouge-1970.html",
+  "hint": "Face the station from the public square. Align the clock with the entrance directly below and leave enough space under the sign for a passing car.",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXq5wwRvhF1HuYeVlsBIfSqNMLuRI-kEg2y1F7K8cD9ABlkkAbAhAE0VIXV-rcmZVeSjljdJFZ9Gei3O8-rJz04b0ayraKuXwfltvm2-QtG2aamLARWdSVC0MCcbXd1LDUbYZsjHqm45Lv_vbLmMqKaQe90oKAW93dL_SGGG93j0XcBrtVmDhgs0r1Aro/s800/MarseilleBlancarde_CercleRouge.jpg",
+    "source": "https://movie-tourist.blogspot.com/2014/04/le-cercle-rouge-1970.html",
+    "credit": "Le Cercle Rouge (1970)",
+    "alt": "A car stops outside the station where Mattei boards a train with Vogel.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOXEkOcU5PxeOCogtVdRZYcKtobXtwBbrX31_PEDeRvAvwhOjUhKEtFZ20-IkFrntkXjerL3A4UklNlarxeTQ4RtJ4b1Qy4EmBP_T-EhvIGIztU0qeqza30NUP1fSc4HCTN-9aCQZMCYd_K2QdD9VMYQT1RTiMHX2tY5CXFPFqGdBD1hAyrAaS46NhxEs/s800/Marseille-Blancarde_Now800.jpg",
+    "source": "https://movie-tourist.blogspot.com/2014/04/le-cercle-rouge-1970.html",
+    "credit": "Yuri G. · Movie Tourist",
+    "alt": "The station clock and name above a row of white doors."
+  },
+  "imdb": "tt0065531"
+}

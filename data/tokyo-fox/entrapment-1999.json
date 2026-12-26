@@ -1,0 +1,31 @@
+{
+  "id": "entrapment-1999",
+  "film": "Entrapment",
+  "year": 1999,
+  "place": "Petronas Twin Towers",
+  "city": "Kuala Lumpur",
+  "country": "Malaysia",
+  "lat": 3.15785,
+  "lon": 101.71165,
+  "scene": "The towers from below",
+  "description": "The camera looks almost straight up between the ribbed silver towers of the Kuala Lumpur heist.",
+  "source": "https://tokyofox.net/2014/01/03/se-asia-201213-pt-ii-entrapment-filming-locations-malaysia/",
+  "hint": "Stand in the open plaza near the base. Tilt a wide lens upward until the nearer ribs enter from both lower corners and the far tower sits in the gap.",
+  "still": {
+    "url": "https://tokyofox.net/wp-content/uploads/2014/01/screen-shot-2013-09-23-at-23-40-28.png",
+    "source": "https://tokyofox.net/2014/01/03/se-asia-201213-pt-ii-entrapment-filming-locations-malaysia/",
+    "credit": "Entrapment (1999)",
+    "alt": "The camera looks almost straight up between the ribbed silver towers of the Kuala Lumpur heist.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://tokyofox.net/wp-content/uploads/2014/01/p1030527.jpg",
+    "source": "https://tokyofox.net/2014/01/03/se-asia-201213-pt-ii-entrapment-filming-locations-malaysia/",
+    "credit": "Tokyo Fox",
+    "alt": "A steep view past the curved base to the silver towers and the skybridge."
+  },
+  "cue": {
+    "time": "01:04",
+    "source": "https://tokyofox.net/2014/01/03/se-asia-201213-pt-ii-entrapment-filming-locations-malaysia/"
+  }
+}

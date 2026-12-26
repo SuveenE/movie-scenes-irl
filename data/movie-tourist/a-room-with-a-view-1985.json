@@ -1,0 +1,27 @@
+{
+  "id": "a-room-with-a-view-1985",
+  "film": "A Room with a View",
+  "year": 1985,
+  "place": "Basilica di Santa Croce",
+  "city": "Florence",
+  "country": "Italy",
+  "lat": 43.76842,
+  "lon": 11.26272,
+  "scene": "Lucy explores Florence",
+  "description": "The camera looks steeply up past the patterned marble and rose window as Lucy reaches Santa Croce.",
+  "source": "https://movie-tourist.blogspot.com/2013/01/a-room-with-view-1985.html",
+  "hint": "Stand near the left side of the square and aim diagonally upward. Fill the upper half with the triangular pediment and leave room for the spire on the right.",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAU2kPlYF9VVMIoMYTfnt4a7FDcgXGpJgpIpKL0pK199oikrbGDD_A6JUpocajSby4OAOTtGpA3eO81AsnTMg9sVAkOcu3baxDVD6XZLQC7ixY9zaawSp9E7Cm8pR3_NJ_z7h_ZLdS4vE/s1600/SantaCroce_RoomWithAView.jpg",
+    "source": "https://movie-tourist.blogspot.com/2013/01/a-room-with-view-1985.html",
+    "credit": "A Room with a View (1985)",
+    "alt": "The camera looks steeply up past the patterned marble and rose window as Lucy reaches Santa Croce.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2B7GuPnRFAYc5W6LTO8vq38rpbGIFOfQlq5oArOnEOsw-rnzwCY3UzbuQvMqoxDY7h29ZGxfOWtHAK_Gx9428A4SDwhes_jCrjB-11rbPysxqbZ2ca3onbljQU8a73LdMKLtW84Ggze8/s1600/SantaCroce_Now.jpg",
+    "source": "https://movie-tourist.blogspot.com/2013/01/a-room-with-view-1985.html",
+    "credit": "Yuri G. · Movie Tourist",
+    "alt": "The symmetrical marble façade seen from the open piazza."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "star-wars-episode-ii-attack-of-the-clones-2002",
+  "film": "Star Wars: Episode II – Attack of the Clones",
+  "year": 2002,
+  "place": "Plaza de España",
+  "city": "Seville",
+  "country": "Spain",
+  "lat": 37.3772,
+  "lon": -5.9869,
+  "scene": "A walk on Naboo",
+  "description": "Anakin and Padmé walk past a curved balustrade as the plaza becomes part of Naboo’s palace complex.",
+  "source": "https://tokyofox.net/2010/01/26/star-wars-filming-locations-naboo-a-k-a-seville-in-spain/",
+  "hint": "Stand beside a tiled bridge and face along its railing. Place your pair left of center with the arcades running away to the right.",
+  "still": {
+    "url": "https://tokyofox.net/wp-content/uploads/2010/01/screen-shot-2012-02-18-at-21-07-25.png",
+    "source": "https://tokyofox.net/2010/01/26/star-wars-filming-locations-naboo-a-k-a-seville-in-spain/",
+    "credit": "Star Wars: Episode II – Attack of the Clones (2002)",
+    "alt": "Anakin and Padmé walk past a curved balustrade as the plaza becomes part of Naboo’s palace complex.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://tokyofox.net/wp-content/uploads/2010/01/dec-09-jan-10-244.jpg?w=300&h=225",
+    "source": "https://tokyofox.net/2010/01/26/star-wars-filming-locations-naboo-a-k-a-seville-in-spain/",
+    "credit": "Tokyo Fox",
+    "alt": "A canal, balustrades and a tower frame the curved plaza."
+  },
+  "caution": "The skyline and symmetry of the palace were altered digitally."
+}

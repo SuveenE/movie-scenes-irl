@@ -79,7 +79,7 @@ export default function App() {
       <Index saved={saved} onlySaved={view === 'saved'} query={query} framesOnly={framesOnly} change={change} />}
     <footer>
       <a href="#index">{scenes.length} scenes · {countries.size} countries &amp; territories</a>
-      <span>Location data by <a href="https://metatake.net/">Metatake</a> · <a href={github + '/blob/main/ATTRIBUTION.md'}>Credits</a></span>
+      <span><a href="https://metatake.net/">Metatake</a> · <a href="https://moviemaps.org/">MovieMaps</a> · <a href="https://movieloci.com/">Movieloci</a> · <a href={github + '/blob/main/ATTRIBUTION.md'}>All credits</a></span>
       <a href="#add"><Plus /> Add a scene</a>
       <a href={github} aria-label="GitHub"><Github /></a>
     </footer>

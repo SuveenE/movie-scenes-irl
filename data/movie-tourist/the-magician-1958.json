@@ -1,0 +1,28 @@
+{
+  "id": "the-magician-1958",
+  "film": "The Magician",
+  "year": 1958,
+  "place": "Skansen",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "lat": 59.32632,
+  "lon": 18.10586,
+  "scene": "Vogler arrives in town",
+  "description": "Vogler’s troupe enters a narrow town street lined with low timber buildings at Skansen.",
+  "source": "https://movie-tourist.blogspot.com/2023/08/the-magician-1958.html",
+  "hint": "From a path in the old town quarter, frame the nearest row of windows on the right. Aim along the street toward the bend at the left.",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAfQdhgYTyFIYs5iyuxy3hIB9K7lPogR52oCo_fTouTnkhRaDgq3A-8P73zc184Or6jTPhd2hcd-Dekp0rT0LrGF2Js05N20Ds0hy1ehDk-9EFnCs4hcakuejvtsO0Uh4lqXy5yLeAo5z-nNy_Qz2l1IUCQlMgGZkRujB0cvWA49Y_FWF4F1T5JQvC4I8/s768/ArrivalStreet1_Magician.jpg",
+    "source": "https://movie-tourist.blogspot.com/2023/08/the-magician-1958.html",
+    "credit": "The Magician (1958)",
+    "alt": "Vogler’s troupe enters a narrow town street lined with low timber buildings at Skansen.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipsK5U5lFDuX7buG-lKs_iU04b_Yol8ZrWkdT2WvS8HvVzaH4BrrYUkCwdbv_C4YDaj2e7AApEr7ztffciJDSppV8T9sxtFh7qNllBha27ZQvArm9sR60cT0ClKwJ7CteC-F4NwtcsempTVDuqcpbqFDDFfxig_EWG6FqHdY9HpYagL4kg1FCQ1Mk9E-k/s768/ArrivalStreet1_Now.jpg",
+    "source": "https://movie-tourist.blogspot.com/2023/08/the-magician-1958.html",
+    "credit": "Yuri G. · Movie Tourist",
+    "alt": "A lane of wooden houses in the open-air museum with tall blue shutters."
+  },
+  "imdb": "tt0051365"
+}

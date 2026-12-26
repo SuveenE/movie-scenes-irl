@@ -10,9 +10,19 @@ The bridge is a [location lead](https://www.quollism.com/b/archives/2105). The [
 
 ## References served by other sites
 
-[Film images](data-stills.json) and [location views](data-views.json) link to the original publishers. Each record contains the direct URL for display, the source page for context, a credit and a description. A credit that gives the film title and year identifies the work. The source page may list additional rights holders.
+Scene files under [data](data/) can include both a `still` and a `placeView`. Earlier guides use the separate [film image](data-stills.json) and [location view](data-views.json) manifests. All three formats link to the publishers. Each record contains the direct URL for display, the source page for context, a credit and a description. A credit that gives the film title and year identifies the work. The source page may list additional rights holders.
 
 Only the licensed *Tears of Steel* frame is included in the repository. The app loads other film images directly from their publishers when viewed. The MIT and catalog licenses do not cover these images. Check the source terms and obtain required permissions before public use, mirroring or redistribution. Report a broken image or a rights concern [with its scene link](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=scene.yml).
+
+## Comparison sources
+
+| Source | How it is used |
+| --- | --- |
+| [Movie Tourist](https://movie-tourist.blogspot.com/) and [Tokyo Fox](https://tokyofox.net/) | The individual location reports pair screen captures with the authors’ on-site photographs. Follow each guide’s links for the full report and credit. |
+| [MovieMaps](https://moviemaps.org/) | The location reference links to the film’s map. Separate image pages credit the frame and photographer. Where a photographer is identified with CC BY but no version, we preserve the supplied credit. Some location views link directly to Wikimedia Commons and their individual licenses. |
+| [Movieloci](https://movieloci.com/projekt) | The site lists [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). We selected location records, standardized names and timings, and wrote descriptions and composition advice. Each record credits the contributing photographer and links to the comparison. The source material and adaptations remain subject to attribution, noncommercial use and ShareAlike. |
+
+A license for a location image or record does not license the movie. Film images remain with their respective rights holders. For a commercial deployment, review each source and obtain permission or replace material that restricts commercial use.
 
 ## Typography
 
