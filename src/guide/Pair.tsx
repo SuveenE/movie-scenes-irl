@@ -47,7 +47,8 @@ export default function Pair(props: Props) {
   const view = viewFailed ? undefined : locationImage(scene)
   const placeLabel = !view ? 'Regional map' : scene.photo?.area ? 'Area photo' : 'Location photo'
   const style = { '--ratio': ratio } as CSSProperties
-  const image = still && film && <FilmReference src={still} alt={film.alt} screenRatio={scene.still?.screenRatio} onReady={onReady} onFail={onFail} />
+  const image = still && film && <FilmReference src={still} alt={film.alt} screenRatio={scene.still?.screenRatio}
+    screenPosition={scene.still?.screenPosition} onReady={onReady} onFail={onFail} />
   return <section aria-label="Film and location" className="pair" style={style}>
     <figure className="pair-film" aria-busy={!!still && !reference}>
       <Label film label={film ? filmLabel(scene) : 'Film reference'} />

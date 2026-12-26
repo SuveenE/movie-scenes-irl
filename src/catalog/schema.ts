@@ -84,6 +84,9 @@ const filmImage = remoteImage.extend({
   kind: z.enum(['frame', 'still']),
   linkedPreview: z.literal(true).optional(),
   screenRatio: z.number().min(1).max(3).optional(),
+  screenPosition: z.literal('top').optional(),
+}).refine(image => !image.screenPosition || image.screenRatio !== undefined, {
+  message: 'Include a screen ratio when selecting the top frame',
 })
 const filmManifest = z.record(sceneSchema.shape.id, filmImage)
 

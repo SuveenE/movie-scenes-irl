@@ -86,6 +86,10 @@ test('film source types are specific to the on-screen reference', () => {
 test('only a film reference accepts a display crop with a valid aspect ratio', () => {
   const film = { ...remote, kind: 'frame', screenRatio: 2.4 }
   assert.equal(withRemoteImages([lead], { [lead.id]: film }, {})[0].still.screenRatio, 2.4)
+  const stacked = { ...film, screenPosition: 'top' }
+  assert.equal(withRemoteImages([lead], { [lead.id]: stacked }, {})[0].still.screenPosition, 'top')
+  assert.throws(() => withRemoteImages([lead], { [lead.id]: { ...stacked, screenRatio: undefined } }, {}))
+  assert.throws(() => withRemoteImages([lead], { [lead.id]: { ...stacked, screenPosition: 'left' } }, {}))
   for (const screenRatio of [0, -1, Infinity, '2.4']) {
     assert.throws(() => withRemoteImages([lead], { [lead.id]: { ...film, screenRatio } }, {}))
   }

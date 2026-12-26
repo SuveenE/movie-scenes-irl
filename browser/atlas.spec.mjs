@@ -552,3 +552,27 @@ test('the globe and the index both recognize the Batman series in Chicago', asyn
   await page.getByRole('link', {name: 'Chicago (2002)'}).click()
   await expect(page.locator('.address')).toContainText('Toronto')
 })
+
+test('the station comparison displays only the upper film panel on the globe and in the guide', async ({page}) => {
+  const station = catalog.find(s => s.id === 'the-batman-2022-adams-wabash')
+  if (!station?.still) return
+  await page.route(station.still.url, route => route.fulfill({
+    contentType: 'image/svg+xml',
+    body: '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="660"><rect width="800" height="660" fill="blue"/><rect width="800" height="320" fill="red"/></svg>',
+  }))
+  for (const view of ['globe', 'scene']) {
+    await page.goto('/#' + view + '/' + station.id)
+    const canvas = page.locator('canvas.on-screen')
+    await expect(canvas).toHaveJSProperty('height', view === 'globe' ? 144 : 288)
+    const image = await canvas.screenshot()
+    const center = await page.evaluate(async data => {
+      const img = new Image()
+      img.src = 'data:image/png;base64,' + data
+      await img.decode()
+      const context = document.createElement('canvas').getContext('2d')
+      context.drawImage(img, 0, 0, 10, 10)
+      return [...context.getImageData(5, 7, 1, 1).data]
+    }, image.toString('base64'))
+    expect(center).toEqual([255, 0, 0, 255])
+  }
+})

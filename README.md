@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  Explore <b>1,093 scenes from 1,089 films in 74 countries and territories</b> on a hand-drawn globe. See the film frame, find the spot on Google Maps and line up your camera.
+  Explore <b>1,101 scenes from 1,091 films in 74 countries and territories</b> on a hand-drawn globe. See the film frame, find the spot on Google Maps and line up your camera.
 </p>
 
 <p align="center">
@@ -42,7 +42,7 @@ Start with [*Rocky* (1976)](data/world/rocky-1976.json). On the [Philadelphia Mu
 
 Search for [Chicago](http://localhost:4173/#index?q=Chicago) to see the films shot there. Each film lists its stops. Bookmark a stop and choose **Saved here** to get your list for the city. Your bookmarks stay in this browser. Select the city on the globe preview or a scene guide to get back to all its films.
 
-Try [Batman Chicago](http://localhost:4173/#index?q=Batman+Chicago) to find both *Batman Begins* and *The Dark Knight*. If a film shares a name with a city, add the year to find the [movie](http://localhost:4173/#index?q=Chicago+2002).
+Try [Batman Chicago](http://localhost:4173/#index?q=Batman+Chicago) for seven stops from *Batman Begins*, *The Dark Knight* and *The Batman*, including [the Joker at the crossing](data/chicago/the-dark-knight-2008-franklin.json) and [the elevated train at Adams/Wabash](data/chicago/the-batman-2022-adams-wabash.json). If a film shares a name with a city, add the year to find the [movie](http://localhost:4173/#index?q=Chicago+2002).
 
 ### Popular reshoots
 
@@ -84,16 +84,16 @@ Bookmark places you want to try. After the shot, select **Mark as recreated**. T
 
 ## What the catalog contains
 
-Every entry has a location, a description of the moment, an original reading of the shot and a tip on framing it. All 1,093 include sourced cinematography and production credits. These identify the filmmakers and selected companies. They do not establish current copyright ownership. **Pins are starting points.** Exact camera positions have not been verified in the field. Check access and current photography rules before traveling. Some sets have disappeared.
+Every entry has a location, a description of the moment, an original reading of the shot and a tip on framing it. All 1,101 include sourced cinematography and production credits. These identify the filmmakers and selected companies. They do not establish current copyright ownership. **Pins are starting points.** Exact camera positions have not been verified in the field. Check access and current photography rules before traveling. Some sets have disappeared.
 
 | Reference | Coverage |
 | --- | --- |
-| Film images | All 1,093 guides identify a **Film frame** through an archive, shot comparison or film excerpt. [See the evidence for four recent matches](docs/frame-research.md). One linked YouTube preview is excluded from alignment. |
-| Location photos | 95 guides use bundled photos and 998 load photos from their publishers. A few films share a view of the same landmark. The three **Area photo** captions identify broader views. Photos may show a different angle, date or part of the site. |
-| Timing | 564 guides have a sourced scene cue or frame time. A cue can refer to a sequence, and release cuts can differ. |
-| More comparisons | Every guide links to the image sources. 76 also include a `shot` link, sometimes to a different moment at the same venue. |
+| Film images | All 1,101 guides identify a **Film frame** through an archive, shot comparison or film excerpt. [See the evidence for four recent matches](docs/frame-research.md). One linked YouTube preview is excluded from alignment. |
+| Location photos | 95 guides use bundled photos and 1,006 load photos from their publishers. A few films share a view of the same landmark. The three **Area photo** captions identify broader views. Photos may show a different angle, date or part of the site. |
+| Timing | 567 guides have a sourced scene cue or frame time. A cue can refer to a sequence, and release cuts can differ. |
+| More comparisons | Every guide links to the image sources. 79 also include a `shot` link, sometimes to a different moment at the same venue. |
 
-The *Tears of Steel* frame at 00:00:40 is bundled under CC BY 3.0. The other 1,092 film images load over the network from [credited publishers](ATTRIBUTION.md#references-served-by-other-sites). Third-party URLs can change. If a film image fails, use the source link. A failed location photo falls back to a regional map.
+The *Tears of Steel* frame at 00:00:40 is bundled under CC BY 3.0. The other 1,100 film images load over the network from [credited publishers](ATTRIBUTION.md#references-served-by-other-sites). Third-party URLs can change. If a film image fails, use the source link. A failed location photo falls back to a regional map.
 
 ### Finding films from the IMDb Top 250
 
@@ -105,7 +105,7 @@ Try the [steps in Parasite](data/extstreet/parasite-2019.json), [the ferry in Ja
 
 Movie Scenes IRL is free and ad-free. The globe shows a single selected film reference at up to 360 pixels wide alongside the location. The guide shows it at up to 720 pixels wide. The index and saved list use location photos only. The live camera can reuse this reference where the guide permits it. The browser may receive a larger file from its publisher. The app offers no standalone film download.
 
-Run `npm run rights` to review the two images in each guide separately. Of 1,093 guides, one frame has a recorded license and 1,092 require an individual assessment for the intended use. Of the location photos, 1,055 have links to terms or public domain designations and 38 need further review. See [how to interpret the report](COPYRIGHT.md#audit-a-release).
+Run `npm run rights` to review the two images in each guide separately. Of 1,101 guides, one frame has a recorded license and 1,100 require an individual assessment for the intended use. Of the location photos, 1,063 have links to terms or public domain designations and 38 need further review. See [how to interpret the report](COPYRIGHT.md#audit-a-release).
 
 [Report a rights concern](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=copyright.yml) or use the link on the globe or in a guide to include the scene ID. GitHub issues are public. Leave out personal information. The [policy](COPYRIGHT.md) explains removal requests and provides an alternative for viewers without access.
 

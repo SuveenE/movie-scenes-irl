@@ -1,0 +1,50 @@
+{
+  "id": "the-dark-knight-2008-lasalle",
+  "film": "The Dark Knight",
+  "year": 2008,
+  "city": "Chicago",
+  "country": "United States",
+  "credits": {
+    "cinematography": [
+      "Wally Pfister"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "Legendary Pictures",
+      "Syncopy"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q163872",
+      "https://en.wikipedia.org/wiki/The_Dark_Knight"
+    ]
+  },
+  "imdb": "tt0468569",
+  "place": "South LaSalle Street at West Monroe Street",
+  "lat": 41.8807023,
+  "lon": -87.6323281,
+  "scene": "The Joker’s truck flips on LaSalle",
+  "description": "During the pursuit of Harvey Dent’s convoy, Batman sends the Joker’s truck up on end in front of the Chicago Board of Trade.",
+  "analysis": "The rows of streetlamps converge at the base of the tower. For a split second the trailer stands upright on that same line, as if another skyscraper had appeared at street level.",
+  "hint": "From the sidewalk at Monroe, look south along LaSalle. Hold the phone horizontally at waist height. Line up the Board of Trade tower with the gap between the rows of lamps and leave the lower quarter of the frame for the pavement.",
+  "caution": "Stay on the sidewalk. Use the buildings to frame the shot and leave out the stunt.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://filmoblivion.com/2017/05/20/the-dark-knight-2008/",
+  "shot": "https://moviemaps.org/movies/1s#wl",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2pc.5td8db.940.jpg",
+    "source": "https://moviemaps.org/images/2pc",
+    "credit": "© Warner Bros. Pictures",
+    "alt": "A truck stands almost vertical between two rows of streetlights below the illuminated Board of Trade tower.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "credit": "DisneyParksFan at English Wikipedia · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/LaSalle_Street.jpg/500px-LaSalle_Street.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:LaSalle_Street.jpg",
+    "alt": "The Board of Trade tower at the end of South LaSalle Street, framed by tall buildings on both sides.",
+    "note": "This daylight view faces south. The film uses a wider, lower view with more pavement below the tower."
+  }
+}
