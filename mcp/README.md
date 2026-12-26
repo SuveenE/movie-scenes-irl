@@ -27,7 +27,7 @@ The last command prints a JSON configuration with the full paths to Node and the
 }
 ```
 
-Restart the client. Confirm that it lists `search_scenes` and `get_scene`. Run the config command again if you move the repository or change the Node installation.
+Restart the client. Confirm that it lists `search_scenes`, `get_scene` and `search_frame_requests`. Run the config command again if you move the repository or change the Node installation.
 
 ## Find a scene
 
@@ -59,6 +59,16 @@ Pass a result ID to `get_scene`.
 ```
 
 Use `maps` for Google Maps. Append `guide` to your copy of the app's base URL to open the scene. The coordinates identify the location. The exact camera position can vary. Include the framing hint, access cautions and source credits when sharing an itinerary.
+
+## Research a missing frame
+
+Ask “Which films from the IMDb Top 250 still need a comparison? Show me source links for the first five.” Call `search_frame_requests` with the same pagination and chart options as `search_scenes`.
+
+```json
+{ "imdbTop": 250, "limit": 5 }
+```
+
+Use `query` for a title, IMDb ID, year or candidate location. Use `decades` to narrow the release years. Each `requests` entry links to a gallery or trailer. Some include a possible location and its source. Check the exact frame, place and access before using a lead. Open `suggest` to review the prefilled GitHub form and contribute your sources. The server never submits the form.
 
 ## Refresh the data
 

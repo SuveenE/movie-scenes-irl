@@ -40,7 +40,7 @@ Start with [*Rocky* (1976)](data/world/rocky-1976.json). On the [Philadelphia Mu
 
 ### Connect your AI assistant
 
-Open [Developer](http://localhost:4173/#developer) for copyable setup commands or follow the [local MCP guide](mcp/README.md). The read-only server supports `search_scenes` and `get_scene`. It returns camera tips, access notes, map links and credited source pages. Your bookmarks and photos stay in your browser.
+Open [Developer](http://localhost:4173/#developer) for copyable setup commands or follow the [local MCP guide](mcp/README.md). Use `search_scenes` and `get_scene` for camera tips, access notes, map links and credited sources. Use `search_frame_requests` for films that still need a match. All three tools are read-only. Your bookmarks and photos stay in your browser.
 
 ### Plan a trip
 

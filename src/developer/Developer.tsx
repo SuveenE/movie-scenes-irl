@@ -10,7 +10,7 @@ const install = [
   'npm run catalog',
   'npm ci --prefix mcp',
   'npm run --silent --prefix mcp config',
-].join('\n')
+].join(' &&\n')
 
 function Commands() {
   const [status, setStatus] = useState<'copy' | 'copied' | 'manual'>('copy')
@@ -38,7 +38,7 @@ export function Developer() {
     <p>Connect your AI assistant to Movie Scenes IRL with the Model Context Protocol (MCP). Search the atlas and get camera directions, access notes and map links.</p>
     <section>
       <h2>Connect a local client</h2>
-      <p>Use Node.js 22.18 or later and an MCP client that supports local servers over stdio. Run these commands in a new folder.</p>
+      <p>Use Node.js 22.18 or later and an MCP client that supports local servers over stdio. Run these commands in a new folder using Bash or Zsh.</p>
       <Commands />
       <p>The last command prints your configuration. Add the <code>movie-scenes-irl</code> entry to your client’s <code>mcpServers</code> settings, then restart the client.</p>
     </section>
@@ -49,6 +49,7 @@ export function Developer() {
       <dl>
         <dt><code>search_scenes</code></dt><dd>Filter by title, location, decade, ease, photo angle or IMDb rank.</dd>
         <dt><code>get_scene</code></dt><dd>Pass a scene ID to get the guide, map and credited sources.</dd>
+        <dt><code>search_frame_requests</code></dt><dd>Find films that still need a matching shot. Check the linked galleries and trailers for clues.</dd>
       </dl>
       <p>The server reads your local catalog. It has no access to browser saves or camera photos. It returns source links and keeps image files out of tool results.</p>
       <a href={github + '/tree/main/mcp'}>Setup, tool arguments and updates <ArrowUpRight /></a>
