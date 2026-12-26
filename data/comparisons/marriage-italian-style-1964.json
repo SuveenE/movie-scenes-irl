@@ -1,0 +1,47 @@
+{
+  "id": "marriage-italian-style-1964",
+  "imdb": "tt0058335",
+  "film": "Marriage Italian Style",
+  "year": 1964,
+  "lat": 40.836111,
+  "lon": 14.248173,
+  "country": "Italy",
+  "place": "Piazza del Plebiscito",
+  "city": "Naples",
+  "scene": "A taxi across the square",
+  "description": "Filumena rides across the piazza in the opening sequence.",
+  "hint": "Follow the curve of the colonnade from the basilica on the left to its far end on the right.",
+  "analysis": "The sweep of dark columns traces the taxi’s path through the much lighter foreground. The dome marks the start of the curve.",
+  "source": "https://www.lieuxtournage.fr/11982-Mariage-a-l-italienne#snapshot-137603",
+  "cue": {
+    "time": "00:00:32",
+    "source": "https://www.lieuxtournage.fr/11982-Mariage-a-l-italienne#snapshot-137603"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4772-Matrimonio-all-italiana/151632-Namesti@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/11982-Mariage-a-l-italienne#snapshot-137603",
+    "credit": "Marriage Italian Style (1964) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Filumena rides across the piazza in the opening sequence."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4772-Matrimonio-all-italiana/1695758253-2196@thumb.webp",
+    "credit": "Kocourvbotach · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/11982-Mariage-a-l-italienne#snapshot-137603",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Piazza del Plebiscito in Naples."
+  },
+  "credits": {
+    "cinematography": [
+      "Roberto Gerardi"
+    ],
+    "production": [
+      "Compagnia Cinematografica Champion",
+      "Les Films Concordia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marriage_Italian_Style"
+    ]
+  }
+}

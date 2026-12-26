@@ -1,0 +1,48 @@
+{
+  "id": "child-44-2015",
+  "film": "Child 44",
+  "year": 2015,
+  "place": "Anděl station",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.070986,
+  "lon": 14.404149,
+  "scene": "Following Raisa",
+  "description": "Leo follows Raisa into the metro.",
+  "hint": "From a clear spot off the landing, frame a companion between two lights above the crowd. Leave room in front for passing commuters.",
+  "source": "https://movieloci.com/3359-Child-44#snapshot-40528",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2064-Child-44/43640-Eskalatory-v-metru@thumb.webp",
+    "source": "https://movieloci.com/3359-Child-44#snapshot-40528",
+    "credit": "Child 44 (2015) via Movieloci",
+    "alt": "Leo follows Raisa into the metro.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2064-Child-44/1442486713-9@thumb.webp",
+    "source": "https://movieloci.com/3359-Child-44#snapshot-40528",
+    "credit": "JirkaRybka · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Anděl station in Prague."
+  },
+  "imdb": "tt1014763",
+  "cue": {
+    "time": "00:32:43",
+    "source": "https://movieloci.com/3359-Child-44#snapshot-40528"
+  },
+  "analysis": "Two round lights stand out above a mass of dark heads. The crowd fills the gap between them, showing how easily a person could slip out of sight.",
+  "credits": {
+    "cinematography": [
+      "Oliver Wood"
+    ],
+    "production": [
+      "Summit Entertainment",
+      "Worldview Entertainment",
+      "Scott Free Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Child_44_(film)"
+    ]
+  }
+}

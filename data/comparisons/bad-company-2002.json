@@ -1,0 +1,44 @@
+{
+  "id": "bad-company-2002",
+  "film": "Bad Company",
+  "year": 2002,
+  "place": "Malostranské náměstí",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.088158,
+  "lon": 14.403971,
+  "scene": "The antiques shop",
+  "description": "A visitor leaves the antiques shop at night.",
+  "hint": "Look obliquely along the row of lit arches.",
+  "source": "https://movieloci.com/504-Bad-company#snapshot-5421",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/251-Bad-company/5899-Dum-se-starozitnostmi@thumb.webp",
+    "source": "https://movieloci.com/504-Bad-company#snapshot-5421",
+    "credit": "Bad Company (2002) via Movieloci",
+    "alt": "A visitor leaves the antiques shop at night.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/251-Bad-company/1489827000-5756@thumb.webp",
+    "source": "https://movieloci.com/504-Bad-company#snapshot-5421",
+    "credit": "roze · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Malostranské náměstí in Prague."
+  },
+  "imdb": "tt0280486",
+  "analysis": "Each successive arch is larger and brighter as it approaches the near edge of the picture. The shop windows become little pools of warmth on an otherwise blue street.",
+  "credits": {
+    "cinematography": [
+      "Dariusz Wolski"
+    ],
+    "production": [
+      "Touchstone Pictures",
+      "Jerry Bruckheimer Films",
+      "Stillking Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bad_Company_(2002_film)"
+    ]
+  }
+}

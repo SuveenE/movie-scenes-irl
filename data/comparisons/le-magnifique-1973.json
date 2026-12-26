@@ -1,0 +1,51 @@
+{
+  "id": "le-magnifique-1973",
+  "film": "Le Magnifique",
+  "year": 1973,
+  "place": "Place de la Concorde",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.865121,
+  "lon": 2.321484,
+  "scene": "The bowler hat",
+  "description": "The obelisk rises behind the man in the bowler hat.",
+  "hint": "Balance the obelisk on the left with a profile on the right.",
+  "source": "https://movieloci.com/2278-How-to-Destroy-the-Reputation-of-the-Greatest-Secret-Agent#snapshot-26959",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1367-Le-magnifique/26959-Z-kanalu@thumb.webp",
+    "source": "https://movieloci.com/2278-How-to-Destroy-the-Reputation-of-the-Greatest-Secret-Agent#snapshot-26959",
+    "credit": "Le Magnifique (1973) via Movieloci",
+    "alt": "The obelisk rises behind the man in the bowler hat.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1367-Le-magnifique/1375988820-2843@thumb.webp",
+    "source": "https://movieloci.com/2278-How-to-Destroy-the-Reputation-of-the-Greatest-Secret-Agent#snapshot-26959",
+    "credit": "trempík · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place de la Concorde in Paris."
+  },
+  "imdb": "tt0070354",
+  "cue": {
+    "time": "00:05:09",
+    "source": "https://movieloci.com/2278-How-to-Destroy-the-Reputation-of-the-Greatest-Secret-Agent#snapshot-26959"
+  },
+  "analysis": "The obelisk rises in a narrow strip of blue sky at the left. Across the gap a dark bowler hat breaks the skyline at almost the same height, giving the man an imposing presence.",
+  "credits": {
+    "cinematography": [
+      "René Mathelin"
+    ],
+    "production": [
+      "Simar Films",
+      "Les Films Ariane",
+      "Mondex et Cie",
+      "Oceania Produzione Internazionale",
+      "Rizzoli Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Le_Magnifique",
+      "https://fr.wikipedia.org/wiki/Le_Magnifique_%28film%2C_1973%29"
+    ]
+  }
+}

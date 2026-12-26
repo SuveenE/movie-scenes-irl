@@ -1,0 +1,49 @@
+{
+  "id": "stormbreaker-2006",
+  "film": "Stormbreaker",
+  "year": 2006,
+  "place": "The O2",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.503056,
+  "lon": 0.003056,
+  "scene": "A bend in the Thames",
+  "description": "An aerial view follows the Thames around the white dome.",
+  "hint": "Use an approved elevated viewpoint and place the dome just above the river bend.",
+  "source": "https://movieloci.com/70-Stormbreaker#snapshot-352",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/35-Stormbreaker/452-Bila-kopule-ve-meste@thumb.webp",
+    "source": "https://movieloci.com/70-Stormbreaker#snapshot-352",
+    "credit": "Stormbreaker (2006) via Movieloci",
+    "alt": "An aerial view follows the Thames around the white dome.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/35-Stormbreaker/1422625323-4223@thumb.webp",
+    "source": "https://movieloci.com/70-Stormbreaker#snapshot-352",
+    "credit": "Turry · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "The O2 in London."
+  },
+  "imdb": "tt0457495",
+  "cue": {
+    "time": "00:05:45",
+    "source": "https://movieloci.com/70-Stormbreaker#snapshot-352"
+  },
+  "analysis": "The silver bend of the Thames draws an enormous loop through the city. Seen from this high up, the white dome fits neatly inside the bend like a marker on a map.",
+  "credits": {
+    "cinematography": [
+      "Chris Seager"
+    ],
+    "production": [
+      "Moving Picture Company",
+      "Isle of Man Film",
+      "Samuelson Productions",
+      "UK Film Council"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stormbreaker_(film)"
+    ]
+  }
+}

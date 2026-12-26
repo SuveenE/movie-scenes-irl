@@ -1,0 +1,47 @@
+{
+  "id": "the-martian-2015",
+  "film": "The Martian",
+  "year": 2015,
+  "place": "Müpa Budapest",
+  "city": "Budapest",
+  "country": "Hungary",
+  "lat": 47.46946,
+  "lon": 19.071677,
+  "scene": "Help from China",
+  "description": "The space agency offices overlook a city through floor-to-ceiling windows.",
+  "hint": "Place a standing figure against the window on the right. Keep a seated person farther back at the left.",
+  "source": "https://moviemaps.org/movies/3nt#mvr",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1xtx.eh26wa.940.jpg",
+    "credit": "© Twentieth Century Fox Film Corporation and TSG Entertainment Finance LLC",
+    "alt": "The space agency offices overlook a city through floor-to-ceiling windows.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1xtx"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Muveszetek-palotaja-P5120705.jpg/960px-Muveszetek-palotaja-P5120705.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Muveszetek-palotaja-P5120705.jpg",
+    "credit": "Misibacsi at Hungarian Wikipedia",
+    "alt": "Müpa Budapest in Hungary.",
+    "note": "The film shows an interior. The location photo identifies the venue from outside.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "imdb": "tt3659388",
+  "analysis": "The standing figure cuts across a series of pale window panes. Behind her, a seated man fits into the narrow space between two uprights, making the distance between them easy to read.",
+  "credits": {
+    "cinematography": [
+      "Dariusz Wolski"
+    ],
+    "production": [
+      "20th Century Fox",
+      "Scott Free Productions",
+      "Kinberg Genre",
+      "Mid Atlantic Films",
+      "International Traders"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Martian_(film)"
+    ]
+  }
+}

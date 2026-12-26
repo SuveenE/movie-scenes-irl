@@ -1,0 +1,48 @@
+{
+  "id": "colette-2018",
+  "imdb": "tt5437928",
+  "film": "Colette",
+  "year": 2018,
+  "lat": 48.850275,
+  "lon": 2.355172,
+  "country": "France",
+  "place": "Pont de la Tournelle",
+  "city": "Paris",
+  "scene": "A river approach",
+  "description": "A boat travels toward the bridges below Notre-Dame.",
+  "hint": "Face toward the cathedral from the pedestrian side, with its towers left of center.",
+  "analysis": "Two banks draw together at the distant crossing. The boat adds a moving point of scale to the skyline.",
+  "source": "https://movieloci.com/6294-Colette#snapshot-87451",
+  "cue": {
+    "time": "00:24:24",
+    "source": "https://movieloci.com/6294-Colette#snapshot-87451"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3263-Colette/95481-Nabrezi@thumb.webp",
+    "source": "https://movieloci.com/6294-Colette#snapshot-87451",
+    "credit": "Colette (2018) · Movieloci",
+    "kind": "frame",
+    "alt": "A boat travels toward the bridges below Notre-Dame."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3263-Colette/1736290275-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/6294-Colette#snapshot-87451",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Pont de la Tournelle in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Giles Nuttgens"
+    ],
+    "production": [
+      "Number 9 Films",
+      "Killer Films",
+      "Bold Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colette_(2018_film)"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "eurotrip-2004",
+  "film": "EuroTrip",
+  "year": 2004,
+  "place": "Rudolfinum",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.089444,
+  "lon": 14.415278,
+  "scene": "Meeting in Paris",
+  "description": "The group meets on the steps in a scene set in Paris.",
+  "hint": "Center three figures below the middle doors.",
+  "source": "https://movieloci.com/1303-EuroTrip#snapshot-20351",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/633-Eurotrip/20351-Jan-Palach-Square@thumb.webp",
+    "source": "https://movieloci.com/1303-EuroTrip#snapshot-20351",
+    "credit": "EuroTrip (2004) via Movieloci",
+    "alt": "The group meets on the steps in a scene set in Paris.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/633-Eurotrip/1340755579-2243@thumb.webp",
+    "source": "https://movieloci.com/1303-EuroTrip#snapshot-20351",
+    "credit": "Michal_P · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rudolfinum in Prague."
+  },
+  "imdb": "tt0356150",
+  "cue": {
+    "time": "00:28:29",
+    "source": "https://movieloci.com/1303-EuroTrip#snapshot-20351"
+  },
+  "analysis": "The middle of the staircase opens up above the three figures. People sitting along the sides leave a surprisingly clear stage for the meeting, right in the middle of a busy city.",
+  "credits": {
+    "cinematography": [
+      "David Eggby"
+    ],
+    "production": [
+      "The Montecito Picture Company",
+      "Blue Sea Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/EuroTrip"
+    ]
+  }
+}

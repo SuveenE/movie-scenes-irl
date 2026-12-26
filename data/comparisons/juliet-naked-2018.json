@@ -1,0 +1,49 @@
+{
+  "id": "juliet-naked-2018",
+  "film": "Juliet, Naked",
+  "year": 2018,
+  "place": "Euston Road",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.525376,
+  "lon": -0.136446,
+  "scene": "Tucker in London",
+  "description": "Tucker arrives in London.",
+  "hint": "Align the broad steps with the lower edge of the frame.",
+  "source": "https://movieloci.com/5301-Juliet-Naked#snapshot-73476",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2870-Juliet--Naked/79973-Prijezd@thumb.webp",
+    "source": "https://movieloci.com/5301-Juliet-Naked#snapshot-73476",
+    "credit": "Juliet, Naked (2018) via Movieloci",
+    "alt": "Tucker arrives in London.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2870-Juliet--Naked/1671921743-12465@thumb.webp",
+    "source": "https://movieloci.com/5301-Juliet-Naked#snapshot-73476",
+    "credit": "kathy-so · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Euston Road in London."
+  },
+  "imdb": "tt5607096",
+  "cue": {
+    "time": "00:44:20",
+    "source": "https://movieloci.com/5301-Juliet-Naked#snapshot-73476"
+  },
+  "analysis": "The steps run almost the full width of the view beneath a wall of glass. A single person looks particularly small beside the sloping white supports of the entrance.",
+  "credits": {
+    "cinematography": [
+      "Remi Adefarasin"
+    ],
+    "production": [
+      "Rocket Science",
+      "Apatow Productions",
+      "Bona Fide Productions",
+      "Los Angeles Media Fund"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juliet,_Naked_(film)"
+    ]
+  }
+}

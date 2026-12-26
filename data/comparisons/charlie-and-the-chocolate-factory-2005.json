@@ -1,0 +1,50 @@
+{
+  "id": "charlie-and-the-chocolate-factory-2005",
+  "imdb": "tt0367594",
+  "film": "Charlie and the Chocolate Factory",
+  "year": 2005,
+  "lat": 48.404207,
+  "lon": 8.015315,
+  "country": "Germany",
+  "place": "Victor-Kretz-Straße",
+  "city": "Gengenbach",
+  "scene": "Augustus wins a ticket",
+  "description": "The film introduces the town of the first golden ticket winner, passing Gengenbach off as Düsseldorf.",
+  "hint": "Look toward the pointed gate tower with the half-timbered gables on the left.",
+  "analysis": "The repeated triangular roofs build up to the sharp point of the tower. Snow makes the little town look like a model.",
+  "caution": "The film uses a higher viewpoint and adds snow to the scene.",
+  "source": "https://movieloci.com/9643-Charlie-and-the-Chocolate-Factory#snapshot-125247",
+  "cue": {
+    "time": "00:16:53",
+    "source": "https://movieloci.com/9643-Charlie-and-the-Chocolate-Factory#snapshot-125247"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4254-Charlie-and-the-Chocolate-Factory/137732-Dusseldorf@thumb.webp",
+    "source": "https://movieloci.com/9643-Charlie-and-the-Chocolate-Factory#snapshot-125247",
+    "credit": "Charlie and the Chocolate Factory (2005) · Movieloci",
+    "kind": "frame",
+    "alt": "The film introduces the town of the first golden ticket winner, passing Gengenbach off as Düsseldorf."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4254-Charlie-and-the-Chocolate-Factory/1770755188-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/9643-Charlie-and-the-Chocolate-Factory#snapshot-125247",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Victor-Kretz-Straße in Gengenbach."
+  },
+  "credits": {
+    "cinematography": [
+      "Philippe Rousselot"
+    ],
+    "production": [
+      "Village Roadshow Pictures",
+      "The Zanuck Company",
+      "Plan B Entertainment",
+      "Theobald Film Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_and_the_Chocolate_Factory_(film)"
+    ]
+  }
+}

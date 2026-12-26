@@ -1,0 +1,48 @@
+{
+  "id": "paris-2008",
+  "imdb": "tt0869994",
+  "film": "Paris",
+  "year": 2008,
+  "lat": 48.848446,
+  "lon": 2.395554,
+  "country": "France",
+  "place": "Place de la Nation",
+  "city": "Paris",
+  "scene": "On the way to surgery",
+  "description": "Pierre passes the monument on his way to a heart operation.",
+  "hint": "Use a longer lens from the pavement to set the statue between the two columns.",
+  "analysis": "The figure’s outstretched arm breaks the symmetry of the two columns and directs attention beyond the traffic circle.",
+  "source": "https://movieloci.com/7320-Paris#snapshot-99356",
+  "cue": {
+    "time": "01:55:13",
+    "source": "https://movieloci.com/7320-Paris#snapshot-99356"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3586-Paris/108458-Sloup@thumb.webp",
+    "source": "https://movieloci.com/7320-Paris#snapshot-99356",
+    "credit": "Paris (2008) · Movieloci",
+    "kind": "frame",
+    "alt": "Pierre passes the monument on his way to a heart operation."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3586-Paris/1661630669-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/7320-Paris#snapshot-99356",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place de la Nation in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Christophe Beaucarne"
+    ],
+    "production": [
+      "Ce qui me meut",
+      "StudioCanal",
+      "France 2 Cinéma"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paris_(2008_film)"
+    ]
+  }
+}

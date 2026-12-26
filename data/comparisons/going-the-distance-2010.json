@@ -1,0 +1,47 @@
+{
+  "id": "going-the-distance-2010",
+  "film": "Going the Distance",
+  "year": 2010,
+  "place": "Wollman Rink",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.76762,
+  "lon": -73.973709,
+  "scene": "Christmas on ice",
+  "description": "Skaters gather in Central Park at Christmas.",
+  "hint": "Look down on the illuminated ice from the path above the rink.",
+  "source": "https://movieloci.com/5564-Going-the-Distance#snapshot-77270",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2983-Going-the-Distance/83923-Kluziste@thumb.webp",
+    "source": "https://movieloci.com/5564-Going-the-Distance#snapshot-77270",
+    "credit": "Going the Distance (2010) via Movieloci",
+    "alt": "Skaters gather in Central Park at Christmas.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2983-Going-the-Distance/1587358300-7555@thumb.webp",
+    "source": "https://movieloci.com/5564-Going-the-Distance#snapshot-77270",
+    "credit": "PetrJust · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Wollman Rink in New York."
+  },
+  "imdb": "tt1322312",
+  "cue": {
+    "time": "00:54:40",
+    "source": "https://movieloci.com/5564-Going-the-Distance#snapshot-77270"
+  },
+  "analysis": "Rink lights pick out a small oval of ice at the foot of the skyline. The dark trees cut it off from the high windows above, making the skaters seem to have a park of their own.",
+  "credits": {
+    "cinematography": [
+      "Eric Steelberg"
+    ],
+    "production": [
+      "New Line Cinema",
+      "Offspring Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Going_the_Distance_(2010_film)"
+    ]
+  }
+}

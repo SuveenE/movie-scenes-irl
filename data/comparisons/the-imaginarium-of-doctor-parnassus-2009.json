@@ -1,0 +1,49 @@
+{
+  "id": "the-imaginarium-of-doctor-parnassus-2009",
+  "film": "The Imaginarium of Doctor Parnassus",
+  "year": 2009,
+  "place": "Potters Fields Park",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.5041,
+  "lon": -0.078665,
+  "scene": "The Imaginarium at night",
+  "description": "The travelling Imaginarium passes Tower Bridge at night.",
+  "hint": "Look across the park towards the illuminated towers at dusk.",
+  "source": "https://movieloci.com/5005-The-Imaginarium-of-Doctor-Parnassus#snapshot-67393",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2733-The-Imaginarium-of-Doctor-Parnassus/73263-Lunapark@thumb.webp",
+    "source": "https://movieloci.com/5005-The-Imaginarium-of-Doctor-Parnassus#snapshot-67393",
+    "credit": "The Imaginarium of Doctor Parnassus (2009) via Movieloci",
+    "alt": "The travelling Imaginarium passes Tower Bridge at night.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2733-The-Imaginarium-of-Doctor-Parnassus/1729953914-5245@thumb.webp",
+    "source": "https://movieloci.com/5005-The-Imaginarium-of-Doctor-Parnassus#snapshot-67393",
+    "credit": "ladak1 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Potters Fields Park in London."
+  },
+  "imdb": "tt1054606",
+  "cue": {
+    "time": "00:09:34",
+    "source": "https://movieloci.com/5005-The-Imaginarium-of-Doctor-Parnassus#snapshot-67393"
+  },
+  "analysis": "The warm metalwork at the left reaches almost the full height of the frame. Across the dark opening beside it, the cool white towers of the bridge look like another illuminated attraction.",
+  "credits": {
+    "cinematography": [
+      "Nicola Pecorini"
+    ],
+    "production": [
+      "Davis Films",
+      "Infinity Features",
+      "Poo Poo Pictures",
+      "Telefilm Canada"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Imaginarium_of_Doctor_Parnassus"
+    ]
+  }
+}

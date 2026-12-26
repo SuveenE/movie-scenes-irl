@@ -1,0 +1,45 @@
+{
+  "id": "spider-man-2-2004",
+  "film": "Spider-Man 2",
+  "year": 2004,
+  "place": "First Congregational Church",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.064013,
+  "lon": -118.284925,
+  "scene": "The wedding mirror",
+  "description": "Mary Jane sees herself in a white dress in a tall mirror.",
+  "hint": "Use a mirror at home. Shoot over the right shoulder and keep the reflected face in the left half.",
+  "source": "https://moviemaps.org/movies/p2#jff",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1fkp.cjgact.940.jpg",
+    "credit": "© Columbia Pictures Industries, Inc.",
+    "alt": "Mary Jane sees herself in a white dress in a tall mirror.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1fkp"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/First_Congregational_Church_%28Los_Angeles%29_%281a%29.jpg/960px-First_Congregational_Church_%28Los_Angeles%29_%281a%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:First_Congregational_Church_(Los_Angeles)_(1a).jpg",
+    "credit": "Chris06",
+    "alt": "First Congregational Church in United States.",
+    "note": "The film shows an interior. The location photo identifies the venue from outside.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "imdb": "tt0316654",
+  "analysis": "The dark rim of the mirror outlines Mary Jane in her wedding dress. Her shoulder fills the opposite corner, letting us study both her posture and the expression she sees.",
+  "credits": {
+    "cinematography": [
+      "Bill Pope"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Marvel Enterprises",
+      "Laura Ziskin Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spider-Man_2"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "jupiter-s-thigh-1980",
+  "film": "Jupiter's Thigh",
+  "year": 1980,
+  "place": "Place Jules Joffrin",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.892482,
+  "lon": 2.344535,
+  "scene": "The inspector’s wedding",
+  "description": "Inspector Tanquerelle heads to her wedding.",
+  "hint": "Center the wrought-iron doors between the stone columns.",
+  "source": "https://movieloci.com/2883-Jupiter-s-Thigh#snapshot-34610",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1778-On-a-vole-la-cuisse-de-Jupiter/37110-Svatebni-obrad@thumb.webp",
+    "source": "https://movieloci.com/2883-Jupiter-s-Thigh#snapshot-34610",
+    "credit": "Jupiter's Thigh (1980) via Movieloci",
+    "alt": "Inspector Tanquerelle heads to her wedding.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1778-On-a-vole-la-cuisse-de-Jupiter/1479060521-20@thumb.webp",
+    "source": "https://movieloci.com/2883-Jupiter-s-Thigh#snapshot-34610",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place Jules Joffrin in Paris."
+  },
+  "imdb": "tt0081276",
+  "cue": {
+    "time": "00:01:29",
+    "source": "https://movieloci.com/2883-Jupiter-s-Thigh#snapshot-34610"
+  },
+  "analysis": "Warm patches of light fall on the stone piers between the iron doors. The closed gates let us glimpse just enough of the entrance to watch for the wedding party’s appearance.",
+  "credits": {
+    "cinematography": [
+      "Jean-Paul Schwartz"
+    ],
+    "production": [
+      "Les Films Ariane",
+      "Mondex Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1962929",
+      "https://en.wikipedia.org/wiki/Jupiter's_Thigh",
+      "https://fr.wikipedia.org/wiki/On_a_vol%C3%A9_la_cuisse_de_Jupiter"
+    ]
+  }
+}

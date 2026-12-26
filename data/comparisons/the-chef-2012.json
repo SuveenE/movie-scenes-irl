@@ -1,0 +1,47 @@
+{
+  "id": "the-chef-2012",
+  "imdb": "tt1911553",
+  "film": "The Chef",
+  "year": 2012,
+  "lat": 48.846894,
+  "lon": 2.345428,
+  "country": "France",
+  "place": "Place du Panthéon",
+  "city": "Paris",
+  "scene": "Time for his daughter",
+  "description": "Alexandre puts the kitchen aside to take an interest in his daughter’s studies.",
+  "hint": "From the broad pavement, keep the Panthéon wall to the right and the distant tower near center.",
+  "analysis": "The immense blank wall on the right funnels attention toward a small, busy street at the far end.",
+  "source": "https://movieloci.com/7570-Le-Chef#snapshot-103663",
+  "cue": {
+    "time": "01:08:23",
+    "source": "https://movieloci.com/7570-Le-Chef#snapshot-103663"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3674-Comme-un-chef/113356-Obhajoba@thumb.webp",
+    "source": "https://movieloci.com/7570-Le-Chef#snapshot-103663",
+    "credit": "The Chef (2012) · Movieloci",
+    "kind": "frame",
+    "alt": "Alexandre puts the kitchen aside to take an interest in his daughter’s studies."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3674-Comme-un-chef/1735835545-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/7570-Le-Chef#snapshot-103663",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place du Panthéon in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Robert Fraisse"
+    ],
+    "production": [
+      "Gaumont"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2627558",
+      "https://en.wikipedia.org/wiki/The_Chef_(film)"
+    ]
+  }
+}

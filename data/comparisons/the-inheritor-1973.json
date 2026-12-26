@@ -1,0 +1,50 @@
+{
+  "id": "the-inheritor-1973",
+  "imdb": "tt0068724",
+  "film": "The Inheritor",
+  "year": 1973,
+  "lat": 46.20494,
+  "lon": 6.150979,
+  "country": "Switzerland",
+  "place": "Promenade du Lac",
+  "city": "Geneva",
+  "scene": "A dash to the phone",
+  "description": "The detective hurries to call Bart from the lakeside.",
+  "hint": "Place a tree trunk in the center and catch a walker in the bright gap to its right.",
+  "analysis": "The trunk divides the running man from his destination. Dark leaves make the light on the water almost dazzling.",
+  "source": "https://movieloci.com/7895-The-Inheritor#snapshot-106792",
+  "cue": {
+    "time": "00:47:43",
+    "source": "https://movieloci.com/7895-The-Inheritor#snapshot-106792"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3783-L-Heritier/116890-Le-detective-prive@thumb.webp",
+    "source": "https://movieloci.com/7895-The-Inheritor#snapshot-106792",
+    "credit": "The Inheritor (1973) · Movieloci",
+    "kind": "frame",
+    "alt": "The detective hurries to call Bart from the lakeside."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3783-L-Heritier/1699189289-870@thumb.webp",
+    "credit": "jised · Movieloci",
+    "source": "https://movieloci.com/7895-The-Inheritor#snapshot-106792",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Promenade du Lac in Geneva."
+  },
+  "credits": {
+    "cinematography": [
+      "Jean Penzer"
+    ],
+    "production": [
+      "Président Films",
+      "Euro International Films",
+      "Cinétel"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3203932",
+      "https://en.wikipedia.org/wiki/The_Inheritor",
+      "https://fr.wikipedia.org/wiki/L%27H%C3%A9ritier"
+    ]
+  }
+}

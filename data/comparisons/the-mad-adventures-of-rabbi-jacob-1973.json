@@ -1,0 +1,46 @@
+{
+  "id": "the-mad-adventures-of-rabbi-jacob-1973",
+  "imdb": "tt0069747",
+  "film": "The Mad Adventures of Rabbi Jacob",
+  "year": 1973,
+  "lat": 48.853952,
+  "lon": 2.333134,
+  "country": "France",
+  "place": "Boulevard Saint-Germain",
+  "city": "Paris",
+  "scene": "The café abduction",
+  "description": "Farès finds Slimane at a crowded café on the boulevard.",
+  "hint": "Aim along the pavement with the awning across the upper right and the tables receding behind a walker.",
+  "analysis": "Repeated pale chairs give the terrace a leisurely rhythm. The dark suit moving past them introduces a sudden urgency.",
+  "source": "https://www.lieuxtournage.fr/5443-Les-aventures-de-Rabbi-Jacob#snapshot-74711",
+  "cue": {
+    "time": "00:13:14",
+    "source": "https://www.lieuxtournage.fr/5443-Les-aventures-de-Rabbi-Jacob#snapshot-74711"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2927-Les-aventures-de-Rabbi-Jacob/81216-Restaurace---unos@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/5443-Les-aventures-de-Rabbi-Jacob#snapshot-74711",
+    "credit": "The Mad Adventures of Rabbi Jacob (1973) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Farès finds Slimane at a crowded café on the boulevard."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2927-Les-aventures-de-Rabbi-Jacob/1735751250-20@thumb.webp",
+    "credit": "Steev · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/5443-Les-aventures-de-Rabbi-Jacob#snapshot-74711",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Boulevard Saint-Germain in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Henri Decaë"
+    ],
+    "production": [
+      "SNC"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Mad_Adventures_of_Rabbi_Jacob"
+    ]
+  }
+}

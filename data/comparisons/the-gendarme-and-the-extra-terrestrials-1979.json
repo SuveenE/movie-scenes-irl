@@ -1,0 +1,49 @@
+{
+  "id": "the-gendarme-and-the-extra-terrestrials-1979",
+  "imdb": "tt0079200",
+  "film": "The Gendarme and the Extra-Terrestrials",
+  "year": 1979,
+  "lat": 43.269461,
+  "lon": 6.635506,
+  "country": "France",
+  "place": "Former gendarmerie, Place Blanqui",
+  "city": "Saint-Tropez",
+  "scene": "An unexpected departure",
+  "description": "Madame Cruchot leaves the station with two unintended passengers.",
+  "hint": "View the museum obliquely with the long sign running in from the left and the vehicle at the lower right.",
+  "analysis": "The diagonal lettering sends the eye toward the gendarmes as they emerge. A cropped car in front narrows their escape route.",
+  "source": "https://www.lieuxtournage.fr/1989-Le-Gendarme-et-les-extra-terrestres#snapshot-105446",
+  "cue": {
+    "time": "00:00:59",
+    "source": "https://www.lieuxtournage.fr/1989-Le-Gendarme-et-les-extra-terrestres#snapshot-105446"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1145-Le-Gendarme-et-les-extra-terrestres/115306-Pani-Cruchotova-odjizdi@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/1989-Le-Gendarme-et-les-extra-terrestres#snapshot-105446",
+    "credit": "The Gendarme and the Extra-Terrestrials (1979) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Madame Cruchot leaves the station with two unintended passengers."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1145-Le-Gendarme-et-les-extra-terrestres/1756587669-9941@thumb.webp",
+    "credit": "Mário · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/1989-Le-Gendarme-et-les-extra-terrestres#snapshot-105446",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Former gendarmerie, Place Blanqui in Saint-Tropez."
+  },
+  "credits": {
+    "cinematography": [
+      "Didier Tarot",
+      "Marcel Grignon"
+    ],
+    "production": [
+      "Société nouvelle de cinématographie"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q136734",
+      "https://en.wikipedia.org/wiki/The_Gendarme_and_the_Extra-Terrestrials",
+      "https://fr.wikipedia.org/wiki/Le_Gendarme_et_les_Extraterrestres"
+    ]
+  }
+}

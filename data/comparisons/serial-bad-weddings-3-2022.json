@@ -1,0 +1,47 @@
+{
+  "id": "serial-bad-weddings-3-2022",
+  "imdb": "tt10405142",
+  "film": "Serial (Bad) Weddings 3",
+  "year": 2022,
+  "lat": 47.318357,
+  "lon": 0.406146,
+  "country": "France",
+  "place": "Pont de Langeais",
+  "city": "Langeais",
+  "scene": "A family gathering by the Loire",
+  "description": "The river crossing establishes the setting for the families’ visit.",
+  "hint": "From the riverbank, aim along the deck toward the nearest pair of stone towers.",
+  "analysis": "The dark bridge cuts diagonally across the bright water. Its reflection extends the nearest tower down into the river.",
+  "source": "https://movieloci.com/10148-Serial-Bad-Weddings-3#snapshot-128216",
+  "cue": {
+    "time": "00:54:13",
+    "source": "https://movieloci.com/10148-Serial-Bad-Weddings-3#snapshot-128216"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4421-Qu-est-ce-qu-on-a-tous-fait-au-Bon-Dieu-/141037-Most@thumb.webp",
+    "source": "https://movieloci.com/10148-Serial-Bad-Weddings-3#snapshot-128216",
+    "credit": "Serial (Bad) Weddings 3 (2022) · Movieloci",
+    "kind": "frame",
+    "alt": "The river crossing establishes the setting for the families’ visit."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4421-Qu-est-ce-qu-on-a-tous-fait-au-Bon-Dieu-/1754419148-9941@thumb.webp",
+    "credit": "Mário · Movieloci",
+    "source": "https://movieloci.com/10148-Serial-Bad-Weddings-3#snapshot-128216",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Pont de Langeais in Langeais."
+  },
+  "credits": {
+    "cinematography": [
+      "Christian Abomnes"
+    ],
+    "production": [
+      "TF1"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q104370184",
+      "https://fr.wikipedia.org/wiki/Qu%27est-ce_qu%27on_a_tous_fait_au_Bon_Dieu_%3F"
+    ]
+  }
+}

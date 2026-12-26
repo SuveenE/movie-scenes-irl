@@ -1,0 +1,49 @@
+{
+  "id": "thelma-louise-1991",
+  "film": "Thelma & Louise",
+  "year": 1991,
+  "place": "Vagabond Inn, South Figueroa Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.02428,
+  "lon": -118.279227,
+  "scene": "Waiting for Louise",
+  "description": "Jimmy waits at the motel for Louise.",
+  "hint": "With permission, shoot across the pool toward the balcony.",
+  "source": "https://movieloci.com/3165-Thelma-amp-Louise#snapshot-37651",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1930-Thelma--amp--Louise/40520-Motel-in-Oklahoma@thumb.webp",
+    "source": "https://movieloci.com/3165-Thelma-amp-Louise#snapshot-37651",
+    "credit": "Thelma & Louise (1991) via Movieloci",
+    "alt": "Jimmy waits at the motel for Louise.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1930-Thelma--amp--Louise/1586083359-3884@thumb.webp",
+    "source": "https://movieloci.com/3165-Thelma-amp-Louise#snapshot-37651",
+    "credit": "MrLocation · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Vagabond Inn, South Figueroa Street in Los Angeles."
+  },
+  "imdb": "tt0103074",
+  "cue": {
+    "time": "01:03:56",
+    "source": "https://movieloci.com/3165-Thelma-amp-Louise#snapshot-37651"
+  },
+  "analysis": "The pool stretches between us and the motel rooms like a strip of empty space. Waiting takes on a length of its own as we search the long balcony for a sign of movement.",
+  "credits": {
+    "cinematography": [
+      "Adrian Biddle"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer",
+      "Pathé Entertainment",
+      "Percy Main Productions",
+      "Star Partners III Ltd."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thelma_&_Louise"
+    ]
+  }
+}

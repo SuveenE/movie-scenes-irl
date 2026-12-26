@@ -1,0 +1,47 @@
+{
+  "id": "k-pax-2001",
+  "film": "K-PAX",
+  "year": 2001,
+  "place": "Hayden Planetarium",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.78224,
+  "lon": -73.972739,
+  "scene": "A visit to the planetarium",
+  "description": "Prot and Powell approach the planetarium.",
+  "hint": "Center the sphere within the glass walls after dark.",
+  "source": "https://movieloci.com/3363-K-PAX#snapshot-40573",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2068-K-PAX-/43698-A-Planetarium@thumb.webp",
+    "source": "https://movieloci.com/3363-K-PAX#snapshot-40573",
+    "credit": "K-PAX (2001) via Movieloci",
+    "alt": "Prot and Powell approach the planetarium.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2068-K-PAX-/1461787433-2196@thumb.webp",
+    "source": "https://movieloci.com/3363-K-PAX#snapshot-40573",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Hayden Planetarium in New York."
+  },
+  "imdb": "tt0272152",
+  "cue": {
+    "time": "00:36:30",
+    "source": "https://movieloci.com/3363-K-PAX#snapshot-40573"
+  },
+  "analysis": "Cool blue light outlines the great sphere inside its glass box. The thin straight lines of the building are barely visible at night, so the planetarium seems to float above the entrance.",
+  "credits": {
+    "cinematography": [
+      "John Mathieson"
+    ],
+    "production": [
+      "Intermedia Films",
+      "Lawrence Gordon Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/K-PAX"
+    ]
+  }
+}

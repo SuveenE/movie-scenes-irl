@@ -1,0 +1,46 @@
+{
+  "id": "little-boy-lost-1953",
+  "imdb": "tt0046003",
+  "film": "Little Boy Lost",
+  "year": 1953,
+  "lat": 48.863766,
+  "lon": 2.314483,
+  "country": "France",
+  "place": "Pont Alexandre III",
+  "city": "Paris",
+  "scene": "Bill crosses the Seine",
+  "description": "Bill walks beside the ornate railings of the bridge.",
+  "hint": "Fit a single lamp on the left and a bronze ornament behind a walker on the right.",
+  "analysis": "The lamp, the sculpture and the walker become three silhouettes at different scales. Mist softens everything across the river.",
+  "source": "https://www.lieuxtournage.fr/7198-Le-petit-garcon-perdu#snapshot-97456",
+  "cue": {
+    "time": "00:18:18",
+    "source": "https://www.lieuxtournage.fr/7198-Le-petit-garcon-perdu#snapshot-97456"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3539-Little-boy-lost/97456-Bill-traverse-le-pont-Alexandre-III@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/7198-Le-petit-garcon-perdu#snapshot-97456",
+    "credit": "Little Boy Lost (1953) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Bill walks beside the ornate railings of the bridge."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3539-Little-boy-lost/1583261133-9780@thumb.webp",
+    "credit": "allec · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/7198-Le-petit-garcon-perdu#snapshot-97456",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Pont Alexandre III in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "George Barnes"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Little_Boy_Lost_(1953_film)"
+    ]
+  }
+}

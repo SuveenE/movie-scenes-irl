@@ -1,0 +1,45 @@
+{
+  "id": "get-out-2017",
+  "film": "Get Out",
+  "year": 2017,
+  "place": "Barton Academy",
+  "city": "Mobile",
+  "country": "United States",
+  "lat": 30.688389,
+  "lon": -88.047827,
+  "scene": "The basement",
+  "description": "Chris wakes up in a chair in the Armitage basement.",
+  "hint": "Recreate the set in an accessible room with a chair in the center and matching lamps at the outer edges.",
+  "source": "https://moviemaps.org/movies/35l#ds4",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/16uh.3diabn.940.jpg",
+    "credit": "© Universal Studios",
+    "alt": "Chris wakes up in a chair in the Armitage basement.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/16uh"
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Barton_Academy_by_Highsmith.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Barton_Academy_by_Highsmith.jpg",
+    "credit": "Carol M. Highsmith · Public domain",
+    "alt": "Barton Academy in United States.",
+    "note": "The film shows an interior. The location photo identifies the venue from outside.",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "imdb": "tt5052448",
+  "analysis": "A lamp on each side balances the room around Chris’s chair. That almost perfect symmetry makes every object seem carefully positioned for what will happen to him.",
+  "credits": {
+    "cinematography": [
+      "Toby Oliver"
+    ],
+    "production": [
+      "Blumhouse Productions",
+      "QC Entertainment",
+      "Monkeypaw Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Get_Out"
+    ]
+  }
+}

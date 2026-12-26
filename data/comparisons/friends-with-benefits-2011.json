@@ -1,0 +1,49 @@
+{
+  "id": "friends-with-benefits-2011",
+  "film": "Friends with Benefits",
+  "year": 2011,
+  "place": "Times Square",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.758895,
+  "lon": -73.985131,
+  "scene": "The flash mob",
+  "description": "A flash mob fills the square on Dylan’s visit.",
+  "hint": "Look across the crowd toward the brightest screens.",
+  "source": "https://movieloci.com/2795-Friends-with-Benefits#snapshot-33418",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1718-Friends-with-Benefits/35587-Flash-Mob@thumb.webp",
+    "source": "https://movieloci.com/2795-Friends-with-Benefits#snapshot-33418",
+    "credit": "Friends with Benefits (2011) via Movieloci",
+    "alt": "A flash mob fills the square on Dylan’s visit.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1718-Friends-with-Benefits/1461786498-2196@thumb.webp",
+    "source": "https://movieloci.com/2795-Friends-with-Benefits#snapshot-33418",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Times Square in New York."
+  },
+  "imdb": "tt1632708",
+  "cue": {
+    "time": "00:17:09",
+    "source": "https://movieloci.com/2795-Friends-with-Benefits#snapshot-33418"
+  },
+  "analysis": "Hundreds of raised arms repeat the same gesture beneath a row of glowing advertisements. For a moment the crowd has a pattern of its own, clear enough to compete with the signs.",
+  "credits": {
+    "cinematography": [
+      "Michael Grady"
+    ],
+    "production": [
+      "Screen Gems",
+      "Castle Rock Entertainment",
+      "Olive Bridge Entertainment",
+      "Zucker Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Friends_with_Benefits_(film)"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "yves-saint-laurent-2014",
+  "imdb": "tt2707858",
+  "film": "Yves Saint Laurent",
+  "year": 2014,
+  "lat": 48.850891,
+  "lon": 2.355508,
+  "country": "France",
+  "place": "Pont de la Tournelle",
+  "city": "Paris",
+  "scene": "Across the Seine with Pierre",
+  "description": "Yves and Pierre walk across the bridge against the silhouette of Notre-Dame.",
+  "hint": "Look along the parapet and catch two walkers just left of the towers.",
+  "analysis": "The level stone rail cuts the view in two. Dark overlapping coats make the pair read as one silhouette.",
+  "source": "https://movieloci.com/7325-Yves-Saint-Laurent#snapshot-99348",
+  "cue": {
+    "time": "00:23:05",
+    "source": "https://movieloci.com/7325-Yves-Saint-Laurent#snapshot-99348"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3587-Yves-Saint-Laurent/108433-Venku@thumb.webp",
+    "source": "https://movieloci.com/7325-Yves-Saint-Laurent#snapshot-99348",
+    "credit": "Yves Saint Laurent (2014) · Movieloci",
+    "kind": "frame",
+    "alt": "Yves and Pierre walk across the bridge against the silhouette of Notre-Dame."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3587-Yves-Saint-Laurent/1735762758-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/7325-Yves-Saint-Laurent#snapshot-99348",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Pont de la Tournelle in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Thomas Hardmeier"
+    ],
+    "production": [
+      "WY Productions",
+      "SND Films",
+      "Cinéfrance 1888",
+      "Hérodiade",
+      "uMedia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yves_Saint_Laurent_(film)"
+    ]
+  }
+}

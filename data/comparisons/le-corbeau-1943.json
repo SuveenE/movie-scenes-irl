@@ -1,0 +1,48 @@
+{
+  "id": "le-corbeau-1943",
+  "imdb": "tt0035753",
+  "film": "Le Corbeau",
+  "year": 1943,
+  "lat": 48.77772,
+  "lon": 1.80691,
+  "country": "France",
+  "place": "Montfort-l’Amaury Cemetery",
+  "city": "Montfort-l’Amaury",
+  "scene": "François’s burial",
+  "description": "The cemetery stands in for the burial ground of Saint-Robin.",
+  "hint": "From the entrance, use the dark edges of an arch to enclose the chapel roof and trees.",
+  "analysis": "The dark arch blocks out much of the daylight. Its outline makes the cemetery feel like a world apart.",
+  "caution": "Respect mourners and avoid identifiable graves or services.",
+  "filesOnly": true,
+  "source": "https://www.lieuxtournage.fr/7169-Le-Corbeau#snapshot-96831",
+  "cue": {
+    "time": "00:01:29",
+    "source": "https://www.lieuxtournage.fr/7169-Le-Corbeau#snapshot-96831"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3534-Le-Corbeau/105613-Interieur-du-cimetiere-de-Saint-Robin@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/7169-Le-Corbeau#snapshot-96831",
+    "credit": "Le Corbeau (1943) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "The cemetery stands in for the burial ground of Saint-Robin."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3534-Le-Corbeau/1582365402-9780@thumb.webp",
+    "credit": "allec · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/7169-Le-Corbeau#snapshot-96831",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Montfort-l’Amaury Cemetery in Montfort-l’Amaury."
+  },
+  "credits": {
+    "cinematography": [
+      "Nicolas Hayer"
+    ],
+    "production": [
+      "Continental Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Le_Corbeau"
+    ]
+  }
+}

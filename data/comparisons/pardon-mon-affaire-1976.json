@@ -1,0 +1,47 @@
+{
+  "id": "pardon-mon-affaire-1976",
+  "imdb": "tt0076852",
+  "film": "Pardon Mon Affaire",
+  "year": 1976,
+  "lat": 48.846409,
+  "lon": 2.345357,
+  "country": "France",
+  "place": "Place du Panthéon",
+  "city": "Paris",
+  "scene": "Graduation day",
+  "description": "Martha celebrates her graduation outside the columned entrance.",
+  "hint": "Set the doorway left of center and stage the embrace nearer the camera on the right.",
+  "analysis": "The formal procession of columns makes the sudden diagonal of the lifted legs feel especially exuberant.",
+  "source": "https://movieloci.com/7667-Pardon-Mon-Affaire#snapshot-127743",
+  "cue": {
+    "time": "01:19:45",
+    "source": "https://movieloci.com/7667-Pardon-Mon-Affaire#snapshot-127743"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3711-Un-elephant-ca-trompe-enormement/140515-Skola@thumb.webp",
+    "source": "https://movieloci.com/7667-Pardon-Mon-Affaire#snapshot-127743",
+    "credit": "Pardon Mon Affaire (1976) · Movieloci",
+    "kind": "frame",
+    "alt": "Martha celebrates her graduation outside the columned entrance."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3711-Un-elephant-ca-trompe-enormement/1735835335-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/7667-Pardon-Mon-Affaire#snapshot-127743",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place du Panthéon in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "René Mathelin"
+    ],
+    "production": [
+      "Gaumont International",
+      "La Guéville"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pardon_Mon_Affaire"
+    ]
+  }
+}

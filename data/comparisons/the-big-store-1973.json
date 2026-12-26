@@ -1,0 +1,49 @@
+{
+  "id": "the-big-store-1973",
+  "imdb": "tt0070128",
+  "film": "The Big Store",
+  "year": 1973,
+  "lat": 48.787002,
+  "lon": 2.227617,
+  "country": "France",
+  "place": "Rue de la Station shopping arcade",
+  "city": "Meudon",
+  "scene": "The flying crate",
+  "description": "Jean sends a crate of bottles down the covered passage toward the shop.",
+  "hint": "From the entrance, line up the ceiling lights down the center and place a person in red well to the left.",
+  "analysis": "The low angle leaves the floor unusually prominent, giving the eye a clear route to follow the crate.",
+  "caution": "Ask the arcade operator before setting up a photograph.",
+  "source": "https://www.lieuxtournage.fr/5375-Le-grand-bazar#snapshot-96273",
+  "cue": {
+    "time": "00:17:20",
+    "source": "https://www.lieuxtournage.fr/5375-Le-grand-bazar#snapshot-96273"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2891-Le-grand-bazar/105020-Predavka-mleka-2@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/5375-Le-grand-bazar#snapshot-96273",
+    "credit": "The Big Store (1973) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Jean sends a crate of bottles down the covered passage toward the shop."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2891-Le-grand-bazar/1581209397-3624@thumb.webp",
+    "credit": "Snappy · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/5375-Le-grand-bazar#snapshot-96273",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rue de la Station shopping arcade in Meudon."
+  },
+  "credits": {
+    "cinematography": [
+      "Paul Bonis"
+    ],
+    "production": [
+      "Les Films Christian Fechner"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q612847",
+      "https://en.wikipedia.org/wiki/The_Big_Store_(1973_film)",
+      "https://fr.wikipedia.org/wiki/Le_Grand_Bazar"
+    ]
+  }
+}

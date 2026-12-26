@@ -1,0 +1,48 @@
+{
+  "id": "charlotte-gray-2001",
+  "film": "Charlotte Gray",
+  "year": 2001,
+  "place": "Glenfinnan Viaduct",
+  "city": "Glenfinnan",
+  "country": "United Kingdom",
+  "lat": 56.876389,
+  "lon": -5.431389,
+  "scene": "Charlotte’s journey",
+  "description": "Charlotte’s train bends around the hillside.",
+  "hint": "From the marked viewpoint, let the viaduct sweep toward the loch.",
+  "source": "https://movieloci.com/1596-Charlotte-Gray#snapshot-18746",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/882-Charlotte-Gray/19242-Viadukt-na-ceste-do-Londyna@thumb.webp",
+    "source": "https://movieloci.com/1596-Charlotte-Gray#snapshot-18746",
+    "credit": "Charlotte Gray (2001) via Movieloci",
+    "alt": "Charlotte’s train bends around the hillside.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/882-Charlotte-Gray/1765378759-16362@thumb.webp",
+    "source": "https://movieloci.com/1596-Charlotte-Gray#snapshot-18746",
+    "credit": "Mach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Glenfinnan Viaduct in Glenfinnan."
+  },
+  "imdb": "tt0245046",
+  "cue": {
+    "time": "00:02:16",
+    "source": "https://movieloci.com/1596-Charlotte-Gray#snapshot-18746"
+  },
+  "analysis": "The train draws a dark curve across the green hillside with a thin trail of white steam behind it. The loch opens up beyond the arches, giving the journey a direction and a distance.",
+  "credits": {
+    "cinematography": [
+      "Dion Beebe"
+    ],
+    "production": [
+      "FilmFour",
+      "Senator Film",
+      "Ecosse Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlotte_Gray_(film)"
+    ]
+  }
+}

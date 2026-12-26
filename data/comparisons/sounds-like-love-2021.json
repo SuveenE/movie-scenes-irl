@@ -1,0 +1,46 @@
+{
+  "id": "sounds-like-love-2021",
+  "imdb": "tt11698662",
+  "film": "Sounds Like Love",
+  "year": 2021,
+  "lat": 48.855741,
+  "lon": 2.342399,
+  "country": "France",
+  "place": "Quai des Orfèvres",
+  "city": "Paris",
+  "scene": "A pause by the Seine",
+  "description": "A woman in an orange coat looks across the river.",
+  "hint": "From the upper pavement, place your companion near the left edge against the pale buildings opposite.",
+  "analysis": "The vivid coat interrupts long horizontal bands of stone and water. The empty space to her right gives her gaze room to travel.",
+  "source": "https://movieloci.com/8834-Sounds-Like-Love#snapshot-121241",
+  "cue": {
+    "time": "01:50:05",
+    "source": "https://movieloci.com/8834-Sounds-Like-Love#snapshot-121241"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4044-Fuimos-canciones/121241-Pohled-pres-reku@thumb.webp",
+    "source": "https://movieloci.com/8834-Sounds-Like-Love#snapshot-121241",
+    "credit": "Sounds Like Love (2021) · Movieloci",
+    "kind": "frame",
+    "alt": "A woman in an orange coat looks across the river."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4044-Fuimos-canciones/1736027702-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/8834-Sounds-Like-Love#snapshot-121241",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Quai des Orfèvres in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Pau Castejón Úbeda"
+    ],
+    "production": [
+      "Zeta Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sounds_Like_Love_(film)"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "extraction-2-2023",
+  "imdb": "tt12263384",
+  "film": "Extraction 2",
+  "year": 2023,
+  "lat": 50.359325,
+  "lon": 13.697355,
+  "country": "Czechia",
+  "place": "Boženy Němcové street",
+  "city": "Postoloprty",
+  "scene": "The brothers at war",
+  "description": "Armed men advance through a smoke-filled lane in the Radiani brothers’ past.",
+  "hint": "From the public street, line up the roof on the left with the distant spire. Keep the open end of the street in the centre.",
+  "analysis": "Smoke turns the background a flat grey, leaving the men in near silhouette. The low roof on the left pushes attention toward the narrow opening ahead.",
+  "caution": "The ruins and smoke are part of the film setting. Stay clear of private yards.",
+  "source": "https://movieloci.com/11719-Extraction-2#snapshot-136519",
+  "cue": {
+    "time": "00:18:21",
+    "source": "https://movieloci.com/11719-Extraction-2#snapshot-136519"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4713-Extraction-2/150475-Nagazi@thumb.webp",
+    "source": "https://movieloci.com/11719-Extraction-2#snapshot-136519",
+    "credit": "Extraction 2 (2023) · Movieloci",
+    "kind": "frame",
+    "alt": "Armed men advance through a smoke-filled lane in the Radiani brothers’ past."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4713-Extraction-2/1694932015-9267@thumb.webp",
+    "credit": "Cholerik · Movieloci",
+    "source": "https://movieloci.com/11719-Extraction-2#snapshot-136519",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Boženy Němcové street in Postoloprty."
+  },
+  "credits": {
+    "cinematography": [
+      "Greg Baldi"
+    ],
+    "production": [
+      "Wild State",
+      "AGBO",
+      "T.G.I.M. Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Extraction_2"
+    ]
+  }
+}

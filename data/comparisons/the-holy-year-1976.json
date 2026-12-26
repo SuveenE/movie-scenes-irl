@@ -1,0 +1,49 @@
+{
+  "id": "the-holy-year-1976",
+  "imdb": "tt0074146",
+  "film": "The Holy Year",
+  "year": 1976,
+  "lat": 48.855892,
+  "lon": 2.342668,
+  "country": "France",
+  "place": "Rue de Harlay",
+  "city": "Paris",
+  "scene": "The lunch break",
+  "description": "The commissioner and a colleague set off for lunch.",
+  "hint": "Frame two walkers from behind beside the awnings, looking toward the river end of the street.",
+  "analysis": "A row of parked cars draws a line from the two dark coats toward the sunlit buildings beyond.",
+  "source": "https://www.lieuxtournage.fr/8051-L-annee-sainte#snapshot-108628",
+  "cue": {
+    "time": "00:07:25",
+    "source": "https://www.lieuxtournage.fr/8051-L-annee-sainte#snapshot-108628"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3830-L-annee-sainte/118979-Vzhuru-na-obed@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/8051-L-annee-sainte#snapshot-108628",
+    "credit": "The Holy Year (1976) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "The commissioner and a colleague set off for lunch."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3830-L-annee-sainte/1735988386-20@thumb.webp",
+    "credit": "Steev · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/8051-L-annee-sainte#snapshot-108628",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rue de Harlay in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Guy Tadasu-Suzuki"
+    ],
+    "production": [
+      "TF1 Films Productions",
+      "SNC",
+      "Tritone Cinematografica"
+    ],
+    "sources": [
+      "https://fr.wikipedia.org/wiki/L%27Ann%C3%A9e_sainte",
+      "https://cs.wikipedia.org/wiki/Svat%C3%BD_rok_%28film%29"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "leon-morin-priest-1961",
+  "imdb": "tt0055082",
+  "film": "Léon Morin, Priest",
+  "year": 1961,
+  "lat": 48.77823,
+  "lon": 1.8089,
+  "country": "France",
+  "place": "Rue de Paris",
+  "city": "Montfort-l’Amaury",
+  "scene": "An occupied street",
+  "description": "Two Italian soldiers pass a child on the pavement.",
+  "hint": "Look down the shopfronts toward the tower and leave room for walkers to approach.",
+  "analysis": "The shop windows recede in regular steps, giving the soldiers’ approach a measured rhythm.",
+  "source": "https://movieloci.com/7210-Leon-Morin-Priest#snapshot-97788",
+  "cue": {
+    "time": "00:03:25",
+    "source": "https://movieloci.com/7210-Leon-Morin-Priest#snapshot-97788"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3544-Leon-Morin--pretre/106598-Deux-soldats-italiens-se-promenent@thumb.webp",
+    "source": "https://movieloci.com/7210-Leon-Morin-Priest#snapshot-97788",
+    "credit": "Léon Morin, Priest (1961) · Movieloci",
+    "kind": "frame",
+    "alt": "Two Italian soldiers pass a child on the pavement."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3544-Leon-Morin--pretre/1583668745-9780@thumb.webp",
+    "credit": "allec · Movieloci",
+    "source": "https://movieloci.com/7210-Leon-Morin-Priest#snapshot-97788",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rue de Paris in Montfort-l’Amaury."
+  },
+  "credits": {
+    "cinematography": [
+      "Henri Decaë"
+    ],
+    "production": [
+      "Rome-Paris Films",
+      "Compania Cinetografica Champion",
+      "Lux Compagnie Cinématographique de France"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q773816",
+      "https://en.wikipedia.org/wiki/Léon_Morin,_Priest",
+      "https://fr.wikipedia.org/wiki/L%C3%A9on_Morin%2C_pr%C3%AAtre_%28film%29"
+    ]
+  }
+}

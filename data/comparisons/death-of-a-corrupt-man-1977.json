@@ -1,0 +1,47 @@
+{
+  "id": "death-of-a-corrupt-man-1977",
+  "imdb": "tt0076410",
+  "film": "Death of a Corrupt Man",
+  "year": 1977,
+  "lat": 48.842547,
+  "lon": 2.321009,
+  "country": "France",
+  "place": "Rue de l’Arrivée",
+  "city": "Paris",
+  "scene": "Following Xav",
+  "description": "Valérie takes the stairs down toward the bar.",
+  "hint": "From the side of the lower landing, angle the railing across the window grid behind a descending walker.",
+  "analysis": "The stairs cut a strong diagonal through an otherwise rigid pattern of windows. The moving figure rides that line into the foreground.",
+  "source": "https://www.lieuxtournage.fr/8101-Mort-d-un-pourri#snapshot-109693",
+  "cue": {
+    "time": "00:41:16",
+    "source": "https://www.lieuxtournage.fr/8101-Mort-d-un-pourri#snapshot-109693"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3849-Mort-d-un-pourri/109693-Valerie-descend-les-escaliers@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/8101-Mort-d-un-pourri#snapshot-109693",
+    "credit": "Death of a Corrupt Man (1977) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Valérie takes the stairs down toward the bar."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3849-Mort-d-un-pourri/1735681500-20@thumb.webp",
+    "credit": "Steev · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/8101-Mort-d-un-pourri#snapshot-109693",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rue de l’Arrivée in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Henri Decaë"
+    ],
+    "production": [
+      "Adel Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q839294",
+      "https://en.wikipedia.org/wiki/Death_of_a_Corrupt_Man"
+    ]
+  }
+}

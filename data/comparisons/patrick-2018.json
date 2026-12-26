@@ -1,0 +1,49 @@
+{
+  "id": "patrick-2018",
+  "imdb": "tt6542108",
+  "film": "Patrick",
+  "year": 2018,
+  "lat": 51.501779,
+  "lon": -0.177126,
+  "country": "United Kingdom",
+  "place": "Albert Memorial, Kensington Gardens",
+  "city": "London",
+  "scene": "Patrick’s walk",
+  "description": "Patrick heads toward the memorial with his owner.",
+  "hint": "Use a low viewpoint behind the dog and keep the steps high across the picture.",
+  "analysis": "The rail leads from the corner to the little dog, putting a very small walker in charge of a monumental view.",
+  "source": "https://movieloci.com/7835-Patrick#snapshot-106354",
+  "cue": {
+    "time": "00:03:10",
+    "source": "https://movieloci.com/7835-Patrick#snapshot-106354"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3771-Patrick/116397-Prochazka@thumb.webp",
+    "source": "https://movieloci.com/7835-Patrick#snapshot-106354",
+    "credit": "Patrick (2018) · Movieloci",
+    "kind": "frame",
+    "alt": "Patrick heads toward the memorial with his owner."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3771-Patrick/1688116699-8980@thumb.webp",
+    "credit": "RidleyScott · Movieloci",
+    "source": "https://movieloci.com/7835-Patrick#snapshot-106354",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Albert Memorial, Kensington Gardens in London."
+  },
+  "credits": {
+    "cinematography": [
+      "Chris Goodger"
+    ],
+    "production": [
+      "A Fearless Pen",
+      "Courtland",
+      "ARG",
+      "Fred Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Patrick_(2018_film)"
+    ]
+  }
+}

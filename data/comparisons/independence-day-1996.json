@@ -1,0 +1,44 @@
+{
+  "id": "independence-day-1996",
+  "film": "Independence Day",
+  "year": 1996,
+  "place": "Millennium Biltmore Hotel",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.049379,
+  "lon": -118.253783,
+  "scene": "The first lady’s room",
+  "description": "A woman stands beside the bed in a softly lit hotel room.",
+  "hint": "In your own room, face the headboard and keep the lamp and standing figure on opposite sides.",
+  "source": "https://moviemaps.org/movies/12y#5m4",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/oft.bxj7xp.940.jpg",
+    "credit": "© Twentieth Century Fox Film Corporation",
+    "alt": "A woman stands beside the bed in a softly lit hotel room.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/oft"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Millennium_Biltmore_Hotel%2C_Los_Angeles-198394941.jpg/960px-Millennium_Biltmore_Hotel%2C_Los_Angeles-198394941.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Millennium_Biltmore_Hotel,_Los_Angeles-198394941.jpg",
+    "credit": "Chris Eason",
+    "alt": "Millennium Biltmore Hotel in United States.",
+    "note": "The film shows an interior. The location photo identifies the venue from outside.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "imdb": "tt0116629",
+  "analysis": "The headboard and picture above it mark the quiet center of the room. A standing figure draws our gaze to one side, toward the open door and the light beyond.",
+  "credits": {
+    "cinematography": [
+      "Karl Walter Lindenlaub"
+    ],
+    "production": [
+      "20th Century Fox",
+      "Centropolis Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Independence_Day_(1996_film)"
+    ]
+  }
+}

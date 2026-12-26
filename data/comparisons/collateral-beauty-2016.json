@@ -1,0 +1,52 @@
+{
+  "id": "collateral-beauty-2016",
+  "film": "Collateral Beauty",
+  "year": 2016,
+  "place": "Brooklyn Bridge Park",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.703957,
+  "lon": -73.992837,
+  "scene": "Whit and Amy",
+  "description": "Whit and Amy talk beneath the Brooklyn Bridge.",
+  "hint": "Set the stone tower between the brick warehouse and skyline.",
+  "source": "https://movieloci.com/4471-Collateral-Beauty#snapshot-59002",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2529-Collateral-Beauty/64021-U-mostu@thumb.webp",
+    "source": "https://movieloci.com/4471-Collateral-Beauty#snapshot-59002",
+    "credit": "Collateral Beauty (2016) via Movieloci",
+    "alt": "Whit and Amy talk beneath the Brooklyn Bridge.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2529-Collateral-Beauty/1525467856-2307@thumb.webp",
+    "source": "https://movieloci.com/4471-Collateral-Beauty#snapshot-59002",
+    "credit": "Editor · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Brooklyn Bridge Park in New York."
+  },
+  "imdb": "tt4682786",
+  "cue": {
+    "time": "00:01:01",
+    "source": "https://movieloci.com/4471-Collateral-Beauty#snapshot-59002"
+  },
+  "analysis": "The bridge deck cuts a diagonal from the brick wall toward the distant skyline. The two people below are barely visible at first, giving their conversation an unusual degree of privacy.",
+  "credits": {
+    "cinematography": [
+      "Maryse Alberti"
+    ],
+    "production": [
+      "New Line Cinema",
+      "Village Roadshow Pictures",
+      "RatPac-Dune Entertainment",
+      "Overbrook Entertainment",
+      "Anonymous Content",
+      "PalmStar Media",
+      "Likely Story"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Collateral_Beauty"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "the-upper-hand-1966",
+  "imdb": "tt0060349",
+  "film": "The Upper Hand",
+  "year": 1966,
+  "lat": 51.507841,
+  "lon": -0.079576,
+  "country": "United Kingdom",
+  "place": "Tower Bridge from Lower Thames Street",
+  "city": "London",
+  "scene": "A shooting by the Thames",
+  "description": "Tower Bridge fills the distance as the action cuts to London.",
+  "hint": "From the north bank riverside walk, line up the two towers above the landing stage and leave sky over the upper walkway.",
+  "analysis": "The heavy horizontal walkway spans the whole group on the pier below. In the haze those figures read almost as silhouettes against the river.",
+  "source": "https://www.lieuxtournage.fr/9662-Du-rififi-a-Paname#snapshot-125352",
+  "cue": {
+    "time": "00:25:28",
+    "source": "https://www.lieuxtournage.fr/9662-Du-rififi-a-Paname#snapshot-125352"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4261-Du-rififi-a-Paname/137837-Tower-Bridge@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/9662-Du-rififi-a-Paname#snapshot-125352",
+    "credit": "The Upper Hand (1966) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Tower Bridge fills the distance as the action cuts to London."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4261-Du-rififi-a-Paname/1705400236-8980@thumb.webp",
+    "credit": "RidleyScott · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/9662-Du-rififi-a-Paname#snapshot-125352",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Tower Bridge from Lower Thames Street in London."
+  },
+  "credits": {
+    "cinematography": [
+      "Walter Wottitz"
+    ],
+    "production": [
+      "Fida Cinematografica"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3040409",
+      "https://en.wikipedia.org/wiki/The_Upper_Hand_(film)"
+    ]
+  }
+}

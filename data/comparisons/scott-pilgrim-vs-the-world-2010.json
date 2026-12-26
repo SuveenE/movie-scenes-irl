@@ -1,0 +1,44 @@
+{
+  "id": "scott-pilgrim-vs-the-world-2010",
+  "film": "Scott Pilgrim vs. the World",
+  "year": 2010,
+  "place": "Wychwood Library",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.682169,
+  "lon": -79.417596,
+  "scene": "A trip to the library",
+  "description": "Scott holds a stack of books while Knives reaches toward a shelf.",
+  "hint": "With permission, shoot along an empty aisle. Place one person against each shelf and leave a gap between them.",
+  "source": "https://moviemaps.org/movies/70#5pk",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/cww.1cw76.940.jpg",
+    "credit": "© Universal Studios",
+    "alt": "Scott holds a stack of books while Knives reaches toward a shelf.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/cww"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/hhk.fdkq18.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Wychwood Library in Toronto.",
+    "source": "https://moviemaps.org/images/hhk",
+    "note": "The film shows an interior. The location photo identifies the venue from outside."
+  },
+  "imdb": "tt0446029",
+  "analysis": "The shelves leave a broad aisle between Scott and Knives. His hands are full, while her outstretched arm suggests that the stack of books might still get taller.",
+  "credits": {
+    "cinematography": [
+      "Bill Pope"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Marc Platt Productions",
+      "Big Talk Films",
+      "Closed on Mondays Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scott_Pilgrim_vs._the_World"
+    ]
+  }
+}

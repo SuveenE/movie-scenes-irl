@@ -1,0 +1,48 @@
+{
+  "id": "top-gun-1986",
+  "imdb": "tt0092099",
+  "film": "Top Gun",
+  "year": 1986,
+  "lat": 33.193072,
+  "lon": -117.382172,
+  "country": "United States",
+  "place": "Top Gun House, Mission Pacific Beach Resort",
+  "city": "Oceanside",
+  "scene": "Maverick arrives at sunset",
+  "description": "Maverick arrives at Charlie’s cottage as the palms turn dark against the evening sky.",
+  "hint": "From the public approach, frame the porch at the right and leave the seaward side open. Use the roof and trim to compare the relocated building.",
+  "analysis": "The low sun turns the tall palms into a row of narrow black strokes. The heavy shadow of the porch balances the glowing strip of coast on the left.",
+  "caution": "The cottage was moved in 2020 and now houses a shop. This pin marks its current site, so the street alignment has changed.",
+  "source": "https://movieloci.com/9636-Top-Gun#snapshot-125436",
+  "cue": {
+    "time": "00:43:02",
+    "source": "https://movieloci.com/9636-Top-Gun#snapshot-125436"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4251-Top-Gun/137921-Dum-Charlie@thumb.webp",
+    "source": "https://movieloci.com/9636-Top-Gun#snapshot-125436",
+    "credit": "Top Gun (1986) · Movieloci",
+    "kind": "frame",
+    "alt": "Maverick arrives at Charlie’s cottage as the palms turn dark against the evening sky."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4251-Top-Gun/1700131599-13867@thumb.webp",
+    "credit": "petrcalek · Movieloci",
+    "source": "https://movieloci.com/9636-Top-Gun#snapshot-125436",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Top Gun House, Mission Pacific Beach Resort in Oceanside."
+  },
+  "credits": {
+    "cinematography": [
+      "Jeffrey L. Kimball"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "Don Simpson/Jerry Bruckheimer Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Top_Gun"
+    ]
+  }
+}

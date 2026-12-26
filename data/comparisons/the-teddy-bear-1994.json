@@ -1,0 +1,52 @@
+{
+  "id": "the-teddy-bear-1994",
+  "imdb": "tt0110744",
+  "film": "The Teddy Bear",
+  "year": 1994,
+  "lat": 50.838748,
+  "lon": 4.401515,
+  "country": "Belgium",
+  "place": "Avenue de Tervueren",
+  "city": "Brussels",
+  "scene": "The drive to the clinic",
+  "description": "Professor Rivière heads toward the great arches of the Cinquantenaire.",
+  "hint": "From the public park, center the arches between the avenues of trees.",
+  "analysis": "A tunnel of foliage narrows the road to a small bright opening. The arch repeats that opening at the vanishing point.",
+  "caution": "The film looks through a windscreen. Photograph from the park instead.",
+  "source": "https://www.lieuxtournage.fr/11870-L-ours-en-peluche#snapshot-136830",
+  "cue": {
+    "time": "00:00:58",
+    "source": "https://www.lieuxtournage.fr/11870-L-ours-en-peluche#snapshot-136830"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4749-L-ours-en-peluche/150807-Vitezny-oblouk@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/11870-L-ours-en-peluche#snapshot-136830",
+    "credit": "The Teddy Bear (1994) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Professor Rivière heads toward the great arches of the Cinquantenaire."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4749-L-ours-en-peluche/1756642483-9941@thumb.webp",
+    "credit": "Mário · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/11870-L-ours-en-peluche#snapshot-136830",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Avenue de Tervueren in Brussels."
+  },
+  "credits": {
+    "cinematography": [
+      "Luciano Tovoli"
+    ],
+    "production": [
+      "M.M.D. Rome",
+      "Les Films Alain Sarde",
+      "I.D.A.",
+      "TF1 Films Production"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3204750",
+      "https://en.wikipedia.org/wiki/The_Teddy_Bear",
+      "https://fr.wikipedia.org/wiki/L%27Ours_en_peluche"
+    ]
+  }
+}

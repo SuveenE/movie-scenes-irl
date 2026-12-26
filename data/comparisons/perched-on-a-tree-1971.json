@@ -1,0 +1,52 @@
+{
+  "id": "perched-on-a-tree-1971",
+  "imdb": "tt0066423",
+  "film": "Perched on a Tree",
+  "year": 1971,
+  "lat": 43.190628,
+  "lon": 5.555881,
+  "country": "France",
+  "place": "Route des Crêtes",
+  "city": "Cassis",
+  "scene": "Help arrives above the car",
+  "description": "Emergency crews reach the bend above Roubier’s stranded car.",
+  "hint": "Use a marked overlook to frame the road running downhill from the upper left.",
+  "analysis": "The road zigzags into a dusty gathering of vehicles. Looking down from above makes the rescue operation seem remarkably small.",
+  "caution": "Respect road closures and stay within marked overlooks.",
+  "filesOnly": true,
+  "source": "https://www.lieuxtournage.fr/8641-Sur-un-arbre-perche#snapshot-120508",
+  "cue": {
+    "time": "01:01:14",
+    "source": "https://www.lieuxtournage.fr/8641-Sur-un-arbre-perche#snapshot-120508"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4001-Sur-un-arbre-perche/132074-Parkoviste@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/8641-Sur-un-arbre-perche#snapshot-120508",
+    "credit": "Perched on a Tree (1971) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Emergency crews reach the bend above Roubier’s stranded car."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4001-Sur-un-arbre-perche/1690306692-4595@thumb.webp",
+    "credit": "fletnista1 · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/8641-Sur-un-arbre-perche#snapshot-120508",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Route des Crêtes in Cassis."
+  },
+  "credits": {
+    "cinematography": [
+      "Edmond Séchan"
+    ],
+    "production": [
+      "Lira Films",
+      "Ascot Cinéraid",
+      "Société Nouvelle Cinématographique"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q804817",
+      "https://en.wikipedia.org/wiki/Perched_on_a_Tree",
+      "https://fr.wikipedia.org/wiki/Sur_un_arbre_perch%C3%A9"
+    ]
+  }
+}

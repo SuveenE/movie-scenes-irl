@@ -1,0 +1,52 @@
+{
+  "id": "the-clearstream-affair-2014",
+  "imdb": "tt3037028",
+  "film": "The Clearstream Affair",
+  "year": 2014,
+  "lat": 48.860709,
+  "lon": 2.318046,
+  "country": "France",
+  "place": "Place du Palais Bourbon",
+  "city": "Paris",
+  "scene": "An appeal for support",
+  "description": "Denis looks to the Assembly for backing.",
+  "hint": "Face the central gateway and leave enough space above the clock for the flag.",
+  "analysis": "A tiny figure beneath a succession of columns puts the weight of the institution into perspective.",
+  "source": "https://movieloci.com/8990-The-Clearstream-Affair#snapshot-120791",
+  "cue": {
+    "time": "00:50:04",
+    "source": "https://movieloci.com/8990-The-Clearstream-Affair#snapshot-120791"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4101-L-Enquete/132369-Soud@thumb.webp",
+    "source": "https://movieloci.com/8990-The-Clearstream-Affair#snapshot-120791",
+    "credit": "The Clearstream Affair (2014) · Movieloci",
+    "kind": "frame",
+    "alt": "Denis looks to the Assembly for backing."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4101-L-Enquete/1736866535-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/8990-The-Clearstream-Affair#snapshot-120791",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place du Palais Bourbon in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Renaud Chassaing"
+    ],
+    "production": [
+      "Nord-Ouest Productions",
+      "Samsa Film",
+      "Artémis Productions",
+      "France 3 Cinéma",
+      "Mars Films",
+      "Cool Industrie",
+      "Belgacom"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Clearstream_Affair"
+    ]
+  }
+}

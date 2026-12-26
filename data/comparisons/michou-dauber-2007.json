@@ -1,0 +1,46 @@
+{
+  "id": "michou-dauber-2007",
+  "imdb": "tt0478705",
+  "film": "Michou d'Auber",
+  "year": 2007,
+  "lat": 48.834223,
+  "lon": 2.332101,
+  "country": "France",
+  "place": "Place Denfert-Rochereau",
+  "city": "Paris",
+  "scene": "The lion",
+  "description": "A father points out the Lion of Belfort to his sons.",
+  "hint": "Line the family up on the left, seen from behind, with the lion above the cars on the right.",
+  "analysis": "Sharing the children’s sightline lets the lion emerge gradually from a jumble of cars and rooftops.",
+  "source": "https://movieloci.com/7264-Michou-d-Auber#snapshot-98736",
+  "cue": {
+    "time": "00:02:34",
+    "source": "https://movieloci.com/7264-Michou-d-Auber#snapshot-98736"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3559-Michou-d-Auber/107678-Namesti@thumb.webp",
+    "source": "https://movieloci.com/7264-Michou-d-Auber#snapshot-98736",
+    "credit": "Michou d'Auber (2007) · Movieloci",
+    "kind": "frame",
+    "alt": "A father points out the Lion of Belfort to his sons."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3559-Michou-d-Auber/1735593986-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/7264-Michou-d-Auber#snapshot-98736",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place Denfert-Rochereau in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Robert Alazraki"
+    ],
+    "production": [
+      "Pathé Pictures"
+    ],
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Michou_d%27Auber"
+    ]
+  }
+}

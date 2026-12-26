@@ -1,0 +1,47 @@
+{
+  "id": "the-wing-or-the-thigh-1976",
+  "film": "The Wing or the Thigh?",
+  "year": 1976,
+  "place": "Place d’Iéna",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.864535,
+  "lon": 2.293801,
+  "scene": "Duchemin arrives",
+  "description": "Charles Duchemin’s car turns into the entrance.",
+  "hint": "Face the great double doors from the opposite pavement.",
+  "source": "https://movieloci.com/4619-The-Wing-or-The-Thigh#snapshot-61169",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2572-L-aile-ou-la-cuisse/66255-Pred-domem-Duchemina@thumb.webp",
+    "source": "https://movieloci.com/4619-The-Wing-or-The-Thigh#snapshot-61169",
+    "credit": "The Wing or the Thigh? (1976) via Movieloci",
+    "alt": "Charles Duchemin’s car turns into the entrance.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2572-L-aile-ou-la-cuisse/1760524308-20@thumb.webp",
+    "source": "https://movieloci.com/4619-The-Wing-or-The-Thigh#snapshot-61169",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place d’Iéna in Paris."
+  },
+  "imdb": "tt0074103",
+  "cue": {
+    "time": "00:08:37",
+    "source": "https://movieloci.com/4619-The-Wing-or-The-Thigh#snapshot-61169"
+  },
+  "analysis": "The open gateway reveals a bright patch of green beyond the stone façade. As the car turns in, its roof begins to close off our narrow view of the courtyard.",
+  "credits": {
+    "cinematography": [
+      "Wladimir Ivanov",
+      "Claude Renoir"
+    ],
+    "production": [
+      "Films Christian Fechner"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Wing_or_the_Thigh"
+    ]
+  }
+}

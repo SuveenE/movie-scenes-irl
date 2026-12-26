@@ -1,0 +1,48 @@
+{
+  "id": "around-the-world-in-80-days-2004",
+  "imdb": "tt0327437",
+  "film": "Around the World in 80 Days",
+  "year": 2004,
+  "lat": 52.513642,
+  "lon": 13.392473,
+  "country": "Germany",
+  "place": "Gendarmenmarkt",
+  "city": "Berlin",
+  "scene": "The race to the academy",
+  "description": "The travelers hurry toward the Academy of Science on the square.",
+  "hint": "From the foot of the steps, frame the portico on the right with the distant dome to the left.",
+  "analysis": "The slope of the steps carries a long line of onlookers up through the picture, making the entrance feel like a finish line.",
+  "source": "https://movieloci.com/8897-Around-the-World-in-80-Days#snapshot-119161",
+  "cue": {
+    "time": "01:52:38",
+    "source": "https://movieloci.com/8897-Around-the-World-in-80-Days#snapshot-119161"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4077-Around-the-World-in-80-Days/130465-Namesti@thumb.webp",
+    "source": "https://movieloci.com/8897-Around-the-World-in-80-Days#snapshot-119161",
+    "credit": "Around the World in 80 Days (2004) · Movieloci",
+    "kind": "frame",
+    "alt": "The travelers hurry toward the Academy of Science on the square."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4077-Around-the-World-in-80-Days/1635845104-3021@thumb.webp",
+    "credit": "Fifox · Movieloci",
+    "source": "https://movieloci.com/8897-Around-the-World-in-80-Days#snapshot-119161",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Gendarmenmarkt in Berlin."
+  },
+  "credits": {
+    "cinematography": [
+      "Phil Méheux"
+    ],
+    "production": [
+      "Walden Media",
+      "Spanknyce Films",
+      "Mostow/Lieberman Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Around_the_World_in_80_Days_(2004_film)"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "13-going-on-30-2004",
+  "film": "13 Going on 30",
+  "year": 2004,
+  "place": "New York Public Library",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.753178,
+  "lon": -73.982255,
+  "scene": "The library shoot",
+  "description": "A woman holds a bouquet beside the lighted mirrors at the foot of the library stairs.",
+  "hint": "Where permitted, use the bottom of the staircase as a diagonal behind a group on the right.",
+  "source": "https://moviemaps.org/movies/100#khk",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1klu.8p28bu.940.jpg",
+    "credit": "© Revolution Studios Distribution Company, LLC",
+    "alt": "A woman holds a bouquet beside the lighted mirrors at the foot of the library stairs.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1klu"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/27vq.dts1d2.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "New York Public Library in New York.",
+    "source": "https://moviemaps.org/images/27vq",
+    "note": "The film shows an interior. The location photo identifies the venue from outside."
+  },
+  "imdb": "tt0337563",
+  "analysis": "The empty staircase climbs away on one side of the picture. Across from it, a few people gather in the glow of the mirror bulbs, giving the conversation a corner of its own.",
+  "credits": {
+    "cinematography": [
+      "Don Burgess"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Revolution Studios",
+      "Roth/Arnold Productions",
+      "Gina Matthews Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/13_Going_on_30"
+    ]
+  }
+}

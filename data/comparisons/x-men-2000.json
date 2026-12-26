@@ -1,0 +1,44 @@
+{
+  "id": "x-men-2000",
+  "film": "X-Men",
+  "year": 2000,
+  "place": "Metro Hall",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.646066,
+  "lon": -79.388972,
+  "scene": "The registration hearing",
+  "description": "A projected graphic lights up the chamber as Senator Kelly argues for registration.",
+  "hint": "In a room you can use, place the screen at center and let seated silhouettes enter from both edges.",
+  "source": "https://moviemaps.org/movies/1k#54i",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/ak9.e2zwd1.940.jpg",
+    "credit": "© Twentieth Century Fox Film Corporation",
+    "alt": "A projected graphic lights up the chamber as Senator Kelly argues for registration.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/ak9"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/hlc.g5ng9c.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Metro Hall in Toronto.",
+    "source": "https://moviemaps.org/images/hlc",
+    "note": "The film shows an interior. The location photo identifies the venue from outside."
+  },
+  "imdb": "tt0120903",
+  "analysis": "Two people in the foreground frame the glowing double helix on the screen. Their dark shoulders put us among the spectators and give the tiny diagram command of the room.",
+  "credits": {
+    "cinematography": [
+      "Newton Thomas Sigel"
+    ],
+    "production": [
+      "20th Century Fox",
+      "Marvel",
+      "The Donners' Company",
+      "Bad Hat Harry Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/X-Men_(film)"
+    ]
+  }
+}

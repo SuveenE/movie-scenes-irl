@@ -1,0 +1,47 @@
+{
+  "id": "pasha-1968",
+  "imdb": "tt0062092",
+  "film": "Pasha",
+  "year": 1968,
+  "lat": 48.8638,
+  "lon": 2.332191,
+  "country": "France",
+  "place": "Place des Pyramides",
+  "city": "Paris",
+  "scene": "Gouvion’s neighborhood",
+  "description": "The camera takes in the arcades on Inspector Gouvion’s square.",
+  "hint": "From the public square, fit the corner between the two rows of arches and leave the passing cars along the bottom.",
+  "analysis": "The converging balconies pull the eye toward the recess in the façade. Traffic gives the grand architecture a human scale.",
+  "source": "https://www.lieuxtournage.fr/9654-Le-Pacha#snapshot-125283",
+  "cue": {
+    "time": "00:24:01",
+    "source": "https://www.lieuxtournage.fr/9654-Le-Pacha#snapshot-125283"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4258-Le-Pacha/137768-Gouvionovo-bydliste@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/9654-Le-Pacha#snapshot-125283",
+    "credit": "Pasha (1968) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "The camera takes in the arcades on Inspector Gouvion’s square."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4258-Le-Pacha/1739311836-20@thumb.webp",
+    "credit": "Steev · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/9654-Le-Pacha#snapshot-125283",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place des Pyramides in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Maurice Fellous"
+    ],
+    "production": [
+      "Gaumont"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3225109",
+      "https://en.wikipedia.org/wiki/Pasha_(film)"
+    ]
+  }
+}

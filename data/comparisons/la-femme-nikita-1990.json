@@ -1,0 +1,48 @@
+{
+  "id": "la-femme-nikita-1990",
+  "imdb": "tt0100263",
+  "film": "La Femme Nikita",
+  "year": 1990,
+  "lat": 48.854966,
+  "lon": 2.308746,
+  "country": "France",
+  "place": "Rue Joseph Granier at Rue Louis Codet",
+  "city": "Paris",
+  "scene": "Bob arrives",
+  "description": "Bob turns up on a Paris street lined with cars.",
+  "hint": "From the pavement, lower the camera toward waist height and put the rounded corner high on the right.",
+  "analysis": "The low view gives the men in the street imposing silhouettes. A small wedge of blue sky opens between the buildings.",
+  "source": "https://movieloci.com/7702-Nikita#snapshot-104957",
+  "cue": {
+    "time": "01:50:41",
+    "source": "https://movieloci.com/7702-Nikita#snapshot-104957"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3723-Nikita/114764-Pred-apartmanem-Nikity@thumb.webp",
+    "source": "https://movieloci.com/7702-Nikita#snapshot-104957",
+    "credit": "La Femme Nikita (1990) · Movieloci",
+    "kind": "frame",
+    "alt": "Bob turns up on a Paris street lined with cars."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3723-Nikita/1759434683-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/7702-Nikita#snapshot-104957",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rue Joseph Granier at Rue Louis Codet in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Thierry Arbogast"
+    ],
+    "production": [
+      "Gaumont",
+      "Les Films Du Loup",
+      "Cecchi Gori Group Tiger Cinematografica"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/La_Femme_Nikita_(film)"
+    ]
+  }
+}

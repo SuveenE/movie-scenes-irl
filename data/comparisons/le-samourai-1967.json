@@ -1,0 +1,50 @@
+{
+  "id": "le-samourai-1967",
+  "imdb": "tt0062229",
+  "film": "Le Samouraï",
+  "year": 1967,
+  "lat": 48.82555,
+  "lon": 2.380053,
+  "country": "France",
+  "place": "Former Orléans-Ceinture station",
+  "city": "Paris",
+  "scene": "Collecting the payment",
+  "description": "Jef heads toward a meeting to collect his money.",
+  "hint": "On an open footbridge, frame over a companion’s shoulder and converge the rails on a second person.",
+  "analysis": "The near shoulder conceals much of the walkway. The shrinking gap between the two figures becomes the only way to measure the approach.",
+  "caution": "The walkway has changed. Do not enter railway property.",
+  "source": "https://www.lieuxtournage.fr/9268-Le-Samourai#snapshot-122576",
+  "cue": {
+    "time": "00:45:50",
+    "source": "https://www.lieuxtournage.fr/9268-Le-Samourai#snapshot-122576"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4172-Le-Samourai/134657-Most@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/9268-Le-Samourai#snapshot-122576",
+    "credit": "Le Samouraï (1967) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Jef heads toward a meeting to collect his money."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4172-Le-Samourai/1691263756-13700@thumb.webp",
+    "credit": "@lympus593 · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/9268-Le-Samourai#snapshot-122576",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Former Orléans-Ceinture station in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Henri Decaë"
+    ],
+    "production": [
+      "Filmel",
+      "Compagnie Industrielle et Commerciale Cinématographique (CICC)",
+      "Fida Cinematografica",
+      "T.C. Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Le_Samouraï"
+    ]
+  }
+}

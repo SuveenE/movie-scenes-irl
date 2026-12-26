@@ -1,0 +1,52 @@
+{
+  "id": "department-36-2004",
+  "film": "Department 36",
+  "year": 2004,
+  "place": "Quai des Orfèvres",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.85425,
+  "lon": 2.344122,
+  "scene": "Police headquarters",
+  "description": "The river view introduces the detectives’ headquarters.",
+  "hint": "Face the long stone façade from across the Seine.",
+  "source": "https://movieloci.com/2842-Department-36#snapshot-34182",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1752-36-Quai-des-Orfevres/36574-The-Station@thumb.webp",
+    "source": "https://movieloci.com/2842-Department-36#snapshot-34182",
+    "credit": "Department 36 (2004) via Movieloci",
+    "alt": "The river view introduces the detectives’ headquarters.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1752-36-Quai-des-Orfevres/1736795971-20@thumb.webp",
+    "source": "https://movieloci.com/2842-Department-36#snapshot-34182",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Quai des Orfèvres in Paris."
+  },
+  "imdb": "tt0390808",
+  "cue": {
+    "time": "00:38:27",
+    "source": "https://movieloci.com/2842-Department-36#snapshot-34182"
+  },
+  "analysis": "The Seine leaves a broad gap between us and the detectives’ headquarters. A long, low sweep of windows ends in two steep roofs that make the building easy to recognize across the water.",
+  "credits": {
+    "cinematography": [
+      "Denis Rouden"
+    ],
+    "production": [
+      "Gaumont",
+      "LGM Productions",
+      "TF1 Films Production",
+      "KL Productions",
+      "Canal+",
+      "CinéCinéma",
+      "Uni Etoile 2"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/36_(film)"
+    ]
+  }
+}

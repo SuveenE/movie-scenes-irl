@@ -1,0 +1,47 @@
+{
+  "id": "the-cabbage-soup-1981",
+  "imdb": "tt0083109",
+  "film": "The Cabbage Soup",
+  "year": 1981,
+  "lat": 48.584451,
+  "lon": 2.805937,
+  "country": "France",
+  "place": "Place du Marché",
+  "city": "Champeaux",
+  "scene": "A story nobody believes",
+  "description": "A villager stops by the bicycles outside the café with an unlikely story.",
+  "hint": "Look diagonally along the café frontage with a bicycle close to the wall.",
+  "analysis": "A row of shuttered windows repeats across the picture. The solitary figure seems to be addressing a whole town of closed doors.",
+  "source": "https://www.lieuxtournage.fr/7422-La-Soupe-aux-choux#snapshot-122588",
+  "cue": {
+    "time": "00:25:20",
+    "source": "https://www.lieuxtournage.fr/7422-La-Soupe-aux-choux#snapshot-122588"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3616-La-Soupe-aux-choux/134681-Hospoda@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/7422-La-Soupe-aux-choux#snapshot-122588",
+    "credit": "The Cabbage Soup (1981) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "A villager stops by the bicycles outside the café with an unlikely story."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3616-La-Soupe-aux-choux/1712841952-14061@thumb.webp",
+    "credit": "olilesp · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/7422-La-Soupe-aux-choux#snapshot-122588",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place du Marché in Champeaux."
+  },
+  "credits": {
+    "cinematography": [
+      "Edmond Richard"
+    ],
+    "production": [
+      "Films Christian Fechner",
+      "Films A2"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/La_Soupe_aux_choux"
+    ]
+  }
+}

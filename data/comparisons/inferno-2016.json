@@ -1,0 +1,50 @@
+{
+  "id": "inferno-2016",
+  "film": "Inferno",
+  "year": 2016,
+  "place": "Piazza San Marco",
+  "city": "Venice",
+  "country": "Italy",
+  "lat": 45.433889,
+  "lon": 12.338056,
+  "scene": "Langdon follows a clue",
+  "description": "Langdon and Brooks reach the square in search of a clue.",
+  "hint": "Balance the long arcade on the left against the basilica on the right.",
+  "source": "https://movieloci.com/4278-Inferno#snapshot-56171",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2452-Inferno/60885-Prijezd-do-Benatek@thumb.webp",
+    "source": "https://movieloci.com/4278-Inferno#snapshot-56171",
+    "credit": "Inferno (2016) via Movieloci",
+    "alt": "Langdon and Brooks reach the square in search of a clue.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2452-Inferno/1506169698-2196@thumb.webp",
+    "source": "https://movieloci.com/4278-Inferno#snapshot-56171",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Piazza San Marco in Venice."
+  },
+  "imdb": "tt3062096",
+  "cue": {
+    "time": "01:13:47",
+    "source": "https://movieloci.com/4278-Inferno#snapshot-56171"
+  },
+  "analysis": "The long arcade dwindles toward the far end of the square while the basilica fills the right edge. A solid band of visitors below makes an easy landmark look surprisingly hard to reach.",
+  "credits": {
+    "cinematography": [
+      "Salvatore Totino"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Imagine Entertainment",
+      "LStar Capital",
+      "LSG Productions",
+      "Mid Atlantic Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inferno_(2016_film)"
+    ]
+  }
+}

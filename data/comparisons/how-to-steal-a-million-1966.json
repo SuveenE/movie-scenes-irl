@@ -1,0 +1,46 @@
+{
+  "id": "how-to-steal-a-million-1966",
+  "film": "How to Steal a Million",
+  "year": 1966,
+  "place": "Place Vendôme",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.867658,
+  "lon": 2.328705,
+  "scene": "Simon at the window",
+  "description": "Simon surveys the square from his hotel.",
+  "hint": "From the public square, align the column with the corner of the façades.",
+  "source": "https://movieloci.com/3630-How-to-Steal-a-Million#snapshot-44181",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2196-How-to-Steal-a-Million/47693-Pohled-z-balkonu@thumb.webp",
+    "source": "https://movieloci.com/3630-How-to-Steal-a-Million#snapshot-44181",
+    "credit": "How to Steal a Million (1966) via Movieloci",
+    "alt": "Simon surveys the square from his hotel.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2196-How-to-Steal-a-Million/1474573162-20@thumb.webp",
+    "source": "https://movieloci.com/3630-How-to-Steal-a-Million#snapshot-44181",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place Vendôme in Paris."
+  },
+  "imdb": "tt0060522",
+  "cue": {
+    "time": "01:00:35",
+    "source": "https://movieloci.com/3630-How-to-Steal-a-Million#snapshot-44181"
+  },
+  "analysis": "A high angle turns the square into a field of tiny cars. The near column cuts straight through the view, making the observer feel almost level with the upper floors across the way.",
+  "credits": {
+    "cinematography": [
+      "Charles Lang"
+    ],
+    "production": [
+      "World Wide Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/How_to_Steal_a_Million"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "a-bronx-tale-1993",
+  "film": "A Bronx Tale",
+  "year": 1993,
+  "place": "30th Avenue, Queens",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.762888,
+  "lon": -73.912808,
+  "scene": "Chasing the bus",
+  "description": "The boys run after the bus on a neighborhood street.",
+  "hint": "From a clear spot on the sidewalk, place the clock tower over a parked vehicle and let the group cross the near edge of the picture on foot.",
+  "source": "https://movieloci.com/3324-A-Bronx-Tale#snapshot-39914",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2039-A-Bronx-Tale/43009-Boys-and-the-bus@thumb.webp",
+    "source": "https://movieloci.com/3324-A-Bronx-Tale#snapshot-39914",
+    "credit": "A Bronx Tale (1993) via Movieloci",
+    "alt": "The boys run after the bus on a neighborhood street.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2039-A-Bronx-Tale/1673115320-12465@thumb.webp",
+    "source": "https://movieloci.com/3324-A-Bronx-Tale#snapshot-39914",
+    "credit": "kathy-so · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "30th Avenue, Queens in New York."
+  },
+  "imdb": "tt0106489",
+  "cue": {
+    "time": "00:05:55",
+    "source": "https://movieloci.com/3324-A-Bronx-Tale#snapshot-39914"
+  },
+  "analysis": "The high rear window of the bus towers over the boys. A clock tower rises on almost the same line, giving the chase a fixed point in a street full of moving bodies.",
+  "credits": {
+    "cinematography": [
+      "Reynaldo Villalobos"
+    ],
+    "production": [
+      "Price Entertainment",
+      "Tribeca Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Bronx_Tale"
+    ]
+  }
+}

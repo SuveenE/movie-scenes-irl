@@ -1,0 +1,40 @@
+{
+  "id": "avengers-infinity-war-2018",
+  "film": "Avengers: Infinity War",
+  "year": 2018,
+  "place": "St. Giles' Cathedral",
+  "city": "Edinburgh",
+  "country": "United Kingdom",
+  "lat": 55.949518,
+  "lon": -3.190884,
+  "scene": "A fight above Edinburgh",
+  "description": "Vision and his pursuer struggle beside a stained-glass window.",
+  "hint": "From the square, zoom toward the tracery. Frame the window on the left and leave space for the stonework on the right.",
+  "source": "https://moviemaps.org/movies/3jh#hx0",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/19di.bvsogm.940.jpg",
+    "credit": "© Marvel",
+    "alt": "Vision and his pursuer struggle beside a stained-glass window.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/19di"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/19hg.6nit19.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "St. Giles' Cathedral in Edinburgh.",
+    "source": "https://moviemaps.org/images/19hg"
+  },
+  "imdb": "tt4154756",
+  "analysis": "The curved edge of the stained glass splits the picture diagonally. The bright figures in the window hold still while the struggle on the dark side of the stone is harder to follow.",
+  "credits": {
+    "cinematography": [
+      "Trent Opaloch"
+    ],
+    "production": [
+      "Marvel Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Avengers:_Infinity_War"
+    ]
+  }
+}

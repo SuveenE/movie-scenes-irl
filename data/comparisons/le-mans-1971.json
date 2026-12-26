@@ -1,0 +1,48 @@
+{
+  "id": "le-mans-1971",
+  "imdb": "tt0067334",
+  "film": "Le Mans",
+  "year": 1971,
+  "lat": 48.007956,
+  "lon": 0.200039,
+  "country": "France",
+  "place": "Place des Jacobins",
+  "city": "Le Mans",
+  "scene": "A driver’s view of town",
+  "description": "The road swings past the cathedral as the driver crosses Le Mans.",
+  "hint": "From a stationary public viewpoint, keep a dark foreground edge under the cathedral and aim past its east end.",
+  "analysis": "The wheel and hand at the bottom turn a postcard view into a driver’s quick glance. The cathedral slips to one side as the road turns.",
+  "caution": "Never operate a camera while driving.",
+  "source": "https://movieloci.com/12123-Le-Mans#snapshot-138430",
+  "cue": {
+    "time": "00:01:30",
+    "source": "https://movieloci.com/12123-Le-Mans#snapshot-138430"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4808-Le-Mans/152791-Kostel@thumb.webp",
+    "source": "https://movieloci.com/12123-Le-Mans#snapshot-138430",
+    "credit": "Le Mans (1971) · Movieloci",
+    "kind": "frame",
+    "alt": "The road swings past the cathedral as the driver crosses Le Mans."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4808-Le-Mans/1703644118-5768@thumb.webp",
+    "credit": "gep · Movieloci",
+    "source": "https://movieloci.com/12123-Le-Mans#snapshot-138430",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place des Jacobins in Le Mans."
+  },
+  "credits": {
+    "cinematography": [
+      "René Guissart Jr.",
+      "Robert B. Hauser"
+    ],
+    "production": [
+      "Cinema Center Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Le_Mans_(film)"
+    ]
+  }
+}

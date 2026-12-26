@@ -1,0 +1,43 @@
+{
+  "id": "phone-booth-2002",
+  "film": "Phone Booth",
+  "year": 2002,
+  "place": "Times Square",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.756667,
+  "lon": -73.986389,
+  "scene": "Stu under the billboards",
+  "description": "Stu walks among the illuminated billboards.",
+  "hint": "Keep two people waist-up, with a vertical screen between their heads.",
+  "source": "https://movieloci.com/58-Phone-Booth#snapshot-252",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/24-Phone-Booth/317-Time-Square@thumb.webp",
+    "source": "https://movieloci.com/58-Phone-Booth#snapshot-252",
+    "credit": "Phone Booth (2002) via Movieloci",
+    "alt": "Stu walks among the illuminated billboards.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/24-Phone-Booth/1399059924-2196@thumb.webp",
+    "source": "https://movieloci.com/58-Phone-Booth#snapshot-252",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Times Square in New York."
+  },
+  "imdb": "tt0183649",
+  "analysis": "Two walkers rise above a yellow taxi at the edge of the street. The bright screen between their heads keeps a sliver of Times Square visible even in this close view.",
+  "credits": {
+    "cinematography": [
+      "Matthew Libatique"
+    ],
+    "production": [
+      "Fox 2000 Pictures",
+      "Zucker/Netter Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phone_Booth_(film)"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "kingsman-the-golden-circle-2017",
+  "film": "Kingsman: The Golden Circle",
+  "year": 2017,
+  "place": "Old Royal Naval College",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.483279,
+  "lon": -0.005582,
+  "scene": "The wedding",
+  "description": "The bride steps through an ornate entrance into the wedding ceremony.",
+  "hint": "If access allows, face the doorway squarely. Place two figures shoulder to shoulder, backlit by the opening.",
+  "source": "https://moviemaps.org/movies/3bn#miw",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1v4m.3qjenj.940.jpg",
+    "credit": "© Twentieth Century Fox Film Corporation and TSG Entertainment Finance LLC",
+    "alt": "The bride steps through an ornate entrance into the wedding ceremony.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1v4m"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3u2.drkdld.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Old Royal Naval College in London.",
+    "source": "https://moviemaps.org/images/3u2",
+    "note": "The film shows an interior. The location photo identifies the venue from outside."
+  },
+  "imdb": "tt4649466",
+  "analysis": "A bright opening separates the bride’s white dress from her companion’s dark uniform. Light flares across both faces at the same height, tying the two together as they enter.",
+  "credits": {
+    "cinematography": [
+      "George Richmond"
+    ],
+    "production": [
+      "Marv Films",
+      "Cloudy Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kingsman:_The_Golden_Circle"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "the-gendarme-takes-off-1970",
+  "imdb": "tt0065769",
+  "film": "The Gendarme Takes Off",
+  "year": 1970,
+  "lat": 43.269509,
+  "lon": 6.635647,
+  "country": "France",
+  "place": "Former gendarmerie, Place Blanqui",
+  "city": "Saint-Tropez",
+  "scene": "An empty tank",
+  "description": "The gendarmes revisit their old station and run into trouble with the car.",
+  "hint": "Stand on the pavement opposite the museum. Fit the sign above the car and leave room on both sides for the occupants.",
+  "analysis": "The bus seems to grow straight out of the little car. Compressing the two vehicles makes the smaller one’s predicament look ridiculous.",
+  "source": "https://www.lieuxtournage.fr/1990-Le-Gendarme-en-balade#snapshot-105438",
+  "cue": {
+    "time": "00:36:33",
+    "source": "https://www.lieuxtournage.fr/1990-Le-Gendarme-en-balade#snapshot-105438"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1146-Gendarme-en-balade--Le/115298-Pred-stanici@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/1990-Le-Gendarme-en-balade#snapshot-105438",
+    "credit": "The Gendarme Takes Off (1970) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "The gendarmes revisit their old station and run into trouble with the car."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1146-Gendarme-en-balade--Le/1602792540-2852@thumb.webp",
+    "credit": "Tomga · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/1990-Le-Gendarme-en-balade#snapshot-105438",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Former gendarmerie, Place Blanqui in Saint-Tropez."
+  },
+  "credits": {
+    "cinematography": [
+      "Pierre Montazel"
+    ],
+    "production": [
+      "Société nouvelle de cinématographie"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q140607",
+      "https://en.wikipedia.org/wiki/Le_Gendarme_en_balade",
+      "https://fr.wikipedia.org/wiki/Le_Gendarme_en_balade"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "my-new-partner-ii-1990",
+  "film": "My New Partner II",
+  "year": 1990,
+  "place": "Rue du Chevalier de la Barre",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.887454,
+  "lon": 2.344294,
+  "scene": "Steps to Montmartre",
+  "description": "The steps lead uphill to Sacré-Cœur.",
+  "hint": "Follow the rail toward the white dome.",
+  "source": "https://movieloci.com/2805-My-New-Partner-II#snapshot-33606",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1726-Ripoux-contre-ripoux/35850-Schodiste@thumb.webp",
+    "source": "https://movieloci.com/2805-My-New-Partner-II#snapshot-33606",
+    "credit": "My New Partner II (1990) via Movieloci",
+    "alt": "The steps lead uphill to Sacré-Cœur.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1726-Ripoux-contre-ripoux/1599284664-8980@thumb.webp",
+    "source": "https://movieloci.com/2805-My-New-Partner-II#snapshot-33606",
+    "credit": "RidleyScott · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rue du Chevalier de la Barre in Paris."
+  },
+  "imdb": "tt0100496",
+  "cue": {
+    "time": "00:13:21",
+    "source": "https://movieloci.com/2805-My-New-Partner-II#snapshot-33606"
+  },
+  "analysis": "The handrail climbs steeply into a pale opening in the trees. A streetlamp at the top repeats the slender outline of the distant dome, making the last few steps look especially steep.",
+  "credits": {
+    "cinematography": [
+      "Jean-Jacques Tarbes"
+    ],
+    "production": [
+      "Films 7",
+      "Orly Films",
+      "SEDIF Productions",
+      "TF1 Films Production"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3433058",
+      "https://en.wikipedia.org/wiki/My_New_Partner_II",
+      "https://fr.wikipedia.org/wiki/Ripoux_contre_ripoux"
+    ]
+  }
+}

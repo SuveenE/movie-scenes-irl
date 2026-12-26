@@ -1,0 +1,47 @@
+{
+  "id": "to-kill-a-cop-1981",
+  "imdb": "tt0082935",
+  "film": "To Kill a Cop",
+  "year": 1981,
+  "lat": 48.855206,
+  "lon": 2.343137,
+  "country": "France",
+  "place": "Quai des Orfèvres",
+  "city": "Paris",
+  "scene": "Choucas on the quay",
+  "description": "Choucas heads along the river to check in with the police.",
+  "hint": "Walk along the river pavement until the stone parapet and building line converge behind the trees. Keep a companion just right of centre.",
+  "analysis": "An open strip of grey road isolates Choucas. The line of cars turning away from him makes his glance back the strongest movement in the picture.",
+  "source": "https://www.lieuxtournage.fr/9064-Pour-la-peau-d-un-flic#snapshot-121414",
+  "cue": {
+    "time": "00:19:36",
+    "source": "https://www.lieuxtournage.fr/9064-Pour-la-peau-d-un-flic#snapshot-121414"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4118-Pour-la-peau-d-un-flic/133093-Venku@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/9064-Pour-la-peau-d-un-flic#snapshot-121414",
+    "credit": "To Kill a Cop (1981) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Choucas heads along the river to check in with the police."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4118-Pour-la-peau-d-un-flic/1735995709-20@thumb.webp",
+    "credit": "Steev · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/9064-Pour-la-peau-d-un-flic#snapshot-121414",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Quai des Orfèvres in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Jean Tournier"
+    ],
+    "production": [
+      "Adel Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1513821",
+      "https://en.wikipedia.org/wiki/To_Kill_a_Cop"
+    ]
+  }
+}

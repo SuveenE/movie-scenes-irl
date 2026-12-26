@@ -1,0 +1,48 @@
+{
+  "id": "atonement-2007",
+  "film": "Atonement",
+  "year": 2007,
+  "place": "Scotland Place",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.506263,
+  "lon": -0.125807,
+  "scene": "The walk to the bus stop",
+  "description": "Cecilia and Robbie walk together toward the bus stop.",
+  "hint": "Place the couple beneath the stone arch.",
+  "source": "https://movieloci.com/3289-Atonement#snapshot-39555",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2015-Atonement/42600-Ulice@thumb.webp",
+    "source": "https://movieloci.com/3289-Atonement#snapshot-39555",
+    "credit": "Atonement (2007) via Movieloci",
+    "alt": "Cecilia and Robbie walk together toward the bus stop.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2015-Atonement/1492851257-2196@thumb.webp",
+    "source": "https://movieloci.com/3289-Atonement#snapshot-39555",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Scotland Place in London."
+  },
+  "imdb": "tt0783233",
+  "cue": {
+    "time": "00:55:45",
+    "source": "https://movieloci.com/3289-Atonement#snapshot-39555"
+  },
+  "analysis": "A broad arch spans the road above the couple, with a patch of bright pavement at their feet. Passersby at the edge make the little space they share feel especially precious.",
+  "credits": {
+    "cinematography": [
+      "Seamus McGarvey"
+    ],
+    "production": [
+      "Relativity Media",
+      "StudioCanal",
+      "Working Title Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Atonement_(2007_film)"
+    ]
+  }
+}

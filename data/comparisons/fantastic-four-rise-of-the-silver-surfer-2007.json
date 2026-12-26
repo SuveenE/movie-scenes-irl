@@ -1,0 +1,44 @@
+{
+  "id": "fantastic-four-rise-of-the-silver-surfer-2007",
+  "film": "Fantastic Four: Rise of the Silver Surfer",
+  "year": 2007,
+  "place": "The Chan Centre for the Performing Arts",
+  "city": "Vancouver",
+  "country": "Canada",
+  "lat": 49.269688,
+  "lon": -123.255191,
+  "scene": "The dance floor",
+  "description": "Blue light frames partygoers gathered around cocktail tables.",
+  "hint": "Where permitted, center a small group between two vertical features and leave the space above their heads visible.",
+  "source": "https://moviemaps.org/movies/63#20a",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/43h.ant27x.940.jpg",
+    "credit": "© Twentieth Century Fox Film Corporation and Dune Entertainment LLC",
+    "alt": "Blue light frames partygoers gathered around cocktail tables.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/43h"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/49.d8ti3m.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "The Chan Centre for the Performing Arts in Vancouver.",
+    "source": "https://moviemaps.org/images/49",
+    "note": "The film shows an interior. The location photo identifies the venue from outside."
+  },
+  "imdb": "tt0486576",
+  "analysis": "Two curtains of blue light open onto a succession of faces and tables. The little warm squares high on the walls help us see just how far back the party goes.",
+  "credits": {
+    "cinematography": [
+      "Larry Blanford"
+    ],
+    "production": [
+      "20th Century Fox",
+      "Constantin Film",
+      "Marvel Entertainment",
+      "1492 Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fantastic_Four:_Rise_of_the_Silver_Surfer"
+    ]
+  }
+}

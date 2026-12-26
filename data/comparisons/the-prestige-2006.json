@@ -1,0 +1,44 @@
+{
+  "id": "the-prestige-2006",
+  "film": "The Prestige",
+  "year": 2006,
+  "place": "Los Angeles Theatre",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.046473,
+  "lon": -118.252657,
+  "scene": "The illusion",
+  "description": "A single beam of light picks out a performer onstage.",
+  "hint": "With venue permission, frame the proscenium head-on. Keep a narrow band of audience silhouettes along the bottom.",
+  "source": "https://moviemaps.org/movies/hq#27e",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1fvo.e640u0.940.jpg",
+    "credit": "© Touchstone Pictures and Warner Bros. Entertainment Corp.",
+    "alt": "A single beam of light picks out a performer onstage.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1fvo"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Los_Angeles_Theater_on_Broadway%2C_Los_Angeles.JPG/960px-Los_Angeles_Theater_on_Broadway%2C_Los_Angeles.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Theater_on_Broadway,_Los_Angeles.JPG",
+    "credit": "Los Angeles",
+    "alt": "Los Angeles Theatre in United States.",
+    "note": "The film shows an interior. The location photo identifies the venue from outside.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "imdb": "tt0482571",
+  "analysis": "A single shaft of blue light cuts across the dark stage to a tiny white figure. The audience forms a low, almost solid band of heads with all eyes on that spot.",
+  "credits": {
+    "cinematography": [
+      "Wally Pfister"
+    ],
+    "production": [
+      "Newmarket Films",
+      "Syncopy"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Prestige"
+    ]
+  }
+}

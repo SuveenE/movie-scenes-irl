@@ -1,0 +1,47 @@
+{
+  "id": "the-escape-1978",
+  "film": "The Escape",
+  "year": 1978,
+  "place": "Rue des Peupliers",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.82157,
+  "lon": 2.352552,
+  "scene": "A drive through Paris",
+  "description": "Martial drives his lawyer through a Paris street at night.",
+  "hint": "Photograph the café corner from across the junction at dusk.",
+  "source": "https://movieloci.com/5127-The-Escape#snapshot-146290",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2795-La-Carapate/160924-zatacka@thumb.webp",
+    "source": "https://movieloci.com/5127-The-Escape#snapshot-146290",
+    "credit": "The Escape (1978) via Movieloci",
+    "alt": "Martial drives his lawyer through a Paris street at night.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2795-La-Carapate/1733689603-20@thumb.webp",
+    "source": "https://movieloci.com/5127-The-Escape#snapshot-146290",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rue des Peupliers in Paris."
+  },
+  "imdb": "tt0077295",
+  "cue": {
+    "time": "00:13:34",
+    "source": "https://movieloci.com/5127-The-Escape#snapshot-146290"
+  },
+  "analysis": "Light from the café spills onto the corner where the car turns. Its two bright headlamps carry a little of that light into the much darker stretch of road ahead.",
+  "credits": {
+    "cinematography": [
+      "Edmond Séchan"
+    ],
+    "production": [
+      "Gaumont"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q590397",
+      "https://en.wikipedia.org/wiki/La_Carapate"
+    ]
+  }
+}

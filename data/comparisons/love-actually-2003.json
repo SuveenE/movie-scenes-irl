@@ -1,0 +1,43 @@
+{
+  "id": "love-actually-2003",
+  "film": "Love Actually",
+  "year": 2003,
+  "place": "Former City Hall, More London",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.504793,
+  "lon": -0.078628,
+  "scene": "The record label party",
+  "description": "Billy Mack takes a phone call in a bright jacket at the party.",
+  "hint": "For a similar portrait, keep the figure just left of center and angle the ceiling line down toward the shoulder.",
+  "source": "https://moviemaps.org/movies/79#8kz",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1lsc.b0cebl.940.jpg",
+    "credit": "© WT Venture LLC.",
+    "alt": "Billy Mack takes a phone call in a bright jacket at the party.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1lsc"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1c3i.4xwezl.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "London City Hall in London.",
+    "source": "https://moviemaps.org/images/1c3i",
+    "note": "The film shows an interior. The location photo identifies the venue from outside."
+  },
+  "imdb": "tt0314331",
+  "analysis": "The low angle puts Billy’s bright jacket against the ceiling. Two sloping lines meet near the hand holding the phone, giving the call pride of place in the party scene.",
+  "credits": {
+    "cinematography": [
+      "Michael Coulter"
+    ],
+    "production": [
+      "StudioCanal",
+      "Working Title Films",
+      "DNA Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Love_Actually"
+    ]
+  }
+}

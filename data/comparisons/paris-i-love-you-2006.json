@@ -1,0 +1,48 @@
+{
+  "id": "paris-i-love-you-2006",
+  "imdb": "tt0401711",
+  "film": "Paris, I Love You",
+  "year": 2006,
+  "lat": 48.85308,
+  "lon": 2.311708,
+  "country": "France",
+  "place": "Place Vauban",
+  "city": "Paris",
+  "scene": "The mime and his audience",
+  "description": "A mime performs beside a café terrace with Les Invalides behind him.",
+  "hint": "Put the performer near the left third and a seated companion near the right edge, with the dome between them.",
+  "analysis": "The mime’s black costume stands out against the pale façade. The tables on the right give us an audience whose reactions we can watch as well.",
+  "source": "https://movieloci.com/9238-Paris-I-Love-You#snapshot-121895",
+  "cue": {
+    "time": "00:50:53",
+    "source": "https://movieloci.com/9238-Paris-I-Love-You#snapshot-121895"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4155-Paris--je-t-aime/121895-Mim@thumb.webp",
+    "source": "https://movieloci.com/9238-Paris-I-Love-You#snapshot-121895",
+    "credit": "Paris, I Love You (2006) · Movieloci",
+    "kind": "frame",
+    "alt": "A mime performs beside a café terrace with Les Invalides behind him."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4155-Paris--je-t-aime/1757356790-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/9238-Paris-I-Love-You#snapshot-121895",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place Vauban in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Various"
+    ],
+    "production": [
+      "Victoires International",
+      "Pirol Film Production",
+      "Canal+"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paris,_je_t'aime"
+    ]
+  }
+}

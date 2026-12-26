@@ -1,0 +1,46 @@
+{
+  "id": "the-brothers-bloom-2008",
+  "film": "The Brothers Bloom",
+  "year": 2008,
+  "place": "Křižovnické náměstí",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.086361,
+  "lon": 14.413584,
+  "scene": "Penelope in Prague",
+  "description": "Penelope and the brothers arrive in Prague.",
+  "hint": "Fit the castle between two profiles at the railing.",
+  "source": "https://movieloci.com/3045-The-Brothers-Bloom#snapshot-36544",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1888-The-Brothers-Bloom/39313-Praha@thumb.webp",
+    "source": "https://movieloci.com/3045-The-Brothers-Bloom#snapshot-36544",
+    "credit": "The Brothers Bloom (2008) via Movieloci",
+    "alt": "Penelope and the brothers arrive in Prague.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1888-The-Brothers-Bloom/1611342075-226@thumb.webp",
+    "source": "https://movieloci.com/3045-The-Brothers-Bloom#snapshot-36544",
+    "credit": "Milsn · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Křižovnické náměstí in Prague."
+  },
+  "imdb": "tt0844286",
+  "cue": {
+    "time": "00:52:25",
+    "source": "https://movieloci.com/3045-The-Brothers-Bloom#snapshot-36544"
+  },
+  "analysis": "The dark brim of a hat and the curve of a shoulder leave a gap for the castle skyline. We get to share the view without losing sight of the conversation.",
+  "credits": {
+    "cinematography": [
+      "Steve Yedlin"
+    ],
+    "production": [
+      "Endgame Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Brothers_Bloom"
+    ]
+  }
+}

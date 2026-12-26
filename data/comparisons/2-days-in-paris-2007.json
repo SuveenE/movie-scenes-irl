@@ -1,0 +1,48 @@
+{
+  "id": "2-days-in-paris-2007",
+  "imdb": "tt0841044",
+  "film": "2 Days in Paris",
+  "year": 2007,
+  "lat": 48.845952,
+  "lon": 2.373887,
+  "country": "France",
+  "place": "Boulevard Diderot",
+  "city": "Paris",
+  "scene": "Back in Paris",
+  "description": "Jack and Marion arrive amid the traffic outside the station.",
+  "hint": "From the elevated station approach, align the crossing with the lower edge and the distant arches with the center.",
+  "analysis": "The high view stacks the traffic in dense rows. Tiny pedestrians squeezed between vehicles give the arrival its sense of bustle.",
+  "source": "https://movieloci.com/7337-2-Days-in-Paris#snapshot-100131",
+  "cue": {
+    "time": "00:04:35",
+    "source": "https://movieloci.com/7337-2-Days-in-Paris#snapshot-100131"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3592-2-Days-in-Paris/109339-Prijezd@thumb.webp",
+    "source": "https://movieloci.com/7337-2-Days-in-Paris#snapshot-100131",
+    "credit": "2 Days in Paris (2007) · Movieloci",
+    "kind": "frame",
+    "alt": "Jack and Marion arrive amid the traffic outside the station."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3592-2-Days-in-Paris/1628538328-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/7337-2-Days-in-Paris#snapshot-100131",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Boulevard Diderot in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Lubomir Bakchev"
+    ],
+    "production": [
+      "Polaris Film Production & Finance",
+      "Tempête sous un Crâne Productions",
+      "3L Filmproduktion"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2_Days_in_Paris"
+    ]
+  }
+}

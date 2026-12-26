@@ -1,0 +1,48 @@
+{
+  "id": "shock-1982",
+  "film": "Shock",
+  "year": 1982,
+  "place": "Arc de Triomphe",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.873565,
+  "lon": 2.295634,
+  "scene": "The ceremony",
+  "description": "The ceremony takes place at the arch.",
+  "hint": "Center the opening from the avenue’s pedestrian area.",
+  "source": "https://movieloci.com/3684-Shock#snapshot-46984",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2221-Le-Choc/50724-Oblouk@thumb.webp",
+    "source": "https://movieloci.com/3684-Shock#snapshot-46984",
+    "credit": "Shock (1982) via Movieloci",
+    "alt": "The ceremony takes place at the arch.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2221-Le-Choc/1599327306-8980@thumb.webp",
+    "source": "https://movieloci.com/3684-Shock#snapshot-46984",
+    "credit": "RidleyScott · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Arc de Triomphe in Paris."
+  },
+  "imdb": "tt0083734",
+  "cue": {
+    "time": "01:00:00",
+    "source": "https://movieloci.com/3684-Shock#snapshot-46984"
+  },
+  "analysis": "The camera faces the arch so squarely that its sides read as a pair of great pillars. The thin row of people at their feet makes the gap overhead seem immense.",
+  "credits": {
+    "cinematography": [
+      "Pierre-William Glenn"
+    ],
+    "production": [
+      "Sara Films, T. Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1116331",
+      "https://en.wikipedia.org/wiki/Le_Choc",
+      "https://it.wikipedia.org/wiki/Il_bersaglio_%28film%29"
+    ]
+  }
+}

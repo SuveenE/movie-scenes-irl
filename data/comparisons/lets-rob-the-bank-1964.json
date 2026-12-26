@@ -1,0 +1,48 @@
+{
+  "id": "lets-rob-the-bank-1964",
+  "imdb": "tt0057051",
+  "film": "Let’s Rob the Bank",
+  "year": 1964,
+  "lat": 48.896137,
+  "lon": 2.093907,
+  "country": "France",
+  "place": "Rue des Coches",
+  "city": "Saint-Germain-en-Laye",
+  "scene": "An unexpected fine",
+  "description": "A dispute about a bicycle leaves Victor facing a ticket.",
+  "hint": "Put a bicycle handlebar in the lower foreground and frame two people against the shop windows.",
+  "analysis": "The handlebars intrude into an otherwise ordinary conversation. The officer’s notebook gives the visual joke its punchline.",
+  "source": "https://www.lieuxtournage.fr/7366-Faites-sauter-la-banque#snapshot-100265",
+  "cue": {
+    "time": "00:25:31",
+    "source": "https://www.lieuxtournage.fr/7366-Faites-sauter-la-banque#snapshot-100265"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3603-Faites-sauter-la-banque/109539-Pokuta@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/7366-Faites-sauter-la-banque#snapshot-100265",
+    "credit": "Let’s Rob the Bank (1964) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "A dispute about a bicycle leaves Victor facing a ticket."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3603-Faites-sauter-la-banque/1733597739-20@thumb.webp",
+    "credit": "Steev · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/7366-Faites-sauter-la-banque#snapshot-100265",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rue des Coches in Saint-Germain-en-Laye."
+  },
+  "credits": {
+    "cinematography": [
+      "André Germain"
+    ],
+    "production": [
+      "Les Films Copernic",
+      "P.A.M.E.C"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Let's_Rob_the_Bank",
+      "https://fr.wikipedia.org/wiki/Faites_sauter_la_banque"
+    ]
+  }
+}

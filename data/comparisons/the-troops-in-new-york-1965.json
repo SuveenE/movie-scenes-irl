@@ -1,0 +1,47 @@
+{
+  "id": "the-troops-in-new-york-1965",
+  "film": "The Troops in New York",
+  "year": 1965,
+  "place": "Sheraton New York Times Square Hotel",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.762598,
+  "lon": -73.982013,
+  "scene": "Gendarmes on the move",
+  "description": "The gendarmes spill out of the hotel.",
+  "hint": "From the opposite side of the forecourt, keep the stair rails at either side of the group and a strip of clear pavement below. Leave the entrance free.",
+  "source": "https://movieloci.com/3602-The-Troops-in-New-York#snapshot-43933",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2173-Le-Gendarme-a-New-York/47387-Hotel-cetniku@thumb.webp",
+    "source": "https://movieloci.com/3602-The-Troops-in-New-York#snapshot-43933",
+    "credit": "The Troops in New York (1965) via Movieloci",
+    "alt": "The gendarmes spill out of the hotel.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2173-Le-Gendarme-a-New-York/1711096898-2196@thumb.webp",
+    "source": "https://movieloci.com/3602-The-Troops-in-New-York#snapshot-43933",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Sheraton New York Times Square Hotel in New York."
+  },
+  "imdb": "tt0060450",
+  "cue": {
+    "time": "01:09:32",
+    "source": "https://movieloci.com/3602-The-Troops-in-New-York#snapshot-43933"
+  },
+  "analysis": "A body lies across the foot of the steps, well below the line of the rushing uniforms. The wide view gives us time to catch the fall and the scramble behind it together.",
+  "credits": {
+    "cinematography": [
+      "Edmond Séchan"
+    ],
+    "production": [
+      "Compagnia Cinematografica Champion",
+      "Société nouvelle de distribution"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q116734"
+    ]
+  }
+}

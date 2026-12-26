@@ -1,0 +1,47 @@
+{
+  "id": "ali-g-indahouse-2002",
+  "film": "Ali G Indahouse",
+  "year": 2002,
+  "place": "Abingdon Street",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.497902,
+  "lon": -0.12623,
+  "scene": "Ali G in Parliament",
+  "description": "Ali G heads to Parliament.",
+  "hint": "Place a figure on the right facing the line of towers.",
+  "source": "https://movieloci.com/2193-Ali-G-Indahouse#snapshot-41390",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1304-Ali-G-Indahouse/44600-The-Parlament@thumb.webp",
+    "source": "https://movieloci.com/2193-Ali-G-Indahouse#snapshot-41390",
+    "credit": "Ali G Indahouse (2002) via Movieloci",
+    "alt": "Ali G heads to Parliament.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1304-Ali-G-Indahouse/1494706363-2196@thumb.webp",
+    "source": "https://movieloci.com/2193-Ali-G-Indahouse#snapshot-41390",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Abingdon Street in London."
+  },
+  "imdb": "tt0284837",
+  "cue": {
+    "time": "00:30:39",
+    "source": "https://movieloci.com/2193-Ali-G-Indahouse#snapshot-41390"
+  },
+  "analysis": "The long line of Parliament’s towers grows steadily taller toward the right. A bright yellow jacket and red hat interrupt the solemn stonework at the point where it looms largest.",
+  "credits": {
+    "cinematography": [
+      "Ashley Rowe"
+    ],
+    "production": [
+      "Working Title Films",
+      "Talkback Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ali_G_Indahouse"
+    ]
+  }
+}

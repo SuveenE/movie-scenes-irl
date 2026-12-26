@@ -1,0 +1,45 @@
+{
+  "id": "x-men-the-last-stand-2006",
+  "film": "X-Men: The Last Stand",
+  "year": 2006,
+  "place": "Hatley Castle",
+  "city": "Colwood",
+  "country": "Canada",
+  "lat": 48.434337,
+  "lon": -123.472686,
+  "scene": "School corridors",
+  "description": "Rogue and Bobby walk side by side through Xavier’s school.",
+  "hint": "Where tours permit photos, face a bright window down a hall and put two friends shoulder to shoulder in front of it.",
+  "source": "https://moviemaps.org/movies/ex#3xu",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/9kp.4ilhyr.940.jpg",
+    "credit": "© Twentieth Century Fox Film Corporation and Dune Entertainment LLC",
+    "alt": "Rogue and Bobby walk side by side through Xavier’s school.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/9kp"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/bvd.657tds.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Hatley Castle in Colwood.",
+    "source": "https://moviemaps.org/images/bvd",
+    "note": "The film shows an interior. The location photo identifies the venue from outside."
+  },
+  "imdb": "tt0376994",
+  "analysis": "The bright window picks out the pale streak in Rogue’s hair. Bobby walks just behind her in shadow, close enough to share the conversation but a step out of time.",
+  "credits": {
+    "cinematography": [
+      "Dante Spinotti"
+    ],
+    "production": [
+      "20th Century Fox",
+      "Marvel Entertainment",
+      "The Donners' Company",
+      "Dune Entertainment",
+      "Ingenious Film Partners"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand"
+    ]
+  }
+}

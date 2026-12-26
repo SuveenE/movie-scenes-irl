@@ -1,0 +1,46 @@
+{
+  "id": "eraser-1996",
+  "imdb": "tt0116213",
+  "film": "Eraser",
+  "year": 1996,
+  "lat": 40.714964,
+  "lon": -73.998667,
+  "country": "United States",
+  "place": "Mott Street, Chinatown",
+  "city": "New York City",
+  "scene": "Into Chinatown",
+  "description": "Kruger escorts his charge through a busy street strung with banners.",
+  "hint": "From the pavement, let the shopfronts narrow toward the middle and keep the upper third for hanging signs and decorations.",
+  "analysis": "Several rows of banners form a low ceiling over the crowd. The overlapping signs and shoulders make the street feel almost like an interior.",
+  "source": "https://movieloci.com/10027-Eraser#snapshot-127255",
+  "cue": {
+    "time": "00:36:33",
+    "source": "https://movieloci.com/10027-Eraser#snapshot-127255"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4378-Eraser/139990-Chinatown@thumb.webp",
+    "source": "https://movieloci.com/10027-Eraser#snapshot-127255",
+    "credit": "Eraser (1996) · Movieloci",
+    "kind": "frame",
+    "alt": "Kruger escorts his charge through a busy street strung with banners."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4378-Eraser/1664781735-3021@thumb.webp",
+    "credit": "Fifox · Movieloci",
+    "source": "https://movieloci.com/10027-Eraser#snapshot-127255",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Mott Street, Chinatown in New York City."
+  },
+  "credits": {
+    "cinematography": [
+      "Adam Greenberg"
+    ],
+    "production": [
+      "Kopelson Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eraser_(film)"
+    ]
+  }
+}

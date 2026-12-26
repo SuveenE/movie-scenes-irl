@@ -1,0 +1,48 @@
+{
+  "id": "without-apparent-motive-1971",
+  "imdb": "tt0069219",
+  "film": "Without Apparent Motive",
+  "year": 1971,
+  "lat": 43.69822,
+  "lon": 7.284107,
+  "country": "France",
+  "place": "Quai Napoléon Ier",
+  "city": "Nice",
+  "scene": "Foot pursuit",
+  "description": "Carella chases the killer along the quay.",
+  "hint": "Look down the open waterfront path and catch a runner entering the right third.",
+  "analysis": "The tilted line of the quay and the wide gap behind Carella suggest he has already covered a considerable distance.",
+  "source": "https://www.lieuxtournage.fr/9251-Sans-mobile-apparent#snapshot-122510",
+  "cue": {
+    "time": "00:43:04",
+    "source": "https://www.lieuxtournage.fr/9251-Sans-mobile-apparent#snapshot-122510"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4162-Sans-mobile-apparent/134585-Carella-poursuit-le-tueur@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/9251-Sans-mobile-apparent#snapshot-122510",
+    "credit": "Without Apparent Motive (1971) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Carella chases the killer along the quay."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4162-Sans-mobile-apparent/1701742565-5768@thumb.webp",
+    "credit": "gep · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/9251-Sans-mobile-apparent#snapshot-122510",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Quai Napoléon Ier in Nice."
+  },
+  "credits": {
+    "cinematography": [
+      "Jean Penzer"
+    ],
+    "production": [
+      "Cinétel",
+      "Président Films",
+      "Euro International Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Without_Apparent_Motive"
+    ]
+  }
+}

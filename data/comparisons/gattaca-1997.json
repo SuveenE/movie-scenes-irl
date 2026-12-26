@@ -1,0 +1,42 @@
+{
+  "id": "gattaca-1997",
+  "film": "Gattaca",
+  "year": 1997,
+  "place": "Los Angeles City Hall",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.053695,
+  "lon": -118.242741,
+  "scene": "The piano recital",
+  "description": "Vincent and Irene sit side by side with a bright hall behind them.",
+  "hint": "Frame two people from the shoulders up and place a well-lit doorway in the gap between their heads.",
+  "source": "https://moviemaps.org/movies/5k#33h",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/4cx.9hy76e.940.jpg",
+    "credit": "© Columbia Pictures",
+    "alt": "Vincent and Irene sit side by side with a bright hall behind them.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/4cx"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/26h8.czn02s.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Los Angeles City Hall in Los Angeles.",
+    "source": "https://moviemaps.org/images/26h8",
+    "note": "The film shows an interior. The location photo identifies the venue from outside."
+  },
+  "imdb": "tt0119177",
+  "analysis": "The brightest opening in the hall falls between Vincent and Irene. Other faces fit into that small gap, making it hard for the two to have a private moment.",
+  "credits": {
+    "cinematography": [
+      "Sławomir Idziak"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Jersey Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gattaca"
+    ]
+  }
+}

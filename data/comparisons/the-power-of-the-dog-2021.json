@@ -1,0 +1,49 @@
+{
+  "id": "the-power-of-the-dog-2021",
+  "film": "The Power of the Dog",
+  "year": 2021,
+  "place": "Highwic",
+  "city": "Auckland",
+  "country": "New Zealand",
+  "lat": -36.871817,
+  "lon": 174.774945,
+  "scene": "The student room",
+  "description": "The sloping ceiling closes in on two figures in an upstairs room.",
+  "hint": "Where tours allow photography, face the gable directly and keep a bright window to the left.",
+  "source": "https://moviemaps.org/movies/4ne#ny5",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/25m6.6o4bxe.940.jpg",
+    "credit": "MovieMaps · Rights holder unlisted",
+    "alt": "The sloping ceiling closes in on two figures in an upstairs room.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/25m6"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Highwic_from_N.jpg/960px-Highwic_from_N.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Highwic_from_N.jpg",
+    "credit": "Bjankuloski06",
+    "alt": "Highwic in New Zealand.",
+    "note": "The film shows an interior. The location photo identifies the venue from outside.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "imdb": "tt10293406",
+  "analysis": "Sloping walls narrow the space above the two figures. The bright window at the far left lights just one side of the encounter, leaving the gap between them unusually dark.",
+  "credits": {
+    "cinematography": [
+      "Ari Wegner"
+    ],
+    "production": [
+      "New Zealand Film Commission",
+      "BBC Film",
+      "Max Films",
+      "See-Saw Films",
+      "Cross City Films",
+      "Bad Girl Creek",
+      "Brightstar"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Power_of_the_Dog_(film)"
+    ]
+  }
+}

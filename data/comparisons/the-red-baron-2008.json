@@ -1,0 +1,46 @@
+{
+  "id": "the-red-baron-2008",
+  "film": "The Red Baron",
+  "year": 2008,
+  "place": "Wenceslas Square",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.079722,
+  "lon": 14.430556,
+  "scene": "Meeting the Kaiser",
+  "description": "Manfred arrives for an audience with the Kaiser.",
+  "hint": "From the square, line up the long stone balustrade across the middle of the view. Place your subject just right of center with the museum windows above.",
+  "source": "https://movieloci.com/1382-The-Red-Baron#snapshot-15131",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/678-Der-Rote-Baron/15627-Pred-palacem@thumb.webp",
+    "source": "https://movieloci.com/1382-The-Red-Baron#snapshot-15131",
+    "credit": "The Red Baron (2008) via Movieloci",
+    "alt": "Manfred arrives for an audience with the Kaiser.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/678-Der-Rote-Baron/1597475244-6562@thumb.webp",
+    "source": "https://movieloci.com/1382-The-Red-Baron#snapshot-15131",
+    "credit": "vv · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Wenceslas Square in Prague."
+  },
+  "imdb": "tt0365675",
+  "cue": {
+    "time": "00:41:54",
+    "source": "https://movieloci.com/1382-The-Red-Baron#snapshot-15131"
+  },
+  "analysis": "The rider’s raised sword makes a bright diagonal against regimented rows of windows. His horse cuts across the steps, lending a ceremonial arrival a surprising burst of speed.",
+  "credits": {
+    "cinematography": [
+      "Klaus Merkel"
+    ],
+    "production": [
+      "Niama Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Red_Baron_(2008_film)"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "frankensteins-army-2013",
+  "imdb": "tt1925435",
+  "film": "Frankenstein's Army",
+  "year": 2013,
+  "lat": 50.164992,
+  "lon": 14.081436,
+  "country": "Czechia",
+  "place": "Mayrau Open-Air Mining Museum",
+  "city": "Vinařice",
+  "scene": "The strange machine",
+  "description": "Soviet soldiers encounter a wreck on the way into the mining village.",
+  "hint": "From the marked visitor route, let the rusted mechanism fill the right side and leave a sliver of sky above it.",
+  "analysis": "A close view turns industrial parts into a jumble of threatening edges. The soldier on the left supplies a measure of their size.",
+  "caution": "Stay on the museum route and ask about photography.",
+  "filesOnly": true,
+  "source": "https://movieloci.com/12469-Frankenstein-s-Army#snapshot-142041",
+  "cue": {
+    "time": "00:13:47",
+    "source": "https://movieloci.com/12469-Frankenstein-s-Army#snapshot-142041"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4904-Frankenstein-s-Army/156533-Wunderwaffe-tank@thumb.webp",
+    "source": "https://movieloci.com/12469-Frankenstein-s-Army#snapshot-142041",
+    "credit": "Frankenstein's Army (2013) · Movieloci",
+    "kind": "frame",
+    "alt": "Soviet soldiers encounter a wreck on the way into the mining village."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4904-Frankenstein-s-Army/1711909020-13901@thumb.webp",
+    "credit": "Mipix · Movieloci",
+    "source": "https://movieloci.com/12469-Frankenstein-s-Army#snapshot-142041",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Mayrau Open-Air Mining Museum in Vinařice."
+  },
+  "credits": {
+    "cinematography": [
+      "Bart Beekman"
+    ],
+    "production": [
+      "Dark Sky Films",
+      "Pellicola",
+      "XYZ Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frankenstein's_Army"
+    ]
+  }
+}

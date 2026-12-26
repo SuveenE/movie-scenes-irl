@@ -1,0 +1,47 @@
+{
+  "id": "frantic-1988",
+  "film": "Frantic",
+  "year": 1988,
+  "place": "Le Grand Hôtel",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.870853,
+  "lon": 2.330324,
+  "scene": "The Walkers check in",
+  "description": "The Walkers arrive at their hotel.",
+  "hint": "Shoot along rue Scribe beneath the projecting glass canopy.",
+  "source": "https://movieloci.com/2373-Frantic#snapshot-28008",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1427-Frantic/29375-Hotel@thumb.webp",
+    "source": "https://movieloci.com/2373-Frantic#snapshot-28008",
+    "credit": "Frantic (1988) via Movieloci",
+    "alt": "The Walkers arrive at their hotel.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1427-Frantic/1398503737-2196@thumb.webp",
+    "source": "https://movieloci.com/2373-Frantic#snapshot-28008",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Le Grand Hôtel in Paris."
+  },
+  "imdb": "tt0095174",
+  "cue": {
+    "time": "00:03:49",
+    "source": "https://movieloci.com/2373-Frantic#snapshot-28008"
+  },
+  "analysis": "The projecting canopy makes a low ceiling over the open car trunk. Bags and people fill the pavement underneath, turning a simple arrival into a small knot of activity.",
+  "credits": {
+    "cinematography": [
+      "Witold Sobociński"
+    ],
+    "production": [
+      "Warner Bros.",
+      "The Mount Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frantic_(film)"
+    ]
+  }
+}

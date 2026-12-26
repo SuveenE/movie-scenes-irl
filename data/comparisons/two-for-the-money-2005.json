@@ -1,0 +1,46 @@
+{
+  "id": "two-for-the-money-2005",
+  "imdb": "tt0417217",
+  "film": "Two for the Money",
+  "year": 2005,
+  "lat": 40.702685,
+  "lon": -73.994991,
+  "country": "United States",
+  "place": "Furman Street at Brooklyn Bridge",
+  "city": "New York City",
+  "scene": "Back from dinner",
+  "description": "Brandon and Toni return from dinner under the lights of the Brooklyn Bridge.",
+  "hint": "From the pavement, place the bridge deck in the upper left and the receding brick frontage along the right edge.",
+  "analysis": "The windows and pools of light break an otherwise dark street into small islands. The sliver of bridge above them gives the scene its scale.",
+  "source": "https://movieloci.com/3311-Two-for-the-money#snapshot-39846",
+  "cue": {
+    "time": "01:38:32",
+    "source": "https://movieloci.com/3311-Two-for-the-money#snapshot-39846"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2029-Two-for-the-money/42917-Walterovy-kancelare@thumb.webp",
+    "source": "https://movieloci.com/3311-Two-for-the-money#snapshot-39846",
+    "credit": "Two for the Money (2005) · Movieloci",
+    "kind": "frame",
+    "alt": "Brandon and Toni return from dinner under the lights of the Brooklyn Bridge."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2029-Two-for-the-money/1461085393-1@thumb.webp",
+    "credit": "Kocourvbotach · Movieloci",
+    "source": "https://movieloci.com/3311-Two-for-the-money#snapshot-39846",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Furman Street at Brooklyn Bridge in New York City."
+  },
+  "credits": {
+    "cinematography": [
+      "Conrad W. Hall"
+    ],
+    "production": [
+      "Morgan Creek Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Two_for_the_Money_(2005_film)"
+    ]
+  }
+}

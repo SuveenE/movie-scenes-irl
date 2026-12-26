@@ -1,0 +1,47 @@
+{
+  "id": "lara-croft-tomb-raider-the-cradle-of-life-2003",
+  "film": "Lara Croft Tomb Raider: The Cradle of Life",
+  "year": 2003,
+  "place": "Hatfield House",
+  "city": "Hatfield",
+  "country": "United Kingdom",
+  "lat": 51.760629,
+  "lon": -0.209148,
+  "scene": "The gates of Croft Manor",
+  "description": "A garden gate sits between clipped hedges at the entrance to the estate.",
+  "hint": "When the grounds are open, face the gate squarely and line the path up with the center of the image.",
+  "source": "https://moviemaps.org/movies/48c#l7r",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1omf.7fynpl.940.jpg",
+    "credit": "© Paramount Pictures Corporation",
+    "alt": "A garden gate sits between clipped hedges at the entrance to the estate.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1omf"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Hatfield_House.jpg/960px-Hatfield_House.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hatfield_House.jpg",
+    "credit": "Allan Engelhardt",
+    "alt": "Hatfield House in United Kingdom.",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "imdb": "tt0325703",
+  "analysis": "From above, the clipped hedges make a pattern of right angles around the path. The gap between the two tall gateposts is the only clear way through that green maze.",
+  "credits": {
+    "cinematography": [
+      "David Tattersall"
+    ],
+    "production": [
+      "Mutual Film Company",
+      "BBC Films",
+      "Tele München Gruppe",
+      "Toho-Towa",
+      "Lawrence Gordon Productions",
+      "Eidos Interactive"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lara_Croft:_Tomb_Raider_–_The_Cradle_of_Life"
+    ]
+  }
+}

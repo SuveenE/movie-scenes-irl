@@ -1,0 +1,46 @@
+{
+  "id": "serial-bad-weddings-2014",
+  "film": "Serial (Bad) Weddings",
+  "year": 2014,
+  "place": "Pont Mirabeau",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.847108,
+  "lon": 2.274733,
+  "scene": "A bend in the Seine",
+  "description": "The Seine curves past the Eiffel Tower.",
+  "hint": "Look upstream with the tree-lined embankment on the left.",
+  "source": "https://movieloci.com/3626-Serial-Bad-Weddings#snapshot-128637",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2192-Qu-est-ce-qu-on-a-fait-au-Bon-Dieu-/128637-Pariz@thumb.webp",
+    "source": "https://movieloci.com/3626-Serial-Bad-Weddings#snapshot-128637",
+    "credit": "Serial (Bad) Weddings (2014) via Movieloci",
+    "alt": "The Seine curves past the Eiffel Tower.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2192-Qu-est-ce-qu-on-a-fait-au-Bon-Dieu-/1759435249-20@thumb.webp",
+    "source": "https://movieloci.com/3626-Serial-Bad-Weddings#snapshot-128637",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Pont Mirabeau in Paris."
+  },
+  "imdb": "tt2800240",
+  "cue": {
+    "time": "00:10:16",
+    "source": "https://movieloci.com/3626-Serial-Bad-Weddings#snapshot-128637"
+  },
+  "analysis": "The road and the water take the same bend beneath the trees. Following the thin line of the embankment brings us to the Eiffel Tower well before we notice the blocks on the far bank.",
+  "credits": {
+    "cinematography": [
+      "Vincent Mathias"
+    ],
+    "production": [
+      "Les films du 24"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Serial_(Bad)_Weddings"
+    ]
+  }
+}

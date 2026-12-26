@@ -1,0 +1,41 @@
+{
+  "id": "mean-girls-2004",
+  "film": "Mean Girls",
+  "year": 2004,
+  "place": "Sherway Gardens Mall",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.611821,
+  "lon": -79.557076,
+  "scene": "At the mall",
+  "description": "The Plastics walk together down a bright shopping corridor.",
+  "hint": "With permission, put four people abreast on the left and let the storefronts recede on the right.",
+  "source": "https://moviemaps.org/movies/m#7f",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/lyo.bikgbi.940.jpg",
+    "credit": "© Paramount Pictures Corporation",
+    "alt": "The Plastics walk together down a bright shopping corridor.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/lyo"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/11ot.f21vjz.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Sherway Gardens Mall in Toronto.",
+    "source": "https://moviemaps.org/images/11ot",
+    "note": "The film shows an interior. The location photo identifies the venue from outside."
+  },
+  "imdb": "tt0377092",
+  "analysis": "A pink wash ties the four outfits to the window displays. The girls fill just half the corridor, but their unbroken line makes them look like they own the place.",
+  "credits": {
+    "cinematography": [
+      "Daryn Okada"
+    ],
+    "production": [
+      "Broadway Video"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mean_Girls"
+    ]
+  }
+}

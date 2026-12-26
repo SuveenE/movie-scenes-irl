@@ -1,0 +1,41 @@
+{
+  "id": "muppets-most-wanted-2014",
+  "film": "Muppets Most Wanted",
+  "year": 2014,
+  "place": "Tower Embankment",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.507248,
+  "lon": -0.076765,
+  "scene": "By Tower Bridge",
+  "description": "Miss Piggy wears a detective’s cap on the river walk beside Tower Bridge.",
+  "hint": "From the north bank, frame a portrait on the left and let the bridge rise behind the right shoulder.",
+  "source": "https://moviemaps.org/movies/239#llj",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1q41.3wmfat.940.jpg",
+    "credit": "© Disney Enterprises, Inc.",
+    "alt": "Miss Piggy wears a detective’s cap on the river walk beside Tower Bridge.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1q41"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1fud.g8jn7o.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Tower Embankment in London.",
+    "source": "https://moviemaps.org/images/1fud"
+  },
+  "imdb": "tt2281587",
+  "analysis": "The cap and face fill one side while Tower Bridge fades into the distance on the other. A few bare branches link the two silhouettes against the pale sky.",
+  "credits": {
+    "cinematography": [
+      "Don Burgess"
+    ],
+    "production": [
+      "Walt Disney Pictures",
+      "Mandeville Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Muppets_Most_Wanted"
+    ]
+  }
+}

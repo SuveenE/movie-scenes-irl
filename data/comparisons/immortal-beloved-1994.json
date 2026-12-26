@@ -1,0 +1,47 @@
+{
+  "id": "immortal-beloved-1994",
+  "film": "Immortal Beloved",
+  "year": 1994,
+  "place": "Hradčanské náměstí",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.089444,
+  "lon": 14.3975,
+  "scene": "Beethoven’s funeral",
+  "description": "Crowds gather for Beethoven’s funeral in Vienna.",
+  "hint": "Face along the iron fence toward the far side of the square.",
+  "source": "https://movieloci.com/2103-Immortal-Beloved#snapshot-24509",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1231-Immortal-Beloved/25493-Pohreb-Beethovena@thumb.webp",
+    "source": "https://movieloci.com/2103-Immortal-Beloved#snapshot-24509",
+    "credit": "Immortal Beloved (1994) via Movieloci",
+    "alt": "Crowds gather for Beethoven’s funeral in Vienna.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1231-Immortal-Beloved/1494610835-5756@thumb.webp",
+    "source": "https://movieloci.com/2103-Immortal-Beloved#snapshot-24509",
+    "credit": "roze · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Hradčanské náměstí in Prague."
+  },
+  "imdb": "tt0110116",
+  "cue": {
+    "time": "00:03:24",
+    "source": "https://movieloci.com/2103-Immortal-Beloved#snapshot-24509"
+  },
+  "analysis": "The iron fence leads straight into a dense mass of mourners. Heads become harder to distinguish toward the far end of the street, giving the procession a scale beyond any one person’s grief.",
+  "credits": {
+    "cinematography": [
+      "Peter Suschitzky"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Icon Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Immortal_Beloved_(1994_film)"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "a-dangerous-method-2011",
+  "imdb": "tt1571222",
+  "film": "A Dangerous Method",
+  "year": 2011,
+  "lat": 48.193244,
+  "lon": 16.379816,
+  "country": "Austria",
+  "place": "Belvedere Palace gardens",
+  "city": "Vienna",
+  "scene": "Among the parterres",
+  "description": "Visitors stroll between the formal flower beds.",
+  "hint": "Look down the garden path toward the skyline with the distant dome on the right.",
+  "analysis": "Clipped borders impose a strict geometry on the garden. The loose cluster of walkers disrupts those straight lines.",
+  "source": "https://movieloci.com/8656-A-Dangerous-Method#snapshot-117752",
+  "cue": {
+    "time": "00:50:19",
+    "source": "https://movieloci.com/8656-A-Dangerous-Method#snapshot-117752"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4009-A-Dangerous-Method/128400-Zahrada@thumb.webp",
+    "source": "https://movieloci.com/8656-A-Dangerous-Method#snapshot-117752",
+    "credit": "A Dangerous Method (2011) · Movieloci",
+    "kind": "frame",
+    "alt": "Visitors stroll between the formal flower beds."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4009-A-Dangerous-Method/1720944214-7555@thumb.webp",
+    "credit": "PetrJust · Movieloci",
+    "source": "https://movieloci.com/8656-A-Dangerous-Method#snapshot-117752",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Belvedere Palace gardens in Vienna."
+  },
+  "credits": {
+    "cinematography": [
+      "Peter Suschitzky"
+    ],
+    "production": [
+      "Lago Film",
+      "Prospero Pictures",
+      "Recorded Picture Company",
+      "Millbrook Pictures",
+      "Telefilm Canada",
+      "Corus Entertainment",
+      "HanWay Films",
+      "Elbe Film",
+      "Talking Cure Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Dangerous_Method"
+    ]
+  }
+}

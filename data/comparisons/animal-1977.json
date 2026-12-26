@@ -1,0 +1,47 @@
+{
+  "id": "animal-1977",
+  "film": "Animal",
+  "year": 1977,
+  "place": "Bistrot La Renaissance",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.895844,
+  "lon": 2.339742,
+  "scene": "Meeting at the bistro",
+  "description": "Mike meets Hyacinthe at the bistro.",
+  "hint": "With permission, follow the curve of the bar toward the mirrors.",
+  "source": "https://movieloci.com/2281-Animal#snapshot-26983",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1369-L-Animal/28175-Bud-zdrav--Kamile@thumb.webp",
+    "source": "https://movieloci.com/2281-Animal#snapshot-26983",
+    "credit": "Animal (1977) via Movieloci",
+    "alt": "Mike meets Hyacinthe at the bistro.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1369-L-Animal/1474572408-20@thumb.webp",
+    "source": "https://movieloci.com/2281-Animal#snapshot-26983",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Bistrot La Renaissance in Paris."
+  },
+  "imdb": "tt0075683",
+  "cue": {
+    "time": "00:17:24",
+    "source": "https://movieloci.com/2281-Animal#snapshot-26983"
+  },
+  "analysis": "The bar curves around the customers’ elbows and brings us right up to the server. The mirror extends the crowded space behind him, making the meeting feel thoroughly public.",
+  "credits": {
+    "cinematography": [
+      "Claude Renoir"
+    ],
+    "production": [
+      "Cerito Films",
+      "Les Films Christian Fechner"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Animal_(1977_film)"
+    ]
+  }
+}

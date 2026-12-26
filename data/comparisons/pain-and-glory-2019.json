@@ -1,0 +1,41 @@
+{
+  "id": "pain-and-glory-2019",
+  "film": "Pain and Glory",
+  "year": 2019,
+  "place": "Cine Doré",
+  "city": "Madrid",
+  "country": "Spain",
+  "lat": 40.41186,
+  "lon": -3.69911,
+  "scene": "At the screening",
+  "description": "The last credits light up rows of seated silhouettes.",
+  "hint": "With permission in an empty auditorium, center the screen above the aisle and expose for the screen.",
+  "source": "https://moviemaps.org/movies/4ge#n33",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1yny.aifx57.940.jpg",
+    "credit": "© El Primer Deseo AIE & El Deseo DA",
+    "alt": "The last credits light up rows of seated silhouettes.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1yny"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/27ao.9yboah.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Cine Doré in Madrid.",
+    "source": "https://moviemaps.org/images/27ao",
+    "note": "The film shows an interior. The location photo identifies the venue from outside."
+  },
+  "imdb": "tt8291806",
+  "analysis": "Cold light from the screen spills all the way down the center aisle. The empty strip draws us into a theater where everyone else already has a seat.",
+  "credits": {
+    "cinematography": [
+      "José Luis Alcaine"
+    ],
+    "production": [
+      "El Deseo"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pain_and_Glory"
+    ]
+  }
+}

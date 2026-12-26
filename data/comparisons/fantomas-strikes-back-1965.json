@@ -1,0 +1,46 @@
+{
+  "id": "fantomas-strikes-back-1965",
+  "film": "Fantômas Strikes Back",
+  "year": 1965,
+  "place": "St. Peter’s Square",
+  "city": "Vatican City",
+  "country": "Vatican City",
+  "lat": 41.902531,
+  "lon": 12.457933,
+  "scene": "A view of the Vatican",
+  "description": "The film cuts to the Vatican.",
+  "hint": "Frame the dome left of center with columns on the right.",
+  "source": "https://movieloci.com/4172-Fantomas-Strikes-Back#snapshot-54327",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2405-Fantomas-se-dechaine/58714-Vatican@thumb.webp",
+    "source": "https://movieloci.com/4172-Fantomas-Strikes-Back#snapshot-54327",
+    "credit": "Fantômas Strikes Back (1965) via Movieloci",
+    "alt": "The film cuts to the Vatican.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2405-Fantomas-se-dechaine/1606047405-20@thumb.webp",
+    "source": "https://movieloci.com/4172-Fantomas-Strikes-Back#snapshot-54327",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "St Peter’s Square in Vatican City."
+  },
+  "imdb": "tt0059168",
+  "cue": {
+    "time": "00:40:14",
+    "source": "https://movieloci.com/4172-Fantomas-Strikes-Back#snapshot-54327"
+  },
+  "analysis": "The curve of the colonnade wraps around the open space in front of the basilica. One much closer pediment enters from the right, giving the distant dome a sense of depth.",
+  "credits": {
+    "cinematography": [
+      "Raymond Lemoigne"
+    ],
+    "production": [
+      "Gaumont"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fantômas_se_déchaîne"
+    ]
+  }
+}

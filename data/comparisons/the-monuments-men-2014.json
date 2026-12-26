@@ -1,0 +1,49 @@
+{
+  "id": "the-monuments-men-2014",
+  "film": "The Monuments Men",
+  "year": 2014,
+  "place": "Champs-Élysées",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.865809,
+  "lon": 2.320089,
+  "scene": "A museum convoy",
+  "description": "The convoy moves toward the museum.",
+  "hint": "Use a protected pedestrian viewpoint with the arch beyond the vehicles.",
+  "source": "https://movieloci.com/2888-The-Monuments-Men#snapshot-34673",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1783-The-Monuments-Men/37214-Goring@thumb.webp",
+    "source": "https://movieloci.com/2888-The-Monuments-Men#snapshot-34673",
+    "credit": "The Monuments Men (2014) via Movieloci",
+    "alt": "The convoy moves toward the museum.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1783-The-Monuments-Men/1416524689-28@thumb.webp",
+    "source": "https://movieloci.com/2888-The-Monuments-Men#snapshot-34673",
+    "credit": "jureff · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Champs-Élysées in Paris."
+  },
+  "imdb": "tt2177771",
+  "cue": {
+    "time": "00:02:25",
+    "source": "https://movieloci.com/2888-The-Monuments-Men#snapshot-34673"
+  },
+  "analysis": "The distant arch sits directly over the first cars in the convoy. Long walls of trees taper toward it, giving the approaching vehicles a clear line of advance down the avenue.",
+  "credits": {
+    "cinematography": [
+      "Phedon Papamichael"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Fox 2000 Pictures",
+      "Smokehouse Pictures",
+      "Studio Babelsberg"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Monuments_Men"
+    ]
+  }
+}

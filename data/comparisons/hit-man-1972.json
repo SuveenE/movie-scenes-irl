@@ -1,0 +1,47 @@
+{
+  "id": "hit-man-1972",
+  "imdb": "tt0069237",
+  "film": "Hit Man",
+  "year": 1972,
+  "lat": 43.849929,
+  "lon": 7.163279,
+  "country": "France",
+  "place": "Place de la Fontaine",
+  "city": "Gilette",
+  "scene": "The climb into town",
+  "description": "Roberto arrives in the village with a boy who will shine his shoes.",
+  "hint": "Face the steps from the lower square. Keep the café seating low on the left and the fountain on the right.",
+  "analysis": "Sun falls across the steps like a stage light. Even small figures crossing the far side stand out against the stone.",
+  "source": "https://www.lieuxtournage.fr/8561-La-Scoumoune#snapshot-116046",
+  "cue": {
+    "time": "00:00:36",
+    "source": "https://www.lieuxtournage.fr/8561-La-Scoumoune#snapshot-116046"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3971-La-Scoumoune/126673-Ulicka@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/8561-La-Scoumoune#snapshot-116046",
+    "credit": "Hit Man (1972) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "Roberto arrives in the village with a boy who will shine his shoes."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3971-La-Scoumoune/1713877550-14153@thumb.webp",
+    "credit": "Goldwin · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/8561-La-Scoumoune#snapshot-116046",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place de la Fontaine in Gilette."
+  },
+  "credits": {
+    "cinematography": [
+      "Andréas Winding"
+    ],
+    "production": [
+      "Lira Films",
+      "Praesidens"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/La_Scoumoune"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "diva-1981",
+  "imdb": "tt0082269",
+  "film": "Diva",
+  "year": 1981,
+  "lat": 48.875846,
+  "lon": 2.300401,
+  "country": "France",
+  "place": "Le Royal Monceau, Avenue Hoche",
+  "city": "Paris",
+  "scene": "A moped outside the hotel",
+  "description": "A bright red Malaguti stands outside the hotel where the singer is staying.",
+  "hint": "Face the hotel squarely from the public pavement opposite. Set the entrance behind a foreground bicycle or scooter if one is already parked there.",
+  "analysis": "The moped runs horizontally across the verticals of the door and windows. Its red paint is the one patch of strong colour against the pale stone.",
+  "source": "https://www.lieuxtournage.fr/8835-Diva#snapshot-118843",
+  "cue": {
+    "time": "00:36:24",
+    "source": "https://www.lieuxtournage.fr/8835-Diva#snapshot-118843"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4045-Diva/118843-Le-Malaguti-devant-l-hotel@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/8835-Diva#snapshot-118843",
+    "credit": "Diva (1981) · Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "A bright red Malaguti stands outside the hotel where the singer is staying."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4045-Diva/1757616056-20@thumb.webp",
+    "credit": "Steev · Lieuxtournage.fr",
+    "source": "https://www.lieuxtournage.fr/8835-Diva#snapshot-118843",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Le Royal Monceau, Avenue Hoche in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Philippe Rousselot"
+    ],
+    "production": [
+      "Les Films Galaxie",
+      "Greenwich Film Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diva_(1981_film)"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "umbrella-coup-1980",
+  "film": "Umbrella Coup",
+  "year": 1980,
+  "place": "Rue Soufflot",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.846681,
+  "lon": 2.344165,
+  "scene": "Through Paris by car",
+  "description": "Grégoire drives through Paris in his Alfa Romeo.",
+  "hint": "From the pavement, frame the columned Panthéon at the street’s end.",
+  "source": "https://movieloci.com/2669-Umbrella-Coup#snapshot-31707",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1610-Le-Coup-du-parapluie/33636-Jizda-v-aute@thumb.webp",
+    "source": "https://movieloci.com/2669-Umbrella-Coup#snapshot-31707",
+    "credit": "Umbrella Coup (1980) via Movieloci",
+    "alt": "Grégoire drives through Paris in his Alfa Romeo.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1610-Le-Coup-du-parapluie/1401551741-2843@thumb.webp",
+    "source": "https://movieloci.com/2669-Umbrella-Coup#snapshot-31707",
+    "credit": "trempík · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rue Soufflot in Paris."
+  },
+  "imdb": "tt0080565",
+  "cue": {
+    "time": "00:01:54",
+    "source": "https://movieloci.com/2669-Umbrella-Coup#snapshot-31707"
+  },
+  "analysis": "The columns at the end of the street form a monumental backdrop for a very small car. A bus at the right gives the Alfa Romeo a second, more immediate measure of scale.",
+  "credits": {
+    "cinematography": [
+      "Henri Decaë"
+    ],
+    "production": [
+      "Gaumont International"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Umbrella_Coup"
+    ]
+  }
+}

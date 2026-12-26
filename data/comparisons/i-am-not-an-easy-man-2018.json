@@ -1,0 +1,49 @@
+{
+  "id": "i-am-not-an-easy-man-2018",
+  "imdb": "tt6857988",
+  "film": "I Am Not an Easy Man",
+  "year": 2018,
+  "lat": 48.857769,
+  "lon": 2.341924,
+  "country": "France",
+  "place": "Pont Neuf",
+  "city": "Paris",
+  "scene": "Along the parapet",
+  "description": "The view across the river passes the turrets of the Conciergerie.",
+  "hint": "Keep the stone parapet across the lower third and the pointed roofs at the right.",
+  "analysis": "The close wall hides much of the water. The distant roofline appears to float above the stone in front of us.",
+  "source": "https://movieloci.com/8052-I-Am-Not-an-Easy-Man#snapshot-110137",
+  "cue": {
+    "time": "01:17:41",
+    "source": "https://movieloci.com/8052-I-Am-Not-an-Easy-Man#snapshot-110137"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3831-Je-ne-suis-pas-un-homme-facile/120623-Na-moste@thumb.webp",
+    "source": "https://movieloci.com/8052-I-Am-Not-an-Easy-Man#snapshot-110137",
+    "credit": "I Am Not an Easy Man (2018) · Movieloci",
+    "kind": "frame",
+    "alt": "The view across the river passes the turrets of the Conciergerie."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3831-Je-ne-suis-pas-un-homme-facile/1735927251-20@thumb.webp",
+    "credit": "Steev · Movieloci",
+    "source": "https://movieloci.com/8052-I-Am-Not-an-Easy-Man#snapshot-110137",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Pont Neuf in Paris."
+  },
+  "credits": {
+    "cinematography": [
+      "Pénélope Pourriat"
+    ],
+    "production": [
+      "Autopilot Entertainment",
+      "Film Invaders",
+      "LOVEMYTV",
+      "MademoiselleFilms"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/I_Am_Not_an_Easy_Man"
+    ]
+  }
+}

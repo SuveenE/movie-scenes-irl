@@ -1,0 +1,47 @@
+{
+  "id": "the-favourite-2018",
+  "film": "The Favourite",
+  "year": 2018,
+  "place": "Hatfield House",
+  "city": "Hatfield",
+  "country": "United Kingdom",
+  "lat": 51.760629,
+  "lon": -0.209148,
+  "scene": "Inside the palace",
+  "description": "A long gown trails across the sunlit floor of the royal apartments.",
+  "hint": "Where photos are permitted, move to a corner and let the windows on the left backlight a figure in the middle distance.",
+  "source": "https://moviemaps.org/movies/3yb#ijr",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1okd.41jdsh.940.jpg",
+    "credit": "© Twentieth Century Fox Film Corporation, TSG Entertainment Finance LLC, Channel Four Television Corporation, and Jayhawker Holdings, LLC",
+    "alt": "A long gown trails across the sunlit floor of the royal apartments.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1okd"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Hatfield_House.jpg/960px-Hatfield_House.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hatfield_House.jpg",
+    "credit": "Allan Engelhardt",
+    "alt": "Hatfield House in United Kingdom.",
+    "note": "The film shows an interior. The location photo identifies the venue from outside.",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "imdb": "tt5083738",
+  "analysis": "The windows turn the fabric of the gown almost white where it spreads across the floor. The wide view makes the train take up more room than the person wearing it.",
+  "credits": {
+    "cinematography": [
+      "Robbie Ryan"
+    ],
+    "production": [
+      "Scarlet Films",
+      "Element Pictures",
+      "Arcana",
+      "Film4",
+      "Waypoint Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Favourite_(2018_film)"
+    ]
+  }
+}

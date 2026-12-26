@@ -1,0 +1,50 @@
+{
+  "id": "the-man-who-killed-don-quixote-2018",
+  "film": "The Man Who Killed Don Quixote",
+  "year": 2018,
+  "place": "Monasterio de Piedra Natural Park",
+  "city": "Nuévalos",
+  "country": "Spain",
+  "lat": 41.19095,
+  "lon": -1.78432,
+  "scene": "Beyond the waterfall",
+  "description": "A figure stands in silhouette beside the curtain of water in the monastery park.",
+  "hint": "On the designated visitor route, expose for the bright waterfall and let the cave walls fall into shadow.",
+  "source": "https://moviemaps.org/movies/48m#la4",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/23nv.9nld7b.940.jpg",
+    "credit": "© Tornasol Films, Carisco Producciones AIE, Kinology, Entre Chien et Loup, Ukbar Filmes, El Hombre Que Mató a Don Quijote AIE, Tornasol SLU",
+    "alt": "A figure stands in silhouette beside the curtain of water in the monastery park.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/23nv"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Exterior_del_monasterio-monasterio_de_piedra-nuevalos-2010_%283%29.JPG/960px-Exterior_del_monasterio-monasterio_de_piedra-nuevalos-2010_%283%29.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_del_monasterio-monasterio_de_piedra-nuevalos-2010_(3).JPG",
+    "credit": "Alberto-g-rovi",
+    "alt": "Monasterio de Piedra Natural Park in Spain.",
+    "note": "The photo shows the monastery beside the waterfall park.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "imdb": "tt1318517",
+  "analysis": "The bright water opens a narrow slit between two dark walls of rock. A single silhouette at its base gives the waterfall a scale we could easily miss in the glare.",
+  "credits": {
+    "cinematography": [
+      "Nicola Pecorini"
+    ],
+    "production": [
+      "Alacran Pictures",
+      "Tornasol Films",
+      "Kinology",
+      "Entre Chien et Loup",
+      "Ukbar Filmes",
+      "El Hombre Que Mato a Don Quijote AIE",
+      "Carisco Producciones AIE",
+      "Recorded Picture Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Man_Who_Killed_Don_Quixote"
+    ]
+  }
+}

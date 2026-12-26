@@ -1,0 +1,47 @@
+{
+  "id": "last-chance-harvey-2008",
+  "film": "Last Chance Harvey",
+  "year": 2008,
+  "place": "Trafalgar Square",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.508335,
+  "lon": -0.128206,
+  "scene": "Steps above the square",
+  "description": "The scene pauses on the broad steps above the square.",
+  "hint": "Shoot down the steps toward the fountain.",
+  "source": "https://movieloci.com/3248-Last-Chance-Harvey#snapshot-38621",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1980-Last-Chance-Harvey/41620-Na-schodech@thumb.webp",
+    "source": "https://movieloci.com/3248-Last-Chance-Harvey#snapshot-38621",
+    "credit": "Last Chance Harvey (2008) via Movieloci",
+    "alt": "The scene pauses on the broad steps above the square.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1980-Last-Chance-Harvey/1429637787-28@thumb.webp",
+    "source": "https://movieloci.com/3248-Last-Chance-Harvey#snapshot-38621",
+    "credit": "jureff · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Trafalgar Square in London."
+  },
+  "imdb": "tt1046947",
+  "cue": {
+    "time": "00:40:20",
+    "source": "https://movieloci.com/3248-Last-Chance-Harvey#snapshot-38621"
+  },
+  "analysis": "We look down past the backs of people sitting on the steps. The fountain gives everyone a common point of interest and lets us settle into the square at their pace.",
+  "credits": {
+    "cinematography": [
+      "John de Borman"
+    ],
+    "production": [
+      "Overture Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1355055",
+      "https://en.wikipedia.org/wiki/Last_Chance_Harvey"
+    ]
+  }
+}
