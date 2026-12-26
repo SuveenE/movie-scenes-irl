@@ -30,7 +30,7 @@ test.beforeEach(async ({page}) => {
 })
 
 test('turn, zoom, open a cluster and follow its first scene', async ({ page }) => {
-  await page.goto('/')
+  await page.goto('/#globe/tears-of-steel')
   const map = page.locator('canvas')
   await expect(page.locator('.map-pin.selected')).toBeVisible()
   const before = await map.evaluate(c => c.toDataURL())
@@ -60,6 +60,26 @@ test('turn, zoom, open a cluster and follow its first scene', async ({ page }) =
   await page.getByText('Show on globe').click()
   await page.getByLabel('Next scene').click()
   await expect(page.getByRole('heading', {level:1})).toContainText('Crazy Rich Asians')
+})
+
+test('open Rocky and share easy shots with both filters intact', async ({page}) => {
+  await page.goto('/')
+  await expect(page.locator('h1')).toContainText('Rocky 1976')
+  await page.getByRole('link', { name: 'Index' }).click()
+  await page.getByLabel('Easy shots').check()
+  await page.getByLabel('Film frames only').check()
+  await page.getByRole('textbox').fill('Rocky 1976')
+  await page.reload()
+  await expect(page.getByLabel('Easy shots')).toBeChecked()
+  await expect(page.getByLabel('Film frames only')).toBeChecked()
+  await expect(page.getByRole('listitem')).toHaveCount(1)
+  await page.getByRole('listitem').getByRole('link').click()
+  await expect(page).toHaveURL(/#scene\/rocky-1976$/)
+  await page.goBack()
+  await page.getByRole('textbox').fill('Lost in Translation')
+  await expect(page.getByRole('listitem')).toHaveCount(0)
+  await page.getByRole('button', { name: 'Show all scenes' }).click()
+  await expect(page.getByRole('listitem').first()).toContainText('Lost in Translation')
 })
 
 test('search, regional filters and saved scenes survive navigation', async ({page}) => {

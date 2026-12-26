@@ -28,7 +28,11 @@
 
 Start with [*Rocky* (1976)](data/world/rocky-1976.json). On the [Philadelphia Museum of Art steps](https://www.visitphilly.com/things-to-do/attractions/the-rocky-statue-and-the-rocky-steps/), ask a friend to face the skyline and raise both fists. Stand behind them on the upper landing. Hold the phone sideways and lower it until both hands clear the buildings. Keep the stairs free for other visitors.
 
-1. Spin the globe and pick a pin. When a pin covers several locations, open it to see the list. Large lists have their own search box. Preview the real place on the globe. Press `/` to search by place, movie or year. Check **Film frames only** to limit the results to sourced screen captures.
+![The globe opens in Philadelphia with runners on the steps facing the skyline](docs/screenshots/rocky.png)
+
+*Steps photo by [LittleGun](https://commons.wikimedia.org/wiki/File:956_Running_the_stairs_of_Philadelphia_museum_of_fine_art.jpg), cropped, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
+1. Spin the globe and pick a pin. When a pin covers several locations, open it to see the list. Large lists have their own search box. Preview the real place on the globe. Press `/` to search by place, movie or year. Choose **Easy shots** for a short list of outdoor scenes you can frame from a public path or square. Check **Film frames only** to limit the results to sourced screen captures.
 2. Open a guide. Compare the film image with the real location, or choose **Slide to compare** and drag across the shot. Read how the composition works and see the cinematography and production credits. Each caption links to its source. You can expand the location photo.
 3. In *Tears of Steel*, tap a numbered point to highlight the matching instruction. Center the railing post between the actors, then check where the next post lands against the right edge.
 4. Choose **Match the shot** to align your camera or your own photo with the film image. Change the reference if you have a better frame. Venues with restrictions can use file comparison only.
@@ -104,7 +108,7 @@ npm run check
 npm run preview
 ```
 
-Open [the globe](http://localhost:4173/), [Bangkok](http://localhost:4173/#scene/the-hangover-part-ii), [Rocky](http://localhost:4173/#scene/rocky-1976), [film frames](http://localhost:4173/#index?frames=1), [Sri Lanka](http://localhost:4173/#index?q=Sri+Lanka), [Singapore](http://localhost:4173/#index?q=Singapore), [the Glenfinnan Viaduct](http://localhost:4173/#scene/harry-potter-and-the-chamber-of-secrets-2002), [Monuriki](http://localhost:4173/#scene/cast-away-2000), [Dún Aonghasa](http://localhost:4173/#scene/the-banshees-of-inisherin-2022) or [the annotated shot](http://localhost:4173/#scene/tears-of-steel). The `dist/` directory is a static web export. Serve it at the root of an HTTPS site. Scene links use URL fragments so they work on a static host.
+Open [the globe](http://localhost:4173/), [Bangkok](http://localhost:4173/#scene/the-hangover-part-ii), [Rocky](http://localhost:4173/#scene/rocky-1976), [easy shots](http://localhost:4173/#index?easy=1), [film frames](http://localhost:4173/#index?frames=1), [Sri Lanka](http://localhost:4173/#index?q=Sri+Lanka), [Singapore](http://localhost:4173/#index?q=Singapore), [the Glenfinnan Viaduct](http://localhost:4173/#scene/harry-potter-and-the-chamber-of-secrets-2002), [Monuriki](http://localhost:4173/#scene/cast-away-2000), [Dún Aonghasa](http://localhost:4173/#scene/the-banshees-of-inisherin-2022) or [the annotated shot](http://localhost:4173/#scene/tears-of-steel). The `dist/` directory is a static web export. Serve it at the root of an HTTPS site. Scene links use URL fragments so they work on a static host.
 
 ## Add a scene
 
