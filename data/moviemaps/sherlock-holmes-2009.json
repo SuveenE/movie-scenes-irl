@@ -7,9 +7,9 @@
   "country": "United Kingdom",
   "lat": 51.518985,
   "lon": -0.099391,
-  "scene": "A church wedding",
-  "description": "A bride walks down a shadowed aisle between dark stone pillars.",
-  "analysis": "The bride’s pale clothing catches the eye long before the details of the stonework do. Each dark pillar she passes makes her progress down the aisle easier to measure.",
+  "scene": "Blackwood’s ritual",
+  "description": "Holmes and Watson interrupt Lord Blackwood’s ritual in a crypt filmed inside St Bartholomew the Great.",
+  "analysis": "Seen from above, a pale dress stands out against a narrow dark slab. The deep shadows on either side leave the woman isolated in the middle of the frame.",
   "credits": {
     "cinematography": [
       "Philippe Rousselot"
@@ -22,12 +22,13 @@
       "https://www.wikidata.org/wiki/Q200396"
     ]
   },
-  "hint": "With permission outside services, place a figure in light clothing against a dark archway. Frame from waist height.",
+  "hint": "At home, have a friend in pale clothing lie on their back on a dark rug, hands crossed at the collarbone. Shoot straight down with their head near the top. Let the fabric spread to the right and leave wide strips of shadow on both sides.",
   "source": "https://moviemaps.org/movies/2r#b4",
+  "reference": "https://www.cityoflondon.gov.uk/things-to-do/walks-and-itineraries/self-guided-walks-and-trails/the-city-on-screen-self-guided-walk",
   "still": {
     "url": "https://storage.googleapis.com/moviemaps/img/1nba.au8853.940.jpg",
     "credit": "© Internationale Filmproduktion Blackbird Zweite GmbH & Co. KG",
-    "alt": "A bride walks down a shadowed aisle between dark stone pillars.",
+    "alt": "A woman in a white dress lies on her back on a narrow slab, seen from above.",
     "kind": "frame",
     "source": "https://moviemaps.org/images/1nba"
   },
