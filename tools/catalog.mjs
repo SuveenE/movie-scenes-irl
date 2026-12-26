@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto'
-import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { basename, join } from 'node:path'
-import { photoSchema, sceneSchema } from '../src/catalog/schema.ts'
+import { photoSchema, sceneSchema, withRemoteImages } from '../src/catalog/schema.ts'
 
 const seen = new Set()
 const photos = new Map()
@@ -20,7 +20,7 @@ for (const file of readdirSync('public/places')) {
 }
 const files = readdirSync('data', { recursive: true }).filter(name => name.endsWith('.json')).sort()
 if (!files.length) throw new Error('No film locations in data/')
-const catalog = files.map(file => {
+const entries = files.map(file => {
   const result = sceneSchema.safeParse(JSON.parse(readFileSync(join('data', file), 'utf8')))
   if (!result.success) throw new Error(`${file}: ${result.error.message}`)
   const entry = result.data
@@ -37,6 +37,8 @@ const catalog = files.map(file => {
   return entry
 })
 for (const id of photos.keys()) if (!seen.has(id)) throw new Error(`Unknown scene for photo ${id}`)
+const readManifest = file => existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}
+const catalog = withRemoteImages(entries, readManifest('data-stills.json'), readManifest('data-views.json'))
 const distinct = key => new Set(catalog.map(key)).size
 writeFileSync('src/catalog/generated.json', JSON.stringify(catalog))
-console.log(`${catalog.length} scenes, ${distinct(s => s.film + s.year)} films, ${distinct(s => s.country)} countries, ${catalog.filter(s => s.frame).length} with frames, ${photos.size} with photos, ${catalog.filter(s => s.shot).length} scene links, ${catalog.filter(s => s.frame?.time || s.cue).length} with timings`)
+console.log(`${catalog.length} scenes, ${distinct(s => s.film + s.year)} films, ${distinct(s => s.country)} countries, ${catalog.filter(s => s.frame).length} local frames, ${catalog.filter(s => s.still).length} remote stills, ${photos.size} local photos, ${catalog.filter(s => s.placeView).length} remote views, ${catalog.filter(s => s.shot).length} scene links, ${catalog.filter(s => s.frame?.time || s.cue).length} with timings`)

@@ -51,4 +51,37 @@ export const photoSchema = z.strictObject({
   area: z.boolean().optional(),
 })
 
-export type Scene = z.infer<typeof sceneSchema> & { photo?: z.infer<typeof photoSchema> }
+const remoteImage = z.strictObject({
+  url, source: url, credit: text, alt: text, note: text.optional(),
+})
+const imageManifest = z.record(sceneSchema.shape.id, remoteImage)
+
+export type RemoteImage = z.infer<typeof remoteImage>
+export type Scene = z.infer<typeof sceneSchema> & {
+  photo?: z.infer<typeof photoSchema>
+  still?: RemoteImage
+  placeView?: RemoteImage
+}
+
+export function withRemoteImages(catalog: Scene[], stills: unknown, views: unknown): Scene[] {
+  const byId = new Map(catalog.map(scene => [scene.id, { ...scene }]))
+  const used = new Map<string, string>()
+  for (const [id, still] of Object.entries(imageManifest.parse(stills))) {
+    const scene = byId.get(id)
+    if (!scene) throw new Error(`Unknown scene for still ${id}`)
+    if (scene.frame) throw new Error(`${id} already has a local frame`)
+    const address = new URL(still.url)
+    address.hash = ''
+    const previous = used.get(address.href)
+    if (previous) throw new Error(`Duplicate still URL for ${previous} and ${id}`)
+    used.set(address.href, id)
+    scene.still = still
+  }
+  for (const [id, view] of Object.entries(imageManifest.parse(views))) {
+    const scene = byId.get(id)
+    if (!scene) throw new Error(`Unknown scene for place view ${id}`)
+    if (scene.photo) throw new Error(`${id} already has a local photo`)
+    scene.placeView = view
+  }
+  return [...byId.values()]
+}
