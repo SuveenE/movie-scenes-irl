@@ -1,0 +1,47 @@
+{
+  "id": "the-elephant-man-1980",
+  "imdb": "tt0080678",
+  "film": "The Elephant Man",
+  "year": 1980,
+  "lat": 51.5186,
+  "lon": -0.0813,
+  "place": "Liverpool Street station",
+  "city": "London",
+  "country": "United Kingdom",
+  "scene": "Pursuit at Liverpool Street",
+  "description": "John Merrick tries to escape a crowd inside Liverpool Street station.",
+  "hint": "From an open concourse, photograph a friend beyond a diagonal railing. Keep the camera below their shoulders.",
+  "analysis": "The metal lattice grows taller toward the lens. It hems John in even with the passage open ahead.",
+  "caution": "The station has changed. The location photo shows its exterior.",
+  "source": "https://www.extstreet.com/The_Elephant_Man.html",
+  "cue": {
+    "time": "01:44:48",
+    "source": "https://www.extstreet.com/The_Elephant_Man.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/58755532116750782776965005072545.jpg",
+    "source": "https://www.extstreet.com/The_Elephant_Man.html",
+    "credit": "The Elephant Man (1980) · Ext.Street",
+    "kind": "frame",
+    "alt": "John Merrick tries to escape a crowd inside Liverpool Street station."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Liverpool_Street_Station_South_Entrance_%28Southeast_View_-_01%29.jpg/960px-Liverpool_Street_Station_South_Entrance_%28Southeast_View_-_01%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Liverpool_Street_Station_South_Entrance_(Southeast_View_-_01).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Doyle of London · Wikimedia Commons",
+    "alt": "Liverpool Street station."
+  },
+  "credits": {
+    "cinematography": [
+      "Freddie Francis"
+    ],
+    "production": [
+      "Brooksfilms"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Elephant_Man_(1980_film)"
+    ]
+  }
+}

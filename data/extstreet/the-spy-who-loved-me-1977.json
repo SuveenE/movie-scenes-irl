@@ -1,0 +1,48 @@
+{
+  "id": "the-spy-who-loved-me-1977",
+  "imdb": "tt0076752",
+  "film": "The Spy Who Loved Me",
+  "year": 1977,
+  "lat": 66.672222,
+  "lon": -65.274444,
+  "place": "Mount Asgard",
+  "city": "Baffin Island",
+  "country": "Canada",
+  "scene": "The ski jump",
+  "description": "Bond skis over a cliff in the opening chase.",
+  "hint": "For a safe comparison, look for distant peaks from a designated viewpoint. Keep one ridge high on the left and a second lower on the right.",
+  "analysis": "A tiny dash of color hangs between two huge planes of blue rock. It takes a moment for the eye to find Bond, and that delay gives the drop its scale.",
+  "caution": "This is a stunt on a remote mountain. Compare the images from home and never attempt the jump.",
+  "filesOnly": true,
+  "source": "https://www.extstreet.com/The_Spy_Who_Loved_Me.html",
+  "cue": {
+    "time": "00:07:32",
+    "source": "https://www.extstreet.com/The_Spy_Who_Loved_Me.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1750386363868022963587717053959374669.jpg",
+    "source": "https://www.extstreet.com/The_Spy_Who_Loved_Me.html",
+    "credit": "The Spy Who Loved Me (1977) · Ext.Street",
+    "kind": "frame",
+    "alt": "Bond skis over a cliff in the opening chase."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Mount_Asgard_3_2001-07-25.jpg/960px-Mount_Asgard_3_2001-07-25.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Asgard_3_2001-07-25.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "credit": "Ansgar Walk · Wikimedia Commons",
+    "alt": "Mount Asgard."
+  },
+  "credits": {
+    "cinematography": [
+      "Claude Renoir"
+    ],
+    "production": [
+      "Eon Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Spy_Who_Loved_Me_(film)"
+    ]
+  }
+}

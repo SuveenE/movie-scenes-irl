@@ -1,0 +1,46 @@
+{
+  "id": "prizzis-honor-1985",
+  "imdb": "tt0089841",
+  "film": "Prizzi's Honor",
+  "year": 1985,
+  "lat": 40.6975,
+  "lon": -73.9973,
+  "place": "Brooklyn Heights Promenade",
+  "city": "New York",
+  "country": "United States",
+  "scene": "A meeting on the promenade",
+  "description": "Dominic meets Irene beside the railing above the East River.",
+  "hint": "Stand a step behind a bench. Seat one companion on the left and put the other beside the railing on the right.",
+  "analysis": "The bench back and railing draw two long parallel lines. The standing figure interrupts both, looming over the seated man.",
+  "source": "https://www.extstreet.com/Prizzis_Honor.html",
+  "cue": {
+    "time": "01:15:22",
+    "source": "https://www.extstreet.com/Prizzis_Honor.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1889494842076884189861910373.jpg",
+    "source": "https://www.extstreet.com/Prizzis_Honor.html",
+    "credit": "Prizzi's Honor (1985) · Ext.Street",
+    "kind": "frame",
+    "alt": "Dominic meets Irene beside the railing above the East River."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Brooklyn_Heights_Promenade_%2855268460453%29.jpg/960px-Brooklyn_Heights_Promenade_%2855268460453%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Heights_Promenade_(55268460453).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "ajay_suresh · Wikimedia Commons",
+    "alt": "Brooklyn Heights Promenade."
+  },
+  "credits": {
+    "cinematography": [
+      "Andrzej Bartkowiak"
+    ],
+    "production": [
+      "ABC Motion Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Prizzi's_Honor"
+    ]
+  }
+}

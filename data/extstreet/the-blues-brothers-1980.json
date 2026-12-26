@@ -1,0 +1,47 @@
+{
+  "id": "the-blues-brothers-1980",
+  "imdb": "tt0080455",
+  "film": "The Blues Brothers",
+  "year": 1980,
+  "lat": 41.948056,
+  "lon": -87.655556,
+  "place": "Wrigley Field",
+  "city": "Chicago",
+  "country": "United States",
+  "scene": "A misleading address",
+  "description": "The Illinois Nazis follow a lead to the Cubs’ ballpark.",
+  "hint": "Across from the main entrance, center the red marquee at dusk. Leave the pavement in view for reflections.",
+  "analysis": "The red sign and its reflection are the brightest things on an otherwise deserted corner. The address delivers the punchline.",
+  "source": "https://www.extstreet.com/The_Blues_Brothers.html",
+  "cue": {
+    "time": "01:15:02",
+    "source": "https://www.extstreet.com/The_Blues_Brothers.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/56464064278423998918159102485857849.jpg",
+    "source": "https://www.extstreet.com/The_Blues_Brothers.html",
+    "credit": "The Blues Brothers (1980) · Ext.Street",
+    "kind": "frame",
+    "alt": "The Illinois Nazis follow a lead to the Cubs’ ballpark."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wrigley_Field_in_line_with_sign.jpg/960px-Wrigley_Field_in_line_with_sign.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wrigley_Field_in_line_with_sign.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Sea Cow · Wikimedia Commons",
+    "alt": "Wrigley Field."
+  },
+  "credits": {
+    "cinematography": [
+      "Stephen M. Katz"
+    ],
+    "production": [
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q109767",
+      "https://en.wikipedia.org/wiki/The_Blues_Brothers_(film)"
+    ]
+  }
+}

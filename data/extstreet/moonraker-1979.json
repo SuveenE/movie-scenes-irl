@@ -1,0 +1,48 @@
+{
+  "id": "moonraker-1979",
+  "imdb": "tt0079574",
+  "film": "Moonraker",
+  "year": 1979,
+  "lat": 45.43409,
+  "lon": 12.32435,
+  "place": "Ca’ Rezzonico",
+  "city": "Venice",
+  "country": "Italy",
+  "scene": "Bond confronts Drax",
+  "description": "Bond finds Drax inside a palace on the Grand Canal.",
+  "hint": "Where museum rules permit, place a figure just right of center against patterned shutters. Keep a strip of polished floor in view.",
+  "analysis": "Light filters through the shutters in narrow bands around Drax. His dark suit breaks the pattern.",
+  "caution": "The photo shows the canal frontage. The specific room may be closed.",
+  "source": "https://www.extstreet.com/Moonraker.html",
+  "cue": {
+    "time": "00:54:05",
+    "source": "https://www.extstreet.com/Moonraker.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1970495233835063684023.jpg",
+    "source": "https://www.extstreet.com/Moonraker.html",
+    "credit": "Moonraker (1979) · Ext.Street",
+    "kind": "frame",
+    "alt": "Bond finds Drax inside a palace on the Grand Canal."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ca%27_Rezzonico_%28Venice%29.jpg/960px-Ca%27_Rezzonico_%28Venice%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ca%27_Rezzonico_(Venice).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Didier Descouens · Wikimedia Commons",
+    "alt": "Ca' Rezzonico."
+  },
+  "credits": {
+    "cinematography": [
+      "Jean Tournier"
+    ],
+    "production": [
+      "Eon Productions",
+      "Les Productions Artistes Associés"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moonraker_(film)"
+    ]
+  }
+}

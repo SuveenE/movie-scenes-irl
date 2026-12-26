@@ -1,0 +1,49 @@
+{
+  "id": "die-hard-with-a-vengeance-1995",
+  "imdb": "tt0112864",
+  "film": "Die Hard with a Vengeance",
+  "year": 1995,
+  "lat": 40.726389,
+  "lon": -73.981667,
+  "place": "Tompkins Square Park",
+  "city": "New York",
+  "country": "United States",
+  "scene": "The water puzzle",
+  "description": "A fountain in the East Village becomes the setting for the water jug puzzle.",
+  "hint": "From the path, place a tree along the left edge and the iron railings behind an open patch of grass.",
+  "analysis": "The tree and fence conceal parts of the street. A low circular basin occupies the quiet space between them.",
+  "caution": "The crew built the elephant fountain for the film. It is no longer here.",
+  "source": "https://www.extstreet.com/Die_Hard_with_a_Vengeance.html",
+  "cue": {
+    "time": "00:59:12",
+    "source": "https://www.extstreet.com/Die_Hard_with_a_Vengeance.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1269856880212405241312856378105363041257083286.jpg",
+    "source": "https://www.extstreet.com/Die_Hard_with_a_Vengeance.html",
+    "credit": "Die Hard with a Vengeance (1995) · Ext.Street",
+    "kind": "frame",
+    "alt": "A fountain in the East Village becomes the setting for the water jug puzzle."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tompkins_Square_Park.JPG/960px-Tompkins_Square_Park.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Tompkins_Square_Park.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "David Shankbone · Wikimedia Commons",
+    "alt": "Tompkins Square Park."
+  },
+  "credits": {
+    "cinematography": [
+      "Peter Menzies Jr."
+    ],
+    "production": [
+      "20th Century Studios",
+      "Cinergi Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q106871",
+      "https://en.wikipedia.org/wiki/Die_Hard_with_a_Vengeance"
+    ]
+  }
+}

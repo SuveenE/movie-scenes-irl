@@ -1,0 +1,48 @@
+{
+  "id": "chariots-of-fire-1981",
+  "imdb": "tt0082158",
+  "film": "Chariots of Fire",
+  "year": 1981,
+  "lat": 56.435,
+  "lon": -3.701,
+  "place": "Sma’ Glen",
+  "city": "Crieff",
+  "country": "United Kingdom",
+  "scene": "The Highland games",
+  "description": "Tents dot the floor of Sma’ Glen as spectators gather for the games.",
+  "hint": "From a permitted hillside path, look down over a level patch of grass. Leave the opposite slope across the top.",
+  "analysis": "A dark hillside fills the space where the sky would normally be. Pale tents trace the boundary of the games.",
+  "caution": "The pin marks the glen. The precise field is unconfirmed.",
+  "source": "https://www.extstreet.com/Chariots_of_Fire.html",
+  "cue": {
+    "time": "00:16:45",
+    "source": "https://www.extstreet.com/Chariots_of_Fire.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/47334172290921084942029170819849.jpg",
+    "source": "https://www.extstreet.com/Chariots_of_Fire.html",
+    "credit": "Chariots of Fire (1981) · Ext.Street",
+    "kind": "frame",
+    "alt": "Tents dot the floor of Sma’ Glen as spectators gather for the games."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Sma%27_Glen_-_panoramio_%281%29.jpg/960px-Sma%27_Glen_-_panoramio_%281%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sma%27_Glen_-_panoramio_(1).jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "SassenachSlayer · Wikimedia Commons",
+    "alt": "Glenalmond."
+  },
+  "credits": {
+    "cinematography": [
+      "David Watkin"
+    ],
+    "production": [
+      "Allied Stars Ltd",
+      "Enigma Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chariots_of_Fire"
+    ]
+  }
+}

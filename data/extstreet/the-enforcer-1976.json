@@ -1,0 +1,47 @@
+{
+  "id": "the-enforcer-1976",
+  "imdb": "tt0074483",
+  "film": "The Enforcer",
+  "year": 1976,
+  "lat": 37.8025,
+  "lon": -122.405833,
+  "place": "Telegraph Hill, Coit Tower grounds",
+  "city": "San Francisco",
+  "country": "United States",
+  "scene": "A walk above the city",
+  "description": "Callahan and Moore pass through the grounds near Coit Tower.",
+  "hint": "Look downhill from a public path. Put trees at both edges and leave a window of skyline between them.",
+  "analysis": "The nearby trees nearly hide the walkers. Gaps between branches reveal how high the path sits above the city.",
+  "caution": "The tower marks the lookout and stays outside this shot.",
+  "source": "https://www.extstreet.com/The_Enforcer.html",
+  "cue": {
+    "time": "01:02:17",
+    "source": "https://www.extstreet.com/The_Enforcer.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/63621219403155697832332328.jpg",
+    "source": "https://www.extstreet.com/The_Enforcer.html",
+    "credit": "The Enforcer (1976) · Ext.Street",
+    "kind": "frame",
+    "alt": "Callahan and Moore pass through the grounds near Coit Tower."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Coit_Tower_1.jpg/960px-Coit_Tower_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coit_Tower_1.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Ryan Schwark · Wikimedia Commons",
+    "alt": "Coit Tower."
+  },
+  "credits": {
+    "cinematography": [
+      "Charles W. Short"
+    ],
+    "production": [
+      "The Malpaso Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Enforcer_(1976_film)"
+    ]
+  }
+}

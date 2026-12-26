@@ -1,0 +1,47 @@
+{
+  "id": "groundhog-day-1993",
+  "imdb": "tt0107048",
+  "film": "Groundhog Day",
+  "year": 1993,
+  "lat": 42.331111,
+  "lon": -88.447778,
+  "place": "Woodstock Opera House",
+  "city": "Woodstock",
+  "country": "United States",
+  "scene": "The Pennsylvania Hotel",
+  "description": "Woodstock Opera House plays a hotel in the town where Phil relives the same day.",
+  "hint": "From the square, look diagonally along the brick facade. Crop the tower high and keep the arched entry near the right.",
+  "analysis": "Alternating strips of red brick and pale stone emphasize the repeated windows. The arch singles out the way in.",
+  "source": "https://www.extstreet.com/Groundhog_Day.html",
+  "cue": {
+    "time": "00:06:19",
+    "source": "https://www.extstreet.com/Groundhog_Day.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/54409048412865595098582827.jpg",
+    "source": "https://www.extstreet.com/Groundhog_Day.html",
+    "credit": "Groundhog Day (1993) · Ext.Street",
+    "kind": "frame",
+    "alt": "Woodstock Opera House plays a hotel in the town where Phil relives the same day."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Woodstock_Opera_House%2C_Woodstock%2C_IL.JPG/960px-Woodstock_Opera_House%2C_Woodstock%2C_IL.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Woodstock_Opera_House,_Woodstock,_IL.JPG",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "HrAtsuo · Wikimedia Commons",
+    "alt": "Woodstock Opera House."
+  },
+  "credits": {
+    "cinematography": [
+      "John Bailey"
+    ],
+    "production": [
+      "Columbia Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q488655",
+      "https://en.wikipedia.org/wiki/Groundhog_Day_(film)"
+    ]
+  }
+}

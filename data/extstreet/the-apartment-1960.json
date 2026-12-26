@@ -1,0 +1,47 @@
+{
+  "id": "the-apartment-1960",
+  "imdb": "tt0053604",
+  "film": "The Apartment",
+  "year": 1960,
+  "lat": 40.782222,
+  "lon": -73.965278,
+  "place": "West Drive, Central Park",
+  "city": "New York",
+  "country": "United States",
+  "scene": "Baxter spends the night outside",
+  "description": "With his apartment occupied, Baxter finds a bench in Central Park.",
+  "hint": "Find a long row of benches beside West Drive. At seat height, aim along the slats with a sitter close to the left.",
+  "analysis": "The bright edge of the benches dwindles to a point. All that empty seating makes Baxter look even lonelier.",
+  "caution": "The photo shows the park as a whole. The original bench is unconfirmed.",
+  "source": "https://www.extstreet.com/The_Apartment.html",
+  "cue": {
+    "time": "00:16:10",
+    "source": "https://www.extstreet.com/The_Apartment.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/63621216299304674716927126.jpg",
+    "source": "https://www.extstreet.com/The_Apartment.html",
+    "credit": "The Apartment (1960) · Ext.Street",
+    "kind": "frame",
+    "alt": "With his apartment occupied, Baxter finds a bench in Central Park."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg/960px-Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_(15351915006).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Anthony Quintano from Hillsborough, NJ, United States · Wikimedia Commons",
+    "alt": "Central Park."
+  },
+  "credits": {
+    "cinematography": [
+      "Joseph LaShelle"
+    ],
+    "production": [
+      "The Mirisch Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Apartment"
+    ]
+  }
+}

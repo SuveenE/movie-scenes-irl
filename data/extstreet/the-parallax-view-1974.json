@@ -1,0 +1,49 @@
+{
+  "id": "the-parallax-view-1974",
+  "imdb": "tt0071970",
+  "film": "The Parallax View",
+  "year": 1974,
+  "lat": 48.697778,
+  "lon": -121.208333,
+  "place": "Gorge Dam",
+  "city": "Newhalem",
+  "country": "United States",
+  "scene": "Below the dam",
+  "description": "The Skagit River runs low over rocks below Gorge Dam.",
+  "hint": "From a designated overlook, frame the concrete wall above a broad patch of riverbed. Use zoom to compress the distance.",
+  "analysis": "The pale water picks a crooked path through the dark rocks. The straight dam wall occupies only a small corner.",
+  "caution": "The film used a low angle. Stay at public overlooks and out of the riverbed.",
+  "source": "https://www.extstreet.com/The_Parallax_View.html",
+  "cue": {
+    "time": "00:27:47",
+    "source": "https://www.extstreet.com/The_Parallax_View.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1821421735962704696974734999459302.jpg",
+    "source": "https://www.extstreet.com/The_Parallax_View.html",
+    "credit": "The Parallax View (1974) · Ext.Street",
+    "kind": "frame",
+    "alt": "The Skagit River runs low over rocks below Gorge Dam."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Gorge_Dam_Skagit_River.jpg/960px-Gorge_Dam_Skagit_River.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gorge_Dam_Skagit_River.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "National Park Service · Wikimedia Commons",
+    "alt": "Gorge Dam."
+  },
+  "credits": {
+    "cinematography": [
+      "Gordon Willis"
+    ],
+    "production": [
+      "Gus Productions",
+      "Harbor Productions",
+      "Doubleday Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Parallax_View"
+    ]
+  }
+}

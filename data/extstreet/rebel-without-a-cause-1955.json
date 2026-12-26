@@ -1,0 +1,46 @@
+{
+  "id": "rebel-without-a-cause-1955",
+  "imdb": "tt0048545",
+  "film": "Rebel Without a Cause",
+  "year": 1955,
+  "lat": 34.118333,
+  "lon": -118.300333,
+  "place": "Griffith Observatory",
+  "city": "Los Angeles",
+  "country": "United States",
+  "scene": "The observatory field trip",
+  "description": "The students arrive at Griffith Observatory above the city.",
+  "hint": "From the public lawn approach, put the garden bed in the foreground and aim toward the central doors.",
+  "analysis": "Two paths meet at the entrance. Their pale edges outline the dark triangle of planting between us and the building.",
+  "source": "https://www.extstreet.com/Rebel_Without_a_Cause.html",
+  "cue": {
+    "time": "00:24:27",
+    "source": "https://www.extstreet.com/Rebel_Without_a_Cause.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1641779444746954031645497267197198870651.jpg",
+    "source": "https://www.extstreet.com/Rebel_Without_a_Cause.html",
+    "credit": "Rebel Without a Cause (1955) · Ext.Street",
+    "kind": "frame",
+    "alt": "The students arrive at Griffith Observatory above the city."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Griffith_observatory_2006.jpg/960px-Griffith_observatory_2006.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Griffith_observatory_2006.jpg",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "credit": "Matthew Field · Wikimedia Commons",
+    "alt": "Griffith Observatory."
+  },
+  "credits": {
+    "cinematography": [
+      "Ernest Haller"
+    ],
+    "production": [
+      "Warner Bros. Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rebel_Without_a_Cause"
+    ]
+  }
+}

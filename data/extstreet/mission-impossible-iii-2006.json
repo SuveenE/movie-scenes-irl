@@ -1,0 +1,48 @@
+{
+  "id": "mission-impossible-iii-2006",
+  "imdb": "tt0317919",
+  "film": "Mission: Impossible III",
+  "year": 2006,
+  "lat": 30.947222,
+  "lon": 120.888889,
+  "place": "Xitang canal footbridge",
+  "city": "Xitang",
+  "country": "China",
+  "scene": "Across the canal",
+  "description": "Ethan and Julia walk together across a stone bridge in Xitang.",
+  "hint": "Look along a canal with a railing across the lower edge. Have two friends cross in profile near the middle.",
+  "analysis": "Dark rails anchor the pair above the water. The canal narrows behind them between trees and tiled roofs.",
+  "caution": "The pin marks the water town. The exact crossing is unconfirmed.",
+  "source": "https://www.extstreet.com/Mission_Impossible_III.html",
+  "cue": {
+    "time": "01:57:12",
+    "source": "https://www.extstreet.com/Mission_Impossible_III.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/48001838045057558879356409059276648976037.jpg",
+    "source": "https://www.extstreet.com/Mission_Impossible_III.html",
+    "credit": "Mission: Impossible III (2006) · Ext.Street",
+    "kind": "frame",
+    "alt": "Ethan and Julia walk together across a stone bridge in Xitang."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/1_xitang_zhejiang_2023.jpg/960px-1_xitang_zhejiang_2023.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:1_xitang_zhejiang_2023.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Chensiyuan · Wikimedia Commons",
+    "alt": "Xitang."
+  },
+  "credits": {
+    "cinematography": [
+      "Dan Mindel"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "Cruise/Wagner Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mission:_Impossible_III"
+    ]
+  }
+}

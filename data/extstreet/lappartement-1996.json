@@ -1,0 +1,50 @@
+{
+  "id": "lappartement-1996",
+  "imdb": "tt0115561",
+  "film": "l'Appartement",
+  "year": 1996,
+  "lat": 48.862778,
+  "lon": 2.340278,
+  "place": "Galerie Véro-Dodat",
+  "city": "Paris",
+  "country": "France",
+  "scene": "Following Daniel",
+  "description": "Max follows Daniel to a covered shopping passage in Paris.",
+  "hint": "From across the street, place the entrance arch near center. Use a parked car to screen the lower part of the doorway.",
+  "analysis": "The dark arch interrupts a row of bright storefronts. A person can vanish almost instantly behind that threshold.",
+  "caution": "The photograph looks down the arcade beyond the entrance.",
+  "source": "https://www.extstreet.com/lappartement.html",
+  "cue": {
+    "time": "00:28:36",
+    "source": "https://www.extstreet.com/lappartement.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/80925419445534507801546965.jpg",
+    "source": "https://www.extstreet.com/lappartement.html",
+    "credit": "l'Appartement (1996) · Ext.Street",
+    "kind": "frame",
+    "alt": "Max follows Daniel to a covered shopping passage in Paris."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Galerie_Vero-Dodat.JPG/960px-Galerie_Vero-Dodat.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Galerie_Vero-Dodat.JPG",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Gabrielle Robillard · Wikimedia Commons",
+    "alt": "Galerie Véro-Dodat."
+  },
+  "credits": {
+    "cinematography": [
+      "Thierry Arbogast"
+    ],
+    "production": [
+      "Arte France",
+      "Cecchi Gori Group",
+      "Groupe M6"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2409001",
+      "https://en.wikipedia.org/wiki/The_Apartment_(1996_film)"
+    ]
+  }
+}

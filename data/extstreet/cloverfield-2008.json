@@ -1,0 +1,47 @@
+{
+  "id": "cloverfield-2008",
+  "imdb": "tt1060277",
+  "film": "Cloverfield",
+  "year": 2008,
+  "lat": 40.57431,
+  "lon": -73.979182,
+  "place": "Deno’s Wonder Wheel",
+  "city": "New York",
+  "country": "United States",
+  "scene": "A day at Coney Island",
+  "description": "Rob and Beth share a home video from the Wonder Wheel.",
+  "hint": "Where ride rules allow, take a close two-person portrait with the cabin mesh at the right. Secure your phone.",
+  "analysis": "The nearest faces nearly fill the picture. A sliver of daylight through the wire shows how far up they are.",
+  "caution": "The ride requires a ticket.",
+  "source": "https://www.extstreet.com/Cloverfield.html",
+  "cue": {
+    "time": "01:13:26",
+    "source": "https://www.extstreet.com/Cloverfield.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1656728452788007257192776.jpg",
+    "source": "https://www.extstreet.com/Cloverfield.html",
+    "credit": "Cloverfield (2008) · Ext.Street",
+    "kind": "frame",
+    "alt": "Rob and Beth share a home video from the Wonder Wheel."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Wonder_Wheel_%287082366245%29.jpg/960px-Wonder_Wheel_%287082366245%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wonder_Wheel_(7082366245).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Loozrboy from Toronto, Canada · Wikimedia Commons",
+    "alt": "Deno's Wonder Wheel Amusement Park."
+  },
+  "credits": {
+    "cinematography": [
+      "Michael Bonvillain"
+    ],
+    "production": [
+      "Bad Robot"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cloverfield"
+    ]
+  }
+}

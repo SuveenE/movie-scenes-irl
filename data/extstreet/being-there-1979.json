@@ -1,0 +1,47 @@
+{
+  "id": "being-there-1979",
+  "imdb": "tt0078841",
+  "film": "Being There",
+  "year": 1979,
+  "lat": 35.54,
+  "lon": -82.551944,
+  "place": "Biltmore Estate",
+  "city": "Asheville",
+  "country": "United States",
+  "scene": "The Rand estate",
+  "description": "Biltmore House stands at the end of the long approach to the Rand family’s home.",
+  "hint": "From the visitor route, use bare branches along the left edge and leave a band of lawn below the roofline.",
+  "analysis": "The dark foreground trunk dwarfs even the tallest roof. It makes the house feel a long walk away.",
+  "caution": "Estate admission and photography rules apply.",
+  "source": "https://www.extstreet.com/Being_There.html",
+  "cue": {
+    "time": "00:56:39",
+    "source": "https://www.extstreet.com/Being_There.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1627811759800235542442172.jpg",
+    "source": "https://www.extstreet.com/Being_There.html",
+    "credit": "Being There (1979) · Ext.Street",
+    "kind": "frame",
+    "alt": "Biltmore House stands at the end of the long approach to the Rand family’s home."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Biltmore_Estate%2C_2012.jpg/960px-Biltmore_Estate%2C_2012.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Biltmore_Estate,_2012.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Blake Lewis · Wikimedia Commons",
+    "alt": "Biltmore Estate."
+  },
+  "credits": {
+    "cinematography": [
+      "Caleb Deschanel"
+    ],
+    "production": [
+      "Lorimar Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Being_There"
+    ]
+  }
+}

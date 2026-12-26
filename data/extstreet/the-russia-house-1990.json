@@ -1,0 +1,47 @@
+{
+  "id": "the-russia-house-1990",
+  "imdb": "tt0100530",
+  "film": "The Russia House",
+  "year": 1990,
+  "lat": 55.754167,
+  "lon": 37.62,
+  "place": "Red Square",
+  "city": "Moscow",
+  "country": "Russia",
+  "scene": "Barley and Katya in Moscow",
+  "description": "Barley and Katya cross Red Square alongside the Kremlin wall.",
+  "hint": "Angle along the wall and frame two people from the waist up. Leave a tower visible in the distance.",
+  "analysis": "The wall draws the conversation into the square. The pointed towers rise above the two figures like markers along their route.",
+  "source": "https://www.extstreet.com/The_Russia_House.html",
+  "cue": {
+    "time": "00:32:41",
+    "source": "https://www.extstreet.com/The_Russia_House.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/58755541795109913785887734586264.jpg",
+    "source": "https://www.extstreet.com/The_Russia_House.html",
+    "credit": "The Russia House (1990) · Ext.Street",
+    "kind": "frame",
+    "alt": "Barley and Katya cross Red Square alongside the Kremlin wall."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kremlin_and_Red_Square.1.jpg/960px-Kremlin_and_Red_Square.1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kremlin_and_Red_Square.1.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "mos.ru · Wikimedia Commons",
+    "alt": "Red Square."
+  },
+  "credits": {
+    "cinematography": [
+      "Ian Baker"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer",
+      "Pathé Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Russia_House_(film)"
+    ]
+  }
+}

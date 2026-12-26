@@ -1,0 +1,47 @@
+{
+  "id": "marathon-man-1976",
+  "imdb": "tt0074860",
+  "film": "Marathon Man",
+  "year": 1976,
+  "lat": 40.7057,
+  "lon": -73.9964,
+  "place": "Brooklyn Bridge, Manhattan approach",
+  "city": "New York",
+  "country": "United States",
+  "scene": "Babe’s night run",
+  "description": "Babe runs beside the highway under the Brooklyn Bridge approach.",
+  "hint": "On the public waterfront path, align a guardrail with the distant lamps. Let a runner move away along the path.",
+  "analysis": "Lines of reflected light stretch across the wet pavement. The railing bends away under the bridge, drawing the runner into shadow.",
+  "caution": "Stay on the pedestrian route. The photo shows the bridge from Brooklyn.",
+  "source": "https://www.extstreet.com/Marathon_Man.html",
+  "cue": {
+    "time": "01:28:58",
+    "source": "https://www.extstreet.com/Marathon_Man.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/58376465003629338100976018.jpg",
+    "source": "https://www.extstreet.com/Marathon_Man.html",
+    "credit": "Marathon Man (1976) · Ext.Street",
+    "kind": "frame",
+    "alt": "Babe runs beside the highway under the Brooklyn Bridge approach."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg/960px-Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach,_New_York.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Christian David · Wikimedia Commons",
+    "alt": "Brooklyn Bridge."
+  },
+  "credits": {
+    "cinematography": [
+      "Conrad Hall"
+    ],
+    "production": [
+      "Robert Evans-Sidney Beckerman Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marathon_Man_(film)"
+    ]
+  }
+}

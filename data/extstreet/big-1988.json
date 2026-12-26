@@ -1,0 +1,46 @@
+{
+  "id": "big-1988",
+  "imdb": "tt0094737",
+  "film": "Big",
+  "year": 1988,
+  "lat": 40.7575,
+  "lon": -73.9858,
+  "place": "Times Square",
+  "city": "New York",
+  "country": "United States",
+  "scene": "Billy and Josh in Times Square",
+  "description": "The pair pause under the billboards in Times Square.",
+  "hint": "On a pedestrian plaza, place two profiles against a lit sign at dusk. Expose for the lettering.",
+  "analysis": "A wide strip of light picks out two very different heights. The hat makes the taller silhouette easy to follow.",
+  "source": "https://www.extstreet.com/Big.html",
+  "cue": {
+    "time": "00:19:27",
+    "source": "https://www.extstreet.com/Big.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1912058463456.jpg",
+    "source": "https://www.extstreet.com/Big.html",
+    "credit": "Big (1988) · Ext.Street",
+    "kind": "frame",
+    "alt": "The pair pause under the billboards in Times Square."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/New_york_times_square-terabass.jpg/960px-New_york_times_square-terabass.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Terabass · Wikimedia Commons",
+    "alt": "Times Square."
+  },
+  "credits": {
+    "cinematography": [
+      "Barry Sonnenfeld"
+    ],
+    "production": [
+      "Gracie Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Big_(film)"
+    ]
+  }
+}

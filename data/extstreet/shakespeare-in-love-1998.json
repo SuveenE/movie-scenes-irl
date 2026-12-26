@@ -1,0 +1,47 @@
+{
+  "id": "shakespeare-in-love-1998",
+  "imdb": "tt0138097",
+  "film": "Shakespeare In Love",
+  "year": 1998,
+  "lat": 51.7606,
+  "lon": -0.2092,
+  "place": "Hatfield House",
+  "city": "Hatfield",
+  "country": "United Kingdom",
+  "scene": "Fireworks on the lawn",
+  "description": "A garden display lights up the house behind Viola’s guests.",
+  "hint": "From a visitor path, center the facade between the garden borders. Put a few figures near the bottom for scale.",
+  "analysis": "The audience becomes a row of silhouettes beneath the bright bursts. The long straight path points directly toward the display.",
+  "caution": "Check estate opening dates. The fireworks belong to the film.",
+  "source": "https://www.extstreet.com/Shakespeare_in_Love.html",
+  "cue": {
+    "time": "01:00:44",
+    "source": "https://www.extstreet.com/Shakespeare_in_Love.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1730340526504625490806655405741528771.jpg",
+    "source": "https://www.extstreet.com/Shakespeare_in_Love.html",
+    "credit": "Shakespeare In Love (1998) · Ext.Street",
+    "kind": "frame",
+    "alt": "A garden display lights up the house behind Viola’s guests."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Hatfield_House.jpg/960px-Hatfield_House.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hatfield_House.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Allan Engelhardt · Wikimedia Commons",
+    "alt": "Hatfield House."
+  },
+  "credits": {
+    "cinematography": [
+      "Richard Greatrex"
+    ],
+    "production": [
+      "The Bedford Falls Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shakespeare_in_Love"
+    ]
+  }
+}

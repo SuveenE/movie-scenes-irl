@@ -1,0 +1,49 @@
+{
+  "id": "mission-impossible-the-final-reckoning-2025",
+  "imdb": "tt9603208",
+  "film": "Mission: Impossible - The Final Reckoning",
+  "year": 2025,
+  "lat": 51.508056,
+  "lon": -0.128056,
+  "place": "Trafalgar Square",
+  "city": "London",
+  "country": "United Kingdom",
+  "scene": "Protest in the square",
+  "description": "A demonstration fills Trafalgar Square below the National Gallery.",
+  "hint": "From the gallery terrace, include the rim of a fountain with the monument to one side. Look for people crossing the pale stone.",
+  "analysis": "A pale arc of water cuts into the dark mass of people. The overhead view shows the crowd spilling into every available gap.",
+  "caution": "The film uses a much higher viewpoint.",
+  "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
+  "cue": {
+    "time": "00:06:03",
+    "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1126375705817373358987453236009988068050550262433559751963700521.jpg",
+    "source": "https://www.extstreet.com/Mission_Impossible_The_Final_Reckoning.html",
+    "credit": "Mission: Impossible - The Final Reckoning (2025) · Ext.Street",
+    "kind": "frame",
+    "alt": "A demonstration fills Trafalgar Square below the National Gallery."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Trafalgar_Square%2C_London_2_-_Jun_2009.jpg/960px-Trafalgar_Square%2C_London_2_-_Jun_2009.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Trafalgar_Square,_London_2_-_Jun_2009.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Diliff · Wikimedia Commons",
+    "alt": "Trafalgar Square."
+  },
+  "credits": {
+    "cinematography": [
+      "Fraser Taggart"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "Skydance",
+      "TC Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mission:_Impossible_–_The_Final_Reckoning"
+    ]
+  }
+}

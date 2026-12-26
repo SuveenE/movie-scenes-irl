@@ -1,0 +1,50 @@
+{
+  "id": "no-country-for-old-men-2007",
+  "film": "No Country for Old Men",
+  "year": 2007,
+  "imdb": "tt0477348",
+  "place": "Historic Plaza Hotel",
+  "city": "Las Vegas, New Mexico",
+  "country": "United States",
+  "lat": 35.593003,
+  "lon": -105.2276,
+  "source": "https://www.extstreet.com/No_Country_for_Old_Men.html",
+  "scene": "The hotel in Eagle Pass",
+  "description": "Moss takes a room in Eagle Pass, Texas. The exterior belongs to the Plaza Hotel in Las Vegas, New Mexico.",
+  "analysis": "The camera holds back across the street. A few lit doors and windows stand out against the almost black facade, offering little clue to who might be watching.",
+  "hint": "From the public square at dusk, face the hotel with its entrance left of center. Keep a tree and a single lamp on the right.",
+  "cue": {
+    "time": "00:55:17",
+    "source": "https://www.extstreet.com/No_Country_for_Old_Men.html",
+    "note": "Ext.Street’s frame timing."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/48661000477712402523465315680776607950376.jpg",
+    "source": "https://www.extstreet.com/No_Country_for_Old_Men.html",
+    "kind": "frame",
+    "credit": "No Country for Old Men (2007) via Ext.Street",
+    "alt": "The front doors of the hotel glow across a dark street under a leafy canopy."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Plaza_Hotel_LasVegasNM.jpg/960px-Plaza_Hotel_LasVegasNM.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Plaza_Hotel_LasVegasNM.jpg",
+    "credit": "KeanoManu · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The brick Plaza Hotel with its arched upper windows and central roof ornament."
+  },
+  "credits": {
+    "cinematography": [
+      "Roger Deakins"
+    ],
+    "production": [
+      "Miramax Films",
+      "Paramount Vantage",
+      "Scott Rudin Productions",
+      "Mike Zoss Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/No_Country_for_Old_Men"
+    ]
+  }
+}

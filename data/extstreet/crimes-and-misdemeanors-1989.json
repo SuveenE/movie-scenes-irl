@@ -1,0 +1,46 @@
+{
+  "id": "crimes-and-misdemeanors-1989",
+  "imdb": "tt0097123",
+  "film": "Crimes and Misdemeanors",
+  "year": 1989,
+  "lat": 40.756389,
+  "lon": -73.974167,
+  "place": "Waldorf Astoria New York",
+  "city": "New York",
+  "country": "United States",
+  "scene": "The wedding reception",
+  "description": "The hotel entrance sets the scene for the wedding of Ben’s daughter.",
+  "hint": "Photograph the canopy from an angle along the sidewalk after dark. Keep the lit windows above it in view.",
+  "analysis": "A row of warm lights marks the way in. The dark silhouettes of cars make the entrance look like a stage.",
+  "source": "https://www.extstreet.com/Crimes_and_Misdemeanors.html",
+  "cue": {
+    "time": "01:27:06",
+    "source": "https://www.extstreet.com/Crimes_and_Misdemeanors.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1308399663221556510212734350261581014397509.jpg",
+    "source": "https://www.extstreet.com/Crimes_and_Misdemeanors.html",
+    "credit": "Crimes and Misdemeanors (1989) · Ext.Street",
+    "kind": "frame",
+    "alt": "The hotel entrance sets the scene for the wedding of Ben’s daughter."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Waldorf_Astoria_New_York_%2855272623437%29.jpg/960px-Waldorf_Astoria_New_York_%2855272623437%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Waldorf_Astoria_New_York_(55272623437).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "ajay_suresh · Wikimedia Commons",
+    "alt": "Waldorf Astoria New York."
+  },
+  "credits": {
+    "cinematography": [
+      "Sven Nykvist"
+    ],
+    "production": [
+      "Jack Rollins & Charles H. Joffe Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crimes_and_Misdemeanors"
+    ]
+  }
+}

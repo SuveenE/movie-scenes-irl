@@ -1,0 +1,46 @@
+{
+  "id": "get-carter-1971",
+  "imdb": "tt0067128",
+  "film": "Get Carter",
+  "year": 1971,
+  "lat": 54.968889,
+  "lon": -1.604722,
+  "place": "Quayside",
+  "city": "Newcastle upon Tyne",
+  "country": "United Kingdom",
+  "scene": "The chase along the Tyne",
+  "description": "Jack’s pursuers follow the bend of the Quayside.",
+  "hint": "From a public bridge footway, look down the quay with the river on the left. Follow the curve inland with your lens.",
+  "analysis": "The river shuts off one side of the street. From above, every turn leaves the car exposed.",
+  "source": "https://www.extstreet.com/Get_Carter.html",
+  "cue": {
+    "time": "01:04:44",
+    "source": "https://www.extstreet.com/Get_Carter.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/56301431111151254479689.jpg",
+    "source": "https://www.extstreet.com/Get_Carter.html",
+    "credit": "Get Carter (1971) · Ext.Street",
+    "kind": "frame",
+    "alt": "Jack’s pursuers follow the bend of the Quayside."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Newcastle_Upon_Tyne_bridges.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Newcastle_Upon_Tyne_bridges.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "The original uploader was Steve nova at English Wikipedia . · Wikimedia Commons",
+    "alt": "Quayside."
+  },
+  "credits": {
+    "cinematography": [
+      "Wolfgang Suschitzky"
+    ],
+    "production": [
+      "MGM-British Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Get_Carter"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "a-complete-unknown-2024",
+  "imdb": "tt11563598",
+  "film": "A Complete Unknown",
+  "year": 2024,
+  "lat": 40.7147,
+  "lon": -74.0028,
+  "place": "Thomas Paine Park, Foley Square",
+  "city": "New York",
+  "country": "United States",
+  "scene": "A letter from Johnny Cash",
+  "description": "Bob Dylan reads a letter on the edge of Foley Square.",
+  "hint": "From the park, put a seated reader on the right. Tilt up slightly so a pale building rises over the letter.",
+  "analysis": "The sun catches the paper against Dylan’s dark jacket. A line of windows pulls the eye back toward his face.",
+  "source": "https://www.extstreet.com/A_Complete_Unknown.html",
+  "cue": {
+    "time": "00:58:29",
+    "source": "https://www.extstreet.com/A_Complete_Unknown.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/42677305799689445936726698118622120.jpg",
+    "source": "https://www.extstreet.com/A_Complete_Unknown.html",
+    "credit": "A Complete Unknown (2024) · Ext.Street",
+    "kind": "frame",
+    "alt": "Bob Dylan reads a letter on the edge of Foley Square."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Foley_Square_5.jpg/960px-Foley_Square_5.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Foley_Square_5.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "AlexiusHoratius · Wikimedia Commons",
+    "alt": "Foley Square."
+  },
+  "credits": {
+    "cinematography": [
+      "Phedon Papamichael"
+    ],
+    "production": [
+      "Searchlight Pictures",
+      "Veritas Entertainment Group",
+      "White Water",
+      "Range Media Partners",
+      "The Picture Company",
+      "Turnpike Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Complete_Unknown"
+    ]
+  }
+}

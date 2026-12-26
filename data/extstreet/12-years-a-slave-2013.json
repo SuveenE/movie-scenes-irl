@@ -1,0 +1,50 @@
+{
+  "id": "12-years-a-slave-2013",
+  "imdb": "tt2024544",
+  "film": "12 Years a Slave",
+  "year": 2013,
+  "lat": 30.00545,
+  "lon": -90.76534,
+  "place": "Felicity Plantation",
+  "city": "Vacherie",
+  "country": "United States",
+  "scene": "At the steps of the Epps house",
+  "description": "Felicity Plantation supplies the porch of Edwin Epps’s house in Louisiana.",
+  "hint": "Use a permitted viewpoint at lawn level. Aim past the first column toward the line of doors.",
+  "analysis": "The columns divide the porch into tall strips. The difference in height between the two men at the steps sharpens the imbalance of power.",
+  "caution": "The house is on private land. Only visit with permission.",
+  "source": "https://www.extstreet.com/12_Years_a_Slave.html",
+  "cue": {
+    "time": "01:02:37",
+    "source": "https://www.extstreet.com/12_Years_a_Slave.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/34025721534359456017728669356854.jpg",
+    "source": "https://www.extstreet.com/12_Years_a_Slave.html",
+    "credit": "12 Years a Slave (2013) · Ext.Street",
+    "kind": "frame",
+    "alt": "Felicity Plantation supplies the porch of Edwin Epps’s house in Louisiana."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/FelecityWM.JPG/960px-FelecityWM.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:FelecityWM.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Z28scrambler · Wikimedia Commons",
+    "alt": "Felicity Plantation."
+  },
+  "credits": {
+    "cinematography": [
+      "Sean Bobbitt"
+    ],
+    "production": [
+      "Regency Enterprises",
+      "River Road Entertainment",
+      "Plan B Entertainment",
+      "Film4"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/12_Years_a_Slave_(film)"
+    ]
+  }
+}

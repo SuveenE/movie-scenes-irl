@@ -1,0 +1,49 @@
+{
+  "id": "jfk-1991",
+  "imdb": "tt0102138",
+  "film": "JFK",
+  "year": 1991,
+  "lat": 38.889278,
+  "lon": -77.050139,
+  "place": "Lincoln Memorial",
+  "city": "Washington, DC",
+  "country": "United States",
+  "scene": "Garrison meets X",
+  "description": "Garrison meets his mysterious source beneath Lincoln’s gaze.",
+  "hint": "From a permitted position, leave two companions at opposite edges with the statue visible between them.",
+  "analysis": "The two hats frame a smaller figure in the distance. Lincoln appears to preside over the conversation.",
+  "source": "https://www.extstreet.com/JFK.html",
+  "cue": {
+    "time": "01:50:17",
+    "source": "https://www.extstreet.com/JFK.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2100295284886.jpg",
+    "source": "https://www.extstreet.com/JFK.html",
+    "credit": "JFK (1991) · Ext.Street",
+    "kind": "frame",
+    "alt": "Garrison meets his mysterious source beneath Lincoln’s gaze."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Lincoln_Memorial_east_side.JPG/960px-Lincoln_Memorial_east_side.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Lincoln_Memorial_east_side.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Martin Falbisoner · Wikimedia Commons",
+    "alt": "Lincoln Memorial."
+  },
+  "credits": {
+    "cinematography": [
+      "Robert Richardson"
+    ],
+    "production": [
+      "Le Studio Canal+",
+      "Regency Enterprises",
+      "Alcor Films",
+      "Ixtlan Corporation"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/JFK_(film)"
+    ]
+  }
+}

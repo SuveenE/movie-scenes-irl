@@ -1,0 +1,48 @@
+{
+  "id": "the-exorcist-1973",
+  "imdb": "tt0070047",
+  "film": "The Exorcist",
+  "year": 1973,
+  "lat": 35.588056,
+  "lon": 42.718333,
+  "place": "Ruins of Hatra",
+  "city": "Hatra",
+  "country": "Iraq",
+  "scene": "The excavation",
+  "description": "The film opens in Iraq, where the arches of Hatra rise above the excavation.",
+  "hint": "In the reference, follow the thin line of ground across the lower third to the largest arches at right.",
+  "analysis": "A broad band of bare earth separates us from the ruins. The small dark shapes below the arches give them scale.",
+  "caution": "Use this as a screen reference. Access and security conditions can change.",
+  "source": "https://www.extstreet.com/The_Exorcist.html",
+  "cue": {
+    "time": "00:01:37",
+    "source": "https://www.extstreet.com/The_Exorcist.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/66203142210909286616337.jpg",
+    "source": "https://www.extstreet.com/The_Exorcist.html",
+    "credit": "The Exorcist (1973) · Ext.Street",
+    "kind": "frame",
+    "alt": "The film opens in Iraq, where the arches of Hatra rise above the excavation."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/%D8%A7%D8%AB%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%B6%D8%B1.jpg/960px-%D8%A7%D8%AB%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%B6%D8%B1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%A7%D8%AB%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%B6%D8%B1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Husseinal-mauktar · Wikimedia Commons",
+    "alt": "Hatra."
+  },
+  "credits": {
+    "cinematography": [
+      "Owen Roizman"
+    ],
+    "production": [
+      "Hoya Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Exorcist"
+    ]
+  },
+  "filesOnly": true
+}

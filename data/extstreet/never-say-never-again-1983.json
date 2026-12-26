@@ -1,0 +1,47 @@
+{
+  "id": "never-say-never-again-1983",
+  "imdb": "tt0086006",
+  "film": "Never Say Never Again",
+  "year": 1983,
+  "lat": 51.85463,
+  "lon": -0.39764,
+  "place": "Luton Hoo",
+  "city": "Luton",
+  "country": "United Kingdom",
+  "scene": "Bond at the health club",
+  "description": "The columned entrance of Luton Hoo introduces the health retreat.",
+  "hint": "From a permitted spot on the drive, angle across the portico. Keep a car small beneath the columns.",
+  "analysis": "A tall triangular pediment dominates the arrival. The car roof barely reaches the bases of the columns.",
+  "caution": "The estate is privately operated. Check visitor access first.",
+  "source": "https://www.extstreet.com/Never_Say_Never_Again.html",
+  "cue": {
+    "time": "00:06:42",
+    "source": "https://www.extstreet.com/Never_Say_Never_Again.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/50491892447772014715575269088859964666.jpg",
+    "source": "https://www.extstreet.com/Never_Say_Never_Again.html",
+    "credit": "Never Say Never Again (1983) · Ext.Street",
+    "kind": "frame",
+    "alt": "The columned entrance of Luton Hoo introduces the health retreat."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Luton_Hoo_%28West_Face_-_01%29.jpg/960px-Luton_Hoo_%28West_Face_-_01%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Luton_Hoo_(West_Face_-_01).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Doyle of London · Wikimedia Commons",
+    "alt": "Luton Hoo."
+  },
+  "credits": {
+    "cinematography": [
+      "Douglas Slocombe"
+    ],
+    "production": [
+      "Taliafilm"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Never_Say_Never_Again"
+    ]
+  }
+}

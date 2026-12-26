@@ -1,0 +1,46 @@
+{
+  "id": "the-dead-pool-1988",
+  "imdb": "tt0094963",
+  "film": "The Dead Pool",
+  "year": 1988,
+  "lat": 37.7947,
+  "lon": -122.4053,
+  "place": "Portsmouth Square",
+  "city": "San Francisco",
+  "country": "United States",
+  "scene": "Quan at the square",
+  "description": "A confrontation spills onto the street below Portsmouth Square.",
+  "hint": "From the opposite sidewalk, frame the steps above a row of parked cars. Aim squarely at the rail.",
+  "analysis": "Two horizontal bands of cars and railings squeeze the action into a narrow strip. The festival colors make the crowd above hard to miss.",
+  "source": "https://www.extstreet.com/The_Dead_Pool.html",
+  "cue": {
+    "time": "00:23:47",
+    "source": "https://www.extstreet.com/The_Dead_Pool.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1972257769853073004550878430.jpg",
+    "source": "https://www.extstreet.com/The_Dead_Pool.html",
+    "credit": "The Dead Pool (1988) · Ext.Street",
+    "kind": "frame",
+    "alt": "A confrontation spills onto the street below Portsmouth Square."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Portsmouth_Square_1.JPG/960px-Portsmouth_Square_1.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Portsmouth_Square_1.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "BrokenSphere · Wikimedia Commons",
+    "alt": "Portsmouth Square."
+  },
+  "credits": {
+    "cinematography": [
+      "Jack N. Green"
+    ],
+    "production": [
+      "Malpaso Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Dead_Pool"
+    ]
+  }
+}

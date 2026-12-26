@@ -1,0 +1,47 @@
+{
+  "id": "juggernaut-1974",
+  "imdb": "tt0071706",
+  "film": "Juggernaut",
+  "year": 1974,
+  "lat": 50.8965,
+  "lon": -1.3968,
+  "place": "Port of Southampton",
+  "city": "Southampton",
+  "country": "United Kingdom",
+  "scene": "Britannic leaves the dock",
+  "description": "Tugs gather around the liner as it pulls away from Southampton.",
+  "hint": "From a public waterfront viewpoint, keep a departing ship at an angle to the quayside and include a smaller craft.",
+  "analysis": "A dark gap opens between the ship and the straight quay. The tugs make the scale of the liner legible.",
+  "caution": "Both views are aerial. Stay outside working docks.",
+  "source": "https://www.extstreet.com/Juggernaut.html",
+  "cue": {
+    "time": "00:03:53",
+    "source": "https://www.extstreet.com/Juggernaut.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1901759237295433718109.jpg",
+    "source": "https://www.extstreet.com/Juggernaut.html",
+    "credit": "Juggernaut (1974) · Ext.Street",
+    "kind": "frame",
+    "alt": "Tugs gather around the liner as it pulls away from Southampton."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/PXL_20220828_112723994_%281%29.jpg/960px-PXL_20220828_112723994_%281%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:PXL_20220828_112723994_(1).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Meznaric · Wikimedia Commons",
+    "alt": "Port of Southampton."
+  },
+  "credits": {
+    "cinematography": [
+      "Gerry Fisher"
+    ],
+    "production": [
+      "Two Roads"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juggernaut_(1974_film)"
+    ]
+  }
+}

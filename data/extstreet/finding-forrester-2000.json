@@ -1,0 +1,48 @@
+{
+  "id": "finding-forrester-2000",
+  "imdb": "tt0181536",
+  "film": "Finding Forrester",
+  "year": 2000,
+  "lat": 40.750556,
+  "lon": -73.993611,
+  "place": "Madison Square Garden",
+  "city": "New York",
+  "country": "United States",
+  "scene": "The arena at night",
+  "description": "Traffic flows past Madison Square Garden before the basketball game.",
+  "hint": "From a public corner on Eighth Avenue, include the rounded wall on the right and a line of tail lights below.",
+  "analysis": "The lit bands around the arena distinguish the low cylinder from the straight-sided towers above it.",
+  "source": "https://www.extstreet.com/Finding_Forrester.html",
+  "cue": {
+    "time": "01:21:36",
+    "source": "https://www.extstreet.com/Finding_Forrester.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1530779581491357361668559171733485.jpg",
+    "source": "https://www.extstreet.com/Finding_Forrester.html",
+    "credit": "Finding Forrester (2000) · Ext.Street",
+    "kind": "frame",
+    "alt": "Traffic flows past Madison Square Garden before the basketball game."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Madison_Square_Garden_%28MSG%29_-_Full_%2848124330357%29.jpg/960px-Madison_Square_Garden_%28MSG%29_-_Full_%2848124330357%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Madison_Square_Garden_(MSG)_-_Full_(48124330357).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Ajay Suresh from New York, NY, USA · Wikimedia Commons",
+    "alt": "Madison Square Garden."
+  },
+  "credits": {
+    "cinematography": [
+      "Harris Savides"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Laurence Mark Productions",
+      "Fountainbridge Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finding_Forrester"
+    ]
+  }
+}

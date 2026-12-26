@@ -1,0 +1,47 @@
+{
+  "id": "klute-1971",
+  "imdb": "tt0067309",
+  "film": "Klute",
+  "year": 1971,
+  "lat": 40.767778,
+  "lon": -73.971667,
+  "place": "Central Park Zoo",
+  "city": "New York",
+  "country": "United States",
+  "scene": "John hands over the tapes",
+  "description": "John and Bree walk beside the zoo in Central Park.",
+  "hint": "Face the low wall across a public path. Photograph two walkers in profile against the dark trees.",
+  "analysis": "A long strip of shaded foliage hides the skyline. Bright details at either end leave the pair alone in the middle.",
+  "caution": "The children’s zoo has been rebuilt since filming. The pin marks the wider complex.",
+  "source": "https://www.extstreet.com/Klute.html",
+  "cue": {
+    "time": "00:46:53",
+    "source": "https://www.extstreet.com/Klute.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2078408801195618.jpg",
+    "source": "https://www.extstreet.com/Klute.html",
+    "credit": "Klute (1971) · Ext.Street",
+    "kind": "frame",
+    "alt": "John and Bree walk beside the zoo in Central Park."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Central_Park_Zoo_area.jpg/960px-Central_Park_Zoo_area.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Central_Park_Zoo_area.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Tim Rodenberg · Wikimedia Commons",
+    "alt": "Central Park Zoo."
+  },
+  "credits": {
+    "cinematography": [
+      "Gordon Willis"
+    ],
+    "production": [
+      "Gus Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Klute"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "the-artist-2011",
+  "imdb": "tt1655442",
+  "film": "The Artist",
+  "year": 2011,
+  "lat": 34.050536,
+  "lon": -118.247861,
+  "place": "Bradbury Building",
+  "city": "Los Angeles",
+  "country": "United States",
+  "scene": "George meets Peppy",
+  "description": "The Bradbury Building’s open stairwell becomes part of the film studio.",
+  "hint": "From an authorized lobby viewpoint, photograph the stairs side-on with a landing near each edge.",
+  "analysis": "The flights zigzag through the ironwork. Two people heading in opposite directions can share the same picture for several floors.",
+  "caution": "The photo shows the exterior. Stay within areas open to visitors.",
+  "source": "https://www.extstreet.com/The_Artist.html",
+  "cue": {
+    "time": "00:36:35",
+    "source": "https://www.extstreet.com/The_Artist.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/66203138777789741888036.jpg",
+    "source": "https://www.extstreet.com/The_Artist.html",
+    "credit": "The Artist (2011) · Ext.Street",
+    "kind": "frame",
+    "alt": "The Bradbury Building’s open stairwell becomes part of the film studio."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bradbury_building_Los_Angeles_c2005_01383u_crop.jpg/960px-Bradbury_building_Los_Angeles_c2005_01383u_crop.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bradbury_building_Los_Angeles_c2005_01383u_crop.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Carol M. Highsmith · Wikimedia Commons",
+    "alt": "Bradbury Building."
+  },
+  "credits": {
+    "cinematography": [
+      "Guillaume Schiffman"
+    ],
+    "production": [
+      "La Petite Reine",
+      "Studio 37",
+      "La Classe Américaine",
+      "JD Prod",
+      "France 3 Cinéma",
+      "Jouror Productions",
+      "uFilm"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Artist_(film)"
+    ]
+  }
+}

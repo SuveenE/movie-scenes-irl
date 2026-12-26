@@ -1,0 +1,48 @@
+{
+  "id": "backdraft-1991",
+  "imdb": "tt0101393",
+  "film": "Backdraft",
+  "year": 1991,
+  "lat": 41.9546,
+  "lon": -87.6618,
+  "place": "Graceland Cemetery",
+  "city": "Chicago",
+  "country": "United States",
+  "scene": "A firefighter’s funeral",
+  "description": "Mourners gather beneath the trees at Graceland Cemetery.",
+  "hint": "From a public path, align a distant monument with a gap between two overhanging trees. Leave the grass in front empty.",
+  "analysis": "Dark branches arch over the group. A low strip of flowers provides the only bright color across the grass.",
+  "caution": "Respect mourners and cemetery rules. The location photo shows a different monument.",
+  "source": "https://www.extstreet.com/Backdraft.html",
+  "cue": {
+    "time": "02:05:48",
+    "source": "https://www.extstreet.com/Backdraft.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1690567229052766848519.jpg",
+    "source": "https://www.extstreet.com/Backdraft.html",
+    "credit": "Backdraft (1991) · Ext.Street",
+    "kind": "frame",
+    "alt": "Mourners gather beneath the trees at Graceland Cemetery."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Graceland_Cemetery.jpg/960px-Graceland_Cemetery.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Graceland_Cemetery.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Michael Lazarev ( Asmadeus ) · Wikimedia Commons",
+    "alt": "Graceland Cemetery."
+  },
+  "credits": {
+    "cinematography": [
+      "Mikael Salomon"
+    ],
+    "production": [
+      "Imagine Films Entertainment",
+      "Trilogy Entertainment Group"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Backdraft_(film)"
+    ]
+  }
+}

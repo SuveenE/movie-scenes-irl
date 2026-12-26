@@ -1,0 +1,48 @@
+{
+  "id": "heat-1995",
+  "imdb": "tt0113277",
+  "film": "Heat",
+  "year": 1995,
+  "lat": 34.053,
+  "lon": -118.2572,
+  "place": "Union Bank Plaza",
+  "city": "Los Angeles",
+  "country": "United States",
+  "scene": "Flight across the plaza",
+  "description": "Cheritto seizes a hostage in the plaza below the bank tower.",
+  "hint": "From the sidewalk, line up the rounded planters across the lower edge. Use a single walking figure for scale.",
+  "analysis": "The pale concrete breaks the pavement into narrow channels. A patch of blue stands out against the dark glass.",
+  "caution": "The photo identifies the tower above the plaza.",
+  "source": "https://www.extstreet.com/Heat.html",
+  "cue": {
+    "time": "01:53:14",
+    "source": "https://www.extstreet.com/Heat.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/64276426957419.jpg",
+    "source": "https://www.extstreet.com/Heat.html",
+    "credit": "Heat (1995) · Ext.Street",
+    "kind": "frame",
+    "alt": "Cheritto seizes a hostage in the plaza below the bank tower."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/UnionBankCalifornia.jpg/960px-UnionBankCalifornia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:UnionBankCalifornia.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Minnaert · Wikimedia Commons",
+    "alt": "Union Bank Plaza."
+  },
+  "credits": {
+    "cinematography": [
+      "Dante Spinotti"
+    ],
+    "production": [
+      "Regency Enterprises",
+      "Forward Pass"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heat_(1995_film)"
+    ]
+  }
+}

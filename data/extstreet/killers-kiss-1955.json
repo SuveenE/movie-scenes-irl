@@ -1,0 +1,47 @@
+{
+  "id": "killers-kiss-1955",
+  "imdb": "tt0048254",
+  "film": "Killer's Kiss",
+  "year": 1955,
+  "lat": 40.7575,
+  "lon": -73.9858,
+  "place": "Times Square",
+  "city": "New York",
+  "country": "United States",
+  "scene": "Davey waits",
+  "description": "Davey lingers outside a club as people pass under the Times Square lights.",
+  "hint": "Put a companion in profile on the right. Expose for the underside of a marquee and try a monochrome image.",
+  "analysis": "The canopy lights form a bright ceiling over the pedestrians. Davey stands just outside it, facing into the crowd.",
+  "caution": "The theater frontage has changed since the 1950s.",
+  "source": "https://www.extstreet.com/Killer%27s_Kiss.html",
+  "cue": {
+    "time": "00:37:17",
+    "source": "https://www.extstreet.com/Killer%27s_Kiss.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1770256741137617537998773788.jpg",
+    "source": "https://www.extstreet.com/Killer%27s_Kiss.html",
+    "credit": "Killer's Kiss (1955) · Ext.Street",
+    "kind": "frame",
+    "alt": "Davey lingers outside a club as people pass under the Times Square lights."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/New_york_times_square-terabass.jpg/960px-New_york_times_square-terabass.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Terabass · Wikimedia Commons",
+    "alt": "Times Square."
+  },
+  "credits": {
+    "cinematography": [
+      "Stanley Kubrick"
+    ],
+    "production": [
+      "Minotaur Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Killer's_Kiss"
+    ]
+  }
+}

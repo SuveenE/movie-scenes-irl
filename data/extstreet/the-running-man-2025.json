@@ -1,0 +1,48 @@
+{
+  "id": "the-running-man-2025",
+  "imdb": "tt14107334",
+  "film": "The Running Man",
+  "year": 2025,
+  "lat": 55.865278,
+  "lon": -4.250556,
+  "place": "Buchanan Bus Station",
+  "city": "Glasgow",
+  "country": "United Kingdom",
+  "scene": "A Boston bus station",
+  "description": "The bays at Glasgow’s Buchanan station stand in for a terminal in Boston.",
+  "hint": "From a passenger waiting area after dusk, follow the line of lit shelters across the frame. Include the skyline beyond.",
+  "analysis": "Bright glass panels on the right open onto a dark expanse of pavement. The waiting area suddenly seems very exposed.",
+  "caution": "Stay in passenger areas. The photo shows the terminal from above.",
+  "source": "https://www.extstreet.com/The_Running_Man_(2025).html",
+  "cue": {
+    "time": "00:45:12",
+    "source": "https://www.extstreet.com/The_Running_Man_(2025).html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/52145759618842434163091794115755456231087.jpg",
+    "source": "https://www.extstreet.com/The_Running_Man_(2025).html",
+    "credit": "The Running Man (2025) · Ext.Street",
+    "kind": "frame",
+    "alt": "The bays at Glasgow’s Buchanan station stand in for a terminal in Boston."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Glasgow_seen_from_St_Andrew_House_2006_-_Buchanan_Bus_Station_%28cropped%29.jpg/960px-Glasgow_seen_from_St_Andrew_House_2006_-_Buchanan_Bus_Station_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Glasgow_seen_from_St_Andrew_House_2006_-_Buchanan_Bus_Station_(cropped).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Ross Little · Wikimedia Commons",
+    "alt": "Buchanan bus station."
+  },
+  "credits": {
+    "cinematography": [
+      "Chung-hoon Chung"
+    ],
+    "production": [
+      "Kinberg Genre",
+      "Complete Fiction"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Running_Man_(2025_film)"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "you-only-live-twice-1967",
+  "imdb": "tt0062512",
+  "film": "You Only Live Twice",
+  "year": 1967,
+  "lat": 34.839444,
+  "lon": 134.693889,
+  "place": "Himeji Castle",
+  "city": "Himeji",
+  "country": "Japan",
+  "scene": "The training fortress",
+  "description": "A helicopter approaches the castle used as a training base.",
+  "hint": "From the public grounds, place the keep on the right. Leave clear sky to the left of the highest roof.",
+  "analysis": "The stacked rooflines make a stairway for the eye. The helicopter is a dark spot against the open strip of sky beside them.",
+  "source": "https://www.extstreet.com/You_Only_Live_Twice.html",
+  "cue": {
+    "time": "01:09:23",
+    "source": "https://www.extstreet.com/You_Only_Live_Twice.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1855305176767450754086828575866470290.jpg",
+    "source": "https://www.extstreet.com/You_Only_Live_Twice.html",
+    "credit": "You Only Live Twice (1967) · Ext.Street",
+    "kind": "frame",
+    "alt": "A helicopter approaches the castle used as a training base."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/960px-Himeji_castle_in_may_2015.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Nikos Kitsakis · Wikimedia Commons",
+    "alt": "Himeji Castle."
+  },
+  "credits": {
+    "cinematography": [
+      "Freddie Young"
+    ],
+    "production": [
+      "Eon Productions Limited"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/You_Only_Live_Twice_(film)"
+    ]
+  }
+}

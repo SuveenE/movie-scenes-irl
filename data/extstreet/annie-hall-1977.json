@@ -1,0 +1,47 @@
+{
+  "id": "annie-hall-1977",
+  "imdb": "tt0075686",
+  "film": "Annie Hall",
+  "year": 1977,
+  "lat": 40.706111,
+  "lon": -74.003333,
+  "place": "Pier 17, South Street Seaport",
+  "city": "New York",
+  "country": "United States",
+  "scene": "A confession by the East River",
+  "description": "Alvy tells Annie how he feels with the Brooklyn Bridge lit behind them.",
+  "hint": "From the waterfront promenade at dusk, put two facing profiles under the bridge cables. Expose for the river.",
+  "analysis": "The bridge lights stretch almost the entire width of the picture. The two faces occupy just a small dark patch below.",
+  "caution": "The location photo is historical. The pier has since been rebuilt.",
+  "source": "https://www.extstreet.com/Annie_Hall.html",
+  "cue": {
+    "time": "00:38:33",
+    "source": "https://www.extstreet.com/Annie_Hall.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/51976680371062382574214.jpg",
+    "source": "https://www.extstreet.com/Annie_Hall.html",
+    "credit": "Annie Hall (1977) · Ext.Street",
+    "kind": "frame",
+    "alt": "Alvy tells Annie how he feels with the Brooklyn Bridge lit behind them."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/South_Street_Seaport%2C_Detroit_Photographic_Company_%280616%29.jpg/960px-South_Street_Seaport%2C_Detroit_Photographic_Company_%280616%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:South_Street_Seaport,_Detroit_Photographic_Company_(0616).jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Unknown author · Wikimedia Commons",
+    "alt": "South Street Seaport."
+  },
+  "credits": {
+    "cinematography": [
+      "Gordon Willis"
+    ],
+    "production": [
+      "A Jack Rollins and Charles H. Joffe Production"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Annie_Hall"
+    ]
+  }
+}

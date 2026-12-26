@@ -1,0 +1,47 @@
+{
+  "id": "caught-stealing-2025",
+  "imdb": "tt1493274",
+  "film": "Caught Stealing",
+  "year": 2025,
+  "lat": 40.726389,
+  "lon": -73.981667,
+  "place": "Tompkins Square Park",
+  "city": "New York",
+  "country": "United States",
+  "scene": "Russ by the park",
+  "description": "Hank walks up to Russ’s car beside Tompkins Square Park.",
+  "hint": "Use a parked car’s hood as a low foreground edge. Keep your subject near the gap in the iron fence.",
+  "analysis": "The fence divides the crowded street from the leafy park. The car cuts off Hank’s path toward us.",
+  "source": "https://www.extstreet.com/Caught_Stealing.html",
+  "cue": {
+    "time": "00:59:27",
+    "source": "https://www.extstreet.com/Caught_Stealing.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1522458387164554870372674848907.jpg",
+    "source": "https://www.extstreet.com/Caught_Stealing.html",
+    "credit": "Caught Stealing (2025) · Ext.Street",
+    "kind": "frame",
+    "alt": "Hank walks up to Russ’s car beside Tompkins Square Park."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tompkins_Square_Park.JPG/960px-Tompkins_Square_Park.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Tompkins_Square_Park.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "David Shankbone · Wikimedia Commons",
+    "alt": "Tompkins Square Park."
+  },
+  "credits": {
+    "cinematography": [
+      "Matthew Libatique"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Protozoa Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Caught_Stealing"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "kiss-kiss-bang-bang-2005",
+  "imdb": "tt0373469",
+  "film": "Kiss Kiss Bang Bang",
+  "year": 2005,
+  "lat": 34.046389,
+  "lon": -118.2525,
+  "place": "Los Angeles Theatre",
+  "city": "Los Angeles",
+  "country": "United States",
+  "scene": "Behind the theatre",
+  "description": "A car stops in an alley in the shadow of the Los Angeles Theatre sign.",
+  "hint": "From a public sidewalk, frame a lit sign between dark buildings with a parked car below it.",
+  "analysis": "The narrow walls funnel the eye to a bright red name. The car’s open door breaks the empty strip of pavement.",
+  "caution": "The photo shows the Broadway entrance. Avoid service alleys and loading areas.",
+  "source": "https://www.extstreet.com/Kiss_Kiss_Bang_Bang.html",
+  "cue": {
+    "time": "00:42:07",
+    "source": "https://www.extstreet.com/Kiss_Kiss_Bang_Bang.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1571258334104592617722818916201774791.jpg",
+    "source": "https://www.extstreet.com/Kiss_Kiss_Bang_Bang.html",
+    "credit": "Kiss Kiss Bang Bang (2005) · Ext.Street",
+    "kind": "frame",
+    "alt": "A car stops in an alley in the shadow of the Los Angeles Theatre sign."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Los_Angeles_Theater_on_Broadway%2C_Los_Angeles.JPG/960px-Los_Angeles_Theater_on_Broadway%2C_Los_Angeles.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Theater_on_Broadway,_Los_Angeles.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Los Angeles · Wikimedia Commons",
+    "alt": "Los Angeles Theatre."
+  },
+  "credits": {
+    "cinematography": [
+      "Michael Barrett"
+    ],
+    "production": [
+      "Silver Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kiss_Kiss_Bang_Bang"
+    ]
+  }
+}

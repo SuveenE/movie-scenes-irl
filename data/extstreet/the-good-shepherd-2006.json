@@ -1,0 +1,48 @@
+{
+  "id": "the-good-shepherd-2006",
+  "imdb": "tt0343737",
+  "film": "The Good Shepherd",
+  "year": 2006,
+  "lat": 40.813333,
+  "lon": -73.963056,
+  "place": "General Grant National Memorial",
+  "city": "New York",
+  "country": "United States",
+  "scene": "The walk to the museum",
+  "description": "Edward walks toward the building played by Grant’s Tomb.",
+  "hint": "From the public approach, place a figure low on the left and leave the dome visible between branches.",
+  "analysis": "The dark coat blends into the trees. Light on the distant columns draws the eye ahead of the walker.",
+  "source": "https://www.extstreet.com/The_Good_Shepherd.html",
+  "cue": {
+    "time": "02:24:34",
+    "source": "https://www.extstreet.com/The_Good_Shepherd.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1821421543125577219129391456174327.jpg",
+    "source": "https://www.extstreet.com/The_Good_Shepherd.html",
+    "credit": "The Good Shepherd (2006) · Ext.Street",
+    "kind": "frame",
+    "alt": "Edward walks toward the building played by Grant’s Tomb."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/General_Grant_National_Memorial_New_York_November_2016_003.jpg/960px-General_Grant_National_Memorial_New_York_November_2016_003.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:General_Grant_National_Memorial_New_York_November_2016_003.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "King of Hearts · Wikimedia Commons",
+    "alt": "Grant's Tomb."
+  },
+  "credits": {
+    "cinematography": [
+      "Robert Richardson"
+    ],
+    "production": [
+      "Morgan Creek Productions",
+      "TriBeCa Productions",
+      "American Zoetrope"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Good_Shepherd_(film)"
+    ]
+  }
+}

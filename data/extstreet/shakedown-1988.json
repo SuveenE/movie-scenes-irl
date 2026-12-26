@@ -1,0 +1,47 @@
+{
+  "id": "shakedown-1988",
+  "imdb": "tt0096087",
+  "film": "Shakedown",
+  "year": 1988,
+  "lat": 40.756111,
+  "lon": -73.987778,
+  "place": "New Amsterdam Theatre",
+  "city": "New York",
+  "country": "United States",
+  "scene": "A scramble above 42nd Street",
+  "description": "Marks clings to the frontage of the New Amsterdam Theatre amid the bright signs.",
+  "hint": "From the opposite sidewalk, frame the space between two marquees. Tilt up to remove most of the pavement.",
+  "analysis": "The lit signs compete with the small hanging figure. The burst of light at the right pulls attention toward his escape.",
+  "caution": "The signage has changed. Stay at street level.",
+  "source": "https://www.extstreet.com/Shakedown.html",
+  "cue": {
+    "time": "00:39:40",
+    "source": "https://www.extstreet.com/Shakedown.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2111128353541299482192.jpg",
+    "source": "https://www.extstreet.com/Shakedown.html",
+    "credit": "Shakedown (1988) · Ext.Street",
+    "kind": "frame",
+    "alt": "Marks clings to the frontage of the New Amsterdam Theatre amid the bright signs."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/New_Amsterdam_Theatre.jpg/960px-New_Amsterdam_Theatre.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_Amsterdam_Theatre.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Beyond My Ken · Wikimedia Commons",
+    "alt": "New Amsterdam Theatre."
+  },
+  "credits": {
+    "cinematography": [
+      "John Lindley"
+    ],
+    "production": [
+      "Shapiro-Glickenhaus Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shakedown_(1988_film)"
+    ]
+  }
+}

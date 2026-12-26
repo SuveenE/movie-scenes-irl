@@ -1,0 +1,47 @@
+{
+  "id": "invasion-of-the-body-snatchers-1978",
+  "imdb": "tt0077745",
+  "film": "Invasion of the Body Snatchers",
+  "year": 1978,
+  "lat": 37.7795,
+  "lon": -122.4176,
+  "place": "Civic Center Plaza",
+  "city": "San Francisco",
+  "country": "United States",
+  "scene": "The banjo player",
+  "description": "Matthew stops beside a musician in Civic Center Plaza.",
+  "hint": "From bench height, place a seated companion to the left with a second figure approaching from the right.",
+  "analysis": "The parked cars form a band behind the musician. His raised banjo neck points toward Matthew as he arrives.",
+  "caution": "City Hall marks the far side of the plaza.",
+  "source": "https://www.extstreet.com/Invasion_of_the_Body_Snatchers_(1978).html",
+  "cue": {
+    "time": "00:22:30",
+    "source": "https://www.extstreet.com/Invasion_of_the_Body_Snatchers_(1978).html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1072706076510989211271765422017449578939228931589284720873546934.jpg",
+    "source": "https://www.extstreet.com/Invasion_of_the_Body_Snatchers_(1978).html",
+    "credit": "Invasion of the Body Snatchers (1978) · Ext.Street",
+    "kind": "frame",
+    "alt": "Matthew stops beside a musician in Civic Center Plaza."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/San_Francisco_City_Hall_2.JPG/960px-San_Francisco_City_Hall_2.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall_2.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Sanfranman59 · Wikimedia Commons",
+    "alt": "Civic Center Plaza."
+  },
+  "credits": {
+    "cinematography": [
+      "Michael Chapman"
+    ],
+    "production": [
+      "Solofilm"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Invasion_of_the_Body_Snatchers_(1978_film)"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "national-lampoons-christmas-vacation-1989",
+  "imdb": "tt0097958",
+  "film": "National Lampoon's Christmas Vacation",
+  "year": 1989,
+  "lat": 41.883056,
+  "lon": -87.63,
+  "place": "Cook County Administration Building",
+  "city": "Chicago",
+  "country": "United States",
+  "scene": "Christmas at Clark’s office",
+  "description": "An enormous Christmas tree stands beside the office tower where Clark works.",
+  "hint": "From the plaza edge, tilt up until the windows fill the view. Leave room at the right for a tree or decoration.",
+  "analysis": "The taper of the tree breaks a rigid grid of windows. A few red lights give away the season before we go inside.",
+  "caution": "Holiday displays change.",
+  "source": "https://www.extstreet.com/Christmas_Vacation.html",
+  "cue": {
+    "time": "00:12:56",
+    "source": "https://www.extstreet.com/Christmas_Vacation.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1467721679756078742602300516086034.jpg",
+    "source": "https://www.extstreet.com/Christmas_Vacation.html",
+    "credit": "National Lampoon's Christmas Vacation (1989) · Ext.Street",
+    "kind": "frame",
+    "alt": "An enormous Christmas tree stands beside the office tower where Clark works."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Cook_County_Administration_Building_%289181641122%29_%281%29.jpg/960px-Cook_County_Administration_Building_%289181641122%29_%281%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cook_County_Administration_Building_(9181641122)_(1).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Ken Lund from Reno, Nevada, USA · Wikimedia Commons",
+    "alt": "Cook County Administration Building."
+  },
+  "credits": {
+    "cinematography": [
+      "Thomas Ackerman"
+    ],
+    "production": [
+      "Warner Bros.",
+      "Hughes Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/National_Lampoon's_Christmas_Vacation"
+    ]
+  }
+}

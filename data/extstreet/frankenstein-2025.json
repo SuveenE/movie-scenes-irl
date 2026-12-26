@@ -1,0 +1,49 @@
+{
+  "id": "frankenstein-2025",
+  "imdb": "tt1312221",
+  "film": "Frankenstein",
+  "year": 2025,
+  "lat": 55.9963,
+  "lon": -2.8801,
+  "place": "Gosford House",
+  "city": "Longniddry",
+  "country": "United Kingdom",
+  "scene": "The Frankenstein estate",
+  "description": "The family estate comes into view across the lawns of Gosford House.",
+  "hint": "From an open visitor route, angle across the steps and let the lawn fill the lower right. Leave space for a bank of clouds.",
+  "analysis": "Dark clouds mirror the mass of stone on the left. The figures on the steps look small under both.",
+  "caution": "Visit only on published open days or with permission.",
+  "source": "https://www.extstreet.com/Frankenstein_(2025).html",
+  "cue": {
+    "time": "00:10:37",
+    "source": "https://www.extstreet.com/Frankenstein_(2025).html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/47633081215750489427250779693055565.jpg",
+    "source": "https://www.extstreet.com/Frankenstein_(2025).html",
+    "credit": "Frankenstein (2025) · Ext.Street",
+    "kind": "frame",
+    "alt": "The family estate comes into view across the lawns of Gosford House."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Gosford_House%2C_near_Longniddry%2C_East_Lothian%2C_Scotland-16Oct2011.jpg/960px-Gosford_House%2C_near_Longniddry%2C_East_Lothian%2C_Scotland-16Oct2011.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gosford_House,_near_Longniddry,_East_Lothian,_Scotland-16Oct2011.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Magnus Hagdorn · Wikimedia Commons",
+    "alt": "Gosford House."
+  },
+  "credits": {
+    "cinematography": [
+      "Dan Laustsen"
+    ],
+    "production": [
+      "Double Dare You",
+      "Demilo Films",
+      "Bluegrass 7"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frankenstein_(2025_film)"
+    ]
+  }
+}

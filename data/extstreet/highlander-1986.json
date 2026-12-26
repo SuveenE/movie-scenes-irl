@@ -1,0 +1,47 @@
+{
+  "id": "highlander-1986",
+  "imdb": "tt0091203",
+  "film": "Highlander",
+  "year": 1986,
+  "lat": 57.274028,
+  "lon": -5.516111,
+  "place": "Eilean Donan Castle",
+  "city": "Dornie",
+  "country": "United Kingdom",
+  "scene": "The MacLeod village",
+  "description": "The clan gathers beneath Eilean Donan Castle in the Highlands.",
+  "hint": "From the mainland approach, leave the castle small at upper left and give the foreground to a pair of walkers.",
+  "analysis": "The crowd stretches from the two nearest figures toward the hazy castle. Its silhouette ties the village to the water beyond.",
+  "source": "https://www.extstreet.com/Highlander.html",
+  "cue": {
+    "time": "00:11:20",
+    "source": "https://www.extstreet.com/Highlander.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1843473181503778106377.jpg",
+    "source": "https://www.extstreet.com/Highlander.html",
+    "credit": "Highlander (1986) · Ext.Street",
+    "kind": "frame",
+    "alt": "The clan gathers beneath Eilean Donan Castle in the Highlands."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Eilean_Donan_Castle%2C_Scotland_-_Jan_2011.jpg/960px-Eilean_Donan_Castle%2C_Scotland_-_Jan_2011.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Eilean_Donan_Castle,_Scotland_-_Jan_2011.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Diliff · Wikimedia Commons",
+    "alt": "Eilean Donan."
+  },
+  "credits": {
+    "cinematography": [
+      "Gerry Fisher"
+    ],
+    "production": [
+      "Highlander Productions",
+      "Davis-Panzer Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Highlander_(film)"
+    ]
+  }
+}

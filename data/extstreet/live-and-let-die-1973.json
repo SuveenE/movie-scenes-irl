@@ -1,0 +1,47 @@
+{
+  "id": "live-and-let-die-1973",
+  "imdb": "tt0070328",
+  "film": "Live and Let Die",
+  "year": 1973,
+  "lat": 30.29067,
+  "lon": -89.82456,
+  "place": "Camp Salmen Nature Park",
+  "city": "Slidell",
+  "country": "United States",
+  "scene": "A wedding interrupted",
+  "description": "A speedboat bursts into an outdoor wedding beside Bayou Liberty.",
+  "hint": "Look across a lawn with a low branch in the top left. Leave a broad gap between two groups of friends.",
+  "analysis": "Dark strands of moss hang above the bright table linen. The empty center leaves a clear path for the interruption.",
+  "caution": "The location photo shows a building on the grounds. The precise lawn is uncertain.",
+  "source": "https://www.extstreet.com/Live_and_Let_Die.html",
+  "cue": {
+    "time": "01:35:30",
+    "source": "https://www.extstreet.com/Live_and_Let_Die.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/53416291251704341541733638944192.jpg",
+    "source": "https://www.extstreet.com/Live_and_Let_Die.html",
+    "credit": "Live and Let Die (1973) · Ext.Street",
+    "kind": "frame",
+    "alt": "A speedboat bursts into an outdoor wedding beside Bayou Liberty."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Camp_Salmen_2004.JPG/960px-Camp_Salmen_2004.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Camp_Salmen_2004.JPG",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Jennifer Hart Bushnell, St. Tammany Parish Government · Wikimedia Commons",
+    "alt": "Camp Salmen House."
+  },
+  "credits": {
+    "cinematography": [
+      "Ted Moore"
+    ],
+    "production": [
+      "Eon Productions Limited"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Live_and_Let_Die_(film)"
+    ]
+  }
+}

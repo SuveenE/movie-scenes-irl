@@ -1,0 +1,51 @@
+{
+  "id": "la-haine-1995",
+  "film": "La Haine",
+  "year": 1995,
+  "imdb": "tt0113247",
+  "place": "Place René-Cassin",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.863078,
+  "lon": 2.345277,
+  "source": "https://www.extstreet.com/La_Haine.html",
+  "scene": "Beside the stone hand",
+  "description": "At Les Halles the friends pass Écoute, Henri de Miller’s sculpture of a head resting against a hand.",
+  "analysis": "The low light picks out separate ridges on each finger. A person standing against the hand seems small enough to fit inside it.",
+  "hint": "Stand on the hand side of the sculpture. Frame a companion in profile against the fingers, cropping out the church and most of the paving.",
+  "cue": {
+    "time": "01:31:25",
+    "source": "https://www.extstreet.com/La_Haine.html",
+    "note": "Ext.Street’s frame timing."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/62355211304721432159.jpg",
+    "source": "https://www.extstreet.com/La_Haine.html",
+    "kind": "frame",
+    "credit": "La Haine (1995) via Ext.Street",
+    "alt": "A man stands in profile before the enormous stone fingers of Écoute at night."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Steustache.jpg/960px-Steustache.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Steustache.jpg",
+    "credit": "Edal Anton Lefterov · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "Place René-Cassin and the Écoute sculpture below the church of Saint-Eustache.",
+    "note": "The wider view shows the sculpture in its square. Sculpture by Henri de Miller."
+  },
+  "credits": {
+    "cinematography": [
+      "Pierre Aïm"
+    ],
+    "production": [
+      "Les Productions Lazennec",
+      "Le Studio Canal+",
+      "La Sept Cinéma",
+      "Kasso Inc. Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/La_Haine"
+    ]
+  }
+}

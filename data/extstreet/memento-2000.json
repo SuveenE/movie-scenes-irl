@@ -1,0 +1,51 @@
+{
+  "id": "memento-2000",
+  "film": "Memento",
+  "year": 2000,
+  "imdb": "tt0209144",
+  "place": "The Blue Room",
+  "city": "Burbank",
+  "country": "United States",
+  "lat": 34.17485,
+  "lon": -118.30017,
+  "source": "https://www.extstreet.com/Memento.html",
+  "scene": "Natalie behind the bar",
+  "description": "Leonard visits the bar where Natalie works. The Blue Room in Burbank supplied its dark interior.",
+  "analysis": "Two dark curves of chair backs fill the foreground. A patch of blue behind the counter draws the eye through the gap to Natalie.",
+  "hint": "With permission, set the lens at seated eye level beyond the backs of two stools. Leave the blue light on the left and put a companion just right of center.",
+  "cue": {
+    "time": "01:23:57",
+    "source": "https://www.extstreet.com/Memento.html",
+    "note": "Ext.Street’s frame timing."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2042206371423703717.jpg",
+    "source": "https://www.extstreet.com/Memento.html",
+    "kind": "frame",
+    "credit": "Memento (2000) via Ext.Street",
+    "alt": "Natalie stands behind the bar beyond two dark chair backs and a lit blue display."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Burbank_mountain_view_2015-01-18.jpg/960px-Burbank_mountain_view_2015-01-18.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Burbank_mountain_view_2015-01-18.jpg",
+    "credit": "Junkyardsparkle · Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "San Fernando Road in Burbank with a low mountain ridge behind the shops.",
+    "note": "Neighborhood view about 110 meters from the Blue Room. The bar and its interior are outside this photograph."
+  },
+  "caution": "Ask the venue before taking photographs inside.",
+  "reference": "https://visitburbank.com/film-tv-burbank-locations/",
+  "credits": {
+    "cinematography": [
+      "Wally Pfister"
+    ],
+    "production": [
+      "Summit Entertainment",
+      "Team Todd"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Memento_(film)"
+    ]
+  }
+}

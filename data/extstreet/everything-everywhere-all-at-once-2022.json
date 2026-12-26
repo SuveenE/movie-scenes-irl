@@ -1,0 +1,51 @@
+{
+  "id": "everything-everywhere-all-at-once-2022",
+  "imdb": "tt6710474",
+  "film": "Everything Everywhere All at Once",
+  "year": 2022,
+  "lat": 34.046389,
+  "lon": -118.2525,
+  "place": "Los Angeles Theatre",
+  "city": "Los Angeles",
+  "country": "United States",
+  "scene": "The premiere",
+  "description": "Evelyn faces a crowd inside the Los Angeles Theatre.",
+  "hint": "At a permitted event, stand behind a companion and center the lobby lights above their shoulders.",
+  "analysis": "The flashbulbs and paired lamps surround the dark figure in the foreground. We see the crowd through a guest’s eyes.",
+  "caution": "The street photo shows the marquee. Interior access depends on the event.",
+  "source": "https://www.extstreet.com/Everything_Everywhere_All_At_Once.html",
+  "cue": {
+    "time": "00:51:11",
+    "source": "https://www.extstreet.com/Everything_Everywhere_All_At_Once.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1104593805660211583819388092044112789503999257170650165390.jpg",
+    "source": "https://www.extstreet.com/Everything_Everywhere_All_At_Once.html",
+    "credit": "Everything Everywhere All at Once (2022) · Ext.Street",
+    "kind": "frame",
+    "alt": "Evelyn faces a crowd inside the Los Angeles Theatre."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Los_Angeles_Theater_on_Broadway%2C_Los_Angeles.JPG/960px-Los_Angeles_Theater_on_Broadway%2C_Los_Angeles.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Theater_on_Broadway,_Los_Angeles.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Los Angeles · Wikimedia Commons",
+    "alt": "Los Angeles Theatre."
+  },
+  "credits": {
+    "cinematography": [
+      "Larkin Seiple"
+    ],
+    "production": [
+      "A24",
+      "Gozie AGBO",
+      "Ley Line Entertainment",
+      "Year of the Rat",
+      "IAC Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Everything_Everywhere_All_at_Once"
+    ]
+  }
+}

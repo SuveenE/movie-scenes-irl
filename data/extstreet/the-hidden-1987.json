@@ -1,0 +1,48 @@
+{
+  "id": "the-hidden-1987",
+  "imdb": "tt0093185",
+  "film": "The Hidden",
+  "year": 1987,
+  "lat": 34.058611,
+  "lon": -118.2775,
+  "place": "MacArthur Park",
+  "city": "Los Angeles",
+  "country": "United States",
+  "scene": "A chase across the park",
+  "description": "A pursuit cuts through the lawns of MacArthur Park.",
+  "hint": "Aim down a broad path from the edge of the grass. Place the palms to one side and the curve in the distance.",
+  "analysis": "The path widens abruptly toward the lens, making an approaching vehicle seem to gather speed.",
+  "caution": "Recreate the perspective on foot.",
+  "source": "https://www.extstreet.com/The_Hidden.html",
+  "cue": {
+    "time": "00:04:43",
+    "source": "https://www.extstreet.com/The_Hidden.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2135585298820475316711.jpg",
+    "source": "https://www.extstreet.com/The_Hidden.html",
+    "credit": "The Hidden (1987) · Ext.Street",
+    "kind": "frame",
+    "alt": "A pursuit cuts through the lawns of MacArthur Park."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Macarthur_Park.jpg/960px-Macarthur_Park.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Macarthur_Park.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Wurzeller at English Wikipedia · Wikimedia Commons",
+    "alt": "MacArthur Park."
+  },
+  "credits": {
+    "cinematography": [
+      "Jacques Haitkin"
+    ],
+    "production": [
+      "Heron Communications, Inc.",
+      "Mega Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hidden_(1987_film)"
+    ]
+  }
+}

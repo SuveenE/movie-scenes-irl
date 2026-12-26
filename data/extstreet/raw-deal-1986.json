@@ -1,0 +1,47 @@
+{
+  "id": "raw-deal-1986",
+  "imdb": "tt0091828",
+  "film": "Raw Deal",
+  "year": 1986,
+  "lat": 41.891389,
+  "lon": -87.599722,
+  "place": "Navy Pier",
+  "city": "Chicago",
+  "country": "United States",
+  "scene": "The pier chase",
+  "description": "A car speeds past the brick buildings on Navy Pier.",
+  "hint": "On foot, look along the broad promenade with the building at left and a strip of lake beyond.",
+  "analysis": "The empty paving and flagpoles make the approaching car easy to pick out. There is almost nothing between it and the water.",
+  "caution": "The pier has changed extensively since filming.",
+  "source": "https://www.extstreet.com/Raw_Deal.html",
+  "cue": {
+    "time": "01:12:49",
+    "source": "https://www.extstreet.com/Raw_Deal.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/67151413228305916733.jpg",
+    "source": "https://www.extstreet.com/Raw_Deal.html",
+    "credit": "Raw Deal (1986) · Ext.Street",
+    "kind": "frame",
+    "alt": "A car speeds past the brick buildings on Navy Pier."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Navy_Pier_1190x1585_%28cropped%29.jpg/960px-Navy_Pier_1190x1585_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Navy_Pier_1190x1585_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Hbodine · Wikimedia Commons",
+    "alt": "Navy Pier."
+  },
+  "credits": {
+    "cinematography": [
+      "Alex Thomson"
+    ],
+    "production": [
+      "International Film Corporation"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raw_Deal_(1986_film)"
+    ]
+  }
+}

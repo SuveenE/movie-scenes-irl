@@ -1,0 +1,47 @@
+{
+  "id": "the-long-good-friday-1980",
+  "imdb": "tt0081070",
+  "film": "The Long Good Friday",
+  "year": 1980,
+  "lat": 51.5173,
+  "lon": -0.1774,
+  "place": "Paddington station",
+  "city": "London",
+  "country": "United Kingdom",
+  "scene": "The coffin arrives",
+  "description": "A train brings the coffin into Paddington beneath the arched roof.",
+  "hint": "From a permitted concourse viewpoint, follow the carriage roofs into the distance. Include the curve of the iron ribs.",
+  "analysis": "The parallel trains lead toward a bright patch at the far end. From this distance the passengers are hard to distinguish.",
+  "source": "https://www.extstreet.com/The_Long_Good_Friday.html",
+  "cue": {
+    "time": "00:06:20",
+    "source": "https://www.extstreet.com/The_Long_Good_Friday.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1750386211276614055133899801543666105.jpg",
+    "source": "https://www.extstreet.com/The_Long_Good_Friday.html",
+    "credit": "The Long Good Friday (1980) · Ext.Street",
+    "kind": "frame",
+    "alt": "A train brings the coffin into Paddington beneath the arched roof."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Paddington_Station_GWR.jpg/960px-Paddington_Station_GWR.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Paddington_Station_GWR.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Jeff Hitchcock · Wikimedia Commons",
+    "alt": "London Paddington station."
+  },
+  "credits": {
+    "cinematography": [
+      "Phil Méheux"
+    ],
+    "production": [
+      "Black Lion Films",
+      "Calendar Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Long_Good_Friday"
+    ]
+  }
+}
