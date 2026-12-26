@@ -40,7 +40,9 @@ Start with [*Rocky* (1976)](data/world/rocky-1976.json). On the [Philadelphia Mu
 
 ### Popular reshoots
 
-The [12 fan favorites](http://localhost:4173/#index?popular=1) link to visitor accounts, photographs or reporting on real recreations. Open **Index** and choose **Popular reshoots**. **Ease** estimates the effort needed to recreate the shot safely at the original location. A 5 takes little more than a phone. A 3 calls for planning, and a 1 means the original setup is unavailable or unsafe. [Full scale](CONTRIBUTING.md#rate-the-shot).
+The [12 fan favorites](http://localhost:4173/#index?popular=1) link to visitor accounts, photographs or reporting on real recreations. Open **Index** and choose **Popular reshoots**. **Ease of recreation** estimates the effort needed to recreate the shot safely at the original location. A 5 takes little more than a phone. A 3 calls for planning, and a 1 means the original setup is unavailable or unsafe. [Full scale](CONTRIBUTING.md#rate-the-shot).
+
+In the index, pick an exact score from 1 to 5 or choose the easy shots rated 4 or 5. Combine it with the film’s release decade, a place or a title. [Browse 1990s films rated 4/5](http://localhost:4173/#index?ease=4&decade=1990). The URL keeps the filters when you share it.
 
 | Shot | Ease | How to start |
 | --- | --- | --- |
