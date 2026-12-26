@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { ArrowLeft, ArrowRight, Crosshair, Minus, Plus, X } from 'lucide-react'
 import { search } from '../catalog'
+import { location, region } from './discovery'
 import type { Scene } from '../catalog'
 import { centered, cluster, globeProjection, renderMap } from './map'
 import type { Pin, View } from './map'
@@ -12,12 +13,33 @@ interface Props {
   choose: (scene: Scene) => void
 }
 
+function describePin(items: Scene[]) {
+  const first = items[0]
+  if (items.length === 1) return { title: location(first), detail: first.film }
+  const cities = [...new Set(items.map(region))]
+  const names = cities.length <= 3 ? cities : [...new Set(items.map(s => s.country))]
+  const places = names.slice(0, 8).join(' · ') + (names.length > 8 ? ' +' + (names.length - 8) + ' more' : '')
+  return { title: places, detail: items.length + ' scenes' }
+}
+
+function PinTip({ pin, size }: { pin: Pin; size: number }) {
+  const { title, detail } = describePin(pin.items)
+  const edge = Math.min(128, size / 2)
+  const left = Math.max(edge, Math.min(pin.x, size - edge))
+  const side = pin.y < size / 2 ? { top: pin.y + 22 } : { bottom: size - pin.y + 22 }
+  return <div role="tooltip" className="pin-tip" style={{ left, ...side }}>
+    <strong>{title}</strong>
+    <span>{detail}</span>
+  </div>
+}
+
 export default function Globe({ scenes, selected, choose }: Props) {
   const surface = useRef<HTMLCanvasElement>(null)
   const drag = useRef<{ id: number; x: number; y: number; base: View } | null>(null)
   const [turned, turn] = useState(false)
   const [size, setSize] = useState(0)
   const [view, update] = useState(() => centered(selected))
+  const [hover, setHover] = useState<Pin | null>(null)
   const [group, show] = useState<Pin | null>(null)
   const picker = useRef<HTMLDialogElement>(null)
   const [filter, setFilter] = useState('')
@@ -46,6 +68,14 @@ export default function Globe({ scenes, selected, choose }: Props) {
     }
   }, [group])
 
+  const tip = !group && hover && pins.includes(hover) ? hover : null
+  useEffect(() => {
+    if (!tip) return
+    const dismiss = (e: KeyboardEvent) => { if (e.key === 'Escape') setHover(null) }
+    window.addEventListener('keydown', dismiss)
+    return () => window.removeEventListener('keydown', dismiss)
+  }, [tip])
+
   const spin = (angle: number) => update(v => ({ ...v, lon: v.lon + angle / v.zoom }))
   const zoom = (factor: number) => update(v => ({ ...v, zoom: Math.max(1, Math.min(8, v.zoom * factor)) }))
 
@@ -53,6 +83,7 @@ export default function Globe({ scenes, selected, choose }: Props) {
     <div className="globe"
       onPointerDown={e => {
         if (!e.isPrimary || e.button !== 0) return
+        setHover(null)
         drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY, base: view }
       }}
       onPointerMove={e => {
@@ -82,14 +113,19 @@ export default function Globe({ scenes, selected, choose }: Props) {
         const scene = pin.items[0]
         const active = scene.id === selected.id
         const count = pin.items.length
-        const name = count > 1 ? `${count} scenes including ${scene.city}` : scene.film + ', ' + scene.city
+        const { title, detail } = describePin(pin.items)
         return <button key={scene.id} className={`map-pin${active ? ' selected' : ''}`}
-          title={name} aria-label={name} style={{ left: pin.x, top: pin.y }}
+          aria-label={title + ', ' + detail} style={{ left: pin.x, top: pin.y }}
+          onPointerEnter={e => { if (e.pointerType !== 'touch' && !drag.current) setHover(pin) }}
+          onPointerLeave={() => setHover(null)}
+          onFocus={() => { if (!drag.current) setHover(pin) }}
+          onBlur={() => setHover(null)}
           onClick={() => count > 1 ? show(pin) : choose(scene)}>
           <span className={count > 1 ? 'pin-count' : 'pin-dot'}>{count > 1 ? count : null}</span>
-          {active && pin.y > 52 && scene.city.length < (size < 400 ? 14 : 22) && <span className={pin.x > size * .63 ? 'callout flipped' : 'callout'}>{scene.city}</span>}
+          {active && !tip && pin.y > 52 && scene.city.length < (size < 400 ? 14 : 22) && <span className={pin.x > size * .63 ? 'callout flipped' : 'callout'}>{scene.city}</span>}
         </button>
       })}
+      {tip && <PinTip pin={tip} size={size} />}
     </div>
     <div className="map-controls">
       <button aria-label="Rotate west" onClick={() => spin(-30)}><ArrowLeft /></button>
@@ -101,7 +137,7 @@ export default function Globe({ scenes, selected, choose }: Props) {
     <dialog className="sheet" ref={picker} onClose={() => { show(null); setFilter('') }} aria-label="Choose a scene">
       <div className="sheet-tools">
         <div className="sheet-heading"><h2>Scenes in this area</h2><button aria-label="Close" onClick={() => picker.current?.close()}><X /></button></div>
-        {group && group.items.length > 6 && <div className="finder">
+        {group && group.items.length > 4 && <div className="finder">
           <input aria-label="Filter this area" placeholder="Search films or places" value={filter} onChange={e => setFilter(e.target.value)} />
           <output aria-label="Matching scenes">{listed.length} / {group.items.length}</output>
         </div>}
@@ -111,7 +147,7 @@ export default function Globe({ scenes, selected, choose }: Props) {
         picker.current?.close()
         choose(item)
       }}>
-        <strong>{item.film} <small>{item.year}</small></strong><span>{item.place} · {item.city}</span>
+        <strong>{item.film} <small>{item.year}</small></strong><span>{location(item)}</span>
       </button>)}
     </dialog>
   </div>
