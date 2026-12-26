@@ -28,7 +28,7 @@ function Reference({ scene, focused, focus }: { scene: Scene; focused: number; f
     <div className="print">
       <Media scene={scene} />
       {frame?.anchors.map(({x, y, label}, i) => <button
-        className="target" key={i} aria-label={label} aria-pressed={focused === i}
+        className={`target${x < .18 ? ' on-left' : ''}${y < .28 ? ' at-top' : ''}`} key={i} aria-label={label} aria-pressed={focused === i}
         style={{left: 100 * x + '%', top: 100 * y + '%'}} onClick={() => focus(i)}>
         <span>{i + 1}</span>
       </button>)}
