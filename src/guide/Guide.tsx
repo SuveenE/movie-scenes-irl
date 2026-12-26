@@ -2,7 +2,7 @@ import { ArrowLeft, ArrowUpRight } from 'lucide-react'
 import { globeLink, location } from '../atlas/discovery'
 import { BookmarkButton } from '../atlas/Explore'
 import type { Selection } from '../atlas/Explore'
-import { Media, mediaLabel } from '../atlas/Media'
+import { Credit, Media, mediaLabel } from '../atlas/Media'
 
 export function Guide(props: Selection) {
   const {scene} = props
@@ -11,7 +11,7 @@ export function Guide(props: Selection) {
     <h1>{scene.film} <span className="year">{scene.year}</span></h1>
     <p>{location(scene)}</p>
     <Media scene={scene} />
-    <span>{mediaLabel(scene)}</span>
+    <div className="metadata"><span>{mediaLabel(scene)}</span><Credit scene={scene} /></div>
     <h2>{scene.scene}</h2>
     <p>{scene.description}</p>
     <p>{scene.hint}</p>

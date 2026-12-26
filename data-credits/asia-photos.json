@@ -1,0 +1,76 @@
+{
+  "crazy-rich-asians": {
+    "file": "crazy-rich-asians.webp",
+    "alt": "Tables beneath strings of flags at Newton Food Centre",
+    "credit": "Kbseah",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Newton_Food_Centre_central_courtyard.jpg"
+  },
+  "equals": {
+    "file": "equals.webp",
+    "alt": "The curved timber ribs of Henderson Waves above the trees",
+    "credit": "Schristia",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Henderson_Waves%2C_Singapore.jpg"
+  },
+  "hitman-agent-47": {
+    "file": "hitman-agent-47.webp",
+    "alt": "The OCBC Skyway between the Supertrees at Gardens by the Bay",
+    "credit": "Allie Caulfield",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:OCBC_Skyway%2C_Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120617.jpg"
+  },
+  "indiana-jones-and-the-temple-of-doom": {
+    "file": "indiana-jones-and-the-temple-of-doom.webp",
+    "area": true,
+    "alt": "A rocky ridge above the clouds in the Hanthana hills south of Kandy",
+    "credit": "Thisara Chathuranga",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%B7%80%E0%B6%BB%E0%B7%8A%E0%B7%81%E0%B7%8F%E0%B6%B4%E0%B6%AD%E0%B6%B1%E0%B6%BA%E0%B6%9A_%E0%B6%85%E0%B7%80%E0%B7%83%E0%B7%8F%E0%B6%B1%E0%B6%BA%E0%B7%9A_%E0%B7%84%E0%B6%B1%E0%B7%8A%E0%B6%AD%E0%B7%8F%E0%B6%B1_%E0%B6%9A%E0%B6%AF%E0%B7%94_%E0%B6%B8%E0%B7%94%E0%B6%AF%E0%B7%94%E0%B6%B1_%E0%B6%AF%E0%B7%92%E0%B7%83%E0%B7%8A%E0%B7%80%E0%B6%B1_%E0%B6%85%E0%B6%BA%E0%B7%94%E0%B6%BB%E0%B7%94.jpg"
+  },
+  "krrish": {
+    "file": "krrish.webp",
+    "alt": "Visitors beneath trees at the Singapore Zoo entrance in 2010",
+    "credit": "Drew",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Zoo_entrance-15Feb2010.jpg"
+  },
+  "the-bridge-on-the-river-kwai": {
+    "file": "the-bridge-on-the-river-kwai.webp",
+    "alt": "The pool beside the Mount Lavinia Hotel’s white colonnade",
+    "credit": "dronepicr",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Lavinia_Hotel_Sri_Lanka_%2830039549556%29.jpg"
+  },
+  "the-hangover-part-ii": {
+    "file": "the-hangover-part-ii.webp",
+    "alt": "The golden dome and stairs at Sirocco above Bangkok at sunset",
+    "credit": "César García Pont",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Dome_Bangkok.jpg"
+  },
+  "the-second-jungle-book": {
+    "file": "the-second-jungle-book.webp",
+    "alt": "Sunlight between the trees at Udawattakele Sanctuary",
+    "credit": "Hasindu2008",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Udawattakele_Kandy.JPG"
+  },
+  "water": {
+    "file": "water.webp",
+    "area": true,
+    "alt": "A green locomotive on the tracks near Maradana station in Colombo",
+    "credit": "Rehman A. and Azeez A.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:UG-LK_Photowalk_-_Colombo_Railways_-_2017-03-09_%283%29.jpg"
+  }
+}

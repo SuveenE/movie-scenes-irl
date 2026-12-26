@@ -28,6 +28,7 @@ export function Index({ saved, onlySaved, query, change }: Props) {
     <ul className="results">
       {results.map(s => <li key={s.id}>
         <a href={sceneLink(s)}>
+          <span className="thumb">{(s.frame || s.photo) && <img loading="lazy" alt="" src={s.frame ? '/frames/' + s.frame.file : '/places/' + s.photo?.file} />}</span>
           <span><strong>{s.film}</strong> <small>{s.year}</small> {saved.has(s.id) && <Bookmark size={14} fill="currentColor" aria-label="Saved" />}</span>
           <span>{location(s)}</span>
           <ArrowUpRight />
