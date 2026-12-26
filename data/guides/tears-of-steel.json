@@ -1,0 +1,41 @@
+{
+  "id": "tears-of-steel",
+  "film": "Tears of Steel",
+  "year": 2012,
+  "place": "Reguliersgracht bridge",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "lat": 52.36178,
+  "lon": 4.89607,
+  "scene": "The bridge conversation",
+  "description": "Thom and Celia face each other by the canal. The curve of the iron railing frames the gap between them.",
+  "source": "https://www.quollism.com/b/archives/2105",
+  "reference": "https://polyhaven.com/a/tears_of_steel_bridge",
+  "imdb": "tt2285752",
+  "hint": "Frame the two people on opposite sides of the central post. Leave the canal visible between them.",
+  "caution": "The pin marks a likely bridge near Prinsengracht. The camera position still needs a local check. Keep the crossing clear.",
+  "frame": {
+    "file": "tears-of-steel.webp",
+    "sha256": "24acb22f4921e0f3d708c1072cb176f9f3be83889b44721e711f65e47c05e41b",
+    "alt": "Two people facing each other at a canal railing, with a post in the middle and trees behind them.",
+    "source": "https://media.xiph.org/tearsofsteel/tearsofsteel-1080-png/graded_edit_final_00961.png",
+    "credit": "(CC) Blender Foundation | mango.blender.org",
+    "license": "https://creativecommons.org/licenses/by/3.0/",
+    "edition": "Xiph, frame 961 at 24 fps",
+    "time": "00:00:40",
+    "anchors": [
+      {
+        "x": 0.502,
+        "y": 0.605,
+        "label": "Center the middle post",
+        "instruction": "Hold the phone horizontally. Place the post cap in the center, about 60% down the frame."
+      },
+      {
+        "x": 0.898,
+        "y": 0.554,
+        "label": "Check the right edge",
+        "instruction": "Leave a tenth of the frame beyond the next post. Its cap should sit a little higher."
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "movie-scenes-irl",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.tsx",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "catalog": "node tools/catalog.mjs",
+    "start": "npm run catalog && expo start --web",
+    "build": "npm run catalog && expo export --platform web",
+    "typecheck": "npm run catalog && tsc --noEmit",
+    "test": "node --experimental-strip-types --test",
+    "check": "npm run typecheck && npm test && npm run build",
+    "preview": "serve dist -l 4173"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~55.0.12",
+    "d3-geo": "^3.1.1",
+    "expo": "~55.0.32",
+    "lucide-react": "^0.577.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-native": "0.83.10",
+    "react-native-web": "^0.21.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "^3.1.0",
+    "@types/react": "~19.2.2",
+    "@types/react-dom": "~19.2.0",
+    "serve": "^14.2.4",
+    "typescript": "~5.9.2"
+  },
+  "type": "module"
+}
