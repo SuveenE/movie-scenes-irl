@@ -1,0 +1,49 @@
+{
+  "id": "hereafter-2010",
+  "film": "Hereafter",
+  "year": 2010,
+  "imdb": "tt1212419",
+  "credits": {
+    "cinematography": [
+      "Tom Stern"
+    ],
+    "production": [
+      "The Kennedy/Marshall Company",
+      "Malpaso Productions",
+      "Amblin Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereafter_(film)"
+    ]
+  },
+  "city": "San Francisco",
+  "country": "United States",
+  "place": "Crissy Field, Presidio",
+  "lat": 37.8082,
+  "lon": -122.4691,
+  "source": "https://www.reelstreets.com/films/hereafter/#tab-one-13",
+  "scene": "A conversation by the bay",
+  "description": "Two men sit with their backs to the camera at a picnic table. The Golden Gate Bridge stretches across the bay behind the grass.",
+  "analysis": "The backs of the men form a small dark shape on the left. A sweep of green space leads away from them to the distant red towers.",
+  "hint": "On the Crissy Field waterfront, face west towards the bridge. Frame two friends at a picnic table on the left, well below the first tower. Include a strip of bay on the right.",
+  "ease": 4,
+  "angle": "different",
+  "caution": "Leave the waterfront path clear for walkers and cyclists.",
+  "reference": "https://www.imdb.com/title/tt1212419/locations/?item=lc1284383",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_dpi3kwck1f04/i/2389_d3svrs_650.jpg",
+    "source": "https://genery.io/title/hereafter-2010",
+    "credit": "Hereafter (2010) · Genery",
+    "kind": "frame",
+    "alt": "Two men sit with their backs to the camera at a picnic table. The Golden Gate Bridge stretches across the bay behind the grass."
+  },
+  "placeView": {
+    "credit": "Frank Schulenburg · Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Golden_Gate_Bridge_as_seen_from_Battery_East.jpg/960px-Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "An angled view of the Golden Gate Bridge from Battery East with its south tower in the foreground.",
+    "note": "The photo helps identify the near tower. The movie looks up at it from the waterfront. The pin is a starting point along the field, not the exact table."
+  }
+}

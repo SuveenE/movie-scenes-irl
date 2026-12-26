@@ -1,0 +1,52 @@
+{
+  "id": "babel-2006",
+  "film": "Babel",
+  "year": 2006,
+  "imdb": "tt0449467",
+  "credits": {
+    "cinematography": [
+      "Rodrigo Prieto"
+    ],
+    "production": [
+      "Paramount Vantage",
+      "Anonymous Content",
+      "Zeta Film",
+      "Central Films",
+      "StudioCanal",
+      "Media Rights Capital"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Babel_(2006_film)"
+    ]
+  },
+  "country": "Japan",
+  "city": "Tokyo",
+  "place": "Shinjuku Ō-Guard, Yasukuni-dori",
+  "lat": 35.693546,
+  "lon": 139.699842,
+  "scene": "A train crosses Shinjuku",
+  "description": "A silver train passes above the crossing at Shinjuku Ō-Guard, with a red billboard and an east exit road sign above it.",
+  "analysis": "The green girder divides the view into three bands of movement. Walkers cross underneath it, the train passes above them, and a dense stack of signs fills the upper half.",
+  "hint": "From the public sidewalk west of the railway, face east along Yasukuni-dori toward the overpass. Line up the large red sign on the left and the green steelwork in the lower third. Keep the phone still and wait for a passing train.",
+  "caution": "Stay well back from crossing queues. Use the sidewalk throughout and avoid isolating strangers in close-up.",
+  "ease": 5,
+  "angle": "aligned",
+  "source": "https://tokyofox.net/2011/12/02/tokyo-filming-locations-pt-iv-babel-updated/",
+  "reference": "https://nabephoto.jp/map/en/spot/shinjuku-o-guard/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_levskkgep6be/i/3910_dcrq64_650.jpg",
+    "source": "https://genery.io/title/babel-2006",
+    "credit": "Babel (2006) · Genery",
+    "kind": "frame",
+    "alt": "A silver train passes above the crossing at Shinjuku Ō-Guard, with a red billboard and an east exit road sign above it."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Shinjuku_%C5%8Cgard_-01.jpg/500px-Shinjuku_%C5%8Cgard_-01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shinjuku_%C5%8Cgard_-01.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "Aimaimyi · Wikimedia Commons",
+    "alt": "Shinjuku Ō-Guard with a green railway bridge, a broad crossing and a red billboard on the far side.",
+    "note": "The train, traffic signals and advertisements change. Both cameras face the same side of the green girders, with the large red sign above the left end."
+  }
+}

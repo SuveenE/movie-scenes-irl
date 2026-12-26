@@ -1,0 +1,44 @@
+{
+  "id": "the-400-blows-1959",
+  "film": "The 400 Blows",
+  "year": 1959,
+  "imdb": "tt0053198",
+  "credits": {
+    "cinematography": [
+      "Henri Decaë"
+    ],
+    "production": [
+      "Les Films du Carrosse"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_400_Blows"
+    ]
+  },
+  "city": "Villers-sur-Mer",
+  "country": "France",
+  "place": "Villers-sur-Mer beach, towards the Vaches Noires cliffs",
+  "lat": 49.32323,
+  "lon": -0.00603,
+  "scene": "Antoine reaches the sea",
+  "description": "Antoine runs across the wet sand at Villers-sur-Mer with a dark headland sloping down behind him.",
+  "analysis": "The camera follows him sideways, keeping his head above the dark line of the beach. The empty sand ahead gives his next step somewhere to land.",
+  "hint": "At low tide on the open town beach, face along the coast with the headland on the left. Have a friend jog across the frame towards the right. Hold the camera level, follow their pace and take a short burst mid-stride. Try a wide black-and-white crop.",
+  "caution": "Check local tides and barriers. Stay on the open public beach far from the cliffs and the water’s edge.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://www.bfi.org.uk/features/400-blows-francois-truffaut-locations",
+  "still": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2022-01/les-quatre-cents-coups-1959-location-still-16.jpg/600x0/les-quatre-cents-coups-1959-location-still-16.jpg",
+    "source": "https://www.bfi.org.uk/features/400-blows-francois-truffaut-locations",
+    "credit": "The 400 Blows (1959) · British Film Institute",
+    "kind": "frame",
+    "alt": "Antoine runs across the wet sand at Villers-sur-Mer with a dark headland sloping down behind him."
+  },
+  "placeView": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2022-01/les-quatre-cents-coups-1959-location-photo-16.jpeg/600x0/les-quatre-cents-coups-1959-location-photo-16.jpeg",
+    "source": "https://www.bfi.org.uk/features/400-blows-francois-truffaut-locations",
+    "credit": "Adam Scovell · British Film Institute, Then and now",
+    "alt": "Wet sand reflects the sky as the headland slopes down towards the sea at Villers-sur-Mer.",
+    "note": "Both views look down the beach towards the Vaches Noires. Use the line where the slope meets the sea to set the horizon."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "death-in-venice-1971",
+  "film": "Death in Venice",
+  "year": 1971,
+  "imdb": "tt0067445",
+  "credits": {
+    "cinematography": [
+      "Pasqualino De Santis"
+    ],
+    "production": [
+      "Alfa Cinematografica",
+      "PECF"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Death_in_Venice_(film)"
+    ]
+  },
+  "city": "Venice",
+  "country": "Italy",
+  "place": "Punta della Dogana and Santa Maria della Salute",
+  "lat": 45.431,
+  "lon": 12.336,
+  "source": "https://www.movie-locations.com/movies/d/Death-In-Venice.php",
+  "scene": "The approach across the lagoon",
+  "description": "Under a pink sky, the domes of Santa Maria della Salute rise behind the low wedge of the Dogana. A small boat passes the tip of the point.",
+  "analysis": "The long roofline rises one step at a time towards the domes. A narrow band of water under the buildings makes the boat look especially small.",
+  "hint": "Face the Dogana from the waterfront on San Giorgio Maggiore or from a passenger boat crossing the basin. Frame the small tower at the right and keep both domes clear of the top edge.",
+  "ease": 3,
+  "angle": "different",
+  "caution": "The pin marks the point in the frame. Use a public waterfront or a scheduled boat and keep clear of landing stages.",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_btrw4vsoamlp/i/441_norlfn_650.jpg",
+    "source": "https://genery.io/title/death-in-venice-1971",
+    "credit": "Death in Venice (1971) · Genery",
+    "kind": "frame",
+    "alt": "Under a pink sky, the domes of Santa Maria della Salute rise behind the low wedge of the Dogana. A small boat passes the tip of the point."
+  },
+  "placeView": {
+    "credit": "Jean-Pol GRANDMONT · Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:0_Venise,_Canal_della_Giudecca,_Dogana,_Santa._Maria_della_Salute_et_Canal_Grande.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/0_Venise%2C_Canal_della_Giudecca%2C_Dogana%2C_Santa._Maria_della_Salute_et_Canal_Grande.JPG/960px-0_Venise%2C_Canal_della_Giudecca%2C_Dogana%2C_Santa._Maria_della_Salute_et_Canal_Grande.JPG",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "The Dogana at the tip of the island and the white domes of the Salute beyond it, seen from higher up.",
+    "note": "The photograph shows the point from above. The film comes down to water level, giving the domes much more sky."
+  }
+}

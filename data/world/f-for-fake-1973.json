@@ -1,0 +1,52 @@
+{
+  "id": "f-for-fake-1973",
+  "film": "F for Fake",
+  "year": 1973,
+  "imdb": "tt0072962",
+  "credits": {
+    "cinematography": [
+      "François Reichenbach",
+      "Gary Graver"
+    ],
+    "production": [
+      "Films de l’Astrophore",
+      "SACI",
+      "Janus Film und Fernsehen"
+    ],
+    "sources": [
+      "https://bfidatadigipres.github.io/big%20screen%20classics/2024/07/22/f-for-fake/",
+      "https://en.wikipedia.org/wiki/F_for_Fake"
+    ]
+  },
+  "country": "France",
+  "city": "Paris",
+  "place": "Gare d'Austerlitz",
+  "lat": 48.84222222,
+  "lon": 2.36583333,
+  "scene": "A trick at the station",
+  "description": "A lone figure walks along the platform beneath the enormous glass roof at the Gare d’Austerlitz.",
+  "analysis": "The roof is bright enough to turn the near column almost black. Between the column and the train, a tiny patch of light makes the walker the easiest thing to spot.",
+  "hint": "In the public concourse, look along the roof towards its glazed end. Let a dark upright occupy the right third and tilt up to include two strips of skylight. Keep a friend small and low on the left.",
+  "caution": "Stay in authorised passenger areas, follow station signs and avoid the platform edge. Construction screens may interrupt this view.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://metatake.net/film/locations/f-for-fake-1973",
+  "metatake": "f-for-fake-1973",
+  "reference": "https://www.framerated.co.uk/f-for-fake-1973/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_utk44t151xnd/i/144_qku9pc_650.jpg",
+    "source": "https://genery.io/title/f-for-fake-1973",
+    "credit": "F for Fake (1973) · Genery",
+    "kind": "frame",
+    "alt": "A lone figure walks along the platform beneath the enormous glass roof at the Gare d’Austerlitz."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Gare_Austerlitz_voies.JPG/500px-Gare_Austerlitz_voies.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Gare_Austerlitz_voies.JPG",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "credit": "Vincent BABILOTTE · Wikimedia Commons",
+    "alt": "The glass and iron roof of the Gare d’Austerlitz above tracks and platforms in Paris.",
+    "note": "Both views look toward the bright triangular end of the train shed. The photograph places the roof peak closer to the centre."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "layer-cake-2004",
+  "film": "Layer Cake",
+  "year": 2004,
+  "imdb": "tt0375912",
+  "credits": {
+    "cinematography": [
+      "Ben Davis"
+    ],
+    "production": [
+      "Marv Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Layer_Cake_(film)"
+    ]
+  },
+  "city": "London",
+  "country": "United Kingdom",
+  "place": "Greenwich Park, hill by the Royal Observatory",
+  "lat": 51.4779,
+  "lon": -0.00148,
+  "source": "https://www.reelstreets.com/films/layer-cake/",
+  "scene": "A bench above the Docklands",
+  "description": "A man on a bench looks out over the towers of Canary Wharf. Dark leaves hang across the top right corner.",
+  "analysis": "A dark canopy and a low railing squeeze the skyline into a narrow band. The solitary figure sits off centre, small against the office windows.",
+  "hint": "Walk up the public path towards the observatory. Turn back towards the towers across the river. Frame a seated friend from behind, then zoom in until the towers fill the gap below the branches.",
+  "ease": 4,
+  "angle": "similar",
+  "caution": "Check park opening times and use an empty bench.",
+  "reference": "https://www.imdb.com/title/tt0375912/locations/?item=lc0916607",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_dwxyjw6gd57g/i/3996_g3ppnr_650.jpg",
+    "source": "https://genery.io/title/layer-cake-2004",
+    "credit": "Layer Cake (2004) · Genery",
+    "kind": "frame",
+    "alt": "A man on a bench looks out over the towers of Canary Wharf. Dark leaves hang across the top right corner."
+  },
+  "placeView": {
+    "credit": "Mx. Granger · Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Greenwich_Park,_London,_from_the_observatory.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Greenwich_Park%2C_London%2C_from_the_observatory.jpg/960px-Greenwich_Park%2C_London%2C_from_the_observatory.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "The lawn at Greenwich Park sloping down towards the Queen’s House, with Canary Wharf in the distance.",
+    "note": "This wider photo shows the slope. The film brings the far towers closer. The original bench has not been identified."
+  }
+}

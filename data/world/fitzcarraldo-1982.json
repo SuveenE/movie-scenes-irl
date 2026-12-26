@@ -1,0 +1,52 @@
+{
+  "id": "fitzcarraldo-1982",
+  "film": "Fitzcarraldo",
+  "year": 1982,
+  "imdb": "tt0083946",
+  "credits": {
+    "cinematography": [
+      "Thomas Mauch"
+    ],
+    "production": [
+      "Werner Herzog Filmproduktion",
+      "Pro-ject Filmproduktion",
+      "Filmverlag der Autoren",
+      "ZDF",
+      "Wildlife Films Peru S.A."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fitzcarraldo"
+    ]
+  },
+  "country": "Brazil",
+  "city": "Manaus",
+  "place": "Teatro Amazonas",
+  "lat": -3.13027778,
+  "lon": -60.02333333,
+  "scene": "The opera in Manaus",
+  "description": "Singers perform on a blue-lit stage while a conductor faces them from the pit.",
+  "analysis": "The dark shape of the conductor interrupts a narrow red strip of stage at the bottom. That tiny figure provides a sense of the distance between the audience and the performers.",
+  "hint": "On a guided visit, ask whether photographs are allowed from the stalls. Centre the proscenium from a seated height and let a few unoccupied seat backs fill the bottom edge. Lower exposure slightly to keep detail in the gold trim.",
+  "caution": "Only take photographs at permitted times. Avoid performances, occupied seats and backstage areas.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://metatake.net/film/locations/fitzcarraldo-1982",
+  "metatake": "fitzcarraldo-1982",
+  "reference": "https://s3.amazonaws.com/wac-imgix/cms/Werner-Herzog-Regis-Dialogue-Formatted.pdf#page=26",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_qaviubqlvmcl/i/175_gtumwq_650.jpg",
+    "source": "https://genery.io/title/fitzcarraldo-1982",
+    "credit": "Fitzcarraldo (1982) · Genery",
+    "kind": "frame",
+    "alt": "Singers perform on a blue-lit stage while a conductor faces them from the pit."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/01_-_teatro_Amazonas.jpg/500px-01_-_teatro_Amazonas.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:01_-_teatro_Amazonas.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "Alexinaldo Granela Borja · Wikimedia Commons",
+    "alt": "Curved tiers of gilded boxes overlook the red seats and painted stage curtain of Teatro Amazonas.",
+    "note": "The photograph looks diagonally down into the auditorium from above. The film looks squarely at the open stage from the audience."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "bean-1997",
+  "film": "Bean",
+  "year": 1997,
+  "imdb": "tt0118689",
+  "credits": {
+    "cinematography": [
+      "Francis Kenny"
+    ],
+    "production": [
+      "PolyGram Filmed Entertainment",
+      "Working Title Films",
+      "Tiger Aspect Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bean_(film)"
+    ]
+  },
+  "city": "Santa Monica",
+  "country": "United States",
+  "place": "Santa Monica Pier",
+  "lat": 34.008611,
+  "lon": -118.498611,
+  "source": "https://www.reelstreets.com/films/bean/#tab-one-9",
+  "scene": "The slope down to the pier",
+  "description": "A Ferris wheel rises behind the arched windows of the pier building. A descending roadway leads towards the water.",
+  "analysis": "The line of the ramp runs straight to the horizon. The bright circle of the wheel balances the block of buildings along the left.",
+  "hint": "Start at the pier sign and use the pedestrian side of the approach. Face the water, put the Ferris wheel on the left and tilt down a little to keep the slope of the ramp.",
+  "ease": 4,
+  "angle": "context",
+  "caution": "Keep to the pedestrian path and check for temporary route changes at the pier.",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_zj8scq08vatd/i/1746_voux5b_650.jpg",
+    "source": "https://genery.io/title/bean-1997",
+    "credit": "Bean (1997) · Genery",
+    "kind": "frame",
+    "alt": "A Ferris wheel rises behind the arched windows of the pier building. A descending roadway leads towards the water."
+  },
+  "placeView": {
+    "credit": "web4camguy · Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_monica_pier_entrance_evening.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Santa_monica_pier_entrance_evening.jpg/960px-Santa_monica_pier_entrance_evening.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "The entrance arch of Santa Monica Pier at dusk with palm trees silhouetted around it.",
+    "note": "The sign marks the approach. Walk past it for the view towards the rides. The film camera is higher."
+  }
+}

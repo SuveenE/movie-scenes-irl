@@ -1,0 +1,48 @@
+{
+  "id": "clueless-1995",
+  "film": "Clueless",
+  "year": 1995,
+  "imdb": "tt0112697",
+  "credits": {
+    "cinematography": [
+      "Bill Pope"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q931165",
+      "https://en.wikipedia.org/wiki/Clueless"
+    ]
+  },
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "Circus Liquor, North Hollywood",
+  "lat": 34.172272,
+  "lon": -118.369746,
+  "scene": "Cher under the neon clown",
+  "description": "Cher stands alone between the giant Circus Liquor clown and the bright edge of the store after Elton drives off.",
+  "analysis": "The bright blue outline dwarfs Cher. The shop canopy points towards her from the opposite side, leaving a dark pocket where her silhouette stands out.",
+  "hint": "At dusk, find a spot on the public sidewalk with the entire clown to your left and the shop on the right. Have a friend stand safely on the pavement in the gap. Tap the neon to stop the lettering from turning white.",
+  "caution": "Stay out of the driveway and parking aisles. Ask the store before taking photos on its property.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.livethemovies.com/blog/circus-liquor-from-clueless",
+  "reference": "https://hollywoodfilminglocations.com/clueless-1995-filming-locations/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_qv0s7ks6i7w0/i/2519_raojpr_650.jpg",
+    "source": "https://genery.io/title/clueless-1995",
+    "credit": "Clueless (1995) · Genery",
+    "kind": "frame",
+    "alt": "Cher stands alone between the giant Circus Liquor clown and the bright edge of the store after Elton drives off."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Circus_Liquor_clown_sign_at_night_2015-08-17.jpg/960px-Circus_Liquor_clown_sign_at_night_2015-08-17.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Circus_Liquor_clown_sign_at_night_2015-08-17.jpg",
+    "credit": "Junkyardsparkle · Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "The illuminated Circus Liquor clown above its marquee in North Hollywood.",
+    "note": "The photo crops in on the same sign. Step back along the sidewalk to bring the shop and a small figure into the wide frame."
+  }
+}

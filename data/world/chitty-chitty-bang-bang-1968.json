@@ -1,0 +1,47 @@
+{
+  "id": "chitty-chitty-bang-bang-1968",
+  "film": "Chitty Chitty Bang Bang",
+  "year": 1968,
+  "imdb": "tt0062803",
+  "credits": {
+    "cinematography": [
+      "Christopher Challis"
+    ],
+    "production": [
+      "Warfield Productions Limited",
+      "Dramatic Features"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chitty_Chitty_Bang_Bang"
+    ]
+  },
+  "city": "Schwangau",
+  "country": "Germany",
+  "place": "Neuschwanstein Castle",
+  "lat": 47.5575,
+  "lon": 10.749444,
+  "source": "https://www.reelstreets.com/films/chitty-chitty-bang-bang/#tab-one-35",
+  "scene": "The castle of Baron Bomburst",
+  "description": "A white tower rises above a red gateway and dark treetops with the mountains of Bavaria behind it.",
+  "analysis": "The tower stands clear of the dense trees and breaks the skyline. A strip of sunlight on the ridge separates the dark roof from the still darker mountains.",
+  "hint": "From a marked approach to the castle, look for the red gatehouse below the white tower. Keep the gate on the left and include treetops along the bottom. Tilt just enough to clear the turrets.",
+  "ease": 3,
+  "angle": "different",
+  "caution": "Use open visitor paths and follow closures. The castle interior has separate access rules.",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_h6cdiyk4y5xi/i/7192_q1iaqt_650.jpg",
+    "source": "https://genery.io/title/chitty-chitty-bang-bang-1968",
+    "credit": "Chitty Chitty Bang Bang (1968) · Genery",
+    "kind": "frame",
+    "alt": "A white tower rises above a red gateway and dark treetops with the mountains of Bavaria behind it."
+  },
+  "placeView": {
+    "credit": "AuHaidhausen · Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Schloss_Neuschwanstein_%2845_mm%29.jpg/960px-Schloss_Neuschwanstein_%2845_mm%29.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "Neuschwanstein Castle above trees, with its white tower to the right of the palace.",
+    "note": "This higher view looks towards the plain. The film looks up from the gatehouse side towards the mountains."
+  }
+}

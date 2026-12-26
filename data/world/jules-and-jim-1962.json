@@ -1,0 +1,45 @@
+{
+  "id": "jules-and-jim-1962",
+  "film": "Jules and Jim",
+  "year": 1962,
+  "imdb": "tt0055032",
+  "credits": {
+    "cinematography": [
+      "Raoul Coutard"
+    ],
+    "production": [
+      "Les Films du Carrosse",
+      "SEDIF"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jules_and_Jim"
+    ]
+  },
+  "city": "Charenton-le-Pont",
+  "country": "France",
+  "place": "Passerelle de Valmy",
+  "lat": 48.8253,
+  "lon": 2.4003,
+  "scene": "Catherine takes the lead",
+  "description": "Catherine races towards the camera down the narrow footbridge, with Jules and Jim a few strides behind.",
+  "analysis": "The lattice walls pull the bridge into a tight vanishing point. Catherine breaks the symmetry as she reaches the front left of the frame.",
+  "hint": "On the pedestrian bridge, line up the two handrails and frame a friend close on the left. Place two others several steps behind. Ask them to pose mid-stride while the camera stays still, then crop to black and white.",
+  "caution": "Wait for an empty moment and give pedestrians priority. Keep to a walk, stay off the rails and never step backwards to film.",
+  "ease": 3,
+  "angle": "aligned",
+  "source": "https://www.bfi.org.uk/features/jules-et-jim-francois-truffaut-locations",
+  "still": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2022-01/jules-et-jim-1962-running-over-bridge.jpeg/600x0/jules-et-jim-1962-running-over-bridge.jpeg",
+    "source": "https://www.bfi.org.uk/features/jules-et-jim-francois-truffaut-locations",
+    "credit": "Jules and Jim (1962) · British Film Institute",
+    "kind": "frame",
+    "alt": "Catherine races towards the camera down the narrow footbridge, with Jules and Jim a few strides behind."
+  },
+  "placeView": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2022-01/jules-et-jim-1962-location-10.jpg/600x0/jules-et-jim-1962-location-10.jpg",
+    "source": "https://www.bfi.org.uk/features/jules-et-jim-francois-truffaut-locations",
+    "credit": "Adam Scovell · British Film Institute, Then and now",
+    "alt": "The replacement Passerelle de Valmy in Charenton-le-Pont seen along its pedestrian deck.",
+    "note": "The BFI photograph lines up the present crossing with the race. Open railings have replaced the film’s enclosed lattice, but the handrails still converge in the middle."
+  }
+}

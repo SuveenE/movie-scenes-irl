@@ -1,0 +1,52 @@
+{
+  "id": "the-mother-and-the-whore-1973",
+  "film": "The Mother and the Whore",
+  "year": 1973,
+  "imdb": "tt0070359",
+  "credits": {
+    "cinematography": [
+      "Pierre Lhomme"
+    ],
+    "production": [
+      "Élite Films",
+      "Ciné Qua Non",
+      "Les Films du Losange",
+      "Simar Films",
+      "V.M. Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Mother_and_the_Whore"
+    ]
+  },
+  "city": "Paris",
+  "country": "France",
+  "place": "Gare de Lyon, Hall 1 and Le Train Bleu",
+  "lat": 48.8448,
+  "lon": 2.3735,
+  "scene": "Tracks beyond Le Train Bleu",
+  "description": "The view from the restaurant looks through dark window bars towards the bright end of the Gare de Lyon train shed.",
+  "analysis": "Vertical bars split the long view into panels. The tracks draw them back together under the bright semicircle of glass at the far end.",
+  "hint": "From the public part of Hall 1, look towards the daylight at the end of the platforms. Use a column at one edge and centre the arched roof. For the higher angle, ask Le Train Bleu about a table overlooking the trains.",
+  "caution": "Respect station rules and barriers. Keep clear of platform edges and passengers, and ask staff before taking photographs inside the restaurant.",
+  "ease": 3,
+  "angle": "similar",
+  "metatake": "the-mother-and-the-whore-1973",
+  "source": "https://metatake.net/film/locations/the-mother-and-the-whore-1973",
+  "reference": "https://www.imdb.com/title/tt0070359/locations/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_t37yxnd1w64i/i/3429_qsezmb_650.jpg",
+    "source": "https://genery.io/title/the-mother-and-the-whore-1973",
+    "credit": "The Mother and the Whore (1973) · Genery",
+    "kind": "frame",
+    "alt": "The view from the restaurant looks through dark window bars towards the bright end of the Gare de Lyon train shed."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Hall-lettres-ply.jpg/960px-Hall-lettres-ply.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hall-lettres-ply.jpg",
+    "credit": "Remontees · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The vaulted roof and train platforms at Paris Gare de Lyon, looking towards the daylight beyond the station.",
+    "note": "The film looks down from above the concourse. The station photograph shows the converging tracks and roof at platform level."
+  }
+}

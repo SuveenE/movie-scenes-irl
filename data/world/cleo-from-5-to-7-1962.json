@@ -1,0 +1,50 @@
+{
+  "id": "cleo-from-5-to-7-1962",
+  "film": "Cleo from 5 to 7",
+  "year": 1962,
+  "imdb": "tt0055852",
+  "credits": {
+    "cinematography": [
+      "Jean Rabier",
+      "Alain Levent",
+      "Paul Bonis"
+    ],
+    "production": [
+      "Rome Paris Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cléo_from_5_to_7"
+    ]
+  },
+  "country": "France",
+  "city": "Paris",
+  "place": "Le Dôme Café",
+  "lat": 48.8419,
+  "lon": 2.3291,
+  "scene": "Coffee at Le Dôme",
+  "description": "Cléo holds a cup and glances sideways as a crowded café carries on around her.",
+  "analysis": "The light cup echoes the dots of Cléo’s dress. The dark vertical behind her shoulder separates her from the other tables without hiding how busy the café is.",
+  "hint": "With the café’s permission, seat a friend in a spotted top to the left of the frame. Hold the camera at seated eye level, leave the cup near the bottom and have them glance past your shoulder. Use empty tables for the background.",
+  "caution": "Ask before taking photographs inside and keep other diners out of the frame. Another café can stand in if the room is busy.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://metatake.net/film/locations/cleo-from-5-to-7-1962",
+  "metatake": "cleo-from-5-to-7-1962",
+  "reference": "https://www.bfi.org.uk/features/agnes-varda-cleo-from-5-7-paris-locations",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_c20ght0kxbu2/i/654_txncvw_650.jpg",
+    "source": "https://genery.io/title/cleo-from-5-to-7-1962",
+    "credit": "Cleo from 5 to 7 (1962) · Genery",
+    "kind": "frame",
+    "alt": "Cléo holds a cup and glances sideways as a crowded café carries on around her."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Paris_-_Cafe_Dome.jpg/960px-Paris_-_Cafe_Dome.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Paris_-_Cafe_Dome.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Unknown artist Unknown artist (Scan : Tylwyth Eldar ) · Wikimedia Commons",
+    "alt": "A historic postcard of the crowded pavement terrace beneath the striped awning of Le Dôme.",
+    "note": "The postcard identifies the café from the street. The film is inside at table height, and the layout has changed since the 1960s."
+  }
+}

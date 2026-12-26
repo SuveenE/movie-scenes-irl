@@ -1,0 +1,51 @@
+{
+  "id": "the-piano-teacher-2001",
+  "film": "The Piano Teacher",
+  "year": 2001,
+  "imdb": "tt0254686",
+  "credits": {
+    "cinematography": [
+      "Christian Berger"
+    ],
+    "production": [
+      "MK2",
+      "Les Films Alain Sarde",
+      "Wega Film",
+      "Arte France Cinéma"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Piano_Teacher_(film)"
+    ]
+  },
+  "country": "Austria",
+  "city": "Vienna",
+  "place": "Wiener Konzerthaus",
+  "lat": 48.20055556,
+  "lon": 16.37694444,
+  "scene": "Outside the concert hall",
+  "description": "A small car passes in front of the illuminated entrance to the Wiener Konzerthaus.",
+  "analysis": "The camera faces the glass squarely, turning the doors and light strips into a grid. The car is almost the only curved shape below the round lamps.",
+  "hint": "Stand on the opposite pavement along Lothringerstraße and align the camera with the middle doors. Zoom in to crop just above the round lights. At dusk, wait for a single car to pass in front of the bright lobby.",
+  "caution": "Keep well clear of the road, tram tracks and cycle paths. Leave the venue entrance open to concertgoers.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://metatake.net/film/locations/the-piano-teacher-2001",
+  "metatake": "the-piano-teacher-2001",
+  "reference": "https://lwlies.com/on-location/on-location-the-piano-teachervienna-conservatoire",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_a4onhrbl8jky/i/7728_dzy14y_650.jpg",
+    "source": "https://genery.io/title/the-piano-teacher-2001",
+    "credit": "The Piano Teacher (2001) · Genery",
+    "kind": "frame",
+    "alt": "A small car passes in front of the illuminated entrance to the Wiener Konzerthaus."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Wien_-_Konzerthaus_%28b%29.JPG/960px-Wien_-_Konzerthaus_%28b%29.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Konzerthaus_(b).JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "C.Stadler/Bwag · Wikimedia Commons",
+    "alt": "The broad white façade of the Wiener Konzerthaus with the glazed entrance directly below the tall windows.",
+    "note": "The daylight photograph shows the same entrance head-on. The film crops down to the illuminated doors and the bottom of the windows."
+  }
+}

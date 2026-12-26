@@ -1,0 +1,50 @@
+{
+  "id": "the-neverending-story-1984",
+  "film": "The NeverEnding Story",
+  "year": 1984,
+  "imdb": "tt0088323",
+  "credits": {
+    "cinematography": [
+      "Jost Vacano"
+    ],
+    "production": [
+      "Neue Constantin Film",
+      "Bavaria Film",
+      "Producers Sales Organization"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_NeverEnding_Story_(film)"
+    ]
+  },
+  "country": "Canada",
+  "city": "Vancouver",
+  "place": "Cambie Street at Water Street, Gastown",
+  "lat": 49.284416,
+  "lon": -123.108978,
+  "scene": "The bullies run through Gastown",
+  "description": "Three children race towards a brick-paved intersection lined with chains and globe lamps in Gastown.",
+  "analysis": "The camera looks straight along the road. The paired rows of short black posts point to the three schoolbags, making the runners stand out against a busy crossing.",
+  "hint": "Look south along Cambie Street from the Water Street corner. Stay on the pavement and use a slight zoom to bring the globe lamps closer together. Have three friends walk away in a loose group, keeping their bags visible.",
+  "caution": "Replace the running with a walking pose on the sidewalk. Stay clear of traffic, driveways and the crowd by the steam clock.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://metatake.net/film/locations/the-neverending-story-1984",
+  "metatake": "the-neverending-story-1984",
+  "reference": "https://www.fast-rewind.com/locations_neverending.htm",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_gttlqr2dhxge/i/342_gb17p4_650.jpg",
+    "source": "https://genery.io/title/the-neverending-story-1984",
+    "credit": "The NeverEnding Story (1984) · Genery",
+    "kind": "frame",
+    "alt": "Three children race towards a brick-paved intersection lined with chains and globe lamps in Gastown."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Vancouver%27s_Steam_Clock_%2850983120258%29.jpg/500px-Vancouver%27s_Steam_Clock_%2850983120258%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vancouver%27s_Steam_Clock_(50983120258).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "credit": "Larry Syverson from Richmond, VA, USA · Wikimedia Commons",
+    "alt": "The Gastown steam clock at Water and Cambie Streets with globe lights and chains beside it.",
+    "note": "The clock marks the corner of the intersection. The film looks up the street from higher up, with the chains and lamps lining both sides."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "phantom-thread-2017",
+  "film": "Phantom Thread",
+  "year": 2017,
+  "imdb": "tt5776858",
+  "credits": {
+    "cinematography": [
+      "Paul Thomas Anderson (uncredited, with the camera and lighting crews)"
+    ],
+    "production": [
+      "Focus Features",
+      "Annapurna Pictures",
+      "Ghoulardi Film Company",
+      "Perfect World Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phantom_Thread"
+    ]
+  },
+  "city": "Blackpool",
+  "country": "United Kingdom",
+  "place": "Blackpool Tower Ballroom",
+  "lat": 53.815833,
+  "lon": -3.055278,
+  "source": "https://metatake.net/film/locations/phantom-thread-2017",
+  "scene": "The New Year’s Eve party",
+  "description": "A man in a dark suit stands on a ballroom floor scattered with bright balloons. Musicians play on a raised stage beyond him.",
+  "analysis": "The dark shape in the middle stands out against the bright floor. The steps across the full width of the stage pull the eye towards the band.",
+  "hint": "On an open visiting day, look towards the stage from the back of the ballroom. Line up the middle of the steps with a friend in a dark jacket. Leave the lower third for the floor.",
+  "ease": 2,
+  "angle": "context",
+  "caution": "Check admission, events and photography rules before visiting. Leave dancers room and ask before including anyone in the picture.",
+  "reference": "https://www.blackpoolgazette.co.uk/news/sir-daniel-day-lewis-phantom-apperance-at-blackpools-tower-ballroom-1133220",
+  "metatake": "phantom-thread-2017",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_f1rlsxa8bqp9/i/7364_mbo217_650.jpg",
+    "source": "https://genery.io/title/phantom-thread-2017",
+    "credit": "Phantom Thread (2017) · Genery",
+    "kind": "frame",
+    "alt": "A man in a dark suit stands on a ballroom floor scattered with bright balloons. Musicians play on a raised stage beyond him."
+  },
+  "placeView": {
+    "credit": "Nathanemmison · Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Blackpool_Tower_05082017_(cropped).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Blackpool_Tower_05082017_%28cropped%29.jpg/960px-Blackpool_Tower_05082017_%28cropped%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The red lattice tower rising above the seafront buildings in Blackpool.",
+    "note": "This exterior identifies the complex. The party was filmed inside its Tower Ballroom."
+  }
+}

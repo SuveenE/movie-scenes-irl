@@ -1,0 +1,49 @@
+{
+  "id": "good-morning-1959",
+  "film": "Good Morning",
+  "year": 1959,
+  "imdb": "tt0053134",
+  "credits": {
+    "cinematography": [
+      "Yūharu Atsuta"
+    ],
+    "production": [
+      "Shochiku"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q618118",
+      "https://en.wikipedia.org/wiki/Good_Morning_(1959_film)"
+    ]
+  },
+  "country": "Japan",
+  "city": "Kawasaki",
+  "place": "Hatchōnawate Station",
+  "lat": 35.5229,
+  "lon": 139.6914,
+  "scene": "An encounter on the platform",
+  "description": "A smiling man in a long coat approaches along Hatchōnawate station’s platform beneath a web of cables.",
+  "analysis": "The columns on the left and overhead gantries on the right make two rows of increasingly small rectangles. A sliver of another coat near the lens tells us who he is approaching.",
+  "hint": "Stand well inside the covered passenger area and look down the platform. Set the lens at waist height. Keep a column on the left, ask a friend to walk toward you near the middle of the platform and let a second coat enter at the left edge.",
+  "caution": "Only use an area open to passengers. Stay behind safety markings, leave room to board and follow staff directions.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://metatake.net/film/locations/good-morning-1959",
+  "metatake": "good-morning-1959",
+  "reference": "https://www.the-cinematograph.com/movies/good-morning/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_g9alfxf4hagq/i/5511_vltt90_650.jpg",
+    "source": "https://genery.io/title/good-morning-1959",
+    "credit": "Good Morning (1959) · Genery",
+    "kind": "frame",
+    "alt": "A smiling man in a long coat approaches along Hatchōnawate station’s platform beneath a web of cables."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Hatchonawate_Sta_plattform.jpg/960px-Hatchonawate_Sta_plattform.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hatchonawate_Sta_plattform.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "AD Train · Wikimedia Commons",
+    "alt": "A covered platform at Hatchōnawate station with rails and overhead power lines stretching into the distance.",
+    "note": "Both views follow the platform under the canopy. Modern signs, wires and buildings have changed the skyline since the film."
+  }
+}

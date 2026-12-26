@@ -1,0 +1,49 @@
+{
+  "id": "oslo-august-31st-2011",
+  "film": "Oslo, August 31st",
+  "year": 2011,
+  "imdb": "tt1736633",
+  "credits": {
+    "cinematography": [
+      "Jakob Ihre"
+    ],
+    "production": [
+      "Motlys",
+      "Don't Look Now"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oslo,_August_31st"
+    ]
+  },
+  "country": "Norway",
+  "city": "Oslo",
+  "place": "Frognerbadet, Frogner Park",
+  "lat": 59.9272,
+  "lon": 10.706875,
+  "scene": "The quiet diving pool",
+  "description": "A white zigzag diving tower stands above an empty blue pool at Frognerbadet.",
+  "analysis": "The upright flagpoles break the wide view into narrow strips. Against that rigid grid, the sloping supports of the tower seem ready to spring out over the water.",
+  "hint": "Use a photograph of an empty outdoor diving pool. Crop a wide rectangle with the tower left of centre and a band of trees filling the upper half. A muted blue tint recalls the dawn light.",
+  "caution": "Use existing images to respect pool privacy. Never enter outside opening hours or imitate the climb or dive.",
+  "ease": 1,
+  "angle": "different",
+  "source": "https://www.lwlies.com/in-praise-of/oslo-trilogy-worst-person-in-the-world",
+  "filesOnly": true,
+  "reference": "https://www.imdb.com/title/tt1736633/locations/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_eznro0batcs6/i/5337_z7p20j_650.jpg",
+    "source": "https://genery.io/title/oslo-august-31st-2011",
+    "credit": "Oslo, August 31st (2011) · Genery",
+    "kind": "frame",
+    "alt": "A white zigzag diving tower stands above an empty blue pool at Frognerbadet."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Oslo%2C_Frognerbadet_-_no-nb_digifoto_20151117_00050_NB_MIT_FNR_16115.jpg/500px-Oslo%2C_Frognerbadet_-_no-nb_digifoto_20151117_00050_NB_MIT_FNR_16115.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Oslo,_Frognerbadet_-_no-nb_digifoto_20151117_00050_NB_MIT_FNR_16115.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Jac Brun · Wikimedia Commons",
+    "alt": "An archival black-and-white view across Frognerbadet with a diving platform on the left.",
+    "note": "This earlier photograph shows a different generation of diving equipment at the same outdoor baths. The film’s white diagonal tower is a later feature."
+  }
+}

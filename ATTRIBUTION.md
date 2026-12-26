@@ -35,6 +35,8 @@ Each guide lists its credit sources beside the commentary. We used [Wikidata’s
 | [Atlas of Wonders](https://www.atlasofwonders.com/2022/04/where-was-the-batman-filmed.html) | The Adams/Wabash guide displays the top film panel of the published comparison at 2.5∶1. The station photo is separately credited to [Daniel Schwen](https://commons.wikimedia.org/wiki/File:CTA_Night.jpg). |
 | [YouTube](https://www.youtube.com/watch?v=pAkPxkTLSTg&t=97s) | The Second Jungle Book uses the linked preview from a scene excerpt. The preview matches a frame in that clip. It links back to the uploader and stays out of the camera tool. |
 
+The [world guides](data/world/) include frames from [Genery](https://genery.io/) and location comparisons from [Reelstreets](https://www.reelstreets.com/), the British Film Institute and [Film Oblivion](https://filmoblivion.com/). Adam Scovell photographed the modern views in the BFI features on [The 400 Blows](https://www.bfi.org.uk/features/400-blows-francois-truffaut-locations) and [Jules and Jim](https://www.bfi.org.uk/features/jules-et-jim-francois-truffaut-locations). Each photograph has a separate source credit. Where we could not verify reuse terms, the rights report flags the photograph for review.
+
 The [chart guides](data/on-film/) and [follow-up comparisons](data/chart/) link to film-specific archives and reviews, including [FilmGrab](https://film-grab.com/), [Genery](https://genery.io/), [DoBlu](https://www.doblu.com/) and [Film Quarterly](https://filmquarterly.org/). Each guide credits the page supplying the excerpt separately from the location image. The [additional fan favorites](data/reshoots/) and existing guides with a `recreation` field link to accounts of real visitor poses. The app stores these links and its own directions. Visitors’ recreation photos stay with their publishers.
 
 A license for a location image or record does not license the movie. Film images remain with their respective rights holders. For a commercial deployment, review each source and obtain permission or replace material that restricts commercial use.
@@ -43,7 +45,7 @@ A license for a location image or record does not license the movie. Film images
 
 The location caption links to the photographer’s record and any recorded terms. Images may be resized or cropped to fit a preview. Follow the linked source for the original title, credit and modification history. The [audit](COPYRIGHT.md#audit-a-release) counts appearances in guides, so a shared view may appear more than once.
 
-Of 45 photographs without linked terms in the current catalog, 22 show a CC BY credit on MovieMaps without a license version. For the remaining 23 the catalog has a source and credit but no recorded reuse license. Confirm the grant, replace the photo or withhold it before a public release. Check the scope of the site-wide notice on the 455 Movieloci and LieuxTournage location photos separately from ownership of each film frame.
+Of 48 photographs without linked terms in the current catalog, 22 show a CC BY credit on MovieMaps without a license version. For the remaining 26 the catalog has a source and credit but no recorded reuse license. Confirm the grant, replace the photo or withhold it before a public release. Check the scope of the site-wide notice on the 455 Movieloci and LieuxTournage location photos separately from ownership of each film frame.
 
 ## Typography
 

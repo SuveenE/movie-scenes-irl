@@ -1,0 +1,54 @@
+{
+  "id": "biutiful-2010",
+  "film": "Biutiful",
+  "year": 2010,
+  "imdb": "tt1164999",
+  "credits": {
+    "cinematography": [
+      "Rodrigo Prieto"
+    ],
+    "production": [
+      "Menage Atroz",
+      "MOD Producciones",
+      "Focus Features International",
+      "Televisión Española",
+      "Televisió de Catalunya",
+      "ICAA Ministerio de Cultura",
+      "Ikiru Films",
+      "Cha Cha Cha Films (uncredited)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Biutiful"
+    ]
+  },
+  "city": "Barcelona",
+  "country": "Spain",
+  "place": "Sagrada Família and Torre Glòries",
+  "lat": 41.40369,
+  "lon": 2.17433,
+  "scene": "Uxbal’s view over Barcelona",
+  "description": "The spires of the Sagrada Família and the rounded Torre Glòries rise above a dense layer of rooftops.",
+  "analysis": "The dark cranes and pinnacles on the left compete with a single smooth shape on the right. A long lens makes landmarks in different parts of the city appear almost level.",
+  "hint": "Use a public elevated viewpoint west of the basilica. Look east and adjust your position until the rounded tower sits just to the right of the spires. Zoom in to lose most of the sky, leaving a band of rooftops below.",
+  "caution": "The pin marks the basilica. Work from a public overlook, away from private roofs, windows and hospital grounds.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.academia.edu/figures/7317193/figure-1-the-torre-agbar-and-sagrada-familia-as-seen-from",
+  "reference": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_am5l5w94ss6t/i/3811_feqrii_650.jpg",
+    "source": "https://genery.io/title/biutiful-2010",
+    "credit": "Biutiful (2010) · Genery",
+    "kind": "frame",
+    "alt": "The spires of the Sagrada Família and the rounded Torre Glòries rise above a dense layer of rooftops."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Sagrada_Fam%C3%ADlia_i_Torre_Agbar.jpg/960px-Sagrada_Fam%C3%ADlia_i_Torre_Agbar.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sagrada_Fam%C3%ADlia_i_Torre_Agbar.jpg",
+    "credit": "jordi domènech · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "Barcelona rooftops with the Sagrada Família on the left and the glass tower then called Torre Agbar on the right.",
+    "note": "The same two landmarks appear in the same order. The basilica has gained new towers since both views were made."
+  }
+}

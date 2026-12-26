@@ -1,0 +1,49 @@
+{
+  "id": "gone-baby-gone-2007",
+  "film": "Gone Baby Gone",
+  "year": 2007,
+  "imdb": "tt0452623",
+  "credits": {
+    "cinematography": [
+      "John Toll"
+    ],
+    "production": [
+      "Miramax Films",
+      "The Ladd Company",
+      "LivePlanet"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gone_Baby_Gone"
+    ]
+  },
+  "country": "United States",
+  "city": "Chelsea",
+  "place": "Tobin Bridge from the Chelsea waterfront",
+  "lat": 42.388145,
+  "lon": -71.048737,
+  "scene": "The bridge back to Boston",
+  "description": "The Tobin Bridge cuts across the Mystic River toward Boston, passing a row of pale industrial silos.",
+  "analysis": "The pointed crest of the truss sits just below the city skyline. The steep diagonal at the left edge runs through that crest, drawing the eye out toward the towers in the distance.",
+  "hint": "From an open public waterfront viewpoint in Chelsea, aim along the bridge toward Boston. Keep a concrete support near the lower centre and let the steel truss cross the skyline diagonally. The shoreline gives a lower variation on the view.",
+  "caution": "Only use a public path or park. Stay off the highway, docks and industrial property. Use an existing image for the aerial view.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.universalhub.com/2013/hollywoods-unrealistic-depiction-boston",
+  "reference": "https://en.wikipedia.org/wiki/Tobin_Bridge",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_ntcv09e9hp9j/i/2163_cye8lj_650.jpg",
+    "source": "https://genery.io/title/gone-baby-gone-2007",
+    "credit": "Gone Baby Gone (2007) · Genery",
+    "kind": "frame",
+    "alt": "The Tobin Bridge cuts across the Mystic River toward Boston, passing a row of pale industrial silos."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Tobin_Bridge_from_Chelsea%2C_August_13%2C_2010_%284888068726%29.jpg/500px-Tobin_Bridge_from_Chelsea%2C_August_13%2C_2010_%284888068726%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tobin_Bridge_from_Chelsea,_August_13,_2010_(4888068726).jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "MassDOT · Wikimedia Commons",
+    "alt": "The steel spans and tall concrete supports of the Tobin Bridge seen from the Chelsea shore.",
+    "note": "The movie looks down the deck towards downtown Boston. The shore photograph looks across the river at the truss from below."
+  }
+}

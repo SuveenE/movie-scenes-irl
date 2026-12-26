@@ -1,0 +1,55 @@
+{
+  "id": "thelma-2017",
+  "film": "Thelma",
+  "year": 2017,
+  "imdb": "tt6304046",
+  "credits": {
+    "cinematography": [
+      "Jakob Ihre"
+    ],
+    "production": [
+      "Motlys",
+      "Film i Väst",
+      "Le Pacte",
+      "Filmpool Nord",
+      "Snowglobe",
+      "B-Reel Films",
+      "Don't Look Now",
+      "Copenhagen Film Fund"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thelma_(2017_film)"
+    ]
+  },
+  "country": "Sweden",
+  "city": "Gothenburg",
+  "place": "Valhallabadet",
+  "lat": 57.69944444,
+  "lon": 11.99,
+  "scene": "At the edge of the pool",
+  "description": "Thelma holds the tiled lip of the swimming pool as she looks up from the water.",
+  "analysis": "The bright line of tile runs away along the left side. The swimmer’s hands meet that line just above her eyes, making the deck look surprisingly far out of reach.",
+  "hint": "Use a pool where you have explicit permission to take photographs. From a dry position parallel to the pool edge, frame a consenting adult swimmer holding the side in shallow water. Keep the edge on the left and the swimmer’s profile to the right.",
+  "caution": "Respect changing-room and pool privacy. Avoid photographing other visitors. Never stage distress or breath-holding. Use a private pool if photography is restricted.",
+  "ease": 2,
+  "angle": "different",
+  "source": "https://metatake.net/film/locations/thelma-2017",
+  "metatake": "thelma-2017",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_dchkspwoeoo9/i/871_juqllc_650.jpg",
+    "source": "https://genery.io/title/thelma-2017",
+    "credit": "Thelma (2017) · Genery",
+    "kind": "frame",
+    "alt": "Thelma holds the tiled lip of the swimming pool as she looks up from the water."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/ARKM.1988-111-21378-1.jpg/500px-ARKM.1988-111-21378-1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ARKM.1988-111-21378-1.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Sune Sundahl · Wikimedia Commons",
+    "alt": "A 1957 photograph of Valhallabadet’s indoor pool beneath a high ceiling with tall windows along one side.",
+    "note": "This archival photograph shows the hall and poolside architecture. The movie camera is right at the waterline, with most of the building out of view."
+  },
+  "reference": "https://montagesmagazine.com/2017/12/joachim-triersthelma-part-ii-handicraft-and-visuality/"
+}

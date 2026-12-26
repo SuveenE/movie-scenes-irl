@@ -1,0 +1,49 @@
+{
+  "id": "3-iron-2004",
+  "film": "3-Iron",
+  "year": 2004,
+  "imdb": "tt0423866",
+  "credits": {
+    "cinematography": [
+      "Jang Seong-baek"
+    ],
+    "production": [
+      "Kim Ki-duk Film",
+      "Cineclick Asia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/3-Iron"
+    ]
+  },
+  "city": "Seoul",
+  "country": "South Korea",
+  "place": "Bukchon Hanok Village",
+  "lat": 37.58305556,
+  "lon": 126.98361111,
+  "scene": "Sun-hwa on the hanok lane",
+  "description": "Sun-hwa walks along a quiet incline between tiled roofs and patterned walls in Bukchon.",
+  "analysis": "The patterned strips rise towards one another until they nearly meet at the top of the street. Sun-hwa’s dark dress cuts across the horizontal bands of brick.",
+  "hint": "From a public lane, look uphill along a run of tiled eaves. Frame the long wall on the right and have a friend walk a little left of the centre line. Use a wide lens to keep both roof edges in view.",
+  "caution": "This is a residential area. Respect signed visitor hours and quiet zones, stay in public lanes and avoid residents, gates and interiors.",
+  "ease": 3,
+  "angle": "different",
+  "metatake": "3-iron-2004",
+  "source": "https://metatake.net/film/locations/3-iron-2004",
+  "reference": "https://english.visitseoul.net/area/Bukchon-Hanok-Village/ENP000261",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_evh95n1tc8lf/i/3824_o0fkoc_650.jpg",
+    "source": "https://genery.io/title/3-iron-2004",
+    "credit": "3-Iron (2004) · Genery",
+    "kind": "frame",
+    "alt": "Sun-hwa walks along a quiet incline between tiled roofs and patterned walls in Bukchon."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Bukchon_Hanok_Village_01.jpg/960px-Bukchon_Hanok_Village_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_01.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Bgag · Wikimedia Commons",
+    "alt": "The downhill view in Bukchon with traditional grey roof tiles and a red geometric border along the right wall.",
+    "note": "The photograph looks downhill towards the modern skyline. Turn uphill for the film’s converging walls. The pin marks the neighbourhood, keeping individual homes private."
+  }
+}

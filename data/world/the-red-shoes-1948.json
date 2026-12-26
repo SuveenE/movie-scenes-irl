@@ -1,0 +1,46 @@
+{
+  "id": "the-red-shoes-1948",
+  "film": "The Red Shoes",
+  "year": 1948,
+  "imdb": "tt0040725",
+  "credits": {
+    "cinematography": [
+      "Jack Cardiff"
+    ],
+    "production": [
+      "The Archers"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Red_Shoes_(1948_film)"
+    ]
+  },
+  "city": "London",
+  "country": "United Kingdom",
+  "place": "Royal Opera House, Bow Street",
+  "lat": 51.5131,
+  "lon": -0.1228,
+  "source": "https://www.reelstreets.com/films/red-shoes-the/#tab-one-1",
+  "scene": "The queue for the ballet",
+  "description": "A line of people curls along Bow Street between the great arched window of Floral Hall and the columned entrance of the Royal Opera House.",
+  "analysis": "The row of buses and the queue both run diagonally uphill in the picture. The pillars break those long lines into short, bright intervals.",
+  "hint": "Stand on the far pavement on Bow Street. Face the columns, then step towards the glass hall until you see both buildings. Use a wide view and leave a strip of street along the lower edge.",
+  "ease": 4,
+  "angle": "different",
+  "caution": "Stay on the pavement and leave the entrance clear.",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_fjwea05cngsa/i/1250_k32zr4_650.jpg",
+    "source": "https://genery.io/title/the-red-shoes-1948",
+    "credit": "The Red Shoes (1948) · Genery",
+    "kind": "frame",
+    "alt": "A line of people curls along Bow Street between the great arched window of Floral Hall and the columned entrance of the Royal Opera House."
+  },
+  "placeView": {
+    "credit": "Russ London ( talk ) · Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Opera_House_and_ballerina.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Royal_Opera_House_and_ballerina.jpg/960px-Royal_Opera_House_and_ballerina.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "The portico of the Royal Opera House in sunlight with a dancer statue in front.",
+    "note": "The photo looks up at the pillars from the street. The film has a higher and wider view that also takes in the hall."
+  }
+}
