@@ -3,6 +3,7 @@ import { z } from 'zod'
 const text = z.string().trim().min(1)
 const url = z.url({ protocol: /^https$/ })
 const ease = z.number().int().min(1).max(5)
+const angle = z.enum(['aligned', 'similar', 'different', 'context'])
 const unit = z.number().min(0).max(1)
 const frame = z.strictObject({
   file: z.string().regex(/^[a-z0-9-]+\.webp$/),
@@ -47,6 +48,7 @@ export const sceneSchema = z.strictObject({
   imdb: z.string().regex(/^tt\d+$/).optional(),
   metatake: text.optional(),
   ease: ease.optional(),
+  angle: angle.optional(),
   recreation: z.strictObject({
     title: text,
     source: url,
@@ -64,6 +66,7 @@ export const photoSchema = z.strictObject({
   alt: text, credit: text, source: url, license: text,
   licenseUrl: z.string().regex(/^https:\/\/creativecommons\.org\/(licenses\/by(-sa)?\/[234]\.[05]\/(\w{2}\/)?|publicdomain\/(mark|zero)\/1\.0\/)$/),
   area: z.boolean().optional(),
+  note: text.optional(),
 })
 
 const remoteImage = z.strictObject({
@@ -89,6 +92,7 @@ export const catalogEntrySchema = sceneSchema.extend({
   still: filmImage.optional(),
   placeView: remotePhoto.optional(),
 })
+export const angleReviews = z.record(sceneSchema.shape.id, angle)
 export const easeRatings = z.record(sceneSchema.shape.id, ease)
 export type Scene = z.infer<typeof catalogEntrySchema> & {
   photo?: z.infer<typeof photoSchema>

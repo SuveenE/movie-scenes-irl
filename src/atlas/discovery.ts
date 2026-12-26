@@ -1,12 +1,20 @@
 import { scenes } from '../catalog'
 import type { Scene } from '../catalog'
 
+export const angleLabels = {
+  aligned: 'Matching angle',
+  similar: 'Similar angle',
+  different: 'Different angle',
+  context: 'Location only',
+} satisfies Record<NonNullable<Scene['angle']>, string>
+
 export const decades = [...new Set(scenes.map(s => s.year - s.year % 10))].sort((a, b) => b - a)
 
 export type Filters = {
   query: string
   framesOnly: boolean
   ease: number | 'easy' | undefined
+  angle: Scene['angle']
   decade: number | undefined
 }
 
@@ -17,17 +25,19 @@ export function readFilters(params: URLSearchParams): Filters {
     query: params.get('q') ?? '',
     framesOnly: params.get('frames') === '1',
     ease: [1, 2, 3, 4, 5].includes(ease) ? ease : params.get('easy') === '1' ? 'easy' : undefined,
+    angle: (Object.keys(angleLabels) as Array<keyof typeof angleLabels>).find(key => key === params.get('angle')),
     decade: decades.includes(decade) ? decade : undefined,
   }
 }
 
-export function filterParams({ query, framesOnly, ease, decade }: Filters) {
+export function filterParams({ query, framesOnly, ease, decade, angle }: Filters) {
   const params = new URLSearchParams()
   if (query) params.set('q', query)
   if (framesOnly) params.set('frames', '1')
   if (ease === 'easy') params.set('easy', '1')
   else if (ease) params.set('ease', String(ease))
   if (decade) params.set('decade', String(decade))
+  if (angle) params.set('angle', angle)
   return params
 }
 
