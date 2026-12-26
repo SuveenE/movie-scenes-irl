@@ -2,15 +2,15 @@
   "id": "pk-2014",
   "film": "PK",
   "year": 2014,
-  "place": "Markt and Belfry",
+  "place": "Sint-Annareibrug",
   "city": "Bruges",
   "country": "Belgium",
-  "lat": 51.2081466,
-  "lon": 3.2248011,
+  "lat": 51.2114302,
+  "lon": 3.2307134,
   "scene": "Love in Bruges",
-  "description": "The market square and its belfry provide a backdrop for Jaggu and Sarfaraz's romance in Belgium.",
-  "source": "https://metatake.net/film/locations/pk-2014",
+  "description": "Jaggu stops with her bicycle on a bridge in Bruges, the canal railing cutting across the sky.",
+  "source": "https://filmoffice.visitbruges.be/en/filmed/productions/pk",
   "imdb": "tt2338151",
-  "metatake": "pk-2014",
-  "hint": "Use the belfry to anchor the square behind the pair."
+  "hint": "From a public canal-side path, frame the top rail against the sky and place the person between two upright posts, with the bicycle to the left.",
+  "reference": "https://www.visitbruges.be/en/things-to-do/culture-and-heritage/sint-annareibrug-sint-annarei-bridge"
 }

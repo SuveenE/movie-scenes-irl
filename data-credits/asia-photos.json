@@ -34,11 +34,11 @@
   },
   "krrish": {
     "file": "krrish.webp",
-    "alt": "Visitors beneath trees at the Singapore Zoo entrance in 2010",
-    "credit": "Drew",
-    "license": "CC BY 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Zoo_entrance-15Feb2010.jpg"
+    "alt": "A bus passes the rows of blue, green and red shutters at Singapore’s Old Hill Street Police Station.",
+    "credit": "ProjectManhattan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_hill_street_police_station,_Singapore.jpg"
   },
   "the-bridge-on-the-river-kwai": {
     "file": "the-bridge-on-the-river-kwai.webp",
@@ -66,11 +66,11 @@
   },
   "water": {
     "file": "water.webp",
-    "area": true,
-    "alt": "A green locomotive on the tracks near Maradana station in Colombo",
-    "credit": "Rehman A. and Azeez A.",
+    "source": "https://commons.wikimedia.org/wiki/File:Bolgoda_Lake,_Sri_Lanka.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:UG-LK_Photowalk_-_Colombo_Railways_-_2017-03-09_%283%29.jpg"
+    "credit": "Kaveen Weerarathna",
+    "area": true,
+    "alt": "A fisherman on a narrow boat on Bolgoda Lake with trees on the far shore."
   }
 }
