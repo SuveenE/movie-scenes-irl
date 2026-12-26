@@ -1,0 +1,49 @@
+{
+  "id": "the-bourne-supremacy-2004",
+  "imdb": "tt0372183",
+  "film": "The Bourne Supremacy",
+  "year": 2004,
+  "lat": 52.51769,
+  "lon": 13.43525,
+  "place": "Karl-Marx-Allee",
+  "city": "Berlin",
+  "country": "Germany",
+  "scene": "Kirill leaves the club",
+  "description": "Kirill steps out onto Berlin’s broad avenue after leaving the nightclub.",
+  "hint": "From the opposite pavement, hold the glass frontage level. Put a friend facing away from the camera at the lower right.",
+  "analysis": "The dark coat cuts into a bright rectangle of glass. The passing cars form a moving barrier between us and the exit.",
+  "caution": "The photo traces the avenue from above. The pin is approximate.",
+  "source": "https://www.extstreet.com/The_Bourne_Supremacy.html",
+  "cue": {
+    "time": "01:20:46",
+    "source": "https://www.extstreet.com/The_Bourne_Supremacy.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/54261965836868556637389704687411502794.jpg",
+    "source": "https://www.extstreet.com/The_Bourne_Supremacy.html",
+    "credit": "The Bourne Supremacy (2004) · Ext.Street",
+    "kind": "frame",
+    "alt": "Kirill steps out onto Berlin’s broad avenue after leaving the nightclub."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/View_Berlin_TV_Tower_Jan2015_img3.jpg/960px-View_Berlin_TV_Tower_Jan2015_img3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:View_Berlin_TV_Tower_Jan2015_img3.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "A.Savin · Wikimedia Commons",
+    "alt": "Karl-Marx-Allee."
+  },
+  "credits": {
+    "cinematography": [
+      "Oliver Wood"
+    ],
+    "production": [
+      "Universal Pictures",
+      "The Kennedy/Marshall Company",
+      "Ludlum Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Bourne_Supremacy_(film)"
+    ]
+  }
+}

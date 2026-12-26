@@ -1,0 +1,47 @@
+{
+  "id": "l-a-story-1991",
+  "imdb": "tt0102250",
+  "film": "L.A. Story",
+  "year": 1991,
+  "lat": 34.0725,
+  "lon": -118.26083,
+  "place": "Echo Park Lake",
+  "city": "Los Angeles",
+  "country": "United States",
+  "scene": "A workout by the lake",
+  "description": "Exercise bikes line a park path in front of the Echo Park fountain.",
+  "hint": "From the lakeside path, frame a seated companion in profile with the fountain in a gap between trees.",
+  "analysis": "The straight row of riders promises movement. The stationary fountain behind them makes it obvious they are going nowhere.",
+  "caution": "The bikes were part of the staging.",
+  "source": "https://www.extstreet.com/LA_Story.html",
+  "cue": {
+    "time": "00:03:44",
+    "source": "https://www.extstreet.com/LA_Story.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1985240234000262815.jpg",
+    "source": "https://www.extstreet.com/LA_Story.html",
+    "credit": "L.A. Story (1991) · Ext.Street",
+    "kind": "frame",
+    "alt": "Exercise bikes line a park path in front of the Echo Park fountain."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Echo_park_lake_with_lotus_flowers_and_Los_Angeles_skyline_in_the_background.jpg/960px-Echo_park_lake_with_lotus_flowers_and_Los_Angeles_skyline_in_the_background.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Echo_park_lake_with_lotus_flowers_and_Los_Angeles_skyline_in_the_background.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Alaiben · Wikimedia Commons",
+    "alt": "Echo Park."
+  },
+  "credits": {
+    "cinematography": [
+      "Andrew Dunn"
+    ],
+    "production": [
+      "Carolco Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/L.A._Story"
+    ]
+  }
+}

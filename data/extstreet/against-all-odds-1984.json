@@ -1,0 +1,48 @@
+{
+  "id": "against-all-odds-1984",
+  "imdb": "tt0086859",
+  "film": "Against All Odds",
+  "year": 1984,
+  "lat": 20.214722,
+  "lon": -87.428889,
+  "place": "Tulum archaeological zone",
+  "city": "Tulum",
+  "country": "Mexico",
+  "scene": "The approach by sea",
+  "description": "Terry approaches the ruins above the Caribbean coast in search of Jessie.",
+  "hint": "From a permitted coastal viewpoint, keep the ruins low against the sky. Use a bright foreground edge to echo the bow.",
+  "analysis": "The red bow points toward a pale gap in the shore. Most of the distance to land reads as a single band of green water.",
+  "caution": "The film looks inland from a boat. Follow site and beach access rules.",
+  "source": "https://www.extstreet.com/Against_All_Odds.html",
+  "cue": {
+    "time": "00:38:42",
+    "source": "https://www.extstreet.com/Against_All_Odds.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/45968721348987904449421174388286.jpg",
+    "source": "https://www.extstreet.com/Against_All_Odds.html",
+    "credit": "Against All Odds (1984) · Ext.Street",
+    "kind": "frame",
+    "alt": "Terry approaches the ruins above the Caribbean coast in search of Jessie."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tulum_2.jpg/960px-Tulum_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tulum_2.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Popo le Chien · Wikimedia Commons",
+    "alt": "Tulum."
+  },
+  "credits": {
+    "cinematography": [
+      "Donald E. Thorin"
+    ],
+    "production": [
+      "New Visions",
+      "Columbia-Delphi Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Against_All_Odds_(1984_film)"
+    ]
+  }
+}

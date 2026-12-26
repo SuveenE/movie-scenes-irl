@@ -1,0 +1,48 @@
+{
+  "id": "on-the-waterfront-1954",
+  "film": "On the Waterfront",
+  "year": 1954,
+  "imdb": "tt0047296",
+  "place": "Our Lady of Grace Church",
+  "city": "Hoboken",
+  "country": "United States",
+  "lat": 40.742222,
+  "lon": -74.033889,
+  "source": "https://www.extstreet.com/On_the_Waterfront.html",
+  "scene": "Across the park from Father Barry’s church",
+  "description": "The entrance of Father Barry’s church appears through the trees of Church Square Park in Hoboken.",
+  "analysis": "The fog nearly erases the church walls. The dark outline of the pointed entrance remains visible between the trees, just above the empty bench.",
+  "hint": "From the park, line up the pointed doorway in a gap between trunks. Place a bench diagonally at the bottom and two people off to the right.",
+  "cue": {
+    "time": "00:26:20",
+    "source": "https://www.extstreet.com/On_the_Waterfront.html",
+    "note": "Ext.Street’s frame timing."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1719888934160075350492220645508953.jpg",
+    "source": "https://www.extstreet.com/On_the_Waterfront.html",
+    "kind": "frame",
+    "credit": "On the Waterfront (1954) via Ext.Street",
+    "alt": "An empty bench angles toward two figures and the pointed church doorway through mist."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Church_of_our_Lady_of_Grace_Pic_1.jpg/960px-Church_of_our_Lady_of_Grace_Pic_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_our_Lady_of_Grace_Pic_1.jpg",
+    "credit": "CoraNYC · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "The pointed stone arch, rose window and brick tower of Our Lady of Grace.",
+    "note": "The photograph looks up at the entrance from much closer than the camera in the park."
+  },
+  "credits": {
+    "cinematography": [
+      "Boris Kaufman"
+    ],
+    "production": [
+      "Horizon Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/On_the_Waterfront"
+    ]
+  }
+}

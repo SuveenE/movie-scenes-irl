@@ -1,0 +1,50 @@
+{
+  "id": "clash-of-the-titans-1981",
+  "imdb": "tt0082186",
+  "film": "Clash of the Titans",
+  "year": 1981,
+  "lat": 35.902,
+  "lon": 14.5188,
+  "place": "Fort St Elmo",
+  "city": "Valletta",
+  "country": "Malta",
+  "scene": "The streets of Argos",
+  "description": "Malta’s harbor fort supplies a setting for the crowded city of Argos.",
+  "hint": "On a permitted visitor route, frame a companion over another person’s shoulder with pale stone rising behind them.",
+  "analysis": "The foreground shoulder blocks one side of the street. Beyond it, the faces and costumes draw us into the crowd.",
+  "caution": "The photo shows the fort from above. The ancient city dressing was temporary.",
+  "source": "https://www.extstreet.com/Clash_of_the_Titans_(1981).html",
+  "cue": {
+    "time": "00:28:29",
+    "source": "https://www.extstreet.com/Clash_of_the_Titans_(1981).html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/38867490465218400836053363752930332192143685466.jpg",
+    "source": "https://www.extstreet.com/Clash_of_the_Titans_(1981).html",
+    "credit": "Clash of the Titans (1981) · Ext.Street",
+    "kind": "frame",
+    "alt": "Malta’s harbor fort supplies a setting for the crowded city of Argos."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Valletta%2C_Malta_-_2018_%2839570984425%29.jpg/960px-Valletta%2C_Malta_-_2018_%2839570984425%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Valletta,_Malta_-_2018_(39570984425).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Dion Hinchcliffe · Wikimedia Commons",
+    "alt": "Fort Saint Elmo."
+  },
+  "credits": {
+    "cinematography": [
+      "Ted Moore"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer",
+      "Peerford, Ltd.",
+      "Titan Productions",
+      "Charles H. Schneer Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clash_of_the_Titans_(1981_film)"
+    ]
+  }
+}

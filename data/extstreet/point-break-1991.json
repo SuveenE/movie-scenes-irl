@@ -1,0 +1,47 @@
+{
+  "id": "point-break-1991",
+  "imdb": "tt0102685",
+  "film": "Point Break",
+  "year": 1991,
+  "lat": 33.88374,
+  "lon": -118.41361,
+  "place": "Manhattan Beach Pier",
+  "city": "Manhattan Beach",
+  "country": "United States",
+  "scene": "Utah’s first surfboard",
+  "description": "Utah’s introduction to surfing takes him to the pier at Manhattan Beach.",
+  "hint": "From the beach, shoot parallel to the water with a longer lens. Keep the red roof on the right and include the pier supports.",
+  "analysis": "The repeating openings under the deck make a dark base. The people above become tiny silhouettes against the sky.",
+  "source": "https://www.extstreet.com/Point_Break.html",
+  "cue": {
+    "time": "00:13:46",
+    "source": "https://www.extstreet.com/Point_Break.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/63351457963905469605484.jpg",
+    "source": "https://www.extstreet.com/Point_Break.html",
+    "credit": "Point Break (1991) · Ext.Street",
+    "kind": "frame",
+    "alt": "Utah’s introduction to surfing takes him to the pier at Manhattan Beach."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Manhattanbeachpier.jpg/960px-Manhattanbeachpier.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Manhattanbeachpier.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "Coolcaesar ( talk ) ( Uploads ) · Wikimedia Commons",
+    "alt": "Manhattan Beach Pier."
+  },
+  "credits": {
+    "cinematography": [
+      "Donald Peterman"
+    ],
+    "production": [
+      "Largo Entertainment",
+      "Johnny Utah Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Point_Break"
+    ]
+  }
+}

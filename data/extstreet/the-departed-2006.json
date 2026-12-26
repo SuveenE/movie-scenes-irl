@@ -1,0 +1,49 @@
+{
+  "id": "the-departed-2006",
+  "imdb": "tt0407887",
+  "film": "The Departed",
+  "year": 2006,
+  "lat": 42.351944,
+  "lon": -71.055278,
+  "place": "South Station",
+  "city": "Boston",
+  "country": "United States",
+  "scene": "Queenan comes up for air",
+  "description": "Queenan emerges from the subway outside South Station.",
+  "hint": "Stand across the plaza and place a subway entrance low on the left. Leave room for people to cross.",
+  "analysis": "The entrance roof cuts across the station’s tall columns. A person climbing into the crowd can quickly disappear.",
+  "source": "https://www.extstreet.com/The_Departed.html",
+  "cue": {
+    "time": "01:43:43",
+    "source": "https://www.extstreet.com/The_Departed.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/63621218394643217449414010.jpg",
+    "source": "https://www.extstreet.com/The_Departed.html",
+    "credit": "The Departed (2006) · Ext.Street",
+    "kind": "frame",
+    "alt": "Queenan emerges from the subway outside South Station."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/South_Station_-_Boston_%2854960819568%29.jpg/960px-South_Station_-_Boston_%2854960819568%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:South_Station_-_Boston_(54960819568).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "ajay_suresh · Wikimedia Commons",
+    "alt": "South Station."
+  },
+  "credits": {
+    "cinematography": [
+      "Michael Ballhaus"
+    ],
+    "production": [
+      "Plan B Entertainment",
+      "Initial Entertainment Group",
+      "Vertigo Entertainment",
+      "Media Asia Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Departed"
+    ]
+  }
+}

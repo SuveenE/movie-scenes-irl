@@ -1,0 +1,47 @@
+{
+  "id": "the-naked-city-1948",
+  "imdb": "tt0040636",
+  "film": "The Naked City",
+  "year": 1948,
+  "lat": 40.71356,
+  "lon": -73.97197,
+  "place": "Williamsburg Bridge",
+  "city": "New York",
+  "country": "United States",
+  "scene": "Garzah flees across the river",
+  "description": "Garzah races onto the Williamsburg Bridge walkway.",
+  "hint": "From the pedestrian route, aim along the railings toward the far bank. Keep the center open for a moving figure.",
+  "analysis": "The walkway becomes narrower with every group Garzah passes. There is little room to escape sideways.",
+  "caution": "The approaches and paths have changed. Keep clear of the cycle route.",
+  "source": "https://www.extstreet.com/The_Naked_City.html",
+  "cue": {
+    "time": "01:31:34",
+    "source": "https://www.extstreet.com/The_Naked_City.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/61139998345170894411298717974.jpg",
+    "source": "https://www.extstreet.com/The_Naked_City.html",
+    "credit": "The Naked City (1948) · Ext.Street",
+    "kind": "frame",
+    "alt": "Garzah races onto the Williamsburg Bridge walkway."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Williamsburg_Bridge_full.jpg/960px-Williamsburg_Bridge_full.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Williamsburg_Bridge_full.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Praneeth Thalla · Wikimedia Commons",
+    "alt": "Williamsburg Bridge."
+  },
+  "credits": {
+    "cinematography": [
+      "William H. Daniels"
+    ],
+    "production": [
+      "Mark Hellinger Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Naked_City"
+    ]
+  }
+}

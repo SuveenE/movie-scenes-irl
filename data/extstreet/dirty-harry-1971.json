@@ -1,0 +1,47 @@
+{
+  "id": "dirty-harry-1971",
+  "imdb": "tt0066999",
+  "film": "Dirty Harry",
+  "year": 1971,
+  "lat": 37.819722,
+  "lon": -122.478611,
+  "place": "Golden Gate Bridge",
+  "city": "San Francisco",
+  "country": "United States",
+  "scene": "The bus on the bridge",
+  "description": "A yellow school bus crosses the Golden Gate Bridge.",
+  "hint": "From a pedestrian lookout, frame a passing vehicle between red uprights. Use zoom to narrow the gap.",
+  "analysis": "The bus masks the road ahead. Vertical cables slip past on both sides, keeping the yellow front squarely in view.",
+  "caution": "Stay clear of traffic. The original angle is from the roadway.",
+  "source": "https://www.extstreet.com/Dirty_Harry.html",
+  "cue": {
+    "time": "01:32:38",
+    "source": "https://www.extstreet.com/Dirty_Harry.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1677995000447884504989904.jpg",
+    "source": "https://www.extstreet.com/Dirty_Harry.html",
+    "credit": "Dirty Harry (1971) · Ext.Street",
+    "kind": "frame",
+    "alt": "A yellow school bus crosses the Golden Gate Bridge."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Golden_Gate_Bridge_as_seen_from_Battery_East.jpg/960px-Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Frank Schulenburg · Wikimedia Commons",
+    "alt": "Golden Gate Bridge."
+  },
+  "credits": {
+    "cinematography": [
+      "Bruce Surtees"
+    ],
+    "production": [
+      "The Malpaso Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dirty_Harry"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "manhattan-1979",
+  "imdb": "tt0079522",
+  "film": "Manhattan",
+  "year": 1979,
+  "lat": 40.765,
+  "lon": -73.979444,
+  "place": "Russian Tea Room",
+  "city": "New York",
+  "country": "United States",
+  "scene": "An evening at the Russian Tea Room",
+  "description": "Guests gather around a table in the Midtown restaurant.",
+  "hint": "With permission, frame a group at shoulder height. Keep the nearest chair at the edge and the table just below their hands.",
+  "analysis": "A cluster of standing figures fills the middle of the frame. The reflective surfaces behind them multiply the bustle.",
+  "caution": "The street photograph shows the canopy and entrance.",
+  "source": "https://www.extstreet.com/Manhattan.html",
+  "cue": {
+    "time": "00:34:33",
+    "source": "https://www.extstreet.com/Manhattan.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1959437195590707641753.jpg",
+    "source": "https://www.extstreet.com/Manhattan.html",
+    "credit": "Manhattan (1979) · Ext.Street",
+    "kind": "frame",
+    "alt": "Guests gather around a table in the Midtown restaurant."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Russian_Tea_Room_entrance_2025.jpg/960px-Russian_Tea_Room_entrance_2025.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Russian_Tea_Room_entrance_2025.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Seasider53 · Wikimedia Commons",
+    "alt": "Russian Tea Room."
+  },
+  "credits": {
+    "cinematography": [
+      "Gordon Willis"
+    ],
+    "production": [
+      "Jack Rollins & Charles H. Joffe Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q731310",
+      "https://en.wikipedia.org/wiki/Manhattan_(1979_film)"
+    ]
+  }
+}

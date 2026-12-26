@@ -1,0 +1,48 @@
+{
+  "id": "the-conversation-1974",
+  "imdb": "tt0071360",
+  "film": "The Conversation",
+  "year": 1974,
+  "lat": 37.788056,
+  "lon": -122.4075,
+  "place": "Union Square",
+  "city": "San Francisco",
+  "country": "United States",
+  "scene": "A conversation in public",
+  "description": "The camera searches the crowd crossing Union Square.",
+  "hint": "From a public upper-level viewpoint, include the monument and the long shadows of people crossing the paving.",
+  "analysis": "The high angle reduces the people to moving specks. The column offers a fixed point while everyone around it shifts.",
+  "caution": "The square’s layout has changed since filming.",
+  "source": "https://www.extstreet.com/The_Conversation.html",
+  "cue": {
+    "time": "00:00:33",
+    "source": "https://www.extstreet.com/The_Conversation.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/61139990363431216000905811373.jpg",
+    "source": "https://www.extstreet.com/The_Conversation.html",
+    "credit": "The Conversation (1974) · Ext.Street",
+    "kind": "frame",
+    "alt": "The camera searches the crowd crossing Union Square."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/San_Francisco_Union_Square.jpg/960px-San_Francisco_Union_Square.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_Union_Square.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Lordsamp · Wikimedia Commons",
+    "alt": "Union Square, San Francisco."
+  },
+  "credits": {
+    "cinematography": [
+      "Bill Butler",
+      "Haskell Wexler (uncredited)"
+    ],
+    "production": [
+      "The Directors Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Conversation"
+    ]
+  }
+}

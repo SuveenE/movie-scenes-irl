@@ -1,0 +1,47 @@
+{
+  "id": "the-silence-of-the-lambs-1991",
+  "film": "The Silence of the Lambs",
+  "year": 1991,
+  "imdb": "tt0102926",
+  "place": "Soldiers & Sailors Memorial Hall",
+  "city": "Pittsburgh",
+  "country": "United States",
+  "lat": 40.445116,
+  "lon": -79.956442,
+  "source": "https://www.extstreet.com/The_Silence_of_the_Lambs.html",
+  "scene": "The Memphis courthouse",
+  "description": "The crowd on the steps signals Lecter’s arrival in Memphis. A Pittsburgh memorial hall plays the courthouse.",
+  "analysis": "The upper columns run out of the picture. With the faces on the stairs in shadow, the bright rectangles of the doors become the only way into the scene.",
+  "hint": "From the bottom of the steps, aim up toward the three doors from slightly left of center. Crop the roof out and put a friend against the entrance lights.",
+  "cue": {
+    "time": "01:04:57",
+    "source": "https://www.extstreet.com/The_Silence_of_the_Lambs.html",
+    "note": "Ext.Street’s frame timing."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/50112075372485008715781948390245716053725827.jpg",
+    "source": "https://www.extstreet.com/The_Silence_of_the_Lambs.html",
+    "kind": "frame",
+    "credit": "The Silence of the Lambs (1991) via Ext.Street",
+    "alt": "Figures gather below a row of lit doors under tall stone columns at night."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/SoldiersMemorial_Pittsburgh.jpg/960px-SoldiersMemorial_Pittsburgh.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:SoldiersMemorial_Pittsburgh.jpg",
+    "credit": "Willjay · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The front steps, three doorways and colonnade of Soldiers & Sailors Memorial Hall."
+  },
+  "credits": {
+    "cinematography": [
+      "Tak Fujimoto"
+    ],
+    "production": [
+      "Strong Heart Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(film)"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "spotlight-2015",
+  "imdb": "tt1895587",
+  "film": "Spotlight",
+  "year": 2015,
+  "lat": 42.346389,
+  "lon": -71.097778,
+  "place": "Fenway Park",
+  "city": "Boston",
+  "country": "United States",
+  "scene": "A night at Fenway",
+  "description": "The reporters watch a ballgame from among the fans.",
+  "hint": "From your seat, put spectators’ shoulders along the bottom and leave a narrow wedge of diamond above them.",
+  "analysis": "The players are tiny against the stands. The crowd fills most of the picture, giving us the reporters’ view.",
+  "caution": "Interior views require event or tour access.",
+  "source": "https://www.extstreet.com/Spotlight.html",
+  "cue": {
+    "time": "00:24:25",
+    "source": "https://www.extstreet.com/Spotlight.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2117792940251308964941.jpg",
+    "source": "https://www.extstreet.com/Spotlight.html",
+    "credit": "Spotlight (2015) · Ext.Street",
+    "kind": "frame",
+    "alt": "The reporters watch a ballgame from among the fans."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/131023-F-PR861-033_Hanscom_participates_in_World_Series_pregame_events.jpg/960px-131023-F-PR861-033_Hanscom_participates_in_World_Series_pregame_events.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:131023-F-PR861-033_Hanscom_participates_in_World_Series_pregame_events.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Rick Berry · Wikimedia Commons",
+    "alt": "Fenway Park."
+  },
+  "credits": {
+    "cinematography": [
+      "Masanobu Takayanagi"
+    ],
+    "production": [
+      "Participant Media",
+      "First Look Media",
+      "Anonymous Content",
+      "Rocklin/Faust Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spotlight_(film)"
+    ]
+  }
+}

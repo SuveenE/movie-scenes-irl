@@ -1,0 +1,49 @@
+{
+  "id": "a-beautiful-mind-2001",
+  "imdb": "tt0268978",
+  "film": "A Beautiful Mind",
+  "year": 2001,
+  "lat": 40.730376,
+  "lon": -73.987121,
+  "place": "St. Mark's Church in-the-Bowery",
+  "city": "New York",
+  "country": "United States",
+  "scene": "The wedding guests gather",
+  "description": "John and Alicia’s guests cluster outside St. Mark’s after the ceremony.",
+  "hint": "Look across the church fence from the sidewalk. Hold the column bases near the top of the frame.",
+  "analysis": "The iron fence separates a knot of dark coats from the light stone behind the newlyweds.",
+  "caution": "Keep church entrances clear.",
+  "source": "https://www.extstreet.com/A_Beautiful_Mind.html",
+  "cue": {
+    "time": "00:54:16",
+    "source": "https://www.extstreet.com/A_Beautiful_Mind.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/44408334060924733620155932486303.jpg",
+    "source": "https://www.extstreet.com/A_Beautiful_Mind.html",
+    "credit": "A Beautiful Mind (2001) · Ext.Street",
+    "kind": "frame",
+    "alt": "John and Alicia’s guests cluster outside St. Mark’s after the ceremony."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Saint_Mark%27s_Church_in-the-Bowery_in_2025.jpg/960px-Saint_Mark%27s_Church_in-the-Bowery_in_2025.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Mark%27s_Church_in-the-Bowery_in_2025.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Kenneth C. Zirkel · Wikimedia Commons",
+    "alt": "St. Mark's Church in-the-Bowery."
+  },
+  "credits": {
+    "cinematography": [
+      "Roger Deakins"
+    ],
+    "production": [
+      "Universal Pictures",
+      "DreamWorks Pictures",
+      "Imagine Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Beautiful_Mind"
+    ]
+  }
+}

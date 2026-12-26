@@ -1,0 +1,50 @@
+{
+  "id": "green-book-2018",
+  "imdb": "tt6966692",
+  "film": "Green Book",
+  "year": 2018,
+  "lat": 29.9512,
+  "lon": -90.0689,
+  "place": "International House Hotel",
+  "city": "New Orleans",
+  "country": "United States",
+  "scene": "A night at the Copa",
+  "description": "A canopy outside the International House Hotel marks the entrance of the New York nightclub.",
+  "hint": "From across the street, shoot along the curb after dark. Place the canopy near the top with a line of people below.",
+  "analysis": "The carpet and rope form a narrow corridor of light. The waiting crowd fills its far end.",
+  "caution": "The club dressing was temporary.",
+  "source": "https://www.extstreet.com/Green_Book.html",
+  "cue": {
+    "time": "00:03:36",
+    "source": "https://www.extstreet.com/Green_Book.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1826091320662590489662.jpg",
+    "source": "https://www.extstreet.com/Green_Book.html",
+    "credit": "Green Book (2018) · Ext.Street",
+    "kind": "frame",
+    "alt": "A canopy outside the International House Hotel marks the entrance of the New York nightclub."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/International_House_Hotel.jpg/960px-International_House_Hotel.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:International_House_Hotel.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "LittleT889 · Wikimedia Commons",
+    "alt": "International House Hotel."
+  },
+  "credits": {
+    "cinematography": [
+      "Sean Porter"
+    ],
+    "production": [
+      "Participant Media",
+      "DreamWorks Pictures",
+      "Innisfree Pictures",
+      "Cinetic Media"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Green_Book_(film)"
+    ]
+  }
+}

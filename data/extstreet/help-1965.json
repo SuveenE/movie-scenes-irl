@@ -1,0 +1,48 @@
+{
+  "id": "help-1965",
+  "imdb": "tt0059260",
+  "film": "Help!",
+  "year": 1965,
+  "lat": 51.5585,
+  "lon": -0.68823,
+  "place": "Cliveden House",
+  "city": "Taplow",
+  "country": "United Kingdom",
+  "scene": "Clang’s garden party",
+  "description": "White tablecloths dot the lawn below Cliveden’s clock tower.",
+  "hint": "From the visitor route, place a low bench in the foreground and let the hedge run beneath the clock.",
+  "analysis": "The hedge hides much of the house. Formal little clusters of chairs look especially odd on the immense lawn.",
+  "caution": "Check garden admission and photography rules.",
+  "source": "https://www.extstreet.com/Help.html",
+  "cue": {
+    "time": "00:16:58",
+    "source": "https://www.extstreet.com/Help.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/64286074825380.jpg",
+    "source": "https://www.extstreet.com/Help.html",
+    "credit": "Help! (1965) · Ext.Street",
+    "kind": "frame",
+    "alt": "White tablecloths dot the lawn below Cliveden’s clock tower."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Cliveden_House_-_geograph.org.uk_-_7009800.jpg/960px-Cliveden_House_-_geograph.org.uk_-_7009800.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cliveden_House_-_geograph.org.uk_-_7009800.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Mark Percy · Wikimedia Commons",
+    "alt": "Cliveden."
+  },
+  "credits": {
+    "cinematography": [
+      "David Watkin"
+    ],
+    "production": [
+      "Walter Shenson Films",
+      "Subafilms"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Help!_(film)"
+    ]
+  }
+}

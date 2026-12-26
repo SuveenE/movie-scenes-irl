@@ -1,0 +1,50 @@
+{
+  "id": "its-a-wonderful-life-1946",
+  "film": "It's a Wonderful Life",
+  "year": 1946,
+  "imdb": "tt0038650",
+  "place": "Beverly Hills High School Swim Gym",
+  "city": "Beverly Hills",
+  "country": "United States",
+  "lat": 34.06285,
+  "lon": -118.41246,
+  "source": "https://www.extstreet.com/Its_a_Wonderful_Life.html",
+  "scene": "The dance above the pool",
+  "description": "George and Mary dance in a gym whose floor slides open over a swimming pool. The Beverly Hills school supplied the real mechanism.",
+  "analysis": "The high angle shows how closely the dancers surround each other. Their dark jackets hide much of the floor just as it becomes the most important part of the scene.",
+  "hint": "In an accessible hall, use a raised side seat and frame a pair of dancers within a ring of friends. Leave a narrow band of spectators at the top.",
+  "cue": {
+    "time": "00:21:32",
+    "source": "https://www.extstreet.com/Its_a_Wonderful_Life.html",
+    "note": "Ext.Street’s frame timing."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/47686643668235923936224987237727641992.jpg",
+    "source": "https://www.extstreet.com/Its_a_Wonderful_Life.html",
+    "kind": "frame",
+    "credit": "It's a Wonderful Life (1946) via Ext.Street",
+    "alt": "Couples dance below a packed upper gallery in a black-and-white gymnasium scene."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BHHSSwimGym.JPG/500px-BHHSSwimGym.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:BHHSSwimGym.JPG",
+    "credit": "B3njaminyang · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The Beverly Hills name spans the entrance to the school’s arched Swim Gym.",
+    "note": "The photo shows the gym exterior. The pin marks the school campus."
+  },
+  "caution": "This is a working school. Use a different hall for the recreation unless you have permission.",
+  "credits": {
+    "cinematography": [
+      "Joseph Walker",
+      "Joseph Biroc"
+    ],
+    "production": [
+      "Liberty Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/It's_a_Wonderful_Life"
+    ]
+  }
+}

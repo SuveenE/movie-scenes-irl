@@ -1,0 +1,48 @@
+{
+  "id": "elf-2003",
+  "imdb": "tt0319343",
+  "film": "Elf",
+  "year": 2003,
+  "lat": 40.7569,
+  "lon": -73.9547,
+  "place": "Queensboro Bridge",
+  "city": "New York",
+  "country": "United States",
+  "scene": "Buddy on the bridge",
+  "description": "Buddy stops beside the Queensboro Bridge railing at night.",
+  "hint": "From a pedestrian path, point along the railing. Put a green coat on the left and let the lights fade behind it.",
+  "analysis": "The rail and string of lamps meet behind Buddy. Small points of light leave his face isolated in the dark.",
+  "caution": "The riverside photo shows the span. Pedestrian routes have changed.",
+  "source": "https://www.extstreet.com/Elf.html",
+  "cue": {
+    "time": "01:14:30",
+    "source": "https://www.extstreet.com/Elf.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1997230279961.jpg",
+    "source": "https://www.extstreet.com/Elf.html",
+    "credit": "Elf (2003) · Ext.Street",
+    "kind": "frame",
+    "alt": "Buddy stops beside the Queensboro Bridge railing at night."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Queensboro_Bridge_October_2024_006.jpg/960px-Queensboro_Bridge_October_2024_006.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Queensboro_Bridge_October_2024_006.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Kidfly182 · Wikimedia Commons",
+    "alt": "Queensboro Bridge."
+  },
+  "credits": {
+    "cinematography": [
+      "Greg Gardiner"
+    ],
+    "production": [
+      "New Line Cinema",
+      "Guy Walks Into a Bar"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elf_(film)"
+    ]
+  }
+}

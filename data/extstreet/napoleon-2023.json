@@ -1,0 +1,48 @@
+{
+  "id": "napoleon-2023",
+  "imdb": "tt13287846",
+  "film": "Napoleon",
+  "year": 2023,
+  "lat": 51.5111,
+  "lon": -0.1178,
+  "place": "Somerset House",
+  "city": "London",
+  "country": "United Kingdom",
+  "scene": "The execution of Marie Antoinette",
+  "description": "Somerset House becomes a Paris square packed with onlookers.",
+  "hint": "From a public entrance, aim diagonally toward the opposite corner of the court. Keep both wings in view.",
+  "analysis": "The identical rows of windows hold the crowd in a rectangle. The isolated platform interrupts that pattern.",
+  "caution": "The scaffold and period scenery were temporary.",
+  "source": "https://www.extstreet.com/Napoleon.html",
+  "cue": {
+    "time": "00:02:48",
+    "source": "https://www.extstreet.com/Napoleon.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2064424114626363422.jpg",
+    "source": "https://www.extstreet.com/Napoleon.html",
+    "credit": "Napoleon (2023) · Ext.Street",
+    "kind": "frame",
+    "alt": "Somerset House becomes a Paris square packed with onlookers."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/The_courtyard_of_Somerset_House%2C_Strand%2C_London_-_geograph.org.uk_-_1601172.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_courtyard_of_Somerset_House,_Strand,_London_-_geograph.org.uk_-_1601172.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Anthony O'Neil · Wikimedia Commons",
+    "alt": "Somerset House."
+  },
+  "credits": {
+    "cinematography": [
+      "Dariusz Wolski"
+    ],
+    "production": [
+      "Apple Studios",
+      "Scott Free Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Napoleon_(2023_film)"
+    ]
+  }
+}

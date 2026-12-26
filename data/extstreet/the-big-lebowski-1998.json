@@ -1,0 +1,47 @@
+{
+  "id": "the-big-lebowski-1998",
+  "imdb": "tt0118715",
+  "film": "The Big Lebowski",
+  "year": 1998,
+  "lat": 34.063288,
+  "lon": -118.361603,
+  "place": "Johnie's Coffee Shop",
+  "city": "Los Angeles",
+  "country": "United States",
+  "scene": "Coffee with Walter",
+  "description": "Walter and the Dude sit shoulder to shoulder at Johnie’s Coffee Shop.",
+  "hint": "At a diner where photography is allowed, face a booth with the window behind it. Keep the cups just inside the bottom edge.",
+  "analysis": "The blinds repeat the horizontal lines of the table. Both men face the same way, leaving their listener outside the picture.",
+  "caution": "The reference photo shows the exterior. Do not assume the booth is accessible.",
+  "source": "https://www.extstreet.com/The_Big_Lebowski.html",
+  "cue": {
+    "time": "00:52:52",
+    "source": "https://www.extstreet.com/The_Big_Lebowski.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/58755529863624152910000828077929.jpg",
+    "source": "https://www.extstreet.com/The_Big_Lebowski.html",
+    "credit": "The Big Lebowski (1998) · Ext.Street",
+    "kind": "frame",
+    "alt": "Walter and the Dude sit shoulder to shoulder at Johnie’s Coffee Shop."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Johnie_Coffee_Shop_Restaurant.jpg/960px-Johnie_Coffee_Shop_Restaurant.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Johnie_Coffee_Shop_Restaurant.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Michael Mooney · Wikimedia Commons",
+    "alt": "Johnie's Coffee Shop."
+  },
+  "credits": {
+    "cinematography": [
+      "Roger Deakins"
+    ],
+    "production": [
+      "Working Title Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Big_Lebowski"
+    ]
+  }
+}

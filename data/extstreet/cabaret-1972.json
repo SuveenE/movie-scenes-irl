@@ -1,0 +1,47 @@
+{
+  "id": "cabaret-1972",
+  "imdb": "tt0068327",
+  "film": "Cabaret",
+  "year": 1972,
+  "lat": 53.867222,
+  "lon": 10.669167,
+  "place": "Lübeck Hauptbahnhof",
+  "city": "Lübeck",
+  "country": "Germany",
+  "scene": "Brian arrives in Berlin",
+  "description": "Lübeck’s main station stands in for Berlin as Brian arrives by train.",
+  "hint": "From a permitted platform area behind the safety line, aim toward the bright glass roof. Keep travelers to one side.",
+  "analysis": "Backlight turns the locomotive into a solid silhouette. The waiting crowd makes a second dark shape along the platform.",
+  "caution": "The location photograph shows the station entrance. Stay off the tracks.",
+  "source": "https://www.extstreet.com/Cabaret.html",
+  "cue": {
+    "time": "00:02:54",
+    "source": "https://www.extstreet.com/Cabaret.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/57566094799508051.jpg",
+    "source": "https://www.extstreet.com/Cabaret.html",
+    "credit": "Cabaret (1972) · Ext.Street",
+    "kind": "frame",
+    "alt": "Lübeck’s main station stands in for Berlin as Brian arrives by train."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/L%C3%BCbeck_Hauptbahnhof_%2850228993271%29.jpg/960px-L%C3%BCbeck_Hauptbahnhof_%2850228993271%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:L%C3%BCbeck_Hauptbahnhof_(50228993271).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Jorge Franganillo · Wikimedia Commons",
+    "alt": "Lübeck Hauptbahnhof."
+  },
+  "credits": {
+    "cinematography": [
+      "Geoffrey Unsworth"
+    ],
+    "production": [
+      "ABC Pictures Corp."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cabaret_(1972_film)"
+    ]
+  }
+}

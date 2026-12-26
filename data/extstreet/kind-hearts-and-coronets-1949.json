@@ -1,0 +1,47 @@
+{
+  "id": "kind-hearts-and-coronets-1949",
+  "imdb": "tt0041546",
+  "film": "Kind Hearts and Coronets",
+  "year": 1949,
+  "lat": 51.248889,
+  "lon": 0.63,
+  "place": "Leeds Castle",
+  "city": "Maidstone",
+  "country": "United Kingdom",
+  "scene": "The family seat",
+  "description": "Leeds Castle plays the ancestral home of the D’Ascoynes.",
+  "hint": "On a visitor path, put the castle in the left half and a broad tree on the right. Leave plenty of lawn.",
+  "analysis": "The curving drive takes an indirect route to the house. The open foreground makes it seem harder to reach.",
+  "caution": "Check estate admission.",
+  "source": "https://www.extstreet.com/Kind_Hearts_and_Coronets.html",
+  "cue": {
+    "time": "01:18:57",
+    "source": "https://www.extstreet.com/Kind_Hearts_and_Coronets.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/44980522469369567999071488267171663809428151.jpg",
+    "source": "https://www.extstreet.com/Kind_Hearts_and_Coronets.html",
+    "credit": "Kind Hearts and Coronets (1949) · Ext.Street",
+    "kind": "frame",
+    "alt": "Leeds Castle plays the ancestral home of the D’Ascoynes."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Leeds_castle.JPG/960px-Leeds_castle.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Leeds_castle.JPG",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Adusha · Wikimedia Commons",
+    "alt": "Leeds Castle."
+  },
+  "credits": {
+    "cinematography": [
+      "Douglas Slocombe"
+    ],
+    "production": [
+      "Ealing Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kind_Hearts_and_Coronets"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "mothers-pride-2026",
+  "imdb": "tt32569057",
+  "film": "Mother's Pride",
+  "year": 2026,
+  "lat": 51.2665,
+  "lon": -2.1995,
+  "place": "Westbury railway station",
+  "city": "Westbury",
+  "country": "United Kingdom",
+  "scene": "Arrival in Birchbury",
+  "description": "A temporary sign gives Westbury station its fictional name.",
+  "hint": "From the forecourt, face the entrance squarely and put a figure directly beneath the sign.",
+  "analysis": "The doorway makes a dark frame around the traveler. Matching windows on either side give the name board pride of place.",
+  "caution": "The station signs now read Westbury.",
+  "source": "https://www.extstreet.com/Mothers_Pride.html",
+  "cue": {
+    "time": "00:03:52",
+    "source": "https://www.extstreet.com/Mothers_Pride.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/58706651922610885724175466.jpg",
+    "source": "https://www.extstreet.com/Mothers_Pride.html",
+    "credit": "Mother's Pride (2026) · Ext.Street",
+    "kind": "frame",
+    "alt": "A temporary sign gives Westbury station its fictional name."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/2015_at_Westbury_station_-_ticket_office_from_approach_road.JPG/960px-2015_at_Westbury_station_-_ticket_office_from_approach_road.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_at_Westbury_station_-_ticket_office_from_approach_road.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Geof Sheppard · Wikimedia Commons",
+    "alt": "Westbury railway station."
+  },
+  "credits": {
+    "cinematography": [
+      "Toby Moore"
+    ],
+    "production": [
+      "Circus Studios",
+      "Media Finance Capital",
+      "Foundry",
+      "Principal Film Finance",
+      "Flying Fish Productions",
+      "Fred Films",
+      "Powder Keg Pictures",
+      "Twickenham Film Studios",
+      "Globe Productions",
+      "Omeira Studio Partners"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mother's_Pride_(film)"
+    ]
+  }
+}

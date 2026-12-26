@@ -1,0 +1,49 @@
+{
+  "id": "oppenheimer-2023",
+  "imdb": "tt15398776",
+  "film": "Oppenheimer",
+  "year": 2023,
+  "lat": 37.869003,
+  "lon": -122.264814,
+  "place": "Edwards Stadium",
+  "city": "Berkeley",
+  "country": "United States",
+  "scene": "Three men on the field",
+  "description": "Berkeley stands in for Chicago as three men in suits walk across the grass.",
+  "hint": "From an approved field viewpoint, put the empty stands on the right and space three walkers across the foreground.",
+  "analysis": "Their long shadows stretch back toward us. The empty bleachers make the figures look conspicuously alone.",
+  "caution": "Check stadium access before visiting.",
+  "source": "https://www.extstreet.com/Oppenheimer.html",
+  "cue": {
+    "time": "01:07:28",
+    "source": "https://www.extstreet.com/Oppenheimer.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1941350620163783578196441.jpg",
+    "source": "https://www.extstreet.com/Oppenheimer.html",
+    "credit": "Oppenheimer (2023) · Ext.Street",
+    "kind": "frame",
+    "alt": "Berkeley stands in for Chicago as three men in suits walk across the grass."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/George_C._Edwards_Stadium_%28Berkeley%2C_CA%29.jpg/960px-George_C._Edwards_Stadium_%28Berkeley%2C_CA%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:George_C._Edwards_Stadium_(Berkeley,_CA).jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Sanfranman59 · Wikimedia Commons",
+    "alt": "Edwards Stadium."
+  },
+  "credits": {
+    "cinematography": [
+      "Hoyte van Hoytema"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Syncopy",
+      "Atlas Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oppenheimer_(film)"
+    ]
+  }
+}

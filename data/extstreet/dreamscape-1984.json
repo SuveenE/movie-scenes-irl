@@ -1,0 +1,47 @@
+{
+  "id": "dreamscape-1984",
+  "imdb": "tt0087175",
+  "film": "Dreamscape",
+  "year": 1984,
+  "lat": 33.808611,
+  "lon": -118.043611,
+  "place": "Los Alamitos Race Course",
+  "city": "Cypress",
+  "country": "United States",
+  "scene": "At the racetrack",
+  "description": "Spectators watch a race from the stands at Los Alamitos.",
+  "hint": "From a spectator area, frame a friend rising from a seat. Keep the rows of railings behind them.",
+  "analysis": "The people leaning forward break the horizontal pattern of seats. Their shared gaze tells us where the race is happening.",
+  "caution": "Check admission and photography rules. The photo looks toward the track.",
+  "source": "https://www.extstreet.com/Dreamscape.html",
+  "cue": {
+    "time": "00:03:52",
+    "source": "https://www.extstreet.com/Dreamscape.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1752835448502955687829.jpg",
+    "source": "https://www.extstreet.com/Dreamscape.html",
+    "credit": "Dreamscape (1984) · Ext.Street",
+    "kind": "frame",
+    "alt": "Spectators watch a race from the stands at Los Alamitos."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Los_Alamitos_track_2016_14.jpg/960px-Los_Alamitos_track_2016_14.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Alamitos_track_2016_14.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Montanabw · Wikimedia Commons",
+    "alt": "Los Alamitos Race Course."
+  },
+  "credits": {
+    "cinematography": [
+      "Brian Tufano"
+    ],
+    "production": [
+      "Zupnik-Curtis Enterprises"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dreamscape_(1984_film)"
+    ]
+  }
+}

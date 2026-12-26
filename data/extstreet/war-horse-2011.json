@@ -1,0 +1,49 @@
+{
+  "id": "war-horse-2011",
+  "imdb": "tt1568911",
+  "film": "War Horse",
+  "year": 2011,
+  "lat": 51.493,
+  "lon": -2.229,
+  "place": "Market Cross",
+  "city": "Castle Combe",
+  "country": "United Kingdom",
+  "scene": "The horse auction",
+  "description": "A crowd gathers around the auction in a stone village square.",
+  "hint": "From a safe edge of the square, leave the market cross just right of center and frame over the shoulders of friends.",
+  "analysis": "The dark semicircle of hats leads up to the roof over the market cross. The horse has only a small opening through which to enter the scene.",
+  "source": "https://www.extstreet.com/War_Horse.html",
+  "cue": {
+    "time": "00:06:32",
+    "source": "https://www.extstreet.com/War_Horse.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/71085632707798841266.jpg",
+    "source": "https://www.extstreet.com/War_Horse.html",
+    "credit": "War Horse (2011) · Ext.Street",
+    "kind": "frame",
+    "alt": "A crowd gathers around the auction in a stone village square."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Castle_combe_river.jpg/960px-Castle_combe_river.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Castle_combe_river.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Saffron Blaze · Wikimedia Commons",
+    "alt": "Castle Combe."
+  },
+  "credits": {
+    "cinematography": [
+      "Janusz Kamiński"
+    ],
+    "production": [
+      "DreamWorks Pictures",
+      "Reliance Entertainment",
+      "Amblin Entertainment",
+      "The Kennedy/Marshall Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/War_Horse_(film)"
+    ]
+  }
+}

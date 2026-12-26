@@ -1,0 +1,50 @@
+{
+  "id": "jaws-1975",
+  "film": "Jaws",
+  "year": 1975,
+  "imdb": "tt0073195",
+  "place": "Chappaquiddick Ferry",
+  "city": "Edgartown",
+  "country": "United States",
+  "lat": 41.389057,
+  "lon": -70.509171,
+  "source": "https://www.extstreet.com/Jaws.html",
+  "scene": "The mayor corners Brody",
+  "description": "The mayor catches up with Chief Brody on the short ferry crossing as Brody tries to close the beaches.",
+  "analysis": "The parked car and the rail leave Brody a narrow strip of deck. Even with open water beside him, he has little room to avoid the conversation.",
+  "hint": "From a permitted passenger position, look along the low rail with a companion to the left and a vehicle on the right. Keep the landing beyond them in view.",
+  "cue": {
+    "time": "00:11:58",
+    "source": "https://www.extstreet.com/Jaws.html",
+    "note": "Ext.Street’s frame timing."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2125537259730.jpg",
+    "source": "https://www.extstreet.com/Jaws.html",
+    "kind": "frame",
+    "credit": "Jaws (1975) via Ext.Street",
+    "alt": "Brody stands beside a ferry rail with a car facing the camera on the right."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Ferry_On_time_II%2C_between_Chappaquiddick_Island_and_Edgartown.jpg/960px-Ferry_On_time_II%2C_between_Chappaquiddick_Island_and_Edgartown.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferry_On_time_II,_between_Chappaquiddick_Island_and_Edgartown.jpg",
+    "credit": "Le grand Cricri · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "The On Time II carries vehicles between Edgartown and Chappaquiddick Island.",
+    "note": "The pin marks the crossing. The photograph shows the ferry from outside."
+  },
+  "caution": "Follow the crew’s instructions and stay outside vehicle lanes.",
+  "credits": {
+    "cinematography": [
+      "Bill Butler"
+    ],
+    "production": [
+      "Zanuck/Brown Company",
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jaws_(film)"
+    ]
+  }
+}

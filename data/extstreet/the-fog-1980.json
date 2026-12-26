@@ -1,0 +1,47 @@
+{
+  "id": "the-fog-1980",
+  "imdb": "tt0080749",
+  "film": "The Fog",
+  "year": 1980,
+  "lat": 37.995621,
+  "lon": -123.023215,
+  "place": "Point Reyes Lighthouse",
+  "city": "Inverness",
+  "country": "United States",
+  "scene": "The descent to the light",
+  "description": "A steep stair links the headland to the lighthouse that houses Stevie’s radio station.",
+  "hint": "At the upper landing, aim down the handrails and let the sea fill the space beyond the person on the stairs.",
+  "analysis": "The rails plunge toward the rocks. Only a thin line separates the figure from the open water behind her.",
+  "caution": "Follow posted stair closures and use the overlook when the steps are closed.",
+  "source": "https://www.extstreet.com/The_Fog.html",
+  "cue": {
+    "time": "00:42:17",
+    "source": "https://www.extstreet.com/The_Fog.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2222253122929410519.jpg",
+    "source": "https://www.extstreet.com/The_Fog.html",
+    "credit": "The Fog (1980) · Ext.Street",
+    "kind": "frame",
+    "alt": "A steep stair links the headland to the lighthouse that houses Stevie’s radio station."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Point_Reyes_Lighthouse_in_December_2019.jpg/960px-Point_Reyes_Lighthouse_in_December_2019.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Point_Reyes_Lighthouse_in_December_2019.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Frank Schulenburg · Wikimedia Commons",
+    "alt": "Point Reyes Lighthouse."
+  },
+  "credits": {
+    "cinematography": [
+      "Dean Cundey"
+    ],
+    "production": [
+      "Debra Hill Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Fog"
+    ]
+  }
+}

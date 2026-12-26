@@ -1,0 +1,49 @@
+{
+  "id": "hellbound-hellraiser-ii-1988",
+  "imdb": "tt0095294",
+  "film": "Hellbound: Hellraiser II",
+  "year": 1988,
+  "lat": 51.546,
+  "lon": -0.534,
+  "place": "Heatherden Hall",
+  "city": "Iver Heath",
+  "country": "United Kingdom",
+  "scene": "The Channard Institute",
+  "description": "The white facade of Heatherden Hall appears beyond the institute’s clipped garden.",
+  "hint": "Study how the path passes between two trimmed bushes. To echo the view elsewhere, keep the figure low and the house centered.",
+  "analysis": "The two shrubs act like gateposts. Against the bright facade, the dark figure already seems enclosed.",
+  "caution": "Heatherden Hall sits inside Pinewood Studios. Use this as a reference unless you have authorized access.",
+  "source": "https://www.extstreet.com/Hellbound_Hellraiser_II.html",
+  "cue": {
+    "time": "00:17:55",
+    "source": "https://www.extstreet.com/Hellbound_Hellraiser_II.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1393119432883383450790038361185773258484670.jpg",
+    "source": "https://www.extstreet.com/Hellbound_Hellraiser_II.html",
+    "credit": "Hellbound: Hellraiser II (1988) · Ext.Street",
+    "kind": "frame",
+    "alt": "The white facade of Heatherden Hall appears beyond the institute’s clipped garden."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Heatherden_Hall.jpg/960px-Heatherden_Hall.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Heatherden_Hall.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Ruth Riddle · Wikimedia Commons",
+    "alt": "Heatherden Hall."
+  },
+  "credits": {
+    "cinematography": [
+      "Robin Vidgeon"
+    ],
+    "production": [
+      "Troopstar",
+      "Film Futures",
+      "New World Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hellbound:_Hellraiser_II"
+    ]
+  }
+}

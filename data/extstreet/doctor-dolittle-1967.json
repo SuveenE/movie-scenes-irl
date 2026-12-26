@@ -1,0 +1,46 @@
+{
+  "id": "doctor-dolittle-1967",
+  "imdb": "tt0061584",
+  "film": "Doctor Dolittle",
+  "year": 1967,
+  "lat": 13.96376,
+  "lon": -61.025979,
+  "place": "Marigot Bay",
+  "city": "Marigot Bay",
+  "country": "Saint Lucia",
+  "scene": "Land after the wreck",
+  "description": "The survivors reach a sheltered beach at Marigot Bay.",
+  "hint": "From an accessible stretch of waterfront, frame the beach on the left and leave the mouth of the bay open on the right.",
+  "analysis": "The shore curves around the figures before opening into the distance. Scattered boards carry the wreck into the foreground.",
+  "source": "https://www.extstreet.com/Doctor_Dolittle_(1967).html",
+  "cue": {
+    "time": "01:55:10",
+    "source": "https://www.extstreet.com/Doctor_Dolittle_(1967).html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/42741382990470221116910464072437222625995.jpg",
+    "source": "https://www.extstreet.com/Doctor_Dolittle_(1967).html",
+    "credit": "Doctor Dolittle (1967) · Ext.Street",
+    "kind": "frame",
+    "alt": "The survivors reach a sheltered beach at Marigot Bay."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Marigot_Bay%2C_St._Lucia.jpg/960px-Marigot_Bay%2C_St._Lucia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Marigot_Bay,_St._Lucia.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Charles J. Sharp · Wikimedia Commons",
+    "alt": "Marigot Bay."
+  },
+  "credits": {
+    "cinematography": [
+      "Robert L. Surtees"
+    ],
+    "production": [
+      "APJAC Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Doctor_Dolittle_(1967_film)"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "gremlins-1984",
+  "imdb": "tt0087363",
+  "film": "Gremlins",
+  "year": 1984,
+  "lat": 34.141395,
+  "lon": -118.34978,
+  "place": "Courthouse Square",
+  "city": "Universal City",
+  "country": "United States",
+  "scene": "Winter in Kingston Falls",
+  "description": "Snow transforms Universal’s Courthouse Square into Kingston Falls.",
+  "hint": "From an authorized tour viewpoint, frame the square with the courthouse behind a strip of open lawn.",
+  "analysis": "White roofs carry the eye from the square into the distant town. The high view makes the set seem much larger.",
+  "caution": "Studio access is restricted. Tour routes and set dressing vary.",
+  "source": "https://www.extstreet.com/Gremlins.html",
+  "cue": {
+    "time": "00:05:54",
+    "source": "https://www.extstreet.com/Gremlins.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1900205919130366024.jpg",
+    "source": "https://www.extstreet.com/Gremlins.html",
+    "credit": "Gremlins (1984) · Ext.Street",
+    "kind": "frame",
+    "alt": "Snow transforms Universal’s Courthouse Square into Kingston Falls."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Universal_Studios_Lot_%282%29.jpg/960px-Universal_Studios_Lot_%282%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Universal_Studios_Lot_(2).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "R.A. Perquin · Wikimedia Commons",
+    "alt": "Courthouse Square."
+  },
+  "credits": {
+    "cinematography": [
+      "John Hora"
+    ],
+    "production": [
+      "Warner Bros.",
+      "Amblin Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gremlins"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "the-sound-of-music-1965",
+  "imdb": "tt0059742",
+  "film": "The Sound of Music",
+  "year": 1965,
+  "lat": 47.796111,
+  "lon": 13.051667,
+  "place": "Nonnberg Abbey",
+  "city": "Salzburg",
+  "country": "Austria",
+  "scene": "Maria sets out",
+  "description": "Maria carries her belongings out of the abbey in Salzburg.",
+  "hint": "From an open approach, center the doorway and keep the curve of the path below it. Have a friend walk toward you.",
+  "analysis": "The bend in the gravel takes Maria away from the door. A dark bag on each side makes her silhouette unmistakable.",
+  "caution": "Respect the convent’s private areas. The aerial photo shows the complex.",
+  "source": "https://www.extstreet.com/The_Sound_of_Music.html",
+  "cue": {
+    "time": "00:18:25",
+    "source": "https://www.extstreet.com/The_Sound_of_Music.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/56464076230185757497464509522888776.jpg",
+    "source": "https://www.extstreet.com/The_Sound_of_Music.html",
+    "credit": "The Sound of Music (1965) · Ext.Street",
+    "kind": "frame",
+    "alt": "Maria carries her belongings out of the abbey in Salzburg."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Aerial_image_of_Nonnberg_Abbey_%28view_from_the_south%29.jpg/960px-Aerial_image_of_Nonnberg_Abbey_%28view_from_the_south%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Nonnberg_Abbey_(view_from_the_south).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Carsten Steger · Wikimedia Commons",
+    "alt": "Nonnberg Abbey."
+  },
+  "credits": {
+    "cinematography": [
+      "Ted McCord"
+    ],
+    "production": [
+      "Argyle Enterprises"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)"
+    ]
+  }
+}

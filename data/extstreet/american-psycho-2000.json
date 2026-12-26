@@ -1,0 +1,47 @@
+{
+  "id": "american-psycho-2000",
+  "imdb": "tt0144084",
+  "film": "American Psycho",
+  "year": 2000,
+  "lat": 43.6479,
+  "lon": -79.3808,
+  "place": "Toronto-Dominion Centre",
+  "city": "Toronto",
+  "country": "Canada",
+  "scene": "Bateman’s office tower",
+  "description": "The glass walls of Toronto’s banking district stand in for Patrick Bateman’s Manhattan workplace.",
+  "hint": "From the plaza, aim sharply upward and let the nearest black facade run beyond the top and right edges.",
+  "analysis": "A strip of pale sky separates two nearly identical window grids. The missing roofline makes the tower feel endless.",
+  "source": "https://www.extstreet.com/American_Psycho.html",
+  "cue": {
+    "time": "00:07:20",
+    "source": "https://www.extstreet.com/American_Psycho.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/47972674779162151411529443589.jpg",
+    "source": "https://www.extstreet.com/American_Psycho.html",
+    "credit": "American Psycho (2000) · Ext.Street",
+    "kind": "frame",
+    "alt": "The glass walls of Toronto’s banking district stand in for Patrick Bateman’s Manhattan workplace."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Toronto_Dominion_Centre%2C_January_26_2026_%28cropped%29.jpg/960px-Toronto_Dominion_Centre%2C_January_26_2026_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Toronto_Dominion_Centre,_January_26_2026_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Dillan Payne · Wikimedia Commons",
+    "alt": "Toronto-Dominion Centre."
+  },
+  "credits": {
+    "cinematography": [
+      "Andrzej Sekuła"
+    ],
+    "production": [
+      "Edward R. Pressman Productions",
+      "Muse Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Psycho_(film)"
+    ]
+  }
+}

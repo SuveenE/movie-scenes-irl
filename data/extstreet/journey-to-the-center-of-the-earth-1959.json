@@ -1,0 +1,47 @@
+{
+  "id": "journey-to-the-center-of-the-earth-1959",
+  "imdb": "tt0052948",
+  "film": "Journey to the Center of the Earth",
+  "year": 1959,
+  "lat": 55.948611,
+  "lon": -3.200833,
+  "place": "Edinburgh Castle",
+  "city": "Edinburgh",
+  "country": "United Kingdom",
+  "scene": "The pipers set out",
+  "description": "Pipers march out of Edinburgh Castle and across the esplanade.",
+  "hint": "Stand on the open esplanade with the gate on the right. Leave the foreground clear for approaching walkers.",
+  "analysis": "A low strip of paving separates us from the gate. Bright uniforms make the procession distinct against the stone.",
+  "source": "https://www.extstreet.com/Journey_to_the_Center_of_the_Earth.html",
+  "cue": {
+    "time": "00:02:12",
+    "source": "https://www.extstreet.com/Journey_to_the_Center_of_the_Earth.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1177169880004893793340280318418580881730374900184442471226.jpg",
+    "source": "https://www.extstreet.com/Journey_to_the_Center_of_the_Earth.html",
+    "credit": "Journey to the Center of the Earth (1959) · Ext.Street",
+    "kind": "frame",
+    "alt": "Pipers march out of Edinburgh Castle and across the esplanade."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Edinburgh_Castle_-_aerial_-_2025-04-19_01_%28cropped%29.jpg/960px-Edinburgh_Castle_-_aerial_-_2025-04-19_01_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_-_aerial_-_2025-04-19_01_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "瑞丽江的河水 · Wikimedia Commons",
+    "alt": "Edinburgh Castle."
+  },
+  "credits": {
+    "cinematography": [
+      "Leo Tover"
+    ],
+    "production": [
+      "Cooga Mooga Film Productions, Inc.",
+      "Joseph M. Schenck Enterprises, Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Journey_to_the_Center_of_the_Earth_(1959_film)"
+    ]
+  }
+}

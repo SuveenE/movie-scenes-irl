@@ -1,0 +1,48 @@
+{
+  "id": "argo-2012",
+  "imdb": "tt1024648",
+  "film": "Argo",
+  "year": 2012,
+  "lat": 34.066389,
+  "lon": -118.413056,
+  "place": "The Beverly Hilton",
+  "city": "Beverly Hills",
+  "country": "United States",
+  "scene": "The Beverly Hilton",
+  "description": "The film introduces the Beverly Hilton from high above its driveway.",
+  "hint": "From a public sidewalk, angle toward the junction of the hotel wings. Keep the sign near the upper middle.",
+  "analysis": "The wings bend around the curved drive. From above, the pattern of balconies points back toward the hotel name.",
+  "caution": "The street photo shows a lower viewpoint than the film.",
+  "source": "https://www.extstreet.com/Argo.html",
+  "cue": {
+    "time": "00:38:08",
+    "source": "https://www.extstreet.com/Argo.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/58669035431110.jpg",
+    "source": "https://www.extstreet.com/Argo.html",
+    "credit": "Argo (2012) · Ext.Street",
+    "kind": "frame",
+    "alt": "The film introduces the Beverly Hilton from high above its driveway."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/BeverlyHilton03.jpg/960px-BeverlyHilton03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:BeverlyHilton03.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Minnaert · Wikimedia Commons",
+    "alt": "The Beverly Hilton."
+  },
+  "credits": {
+    "cinematography": [
+      "Rodrigo Prieto"
+    ],
+    "production": [
+      "GK Films",
+      "Smokehouse Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argo_(2012_film)"
+    ]
+  }
+}

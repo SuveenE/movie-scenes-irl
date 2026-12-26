@@ -1,0 +1,48 @@
+{
+  "id": "nighthawks-1981",
+  "imdb": "tt0082817",
+  "film": "Nighthawks",
+  "year": 1981,
+  "lat": 40.7794,
+  "lon": -73.9631,
+  "place": "Metropolitan Museum of Art",
+  "city": "New York",
+  "country": "United States",
+  "scene": "A reception at the Met",
+  "description": "Guests arrive at the Metropolitan Museum of Art for a United Nations event.",
+  "hint": "From a permitted overlook in the Great Hall, include the doorways below and a strip of balcony above.",
+  "analysis": "The bright entrance throws each new arrival into silhouette. The people lining the balcony look down on the same spectacle.",
+  "caution": "The photo shows the Fifth Avenue entrance. Check gallery access.",
+  "source": "https://www.extstreet.com/Nighthawks.html",
+  "cue": {
+    "time": "01:07:01",
+    "source": "https://www.extstreet.com/Nighthawks.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/61689338969486059956172.jpg",
+    "source": "https://www.extstreet.com/Nighthawks.html",
+    "credit": "Nighthawks (1981) · Ext.Street",
+    "kind": "frame",
+    "alt": "Guests arrive at the Metropolitan Museum of Art for a United Nations event."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park%2C_NYC.jpg/960px-Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park%2C_NYC.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Metropolitan_Museum_of_Art_(The_Met)_-_Central_Park,_NYC.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Hugo Schneider · Wikimedia Commons",
+    "alt": "Metropolitan Museum of Art."
+  },
+  "credits": {
+    "cinematography": [
+      "James A. Contner"
+    ],
+    "production": [
+      "Martin Poll Productions",
+      "The Production Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nighthawks_(1981_film)"
+    ]
+  }
+}

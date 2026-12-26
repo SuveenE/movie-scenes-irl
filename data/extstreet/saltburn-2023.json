@@ -1,0 +1,49 @@
+{
+  "id": "saltburn-2023",
+  "imdb": "tt17351924",
+  "film": "Saltburn",
+  "year": 2023,
+  "lat": 51.7534,
+  "lon": -1.2539,
+  "place": "Radcliffe Camera",
+  "city": "Oxford",
+  "country": "United Kingdom",
+  "scene": "Oliver reaches Oxford",
+  "description": "Oliver joins the students walking toward the Radcliffe Camera.",
+  "hint": "From Radcliffe Square, follow a companion toward the curved wall. Crop the dome to keep the street in view.",
+  "analysis": "The round building fills the background while the nearest student blocks part of the left edge. We seem to arrive in the middle of a crowd.",
+  "source": "https://www.extstreet.com/Saltburn.html",
+  "cue": {
+    "time": "00:02:30",
+    "source": "https://www.extstreet.com/Saltburn.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2191364744234737298.jpg",
+    "source": "https://www.extstreet.com/Saltburn.html",
+    "credit": "Saltburn (2023) · Ext.Street",
+    "kind": "frame",
+    "alt": "Oliver joins the students walking toward the Radcliffe Camera."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg/960px-Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Radcliffe_Camera,_Oxford_-_Oct_2006.jpg",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "credit": "Diliff · Wikimedia Commons",
+    "alt": "Radcliffe Camera."
+  },
+  "credits": {
+    "cinematography": [
+      "Linus Sandgren"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer",
+      "MRC",
+      "Lie Still",
+      "LuckyChap Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saltburn_(film)"
+    ]
+  }
+}

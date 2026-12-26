@@ -1,0 +1,48 @@
+{
+  "id": "the-rock-1996",
+  "imdb": "tt0117500",
+  "film": "The Rock",
+  "year": 1996,
+  "lat": 37.802778,
+  "lon": -122.448333,
+  "place": "Palace of Fine Arts",
+  "city": "San Francisco",
+  "country": "United States",
+  "scene": "Mason meets his daughter",
+  "description": "Mason sits on a bench at the Palace of Fine Arts as his daughter approaches.",
+  "hint": "Face a bench squarely. Put one companion at the right end and a second standing on the left.",
+  "analysis": "Their uneven heights leave a triangle of empty space between them. A strip of flowers softens the heavy stone behind the bench.",
+  "caution": "The lagoon photo identifies the complex. The original bench is unconfirmed.",
+  "source": "https://www.extstreet.com/The_Rock.html",
+  "cue": {
+    "time": "00:52:58",
+    "source": "https://www.extstreet.com/The_Rock.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/68889857042339207466.jpg",
+    "source": "https://www.extstreet.com/The_Rock.html",
+    "credit": "The Rock (1996) · Ext.Street",
+    "kind": "frame",
+    "alt": "Mason sits on a bench at the Palace of Fine Arts as his daughter approaches."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Palace_of_Fine_Arts_%2816794p%29.jpg/960px-Palace_of_Fine_Arts_%2816794p%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Palace_of_Fine_Arts_(16794p).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Rhododendrites · Wikimedia Commons",
+    "alt": "Palace of Fine Arts."
+  },
+  "credits": {
+    "cinematography": [
+      "John Schwartzman"
+    ],
+    "production": [
+      "Hollywood Pictures",
+      "Don Simpson/Jerry Bruckheimer Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Rock_(film)"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "i-confess-1953",
+  "imdb": "tt0045897",
+  "film": "I Confess",
+  "year": 1953,
+  "lat": 46.81391,
+  "lon": -71.207954,
+  "place": "Québec City Hall",
+  "city": "Québec City",
+  "country": "Canada",
+  "scene": "The police station",
+  "description": "The city hall in Old Québec doubles as the police station.",
+  "hint": "Look across the sloping pavement toward the stone corner. Include people walking uphill for scale.",
+  "analysis": "The incline becomes obvious against the level window rows. The figures stay close to the wall as the street falls away.",
+  "source": "https://www.extstreet.com/I_Confess.html",
+  "cue": {
+    "time": "01:07:15",
+    "source": "https://www.extstreet.com/I_Confess.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1809482433724177819155.jpg",
+    "source": "https://www.extstreet.com/I_Confess.html",
+    "credit": "I Confess (1953) · Ext.Street",
+    "kind": "frame",
+    "alt": "The city hall in Old Québec doubles as the police station."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/City_Hall_of_Quebec_City_2026.JPG/960px-City_Hall_of_Quebec_City_2026.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:City_Hall_of_Quebec_City_2026.JPG",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Canmenwalker · Wikimedia Commons",
+    "alt": "City Hall of Quebec City."
+  },
+  "credits": {
+    "cinematography": [
+      "Robert Burks"
+    ],
+    "production": [
+      "Transatlantic Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/I_Confess_(film)"
+    ]
+  }
+}

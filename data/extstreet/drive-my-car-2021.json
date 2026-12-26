@@ -1,0 +1,54 @@
+{
+  "id": "drive-my-car-2021",
+  "imdb": "tt14039582",
+  "film": "Drive My Car",
+  "year": 2021,
+  "lat": 34.206111,
+  "lon": 132.679444,
+  "place": "Akinada Bridge",
+  "city": "Kure",
+  "country": "Japan",
+  "scene": "Across the Inland Sea",
+  "description": "The road carries the car over the Akinada Bridge toward the islands.",
+  "hint": "From a shore viewpoint, put the nearer pylon off center and follow the deck diagonally across the water.",
+  "analysis": "The two pale towers shrink against dark hills. The curve of the cables gives the crossing its length.",
+  "source": "https://www.extstreet.com/Drive_My_Car.html",
+  "cue": {
+    "time": "00:49:21",
+    "source": "https://www.extstreet.com/Drive_My_Car.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/52222252962892395271658251.jpg",
+    "source": "https://www.extstreet.com/Drive_My_Car.html",
+    "credit": "Drive My Car (2021) · Ext.Street",
+    "kind": "frame",
+    "alt": "The road carries the car over the Akinada Bridge toward the islands."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Akinada_Bridge_319865_2.jpg/960px-Akinada_Bridge_319865_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Akinada_Bridge_319865_2.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Hiroshi Nakai · Wikimedia Commons",
+    "alt": "Akinada Bridge."
+  },
+  "credits": {
+    "cinematography": [
+      "Hidetoshi Shinomiya"
+    ],
+    "production": [
+      "C&I Entertainment",
+      "Culture Entertainment",
+      "Bitters End",
+      "Nekojarashi",
+      "Quaras",
+      "Nippon Shuppan Hanbai",
+      "Bungeishunjū",
+      "L'Espace Vision",
+      "The Asahi Shimbun Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Drive_My_Car_(film)"
+    ]
+  }
+}

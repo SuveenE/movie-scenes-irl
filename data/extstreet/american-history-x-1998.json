@@ -1,0 +1,48 @@
+{
+  "id": "american-history-x-1998",
+  "imdb": "tt0120586",
+  "film": "American History X",
+  "year": 1998,
+  "lat": 34.077472,
+  "lon": -118.224875,
+  "place": "Lincoln Heights Jail",
+  "city": "Los Angeles",
+  "country": "United States",
+  "scene": "The prison yard",
+  "description": "A black-and-white view looks down over the enclosed yard at Lincoln Heights Jail.",
+  "hint": "Use the public sidewalk to frame the long rows of windows. Let the wall recede across the picture.",
+  "analysis": "Successive fences slice the rooftop into small rectangles. The aerial view makes the prison look like a grid.",
+  "caution": "Stay outside the closed facility. The street view shows the facade.",
+  "source": "https://www.extstreet.com/American_History_X.html",
+  "cue": {
+    "time": "01:10:06",
+    "source": "https://www.extstreet.com/American_History_X.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/44303772584726405878400020008947095.jpg",
+    "source": "https://www.extstreet.com/American_History_X.html",
+    "credit": "American History X (1998) · Ext.Street",
+    "kind": "frame",
+    "alt": "A black-and-white view looks down over the enclosed yard at Lincoln Heights Jail."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Lincoln_Heights_Jail.jpg/960px-Lincoln_Heights_Jail.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lincoln_Heights_Jail.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Laurie Avocado · Wikimedia Commons",
+    "alt": "Lincoln Heights Jail."
+  },
+  "credits": {
+    "cinematography": [
+      "Tony Kaye"
+    ],
+    "production": [
+      "New Line Cinema",
+      "The Turman-Morrissey Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_History_X"
+    ]
+  }
+}

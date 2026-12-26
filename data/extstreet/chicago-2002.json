@@ -1,0 +1,49 @@
+{
+  "id": "chicago-2002",
+  "imdb": "tt0299658",
+  "film": "Chicago",
+  "year": 2002,
+  "lat": 43.651704,
+  "lon": -79.387497,
+  "place": "Canada Life Building",
+  "city": "Toronto",
+  "country": "Canada",
+  "scene": "Billy Flynn’s office",
+  "description": "A car pulls up to the Toronto building that houses Billy Flynn’s office on screen.",
+  "hint": "From the sidewalk, frame the columns beyond the hood of a parked car. Leave the stone entrance in the upper half.",
+  "analysis": "The gleaming hood ornament looms almost as large as the people outside. It introduces Flynn’s world before he speaks.",
+  "caution": "The photo shows the full building from above.",
+  "source": "https://www.extstreet.com/Chicago.html",
+  "cue": {
+    "time": "00:36:21",
+    "source": "https://www.extstreet.com/Chicago.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1790472653848260685.jpg",
+    "source": "https://www.extstreet.com/Chicago.html",
+    "credit": "Chicago (2002) · Ext.Street",
+    "kind": "frame",
+    "alt": "A car pulls up to the Toronto building that houses Billy Flynn’s office on screen."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Canada_Life_Building_2023.jpg/960px-Canada_Life_Building_2023.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Canada_Life_Building_2023.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Canmenwalker · Wikimedia Commons",
+    "alt": "Canada Life Building."
+  },
+  "credits": {
+    "cinematography": [
+      "Dion Beebe"
+    ],
+    "production": [
+      "Producer Circle Co.",
+      "Zadan/Meron Production",
+      "Kalis Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chicago_(2002_film)"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "past-lives-2023",
+  "imdb": "tt13238346",
+  "film": "Past Lives",
+  "year": 2023,
+  "lat": 40.70442,
+  "lon": -73.99238,
+  "place": "Jane’s Carousel",
+  "city": "New York",
+  "country": "United States",
+  "scene": "A pause beside the carousel",
+  "description": "Nora and Hae Sung sit together beside the glass pavilion in Brooklyn Bridge Park.",
+  "hint": "Sit two friends on the steps. Frame them at eye level with the illuminated canopy just above their heads.",
+  "analysis": "The line of bulbs connects the two faces. Their bodies angle apart, opening a small gap in the middle of the bench.",
+  "source": "https://www.extstreet.com/Past_Lives.html",
+  "cue": {
+    "time": "01:01:34",
+    "source": "https://www.extstreet.com/Past_Lives.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/63017573742381075464644.jpg",
+    "source": "https://www.extstreet.com/Past_Lives.html",
+    "credit": "Past Lives (2023) · Ext.Street",
+    "kind": "frame",
+    "alt": "Nora and Hae Sung sit together beside the glass pavilion in Brooklyn Bridge Park."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Jane%27s_Carousel%2C_Dumbo_Brooklyn_in_July_2017.jpg/960px-Jane%27s_Carousel%2C_Dumbo_Brooklyn_in_July_2017.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jane%27s_Carousel,_Dumbo_Brooklyn_in_July_2017.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "MusikAnimal · Wikimedia Commons",
+    "alt": "Jane's Carousel."
+  },
+  "credits": {
+    "cinematography": [
+      "Shabier Kirchner"
+    ],
+    "production": [
+      "CJ ENM",
+      "Killer Films",
+      "2AM"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Past_Lives_(film)"
+    ]
+  }
+}

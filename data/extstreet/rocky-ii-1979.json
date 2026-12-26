@@ -1,0 +1,46 @@
+{
+  "id": "rocky-ii-1979",
+  "imdb": "tt0079817",
+  "film": "Rocky II",
+  "year": 1979,
+  "lat": 39.9495,
+  "lon": -75.1719,
+  "place": "Rittenhouse Square",
+  "city": "Philadelphia",
+  "country": "United States",
+  "scene": "Rocky and Adrian in the square",
+  "description": "Rocky and Adrian walk among the trees of Rittenhouse Square.",
+  "hint": "Stand across a path with a broad trunk in the middle. Photograph two walkers as they emerge beside it.",
+  "analysis": "The nearest trunk briefly blocks the couple. A flash of bright red gives away their movement before their faces return.",
+  "source": "https://www.extstreet.com/Rocky_II.html",
+  "cue": {
+    "time": "00:28:40",
+    "source": "https://www.extstreet.com/Rocky_II.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/67492765593330435095.jpg",
+    "source": "https://www.extstreet.com/Rocky_II.html",
+    "credit": "Rocky II (1979) · Ext.Street",
+    "kind": "frame",
+    "alt": "Rocky and Adrian walk among the trees of Rittenhouse Square."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Rittenhouse_Square_-_autumn_-_IMG_6570.JPG/960px-Rittenhouse_Square_-_autumn_-_IMG_6570.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Rittenhouse_Square_-_autumn_-_IMG_6570.JPG",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Daderot · Wikimedia Commons",
+    "alt": "Rittenhouse Square."
+  },
+  "credits": {
+    "cinematography": [
+      "Bill Butler"
+    ],
+    "production": [
+      "Chartoff-Winkler Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rocky_II"
+    ]
+  }
+}

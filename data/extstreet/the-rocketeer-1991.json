@@ -1,0 +1,50 @@
+{
+  "id": "the-rocketeer-1991",
+  "imdb": "tt0102803",
+  "film": "The Rocketeer",
+  "year": 1991,
+  "lat": 34.118333,
+  "lon": -118.300333,
+  "place": "Griffith Observatory",
+  "city": "Los Angeles",
+  "country": "United States",
+  "scene": "A showdown at the observatory",
+  "description": "The confrontation reaches the illuminated observatory above Los Angeles.",
+  "hint": "From the public forecourt at dusk, aim obliquely along the lit wall. Leave the nearest dome at the left edge.",
+  "analysis": "Uplighting picks out one bay after another. The dark dome above them nearly disappears into the sky.",
+  "caution": "Check park hours. Some action used effects.",
+  "source": "https://www.extstreet.com/The_Rocketeer.html",
+  "cue": {
+    "time": "01:26:10",
+    "source": "https://www.extstreet.com/The_Rocketeer.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1972258119633758112645795173.jpg",
+    "source": "https://www.extstreet.com/The_Rocketeer.html",
+    "credit": "The Rocketeer (1991) · Ext.Street",
+    "kind": "frame",
+    "alt": "The confrontation reaches the illuminated observatory above Los Angeles."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Griffith_observatory_2006.jpg/960px-Griffith_observatory_2006.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Griffith_observatory_2006.jpg",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "credit": "Matthew Field · Wikimedia Commons",
+    "alt": "Griffith Observatory."
+  },
+  "credits": {
+    "cinematography": [
+      "Hiro Narita"
+    ],
+    "production": [
+      "Walt Disney Pictures (United States & Canada)",
+      "Touchstone Pictures (International)",
+      "Silver Screen Partners IV",
+      "Gordon Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Rocketeer_(film)"
+    ]
+  }
+}

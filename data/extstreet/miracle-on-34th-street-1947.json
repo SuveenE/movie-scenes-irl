@@ -1,0 +1,49 @@
+{
+  "id": "miracle-on-34th-street-1947",
+  "imdb": "tt0039628",
+  "film": "Miracle on 34th Street",
+  "year": 1947,
+  "lat": 40.714222,
+  "lon": -74.001528,
+  "place": "New York County Courthouse",
+  "city": "New York",
+  "country": "United States",
+  "scene": "The case for Santa Claus",
+  "description": "The hearing over Kris Kringle’s identity draws a crowd to the county courthouse.",
+  "hint": "Use the exterior columns from the public plaza to echo the interior. Place a companion low on the right facing the entrance.",
+  "analysis": "The nearest column hides part of the waiting group. People crossing the distant lobby look tiny between the stone shafts.",
+  "caution": "Observe court photography restrictions. The photo shows the public facade.",
+  "source": "https://www.extstreet.com/Miracle_On_34th_Street_(1947).html",
+  "cue": {
+    "time": "01:03:45",
+    "source": "https://www.extstreet.com/Miracle_On_34th_Street_(1947).html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1320628957988441370644747315309284565162074457254221.jpg",
+    "source": "https://www.extstreet.com/Miracle_On_34th_Street_(1947).html",
+    "credit": "Miracle on 34th Street (1947) · Ext.Street",
+    "kind": "frame",
+    "alt": "The hearing over Kris Kringle’s identity draws a crowd to the county courthouse."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/New_York_County_Courthouse_-_2026_%2855313845776%29.jpg/960px-New_York_County_Courthouse_-_2026_%2855313845776%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_York_County_Courthouse_-_2026_(55313845776).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Ajay Suresh · Wikimedia Commons",
+    "alt": "New York County Courthouse."
+  },
+  "credits": {
+    "cinematography": [
+      "Charles Clarke",
+      "Lloyd Ahern"
+    ],
+    "production": [
+      "20th Century Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1467214",
+      "https://en.wikipedia.org/wiki/Miracle_on_34th_Street"
+    ]
+  }
+}

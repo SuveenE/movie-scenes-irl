@@ -1,0 +1,48 @@
+{
+  "id": "blow-up-1966",
+  "imdb": "tt0060176",
+  "film": "Blow-Up",
+  "year": 1966,
+  "lat": 51.489,
+  "lon": 0.043,
+  "place": "Maryon Park",
+  "city": "London",
+  "country": "United Kingdom",
+  "scene": "Into Maryon Park",
+  "description": "The photographer enters the park through a gap in the trees.",
+  "hint": "Stay on the path. Aim toward the park entrance with a trunk on each side and one dividing the view.",
+  "analysis": "The trunks interrupt the view back toward the street, turning an ordinary path into a series of hiding places.",
+  "source": "https://www.extstreet.com/Blow-Up.html",
+  "cue": {
+    "time": "00:25:03",
+    "source": "https://www.extstreet.com/Blow-Up.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1768516939051094832.jpg",
+    "source": "https://www.extstreet.com/Blow-Up.html",
+    "credit": "Blow-Up (1966) · Ext.Street",
+    "kind": "frame",
+    "alt": "The photographer enters the park through a gap in the trees."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Maryon_Park%2C_Charlton%2C_South_East_London.jpg/960px-Maryon_Park%2C_Charlton%2C_South_East_London.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Maryon_Park,_Charlton,_South_East_London.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "The original uploader was Sue Wallace at English Wikipedia . · Wikimedia Commons",
+    "alt": "Maryon Park."
+  },
+  "credits": {
+    "cinematography": [
+      "Carlo Di Palma"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer",
+      "Carlo Ponti Productions",
+      "Bridge Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blowup"
+    ]
+  }
+}

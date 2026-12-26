@@ -1,0 +1,48 @@
+{
+  "id": "mission-impossible-2-2000",
+  "imdb": "tt0120755",
+  "film": "Mission: Impossible 2",
+  "year": 2000,
+  "lat": -33.910833,
+  "lon": 151.230278,
+  "place": "Royal Randwick Racecourse",
+  "city": "Sydney",
+  "country": "Australia",
+  "scene": "A meeting at the races",
+  "description": "Hunt’s mission brings him into the crowd at Randwick.",
+  "hint": "From a spectator area, frame a friend between two closer shoulders with the betting signs high in the picture.",
+  "analysis": "Rows of heads hide much of the room. A single face turned against the flow can hold the eye.",
+  "caution": "Event access is required. The aerial photograph shows the course.",
+  "source": "https://www.extstreet.com/Mission_Impossible_II.html",
+  "cue": {
+    "time": "00:51:42",
+    "source": "https://www.extstreet.com/Mission_Impossible_II.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1548446388550243834817948679331523806568.jpg",
+    "source": "https://www.extstreet.com/Mission_Impossible_II.html",
+    "credit": "Mission: Impossible 2 (2000) · Ext.Street",
+    "kind": "frame",
+    "alt": "Hunt’s mission brings him into the crowd at Randwick."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Royal_Randwick_Racecourse.jpg/960px-Royal_Randwick_Racecourse.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Randwick_Racecourse.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Maksym Kozlenko · Wikimedia Commons",
+    "alt": "Randwick Racecourse."
+  },
+  "credits": {
+    "cinematography": [
+      "Jeffrey L. Kimball"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "Cruise/Wagner Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mission:_Impossible_2"
+    ]
+  }
+}

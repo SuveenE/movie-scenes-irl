@@ -1,0 +1,50 @@
+{
+  "id": "hamnet-2025",
+  "imdb": "tt14905854",
+  "film": "Hamnet",
+  "year": 2025,
+  "lat": 51.5215,
+  "lon": -0.1001,
+  "place": "The Charterhouse",
+  "city": "London",
+  "country": "United Kingdom",
+  "scene": "Will’s London lodgings",
+  "description": "A stone courtyard at the Charterhouse stands in for the surroundings of Will’s lodgings.",
+  "hint": "From an approved visitor viewpoint, frame a solitary walker against the dark paving and leave the doorway beyond.",
+  "analysis": "The high angle gives the cobbles more space than the buildings. It makes a single person appear very far from the surrounding doors.",
+  "caution": "The photo shows the approach. Access to internal courts may require a tour.",
+  "source": "https://www.extstreet.com/Hamnet.html",
+  "cue": {
+    "time": "01:36:37",
+    "source": "https://www.extstreet.com/Hamnet.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/61673964571057430.jpg",
+    "source": "https://www.extstreet.com/Hamnet.html",
+    "credit": "Hamnet (2025) · Ext.Street",
+    "kind": "frame",
+    "alt": "A stone courtyard at the Charterhouse stands in for the surroundings of Will’s lodgings."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/London_Charterhouse_-_Entrance_from_Charterhouse_Square.jpg/960px-London_Charterhouse_-_Entrance_from_Charterhouse_Square.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Charterhouse_-_Entrance_from_Charterhouse_Square.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "KJP1 · Wikimedia Commons",
+    "alt": "London Charterhouse."
+  },
+  "credits": {
+    "cinematography": [
+      "Łukasz Żal"
+    ],
+    "production": [
+      "Hera Pictures",
+      "Neal Street Productions",
+      "Amblin Entertainment",
+      "Book of Shadows"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hamnet_(film)"
+    ]
+  }
+}

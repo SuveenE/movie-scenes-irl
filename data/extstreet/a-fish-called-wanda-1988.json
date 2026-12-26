@@ -1,0 +1,47 @@
+{
+  "id": "a-fish-called-wanda-1988",
+  "imdb": "tt0095159",
+  "film": "A Fish Called Wanda",
+  "year": 1988,
+  "lat": 51.52604,
+  "lon": -0.103475,
+  "place": "Clerkenwell Green",
+  "city": "London",
+  "country": "United Kingdom",
+  "scene": "The getaway car",
+  "description": "A dark car waits on Clerkenwell Green amid the bustle of the robbery.",
+  "hint": "From the pavement, look past a parked car toward the corner pub. Keep the roof low enough to show the shopfronts.",
+  "analysis": "The black bonnet fills the lower half. The bright red street furniture draws attention to the escape route beyond.",
+  "source": "https://www.extstreet.com/A_Fish_Called_Wanda.html",
+  "cue": {
+    "time": "00:09:30",
+    "source": "https://www.extstreet.com/A_Fish_Called_Wanda.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/42679195105127242248417945478224918.jpg",
+    "source": "https://www.extstreet.com/A_Fish_Called_Wanda.html",
+    "credit": "A Fish Called Wanda (1988) · Ext.Street",
+    "kind": "frame",
+    "alt": "A dark car waits on Clerkenwell Green amid the bustle of the robbery."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/ClerkenwellGreenC-composite.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ClerkenwellGreenC-composite.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "User Nevilley on en.wikipedia · Wikimedia Commons",
+    "alt": "Clerkenwell."
+  },
+  "credits": {
+    "cinematography": [
+      "Alan Hume"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer",
+      "Prominent Features"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Fish_Called_Wanda"
+    ]
+  }
+}

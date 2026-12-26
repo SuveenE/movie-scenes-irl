@@ -1,0 +1,48 @@
+{
+  "id": "the-duchess-2008",
+  "imdb": "tt0864761",
+  "film": "The Duchess",
+  "year": 2008,
+  "lat": 51.5111,
+  "lon": -0.1178,
+  "place": "Somerset House",
+  "city": "London",
+  "country": "United Kingdom",
+  "scene": "Arrival at Devonshire House",
+  "description": "A carriage waits in the courtyard of Somerset House, standing in for the London residence.",
+  "hint": "Center the far portico between the two wings. Frame a friend walking up from the open court.",
+  "analysis": "The sides of the courtyard converge behind the figure, and the carriage sits neatly on the central axis.",
+  "source": "https://www.extstreet.com/The_Duchess.html",
+  "cue": {
+    "time": "00:51:39",
+    "source": "https://www.extstreet.com/The_Duchess.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2052297380345085631008508.jpg",
+    "source": "https://www.extstreet.com/The_Duchess.html",
+    "credit": "The Duchess (2008) · Ext.Street",
+    "kind": "frame",
+    "alt": "A carriage waits in the courtyard of Somerset House, standing in for the London residence."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/The_courtyard_of_Somerset_House%2C_Strand%2C_London_-_geograph.org.uk_-_1601172.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_courtyard_of_Somerset_House,_Strand,_London_-_geograph.org.uk_-_1601172.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Anthony O'Neil · Wikimedia Commons",
+    "alt": "Somerset House."
+  },
+  "credits": {
+    "cinematography": [
+      "Gyula Pados"
+    ],
+    "production": [
+      "BBC Films",
+      "Qwerty Films",
+      "Magnolia Mae Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Duchess_(film)"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "risky-business-1983",
+  "imdb": "tt0086200",
+  "film": "Risky Business",
+  "year": 1983,
+  "lat": 41.9435,
+  "lon": -87.654167,
+  "place": "Belmont Harbor",
+  "city": "Chicago",
+  "country": "United States",
+  "scene": "The Porsche by the water",
+  "description": "Joel’s Porsche hangs over the water at Belmont Harbor.",
+  "hint": "From a public lakefront path after dark, use a railing at the lower right to echo the projecting dock. Keep the shore lights beyond it.",
+  "analysis": "A single lamp lights the silver bodywork against black water. The sharp angle of the platform makes the drop look immediate.",
+  "caution": "Stay on the public path. The photo shows the wider harbor.",
+  "source": "https://www.extstreet.com/Risky_Business.html",
+  "cue": {
+    "time": "00:58:07",
+    "source": "https://www.extstreet.com/Risky_Business.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/59776415969876143757790604265.jpg",
+    "source": "https://www.extstreet.com/Risky_Business.html",
+    "credit": "Risky Business (1983) · Ext.Street",
+    "kind": "frame",
+    "alt": "Joel’s Porsche hangs over the water at Belmont Harbor."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Belmont_Harb_Apts.jpg/960px-Belmont_Harb_Apts.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Belmont_Harb_Apts.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "RMelon ( talk ) ( Uploads ) · Wikimedia Commons",
+    "alt": "Lake View, Chicago."
+  },
+  "credits": {
+    "cinematography": [
+      "Bruce Surtees",
+      "Reynaldo Villalobos"
+    ],
+    "production": [
+      "The Geffen Film Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Risky_Business"
+    ]
+  }
+}

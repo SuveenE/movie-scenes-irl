@@ -1,0 +1,47 @@
+{
+  "id": "miracle-mile-1988",
+  "imdb": "tt0097889",
+  "film": "Miracle Mile",
+  "year": 1988,
+  "lat": 34.008611,
+  "lon": -118.498611,
+  "place": "Santa Monica Pier",
+  "city": "Santa Monica",
+  "country": "United States",
+  "scene": "Together on the pier",
+  "description": "Harry and Julie pause at the railing above Santa Monica Beach.",
+  "hint": "From farther along the pier, look back toward shore. Place the couple on the left with palms above them.",
+  "analysis": "The pier ends abruptly in the middle of the picture. Beyond the pair, a long band of sand stretches away to the right.",
+  "caution": "The photo shows the pier entrance.",
+  "source": "https://www.extstreet.com/Miracle_Mile.html",
+  "cue": {
+    "time": "00:06:55",
+    "source": "https://www.extstreet.com/Miracle_Mile.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1889166896797137591131453.jpg",
+    "source": "https://www.extstreet.com/Miracle_Mile.html",
+    "credit": "Miracle Mile (1988) · Ext.Street",
+    "kind": "frame",
+    "alt": "Harry and Julie pause at the railing above Santa Monica Beach."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Santa_monica_pier_entrance_evening.jpg/960px-Santa_monica_pier_entrance_evening.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_monica_pier_entrance_evening.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "web4camguy · Wikimedia Commons",
+    "alt": "Santa Monica Pier."
+  },
+  "credits": {
+    "cinematography": [
+      "Theo van de Sande"
+    ],
+    "production": [
+      "Miracle Mile Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Miracle_Mile_(film)"
+    ]
+  }
+}

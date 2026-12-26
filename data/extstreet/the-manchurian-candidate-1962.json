@@ -1,0 +1,47 @@
+{
+  "id": "the-manchurian-candidate-1962",
+  "imdb": "tt0056218",
+  "film": "The Manchurian Candidate",
+  "year": 1962,
+  "lat": 34.0341,
+  "lon": -118.268,
+  "place": "Grand Olympic Auditorium",
+  "city": "Los Angeles",
+  "country": "United States",
+  "scene": "The convention hall",
+  "description": "The Olympic Auditorium supplies the interior of the political convention.",
+  "hint": "For a similar composition in an accessible hall, stand on the center aisle facing the stage. Keep the rows of seats level.",
+  "analysis": "The empty aisles divide the seats into precise blocks. Flags above the stage emphasize the strict symmetry.",
+  "caution": "The building has changed use. The historic photograph shows its exterior.",
+  "source": "https://www.extstreet.com/The_Manchurian_Candidate.html",
+  "cue": {
+    "time": "01:54:00",
+    "source": "https://www.extstreet.com/The_Manchurian_Candidate.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/50112071491148450206430296370071590141841681.jpg",
+    "source": "https://www.extstreet.com/The_Manchurian_Candidate.html",
+    "credit": "The Manchurian Candidate (1962) · Ext.Street",
+    "kind": "frame",
+    "alt": "The Olympic Auditorium supplies the interior of the political convention."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Exterior_view_of_the_Olympic_Auditorium_in_Los_Angeles%2C_ca.1920-1929_%28CHS-35279%29.jpg/960px-Exterior_view_of_the_Olympic_Auditorium_in_Los_Angeles%2C_ca.1920-1929_%28CHS-35279%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_Olympic_Auditorium_in_Los_Angeles,_ca.1920-1929_(CHS-35279).jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Unknown author · Wikimedia Commons",
+    "alt": "Grand Olympic Auditorium."
+  },
+  "credits": {
+    "cinematography": [
+      "Lionel Lindon"
+    ],
+    "production": [
+      "M.C. Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Manchurian_Candidate_(1962_film)"
+    ]
+  }
+}

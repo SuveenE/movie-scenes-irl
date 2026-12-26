@@ -1,0 +1,47 @@
+{
+  "id": "rosemarys-baby-1968",
+  "imdb": "tt0063522",
+  "film": "Rosemary's Baby",
+  "year": 1968,
+  "lat": 40.760556,
+  "lon": -73.981111,
+  "place": "Time & Life Building",
+  "city": "New York",
+  "country": "United States",
+  "scene": "Rosemary waits outside",
+  "description": "Rosemary searches the crowd beneath the office tower on Sixth Avenue.",
+  "hint": "From the plaza, center a friend in a dark coat against the entrance. Wait for walkers to cross behind them.",
+  "analysis": "Rosemary’s folded arms keep her outline still while the coats behind her move in both directions.",
+  "caution": "The location photo looks up the tower above the entrance.",
+  "source": "https://www.extstreet.com/Rosemarys_Baby.html",
+  "cue": {
+    "time": "01:10:21",
+    "source": "https://www.extstreet.com/Rosemarys_Baby.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/59911568420669935617965461615.jpg",
+    "source": "https://www.extstreet.com/Rosemarys_Baby.html",
+    "credit": "Rosemary's Baby (1968) · Ext.Street",
+    "kind": "frame",
+    "alt": "Rosemary searches the crowd beneath the office tower on Sixth Avenue."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/From_the_QM5_td_%282022-09-12%29_006_-_1271_Avenue_of_the_Americas.jpg/960px-From_the_QM5_td_%282022-09-12%29_006_-_1271_Avenue_of_the_Americas.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:From_the_QM5_td_(2022-09-12)_006_-_1271_Avenue_of_the_Americas.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Tdorante10 · Wikimedia Commons",
+    "alt": "1271 Avenue of the Americas."
+  },
+  "credits": {
+    "cinematography": [
+      "William A. Fraker"
+    ],
+    "production": [
+      "William Castle Enterprises"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rosemary's_Baby_(film)"
+    ]
+  }
+}

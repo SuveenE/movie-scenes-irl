@@ -1,0 +1,50 @@
+{
+  "id": "persuasion-2022",
+  "imdb": "tt13456318",
+  "film": "Persuasion",
+  "year": 2022,
+  "lat": 50.725,
+  "lon": -2.9353,
+  "place": "The Cobb",
+  "city": "Lyme Regis",
+  "country": "United Kingdom",
+  "scene": "A walk on the Cobb",
+  "description": "Two walkers approach along the curving breakwater at Lyme Regis.",
+  "hint": "From a safe shore viewpoint, use zoom to frame walkers with the curving wall behind them and the hill at upper right.",
+  "analysis": "The sea wall traces the route back to a second pair in the distance. Its bend separates the two conversations.",
+  "caution": "Stay ashore in rough weather. The photo looks back toward the town.",
+  "source": "https://www.extstreet.com/Persuasion.html",
+  "cue": {
+    "time": "01:02:59",
+    "source": "https://www.extstreet.com/Persuasion.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/63114501088126607705518.jpg",
+    "source": "https://www.extstreet.com/Persuasion.html",
+    "credit": "Persuasion (2022) · Ext.Street",
+    "kind": "frame",
+    "alt": "Two walkers approach along the curving breakwater at Lyme Regis."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Lyme_Regis%2C_View_of_the_town_over_Victoria_pier_-_geograph.org.uk_-_4401760.jpg/960px-Lyme_Regis%2C_View_of_the_town_over_Victoria_pier_-_geograph.org.uk_-_4401760.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lyme_Regis,_View_of_the_town_over_Victoria_pier_-_geograph.org.uk_-_4401760.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Mr Eugene Birchall · Wikimedia Commons",
+    "alt": "Lyme Regis."
+  },
+  "credits": {
+    "cinematography": [
+      "Joe Anderson"
+    ],
+    "production": [
+      "MRC",
+      "Bisous Pictures",
+      "Mad Chance",
+      "Fourth and Twenty Eight Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Persuasion_(2022_film)"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "running-scared-1986",
+  "imdb": "tt0091875",
+  "film": "Running Scared",
+  "year": 1986,
+  "lat": 41.885278,
+  "lon": -87.631667,
+  "place": "James R. Thompson Center",
+  "city": "Chicago",
+  "country": "United States",
+  "scene": "The final confrontation",
+  "description": "The chase reaches the curved glass walls of the Thompson Center.",
+  "hint": "From a public sidewalk, tilt up at the rounded facade after dusk. Let the edges of the building run out of frame.",
+  "analysis": "Lit rows of offices trace the curve of the glass. A dark vertical strip cuts through those bright bands at the center.",
+  "caution": "Redevelopment has changed the building. Respect construction barriers.",
+  "source": "https://www.extstreet.com/Running_Scared.html",
+  "cue": {
+    "time": "01:33:24",
+    "source": "https://www.extstreet.com/Running_Scared.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/60043440471766388929937293635.jpg",
+    "source": "https://www.extstreet.com/Running_Scared.html",
+    "credit": "Running Scared (1986) · Ext.Street",
+    "kind": "frame",
+    "alt": "The chase reaches the curved glass walls of the Thompson Center."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/James_R._Thompson_Center_%2851573845537%29.jpg/960px-James_R._Thompson_Center_%2851573845537%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:James_R._Thompson_Center_(51573845537).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "ajay_suresh · Wikimedia Commons",
+    "alt": "Thompson Center."
+  },
+  "credits": {
+    "cinematography": [
+      "Peter Hyams"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer",
+      "The Turman-Foster Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Running_Scared_(1986_film)"
+    ]
+  }
+}

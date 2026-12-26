@@ -1,0 +1,48 @@
+{
+  "id": "the-holdovers-2023",
+  "imdb": "tt14849194",
+  "film": "The Holdovers",
+  "year": 2023,
+  "lat": 42.3394,
+  "lon": -71.0942,
+  "place": "Museum of Fine Arts",
+  "city": "Boston",
+  "country": "United States",
+  "scene": "A lesson on the stairs",
+  "description": "Hunham and Angus climb the museum stairs together.",
+  "hint": "Where permitted, shoot from a landing below two companions with the painted ceiling centered above them.",
+  "analysis": "The figures flank a circle of light. The steep angle makes us look past their shoulders to the ceiling.",
+  "caution": "Check museum admission and photography rules. The photo shows the entrance.",
+  "source": "https://www.extstreet.com/The_Holdovers.html",
+  "cue": {
+    "time": "01:29:13",
+    "source": "https://www.extstreet.com/The_Holdovers.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1972257875681500145824007594.jpg",
+    "source": "https://www.extstreet.com/The_Holdovers.html",
+    "credit": "The Holdovers (2023) · Ext.Street",
+    "kind": "frame",
+    "alt": "Hunham and Angus climb the museum stairs together."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Museum_of_Fine_Arts%2C_Boston_%2854954248311%29.jpg/960px-Museum_of_Fine_Arts%2C_Boston_%2854954248311%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Fine_Arts,_Boston_(54954248311).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "ajay_suresh · Wikimedia Commons",
+    "alt": "Museum of Fine Arts, Boston."
+  },
+  "credits": {
+    "cinematography": [
+      "Eigil Bryld"
+    ],
+    "production": [
+      "Miramax",
+      "Gran Via"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Holdovers"
+    ]
+  }
+}

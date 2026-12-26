@@ -1,0 +1,47 @@
+{
+  "id": "the-fly-1986",
+  "imdb": "tt0091064",
+  "film": "The Fly",
+  "year": 1986,
+  "lat": 43.654772,
+  "lon": -79.400678,
+  "place": "Kensington Market",
+  "city": "Toronto",
+  "country": "Canada",
+  "scene": "A walk through the market",
+  "description": "Brundle and Ronnie move through the crowd on Baldwin Street.",
+  "hint": "Look along the sidewalk past a utility pole on the right. Keep the rows of awnings just above head height.",
+  "analysis": "Passersby repeatedly interrupt the view of the couple. The pole splits the street into two busy pictures.",
+  "source": "https://www.extstreet.com/The_Fly.html",
+  "cue": {
+    "time": "00:43:19",
+    "source": "https://www.extstreet.com/The_Fly.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2222253120782224382.jpg",
+    "source": "https://www.extstreet.com/The_Fly.html",
+    "credit": "The Fly (1986) · Ext.Street",
+    "kind": "frame",
+    "alt": "Brundle and Ronnie move through the crowd on Baldwin Street."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Kensington_Market_Toronto_August_2017_01.jpg/960px-Kensington_Market_Toronto_August_2017_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kensington_Market_Toronto_August_2017_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Arild Vågen · Wikimedia Commons",
+    "alt": "Kensington Market."
+  },
+  "credits": {
+    "cinematography": [
+      "Mark Irwin"
+    ],
+    "production": [
+      "Brooksfilms",
+      "SLM Production Group"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Fly_(1986_film)"
+    ]
+  }
+}

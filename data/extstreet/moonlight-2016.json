@@ -1,0 +1,49 @@
+{
+  "id": "moonlight-2016",
+  "imdb": "tt4975722",
+  "film": "Moonlight",
+  "year": 2016,
+  "lat": 25.736389,
+  "lon": -80.155556,
+  "place": "Historic Virginia Key Beach Park",
+  "city": "Miami",
+  "country": "United States",
+  "scene": "The swimming lesson",
+  "description": "Juan and Little stand on the sand before heading into the water together.",
+  "hint": "Stay on dry sand and face inland. Put one companion near a palm at right and a second lower on the left.",
+  "analysis": "The trunks separate two figures of very different heights. The low camera brings the younger boy closer to eye level.",
+  "caution": "The pin covers Virginia Key. The precise stretch of beach is uncertain.",
+  "source": "https://www.extstreet.com/Moonlight.html",
+  "cue": {
+    "time": "00:17:28",
+    "source": "https://www.extstreet.com/Moonlight.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1970495081913128270925.jpg",
+    "source": "https://www.extstreet.com/Moonlight.html",
+    "credit": "Moonlight (2016) · Ext.Street",
+    "kind": "frame",
+    "alt": "Juan and Little stand on the sand before heading into the water together."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Virginiakeybeach.jpg/960px-Virginiakeybeach.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Virginiakeybeach.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Digital photo taken by Marc Averette. · Wikimedia Commons",
+    "alt": "Virginia Key."
+  },
+  "credits": {
+    "cinematography": [
+      "James Laxton"
+    ],
+    "production": [
+      "A24",
+      "Plan B Entertainment",
+      "Pastel Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moonlight_(2016_film)"
+    ]
+  }
+}
