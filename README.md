@@ -26,7 +26,7 @@
 
 ## Try a shot
 
-Start with [*Rocky* (1976)](data/world/rocky-1976.json). On the [Philadelphia Museum of Art steps](https://www.visitphilly.com/things-to-do/attractions/the-rocky-statue-and-the-rocky-steps/), ask a friend to face the skyline and raise both fists. Stand behind them on the upper landing. Hold the phone sideways and lower it until both hands clear the buildings. Keep the stairs free for other visitors.
+Start with [*Rocky* (1976)](data/world/rocky-1976.json). On the [Philadelphia Museum of Art steps](https://www.visitphilly.com/things-to-do/attractions/the-rocky-statue-and-the-rocky-steps/), ask a friend to face the skyline and raise both fists. Stand behind them on the upper landing. Hold the phone sideways and line up the monument just below the right fist. Keep the stairs free for other visitors.
 
 ![The globe opens in Philadelphia with runners on the steps facing the skyline](docs/screenshots/rocky.png)
 
