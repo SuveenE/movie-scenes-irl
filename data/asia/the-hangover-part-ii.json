@@ -12,7 +12,12 @@
   "source": "https://lebua.com/lebua-factsheet/",
   "shot": "https://www.sceen-it.com/sceen/1738/The-Hangover-Part-II/Sirocco-restaurant-at-State-Tower",
   "imdb": "tt1411697",
-  "hint": "Keep the skyline visible behind the group.",
+  "hint": "From an approved spot on the terrace, keep the columns close to the left edge and the skyline open on the right. The movie camera looks down from above.",
+  "cue": {
+    "time": "01:18:13",
+    "source": "https://movieloci.com/2860-The-Hangover-Part-II",
+    "note": "The aerial view of State Tower."
+  },
   "filesOnly": true,
   "caution": "Check the venue’s photo rules. Leave tripods and external flash behind. The adjoining Sky Bar prohibits video."
 }

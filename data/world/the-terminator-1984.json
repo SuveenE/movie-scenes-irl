@@ -12,11 +12,11 @@
   "source": "https://metatake.net/film/locations/the-terminator",
   "imdb": "tt0088247",
   "metatake": "the-terminator",
-  "hint": "Use the city lights below the terrace as the background.",
+  "hint": "From a public path at dusk, aim slightly upward. Let the observatory wall fill the right side and leave space for the sky at the upper left.",
   "shot": "https://www.sceen-it.com/sceen/5033/The-Terminator/Griffith-Observatory",
   "cue": {
-    "time": "00:05:10",
+    "time": "00:04:12",
     "source": "https://www.extstreet.com/The_Terminator.html",
-    "note": "The Terminator looks out over Los Angeles."
+    "note": "Lightning flashes outside the observatory."
   }
 }
