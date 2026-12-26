@@ -1,9 +1,9 @@
 import { useCallback, useState } from 'react'
-import { ArrowLeft, ArrowUpRight, Camera, Check, Copy, MapPin, Scan } from 'lucide-react'
+import { ArrowLeft, ArrowUpRight, Camera, Check, Copy, MapPin } from 'lucide-react'
 import { globeLink, newScene, region } from '../atlas/discovery'
 import { BookmarkButton } from '../atlas/Explore'
 import type { Selection } from '../atlas/Explore'
-import { coordinates, filmImage, filmLabel } from '../atlas/Media'
+import { coordinates, filmLabel } from '../atlas/Media'
 import Pair from './Pair'
 import Capture from '../capture/Capture'
 import type { Scene } from '../catalog'
@@ -56,7 +56,7 @@ export function Guide(props: Selection) {
   const onFail = useCallback(() => fail(true), [])
   const [focused, focus] = useState(0)
   const [capturing, capture] = useState(false)
-  const allowCamera = !scene.filesOnly
+  const cameraFrame = !scene.filesOnly && !scene.still?.linkedPreview && !failed ? reference : undefined
   const mapLink = `https://www.google.com/maps/search/?api=1&query=${scene.lat},${scene.lon}`
 
   return <main className="guide">
@@ -91,10 +91,10 @@ export function Guide(props: Selection) {
             <span><strong>{a.label}</strong>{a.instruction}</span>
           </button>)}
         </div>}
-        <button className="action" onClick={() => capture(true)}>
-          {allowCamera ? <Camera /> : <Scan />} {allowCamera ? 'Match the shot' : 'Compare photos'}
-        </button>
-        <p className="privacy">{!failed && !scene.still?.linkedPreview && filmImage(scene) ? 'Use the film image or choose your own.' : 'Choose a film frame to start.'} Your photos stay on this device.</p>
+        {cameraFrame && <>
+          <button className="action" onClick={() => capture(true)}><Camera /> Match the shot</button>
+          <p className="privacy">Line up the frame with your camera. Your photo stays on this device.</p>
+        </>}
       </section>
     </div>
     <section className="directions">
@@ -109,9 +109,9 @@ export function Guide(props: Selection) {
       </div>
     </section>
     <Sources scene={scene} />
-    {capturing && <Capture
-      frame={scene.still?.linkedPreview ? undefined : reference} label={filmLabel(scene)}
-      film={scene.film} allowCamera={allowCamera} onClose={() => capture(false)}
+    {capturing && cameraFrame && <Capture
+      frame={cameraFrame} label={filmLabel(scene)}
+      film={scene.film} onClose={() => capture(false)}
     />}
   </main>
 }

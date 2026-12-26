@@ -2,12 +2,11 @@
 .pair figure { display: grid; grid-template-rows: subgrid; grid-row: 1 / 4; min-width: 0; }
 .pair-film { grid-column: 1; }
 .pair-place { grid-column: 2; }
-.pair-label, .pair-toggle, .pair-label a, .pair figcaption a, .absent a { display: flex; align-items: center; gap: 8px; }
+.pair-label, .pair-label a, .pair figcaption a, .absent a { display: flex; align-items: center; gap: 8px; }
 .pair-label { font-weight: 600; font-size: 15px; }
 .pair-label a { width: 40px; height: 40px; justify-content: center; color: var(--muted); }
 .pair .pair-label a .lucide { width: 15px; }
-.pair-label a:hover, .pair-toggle:hover, .pair-toggle[aria-pressed=true] { color: var(--accent); }
-.pair-toggle { grid-column: 2; grid-row: 1; justify-self: end; z-index: 1; font-size: 14px; font-weight: 550; }
+.pair-label a:hover { color: var(--accent); }
 .pair-image { position: relative; aspect-ratio: var(--ratio); background: var(--wash); width: 100%; align-self: start; }
 .pair-image img, .pair-image canvas, .pair-image .locator { display: block; width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; }
 .pair-image .in-person { object-position: 50% 35%; }
@@ -19,29 +18,10 @@
 .pair-image .loading { position: absolute; inset: 0; display: grid; place-items: center; font-size: 14px; background: var(--wash); color: var(--muted); }
 .absent { display: flex; flex-direction: column; justify-content: center; align-items: center; position: absolute; inset: 0; gap: 8px; font-size: 15px; }
 .absent a { text-decoration: underline; }
-.pair.wiping { max-width: 720px; margin-inline: auto; }
-.wiping .pair-image, .wipe-control { grid-row: 2; grid-column: 1 / -1; }
-.wiping figure { display: contents; }
-.wiping .pair-film .pair-label, .wiping .pair-film figcaption { grid-column: 1; }
-.wiping .pair-place .pair-label, .wiping .pair-place figcaption { grid-column: 2; }
-.wiping .pair-label { grid-row: 1; }
-.wiping figcaption { grid-row: 3; }
-.wiping .pair-place .pair-image { clip-path: inset(0 0 0 var(--split)); }
-.wiping .pair-image { max-height: 58svh; }
-.wiping .pair-toggle { grid-column: 1 / -1; grid-row: 4; margin: 12px auto 0; min-height: 40px; }
-.wipe-control { position: relative; overflow: hidden; }
-.wipe-control input { margin: 0; width: 100%; height: 100%; opacity: 0; position: absolute; cursor: ew-resize; }
-.wipe-control:focus-within { outline: 3px solid var(--accent); outline-offset: 3px; }
-.wipe-divider { display: grid; place-items: center; position: absolute; top: 0; bottom: 0; left: var(--split); width: 2px; background: white; box-shadow: 0 0 4px #0007; }
-.wipe-divider .lucide.lucide-arrow-left-right { position: absolute; background: var(--paper); width: 38px; height: 38px; border-radius: 50%; padding: 9px; }
 @media (max-width: 720px) {
   .pair { margin: 14px 0 24px; grid-template-rows: auto; gap: 6px 10px; }
-  .pair:not(.wiping) figure { display: block; grid-column: 1 / -1; grid-row: auto; }
-  .pair .pair-toggle { grid-row: auto; grid-column: 1 / -1; order: 4; height: 44px; justify-self: center; }
+  .pair figure { display: block; grid-column: 1 / -1; grid-row: auto; }
   .pair-label { min-height: 39px; font-size: 14px; gap: 5px; }
   .pair-label a { width: 32px; }
   .pair figcaption { padding-top: 5px; }
-  .wiping .pair-label { font-size: 12px; }
-  .wiping .pair-label > svg { display: none; }
-  .wiping .pair-image { max-height: none; }
 }

@@ -8,10 +8,8 @@ export function centerCrop(width: number, height: number, ratio: number) {
   return { x: (width - w) / 2, y: (height - h) / 2, width: w, height: h }
 }
 
-export function exportShot(source: HTMLVideoElement | HTMLImageElement, ratio: number) {
-  const crop = source instanceof HTMLVideoElement
-    ? centerCrop(source.videoWidth, source.videoHeight, ratio)
-    : centerCrop(source.naturalWidth, source.naturalHeight, ratio)
+export function exportShot(source: HTMLVideoElement, ratio: number) {
+  const crop = centerCrop(source.videoWidth, source.videoHeight, ratio)
 
   const canvas = document.createElement('canvas')
   const scale = Math.min(1, 4096 / Math.max(crop.width, crop.height))
@@ -26,15 +24,4 @@ export function exportShot(source: HTMLVideoElement | HTMLImageElement, ratio: n
     'image/jpeg',
     0.95,
   ))
-}
-
-export async function importShot(file: File, ratio: number) {
-  const image = new Image()
-  image.src = URL.createObjectURL(file)
-  try {
-    await image.decode()
-    return await exportShot(image, ratio)
-  } finally {
-    URL.revokeObjectURL(image.src)
-  }
 }

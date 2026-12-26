@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import type { CSSProperties } from 'react'
-import { ArrowLeftRight, ArrowUpRight, Camera, Clapperboard, Columns2, ImageOff, Maximize2 } from 'lucide-react'
+import { ArrowUpRight, Camera, Clapperboard, ImageOff, Maximize2 } from 'lucide-react'
 import type { Scene } from '../catalog'
 import { filmImage, filmLabel, locationImage, Locator } from '../atlas/Media'
 import FilmReference from './FilmReference'
@@ -39,18 +39,15 @@ export default function Pair(props: Props) {
   const { scene, failed, onFail } = props
   const { reference, onReady } = props
   const [viewFailed, loseView] = useState(false)
-  const [overlay, compare] = useState(false)
-  const [split, move] = useState(50)
   const ratio = reference ? Math.max(1.52, Math.min(2.5, reference.width / reference.height)) : 2.14
   const film = scene.frame || scene.still
   const place = scene.photo || scene.placeView
   const still = failed ? undefined : filmImage(scene)
   const view = viewFailed ? undefined : locationImage(scene)
-  const wiping = !!(overlay && still && view)
   const placeLabel = !view ? 'Regional map' : scene.photo?.area ? 'Area photo' : 'Location photo'
-  const style = { '--ratio': ratio, '--split': split + '%' } as CSSProperties
+  const style = { '--ratio': ratio } as CSSProperties
   const image = still && film && <FilmReference src={still} alt={film.alt} onReady={onReady} onFail={onFail} />
-  return <section aria-label="Film and location comparison" className={wiping ? 'pair wiping' : 'pair'} style={style}>
+  return <section aria-label="Film and location" className="pair" style={style}>
     <figure className="pair-film" aria-busy={!!still && !reference}>
       <Label film label={film ? filmLabel(scene) : 'Film reference'} />
       <div className="pair-image">
@@ -59,7 +56,7 @@ export default function Pair(props: Props) {
             ? <a href={film.source} target="_blank" rel="noreferrer" aria-label={film.credit}>{image}</a>
             : image}
           {!reference && <span className="loading" role="status">Loading film image…</span>}
-          {reference && !wiping && <Markers {...props} />}
+          {reference && <Markers {...props} />}
         </> : <div className="absent">
           <ImageOff /><strong>{failed ? 'The film image didn’t load.' : scene.withheld?.includes('film') ? 'Film image withheld.' : 'No film frame yet.'}</strong>
           {(film?.source || scene.shot) && <a href={film?.source || scene.shot} target="_blank" rel="noreferrer">See the source <ArrowUpRight /></a>}
@@ -72,8 +69,6 @@ export default function Pair(props: Props) {
         {scene.still?.note && <p>{scene.still.note}</p>}
       </figcaption>
     </figure>
-    {still && !scene.still?.linkedPreview && view && <button type="button" className="pair-toggle" aria-pressed={wiping}
-      onClick={() => compare(!wiping)}>{wiping ? <><Columns2 /> Side by side</> : <><ArrowLeftRight /> Slide to compare</>}</button>}
     <figure className="pair-place">
       <Label label={placeLabel} image={view} />
       <div className="pair-image">
@@ -88,10 +83,5 @@ export default function Pair(props: Props) {
         </> : <>Natural Earth {viewFailed && place && <> · <a href={place.source}>Open location photo source <ArrowUpRight /></a></>}</>}
       </figcaption>
     </figure>
-    {wiping && <div className="wipe-control">
-      <span className="wipe-divider"><ArrowLeftRight /></span>
-      <input type="range" value={split} onChange={e => move(Number(e.target.value))} min="0" max="100"
-        aria-label="Reveal film image" aria-valuetext={`${split}% film image`} />
-    </div>}
   </section>
 }
