@@ -1,0 +1,16 @@
+{
+  "id": "the-matrix-1999",
+  "film": "The Matrix",
+  "year": 1999,
+  "place": "Martin Place",
+  "city": "Sydney",
+  "country": "Australia",
+  "lat": -33.8675,
+  "lon": 151.209,
+  "scene": "The woman in red",
+  "description": "Neo walks through a crowd with Morpheus during a training simulation. A woman in a red dress catches his attention.",
+  "source": "https://metatake.net/film/locations/the-matrix-1999",
+  "imdb": "tt0133093",
+  "metatake": "the-matrix-1999",
+  "hint": "Look down the pedestrian mall with the façades receding on either side."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "central-station-1998",
+  "film": "Central Station",
+  "year": 1998,
+  "place": "Central do Brasil",
+  "city": "Rio de Janeiro",
+  "country": "Brazil",
+  "lat": -22.9048,
+  "lon": -43.1958,
+  "scene": "Dora writes letters",
+  "description": "Dora runs her letter-writing business among commuters at Rio's central station. A customer arrives with a boy named Josué.",
+  "source": "https://metatake.net/film/locations/central-station-1998",
+  "imdb": "tt0140888",
+  "metatake": "central-station-1998",
+  "hint": "Look for the flow of people past the writing table in the concourse."
+}

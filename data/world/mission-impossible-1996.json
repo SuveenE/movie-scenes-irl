@@ -1,0 +1,16 @@
+{
+  "id": "mission-impossible-1996",
+  "film": "Mission: Impossible",
+  "year": 1996,
+  "place": "Charles Bridge",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.0865,
+  "lon": 14.4114,
+  "scene": "A mission goes wrong",
+  "description": "The team scatters after the embassy operation. Jim Phelps appears on the bridge over the Vltava.",
+  "source": "https://metatake.net/film/locations/mission-impossible-1996",
+  "imdb": "tt0117060",
+  "metatake": "mission-impossible-1996",
+  "hint": "Match the line of statues to the tower at the end of the bridge."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "tenet-2020",
+  "film": "Tenet",
+  "year": 2020,
+  "place": "Linnahall",
+  "city": "Tallinn",
+  "country": "Estonia",
+  "lat": 59.4448,
+  "lon": 24.7508,
+  "scene": "The opera siege",
+  "description": "Tallinn's concrete concert hall stands in for the Kyiv opera house in the opening siege.",
+  "source": "https://metatake.net/film/locations/tenet-2020",
+  "imdb": "tt6723592",
+  "metatake": "tenet-2020",
+  "hint": "Use the broad exterior stairs to identify the building from a public viewpoint.",
+  "caution": "Use a public viewpoint outside the hall. Stay off any closed stairways."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "spider-man-2002",
+  "film": "Spider-Man",
+  "year": 2002,
+  "place": "Flatiron Building",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.7410605,
+  "lon": -73.9896986,
+  "scene": "The Daily Bugle",
+  "description": "The triangular tower becomes the newspaper office where Peter Parker sells his Spider-Man photographs.",
+  "source": "https://metatake.net/film/locations/spider-man-2002",
+  "imdb": "tt0145487",
+  "metatake": "spider-man-2002",
+  "hint": "Use the narrow end of the building to split the two streets in the frame."
+}

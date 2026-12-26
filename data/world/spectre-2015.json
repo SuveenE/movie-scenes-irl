@@ -1,0 +1,16 @@
+{
+  "id": "spectre-2015",
+  "film": "Spectre",
+  "year": 2015,
+  "place": "Zócalo",
+  "city": "Mexico City",
+  "country": "Mexico",
+  "lat": 19.432642,
+  "lon": -99.1333215,
+  "scene": "Day of the Dead",
+  "description": "Bond's pursuit spills into the city's main square during the opening Day of the Dead procession.",
+  "source": "https://metatake.net/film/locations/spectre-2015",
+  "imdb": "tt2379713",
+  "metatake": "spectre-2015",
+  "hint": "Use the cathedral and the long edge of the square to place the crowd."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "north-by-northwest-1959",
+  "film": "North by Northwest",
+  "year": 1959,
+  "place": "Grand Central Terminal",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.7533582,
+  "lon": -73.9768041,
+  "scene": "A train out of New York",
+  "description": "Roger Thornhill makes his escape through the terminal on his way to board a train for Chicago.",
+  "source": "https://metatake.net/film/locations/north-by-northwest-1959",
+  "imdb": "tt0053125",
+  "metatake": "north-by-northwest-1959",
+  "hint": "Use the large arched windows to orient the view across the concourse."
+}

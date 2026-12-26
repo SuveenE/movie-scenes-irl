@@ -1,0 +1,16 @@
+{
+  "id": "cinema-paradiso-1988",
+  "film": "Cinema Paradiso",
+  "year": 1988,
+  "place": "Piazza Umberto I",
+  "city": "Palazzo Adriano",
+  "country": "Italy",
+  "lat": 37.6867,
+  "lon": 13.3767,
+  "scene": "The village cinema",
+  "description": "The filmmakers built the Paradiso on this Sicilian square. Its fountain remains a reference point for the vanished cinema.",
+  "source": "https://metatake.net/film/locations/cinema-paradiso-1988",
+  "imdb": "tt0095765",
+  "metatake": "cinema-paradiso-1988",
+  "hint": "Use the fountain and church fronts to place the screen façade in the square."
+}
