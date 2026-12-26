@@ -1,0 +1,30 @@
+{
+  "id": "the-princess-bride-1987",
+  "film": "The Princess Bride",
+  "year": 1987,
+  "place": "Cliffs of Moher",
+  "city": "County Clare",
+  "country": "Ireland",
+  "lat": 52.964245,
+  "lon": -9.43786,
+  "scene": "The Cliffs of Insanity",
+  "description": "The climbers make their way up the cliff face with open sea behind them.",
+  "hint": "Stay behind the barriers and use the zoom to isolate the rock wall on the right with a strip of sea on the left.",
+  "source": "https://moviemaps.org/movies/1mk#9zs",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1yme.axxyee.940.jpg",
+    "credit": "© The Princess Bride Limited",
+    "alt": "The climbers make their way up the cliff face with open sea behind them.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1yme"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Cliffs-Of-Moher-OBriens-From-South.JPG/960px-Cliffs-Of-Moher-OBriens-From-South.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Cliffs-Of-Moher-OBriens-From-South.JPG",
+    "credit": "Bjørn Christian Tørrissen",
+    "alt": "Cliffs of Moher in Ireland.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "imdb": "tt0093779"
+}

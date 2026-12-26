@@ -1,0 +1,28 @@
+{
+  "id": "let-it-snow-2019",
+  "film": "Let It Snow",
+  "year": 2019,
+  "place": "Allan Gardens",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.661779,
+  "lon": -79.374686,
+  "scene": "Christmas at the conservatory",
+  "description": "A winter market fills the path in front of the glass dome.",
+  "hint": "Stand on the main approach with the dome centered. Keep the path in the lower third to make room for the roof.",
+  "source": "https://moviemaps.org/movies/45i#kfl",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1u0y.fe3z3x.940.jpg",
+    "credit": "© Netflix US, LLC.",
+    "alt": "A winter market fills the path in front of the glass dome.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1u0y"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/13xn.60i6k0.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Allan Gardens in Toronto.",
+    "source": "https://moviemaps.org/images/13xn"
+  },
+  "imdb": "tt1950235"
+}

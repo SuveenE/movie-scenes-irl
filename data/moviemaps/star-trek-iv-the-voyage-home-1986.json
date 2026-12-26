@@ -1,0 +1,30 @@
+{
+  "id": "star-trek-iv-the-voyage-home-1986",
+  "film": "Star Trek IV: The Voyage Home",
+  "year": 1986,
+  "place": "Vasquez Rocks",
+  "city": "Agua Dulce",
+  "country": "United States",
+  "lat": 34.482777,
+  "lon": -118.31588,
+  "scene": "On Vulcan",
+  "description": "A tiny silhouette stands against the rising ridge of Vulcan.",
+  "hint": "Shoot from a marked trail below the ridge. Let the sloping rock cut diagonally across the sky.",
+  "source": "https://moviemaps.org/movies/3eh#f8y",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1h7y.gem856.940.jpg",
+    "credit": "© Paramount Pictures Corporation",
+    "alt": "A tiny silhouette stands against the rising ridge of Vulcan.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1h7y"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Vasquez_Rocks_County_Park.jpg/960px-Vasquez_Rocks_County_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Vasquez_Rocks_County_Park.jpg",
+    "credit": "Thomas from USA",
+    "alt": "Vasquez Rocks in United States.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "imdb": "tt0092007"
+}

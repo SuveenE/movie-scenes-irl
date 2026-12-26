@@ -1,0 +1,28 @@
+{
+  "id": "iron-man-3-2013",
+  "film": "Iron Man 3",
+  "year": 2013,
+  "place": "Grauman's Chinese Theatre",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.102037,
+  "lon": -118.340926,
+  "scene": "A blast in Hollywood",
+  "description": "Cars pass the illuminated entrance of the Chinese Theatre.",
+  "hint": "Face the entrance from across Hollywood Boulevard. Frame the central doorway between the columns with traffic in the lower quarter.",
+  "source": "https://moviemaps.org/movies/l8#30a",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/n30.gg9c8z.940.jpg",
+    "credit": "© Marvel",
+    "alt": "Cars pass the illuminated entrance of the Chinese Theatre.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/n30"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Grauman%27s_Chinese_Theatre%2C_by_Carol_Highsmith_fixed_%26_straightened.jpg/960px-Grauman%27s_Chinese_Theatre%2C_by_Carol_Highsmith_fixed_%26_straightened.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Grauman%27s_Chinese_Theatre,_by_Carol_Highsmith_fixed_%26_straightened.jpg",
+    "credit": "Carol M. Highsmith · Public domain",
+    "alt": "Grauman's Chinese Theatre in United States."
+  },
+  "imdb": "tt1300854"
+}

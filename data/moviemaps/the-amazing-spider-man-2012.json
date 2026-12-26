@@ -1,0 +1,30 @@
+{
+  "id": "the-amazing-spider-man-2012",
+  "film": "The Amazing Spider-Man",
+  "year": 2012,
+  "place": "Williamsburg Bridge",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.713654,
+  "lon": -73.97263,
+  "scene": "The bridge rescue",
+  "description": "A figure looks down at the traffic far below the bridge.",
+  "hint": "Use a safe riverside view to frame the bridge deck against the water. The high-angle stunt used a separate set.",
+  "source": "https://moviemaps.org/movies/af#2qe",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/32g.boppuk.940.jpg",
+    "credit": "© Columbia Pictures",
+    "alt": "A figure looks down at the traffic far below the bridge.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/32g"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Williamsburg_Bridge_full.jpg/960px-Williamsburg_Bridge_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Williamsburg_Bridge_full.jpg",
+    "credit": "Praneeth Thalla",
+    "alt": "Williamsburg Bridge in United States.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "imdb": "tt0948470"
+}

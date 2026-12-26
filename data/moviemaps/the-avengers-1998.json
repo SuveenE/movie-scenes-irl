@@ -1,0 +1,30 @@
+{
+  "id": "the-avengers-1998",
+  "film": "The Avengers",
+  "year": 1998,
+  "place": "Blenheim Palace",
+  "city": "Woodstock",
+  "country": "United Kingdom",
+  "lat": 51.841365,
+  "lon": -1.360972,
+  "scene": "On the estate",
+  "description": "A car approaches through the grounds of the country estate.",
+  "hint": "From an allowed visitor path, line up the drive at the left with a strip of water on the right.",
+  "source": "https://moviemaps.org/movies/19p#8nt",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1o20.4lrrjt.940.jpg",
+    "credit": "© Warner Bros.",
+    "alt": "A car approaches through the grounds of the country estate.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1o20"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Blenheim_Palace_North_Gate_2014.jpg/960px-Blenheim_Palace_North_Gate_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Blenheim_Palace_North_Gate_2014.jpg",
+    "credit": "Blenheim Palace",
+    "alt": "Blenheim Palace in United Kingdom.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "imdb": "tt0118661"
+}

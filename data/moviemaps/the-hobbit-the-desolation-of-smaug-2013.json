@@ -1,0 +1,28 @@
+{
+  "id": "the-hobbit-the-desolation-of-smaug-2013",
+  "film": "The Hobbit: The Desolation of Smaug",
+  "year": 2013,
+  "place": "Pelorus River (at Pelorus Bridge)",
+  "city": "Havelock",
+  "country": "New Zealand",
+  "lat": -41.298176,
+  "lon": 173.571513,
+  "scene": "Escape in barrels",
+  "description": "The dwarves drift between rocky banks after escaping the orcs.",
+  "hint": "From the public lookout near the bridge, leave the rock face on the right and the river channel open on the left.",
+  "source": "https://moviemaps.org/movies/mp#2ui",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/4o4.yc9ak.940.jpg",
+    "credit": "© Warner Bros. Pictures",
+    "alt": "The dwarves drift between rocky banks after escaping the orcs.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/4o4"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3hc.4gtt7u.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Pelorus River (at Pelorus Bridge) in Havelock.",
+    "source": "https://moviemaps.org/images/3hc"
+  },
+  "imdb": "tt1170358"
+}

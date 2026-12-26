@@ -1,0 +1,30 @@
+{
+  "id": "carol-2015",
+  "film": "Carol",
+  "year": 2015,
+  "place": "Eden Park",
+  "city": "Cincinnati",
+  "country": "United States",
+  "lat": 39.114196,
+  "lon": -84.49215,
+  "scene": "The Christmas tree lot",
+  "description": "Carol stands beside a row of trees at the snowy Christmas market.",
+  "hint": "Choose a spot beside evergreens and frame a light coat to the left of a darker group. The market was temporary.",
+  "source": "https://moviemaps.org/movies/191#6x3",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/kvk.52xwyb.940.jpg",
+    "credit": "© The Weinstein Company",
+    "alt": "Carol stands beside a row of trees at the snowy Christmas market.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/kvk"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Eden_Park_View_2.JPG/960px-Eden_Park_View_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Eden_Park_View_2.JPG",
+    "credit": "Joe D. Good",
+    "alt": "Eden Park in United States.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "imdb": "tt2402927"
+}

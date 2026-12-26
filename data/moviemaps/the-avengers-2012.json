@@ -1,0 +1,28 @@
+{
+  "id": "the-avengers-2012",
+  "film": "The Avengers",
+  "year": 2012,
+  "place": "Grand Central Terminal",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.752656,
+  "lon": -73.977291,
+  "scene": "Above the terminal",
+  "description": "Iron Man climbs past Grand Central toward Stark Tower.",
+  "hint": "From a sidewalk, aim past the rooftop sculptures and leave room for the tower above. Stark Tower is fictional.",
+  "source": "https://moviemaps.org/movies/k3#2my",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3dz.dzplkl.940.jpg",
+    "credit": "© Marvel Studios",
+    "alt": "Iron Man climbs past Grand Central toward Stark Tower.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/3dz"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/27u8.7cyu12.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Grand Central Terminal in New York.",
+    "source": "https://moviemaps.org/images/27u8"
+  },
+  "imdb": "tt0848228"
+}

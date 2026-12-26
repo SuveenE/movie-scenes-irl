@@ -1,0 +1,30 @@
+{
+  "id": "wonder-woman-1984-2020",
+  "film": "Wonder Woman 1984",
+  "year": 2020,
+  "place": "Alcazaba de Almería",
+  "city": "Almería",
+  "country": "Spain",
+  "lat": 36.841062,
+  "lon": -2.471754,
+  "scene": "The emir’s palace",
+  "description": "Two men walk beside clipped hedges below the fortress walls.",
+  "hint": "Follow the garden path from behind the walkers. Keep them low on the left and the crenellated wall across the top.",
+  "source": "https://moviemaps.org/movies/4be#m3b",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1xgw.64v9k.940.jpg",
+    "credit": "© Warner Bros. Entertainment Inc.",
+    "alt": "Two men walk beside clipped hedges below the fortress walls.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1xgw"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Alcazaba_de_Almer%C3%ADa.jpg/960px-Alcazaba_de_Almer%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Alcazaba_de_Almer%C3%ADa.jpg",
+    "credit": "ANE",
+    "alt": "Alcazaba de Almería in Spain.",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "imdb": "tt7126948"
+}

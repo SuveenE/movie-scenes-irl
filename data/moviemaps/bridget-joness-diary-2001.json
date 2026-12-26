@@ -1,0 +1,28 @@
+{
+  "id": "bridget-joness-diary-2001",
+  "film": "Bridget Jones's Diary",
+  "year": 2001,
+  "place": "Royal Courts of Justice",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.514101,
+  "lon": -0.113398,
+  "scene": "Outside the courts",
+  "description": "A crowd gathers by the Gothic entrance of the Royal Courts of Justice.",
+  "hint": "From the opposite pavement, put the main arch left of center and keep a streetlamp near the right edge.",
+  "source": "https://moviemaps.org/movies/q#2o",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1jw0.fjxygm.940.jpg",
+    "credit": "© Universal Studios and StudioCanal and Miramax Film Corp.",
+    "alt": "A crowd gathers by the Gothic entrance of the Royal Courts of Justice.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1jw0"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1jtt.gg7mnw.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Royal Courts of Justice in London.",
+    "source": "https://moviemaps.org/images/1jtt"
+  },
+  "imdb": "tt0243155"
+}

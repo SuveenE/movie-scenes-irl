@@ -1,0 +1,30 @@
+{
+  "id": "national-lampoons-vacation-1983",
+  "film": "National Lampoon's Vacation",
+  "year": 1983,
+  "place": "Six Flags Magic Mountain",
+  "city": "Santa Clarita",
+  "country": "United States",
+  "lat": 34.42699,
+  "lon": -118.596748,
+  "scene": "Walley World",
+  "description": "An open gate leads into the park that plays Walley World.",
+  "hint": "From the guest walkway, use the posts on either side to frame a distant pair of visitors.",
+  "source": "https://moviemaps.org/movies/7w#w8",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1jp1.3wpcyv.940.jpg",
+    "credit": "© Warner Bros. Inc",
+    "alt": "An open gate leads into the park that plays Walley World.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1jp1"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Six_Flags_Magic_Mountain_Entrance_Plaza_April_2026.jpg/960px-Six_Flags_Magic_Mountain_Entrance_Plaza_April_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Six_Flags_Magic_Mountain_Entrance_Plaza_April_2026.jpg",
+    "credit": "Jeremy Thompson",
+    "alt": "Six Flags Magic Mountain in United States.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "imdb": "tt0085995"
+}

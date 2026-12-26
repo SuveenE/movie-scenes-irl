@@ -1,0 +1,28 @@
+{
+  "id": "kick-ass-2010",
+  "film": "Kick-Ass",
+  "year": 2010,
+  "place": "Royal Bank Plaza",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.646545,
+  "lon": -79.37996,
+  "scene": "An aspiring superhero",
+  "description": "A costumed figure looks down on the downtown street grid from a rooftop.",
+  "hint": "For a safe alternative, photograph a figure at a public observation window with the camera looking down through glass. Avoid rooftops and ledges.",
+  "source": "https://moviemaps.org/movies/4w#p1",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/cqw.5gti34.940.jpg",
+    "credit": "© KA Films LP",
+    "alt": "A costumed figure looks down on the downtown street grid from a rooftop.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/cqw"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/hoj.3sya83.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Royal Bank Plaza in Toronto.",
+    "source": "https://moviemaps.org/images/hoj"
+  },
+  "imdb": "tt1250777"
+}

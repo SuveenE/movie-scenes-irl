@@ -1,0 +1,28 @@
+{
+  "id": "planet-of-the-apes-1968",
+  "film": "Planet of the Apes",
+  "year": 1968,
+  "place": "Point Dume & Westward Beach",
+  "city": "Malibu",
+  "country": "United States",
+  "lat": 34.001723,
+  "lon": -118.808379,
+  "scene": "Along the shore",
+  "description": "The camera looks down on waves breaking against a narrow strip of sand.",
+  "hint": "From a marked overlook, aim down and keep the foam line high enough to leave both corners of the near bluff in view.",
+  "source": "https://moviemaps.org/movies/1do#7vi",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1dtp.jaumh.940.jpg",
+    "credit": "© APJAC Productions, Inc. and Twentieth Century-Fox Film Corporation",
+    "alt": "The camera looks down on waves breaking against a narrow strip of sand.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1dtp"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Point_Dume_Climbing.JPG/960px-Point_Dume_Climbing.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Point_Dume_Climbing.JPG",
+    "credit": "OMCV · Public domain",
+    "alt": "Point Dume & Westward Beach in United States."
+  },
+  "imdb": "tt0063442"
+}

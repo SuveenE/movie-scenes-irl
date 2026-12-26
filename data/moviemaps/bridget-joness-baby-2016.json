@@ -1,0 +1,28 @@
+{
+  "id": "bridget-joness-baby-2016",
+  "film": "Bridget Jones's Baby",
+  "year": 2016,
+  "place": "Borough Market",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.505501,
+  "lon": -0.090823,
+  "scene": "Lights at the market",
+  "description": "Festive lights stretch across the market beneath its iron roof.",
+  "hint": "Aim along a covered aisle and keep the roof truss above the center. Let the strings of lights cross the frame.",
+  "source": "https://moviemaps.org/movies/1ji#8di",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1mob.ekg1vu.940.jpg",
+    "credit": "© Universal Studios and StudioCanal SAS and Miramax Film NY, LLC",
+    "alt": "Festive lights stretch across the market beneath its iron roof.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1mob"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1gqw.fsbjos.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Borough Market in London.",
+    "source": "https://moviemaps.org/images/1gqw"
+  },
+  "imdb": "tt1473832"
+}

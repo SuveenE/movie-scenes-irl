@@ -1,0 +1,28 @@
+{
+  "id": "the-notebook-2004",
+  "film": "The Notebook",
+  "year": 2004,
+  "place": "American Theater",
+  "city": "Charleston",
+  "country": "United States",
+  "lat": 32.789015,
+  "lon": -79.937907,
+  "scene": "An evening at the movies",
+  "description": "The lit marquee hangs over a pair of figures outside the cinema.",
+  "hint": "From the opposite sidewalk, keep the illuminated sign across the top half and leave room for people below.",
+  "source": "https://moviemaps.org/movies/36#c5",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/4h9.9b7sb7.940.jpg",
+    "credit": "© New Line Cinema",
+    "alt": "The lit marquee hangs over a pair of figures outside the cinema.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/4h9"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1sws.7yvkw7.940.jpg",
+    "credit": "(CC BY) Andrew Hitchcock",
+    "alt": "American Theater in Charleston.",
+    "source": "https://moviemaps.org/images/1sws"
+  },
+  "imdb": "tt0332280"
+}

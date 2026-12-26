@@ -1,0 +1,28 @@
+{
+  "id": "room-2015",
+  "film": "Room",
+  "year": 2015,
+  "place": "Marie Curtis Park",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.586428,
+  "lon": -79.544188,
+  "scene": "A run along the beach",
+  "description": "Jack runs ahead of Joy beside a lifeguard chair.",
+  "hint": "Face the lake from inland. Place the chair on the left third and leave open space in the direction of the run.",
+  "source": "https://moviemaps.org/movies/1ah#7a3",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/kn1.796jqn.940.jpg",
+    "credit": "© Element Pictures / Room Productions Inc. / Channel Four Television Corporation",
+    "alt": "Jack runs ahead of Joy beside a lifeguard chair.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/kn1"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/13r4.2g9p8h.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Marie Curtis Park in Toronto.",
+    "source": "https://moviemaps.org/images/13r4"
+  },
+  "imdb": "tt3170832"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "men-in-black-international-2019",
+  "film": "Men in Black: International",
+  "year": 2019,
+  "place": "Canary Wharf Underground Station",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.503496,
+  "lon": -0.0187,
+  "scene": "The express train",
+  "description": "Agent M descends an escalator on the way to the secret train.",
+  "hint": "Where permitted, frame the escalator symmetrically from a safe distance beyond the landing. Keep exits clear.",
+  "source": "https://moviemaps.org/movies/44g#kc0",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1mm6.28jluh.940.jpg",
+    "credit": "© Columbia Pictures Industries, Inc., Tencent Pictures LLC, and Hemisphere-Culver III, LLC",
+    "alt": "Agent M descends an escalator on the way to the secret train.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1mm6"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/18t0.9uygmd.940.jpg",
+    "credit": "(CC BY) Andrew Hitchcock",
+    "alt": "Canary Wharf Underground Station in London.",
+    "source": "https://moviemaps.org/images/18t0"
+  },
+  "imdb": "tt2283336",
+  "filesOnly": true
+}

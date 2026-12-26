@@ -1,0 +1,30 @@
+{
+  "id": "star-trek-2009",
+  "film": "Star Trek",
+  "year": 2009,
+  "place": "Vasquez Rocks",
+  "city": "Agua Dulce",
+  "country": "United States",
+  "lat": 34.482777,
+  "lon": -118.31588,
+  "scene": "Vulcan in danger",
+  "description": "Jagged formations rise through smoke on the surface of Vulcan.",
+  "hint": "From the trail, use a low angle to silhouette an outcrop against the sky. The destruction was added digitally.",
+  "source": "https://moviemaps.org/movies/2t#ba",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/94e.4gikny.940.jpg",
+    "credit": "© Paramount Pictures",
+    "alt": "Jagged formations rise through smoke on the surface of Vulcan.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/94e"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Vasquez_Rocks_County_Park.jpg/960px-Vasquez_Rocks_County_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Vasquez_Rocks_County_Park.jpg",
+    "credit": "Thomas from USA",
+    "alt": "Vasquez Rocks in United States.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "imdb": "tt0796366"
+}

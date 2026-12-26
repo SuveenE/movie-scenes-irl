@@ -1,0 +1,28 @@
+{
+  "id": "star-trek-into-darkness-2013",
+  "film": "Star Trek Into Darkness",
+  "year": 2013,
+  "place": "Greystone Mansion",
+  "city": "Beverly Hills",
+  "country": "United States",
+  "lat": 34.091853,
+  "lon": -118.401522,
+  "scene": "At the hospital",
+  "description": "A vehicle follows the curved drive toward the fictional hospital.",
+  "hint": "When the grounds are open, follow the driveway with the lens, balancing the light stone wall on the left against trees on the right.",
+  "source": "https://moviemaps.org/movies/ly#341",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/9ul.695wic.940.jpg",
+    "credit": "© Paramount Pictures Corporation",
+    "alt": "A vehicle follows the curved drive toward the fictional hospital.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/9ul"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/4mb.5v7cis.940.jpg",
+    "credit": "(CC BY) Andrew Hitchcock",
+    "alt": "Greystone Mansion in Beverly Hills.",
+    "source": "https://moviemaps.org/images/4mb"
+  },
+  "imdb": "tt1408101"
+}

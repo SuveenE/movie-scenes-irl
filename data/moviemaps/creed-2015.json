@@ -1,0 +1,30 @@
+{
+  "id": "creed-2015",
+  "film": "Creed",
+  "year": 2015,
+  "place": "Philadelphia Museum of Art",
+  "city": "Philadelphia",
+  "country": "United States",
+  "lat": 39.965539,
+  "lon": -75.180881,
+  "scene": "At the Rocky statue",
+  "description": "Visitors pose under the statue with the museum behind them.",
+  "hint": "At the foot of the steps, line up the statue with the museum roof and crop just above the visitors’ raised hands.",
+  "source": "https://moviemaps.org/movies/1ar#75c",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/lwa.at8mrh.940.jpg",
+    "credit": "© Metro-Goldwyn-Mayer Pictures Inc. and Warner Bros. Entertainment Inc.",
+    "alt": "Visitors pose under the statue with the museum behind them.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/lwa"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/PhiladelphiaMuseumOfArt2017.jpg/960px-PhiladelphiaMuseumOfArt2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:PhiladelphiaMuseumOfArt2017.jpg",
+    "credit": "Meihe Chen",
+    "alt": "Philadelphia Museum of Art in United States.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "imdb": "tt3076658"
+}

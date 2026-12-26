@@ -1,0 +1,28 @@
+{
+  "id": "blade-runner-1982",
+  "film": "Blade Runner",
+  "year": 1982,
+  "place": "Bradbury Building",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.050544,
+  "lon": -118.247861,
+  "scene": "The Bradbury at night",
+  "description": "The city crowds in on the dimly lit Bradbury Building.",
+  "hint": "From the sidewalk, look along the street after dark. Keep the buildings upright and expose for the lights.",
+  "source": "https://moviemaps.org/movies/2h#9q",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1d7c.afawjx.940.jpg",
+    "credit": "© The Blade Runner Partnership",
+    "alt": "The city crowds in on the dimly lit Bradbury Building.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1d7c"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bradbury_building_Los_Angeles_c2005_01383u_crop.jpg/960px-Bradbury_building_Los_Angeles_c2005_01383u_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Bradbury_building_Los_Angeles_c2005_01383u_crop.jpg",
+    "credit": "Carol M. Highsmith · Public domain",
+    "alt": "Bradbury Building in United States."
+  },
+  "imdb": "tt0083658"
+}

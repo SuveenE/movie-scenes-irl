@@ -1,0 +1,28 @@
+{
+  "id": "harry-potter-and-the-deathly-hallows-part-1-2010",
+  "film": "Harry Potter and the Deathly Hallows: Part 1",
+  "year": 2010,
+  "place": "Loch Etive (north shore)",
+  "city": "Glen Etive",
+  "country": "United Kingdom",
+  "lat": 56.559853,
+  "lon": -5.072464,
+  "scene": "A lakeside campsite",
+  "description": "The long waters of the loch wind between dark mountains.",
+  "hint": "From a marked viewpoint, aim along the loch with the nearest spit of land entering from the right.",
+  "source": "https://moviemaps.org/movies/9k#8nz",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/orp.2rpdqs.940.jpg",
+    "credit": "© Warner Bros. Entertainment Inc.",
+    "alt": "The long waters of the loch wind between dark mountains.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/orp"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1hfb.6e59q5.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Loch Etive (north shore) in Glen Etive.",
+    "source": "https://moviemaps.org/images/1hfb"
+  },
+  "imdb": "tt0926084"
+}

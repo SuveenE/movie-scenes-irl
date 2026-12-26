@@ -1,0 +1,28 @@
+{
+  "id": "sherlock-holmes-2009",
+  "film": "Sherlock Holmes",
+  "year": 2009,
+  "place": "St. Bartholomew-the-Great",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.518985,
+  "lon": -0.099391,
+  "scene": "A church wedding",
+  "description": "A bride walks down a shadowed aisle between dark stone pillars.",
+  "hint": "With permission outside services, place a figure in light clothing against a dark archway. Frame from waist height.",
+  "source": "https://moviemaps.org/movies/2r#b4",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1nba.au8853.940.jpg",
+    "credit": "© Internationale Filmproduktion Blackbird Zweite GmbH & Co. KG",
+    "alt": "A bride walks down a shadowed aisle between dark stone pillars.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1nba"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1jas.x2isq.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "St. Bartholomew-the-Great in London.",
+    "source": "https://moviemaps.org/images/1jas"
+  },
+  "imdb": "tt0988045"
+}

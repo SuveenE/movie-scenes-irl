@@ -1,0 +1,30 @@
+{
+  "id": "dune-2021",
+  "film": "Dune",
+  "year": 2021,
+  "place": "Wadi Rum",
+  "city": "Wadi Rum Village",
+  "country": "Jordan",
+  "lat": 29.535123,
+  "lon": 35.4097,
+  "scene": "In the dust of Arrakis",
+  "description": "Figures huddle against sandstone in a haze of blowing sand.",
+  "hint": "With a local guide, find a low section of rock and compose tightly enough to keep the sky out of view.",
+  "source": "https://moviemaps.org/movies/4d5#mgv",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1z2v.71xi9t.940.jpg",
+    "credit": "© Warner Brothers",
+    "alt": "Figures huddle against sandstone in a haze of blowing sand.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1z2v"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Mountain_in_Wadi_Rum%2C_Jordan.jpg/960px-Mountain_in_Wadi_Rum%2C_Jordan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Mountain_in_Wadi_Rum,_Jordan.jpg",
+    "credit": "Daniel Case",
+    "alt": "Wadi Rum in Jordan.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "imdb": "tt1160419"
+}

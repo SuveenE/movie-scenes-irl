@@ -1,0 +1,28 @@
+{
+  "id": "the-lord-of-the-rings-the-return-of-the-king-2003",
+  "film": "The Lord of the Rings: The Return of the King",
+  "year": 2003,
+  "place": "Mount Sunday",
+  "city": "Canterbury",
+  "country": "New Zealand",
+  "lat": -43.548418,
+  "lon": 170.892242,
+  "scene": "Returning to Edoras",
+  "description": "Riders approach the hilltop capital of Rohan beneath snow-covered peaks.",
+  "hint": "From the marked trail, keep the isolated hill in the middle distance with the snowy ridge across the top. The city set is gone.",
+  "source": "https://moviemaps.org/movies/a3#19j",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/38i.796lu1.940.jpg",
+    "credit": "© New Line Cinemas",
+    "alt": "Riders approach the hilltop capital of Rohan beneath snow-covered peaks.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/38i"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3hg.aya79m.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Mount Sunday in Canterbury.",
+    "source": "https://moviemaps.org/images/3hg"
+  },
+  "imdb": "tt0167260"
+}

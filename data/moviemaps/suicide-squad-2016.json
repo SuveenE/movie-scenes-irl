@@ -1,0 +1,28 @@
+{
+  "id": "suicide-squad-2016",
+  "film": "Suicide Squad",
+  "year": 2016,
+  "place": "Yonge-Dundas Square",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.656083,
+  "lon": -79.38023,
+  "scene": "Midway Square",
+  "description": "The squad crosses a dark urban square lit by blue columns.",
+  "hint": "From the pedestrian plaza, place figures against the brightest signs and expose for the lights.",
+  "source": "https://moviemaps.org/movies/1hh#atd",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1zsn.2xfebh.940.jpg",
+    "credit": "© Warner Bros. Entertainment Inc. and RatPac Entertainment, LLC",
+    "alt": "The squad crosses a dark urban square lit by blue columns.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1zsn"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/hj3.87vxnq.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Yonge-Dundas Square in Toronto.",
+    "source": "https://moviemaps.org/images/hj3"
+  },
+  "imdb": "tt1386697"
+}

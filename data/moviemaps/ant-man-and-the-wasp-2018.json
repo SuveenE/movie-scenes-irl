@@ -1,0 +1,28 @@
+{
+  "id": "ant-man-and-the-wasp-2018",
+  "film": "Ant-Man and the Wasp",
+  "year": 2018,
+  "place": "Atlanta Central Library",
+  "city": "Atlanta",
+  "country": "United States",
+  "lat": 33.75775,
+  "lon": -84.388474,
+  "scene": "Waiting in the garage",
+  "description": "A dark van waits inside the library’s concrete parking entrance.",
+  "hint": "Use the opposite sidewalk. Place the garage opening to the right and keep the upper concrete wall in view.",
+  "source": "https://moviemaps.org/movies/3ji#j19",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1dwq.5x1d4e.940.jpg",
+    "credit": "© Marvel",
+    "alt": "A dark van waits inside the library’s concrete parking entrance.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1dwq"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2bn8.dqwoj4.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Atlanta Central Library in Atlanta.",
+    "source": "https://moviemaps.org/images/2bn8"
+  },
+  "imdb": "tt5095030"
+}

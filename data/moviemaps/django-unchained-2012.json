@@ -1,0 +1,30 @@
+{
+  "id": "django-unchained-2012",
+  "film": "Django Unchained",
+  "year": 2012,
+  "place": "Alabama Hills",
+  "city": "Lone Pine",
+  "country": "United States",
+  "lat": 36.618281,
+  "lon": -118.120189,
+  "scene": "On the trail",
+  "description": "Riders pass between sunlit boulders in a landscape doubling for Texas.",
+  "hint": "Follow a marked path until a tall rock stands alone against the sky. Keep the riders’ route left of it.",
+  "source": "https://moviemaps.org/movies/hf#2yz",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3jn.16alp6.940.jpg",
+    "credit": "© Columbia Pictures",
+    "alt": "Riders pass between sunlit boulders in a landscape doubling for Texas.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/3jn"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Alabamahills.jpg/960px-Alabamahills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Alabamahills.jpg",
+    "credit": "steveberardi",
+    "alt": "Alabama Hills in United States.",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "imdb": "tt1853728"
+}

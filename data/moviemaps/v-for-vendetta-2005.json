@@ -1,0 +1,28 @@
+{
+  "id": "v-for-vendetta-2005",
+  "film": "V for Vendetta",
+  "year": 2005,
+  "place": "Westminster Bridge",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.500869,
+  "lon": -0.121932,
+  "scene": "The masked crowd",
+  "description": "A mass of marchers fills part of Westminster Bridge after dark.",
+  "hint": "From the riverbank, frame the lit parapet across the lower third. The movie used an overhead view.",
+  "source": "https://moviemaps.org/movies/1tk#l12",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1ned.6n2a1h.940.jpg",
+    "credit": "© Warner Bros. Entertainment Inc.",
+    "alt": "A mass of marchers fills part of Westminster Bridge after dark.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1ned"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1bmf.c617kr.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Westminster Bridge in London.",
+    "source": "https://moviemaps.org/images/1bmf"
+  },
+  "imdb": "tt0434409"
+}

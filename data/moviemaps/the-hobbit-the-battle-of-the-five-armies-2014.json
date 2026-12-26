@@ -1,0 +1,28 @@
+{
+  "id": "the-hobbit-the-battle-of-the-five-armies-2014",
+  "film": "The Hobbit: The Battle of the Five Armies",
+  "year": 2014,
+  "place": "Shore of Lake Pukaki",
+  "city": "Lake Pukaki",
+  "country": "New Zealand",
+  "lat": -44.020379,
+  "lon": 170.195784,
+  "scene": "After the attack",
+  "description": "Survivors struggle ashore among the scattered boats of Lake-town.",
+  "hint": "From the public lakeshore, keep the horizon high and let the rocky shore fill the foreground.",
+  "source": "https://moviemaps.org/movies/mq#2ul",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/9ey.1i32k7.940.jpg",
+    "credit": "© Warner Bros. Entertainment Inc. and Metro-Goldwyn-Mayer Pictures Inc.",
+    "alt": "Survivors struggle ashore among the scattered boats of Lake-town.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/9ey"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3hq.bmqrk8.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Shore of Lake Pukaki in Lake Pukaki.",
+    "source": "https://moviemaps.org/images/3hq"
+  },
+  "imdb": "tt2310332"
+}

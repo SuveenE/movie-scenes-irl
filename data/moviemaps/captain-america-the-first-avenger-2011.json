@@ -1,0 +1,28 @@
+{
+  "id": "captain-america-the-first-avenger-2011",
+  "film": "Captain America: The First Avenger",
+  "year": 2011,
+  "place": "Huntington Art Gallery",
+  "city": "San Marino",
+  "country": "United States",
+  "lat": 34.126653,
+  "lon": -118.112978,
+  "scene": "An absent honoree",
+  "description": "A speaker stands between flags and uniformed guards at Steve’s award ceremony.",
+  "hint": "From the garden path, line up the columns symmetrically and place the speaker directly between them.",
+  "source": "https://moviemaps.org/movies/ke#2l8",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/p1z.8qk5up.940.jpg",
+    "credit": "© MLV Film Finance LLC.",
+    "alt": "A speaker stands between flags and uniformed guards at Steve’s award ceremony.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/p1z"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/26es.9vf9ix.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Huntington Art Gallery in San Marino.",
+    "source": "https://moviemaps.org/images/26es"
+  },
+  "imdb": "tt0458339"
+}

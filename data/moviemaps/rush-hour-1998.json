@@ -1,0 +1,28 @@
+{
+  "id": "rush-hour-1998",
+  "film": "Rush Hour",
+  "year": 1998,
+  "place": "Los Angeles Convention Center",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.040085,
+  "lon": -118.270244,
+  "scene": "The China exposition",
+  "description": "Red lanterns hang above the carpet at the exposition entrance.",
+  "hint": "Face the glass entrance directly and leave enough space above the figures to include the canopy.",
+  "source": "https://moviemaps.org/movies/wt#jkz",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1gs7.3gnt62.940.jpg",
+    "credit": "© New Line Productions, Inc.",
+    "alt": "Red lanterns hang above the carpet at the exposition entrance.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1gs7"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/5pg.f84blz.940.jpg",
+    "credit": "(CC BY) AndrewGorden",
+    "alt": "Los Angeles Convention Center in Los Angeles.",
+    "source": "https://moviemaps.org/images/5pg"
+  },
+  "imdb": "tt0120812"
+}

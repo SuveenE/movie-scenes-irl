@@ -1,0 +1,29 @@
+{
+  "id": "harry-potter-and-the-order-of-the-phoenix-2007",
+  "film": "Harry Potter and the Order of the Phoenix",
+  "year": 2007,
+  "place": "Westminster Station",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.501144,
+  "lon": -0.124838,
+  "scene": "On the Underground",
+  "description": "Harry and Arthur navigate the ticket barriers together.",
+  "hint": "Where permitted, line up the gates across the foreground and frame the escalator behind them. Avoid photographing commuters.",
+  "source": "https://moviemaps.org/movies/1lq#8nn",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/oqo.d7nhdp.940.jpg",
+    "credit": "© Warner Bros. Entertainment Inc.",
+    "alt": "Harry and Arthur navigate the ticket barriers together.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/oqo"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1j9h.c3msbr.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Westminster Station in London.",
+    "source": "https://moviemaps.org/images/1j9h"
+  },
+  "imdb": "tt0373889",
+  "filesOnly": true
+}

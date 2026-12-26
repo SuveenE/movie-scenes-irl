@@ -1,0 +1,28 @@
+{
+  "id": "tomorrowland-2015",
+  "film": "Tomorrowland",
+  "year": 2015,
+  "place": "H.R. MacMillan Space Centre & Museum of Vancouver",
+  "city": "Vancouver",
+  "country": "Canada",
+  "lat": 49.276268,
+  "lon": -123.144425,
+  "scene": "The World’s Fair",
+  "description": "Visitors queue beneath the sweeping roof of the invention exhibition.",
+  "hint": "From the approach, aim just above head height to keep the curve of the canopy above the entrance.",
+  "source": "https://moviemaps.org/movies/wk#50c",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/nmd.b6s8l4.940.jpg",
+    "credit": "© Disney Enterprises, Inc.",
+    "alt": "Visitors queue beneath the sweeping roof of the invention exhibition.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/nmd"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/d.6yzwua.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "H.R. MacMillan Space Centre & Museum of Vancouver in Vancouver.",
+    "source": "https://moviemaps.org/images/d"
+  },
+  "imdb": "tt1964418"
+}

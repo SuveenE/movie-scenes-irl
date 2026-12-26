@@ -1,0 +1,30 @@
+{
+  "id": "star-trek-beyond-2016",
+  "film": "Star Trek Beyond",
+  "year": 2016,
+  "place": "Meydan Racecourse",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "lat": 25.15649,
+  "lon": 55.304832,
+  "scene": "Life in Yorktown",
+  "description": "The sweeping stands of a Dubai racecourse become a futuristic space station.",
+  "hint": "On an authorized visit, place the diagonal supports at center and let the dark roof cut across the upper edge.",
+  "source": "https://moviemaps.org/movies/1he#b20",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/pem.3otej.940.jpg",
+    "credit": "© Paramount Pictures Corporation",
+    "alt": "The sweeping stands of a Dubai racecourse become a futuristic space station.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/pem"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Jaguar_Style_Stakes_Set_to_be_Highlight_of_Dubai%E2%80%99s_2014_Fashion_Calendar_%2812560402544%29.jpg/960px-Jaguar_Style_Stakes_Set_to_be_Highlight_of_Dubai%E2%80%99s_2014_Fashion_Calendar_%2812560402544%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaguar_Style_Stakes_Set_to_be_Highlight_of_Dubai%E2%80%99s_2014_Fashion_Calendar_(12560402544).jpg",
+    "credit": "Jaguar MENA",
+    "alt": "Meydan Racecourse in United Arab Emirates.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "imdb": "tt2660888"
+}

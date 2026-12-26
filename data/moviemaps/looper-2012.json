@@ -1,0 +1,28 @@
+{
+  "id": "looper-2012",
+  "film": "Looper",
+  "year": 2012,
+  "place": "Picayune Place",
+  "city": "New Orleans",
+  "country": "United States",
+  "lat": 29.950334,
+  "lon": -90.068517,
+  "scene": "Alley in blue",
+  "description": "A man looks up under blue light in a narrow alley.",
+  "hint": "From a public sidewalk, tilt the camera clockwise and aim slightly up at a friend near a blue light.",
+  "source": "https://moviemaps.org/movies/n4#2w6",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3ci.gjay3g.940.jpg",
+    "credit": "© TriStar Pictures",
+    "alt": "A man looks up under blue light in a narrow alley.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/3ci"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/25sc.2yddw4.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Picayune Place in New Orleans.",
+    "source": "https://moviemaps.org/images/25sc"
+  },
+  "imdb": "tt1276104"
+}

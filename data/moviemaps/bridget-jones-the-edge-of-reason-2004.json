@@ -1,0 +1,28 @@
+{
+  "id": "bridget-jones-the-edge-of-reason-2004",
+  "film": "Bridget Jones: The Edge of Reason",
+  "year": 2004,
+  "place": "Primrose Hill",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.539557,
+  "lon": -0.160701,
+  "scene": "A run on the hill",
+  "description": "A runner in a white shirt comes up the grassy slope with trees behind him.",
+  "hint": "From higher on the path, zoom in on the runner just right of center. Keep green foliage behind the white shirt.",
+  "source": "https://moviemaps.org/movies/2rd#l5d",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1o4f.6vpm33.940.jpg",
+    "credit": "© Universal Studios and StudioCanal and Miramax Film Corp.",
+    "alt": "A runner in a white shirt comes up the grassy slope with trees behind him.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1o4f"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1fyk.8lidnd.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Primrose Hill in London.",
+    "source": "https://moviemaps.org/images/1fyk"
+  },
+  "imdb": "tt0317198"
+}

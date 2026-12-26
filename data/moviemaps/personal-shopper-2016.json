@@ -1,0 +1,31 @@
+{
+  "id": "personal-shopper-2016",
+  "film": "Personal Shopper",
+  "year": 2016,
+  "place": "St. Pancras Station",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.530886,
+  "lon": -0.125819,
+  "scene": "Passing St Pancras",
+  "description": "Traffic moves along the brick side of the station.",
+  "hint": "From the pavement, aim along the building with its arches on the left. Leave room for a black cab below.",
+  "source": "https://moviemaps.org/movies/393#fz5",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/158q.7drxok.940.jpg",
+    "credit": "MovieMaps · Rights holder unlisted",
+    "alt": "Traffic moves along the brick side of the station.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/158q"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/St_Pancras_Railway_Station_2012-06-23.jpg/960px-St_Pancras_Railway_Station_2012-06-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:St_Pancras_Railway_Station_2012-06-23.jpg",
+    "credit": "Colin",
+    "alt": "St. Pancras Station in United Kingdom.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "imdb": "tt4714782",
+  "filesOnly": true
+}
