@@ -32,7 +32,7 @@ Start with [*Rocky* (1976)](data/world/rocky-1976.json). On the [Philadelphia Mu
 
 *The app opens with Rocky. This screenshot shows the Amsterdam example. Film frame © Blender Foundation, [mango.blender.org](https://mango.blender.org/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Canal photo by Fons Heijnsbroek, CC0.*
 
-1. Spin the globe. Hover over a pin or focus it with Tab to see the places it covers. Tap a group to choose a scene. Use the search box in larger groups to find a city or country. The globe pairs the selected film frame with a location photo. Press `/` to search by place, movie or year. Choose **Easy shots** for scenes rated 4 or 5 for ease of recreation. Check **Film frames only** to limit the results to sourced screen captures.
+1. Spin the globe. Hover over a pin or focus it with Tab to see the places it covers. Tap a group to choose a scene. Use the search box in larger groups to find a city or country. The globe pairs the selected film frame with a location photo. Open **Explore** or press `/` to search by place, movie or year. Select several scores, decades or photo angles. A scene can match any choice in each menu and must match every active menu. Choose **Easy shots only** for scenes rated 4 or 5 that support live capture. Check **Film frames only** to limit the results to sourced screen captures.
 2. Open a guide. Compare the film image with the real location. Read how the composition works and see the cinematography and production credits. Each caption links to its source. You can expand the location photo.
 3. In *Tears of Steel*, tap a numbered point to highlight the matching instruction. Center the railing post between the actors, then check where the next post lands against the right edge.
 4. Where filming is allowed, choose **Match the shot** to line up the camera with a translucent guide.
@@ -46,7 +46,7 @@ Try [Batman Chicago](http://localhost:4173/#index?q=Batman+Chicago) for seven st
 
 ### Popular reshoots
 
-The [12 fan favorites](http://localhost:4173/#index?popular=1) link to visitor accounts, photographs or reporting on real recreations. Open **Index** and choose **Popular reshoots**. **Ease of recreation** estimates the effort needed to recreate the shot safely at the original location. A 5 takes little more than a phone. A 3 calls for planning, and a 1 means the original setup is unavailable or unsafe. [Full scale](CONTRIBUTING.md#rate-the-shot).
+The [12 fan favorites](http://localhost:4173/#index?popular=1) link to visitor accounts, photographs or reporting on real recreations. Open **Explore** and choose **Popular reshoots**. **Ease of recreation** estimates the effort needed to recreate the shot safely at the original location. A 5 takes little more than a phone. A 3 calls for planning, and a 1 means the original setup is unavailable or unsafe. [Full scale](CONTRIBUTING.md#rate-the-shot).
 
 In the index, pick an exact score from 1 to 5 or choose the easy shots rated 4 or 5. Combine it with the film’s release decade, a place or a title. [Browse 1990s films rated 4/5](http://localhost:4173/#index?ease=4&decade=1990). The URL keeps the filters when you share it.
 
@@ -97,7 +97,7 @@ The *Tears of Steel* frame at 00:00:40 is bundled under CC BY 3.0. The other 1,1
 
 ### Finding films from the IMDb Top 250
 
-The catalog includes **197 of 250** titles from the [December 17, 2026 snapshot](https://movies.rankhistory.fyi/250/history/2026/12/17), up from 108 at 1,000 films. We matched by IMDb title ID so translations count once and remakes stay separate. The chart changes over time. [Read the selection notes](docs/frame-research.md#reviewing-the-remaining-142).
+The catalog includes **197 of 250** titles from the [December 17, 2026 snapshot](https://movies.rankhistory.fyi/250/history/2026/12/17), up from 108 at 1,000 films. Under **Explore**, select the [Top 200](http://localhost:4173/#index?imdb=200), [Top 220](http://localhost:4173/#index?imdb=220) or [Top 250](http://localhost:4173/#index?imdb=250) to see available guides in chart order. We match by IMDb title ID so translations count once and remakes stay separate. The chart changes over time. [Read the selection notes](docs/frame-research.md#reviewing-the-remaining-142).
 
 Try the [steps in Parasite](data/extstreet/parasite-2019.json), [the ferry in Jaws](data/extstreet/jaws-1975.json) or [the hotel in No Country for Old Men](data/extstreet/no-country-for-old-men-2007.json).
 

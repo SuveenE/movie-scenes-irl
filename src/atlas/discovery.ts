@@ -1,5 +1,7 @@
 import { destination, scenes } from '../catalog'
 import type { Scene } from '../catalog'
+import { chartLimits, type Filters } from '../catalog/filters'
+export type { Filters }
 
 export const angleLabels = {
   aligned: 'Matching angle',
@@ -10,38 +12,36 @@ export const angleLabels = {
 
 export const decades = [...new Set(scenes.map(s => s.year - s.year % 10))].sort((a, b) => b - a)
 
-export type Filters = {
-  query: string
-  framesOnly: boolean
-  ease: number | 'easy' | undefined
-  angle: Scene['angle']
-  decade: number | undefined
-}
+export const scores = [5, 4, 3, 2, 1]
+export const angles = Object.keys(angleLabels) as Array<keyof typeof angleLabels>
 
 export function readFilters(params: URLSearchParams): Filters {
-  const ease = Number(params.get('ease'))
-  const decade = Number(params.get('decade'))
+  function selected<T extends number | string>(key: string, options: T[]) {
+    const values = params.getAll(key)
+    return options.filter(option => values.includes(String(option)))
+  }
+  const ease = selected('ease', scores)
   return {
     query: params.get('q') ?? '',
     framesOnly: params.get('frames') === '1',
-    ease: [1, 2, 3, 4, 5].includes(ease) ? ease : params.get('easy') === '1' ? 'easy' : undefined,
-    angle: (Object.keys(angleLabels) as Array<keyof typeof angleLabels>).find(key => key === params.get('angle')),
-    decade: decades.includes(decade) ? decade : undefined,
+    ease: !ease.length && params.get('easy') === '1' ? 'easy' : ease,
+    decade: selected('decade', decades),
+    angle: selected('angle', angles),
+    imdb: chartLimits.find(limit => String(limit) === params.get('imdb')),
   }
 }
 
-export function filterParams({ query, framesOnly, ease, decade, angle }: Filters) {
+export function filterParams({ query, framesOnly, ease, decade, angle, imdb }: Filters) {
   const params = new URLSearchParams()
   if (query) params.set('q', query)
   if (framesOnly) params.set('frames', '1')
   if (ease === 'easy') params.set('easy', '1')
-  else if (ease) params.set('ease', String(ease))
-  if (decade) params.set('decade', String(decade))
-  if (angle) params.set('angle', angle)
+  else for (const score of ease) params.append('ease', String(score))
+  for (const year of decade) params.append('decade', String(year))
+  for (const key of angle) params.append('angle', key)
+  if (imdb) params.set('imdb', String(imdb))
   return params
 }
-
-export const isEasyShot = (scene: Scene) => (scene.ease ?? 0) >= 4 && !scene.filesOnly && !scene.withheld?.length
 
 const featured = ['rocky-1976', 'the-hangover-part-ii', 'la-la-land-cathys-corner', 'the-sound-of-music-mirabell-steps', 'good-will-hunting-1997', 'joker-2019', 'tears-of-steel', 'crazy-rich-asians', 'the-bridge-on-the-river-kwai', 'amelie-2001', 'equals', '28-days-later-2002']
 const byId = new Map(scenes.map(s => [s.id, s]))
@@ -81,7 +81,8 @@ export const github = 'https://github.com/SuveenE/movie-scenes-irl'
 export const newScene = github + '/issues/new?template=scene.yml'
 export function route(hash: string) {
   const [path, query] = hash.slice(1).split('?')
-  const [view, id] = path.split('/')
+  const [name, id] = path.split('/')
+  const view = name === 'explore' ? 'index' : name
   const params = new URLSearchParams(query)
   const match = byId.get(id)
   return {
