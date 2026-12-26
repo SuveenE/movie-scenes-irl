@@ -1,0 +1,50 @@
+{
+  "id": "l-homme-au-masque-de-fer-1977",
+  "film": "L'homme au masque de fer",
+  "year": 1977,
+  "imdb": "tt0074853",
+  "credits": {
+    "cinematography": [
+      "Freddie Young"
+    ],
+    "production": [
+      "ITC Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Man_in_the_Iron_Mask_(1977_film)"
+    ]
+  },
+  "place": "Château de Fontainebleau, Étang aux Carpes",
+  "city": "Fontainebleau",
+  "country": "France",
+  "lat": 48.400793,
+  "lon": 2.700874,
+  "scene": "The king’s palace across the water",
+  "description": "Two wings of the palace meet over a pond. Reflections stretch the archways down into the rippled water.",
+  "analysis": "The long wall on the left leads into a corner where the arcade begins. Its dark openings stand out twice, first in the stone and then in the reflection.",
+  "hint": "From a permitted pond path, find the meeting point of the long wall and the arched gallery. Put that corner a little right of centre. Zoom in until the roof almost disappears and leave half the picture for reflections.",
+  "caution": "Check garden opening times and stay back from the water’s edge.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.lieuxtournage.fr/5228-L-homme-au-masque-de-fer#snapshot-70598",
+  "cue": {
+    "time": "00:10:14",
+    "source": "https://www.lieuxtournage.fr/5228-L-homme-au-masque-de-fer#snapshot-70598"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2838-The-Man-in-the-Iron-Mask/77007-Palac-Ludvika@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/5228-L-homme-au-masque-de-fer#snapshot-70598",
+    "credit": "L'homme au masque de fer (1977) via LieuxTournage.fr",
+    "kind": "frame",
+    "alt": "Two wings of the palace meet over a pond. Reflections stretch the archways down into the rippled water."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2838-The-Man-in-the-Iron-Mask/1756408330-9941@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/5228-L-homme-au-masque-de-fer#snapshot-70598",
+    "credit": "Mário · LieuxTournage.fr",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "The château and its long gallery across the Carp Pond, with a railing in the foreground.",
+    "note": "The photo takes in a longer stretch of the palace. Use the arcade and its reflection as your guides for a tighter crop."
+  }
+}

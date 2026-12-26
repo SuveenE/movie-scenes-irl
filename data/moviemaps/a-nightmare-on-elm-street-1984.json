@@ -1,0 +1,48 @@
+{
+  "id": "a-nightmare-on-elm-street-1984",
+  "film": "A Nightmare on Elm Street",
+  "year": 1984,
+  "imdb": "tt0087800",
+  "credits": {
+    "cinematography": [
+      "Jacques Haitkin"
+    ],
+    "production": [
+      "New Line Cinema",
+      "Media Home Entertainment",
+      "Smart Egg Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street"
+    ]
+  },
+  "place": "Linnie Canal footbridge, Venice",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 33.985331,
+  "lon": -118.464563,
+  "scene": "Crossing the canal",
+  "description": "Two figures cross a gently arched footbridge over the Venice canals. A tall palm fills the space above the left end of the span.",
+  "analysis": "The railings form a lattice beneath the figures, repeated upside down in the water. Most of the sky stays empty to the right of the palm.",
+  "hint": "From a public canal path, frame the span between the banks. Put the nearest large palm on the left third, wait for a quiet moment and ask two friends to cross together. Leave the bottom quarter for reflections.",
+  "caution": "Use the public path only. Keep the bridge clear, avoid private docks and point away from household windows.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/60#k6h",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1isw.9vto16.940.jpg",
+    "source": "https://moviemaps.org/images/1isw",
+    "credit": "© The Elm Street Venture · MovieMaps",
+    "kind": "frame",
+    "alt": "Two figures cross a gently arched footbridge over the Venice canals. A tall palm fills the space above the left end of the span."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Venice_Canal_California_July_4_2019.jpg/960px-Venice_Canal_California_July_4_2019.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Venice_Canal_California_July_4_2019.jpg",
+    "credit": "Downtowngal · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "A pale footbridge over the canal beside a tall palm, seen from the waterside path in Venice.",
+    "note": "The photograph looks along the bank and shows the palm on the opposite side of the arch. The film looks more squarely across the span."
+  }
+}

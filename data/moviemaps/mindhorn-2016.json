@@ -1,0 +1,51 @@
+{
+  "id": "mindhorn-2016",
+  "film": "Mindhorn",
+  "year": 2016,
+  "imdb": "tt4799064",
+  "credits": {
+    "cinematography": [
+      "David Luther"
+    ],
+    "production": [
+      "Isle of Man Film",
+      "Pinewood Pictures",
+      "BBC Films",
+      "British Film Institute",
+      "Scott Free Productions",
+      "Baby Cow Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mindhorn"
+    ]
+  },
+  "place": "Great Laxey Wheel",
+  "city": "Laxey",
+  "country": "Isle of Man",
+  "lat": 54.238599,
+  "lon": -4.407393,
+  "scene": "The red spokes above the arches",
+  "description": "The camera looks up from the arches under the Great Laxey Wheel. The hub sits against the sky and the red spokes extend past the top of the picture.",
+  "analysis": "The spokes radiate out from one point while the smaller arches repeat along the base. Cutting off the rim lets the wheel appear larger than the frame.",
+  "hint": "From the permitted viewing path, face the broad side of the wheel. Keep two arches across the bottom and move the hub just right of centre. Tilt up slightly and zoom until the rim leaves the top edge.",
+  "caution": "Check visitor access and admission before arriving. Keep behind barriers and away from moving machinery.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/4vc#p1t",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/29ju.62xciq.940.jpg",
+    "source": "https://moviemaps.org/images/29ju",
+    "credit": "© Mindhorn Productions Limited / British Broadcasting Corporation / The British Film Institute · MovieMaps",
+    "kind": "frame",
+    "alt": "The camera looks up from the arches under the Great Laxey Wheel. The hub sits against the sky and the red spokes extend past the top of the picture."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Laxey_Wheel_-_panoramio_%282%29.jpg/960px-Laxey_Wheel_-_panoramio_%282%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Laxey_Wheel_-_panoramio_(2).jpg",
+    "credit": "Lobster1 · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The red wheel, white tower and arched base of the Great Laxey Wheel in daylight.",
+    "note": "The photograph includes the whole mechanism from a wider position. The movie crops to the hub and arches."
+  }
+}

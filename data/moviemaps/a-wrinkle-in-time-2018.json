@@ -1,0 +1,48 @@
+{
+  "id": "a-wrinkle-in-time-2018",
+  "film": "A Wrinkle in Time",
+  "year": 2018,
+  "imdb": "tt1620680",
+  "credits": {
+    "cinematography": [
+      "Tobias A. Schliessler"
+    ],
+    "production": [
+      "Bedrock Studios",
+      "Walt Disney Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q24301388",
+      "https://en.wikipedia.org/wiki/A_Wrinkle_in_Time_(2018_film)"
+    ]
+  },
+  "place": "Venice Beach, north end",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 33.991389,
+  "lon": -118.479334,
+  "scene": "The beach on Camazotz",
+  "description": "Calvin, Charles Wallace and Meg walk towards a bright ocean on an almost empty beach. The smallest of the three is between the others.",
+  "analysis": "The two taller figures balance each other across the pale strip of water. The distant waves and the sky both catch the sun on the left, drawing the group towards that side.",
+  "hint": "On the broad dry sand, face the ocean and keep the horizon level across the middle. Ask three friends to walk away from you with the shortest in the middle and a wider gap on the right. Leave their feet just inside the bottom edge.",
+  "caution": "Stay on the public beach and clear of the bike path. Choose a quiet stretch to keep other visitors out of the shot.",
+  "ease": 5,
+  "angle": "different",
+  "source": "https://moviemaps.org/movies/3o4#grz",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1a2h.817dx8.940.jpg",
+    "source": "https://moviemaps.org/images/1a2h",
+    "credit": "© Disney Enterprises, Inc. · MovieMaps",
+    "kind": "frame",
+    "alt": "Calvin, Charles Wallace and Meg walk towards a bright ocean on an almost empty beach. The smallest of the three is between the others."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Venice_L_A_%28121095697%29.jpeg/960px-Venice_L_A_%28121095697%29.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:Venice_L_A_(121095697).jpeg",
+    "credit": "Aron Msk · Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "alt": "People along the waterline at Venice Beach with the mountains behind the distant shore.",
+    "note": "The photo looks north along the beach. Turn towards the ocean for the film’s horizon and use the waves to set the height of the figures."
+  }
+}

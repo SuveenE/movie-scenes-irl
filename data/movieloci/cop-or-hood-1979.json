@@ -1,0 +1,51 @@
+{
+  "id": "cop-or-hood-1979",
+  "film": "Cop or Hood",
+  "year": 1979,
+  "imdb": "tt0077563",
+  "credits": {
+    "cinematography": [
+      "Henri Decaë"
+    ],
+    "production": [
+      "Cerito Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q604912",
+      "https://en.wikipedia.org/wiki/Cop_or_Hood"
+    ]
+  },
+  "place": "Castle Hill overlooking the Promenade des Anglais",
+  "city": "Nice",
+  "country": "France",
+  "lat": 43.694235,
+  "lon": 7.279419,
+  "scene": "The bay below the castle",
+  "description": "The beach in Nice curves away to the left as the seafront road follows it past a long procession of buildings.",
+  "analysis": "The thin white line where the waves meet the beach repeats the bend in the road. Seen from this high up, the two curves almost touch at the far end.",
+  "hint": "From a public lookout on Castle Hill, face west along the bay. Hold your phone sideways and place the near end of the beach in the lower right corner. Keep just a strip of sky above the hills.",
+  "caution": "Stay behind the lookout railings and check the park’s opening hours before climbing.",
+  "ease": 5,
+  "angle": "aligned",
+  "source": "https://movieloci.com/424-Cop-or-Hood#snapshot-4562",
+  "cue": {
+    "time": "00:00:01",
+    "source": "https://movieloci.com/424-Cop-or-Hood#snapshot-4562"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/215-Flic-ou-voyou/5038-Promenada@thumb.webp",
+    "source": "https://movieloci.com/424-Cop-or-Hood#snapshot-4562",
+    "credit": "Cop or Hood (1979) via Movieloci",
+    "kind": "frame",
+    "alt": "The beach in Nice curves away to the left as the seafront road follows it past a long procession of buildings."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/215-Flic-ou-voyou/1372717331-2196@thumb.webp",
+    "source": "https://movieloci.com/424-Cop-or-Hood#snapshot-4562",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "A sweep of blue water beside a busy road and beach, seen from Castle Hill.",
+    "note": "The newer view takes in more open water. Crop the left edge to give the buildings the same space as in the opening shot."
+  }
+}

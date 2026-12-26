@@ -1,0 +1,49 @@
+{
+  "id": "assassin-s-creed-2016",
+  "film": "Assassin's Creed",
+  "year": 2016,
+  "imdb": "tt2094766",
+  "credits": {
+    "cinematography": [
+      "Adam Arkapaw"
+    ],
+    "production": [
+      "New Regency Productions",
+      "Ubisoft Motion Pictures",
+      "DMC Film",
+      "The Kennedy/Marshall Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Assassin's_Creed_(film)"
+    ]
+  },
+  "place": "Castillo de La Calahorra",
+  "city": "La Calahorra",
+  "country": "Spain",
+  "lat": 37.183405,
+  "lon": -3.065458,
+  "scene": "The castle against an orange sky",
+  "description": "The castle’s round towers stand in silhouette below long streaks of orange cloud. A darker hillside rises on the left.",
+  "analysis": "The small domes break the level roofline at intervals. Their outlines are enough to identify the fortress even without detail in the stone walls.",
+  "hint": "From a public viewpoint below the castle, move along the path until three domes separate against the sky. Leave the upper half open for clouds. Near sunset, meter for the sky to darken the towers.",
+  "caution": "Use public paths outside the property and plan your return before dark. Avoid the castle walls and private tracks.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/31k#o5b",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/22sb.7d10ks.940.jpg",
+    "source": "https://moviemaps.org/images/22sb",
+    "credit": "© Ubisoft Motion Pictures Assassin's Creed · MovieMaps",
+    "kind": "frame",
+    "alt": "The castle’s round towers stand in silhouette below long streaks of orange cloud. A darker hillside rises on the left."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Akm04LaCalahorra2.jpg/960px-Akm04LaCalahorra2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Akm04LaCalahorra2.jpg",
+    "credit": "Ziegler175 · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Three round towers with domed tops rising over the reddish walls of the castle in daylight.",
+    "note": "The daytime view shows the shape of the domes from closer to the walls. The movie includes more of the ridge around them."
+  }
+}

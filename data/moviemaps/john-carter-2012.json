@@ -1,0 +1,46 @@
+{
+  "id": "john-carter-2012",
+  "film": "John Carter",
+  "year": 2012,
+  "imdb": "tt0401729",
+  "credits": {
+    "cinematography": [
+      "Dan Mindel"
+    ],
+    "production": [
+      "Walt Disney Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Carter_(film)"
+    ]
+  },
+  "place": "Ham House, Richmond",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.44428,
+  "lon": -0.314066,
+  "scene": "Arriving at Carter’s mansion",
+  "description": "A coach waits by the central doorway of Carter’s brick mansion. Two projecting wings enclose the forecourt.",
+  "analysis": "The matching dark arches in the wings bracket the coach. At this distance the people at the entrance are only as tall as the lowest windows.",
+  "hint": "From the visitor approach, line up the central doorway with the crest above it. Keep both front corners the same distance from the edges. Place a friend beside the entrance and crop close to the roof.",
+  "caution": "Check National Trust admission and photography rules. Leave the approach and doors clear for other visitors.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://moviemaps.org/movies/i0#2ob",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1qi2.6d74y1.940.jpg",
+    "source": "https://moviemaps.org/images/1qi2",
+    "credit": "© Disney Enterprises, Inc. · MovieMaps",
+    "kind": "frame",
+    "alt": "A coach waits by the central doorway of Carter’s brick mansion. Two projecting wings enclose the forecourt."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Ham_House_%287776599228%29.jpg/960px-Ham_House_%287776599228%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ham_House_(7776599228).jpg",
+    "credit": "Maxwell Hamilton from Greater London, England United Kingdom · Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "Front elevation of Ham House seen square on across a lawn and central sculpture.",
+    "note": "The wings and doorway line up. The statue in the centre of the comparison occupies the space below the coach in the film."
+  }
+}

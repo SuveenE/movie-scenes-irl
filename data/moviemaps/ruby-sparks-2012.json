@@ -1,0 +1,46 @@
+{
+  "id": "ruby-sparks-2012",
+  "film": "Ruby Sparks",
+  "year": 2012,
+  "imdb": "tt1839492",
+  "credits": {
+    "cinematography": [
+      "Matthew Libatique"
+    ],
+    "production": [
+      "Bona Fide Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ruby_Sparks"
+    ]
+  },
+  "place": "Egyptian Theatre, Hollywood Boulevard",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.100728,
+  "lon": -118.336658,
+  "scene": "Under the theatre sign",
+  "description": "A couple walks beneath glowing letters at the Egyptian Theatre. Light rises along the tall palms on either side of the path.",
+  "analysis": "The letters hover over the pair while the lit trunks form a narrow corridor. Most of the human figures remain dark enough to read as silhouettes.",
+  "hint": "From the public sidewalk, frame the entrance between two palm trunks. Place two friends side by side beneath the letters and hold the phone low enough to keep the sign above their heads. Darken the foreground at dusk.",
+  "caution": "Use the public approach and ask before photographing inside the courtyard. Leave space for cinema patrons.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://moviemaps.org/movies/11o#izj",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1l42.8mxg2l.940.jpg",
+    "source": "https://moviemaps.org/images/1l42",
+    "credit": "© Twentieth Century Fox Film Corporation and Dune Entertainment III LLC · MovieMaps",
+    "kind": "frame",
+    "alt": "A couple walks beneath glowing letters at the Egyptian Theatre. Light rises along the tall palms on either side of the path."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Egyptian_Theatre_Hollywood_2.jpg/960px-Egyptian_Theatre_Hollywood_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Egyptian_Theatre_Hollywood_2.jpg",
+    "credit": "Photo: Andreas Praefcke · Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "alt": "Daylight view from Hollywood Boulevard through the sign and palms into the Egyptian Theatre courtyard.",
+    "note": "The photo looks into the courtyard from the street. Use it to locate the gate and palms, then adjust for the closer evening view in the film."
+  }
+}

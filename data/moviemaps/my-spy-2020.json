@@ -1,0 +1,47 @@
+{
+  "id": "my-spy-2020",
+  "film": "My Spy",
+  "year": 2020,
+  "imdb": "tt8242084",
+  "credits": {
+    "cinematography": [
+      "Larry Blanford"
+    ],
+    "production": [
+      "STXfilms",
+      "MWM Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/My_Spy"
+    ]
+  },
+  "place": "Berczy Park dog fountain",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.64797,
+  "lon": -79.375226,
+  "scene": "A fountain full of dogs",
+  "description": "Water arcs across the basin from a line of dog sculptures. The nearest dog looks in towards the dark base of the fountain.",
+  "analysis": "The parallel jets make the dogs look as though they are all staring at one spot. The empty patch of water between them opens up the view to the street beyond.",
+  "hint": "Stand outside the rim, hold the camera just above the dogs and look across the basin. Keep a dark piece of the centre on the left and one dog near the bottom. Follow the jets towards the right edge.",
+  "caution": "The water may be off in colder months. Keep off the rim and give visitors room to pass.",
+  "ease": 5,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/4df#mik",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1xfm.em95op.940.jpg",
+    "source": "https://moviemaps.org/images/1xfm",
+    "credit": "© STX Productions, LLC. · MovieMaps",
+    "kind": "frame",
+    "alt": "Water arcs across the basin from a line of dog sculptures. The nearest dog looks in towards the dark base of the fountain."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/A_sculpture_of_a_friendly_dog%2C_associated_with_the_Sculpture_of_a_friendly_Dog%2C_part_of_the_Dog_Fountain_in_Toronto%27s_Berczy_Park%2C_2024_06_20_%2853804924850%29.jpg/960px-A_sculpture_of_a_friendly_dog%2C_associated_with_the_Sculpture_of_a_friendly_Dog%2C_part_of_the_Dog_Fountain_in_Toronto%27s_Berczy_Park%2C_2024_06_20_%2853804924850%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:A_sculpture_of_a_friendly_dog,_associated_with_the_Sculpture_of_a_friendly_Dog,_part_of_the_Dog_Fountain_in_Toronto%27s_Berczy_Park,_2024_06_20_(53804924850).jpg",
+    "credit": "Geo Swan from Toronto, Canada · Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Small bronze dogs around the edge of Berczy Park fountain spouting water across the basin.",
+    "note": "The photo looks down from a higher angle. The same dogs and water jets are visible from closer to their eye level in the movie."
+  }
+}

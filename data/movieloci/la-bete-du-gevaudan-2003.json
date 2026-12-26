@@ -1,0 +1,55 @@
+{
+  "id": "la-bete-du-gevaudan-2003",
+  "film": "La Bête du Gévaudan",
+  "year": 2003,
+  "imdb": "tt0352224",
+  "credits": {
+    "cinematography": [
+      "Dominique Brabant"
+    ],
+    "production": [
+      "Le Sabre",
+      "RTBF",
+      "K2",
+      "Arte France",
+      "TV5 Monde"
+    ],
+    "sources": [
+      "https://www.allocine.fr/film/fichefilm-133979/casting/",
+      "https://fr.wikipedia.org/wiki/La_B%C3%AAte_du_G%C3%A9vaudan_%28t%C3%A9l%C3%A9film%2C_2002%29"
+    ]
+  },
+  "place": "Courtyard of the Palace of Versailles",
+  "city": "Versailles",
+  "country": "France",
+  "lat": 48.804271,
+  "lon": 2.121663,
+  "scene": "News reaches Versailles",
+  "description": "A rider approaches the palace across the courtyard as a cluster of people in long dresses walks to the right.",
+  "analysis": "The open paving separates the rider from the walking group. The windows above them are so evenly spaced that both groups seem tiny against the palace.",
+  "hint": "From a visitor area facing the palace, frame the central block between the two wings. Leave paving across the bottom quarter. Place one friend on the left and a pair farther to the right walking away.",
+  "caution": "Follow admission and photography rules. Stay out of queues and leave passage through the courtyard clear.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.lieuxtournage.fr/2108-La-Bete-du-Gevaudan#snapshot-24619",
+  "cue": {
+    "time": "00:12:41",
+    "source": "https://www.lieuxtournage.fr/2108-La-Bete-du-Gevaudan#snapshot-24619"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1236-La-Bete-du-Gevaudan/25603-Zamek-Versailles@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/2108-La-Bete-du-Gevaudan#snapshot-24619",
+    "credit": "La Bête du Gévaudan (2003) via LieuxTournage.fr",
+    "kind": "frame",
+    "alt": "A rider approaches the palace across the courtyard as a cluster of people in long dresses walks to the right."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1236-La-Bete-du-Gevaudan/1365362062-2843@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/2108-La-Bete-du-Gevaudan#snapshot-24619",
+    "credit": "trempík · LieuxTournage.fr",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Visitors crossing the pale courtyard beneath the gilded roofline at Versailles.",
+    "note": "The same central façade faces the camera. The comparison is wider and includes more of the flanking buildings."
+  }
+}

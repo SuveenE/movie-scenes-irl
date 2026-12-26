@@ -1,0 +1,47 @@
+{
+  "id": "bill-ted-face-the-music-2020",
+  "film": "Bill & Ted Face the Music",
+  "year": 2020,
+  "imdb": "tt1086064",
+  "credits": {
+    "cinematography": [
+      "Shelly Johnson"
+    ],
+    "production": [
+      "Endeavor Content",
+      "Hammerstone Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_&_Ted_Face_the_Music"
+    ]
+  },
+  "place": "L’Hemisfèric, City of Arts and Sciences",
+  "city": "Valencia",
+  "country": "Spain",
+  "lat": 39.45605,
+  "lon": -0.35297,
+  "scene": "San Dimas in the year 2720",
+  "description": "Two small figures stand beneath an immense white curve. The sides of the building sweep towards a single point beside the turquoise pools.",
+  "analysis": "The dark underside cuts into the bright sky. Tiny figures below the arch turn a familiar walkway into a plaza big enough for a time machine.",
+  "hint": "On the public path at the pointed end of L’Hemisfèric, centre the junction of the sloping panels. Frame a pair of friends low on the left of the point. Keep narrow strips of water on both sides of the walkway.",
+  "caution": "Stay on pedestrian paths, respect barriers and leave entrances clear. Do not enter the pools.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/4aj#lsz",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1xx0.bxlxzm.940.jpg",
+    "source": "https://moviemaps.org/images/1xx0",
+    "credit": "© Bill & Ted FTM, LLC. · MovieMaps",
+    "kind": "frame",
+    "alt": "Two small figures stand beneath an immense white curve. The sides of the building sweep towards a single point beside the turquoise pools."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Hemisferic_%285253363823%29.jpg/960px-Hemisferic_%285253363823%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hemisferic_(5253363823).jpg",
+    "credit": "Felipe Gabaldón · Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The pointed end of L’Hemisfèric in Valencia, with curved sides meeting at a white support between two pools.",
+    "note": "The photograph shows the pointed end of the building. The film uses a modified version of the complex as a future San Dimas, so the surrounding forms differ."
+  }
+}

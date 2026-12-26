@@ -1,0 +1,52 @@
+{
+  "id": "akelarre-2020",
+  "film": "Akelarre",
+  "year": 2020,
+  "imdb": "tt9916362",
+  "credits": {
+    "cinematography": [
+      "Javier Agirre"
+    ],
+    "production": [
+      "Sorgin Films",
+      "Lamia Producciones Audiovisuales",
+      "Kowalski Films",
+      "Gariza Produkzioak, Tita Productions",
+      "La Fidèle Productions",
+      "Tita B. Productions",
+      "Campocine"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coven_(2020_film)"
+    ]
+  },
+  "place": "Laga beach",
+  "city": "Ibarrangelu",
+  "country": "Spain",
+  "lat": 43.409274,
+  "lon": -2.657217,
+  "scene": "A boat beyond the rocks",
+  "description": "A woman turns in the shallows, hair lifting across her face. A boat sits on the left and jagged rocks rise from the water on the right.",
+  "analysis": "The dark shapes of the rocks repeat the outline of the figure. Across the lighter water, the small boat draws attention to the space she has turned away from.",
+  "hint": "From dry sand, aim towards the rocky end of the bay. Keep the outcrops on the right and place a friend just beside their silhouette. Hold the phone low and capture the turn in a burst with open sea on the left.",
+  "caution": "Stay clear of the surf and rock formations. Follow beach flags and make the portrait on dry land.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/4nd#nx1",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/21la.6kzd5x.940.jpg",
+    "source": "https://moviemaps.org/images/21la",
+    "credit": "© Sorgin Films, A.I.E., Kowalski Films, S.L., Lamia Producciones Audiovisuales, S.L., Gariza Produkzioak, S.L., Tita Productions, S.A.R.L, La Fidele Production, S.A.R.L., Tita B Productions, S.A.R.L., Campo Cine, S.R.L. · MovieMaps",
+    "kind": "frame",
+    "alt": "A woman turns in the shallows, hair lifting across her face. A boat sits on the left and jagged rocks rise from the water on the right."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Rock_formation_-_Ibarrangelu%2C_Spain_-_July_19%2C_2024.jpg/960px-Rock_formation_-_Ibarrangelu%2C_Spain_-_July_19%2C_2024.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rock_formation_-_Ibarrangelu,_Spain_-_July_19,_2024.jpg",
+    "credit": "Giorgio Galeotti · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Jagged rocks projecting from the sea beside the rocky headland at Laga in daylight.",
+    "note": "The photo shows the shape of the rocks from the beach. The camera in the movie is much closer to the surface of the water."
+  }
+}

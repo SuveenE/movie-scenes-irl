@@ -1,0 +1,51 @@
+{
+  "id": "poil-de-carotte-1952",
+  "film": "Poil de Carotte",
+  "year": 1952,
+  "imdb": "tt0159660",
+  "credits": {
+    "cinematography": [
+      "Charles Bauer"
+    ],
+    "production": [
+      "Francinalp",
+      "Merry Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Red_Head_(1952_film)"
+    ]
+  },
+  "place": "Village church entrance",
+  "city": "Les Mesnuls",
+  "country": "France",
+  "lat": 48.756865,
+  "lon": 1.836556,
+  "scene": "Leaving Sunday Mass",
+  "description": "Villagers in wide hats file past the church door under a round window. Leaves frame the path on the right.",
+  "analysis": "The bright hats trace a line from the dark doorway towards the camera. The round window above them echoes their shapes.",
+  "hint": "From the public square, turn slightly towards the church until the doorway sits below the round window on the left. Ask a few friends to walk past in a loose line. Crop just above the window and switch to monochrome.",
+  "caution": "Visit outside services. Keep the door clear and leave worshippers out of the picture.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://www.lieuxtournage.fr/7230-Poil-de-Carotte#snapshot-98135",
+  "cue": {
+    "time": "00:07:20",
+    "source": "https://www.lieuxtournage.fr/7230-Poil-de-Carotte#snapshot-98135"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3552-Poil-de-Carotte/98135-La-sortie-de-la-messe-a-l-eglise-du-village@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/7230-Poil-de-Carotte#snapshot-98135",
+    "credit": "Poil de Carotte (1952) via LieuxTournage.fr",
+    "kind": "frame",
+    "alt": "Villagers in wide hats file past the church door under a round window. Leaves frame the path on the right."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3552-Poil-de-Carotte/1584437137-9780@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/7230-Poil-de-Carotte#snapshot-98135",
+    "credit": "allec · LieuxTournage.fr",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Stone church wall with a small circular window above the entrance and a tree-lined path beside it.",
+    "note": "The doorway and stone buttress line up. The comparison shows more of the path beyond the wall."
+  }
+}

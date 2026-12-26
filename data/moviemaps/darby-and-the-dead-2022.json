@@ -1,0 +1,47 @@
+{
+  "id": "darby-and-the-dead-2022",
+  "film": "Darby and the Dead",
+  "year": 2022,
+  "imdb": "tt15745226",
+  "credits": {
+    "cinematography": [
+      "Ante Cheng"
+    ],
+    "production": [
+      "20th Century Studios",
+      "Footprint Features"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darby_and_the_Dead"
+    ]
+  },
+  "place": "Camps Bay Beach",
+  "city": "Cape Town",
+  "country": "South Africa",
+  "lat": -33.950195,
+  "lon": 18.377447,
+  "scene": "Arms up beside the surf",
+  "description": "At the edge of the surf a figure in a dark top and pink skirt lifts both arms. Breaking waves sweep in from the left.",
+  "analysis": "The figure occupies a narrow strip on the right of the frame. The diagonal band of foam makes the empty expanse of beach on the left feel wider.",
+  "hint": "Stand well back on dry sand and look along the beach with the sea on your left. Place a friend on the right third and ask them to reach up. Frame their whole body and leave the lower left open for the curve of the surf.",
+  "caution": "Follow lifeguard advice and watch the tides. Keep both people and equipment out of the surf.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/4t9#om4",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/25nh.5i1ulj.940.jpg",
+    "source": "https://moviemaps.org/images/25nh",
+    "credit": "© 20th Century Studios · MovieMaps",
+    "kind": "frame",
+    "alt": "At the edge of the surf a figure in a dark top and pink skirt lifts both arms. Breaking waves sweep in from the left."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/20190212_111431_Camps_Bay%2C_Kapstadt_%28S%C3%BCdafrika%29.jpg/960px-20190212_111431_Camps_Bay%2C_Kapstadt_%28S%C3%BCdafrika%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:20190212_111431_Camps_Bay,_Kapstadt_(S%C3%BCdafrika).jpg",
+    "credit": "Matthias Bethke · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "A view along Camps Bay with surf to the left and a sweep of white sand beneath the mountains.",
+    "note": "The wider photo shows the curve of the same bay. The scene is closer to the water and crops most of the mountains out."
+  }
+}

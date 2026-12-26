@@ -1,0 +1,51 @@
+{
+  "id": "incorrigible-1975",
+  "film": "Incorrigible",
+  "year": 1975,
+  "imdb": "tt0073163",
+  "credits": {
+    "cinematography": [
+      "Jean Penzer"
+    ],
+    "production": [
+      "Les Films Ariane",
+      "Mondex Films"
+    ],
+    "sources": [
+      "https://www.cinematheque.fr/film/44687.html"
+    ]
+  },
+  "place": "Steps beside Rue Jean du Bellay",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.853406,
+  "lon": 2.353944,
+  "scene": "Victor on the run",
+  "description": "A red car turns away beside a row of low stone steps as Victor flees with the money for the painting.",
+  "analysis": "The steps fan out towards the bottom right. They make the street appear to narrow sharply just where the two cars converge.",
+  "hint": "From the pavement, aim along the foot of the stone steps. Let the nearest tread enter the lower right corner and keep the trees across the top. Use a passing vehicle or a friend walking away on the pavement for movement.",
+  "caution": "Keep your camera and companions on the pavement. Do not stage the chase or stand in the carriageway.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://movieloci.com/7756-Incorrigible#snapshot-146702",
+  "cue": {
+    "time": "01:19:29",
+    "source": "https://movieloci.com/7756-Incorrigible#snapshot-146702"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3745-L-incorrigible/161338-Na-uteku@thumb.webp",
+    "source": "https://movieloci.com/7756-Incorrigible#snapshot-146702",
+    "credit": "Incorrigible (1975) via Movieloci",
+    "kind": "frame",
+    "alt": "A red car turns away beside a row of low stone steps as Victor flees with the money for the painting."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3745-L-incorrigible/1736070622-20@thumb.webp",
+    "source": "https://movieloci.com/7756-Incorrigible#snapshot-146702",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Stone steps following the bend of the cobbled street below a row of trees.",
+    "note": "The steps, paving and trees line up closely with the film. The empty street reveals the curve hidden by the cars."
+  }
+}

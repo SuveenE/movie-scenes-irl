@@ -1,0 +1,47 @@
+{
+  "id": "jennifer-s-body-2009",
+  "film": "Jennifer's Body",
+  "year": 2009,
+  "imdb": "tt1131734",
+  "credits": {
+    "cinematography": [
+      "M. David Mullen"
+    ],
+    "production": [
+      "Fox Atomic",
+      "Dune Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jennifer's_Body"
+    ]
+  },
+  "place": "Sasamat Lake, Belcarra Regional Park",
+  "city": "Port Moody",
+  "country": "Canada",
+  "lat": 49.321066,
+  "lon": -122.889161,
+  "scene": "A swimmer in the still lake",
+  "description": "A tiny ripple breaks the blue surface beneath a dark reflection of evergreens. A swimmer is barely visible in the wide shot.",
+  "analysis": "The water occupies nearly the entire picture. The narrow dark band of trees gives a sense of scale to the tiny disturbance near the bottom.",
+  "hint": "From an open public lakeside path, point towards a continuous band of trees. Angle down until their reflection fills the top third. Wait for a natural ripple in the lower half and expose for the blue water.",
+  "caution": "Stay on dry ground. Use a ripple in place of a swimmer and keep other visitors out of your shot.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/3e#d8",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/5r0.fs6ttx.940.jpg",
+    "source": "https://moviemaps.org/images/5r0",
+    "credit": "© Twentieth Century Fox Film Corporation and Dune Entertainment III LLC · MovieMaps",
+    "kind": "frame",
+    "alt": "A tiny ripple breaks the blue surface beneath a dark reflection of evergreens. A swimmer is barely visible in the wide shot."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Sasamat_Lake_Panorama.jpg/960px-Sasamat_Lake_Panorama.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sasamat_Lake_Panorama.jpg",
+    "credit": "M.wernicke · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "A panoramic view of Sasamat Lake with forest reflected on the water and hills beyond.",
+    "note": "The photo includes the sky and surrounding hills. The film looks more steeply down at the water and leaves the hills outside the frame."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "hidden-figures-2016",
+  "film": "Hidden Figures",
+  "year": 2016,
+  "imdb": "tt4846340",
+  "credits": {
+    "cinematography": [
+      "Mandy Walker"
+    ],
+    "production": [
+      "Fox 2000 Pictures",
+      "Chernin Entertainment",
+      "Levantine Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hidden_Figures"
+    ]
+  },
+  "place": "Century Campus, Morehouse College",
+  "city": "Atlanta",
+  "country": "United States",
+  "lat": 33.748687,
+  "lon": -84.415198,
+  "scene": "Mary’s graduation",
+  "description": "Guests surround the graduates on the lawn. A broad pale arch stands out on the red brick building beyond them.",
+  "analysis": "The arch marks the middle of the crowd even though the faces blend together. Sunlight catches the backs of the guests in front, separating them from the dark gowns farther away.",
+  "hint": "With visitor permission, face the arch from the lawn. Keep its curve near the top centre, then put friends with their backs to you in the bottom third, facing another friend near the arch.",
+  "caution": "Check campus visitor and photography rules first. Avoid ceremonies and keep students out of the frame.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/32n#esi",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/10b1.187k6w.940.jpg",
+    "source": "https://moviemaps.org/images/10b1",
+    "credit": "© Twentieth Century Fox Film Corporation and TSG Entertainment Finance LLC. · MovieMaps",
+    "kind": "frame",
+    "alt": "Guests surround the graduates on the lawn. A broad pale arch stands out on the red brick building beyond them."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Secretary_Blinken_Tours_the_Campus_of_Morehouse_College_and_Clark_Atlanta_University_and_Participates_in_a_Roundtable_discussion_on_HCBUs_-_52884215832.jpg/960px-Secretary_Blinken_Tours_the_Campus_of_Morehouse_College_and_Clark_Atlanta_University_and_Participates_in_a_Roundtable_discussion_on_HCBUs_-_52884215832.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Secretary_Blinken_Tours_the_Campus_of_Morehouse_College_and_Clark_Atlanta_University_and_Participates_in_a_Roundtable_discussion_on_HCBUs_-_52884215832.jpg",
+    "credit": "U.S. Department of State · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "Three visitors standing on the Morehouse lawn in front of the brick façade and its pale arched doorway.",
+    "note": "The photo faces the same arch and shows more grass. Tighten the crop until the arch sits just above the group."
+  }
+}
