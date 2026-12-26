@@ -1,0 +1,30 @@
+.atlas-map { width: 100%; max-width: min(65svh, 650px); justify-self: center; }
+.globe { width: 100%; aspect-ratio: 1; position: relative; }
+.turn-note { pointer-events: none; position: absolute; bottom: 6%; left: 1%; transform: rotate(-9deg); font: 550 22px/1.1 var(--hand); color: var(--muted); }
+.turn-note svg { position: absolute; bottom: 88%; left: 36%; }
+@media (max-width: 1150px), (max-height: 810px) { .turn-note { display: none; } }
+.globe canvas { width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+.globe canvas:active { cursor: grabbing; }
+.map-pin { position: absolute; width: 44px; height: 44px; transform: translate(-50%, -50%); display: grid; place-items: center; }
+.pin-dot, .pin-count { display: grid; place-items: center; border-radius: 50%; border: 1.5px solid var(--ink); background: var(--paper); }
+.pin-dot { width: 10px; height: 10px; background: var(--ink); box-shadow: 0 0 0 2px #fff; }
+.pin-count { width: 25px; height: 25px; font: 600 13px var(--sans); }
+.map-pin:hover, .map-pin:focus-visible { z-index: 3; }
+.map-pin:hover span:first-child, .map-pin:focus-visible span:first-child, .map-pin.selected span:first-child { background: var(--accent); border-color: #9f361b; color: white; box-shadow: 0 0 0 2px white; }
+.map-pin.selected { z-index: 1; }
+.selected .pin-dot { width: 16px; height: 16px; }
+.callout { position: absolute; bottom: 42px; left: 41px; pointer-events: none; background: var(--paper); border: 1px solid var(--ink); padding: 0 10px 3px; white-space: nowrap; font: 650 23px/1.18 var(--hand); border-radius: 3% 7% 4% 6%; transform: rotate(-4deg); }
+.callout::before { content: ""; position: absolute; width: 19px; left: -18px; bottom: -8px; transform: rotate(-42deg); border-top: 1px solid; }
+.callout.flipped { left: auto; right: 40px; }
+.callout.flipped::before { left: auto; right: -18px; transform: rotate(42deg); }
+.map-controls { display: flex; justify-content: center; margin-top: 12px; gap: 4px; }
+.map-controls button { width: 44px; height: 44px; border-radius: 50%; }
+.map-controls button:enabled:hover { background: var(--wash); }
+.map-controls svg { width: 18px; }
+@media(max-width:860px) {
+  .atlas-map { max-width: min(75vw, 33svh, 400px); }
+  .map-controls { margin-top: 0; }
+  .turn-note { display: none; }
+  .callout { font-size: 19px; max-width: 123px; white-space: normal; }
+  .pin-count { width: 22px; height: 22px; font-size: 12px; }
+}
