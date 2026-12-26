@@ -1,0 +1,34 @@
+{
+  "id": "the-banshees-of-inisherin-2022",
+  "film": "The Banshees of Inisherin",
+  "year": 2022,
+  "place": "Dún Aonghasa",
+  "city": "Inis Mór",
+  "country": "Ireland",
+  "lat": 53.125127,
+  "lon": -9.76569,
+  "scene": "A drink by the sea",
+  "description": "Pádraic and Dominic look out over the Atlantic from the cliffs of Inis Mór.",
+  "hint": "Stay well back from the cliff on the visitor route. Put the ocean to the right and leave the receding coastline in the upper left. Use a zoom for the figures.",
+  "source": "https://movieloci.com/10314-The-Banshees-of-Inisherin#snapshot-129394",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4488-The-Banshees-of-Inisherin/142390-Na-utesu@thumb.webp",
+    "source": "https://movieloci.com/10314-The-Banshees-of-Inisherin#snapshot-129394",
+    "credit": "The Banshees of Inisherin (2022) via Movieloci",
+    "alt": "Pádraic and Dominic look out over the Atlantic from the cliffs of Inis Mór.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4488-The-Banshees-of-Inisherin/1673524765-12099@thumb.webp",
+    "source": "https://movieloci.com/10314-The-Banshees-of-Inisherin#snapshot-129394",
+    "credit": "El Jem · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Dún Aonghasa in Inis Mór."
+  },
+  "imdb": "tt11813216",
+  "cue": {
+    "time": "01:09:45",
+    "source": "https://movieloci.com/10314-The-Banshees-of-Inisherin#snapshot-129394"
+  }
+}

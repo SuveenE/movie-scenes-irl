@@ -1,0 +1,34 @@
+{
+  "id": "under-the-tuscan-sun-2003",
+  "film": "Under the Tuscan Sun",
+  "year": 2003,
+  "place": "Santa Maria del Fiore",
+  "city": "Florence",
+  "country": "Italy",
+  "lat": 43.772887,
+  "lon": 11.254989,
+  "scene": "Florence at last",
+  "description": "Frances arrives in Florence.",
+  "hint": "Face the cathedral portals with a strip of paving below.",
+  "source": "https://movieloci.com/2694-Under-the-Tuscan-Sun#snapshot-41393",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1630-Under-the-Tuscan-Sun/41393-The-Church@thumb.webp",
+    "source": "https://movieloci.com/2694-Under-the-Tuscan-Sun#snapshot-41393",
+    "credit": "Under the Tuscan Sun (2003) via Movieloci",
+    "alt": "Frances arrives in Florence.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1630-Under-the-Tuscan-Sun/1445009104-79@thumb.webp",
+    "source": "https://movieloci.com/2694-Under-the-Tuscan-Sun#snapshot-41393",
+    "credit": "Kiki · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Santa Maria del Fiore in Florence."
+  },
+  "imdb": "tt0328589",
+  "cue": {
+    "time": "00:14:26",
+    "source": "https://movieloci.com/2694-Under-the-Tuscan-Sun#snapshot-41393"
+  }
+}

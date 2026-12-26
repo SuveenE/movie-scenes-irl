@@ -1,0 +1,34 @@
+{
+  "id": "the-reader-2008",
+  "film": "The Reader",
+  "year": 2008,
+  "place": "Gasthaus Buschmühle",
+  "city": "Ottendorf",
+  "country": "Germany",
+  "lat": 50.924819,
+  "lon": 14.287663,
+  "scene": "A country inn",
+  "description": "Michael and Hanna arrive at the country inn.",
+  "hint": "Use the gap between the buildings to frame the entrance.",
+  "source": "https://movieloci.com/1619-The-Reader#snapshot-44825",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/899-The-Reader/48431-Pred-hospodou@thumb.webp",
+    "source": "https://movieloci.com/1619-The-Reader#snapshot-44825",
+    "credit": "The Reader (2008) via Movieloci",
+    "alt": "Michael and Hanna arrive at the country inn.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/899-The-Reader/1467900515-2843@thumb.webp",
+    "source": "https://movieloci.com/1619-The-Reader#snapshot-44825",
+    "credit": "trempík · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Gasthaus Buschmühle in Ottendorf."
+  },
+  "imdb": "tt0976051",
+  "cue": {
+    "time": "00:31:24",
+    "source": "https://movieloci.com/1619-The-Reader#snapshot-44825"
+  }
+}

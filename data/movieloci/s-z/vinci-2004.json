@@ -1,0 +1,34 @@
+{
+  "id": "vinci-2004",
+  "film": "Vinci",
+  "year": 2004,
+  "place": "Ulica Smocza",
+  "city": "Kraków",
+  "country": "Poland",
+  "lat": 50.051913,
+  "lon": 19.935292,
+  "scene": "Below the castle",
+  "description": "Cuma arrives by car beneath the castle.",
+  "hint": "Look along the sidewalk toward the distant tower.",
+  "source": "https://movieloci.com/4275-Vinci#snapshot-56128",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2449-Vinci/60830-Cuma-arriving@thumb.webp",
+    "source": "https://movieloci.com/4275-Vinci#snapshot-56128",
+    "credit": "Vinci (2004) via Movieloci",
+    "alt": "Cuma arrives by car beneath the castle.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2449-Vinci/1497960201-5987@thumb.webp",
+    "source": "https://movieloci.com/4275-Vinci#snapshot-56128",
+    "credit": "ciszu · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Ulica Smocza in Kraków."
+  },
+  "imdb": "tt0425622",
+  "cue": {
+    "time": "00:03:12",
+    "source": "https://movieloci.com/4275-Vinci#snapshot-56128"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "the-gendarme-gets-married-1968",
+  "film": "The Gendarme Gets Married",
+  "year": 1968,
+  "place": "Hôtel Byblos",
+  "city": "Saint-Tropez",
+  "country": "France",
+  "lat": 43.270527,
+  "lon": 6.643864,
+  "scene": "The party at Byblos",
+  "description": "Nicole joins her friends at the Byblos party.",
+  "hint": "Frame the entrance under the sign at twilight.",
+  "source": "https://movieloci.com/359-The-Gendarme-Gets-Married#snapshot-19774",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/193-Le-gendarme-se-marie/20272-Hotel-Byblos@thumb.webp",
+    "source": "https://movieloci.com/359-The-Gendarme-Gets-Married#snapshot-19774",
+    "credit": "The Gendarme Gets Married (1968) via Movieloci",
+    "alt": "Nicole joins her friends at the Byblos party.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/193-Le-gendarme-se-marie/1331841301-2070@thumb.webp",
+    "source": "https://movieloci.com/359-The-Gendarme-Gets-Married#snapshot-19774",
+    "credit": "lampa-mt · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Hôtel Byblos in Saint-Tropez."
+  },
+  "imdb": "tt0063005",
+  "cue": {
+    "time": "00:30:00",
+    "source": "https://movieloci.com/359-The-Gendarme-Gets-Married#snapshot-19774"
+  }
+}

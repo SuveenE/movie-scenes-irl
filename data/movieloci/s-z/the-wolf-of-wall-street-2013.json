@@ -1,0 +1,30 @@
+{
+  "id": "the-wolf-of-wall-street-2013",
+  "film": "The Wolf of Wall Street",
+  "year": 2013,
+  "place": "North Cove Marina",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.71241,
+  "lon": -74.017822,
+  "scene": "A gift for Naomi",
+  "description": "Jordan presents Naomi with a yacht.",
+  "hint": "Line up the boats below the skyline from the promenade.",
+  "source": "https://movieloci.com/2477-The-Wolf-of-Wall-Street#snapshot-29333",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1515-The-Wolf-of-Wall-Street/30848-Naomi-Yacht@thumb.webp",
+    "source": "https://movieloci.com/2477-The-Wolf-of-Wall-Street#snapshot-29333",
+    "credit": "The Wolf of Wall Street (2013) via Movieloci",
+    "alt": "Jordan presents Naomi with a yacht.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1515-The-Wolf-of-Wall-Street/1453728369-4489@thumb.webp",
+    "source": "https://movieloci.com/2477-The-Wolf-of-Wall-Street#snapshot-29333",
+    "credit": "0kozel · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "North Cove Marina in New York."
+  },
+  "imdb": "tt0993846"
+}

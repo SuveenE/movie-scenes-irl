@@ -1,0 +1,34 @@
+{
+  "id": "the-peacemaker-1997",
+  "film": "The Peacemaker",
+  "year": 1997,
+  "place": "Primaciálne námestie",
+  "city": "Bratislava",
+  "country": "Slovakia",
+  "lat": 48.144142,
+  "lon": 17.109644,
+  "scene": "A street in Vienna",
+  "description": "The square stands in for a street in Vienna.",
+  "hint": "Aim toward the small gables across the paving.",
+  "source": "https://movieloci.com/1725-Peacemaker#snapshot-19903",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/963-Peacemaker/20404-Sidlo-Kordechu-vo-Viedni@thumb.webp",
+    "source": "https://movieloci.com/1725-Peacemaker#snapshot-19903",
+    "credit": "The Peacemaker (1997) via Movieloci",
+    "alt": "The square stands in for a street in Vienna.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/963-Peacemaker/1334084860-2215@thumb.webp",
+    "source": "https://movieloci.com/1725-Peacemaker#snapshot-19903",
+    "credit": "Addams · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Primaciálne námestie in Bratislava."
+  },
+  "imdb": "tt0119874",
+  "cue": {
+    "time": "00:41:50",
+    "source": "https://movieloci.com/1725-Peacemaker#snapshot-19903"
+  }
+}

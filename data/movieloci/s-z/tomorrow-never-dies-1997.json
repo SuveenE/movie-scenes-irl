@@ -1,0 +1,34 @@
+{
+  "id": "tomorrow-never-dies-1997",
+  "film": "Tomorrow Never Dies",
+  "year": 1997,
+  "place": "Steinstraße",
+  "city": "Hamburg",
+  "country": "Germany",
+  "lat": 53.549865,
+  "lon": 10.005616,
+  "scene": "Bond’s getaway",
+  "description": "Bond’s remote-controlled BMW makes its escape.",
+  "hint": "Center the station roof beyond the curved junction from a sidewalk.",
+  "source": "https://movieloci.com/1944-Tomorrow-Never-Dies#snapshot-59787",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1121-Tomorrow-Never-Dies/59787-Parkovaci-dum@thumb.webp",
+    "source": "https://movieloci.com/1944-Tomorrow-Never-Dies#snapshot-59787",
+    "credit": "Tomorrow Never Dies (1997) via Movieloci",
+    "alt": "Bond’s remote-controlled BMW makes its escape.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1121-Tomorrow-Never-Dies/1543850100-363@thumb.webp",
+    "source": "https://movieloci.com/1944-Tomorrow-Never-Dies#snapshot-59787",
+    "credit": "Kralyk · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Steinstraße in Hamburg."
+  },
+  "imdb": "tt0120347",
+  "cue": {
+    "time": "01:03:09",
+    "source": "https://movieloci.com/1944-Tomorrow-Never-Dies#snapshot-59787"
+  }
+}

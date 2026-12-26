@@ -1,0 +1,35 @@
+{
+  "id": "the-beach-2000",
+  "film": "The Beach",
+  "year": 2000,
+  "place": "Maya Bay",
+  "city": "Ko Phi Phi Leh",
+  "country": "Thailand",
+  "lat": 7.679029,
+  "lon": 98.764989,
+  "scene": "An island paradise",
+  "description": "The travelers reach a beach ringed by cliffs.",
+  "hint": "From the permitted viewing area, stack strips of sand, water and rock.",
+  "source": "https://movieloci.com/2939-The-Beach#snapshot-35236",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1817-The-Beach/37870-Plaz@thumb.webp",
+    "source": "https://movieloci.com/2939-The-Beach#snapshot-35236",
+    "credit": "The Beach (2000) via Movieloci",
+    "alt": "The travelers reach a beach ringed by cliffs.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1817-The-Beach/1420964976-2196@thumb.webp",
+    "source": "https://movieloci.com/2939-The-Beach#snapshot-35236",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Maya Bay in Ko Phi Phi Leh."
+  },
+  "imdb": "tt0163978",
+  "caution": "Check park opening dates and beach restrictions before booking a boat.",
+  "cue": {
+    "time": "00:36:52",
+    "source": "https://movieloci.com/2939-The-Beach#snapshot-35236"
+  }
+}

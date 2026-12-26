@@ -1,0 +1,34 @@
+{
+  "id": "solomon-kane-2009",
+  "film": "Solomon Kane",
+  "year": 2009,
+  "place": "Zvíkov Castle",
+  "city": "Zvíkovské Podhradí",
+  "country": "Czechia",
+  "lat": 49.437366,
+  "lon": 14.191512,
+  "scene": "An English stronghold",
+  "description": "The riverside castle stands in for England.",
+  "hint": "Place the round tower at right above the rocky bank.",
+  "source": "https://movieloci.com/4889-Solomon-Kane#snapshot-64794",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2679-Solomon-Kane/70138-Anglicky-hrad@thumb.webp",
+    "source": "https://movieloci.com/4889-Solomon-Kane#snapshot-64794",
+    "credit": "Solomon Kane (2009) via Movieloci",
+    "alt": "The riverside castle stands in for England.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2679-Solomon-Kane/1608507475-6159@thumb.webp",
+    "source": "https://movieloci.com/4889-Solomon-Kane#snapshot-64794",
+    "credit": "zmijovkar · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Zvíkov Castle in Zvíkovské Podhradí."
+  },
+  "imdb": "tt0970452",
+  "cue": {
+    "time": "00:09:06",
+    "source": "https://movieloci.com/4889-Solomon-Kane#snapshot-64794"
+  }
+}

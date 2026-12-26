@@ -1,0 +1,34 @@
+{
+  "id": "trainspotting-1996",
+  "film": "Trainspotting",
+  "year": 1996,
+  "place": "Leith Street steps",
+  "city": "Edinburgh",
+  "country": "United Kingdom",
+  "lat": 55.954288,
+  "lon": -3.187303,
+  "scene": "Renton on the run",
+  "description": "Renton bounds down the steps during the opening escape.",
+  "hint": "Aim up toward the bend in the handrail.",
+  "source": "https://movieloci.com/2196-Trainspotting#snapshot-26174",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1307-Trainspotting/27245-The-opening-scene@thumb.webp",
+    "source": "https://movieloci.com/2196-Trainspotting#snapshot-26174",
+    "credit": "Trainspotting (1996) via Movieloci",
+    "alt": "Renton bounds down the steps during the opening escape.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1307-Trainspotting/1369335383-2887@thumb.webp",
+    "source": "https://movieloci.com/2196-Trainspotting#snapshot-26174",
+    "credit": "tomas.korenek · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Leith Street steps in Edinburgh."
+  },
+  "imdb": "tt0117951",
+  "cue": {
+    "time": "00:00:39",
+    "source": "https://movieloci.com/2196-Trainspotting#snapshot-26174"
+  }
+}

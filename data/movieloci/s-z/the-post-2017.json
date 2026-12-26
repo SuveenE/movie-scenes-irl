@@ -1,0 +1,34 @@
+{
+  "id": "the-post-2017",
+  "film": "The Post",
+  "year": 2017,
+  "place": "National Mall",
+  "city": "Washington, DC",
+  "country": "United States",
+  "lat": 38.889639,
+  "lon": -77.014863,
+  "scene": "News in Washington",
+  "description": "News reaches the capital.",
+  "hint": "Center the Capitol dome above the lawn from the public walkway.",
+  "source": "https://movieloci.com/5261-The-Post#snapshot-71399",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2850-The-Post/77863-Bily-Dum@thumb.webp",
+    "source": "https://movieloci.com/5261-The-Post#snapshot-71399",
+    "credit": "The Post (2017) via Movieloci",
+    "alt": "News reaches the capital.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2850-The-Post/1556223746-7555@thumb.webp",
+    "source": "https://movieloci.com/5261-The-Post#snapshot-71399",
+    "credit": "PetrJust · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "National Mall in Washington, DC."
+  },
+  "imdb": "tt6294822",
+  "cue": {
+    "time": "01:37:24",
+    "source": "https://movieloci.com/5261-The-Post#snapshot-71399"
+  }
+}

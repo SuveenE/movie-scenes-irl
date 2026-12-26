@@ -1,0 +1,34 @@
+{
+  "id": "where-eagles-dare-1968",
+  "film": "Where Eagles Dare",
+  "year": 1968,
+  "place": "Burgstraße",
+  "city": "Werfen",
+  "country": "Austria",
+  "lat": 47.48278,
+  "lon": 13.188707,
+  "scene": "Arrival at Schloss Adler",
+  "description": "Rosemeyer arrives at the fictional Schloss Adler.",
+  "hint": "Frame the snow-covered roofs behind the courtyard.",
+  "source": "https://movieloci.com/4133-Where-Eagles-Dare#snapshot-53429",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2384-Where-Eagles-Dare/57712-Nadvori-Schloss-Adler@thumb.webp",
+    "source": "https://movieloci.com/4133-Where-Eagles-Dare#snapshot-53429",
+    "credit": "Where Eagles Dare (1968) via Movieloci",
+    "alt": "Rosemeyer arrives at the fictional Schloss Adler.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2384-Where-Eagles-Dare/1596810552-4@thumb.webp",
+    "source": "https://movieloci.com/4133-Where-Eagles-Dare#snapshot-53429",
+    "credit": "kacer57 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Burgstraße in Werfen."
+  },
+  "imdb": "tt0065207",
+  "cue": {
+    "time": "00:29:22",
+    "source": "https://movieloci.com/4133-Where-Eagles-Dare#snapshot-53429"
+  }
+}

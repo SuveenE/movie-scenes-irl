@@ -1,0 +1,34 @@
+{
+  "id": "snatch-2000",
+  "film": "Snatch",
+  "year": 2000,
+  "place": "The Jolly Gardeners",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.491448,
+  "lon": -0.118252,
+  "scene": "Tony and Avi at the pub",
+  "description": "Tony and Avi arrive at the pub.",
+  "hint": "Aim upward between the columns framing the corner entrance.",
+  "source": "https://movieloci.com/1973-Snatch#snapshot-22490",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1137-Snatch/23434-The-pub@thumb.webp",
+    "source": "https://movieloci.com/1973-Snatch#snapshot-22490",
+    "credit": "Snatch (2000) via Movieloci",
+    "alt": "Tony and Avi arrive at the pub.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1137-Snatch/1500156112-3624@thumb.webp",
+    "source": "https://movieloci.com/1973-Snatch#snapshot-22490",
+    "credit": "Snappy · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "The Jolly Gardeners in London."
+  },
+  "imdb": "tt0208092",
+  "cue": {
+    "time": "01:19:17",
+    "source": "https://movieloci.com/1973-Snatch#snapshot-22490"
+  }
+}

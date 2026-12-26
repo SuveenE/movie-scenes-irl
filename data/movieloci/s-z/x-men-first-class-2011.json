@@ -1,0 +1,34 @@
+{
+  "id": "x-men-first-class-2011",
+  "film": "X-Men: First Class",
+  "year": 2011,
+  "place": "Clam Creek fishing pier",
+  "city": "Jekyll Island",
+  "country": "United States",
+  "lat": 31.117858,
+  "lon": -81.41794,
+  "scene": "The Miami waterfront",
+  "description": "A yacht off the Georgia coast establishes the Miami waterfront.",
+  "hint": "Line up the pier beneath the horizon in the soft light of dusk.",
+  "source": "https://movieloci.com/1845-X-Men-First-Class#snapshot-21164",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1069-X-Men--First-Class/22020-Port-in-Miami@thumb.webp",
+    "source": "https://movieloci.com/1845-X-Men-First-Class#snapshot-21164",
+    "credit": "X-Men: First Class (2011) via Movieloci",
+    "alt": "A yacht off the Georgia coast establishes the Miami waterfront.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1069-X-Men--First-Class/1578395749-9569@thumb.webp",
+    "source": "https://movieloci.com/1845-X-Men-First-Class#snapshot-21164",
+    "credit": "Lisa · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Clam Creek fishing pier in Jekyll Island."
+  },
+  "imdb": "tt1270798",
+  "cue": {
+    "time": "00:26:11",
+    "source": "https://movieloci.com/1845-X-Men-First-Class#snapshot-21164"
+  }
+}

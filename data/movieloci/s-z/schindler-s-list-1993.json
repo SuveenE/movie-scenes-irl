@@ -1,0 +1,34 @@
+{
+  "id": "schindler-s-list-1993",
+  "film": "Schindler's List",
+  "year": 1993,
+  "place": "Oskar Schindler’s Enamel Factory",
+  "city": "Kraków",
+  "country": "Poland",
+  "lat": 50.047222,
+  "lon": 19.961389,
+  "scene": "Through the factory gates",
+  "description": "Trucks pass through the gates of Schindler’s factory.",
+  "hint": "Face the arch squarely from across Lipowa and include the row of windows.",
+  "source": "https://movieloci.com/484-Schindler-s-List#snapshot-5150",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/245-Schindler-s-List/5628-Tovarna-Oskara-Schindlera@thumb.webp",
+    "source": "https://movieloci.com/484-Schindler-s-List#snapshot-5150",
+    "credit": "Schindler's List (1993) via Movieloci",
+    "alt": "Trucks pass through the gates of Schindler’s factory.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/245-Schindler-s-List/1538297883-57@thumb.webp",
+    "source": "https://movieloci.com/484-Schindler-s-List#snapshot-5150",
+    "credit": "PC · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Oskar Schindler’s Enamel Factory in Kraków."
+  },
+  "imdb": "tt0108052",
+  "cue": {
+    "time": "00:31:40",
+    "source": "https://movieloci.com/484-Schindler-s-List#snapshot-5150"
+  }
+}

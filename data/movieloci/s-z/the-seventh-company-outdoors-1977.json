@@ -1,0 +1,34 @@
+{
+  "id": "the-seventh-company-outdoors-1977",
+  "film": "The Seventh Company Outdoors",
+  "year": 1977,
+  "place": "Place de la Mairie",
+  "city": "Maule",
+  "country": "France",
+  "lat": 48.909163,
+  "lon": 1.849221,
+  "scene": "Looking for the mayor",
+  "description": "The soldiers arrive in search of the mayor.",
+  "hint": "Face the former storefront with a parked car low in the frame.",
+  "source": "https://movieloci.com/3656-The-Seventh-Company-Outdoors#snapshot-45044",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2213-La-Septieme-compagnie-au-clair-de-lune/48666-Galanterie@thumb.webp",
+    "source": "https://movieloci.com/3656-The-Seventh-Company-Outdoors#snapshot-45044",
+    "credit": "The Seventh Company Outdoors (1977) via Movieloci",
+    "alt": "The soldiers arrive in search of the mayor.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2213-La-Septieme-compagnie-au-clair-de-lune/1474796907-20@thumb.webp",
+    "source": "https://movieloci.com/3656-The-Seventh-Company-Outdoors#snapshot-45044",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place de la Mairie in Maule."
+  },
+  "imdb": "tt0076684",
+  "cue": {
+    "time": "00:02:42",
+    "source": "https://movieloci.com/3656-The-Seventh-Company-Outdoors#snapshot-45044"
+  }
+}

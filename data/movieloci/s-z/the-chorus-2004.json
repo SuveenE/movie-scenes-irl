@@ -1,0 +1,34 @@
+{
+  "id": "the-chorus-2004",
+  "film": "The Chorus",
+  "year": 2004,
+  "place": "Château de Ravel",
+  "city": "Ravel",
+  "country": "France",
+  "lat": 45.784147,
+  "lon": 3.401448,
+  "scene": "A new school",
+  "description": "Clément Mathieu arrives at the boarding school.",
+  "hint": "From the public approach, frame a visitor facing the gates.",
+  "source": "https://movieloci.com/5714-The-Chorus#snapshot-78670",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3056-Les-Choristes/85467-Brana-do-Fond-De-L-etang-Internat@thumb.webp",
+    "source": "https://movieloci.com/5714-The-Chorus#snapshot-78670",
+    "credit": "The Chorus (2004) via Movieloci",
+    "alt": "Clément Mathieu arrives at the boarding school.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3056-Les-Choristes/1748809967-15827@thumb.webp",
+    "source": "https://movieloci.com/5714-The-Chorus#snapshot-78670",
+    "credit": "Sylvaner · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Château de Ravel in Ravel."
+  },
+  "imdb": "tt0372824",
+  "cue": {
+    "time": "00:04:22",
+    "source": "https://movieloci.com/5714-The-Chorus#snapshot-78670"
+  }
+}

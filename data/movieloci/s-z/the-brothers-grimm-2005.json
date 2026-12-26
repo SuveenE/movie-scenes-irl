@@ -1,0 +1,34 @@
+{
+  "id": "the-brothers-grimm-2005",
+  "film": "The Brothers Grimm",
+  "year": 2005,
+  "place": "Castle bridge",
+  "city": "Ledeč nad Sázavou",
+  "country": "Czechia",
+  "lat": 49.696667,
+  "lon": 15.281111,
+  "scene": "Arriving in Karlstadt",
+  "description": "The brothers arrive in Karlstadt.",
+  "hint": "Look up through the masonry arches from the path below.",
+  "source": "https://movieloci.com/1380-The-Brothers-Grimm#snapshot-15090",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/676-The-Brothers-Grimm/15586-Most-k-branam-Karlstadtu@thumb.webp",
+    "source": "https://movieloci.com/1380-The-Brothers-Grimm#snapshot-15090",
+    "credit": "The Brothers Grimm (2005) via Movieloci",
+    "alt": "The brothers arrive in Karlstadt.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/676-The-Brothers-Grimm/1632505993-11305@thumb.webp",
+    "source": "https://movieloci.com/1380-The-Brothers-Grimm#snapshot-15090",
+    "credit": "Jarina 64 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Castle bridge in Ledeč nad Sázavou."
+  },
+  "imdb": "tt0355295",
+  "cue": {
+    "time": "00:02:00",
+    "source": "https://movieloci.com/1380-The-Brothers-Grimm#snapshot-15090"
+  }
+}

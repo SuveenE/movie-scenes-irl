@@ -1,0 +1,34 @@
+{
+  "id": "treasure-of-silver-lake-1962",
+  "film": "Treasure of Silver Lake",
+  "year": 1962,
+  "place": "Paklenička ulica",
+  "city": "Starigrad",
+  "country": "Croatia",
+  "lat": 44.338736,
+  "lon": 15.482303,
+  "scene": "Behind the boulder",
+  "description": "Winnetou and Old Shatterhand shelter behind a boulder.",
+  "hint": "Keep the rock low across the foreground with two faces above it.",
+  "source": "https://movieloci.com/2493-Treasure-of-Silver-Lake#snapshot-29630",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1530-Der-Schatz-im-Silbersee/31164-Za-kamenem@thumb.webp",
+    "source": "https://movieloci.com/2493-Treasure-of-Silver-Lake#snapshot-29630",
+    "credit": "Treasure of Silver Lake (1962) via Movieloci",
+    "alt": "Winnetou and Old Shatterhand shelter behind a boulder.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1530-Der-Schatz-im-Silbersee/1392637927-2829@thumb.webp",
+    "source": "https://movieloci.com/2493-Treasure-of-Silver-Lake#snapshot-29630",
+    "credit": "semerad99 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Paklenička ulica in Starigrad."
+  },
+  "imdb": "tt0056452",
+  "cue": {
+    "time": "00:00:45",
+    "source": "https://movieloci.com/2493-Treasure-of-Silver-Lake#snapshot-29630"
+  }
+}

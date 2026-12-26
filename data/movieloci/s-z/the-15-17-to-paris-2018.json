@@ -1,0 +1,34 @@
+{
+  "id": "the-15-17-to-paris-2018",
+  "film": "The 15:17 to Paris",
+  "year": 2018,
+  "place": "Spanish Steps",
+  "city": "Rome",
+  "country": "Italy",
+  "lat": 41.905887,
+  "lon": 12.48235,
+  "scene": "Rome on foot",
+  "description": "The friends explore Rome on foot.",
+  "hint": "Aim up the steps with the twin towers above your subjects.",
+  "source": "https://movieloci.com/5115-The-15-17-to-Paris#snapshot-68915",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2789-The-15-17-to-Paris/75131-Schody@thumb.webp",
+    "source": "https://movieloci.com/5115-The-15-17-to-Paris#snapshot-68915",
+    "credit": "The 15:17 to Paris (2018) via Movieloci",
+    "alt": "The friends explore Rome on foot.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2789-The-15-17-to-Paris/1619623049-20@thumb.webp",
+    "source": "https://movieloci.com/5115-The-15-17-to-Paris#snapshot-68915",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Spanish Steps in Rome."
+  },
+  "imdb": "tt6802308",
+  "cue": {
+    "time": "00:49:40",
+    "source": "https://movieloci.com/5115-The-15-17-to-Paris#snapshot-68915"
+  }
+}

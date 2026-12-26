@@ -1,0 +1,30 @@
+{
+  "id": "the-bridge-at-remagen-1969",
+  "film": "The Bridge at Remagen",
+  "year": 1969,
+  "place": "Old Vltava Bridge",
+  "city": "Davle",
+  "country": "Czechia",
+  "lat": 49.888479,
+  "lon": 14.40143,
+  "scene": "A stand-in for the Rhine",
+  "description": "The Vltava doubles for the Rhine in the opening sequence.",
+  "hint": "Look diagonally across both banks from a public overlook.",
+  "source": "https://movieloci.com/375-The-Bridge-at-Remagen#snapshot-3988",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/196-The-Bridge-at-Remagen/4462-Most@thumb.webp",
+    "source": "https://movieloci.com/375-The-Bridge-at-Remagen#snapshot-3988",
+    "credit": "The Bridge at Remagen (1969) via Movieloci",
+    "alt": "The Vltava doubles for the Rhine in the opening sequence.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/196-The-Bridge-at-Remagen/1349756647-12@thumb.webp",
+    "source": "https://movieloci.com/375-The-Bridge-at-Remagen#snapshot-3988",
+    "credit": "yurasch · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Old Vltava Bridge in Davle."
+  },
+  "imdb": "tt0064110"
+}

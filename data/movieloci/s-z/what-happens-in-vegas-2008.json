@@ -1,0 +1,34 @@
+{
+  "id": "what-happens-in-vegas-2008",
+  "film": "What Happens in Vegas",
+  "year": 2008,
+  "place": "East Flamingo Road",
+  "city": "Las Vegas",
+  "country": "United States",
+  "lat": 36.114738,
+  "lon": -115.173188,
+  "scene": "A night in Vegas",
+  "description": "The evening in Vegas gets underway.",
+  "hint": "Frame the lit signs above the palms from the sidewalk.",
+  "source": "https://movieloci.com/2814-What-Happens-in-Vegas#snapshot-33737",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1734-What-Happens-in-Vegas/36008-The-Ballys@thumb.webp",
+    "source": "https://movieloci.com/2814-What-Happens-in-Vegas#snapshot-33737",
+    "credit": "What Happens in Vegas (2008) via Movieloci",
+    "alt": "The evening in Vegas gets underway.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1734-What-Happens-in-Vegas/1532307693-197@thumb.webp",
+    "source": "https://movieloci.com/2814-What-Happens-in-Vegas#snapshot-33737",
+    "credit": "georgecuthbert · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "East Flamingo Road in Las Vegas."
+  },
+  "imdb": "tt1033643",
+  "cue": {
+    "time": "00:12:44",
+    "source": "https://movieloci.com/2814-What-Happens-in-Vegas#snapshot-33737"
+  }
+}

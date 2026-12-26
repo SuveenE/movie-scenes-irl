@@ -1,0 +1,34 @@
+{
+  "id": "short-circuit-1986",
+  "film": "Short Circuit",
+  "year": 1986,
+  "place": "Southwest Portage Road",
+  "city": "Cascade Locks",
+  "country": "United States",
+  "lat": 45.668424,
+  "lon": -121.894712,
+  "scene": "Number Five on the run",
+  "description": "Number Five races under a low bridge.",
+  "hint": "Frame the rectangular opening between the shaded trees from the side path.",
+  "source": "https://movieloci.com/4158-Short-Circuit#snapshot-53840",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2400-Short-Circuit/53840-Most@thumb.webp",
+    "source": "https://movieloci.com/4158-Short-Circuit#snapshot-53840",
+    "credit": "Short Circuit (1986) via Movieloci",
+    "alt": "Number Five races under a low bridge.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2400-Short-Circuit/1488488919-202@thumb.webp",
+    "source": "https://movieloci.com/4158-Short-Circuit#snapshot-53840",
+    "credit": "georgekkk · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Southwest Portage Road in Cascade Locks."
+  },
+  "imdb": "tt0091949",
+  "cue": {
+    "time": "00:42:40",
+    "source": "https://movieloci.com/4158-Short-Circuit#snapshot-53840"
+  }
+}

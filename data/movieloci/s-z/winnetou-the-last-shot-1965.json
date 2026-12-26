@@ -1,0 +1,30 @@
+{
+  "id": "winnetou-the-last-shot-1965",
+  "film": "Winnetou: The Last Shot",
+  "year": 1965,
+  "place": "Plitvice Lakes",
+  "city": "Plitvička Jezera",
+  "country": "Croatia",
+  "lat": 44.898504,
+  "lon": 15.606744,
+  "scene": "The waterfall confrontation",
+  "description": "A waterfall fills the background during the confrontation.",
+  "hint": "Stay on the boardwalk and frame the cascade between darker rocks.",
+  "source": "https://movieloci.com/79-Winnetou-3-Teil#snapshot-29651",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/44-Winnetou-III/31185-Veliki-Slap-@thumb.webp",
+    "source": "https://movieloci.com/79-Winnetou-3-Teil#snapshot-29651",
+    "credit": "Winnetou: The Last Shot (1965) via Movieloci",
+    "alt": "A waterfall fills the background during the confrontation.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/44-Winnetou-III/1392647572-2829@thumb.webp",
+    "source": "https://movieloci.com/79-Winnetou-3-Teil#snapshot-29651",
+    "credit": "semerad99 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Plitvice Lakes in Plitvička Jezera."
+  },
+  "imdb": "tt0059915"
+}

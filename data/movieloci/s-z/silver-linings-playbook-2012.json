@@ -1,0 +1,34 @@
+{
+  "id": "silver-linings-playbook-2012",
+  "film": "Silver Linings Playbook",
+  "year": 2012,
+  "place": "Benjamin Franklin House",
+  "city": "Philadelphia",
+  "country": "United States",
+  "lat": 39.94975,
+  "lon": -75.154988,
+  "scene": "The dance competition",
+  "description": "Pat and Tiffany arrive at the dance competition.",
+  "hint": "Frame the entrance beneath the glowing central arch.",
+  "source": "https://movieloci.com/2375-Silver-Linings-Playbook#snapshot-28065",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1429-Silver-Linings-Playbook/29444-Tanecni-soutez@thumb.webp",
+    "source": "https://movieloci.com/2375-Silver-Linings-Playbook#snapshot-28065",
+    "credit": "Silver Linings Playbook (2012) via Movieloci",
+    "alt": "Pat and Tiffany arrive at the dance competition.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1429-Silver-Linings-Playbook/1726436601-7555@thumb.webp",
+    "source": "https://movieloci.com/2375-Silver-Linings-Playbook#snapshot-28065",
+    "credit": "PetrJust · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Benjamin Franklin House in Philadelphia."
+  },
+  "imdb": "tt1045658",
+  "cue": {
+    "time": "01:38:36",
+    "source": "https://movieloci.com/2375-Silver-Linings-Playbook#snapshot-28065"
+  }
+}

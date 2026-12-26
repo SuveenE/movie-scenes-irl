@@ -1,0 +1,34 @@
+{
+  "id": "the-widow-couderc-1971",
+  "film": "The Widow Couderc",
+  "year": 1971,
+  "place": "Collégiale Notre-Dame",
+  "city": "Dole",
+  "country": "France",
+  "lat": 47.092151,
+  "lon": 5.494492,
+  "scene": "Along the church wall",
+  "description": "The widow and Jean pass the church wall.",
+  "hint": "Leave the figures at the right edge of a wide stone wall.",
+  "source": "https://movieloci.com/3655-The-Widow-Couderc#snapshot-98612",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2212-La-Veuve-Couderc/107520-Pred-kostelem@thumb.webp",
+    "source": "https://movieloci.com/3655-The-Widow-Couderc#snapshot-98612",
+    "credit": "The Widow Couderc (1971) via Movieloci",
+    "alt": "The widow and Jean pass the church wall.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2212-La-Veuve-Couderc/1672436733-20@thumb.webp",
+    "source": "https://movieloci.com/3655-The-Widow-Couderc#snapshot-98612",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Collégiale Notre-Dame in Dole."
+  },
+  "imdb": "tt0067943",
+  "cue": {
+    "time": "00:43:54",
+    "source": "https://movieloci.com/3655-The-Widow-Couderc#snapshot-98612"
+  }
+}

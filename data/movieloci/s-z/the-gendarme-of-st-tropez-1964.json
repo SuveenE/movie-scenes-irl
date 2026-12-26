@@ -1,0 +1,34 @@
+{
+  "id": "the-gendarme-of-st-tropez-1964",
+  "film": "The Gendarme of St. Tropez",
+  "year": 1964,
+  "place": "Place du Revelen",
+  "city": "Saint-Tropez",
+  "country": "France",
+  "lat": 43.273323,
+  "lon": 6.640937,
+  "scene": "Home from the market",
+  "description": "Cruchot and Nicole return from the market along the sea wall.",
+  "hint": "Place the walkers against the sunlit corner and let the wall lead in from the left.",
+  "source": "https://movieloci.com/6-The-Gendarme-of-St-Tropez#snapshot-19735",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/5-Le-Gendarme-de-St--Tropez/20233-Cesta-z-nakupu@thumb.webp",
+    "source": "https://movieloci.com/6-The-Gendarme-of-St-Tropez#snapshot-19735",
+    "credit": "The Gendarme of St. Tropez (1964) via Movieloci",
+    "alt": "Cruchot and Nicole return from the market along the sea wall.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/5-Le-Gendarme-de-St--Tropez/1331737745-2070@thumb.webp",
+    "source": "https://movieloci.com/6-The-Gendarme-of-St-Tropez#snapshot-19735",
+    "credit": "lampa-mt · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place du Revelen in Saint-Tropez."
+  },
+  "imdb": "tt0058135",
+  "cue": {
+    "time": "01:20:09",
+    "source": "https://movieloci.com/6-The-Gendarme-of-St-Tropez#snapshot-19735"
+  }
+}

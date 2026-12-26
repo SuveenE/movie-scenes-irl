@@ -1,0 +1,34 @@
+{
+  "id": "supernoses-ii-1984",
+  "film": "Supernoses II",
+  "year": 1984,
+  "place": "Karawankenplatz",
+  "city": "Velden am Wörther See",
+  "country": "Austria",
+  "lat": 46.613669,
+  "lon": 14.041953,
+  "scene": "The motorcycle outing",
+  "description": "The group starts its motorcycle outing.",
+  "hint": "Place the corner hotel behind the riders from the footpath.",
+  "source": "https://movieloci.com/4168-Supernoses-II#snapshot-54148",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2403-Zwei-Nasen-tanken-Super/58515-U-hotelu@thumb.webp",
+    "source": "https://movieloci.com/4168-Supernoses-II#snapshot-54148",
+    "credit": "Supernoses II (1984) via Movieloci",
+    "alt": "The group starts its motorcycle outing.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2403-Zwei-Nasen-tanken-Super/1526983401-6444@thumb.webp",
+    "source": "https://movieloci.com/4168-Supernoses-II#snapshot-54148",
+    "credit": "RBILAS · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Karawankenplatz in Velden am Wörther See."
+  },
+  "imdb": "tt0088459",
+  "cue": {
+    "time": "00:38:55",
+    "source": "https://movieloci.com/4168-Supernoses-II#snapshot-54148"
+  }
+}

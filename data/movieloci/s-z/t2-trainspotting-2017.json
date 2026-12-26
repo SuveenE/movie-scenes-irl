@@ -1,0 +1,34 @@
+{
+  "id": "t2-trainspotting-2017",
+  "film": "T2 Trainspotting",
+  "year": 2017,
+  "place": "Edinburgh Airport",
+  "city": "Edinburgh",
+  "country": "United Kingdom",
+  "lat": 55.948096,
+  "lon": -3.361755,
+  "scene": "Back in Scotland",
+  "description": "Renton returns to Scotland.",
+  "hint": "From the public forecourt, frame walkers beside the large city lettering.",
+  "source": "https://movieloci.com/4852-T2-Trainspotting#snapshot-64120",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2660-T2-Trainspotting/64120-Letiste-Edinburgh@thumb.webp",
+    "source": "https://movieloci.com/4852-T2-Trainspotting#snapshot-64120",
+    "credit": "T2 Trainspotting (2017) via Movieloci",
+    "alt": "Renton returns to Scotland.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2660-T2-Trainspotting/1525800403-2196@thumb.webp",
+    "source": "https://movieloci.com/4852-T2-Trainspotting#snapshot-64120",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Edinburgh Airport in Edinburgh."
+  },
+  "imdb": "tt2763304",
+  "cue": {
+    "time": "00:08:25",
+    "source": "https://movieloci.com/4852-T2-Trainspotting#snapshot-64120"
+  }
+}

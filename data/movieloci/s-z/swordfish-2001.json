@@ -1,0 +1,34 @@
+{
+  "id": "swordfish-2001",
+  "film": "Swordfish",
+  "year": 2001,
+  "place": "Quai Cassini",
+  "city": "Nice",
+  "country": "France",
+  "lat": 43.698329,
+  "lon": 7.285121,
+  "scene": "Gabriel’s getaway",
+  "description": "Gabriel escapes by boat with the money.",
+  "hint": "Face the harbor mouth between the rows of masts.",
+  "source": "https://movieloci.com/2245-Swordfish#snapshot-26397",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1334-Swordfish/27495-Yacht-marina@thumb.webp",
+    "source": "https://movieloci.com/2245-Swordfish#snapshot-26397",
+    "credit": "Swordfish (2001) via Movieloci",
+    "alt": "Gabriel escapes by boat with the money.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1334-Swordfish/1372714936-2196@thumb.webp",
+    "source": "https://movieloci.com/2245-Swordfish#snapshot-26397",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Quai Cassini in Nice."
+  },
+  "imdb": "tt0244244",
+  "cue": {
+    "time": "01:32:40",
+    "source": "https://movieloci.com/2245-Swordfish#snapshot-26397"
+  }
+}
