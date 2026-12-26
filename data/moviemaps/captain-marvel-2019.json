@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/2628.cxwsra.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Civic Center / Grand Park Station",
     "alt": "Civic Center / Grand Park Station in Los Angeles.",
-    "source": "https://moviemaps.org/images/2628"
+    "source": "https://www.flickr.com/photos/arbron/52636156436/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt4154664",
   "filesOnly": true

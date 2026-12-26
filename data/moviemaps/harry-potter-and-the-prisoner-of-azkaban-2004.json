@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/1jdq.d5o65.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Lambeth Bridge",
     "alt": "Lambeth Bridge in London.",
-    "source": "https://moviemaps.org/images/1jdq"
+    "source": "https://www.flickr.com/photos/arbron/48959311091/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0304141"
 }

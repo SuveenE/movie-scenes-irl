@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/26es.9vf9ix.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Huntington Art Gallery",
     "alt": "Huntington Art Gallery in San Marino.",
-    "source": "https://moviemaps.org/images/26es"
+    "source": "https://www.flickr.com/photos/arbron/52660055053/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0458339"
 }

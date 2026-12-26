@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/2b1w.42op1p.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Cone Street Northwest & Williams Street Northwest",
     "alt": "Cone Street Northwest & Williams Street Northwest in Atlanta.",
-    "source": "https://moviemaps.org/images/2b1w"
+    "source": "https://www.flickr.com/photos/arbron/54703929077/",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
   "imdb": "tt4154796"
 }

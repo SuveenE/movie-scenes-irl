@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/199v.g19a3l.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · J Street Bridge",
     "alt": "J Street Bridge in Sacramento.",
-    "source": "https://moviemaps.org/images/199v"
+    "source": "https://www.flickr.com/photos/arbron/30463928118/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt4925292"
 }

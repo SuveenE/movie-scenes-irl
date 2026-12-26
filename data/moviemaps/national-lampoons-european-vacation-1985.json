@@ -21,8 +21,10 @@
   "placeView": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg/960px-Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg",
-    "credit": "Benh LIEU SONG · Public domain",
-    "alt": "Eiffel Tower in France."
+    "credit": "Benh LIEU SONG",
+    "alt": "Eiffel Tower in France.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
   },
   "imdb": "tt0089670"
 }

@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/269l.b2ivuu.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Fairmont San Francisco",
     "alt": "Fairmont San Francisco in San Francisco.",
-    "source": "https://moviemaps.org/images/269l"
+    "source": "https://www.flickr.com/photos/arbron/52648208115/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt9376612"
 }

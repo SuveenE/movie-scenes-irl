@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/1s06.cbl0uc.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Eldhraun Lava Field",
     "alt": "Eldhraun Lava Field in Kirkjubæjarklaustur.",
-    "source": "https://moviemaps.org/images/1s06"
+    "source": "https://www.flickr.com/photos/arbron/50516596403/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0816692"
 }

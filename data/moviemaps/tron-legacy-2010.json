@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/1cwv.4zgbql.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Cambie Street Bridge",
     "alt": "Cambie Street Bridge in Vancouver.",
-    "source": "https://moviemaps.org/images/1cwv"
+    "source": "https://www.flickr.com/photos/arbron/46668790532/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt1104001"
 }

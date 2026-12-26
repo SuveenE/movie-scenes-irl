@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/13xn.60i6k0.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Allan Gardens",
     "alt": "Allan Gardens in Toronto.",
-    "source": "https://moviemaps.org/images/13xn"
+    "source": "https://www.flickr.com/photos/arbron/37815834364/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt1950235"
 }

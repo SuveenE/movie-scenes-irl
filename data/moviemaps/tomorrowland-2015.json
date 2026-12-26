@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/d.6yzwua.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Space Center",
     "alt": "H.R. MacMillan Space Centre & Museum of Vancouver in Vancouver.",
-    "source": "https://moviemaps.org/images/d"
+    "source": "https://www.flickr.com/photos/arbron/30727363/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt1964418"
 }

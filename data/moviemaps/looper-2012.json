@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/25sc.2yddw4.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Picayune Place",
     "alt": "Picayune Place in New Orleans.",
-    "source": "https://moviemaps.org/images/25sc"
+    "source": "https://www.flickr.com/photos/arbron/51559841265/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt1276104"
 }

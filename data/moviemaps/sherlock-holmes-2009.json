@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/1jas.x2isq.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · St. Bartholomew the Great",
     "alt": "St. Bartholomew-the-Great in London.",
-    "source": "https://moviemaps.org/images/1jas"
+    "source": "https://www.flickr.com/photos/arbron/48953500051/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0988045"
 }

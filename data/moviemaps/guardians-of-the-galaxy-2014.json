@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/db9.7efkf8.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Millennium Bridge",
     "alt": "Millennium Bridge in London.",
-    "source": "https://moviemaps.org/images/db9"
+    "source": "https://www.flickr.com/photos/arbron/21430516936/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt2015381"
 }

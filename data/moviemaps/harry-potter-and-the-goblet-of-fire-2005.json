@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/1eur.d7yfzf.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Loch Eilt",
     "alt": "Loch Eilt (west end) in Lochailort.",
-    "source": "https://moviemaps.org/images/1eur"
+    "source": "https://www.flickr.com/photos/arbron/32658405147/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0330373",
   "filesOnly": true

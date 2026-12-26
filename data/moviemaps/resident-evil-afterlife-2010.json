@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/1173.4dlk5w.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Oshawa Executive Airport",
     "alt": "Oshawa Executive Airport in Oshawa.",
-    "source": "https://moviemaps.org/images/1173"
+    "source": "https://www.flickr.com/photos/arbron/37161317520/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt1220634",
   "filesOnly": true

@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/1jak.7zrhda.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Farmiloe Building",
     "alt": "Farmiloe Building in London.",
-    "source": "https://moviemaps.org/images/1jak"
+    "source": "https://www.flickr.com/photos/arbron/48952928818/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0765443"
 }

@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/g7g.2t4awn.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Front Street West & York Street",
     "alt": "Front Street West & York Street in Toronto.",
-    "source": "https://moviemaps.org/images/g7g"
+    "source": "https://www.flickr.com/photos/arbron/22588759484/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0448115"
 }

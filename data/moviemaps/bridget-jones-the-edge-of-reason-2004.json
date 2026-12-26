@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/1fyk.8lidnd.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Primrose Hill",
     "alt": "Primrose Hill in London.",
-    "source": "https://moviemaps.org/images/1fyk"
+    "source": "https://www.flickr.com/photos/arbron/48080883042/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0317198"
 }

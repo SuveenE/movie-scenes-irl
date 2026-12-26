@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/zau.49ov11.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Cherry Street Bridge",
     "alt": "Cherry Street Strauss Trunnion Bascule Bridge in Toronto.",
-    "source": "https://moviemaps.org/images/zau"
+    "source": "https://www.flickr.com/photos/arbron/35304288881/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0800080",
   "filesOnly": true

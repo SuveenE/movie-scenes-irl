@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/27vq.dts1d2.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · New York Public Library",
     "alt": "New York Public Library in New York.",
-    "source": "https://moviemaps.org/images/27vq"
+    "source": "https://www.flickr.com/photos/arbron/54317081091/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0054698"
 }

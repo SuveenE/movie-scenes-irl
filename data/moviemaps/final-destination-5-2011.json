@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/10xh.5hwq3p.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Lions Gate Bridge",
     "alt": "Lions Gate Bridge in West Vancouver.",
-    "source": "https://moviemaps.org/images/10xh"
+    "source": "https://www.flickr.com/photos/arbron/37329974372/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt1622979"
 }

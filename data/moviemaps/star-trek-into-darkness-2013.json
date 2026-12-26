@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/4mb.5v7cis.940.jpg",
-    "credit": "(CC BY) Andrew Hitchcock",
+    "credit": "Andrew Hitchcock · Greystone courtyard",
     "alt": "Greystone Mansion in Beverly Hills.",
-    "source": "https://moviemaps.org/images/4mb"
+    "source": "https://www.flickr.com/photos/adpowers/8690514669/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt1408101"
 }
