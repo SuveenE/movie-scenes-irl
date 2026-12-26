@@ -43,6 +43,7 @@ function Sources({ scene }: {scene: Scene}) {
     <a href={scene.source} target="_blank" rel="noreferrer">Location source <ArrowUpRight /></a>
     {scene.metatake && <a href="https://zenodo.org/records/21336968" target="_blank" rel="noreferrer">Source dataset <ArrowUpRight /></a>}
     {scene.imdb && <a href={`https://www.imdb.com/title/${scene.imdb}/mediaindex/`} target="_blank" rel="noreferrer">IMDb gallery <ArrowUpRight /></a>}
+    <a href={'#copyright/' + scene.id}>Report a rights concern</a>
     <a href={newScene + '&title=' + encodeURIComponent('Correction for ' + scene.film)}>Suggest a correction <ArrowUpRight /></a>
   </div>
 }

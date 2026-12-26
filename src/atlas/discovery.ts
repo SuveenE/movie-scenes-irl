@@ -18,7 +18,8 @@ export function route(hash: string) {
   const params = new URLSearchParams(query)
   const match = byId.get(id)
   return {
-    view: view === 'add' ? 'add' : view === 'scene' ? match ? 'scene' : 'missing' : view === 'saved' || view === 'index' ? view : 'globe',
+    report: view === 'copyright' ? match : undefined,
+    view: view === 'copyright' ? 'copyright' : view === 'add' ? 'add' : view === 'scene' ? match ? 'scene' : 'missing' : view === 'saved' || view === 'index' ? view : 'globe',
     scene: match ?? sequence[0],
     framesOnly: params.get('frames') === '1',
     query: params.get('q') || '',

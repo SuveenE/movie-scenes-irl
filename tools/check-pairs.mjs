@@ -23,7 +23,20 @@ async function loadGuide(page, scene, requests) {
   await page.getByRole('heading', {level: 1}).filter({hasText: scene.film}).waitFor()
   const film = scene.frame ? '/frames/' + scene.frame.file : scene.still?.url
   const photo = scene.photo ? '/places/' + scene.photo.file : scene.placeView?.url
-  if (!film || !photo || film === photo) throw new Error('Expected two distinct image references')
+  if (film && film === photo) throw new Error('Expected two distinct image references')
+  if (scene.withheld?.includes('film')) {
+    await page.getByText('Film image withheld.').waitFor()
+    if (film || await page.locator('.pair-film canvas').count()) throw new Error('Film hold failed')
+  } else if (film) await checkFilm(page, scene, film, requests)
+  else throw new Error('Missing film reference')
+  if (scene.withheld?.includes('location')) {
+    await page.locator('.pair-place .locator').waitFor()
+    if (photo || await page.locator('img.in-person').count()) throw new Error('Location hold failed')
+  } else if (photo) await checkPhoto(page, photo)
+  else throw new Error('Missing location photo')
+}
+
+async function checkFilm(page, scene, film, requests) {
   const reference = page.locator('.pair-film[aria-busy=false] canvas.on-screen')
   await reference.waitFor()
   if (await page.locator('.reading p').textContent() !== scene.analysis) throw new Error('Wrong shot analysis')
@@ -34,6 +47,9 @@ async function loadGuide(page, scene, requests) {
   if (await page.locator('a').evaluateAll((links, url) => links.some(a => a.href === url), source)) {
     throw new Error('Direct link to the film image')
   }
+}
+
+async function checkPhoto(page, photo) {
   const location = page.locator('img.in-person')
   if (await location.getAttribute('src') !== photo) throw new Error('Wrong location image')
   await location.evaluate(img => img.decode())
@@ -57,7 +73,9 @@ try {
   await browser.close()
 }
 for (const failure of failures) console.error(failure.join('  '))
-console.log(`${scenes.length - new Set(failures.map(f => f[0])).size}/${scenes.length} guides loaded both images`)
+const passed = scenes.filter(s => !failures.some(([id]) => id === s.id))
+const pairs = scenes.filter(s => !s.withheld)
+console.log(`${passed.filter(s => !s.withheld).length}/${pairs.length} guides loaded both images, ${passed.filter(s => s.withheld).length} holds verified`)
 const frames = scenes.filter(s => s.frame || s.still?.kind === 'frame')
 const stills = scenes.filter(s => s.still?.kind === 'still')
 console.log(`${frames.length} frame references, ${stills.length} film stills`)

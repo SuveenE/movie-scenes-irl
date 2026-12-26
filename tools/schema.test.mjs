@@ -1,10 +1,19 @@
 import { checkCommentary } from './editorial.mjs'
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
 import { catalogEntrySchema, photoSchema, sceneSchema, withRemoteImages } from '../src/catalog/schema.ts'
 
-const sample = JSON.parse(readFileSync('data/guides/tears-of-steel.json', 'utf8'))
+const sample = {
+  id: 'example', film: 'Test film', year: 2000, place: 'Bridge', city: 'Town', country: 'Example',
+  lat: 1, lon: 2, scene: 'Crossing', description: 'Two visitors meet.', source: 'https://example.org/',
+  analysis: 'The bridge railing draws attention to a conversation midway across the span.',
+  credits: { cinematography: ['Name'], production: ['Example studio'], sources: ['https://example.org/credits'] },
+  frame: {
+    file: 'example.webp', sha256: 'a'.repeat(64), alt: 'The bridge', credit: 'Artist',
+    source: 'https://example.org/frame', license: 'https://example.org/license', edition: 'Web',
+    anchors: [0.25, 0.75].map(x => ({ x, y: 0.5, label: 'Post', instruction: 'Align the post.' })),
+  },
+}
 
 test('a lead can omit a frame, but an incomplete frame cannot ship', () => {
   const lead = { ...sample, frame: undefined }
@@ -21,7 +30,10 @@ test('rejects invalid points, unsafe links and unrecognized fields', () => {
 })
 
 test('a location photo must include an author, accessible description and supported license', () => {
-  const photo = JSON.parse(readFileSync('data-credits/asia-photos.json', 'utf8')).equals
+  const photo = {
+    file: 'example.webp', credit: 'Artist', source: 'https://example.org/place', alt: 'Bridge',
+    license: 'CC BY 4.0', licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
+  }
   assert.ok(photoSchema.safeParse(photo).success)
   for (const change of [{ credit: '' }, { alt: '' }, { file: '../outside.webp' }, { licenseUrl: 'https://example.org/' }]) {
     assert.ok(!photoSchema.safeParse({ ...photo, ...change }).success)
@@ -95,6 +107,8 @@ test('film references need distinct analysis, credit sources and separate browsi
   }
   assert.throws(() => checkCommentary([good, { ...sample, id: 'copy' }]), /analysis/)
   assert.throws(() => checkCommentary([good, { ...lead, id: 'other', placeView: remote }]), /preview/)
+  assert.throws(() => checkCommentary([good, { ...lead, id: 'other', reference: remote.url }]), /raw image/)
+  assert.throws(() => checkCommentary([good, { ...sample, frame: { ...sample.frame, license: remote.url } }]), /raw image/)
   for (const change of [{ production: [] }, { sources: [] }, { cinematography: [' '] }, { sources: ['http://example.com'] }]) {
     assert.throws(() => catalogEntrySchema.parse({ ...good, credits: { ...good.credits, ...change } }))
   }

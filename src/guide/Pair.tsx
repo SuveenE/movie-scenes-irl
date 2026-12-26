@@ -58,7 +58,7 @@ export default function Pair(props: Props) {
           {!reference && <span className="loading" role="status">Loading film image…</span>}
           {reference && !wiping && <Markers {...props} />}
         </> : <div className="absent">
-          <ImageOff /><strong>{failed ? 'The film image didn’t load.' : 'No film frame yet.'}</strong>
+          <ImageOff /><strong>{failed ? 'The film image didn’t load.' : scene.withheld?.includes('film') ? 'Film image withheld.' : 'No film frame yet.'}</strong>
           {(film?.source || scene.shot) && <a href={film?.source || scene.shot} target="_blank" rel="noreferrer">See the source <ArrowUpRight /></a>}
         </div>}
       </div>

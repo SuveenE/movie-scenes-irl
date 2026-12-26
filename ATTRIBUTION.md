@@ -1,6 +1,6 @@
 # Credits and reuse
 
-The original application code uses the [MIT license](LICENSE). Original catalog descriptions and directions are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credited to Movie Scenes IRL contributors. Linked work and third-party assets keep their own terms.
+The original application code uses the [MIT license](LICENSE). Original scene descriptions, composition analysis and directions are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credited to Movie Scenes IRL contributors. Linked work and third-party assets keep their own terms.
 
 ## Film frames
 
@@ -12,7 +12,11 @@ The bridge is a [location lead](https://www.quollism.com/b/archives/2105). The [
 
 Scene files under [data](data/) can include both a `still` and a `placeView`. Earlier guides use the separate [film image](data-stills.json) and [location view](data-views.json) manifests. All three formats link to the publishers. Each record contains the direct URL for display, the source page for context, a credit and a description. A credit that gives the film title and year identifies the work. The source page may list additional rights holders.
 
-Only the licensed *Tears of Steel* frame is included in the repository. The app loads other film images directly from their publishers when viewed. The MIT and catalog licenses do not cover these images. Check the source terms and obtain required permissions before public use, mirroring or redistribution. Report a broken image or a rights concern [with its scene link](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=scene.yml).
+Only the licensed *Tears of Steel* frame is included in the repository. The app loads other film images directly from their publishers when viewed. The MIT and catalog licenses do not cover these images. Check the source terms and obtain required permissions before public use, mirroring or redistribution. Report a [broken link](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=scene.yml) or use the [dedicated copyright form](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=copyright.yml). See the [copyright and takedown policy](COPYRIGHT.md).
+
+## Cinematography and production
+
+Each guide lists its credit sources beside the commentary. We used [Wikidata’s CC0 structured data](https://www.wikidata.org/wiki/Wikidata:Licensing), especially [director of photography](https://www.wikidata.org/wiki/Property:P344) and [production company](https://www.wikidata.org/wiki/Property:P272), and checked names against the linked film records. Those include Wikipedia contributors’ film infoboxes, national film archives and industry credits. We use names and other facts. The analysis and directions were written for the atlas. Companies are a selection and may appear under later names. A cinematography credit for the film does not identify a publicity photographer or establish ownership.
 
 ## Comparison sources
 

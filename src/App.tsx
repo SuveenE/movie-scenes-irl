@@ -4,6 +4,7 @@ import { scenes } from './catalog'
 import { countries, github, globeLink, region, route } from './atlas/discovery'
 import { Explore } from './atlas/Explore'
 import { Index } from './atlas/Index'
+import { Copyright } from './guide/Copyright'
 import { Guide } from './guide/Guide'
 import { AddScene } from './contribute/AddScene'
 import './style.css'
@@ -17,7 +18,7 @@ function loadBookmarks(): Set<string> {
 }
 
 export default function App() {
-  const [{ view, scene, query, framesOnly }, setRoute] = useState(() => route(location.hash))
+  const [{ view, scene, query, framesOnly, report }, setRoute] = useState(() => route(location.hash))
   const [saved, store] = useState(loadBookmarks)
   const [volatile, warn] = useState(false)
   const [last, remember] = useState(scene)
@@ -54,7 +55,7 @@ export default function App() {
   }, [])
   useEffect(() => {
     if (view === 'scene' || view === 'globe') remember(scene)
-    const title = view === 'add' ? 'Add a scene' : view === 'scene' ? scene.film + ' · ' + region(scene) : view === 'saved' ? 'Saved' : view === 'index' ? 'Scene index' : ''
+    const title = view === 'copyright' ? 'Copyright & takedowns' : view === 'add' ? 'Add a scene' : view === 'scene' ? scene.film + ' · ' + region(scene) : view === 'saved' ? 'Saved' : view === 'index' ? 'Scene index' : ''
     document.title = (title && title + ' | ') + 'Movie Scenes IRL'
   }, [scene, view])
   useEffect(() => { window.scrollTo(0, 0) }, [view])
@@ -73,13 +74,14 @@ export default function App() {
       </a>
     </header>
     {volatile && <div role="status">Your browser blocked storage. Bookmarks will last until you reload.</div>}
-    {view === 'add' ? <AddScene /> : view === 'scene' ? <Guide key={scene.id} {...selection} /> :
+    {view === 'copyright' ? <Copyright scene={report} /> :
+      view === 'add' ? <AddScene /> : view === 'scene' ? <Guide key={scene.id} {...selection} /> :
       view === 'globe' ? <Explore {...selection} /> :
       view === 'missing' ? <main className="directory"><h1>Scene unavailable</h1><a href="#index" className="action"><ArrowLeft /> Browse the index</a></main> :
       <Index saved={saved} onlySaved={view === 'saved'} query={query} framesOnly={framesOnly} change={change} />}
     <footer>
       <a href="#index">{scenes.length} scenes · {countries.size} countries &amp; territories</a>
-      <span><a href="https://metatake.net/">Metatake</a> · <a href="https://moviemaps.org/">MovieMaps</a> · <a href="https://movieloci.com/">Movieloci</a> · <a href={github + '/blob/main/ATTRIBUTION.md'}>All credits</a></span>
+      <span><a href="https://metatake.net/">Metatake</a> · <a href="https://moviemaps.org/">MovieMaps</a> · <a href="https://movieloci.com/">Movieloci</a> · <a href={github + '/blob/main/ATTRIBUTION.md'}>All credits</a> · <a href={view === 'scene' ? '#copyright/' + scene.id : '#copyright'}>Copyright &amp; takedowns</a></span>
       <a href="#add"><Plus /> Add a scene</a>
       <a href={github} aria-label="GitHub"><Github /></a>
     </footer>

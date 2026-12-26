@@ -23,6 +23,8 @@ For a ready-to-review file, select **Add a scene** in the site footer. Enter the
 | `place`, `city`, `country` | Use the real filming site even if the story is set elsewhere. |
 | `lat`, `lon` | Decimal degrees, latitude first. Check the point in a map. A landmark pin is an approximate starting point. |
 | `scene`, `description` | Give the moment a short name and one or two original sentences. Avoid dialogue, plot summaries and unnecessary spoilers. |
+| `analysis` | Required with a film image. Explain how a specific visual choice changes how we read the scene. Describe the effect of a separation, reflection, camera height or line of sight. Keep it distinct from the plot and the practical directions. |
+| `credits` | Required with a film image. Supply arrays of names in `cinematography` and `production` and HTTPS records in `sources`. Check the film, year, role and any alternate names. Leave a lead image-free until you can verify the credits. |
 | `source` | HTTPS link supporting the film and venue. A press release, film commission, location specialist or documented visit can help. |
 | `hint`, `caution` | Optional. Choose visible landmarks or lines and explain how to align them. Mention changes since filming, permission and safe public access. Set `filesOnly` to `true` to disable live capture. |
 | `shot`, `reference` | Optional. Use `shot` for a page displaying the on-screen location. Put background reading in `reference`. Use a page URL here. The media manifests below handle images. |
@@ -31,6 +33,8 @@ For a ready-to-review file, select **Add a scene** in the site footer. Enter the
 Do not publish the coordinates of a private residence, a restricted viewpoint or a dangerous camera position. A vanished set or a composited shot can still be documented if the limitations are explicit. Check current venue rules before visiting. Describe untested framing ideas as suggestions.
 
 ## Photos and film frames
+
+Use one film reference for analysis per guide. Prefer an explicitly licensed image and the smallest adequate source. The browser renders at up to 720 pixels wide. Keep film references out of preview lists, downloads, marketing art and social cards. For documentation use only images with documented permission to redistribute, with their own credits.
 
 **Location photos** belong in `public/places/<id>.webp`. Add a JSON object keyed by the scene ID under `data-credits/`. Copy one entry from [the Asia manifest](data-credits/asia-photos.json). Supply the file name, alt text, photographer, license name, license URL and original file page. Use `area: true` for a nearby view that lacks the landmark. Keep the full aspect ratio. The guide crops the place photo for comparison and links the full view.
 
@@ -62,3 +66,17 @@ After `npm run check`, run `npm run preview`. In a second terminal, run `npx pla
 - Keep unrelated fixes separate. Include the problem, how the change fixes it and verification in each PR.
 
 Original code is contributed under [MIT](LICENSE). Original catalog prose is contributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Existing work keeps its own license.
+
+## Handle a rights report
+
+1. Follow [the policy](COPYRIGHT.md). Acknowledge the request in GitHub and keep personal information out of comments, filenames and commits. Check the scene ID, all uses of the image or text, other sizes and source pages.
+2. To pause a remote image, edit [data-holds.json](data-holds.json). For example, `{"the-hangover-part-ii":["film"]}` withholds the film image. Use `["location"]` for a photo or `["film","location"]` for both. Keep existing holds in place. Rebuild after editing. The build omits the remote file reference across all guides using the same URL, ignoring fragments. It also removes the held film’s `shot` link. Review other links, different URLs for the same work and screenshot copies separately.
+3. For a bundled file, remove the binary from `public/` and its `frame` entry or photo manifest record in the same change. A hold alone cannot remove files from a static site. The build rejects a held local reference and uncredited assets. Remove affected text directly and replace any affected documentation screenshots. Keep required notices for remaining material.
+4. Run `npm run check` and `npm run e2e`. Check a clean export for the old URL and file. Confirm that the location still opens, the disputed image is absent from previews and comparisons, and a missing view falls back to the map. Rebuild the affected deployment, invalidate old assets and caches under your control and check the published result.
+5. Resolve the report with the outcome. A hold changes the export and leaves the original record available for review. For permanent removal delete the source references, including each reused URL in the manifests, and review any copies in past releases or history separately. Recheck all affected guides before lifting a hold.
+
+## Before public release
+
+- Check each film image and each location photo separately, including embedding terms, territory, license obligations and the basis for commentary. Seek legal review for unresolved uses. A free site and a credit line alone do not grant rights.
+- Review repository history, screenshots and issue contents for restricted material or private reports. Confirm that a rights holder outside the repository can reach a monitored reporting channel. Update the repository links for forks and test the issue form using an account without collaborator access.
+- Keep this project free and ad-free. The MIT code can be reused under its own terms. A different use of the data or images needs its own rights assessment.

@@ -1,0 +1,38 @@
+# Copyright and takedowns
+
+Movie Scenes IRL is a free, ad-free guide to the craft of filming on location. Each comparison pairs one film image with a view of the real place. The guide explains a specific choice in the composition and suggests how to line up a new photograph. The project sells no images or access to them.
+
+## Ask us to remove or correct something
+
+[Open the copyright and takedown form](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=copyright.yml). The **Report a rights concern** link in a guide includes the film, year and scene ID. You can also use the form for photos, text, datasets and project screenshots.
+
+Include the following information.
+
+- The scene ID, public guide link or file path, and which part concerns you.
+- The name or a short description of the work, your relationship to it and the rights or credit involved. Add a public source if available.
+- The change you’re requesting, including any other appearances to review.
+
+We can reply to your GitHub account. **Leave out personal details, identity documents, private contracts, signatures and uploads of the disputed work.** Other people with repository access can read reports. They could become public later.
+
+The form requires a GitHub account with issue access. While the repository is private, anyone without access can copy the notice from the app’s **Copyright & takedowns** page and send it to the person who provided their copy. If GitHub doesn’t offer forms, [open a plain issue](https://github.com/SuveenE/movie-scenes-irl/issues/new) titled `[Rights]` with the same information. This is a project reporting process. It does not appoint a statutory agent or limit any remedies available to you.
+
+## How we respond
+
+1. A maintainer acknowledges the issue promptly, identifies the material and checks for other appearances, including previews and documentation.
+2. We can take material down while reviewing a credible concern. We check attribution, licenses, source terms, the context of the use and any evidence supplied. We may ask for a public reference or another way to identify the work.
+3. We remove, replace or correct the material as warranted and reply with the outcome. If we keep it, we explain why. Add new facts to the issue to request another review. We review the evidence before restoring a withheld item.
+4. We can change copies under our control. Upstream publishers, independent forks, previous downloads and external caches may retain their own copies.
+
+## Which rights apply
+
+- The [MIT license](LICENSE) covers the project’s original application code. Original scene descriptions, analysis and framing advice are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Movie Scenes IRL contributors, link the license and indicate changes.
+- A film, still, location photo, third-party record, font or screenshot component keeps its own terms. The code and text licenses grant no rights to those works. The [credits](ATTRIBUTION.md) identify licensed assets, source restrictions and attribution requirements, including the noncommercial and ShareAlike conditions on Movieloci material.
+- A film’s title, year, cinematographer and production companies identify the work and its makers. Credits may be selective and do not establish current ownership. Rights remain with the respective holders. No endorsement is implied.
+
+## Why the images appear
+
+We use a single relevant image for criticism, study and comparison. Film images appear in the guide and its local alignment tool. The guide distinguishes a documented screen capture from a still whose exact appearance in the released film is uncertain. The globe and lists use location views. The app renders each film reference at up to 720 pixels wide, offers no film download and exports only the visitor’s photograph. A remote publisher may deliver a larger file to the browser.
+
+Some images carry explicit licenses. For others, our rationale is limited use for commentary and teaching where the applicable law allows it. Whether a particular use qualifies depends on the work, purpose, amount, market effect and jurisdiction. Free access, attribution, a small image and a removal policy do not settle that question. See the [U.S. Copyright Office’s overview of fair use](https://www.copyright.gov/fair-use/more-info.html). Assess each use in its intended jurisdiction before publishing or reusing material.
+
+Maintainers can follow the [removal procedure](CONTRIBUTING.md#handle-a-rights-report).

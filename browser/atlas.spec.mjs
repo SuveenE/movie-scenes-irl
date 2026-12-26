@@ -2,15 +2,30 @@ import { test, expect } from '@playwright/test'
 import { readFileSync } from 'node:fs'
 
 const catalog = JSON.parse(readFileSync('src/catalog/generated.json','utf8'))
-const referenceFixture = readFileSync('public/frames/tears-of-steel.webp')
-const placeFixture = readFileSync('public/places/equals.webp')
+let referenceFixture, placeFixture
+test.beforeAll(async ({browser}) => {
+  const page = await browser.newPage()
+  const fixtures = await page.evaluate(() => ['#cc0000', '#0000cc'].map(color => {
+    const canvas = document.createElement('canvas')
+    canvas.width = 1440
+    canvas.height = 720
+    const context = canvas.getContext('2d')
+    context.fillStyle = color
+    context.fillRect(0, 0, canvas.width, canvas.height)
+    return canvas.toDataURL('image/png').split(',')[1]
+  }))
+  await page.close()
+  referenceFixture = Buffer.from(fixtures[0], 'base64')
+  placeFixture = Buffer.from(fixtures[1], 'base64')
+})
+const upload = buffer => ({ name: 'test.png', mimeType: 'image/png', buffer })
 const views = new Set(catalog.map(s => s.placeView?.url).filter(Boolean))
 
 test.beforeEach(async ({page}) => {
   await page.route(/^https:\/\//, route => {
     const request = route.request()
     if (request.resourceType() !== 'image') return route.abort()
-    return route.fulfill({ contentType: 'image/webp', body: views.has(request.url()) ? placeFixture : referenceFixture })
+    return route.fulfill({ contentType: 'image/png', body: views.has(request.url()) ? placeFixture : referenceFixture })
   })
 })
 
@@ -38,8 +53,10 @@ test('turn, zoom, open a cluster and follow its first scene', async ({ page }) =
   await expect(dialog.locator('.pick-row')).toHaveCount(1)
   await dialog.getByText('Tears of Steel').click()
   await expect(page).toHaveURL(/#scene\/tears-of-steel$/)
-  await page.getByRole('button', { name: 'Check the right edge', exact: true }).click()
-  await expect(page.locator('.instructions button').nth(1)).toHaveAttribute('aria-pressed', 'true')
+  if (catalog.find(s => s.id === 'tears-of-steel').frame) {
+    await page.getByRole('button', { name: 'Check the right edge', exact: true }).click()
+    await expect(page.locator('.instructions button').nth(1)).toHaveAttribute('aria-pressed', 'true')
+  }
   await page.getByText('Show on globe').click()
   await page.getByLabel('Next scene').click()
   await expect(page.getByRole('heading', {level:1})).toContainText('Crazy Rich Asians')
@@ -66,18 +83,30 @@ test('search, regional filters and saved scenes survive navigation', async ({pag
 })
 
 test('local photo comparison exports only the photo and sends no requests', async ({page}) => {
-  await page.goto('/#scene/the-hangover-part-ii')
+  const entry = catalog.find(s => s.filesOnly && s.still)
+  await page.goto('/#scene/' + entry.id)
+  await page.locator('.pair-film[aria-busy=false] canvas').waitFor()
   await page.getByText('Compare photos').click()
   await expect(page.getByText('Choose photo', { exact:true })).toBeVisible()
   await expect(page.getByText('Use my camera')).toHaveCount(0)
   const requests = []
   page.on('request', r => { if (/^https?:/.test(r.url())) requests.push(r.url()) })
-  await page.getByLabel('Reference image').setInputFiles('public/frames/tears-of-steel.webp')
+  await page.getByLabel('Reference image').setInputFiles(upload(referenceFixture))
   await expect(page.getByRole('dialog').getByRole('img')).toHaveAttribute('alt', /Film frame/)
-  await page.getByLabel('Your photo', {exact:true}).setInputFiles('public/places/equals.webp')
+  await page.getByLabel('Your photo', {exact:true}).setInputFiles(upload(placeFixture))
   const save = page.getByRole('link', {name:'Save photo'})
   await expect(save).toBeVisible()
   const original = await save.getAttribute('href')
+  const [red, , blue] = await save.evaluate(async link => {
+    const img = new Image()
+    img.src = link.href
+    await img.decode()
+    const ctx = document.createElement('canvas').getContext('2d')
+    ctx.drawImage(img, 0, 0, 1, 1)
+    return [...ctx.getImageData(0, 0, 1, 1).data]
+  })
+  expect(red).toBeLessThan(5)
+  expect(blue).toBeGreaterThan(190)
   await page.getByRole('slider').fill('100')
   await expect(save).toHaveAttribute('href', original)
   await page.getByText('Separate views').click()
@@ -91,7 +120,8 @@ test('local photo comparison exports only the photo and sends no requests', asyn
 })
 
 test('camera shuts down after a capture', async ({page}) => {
-  await page.goto('/#scene/tears-of-steel')
+  const entry = catalog.find(s => !s.filesOnly && (s.frame || s.still))
+  await page.goto('/#scene/' + entry.id)
   await page.getByText('Match the shot').click()
   await page.getByText('Use my camera').click()
   await expect(page.getByText('Take photo')).toBeVisible()
@@ -116,8 +146,13 @@ test('every mobile guide fits, loads its media, and has a working map link', asy
       await expect(page.locator('.film-credits')).toContainText(scene.credits.cinematography[0])
       await expect(page.locator('.film-credits')).toContainText(scene.credits.production[0])
       const film = page.locator('.pair-film[aria-busy=false] canvas')
-      await expect(film).toHaveAttribute('width', '720')
+      await film.waitFor()
+      expect(await film.evaluate(c => c.width)).toBeLessThanOrEqual(720)
       await expect(page.locator('.pair-film .pair-label a')).toHaveCount(0)
+    }
+    else if (scene.withheld?.includes('film')) {
+      await expect(page.getByText('Film image withheld.')).toBeVisible()
+      await expect(page.locator('.pair-film canvas')).toHaveCount(0)
     }
     if (scene.photo || scene.placeView) await page.locator('img.in-person').evaluate(img => img.decode())
     else await expect(page.locator('figure svg.locator')).toBeVisible()
@@ -156,14 +191,19 @@ test('frame-only search filters out stills and preserves the selection in the UR
   await expect(page.getByLabel('Film frames only')).toBeChecked()
   await expect(page.getByRole('textbox')).toHaveValue('Bangkok')
   const entry = catalog.find(s => s.id === 'the-hangover-part-ii')
-  await expect(page.getByRole('link', {name: /The Hangover Part II/}).locator('img')).toHaveAttribute('src', '/places/' + entry.photo.file)
+  const row = page.getByRole('link', {name: /The Hangover Part II/})
+  if (!entry.still) await expect(row).toHaveCount(0)
+  else if (!entry.photo) await expect(row.locator('img')).toHaveCount(0)
+  else await expect(row.locator('img')).toHaveAttribute('src', '/places/' + entry.photo.file)
   await page.getByRole('textbox').fill('The Second Jungle Book')
   await page.getByText('Show all scenes').click()
   await expect(page.getByRole('listitem')).toHaveCount(1)
 })
 
 test('a published still stays labeled when used for alignment', async ({page}) => {
-  await page.goto('/#scene/the-second-jungle-book')
+  const entry = catalog.find(s => s.still?.kind === 'still' && !s.filesOnly)
+  test.skip(!entry, 'There are no unconfirmed stills for alignment')
+  await page.goto('/#scene/' + entry.id)
   await expect(page.getByText('Film still', {exact: true})).toBeVisible()
   await expect(page.getByText(/exact frame in the released film is unconfirmed/)).toBeVisible()
   await page.getByText('Match the shot').click()
@@ -172,8 +212,9 @@ test('a published still stays labeled when used for alignment', async ({page}) =
 
 test('a failed remote frame offers its source and a private replacement', async ({page}) => {
   await page.route(/^https:\/\//, route => route.abort())
-  await page.goto('/#scene/indiana-jones-and-the-temple-of-doom')
-  await expect(page.getByText('Area photo')).toBeVisible()
+  const entry = catalog.find(s => s.still && s.photo?.area && !s.filesOnly) ?? catalog.find(s => s.still && !s.filesOnly)
+  await page.goto('/#scene/' + entry.id)
+  if (entry.photo?.area) await expect(page.getByText('Area photo')).toBeVisible()
   await expect(page.getByText('See the source')).toBeVisible()
   await page.getByText('Match the shot').click()
   await expect(page.getByText('Choose film frame')).toBeVisible()
@@ -205,16 +246,17 @@ test('only guides load film images and the camera reuses the reduced reference',
   })
   await page.goto('/#index?frames=1')
   await expect(page.locator('li img').first()).toBeVisible()
-  await page.goto('/#globe/the-hangover-part-ii')
-  await expect(page.locator('.mat img')).toHaveAttribute('src','/places/the-hangover-part-ii.webp')
+  const entry = catalog.find(s => s.filesOnly && s.still && s.photo) ?? catalog.find(s => s.still && s.photo)
+  await page.goto('/#globe/' + entry.id)
+  await expect(page.locator('.mat img')).toHaveAttribute('src','/places/' + entry.photo.file)
   expect(requested).toEqual([])
   await page.getByText('View scene').click()
   await expect(page.locator('canvas.on-screen')).toHaveAttribute('width', '720')
-  const src = catalog.find(s => s.id === 'the-hangover-part-ii').still.url
+  const src = entry.still.url
   expect(requested).toEqual([src])
   expect(await page.locator('a').evaluateAll(links => links.map(a => a.href))).not.toContain(src)
   const location = page.locator('img.in-person')
-  await expect(location).toHaveAttribute('src','/places/the-hangover-part-ii.webp')
+  await expect(location).toHaveAttribute('src','/places/' + entry.photo.file)
   const frameBox = await page.locator('.pair-film').boundingBox()
   const photoBox = await page.locator('.pair-place').boundingBox()
   expect(frameBox.x + frameBox.width).toBeLessThan(photoBox.x)
@@ -222,16 +264,36 @@ test('only guides load film images and the camera reuses the reduced reference',
   await page.getByRole('slider').fill('75')
   await expect(page.getByRole('slider')).toHaveAttribute('aria-valuetext','75% film image')
   await page.getByText('Side by side').click()
-  await page.getByText('Compare photos').click()
+  await page.getByText(entry.filesOnly ? 'Compare photos' : 'Match the shot').click()
   await expect(page.locator('canvas.capture-film')).toHaveAttribute('width', '720')
   expect(requested).toEqual([src])
-  await expect(page.getByText('Use my camera')).toHaveCount(0)
+  if (entry.filesOnly) await expect(page.getByText('Use my camera')).toHaveCount(0)
 })
 
 test('a blocked location photo keeps the film and a usable map', async ({page}) => {
-  await page.route('https://tong.visitkorea.or.kr/**', route => route.abort())
-  await page.goto('/#scene/oldboy-2003')
+  const entry = catalog.find(s => s.placeView && s.still)
+  await page.route(entry.placeView.url, route => route.abort())
+  await page.goto('/#scene/' + entry.id)
   await expect(page.locator('.on-screen')).toBeVisible()
   await expect(page.locator('.pair-place .locator')).toBeVisible()
   await expect(page.getByText('Slide to compare')).toHaveCount(0)
+})
+
+test('rights reports carry the scene and no private URL or image', async ({page}) => {
+  await page.setViewportSize({width:320,height:680})
+  await page.goto('/#scene/the-bridge-on-the-river-kwai')
+  await page.getByText('Report a rights concern').click()
+  await expect(page.getByRole('heading', {level:1})).toHaveText('Copyright & takedowns')
+  const link = page.getByRole('link', {name:'Open the GitHub form'})
+  const url = new URL(await link.getAttribute('href'))
+  expect(url.origin + url.pathname).toBe('https://github.com/SuveenE/movie-scenes-irl/issues/new')
+  expect(url.searchParams.get('template')).toBe('copyright.yml')
+  expect(url.searchParams.get('guide')).toBe('The Bridge on the River Kwai (1957) · #scene/the-bridge-on-the-river-kwai')
+  expect(url.searchParams.get('title')).toContain('The Bridge on the River Kwai')
+  await page.getByText('Copy a notice').click()
+  await expect(page.getByLabel('Rights notice')).toHaveValue(/#scene\/the-bridge-on-the-river-kwai/)
+  expect(await page.evaluate(() => document.body.scrollWidth)).toBe(320)
+  await page.getByRole('link', {name:'Copyright & takedowns'}).click()
+  await expect(link).toHaveAttribute('href', /new\?template=copyright.yml$/)
+  await expect(page.getByRole('link', {name:'Scene index'})).toBeVisible()
 })
