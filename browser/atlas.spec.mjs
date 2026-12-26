@@ -303,10 +303,10 @@ for (const width of [390, 1440]) {
     await page.keyboard.press('ArrowRight')
     expect(await layout('La La Land')).toEqual(baseline)
 
-    for (const field of ['film', 'description']) {
-      const longest = catalog.reduce((a, b) => a[field].length > b[field].length ? a : b)
-      await page.goto('/#globe/' + longest.id)
-      expect(await layout(longest.film), longest.id).toEqual(baseline)
+    const longest = field => catalog.reduce((a, b) => a[field].length > b[field].length ? a : b)
+    for (const entry of [longest('film'), longest('description'), catalog.at(-1)]) {
+      await page.goto('/#globe/' + entry.id)
+      expect(await layout(entry.film), entry.id).toEqual(baseline)
     }
   })
 }
