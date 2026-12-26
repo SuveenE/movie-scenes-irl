@@ -18,7 +18,6 @@ test.beforeAll(async ({browser}) => {
   referenceFixture = Buffer.from(fixtures[0], 'base64')
   placeFixture = Buffer.from(fixtures[1], 'base64')
 })
-const upload = buffer => ({ name: 'test.png', mimeType: 'image/png', buffer })
 const views = new Set(catalog.map(s => s.placeView?.url).filter(Boolean))
 
 test.beforeEach(async ({page}) => {
@@ -102,45 +101,17 @@ test('search, regional filters and saved scenes survive navigation', async ({pag
   await expect(page.getByRole('listitem')).toHaveCount(0)
 })
 
-test('local photo comparison exports only the photo and sends no requests', async ({page}) => {
+test('restricted locations keep the two references without photo comparison or camera controls', async ({page}) => {
   const entry = catalog.find(s => s.filesOnly && s.still)
   await page.goto('/#scene/' + entry.id)
-  await page.locator('.pair-film[aria-busy=false] canvas').waitFor()
-  await page.getByText('Compare photos').click()
-  await expect(page.getByText('Choose photo', { exact:true })).toBeVisible()
-  await expect(page.getByText('Use my camera')).toHaveCount(0)
-  const requests = []
-  page.on('request', r => { if (/^https?:/.test(r.url())) requests.push(r.url()) })
-  await page.getByLabel('Reference image').setInputFiles(upload(referenceFixture))
-  await expect(page.getByRole('dialog').getByRole('img')).toHaveAttribute('alt', /Film frame/)
-  await page.getByLabel('Your photo', {exact:true}).setInputFiles(upload(placeFixture))
-  const save = page.getByRole('link', {name:'Save photo'})
-  await expect(save).toBeVisible()
-  const original = await save.getAttribute('href')
-  const [red, , blue] = await save.evaluate(async link => {
-    const img = new Image()
-    img.src = link.href
-    await img.decode()
-    const ctx = document.createElement('canvas').getContext('2d')
-    ctx.drawImage(img, 0, 0, 1, 1)
-    return [...ctx.getImageData(0, 0, 1, 1).data]
-  })
-  expect(red).toBeLessThan(5)
-  expect(blue).toBeGreaterThan(190)
-  await page.getByRole('slider').fill('100')
-  await expect(save).toHaveAttribute('href', original)
-  await page.getByText('Separate views').click()
-  await expect(page.getByAltText('Your cropped photo')).toBeVisible()
-  const download = page.waitForEvent('download')
-  await save.click()
-  expect((await download).suggestedFilename()).toBe('movie-scenes-irl.jpg')
-  expect(requests).toEqual([])
-  await page.keyboard.press('Escape')
-  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(page.locator('.pair-film canvas')).toBeVisible()
+  await expect(page.locator('.in-person')).toBeVisible()
+  await expect(page.getByText(/Compare photos|Slide to compare|Match the shot/)).toHaveCount(0)
+  await expect(page.locator('input[type=file]')).toHaveCount(0)
 })
 
 test('camera shuts down after a capture', async ({page}) => {
-  const entry = catalog.find(s => !s.filesOnly && (s.frame || s.still))
+  const entry = catalog.find(s => !s.filesOnly && !s.still?.linkedPreview && (s.frame || s.still))
   await page.goto('/#scene/' + entry.id)
   await page.getByText('Match the shot').click()
   await page.getByText('Use my camera').click()
@@ -149,6 +120,10 @@ test('camera shuts down after a capture', async ({page}) => {
   await page.getByText('Take photo').click()
   await expect(page.getByText('Save photo')).toBeVisible()
   await expect.poll(() => stream.evaluate(s => s.active)).toBe(false)
+  await expect(page.locator('.capture-film')).toHaveCount(0)
+  const download = page.waitForEvent('download')
+  await page.getByText('Save photo').click()
+  expect((await download).suggestedFilename()).toBe('movie-scenes-irl.jpg')
 })
 
 test('every mobile guide fits, loads its media, and has a working map link', async ({page}) => {
@@ -228,9 +203,7 @@ test('a linked preview opens its excerpt and stays out of the camera', async ({p
   await page.goto('/#scene/' + entry.id)
   await expect(page.locator('.pair-film[aria-busy=false] a:has(canvas)')).toHaveAttribute('href', entry.still.source)
   await expect(page.getByText('Slide to compare')).toHaveCount(0)
-  await page.getByText('Match the shot').click()
-  await expect(page.locator('.capture-film')).toHaveCount(0)
-  await expect(page.getByText(/Choose a still you have permission/)).toBeVisible()
+  await expect(page.getByText('Match the shot')).toHaveCount(0)
 })
 
 test('each available reference type keeps its label during alignment', async ({page}) => {
@@ -247,16 +220,13 @@ test('each available reference type keeps its label during alignment', async ({p
   }
 })
 
-test('a failed remote frame offers its source and a private replacement', async ({page}) => {
+test('a failed remote frame offers its source and hides the camera', async ({page}) => {
   await page.route(/^https:\/\//, route => route.abort())
   const entry = catalog.find(s => s.still && s.photo?.area && !s.filesOnly) ?? catalog.find(s => s.still && !s.filesOnly)
   await page.goto('/#scene/' + entry.id)
   if (entry.photo?.area) await expect(page.getByText('Area photo')).toBeVisible()
   await expect(page.getByText('See the source')).toBeVisible()
-  await page.getByText('Match the shot').click()
-  await expect(page.getByText('Choose film frame')).toBeVisible()
-  await expect(page.getByText('Use my camera')).toHaveCount(0)
-  await page.getByLabel('Close comparison').click()
+  await expect(page.getByText('Match the shot')).toHaveCount(0)
   await page.goto('/#scene/does-not-exist')
   await expect(page.getByRole('heading', {name:'Scene unavailable'})).toBeVisible()
   await page.getByText('Browse the index').click()
@@ -283,7 +253,7 @@ test('only guides load film images and the camera reuses the reduced reference',
   })
   await page.goto('/#index?frames=1')
   await expect(page.locator('li img').first()).toBeVisible()
-  const entry = catalog.find(s => s.filesOnly && s.still && s.photo) ?? catalog.find(s => s.still && s.photo)
+  const entry = catalog.find(s => !s.filesOnly && s.still && !s.still.linkedPreview && s.photo)
   await page.goto('/#globe/' + entry.id)
   await expect(page.locator('.mat img')).toHaveAttribute('src','/places/' + entry.photo.file)
   expect(requested).toEqual([])
@@ -297,14 +267,10 @@ test('only guides load film images and the camera reuses the reduced reference',
   const frameBox = await page.locator('.pair-film').boundingBox()
   const photoBox = await page.locator('.pair-place').boundingBox()
   expect(frameBox.x + frameBox.width).toBeLessThan(photoBox.x)
-  await page.getByText('Slide to compare').click()
-  await page.getByRole('slider').fill('75')
-  await expect(page.getByRole('slider')).toHaveAttribute('aria-valuetext','75% film image')
-  await page.getByText('Side by side').click()
-  await page.getByText(entry.filesOnly ? 'Compare photos' : 'Match the shot').click()
+  await expect(page.getByText('Slide to compare')).toHaveCount(0)
+  await page.getByText('Match the shot').click()
   await expect(page.locator('canvas.capture-film')).toHaveAttribute('width', '720')
   expect(requested).toEqual([src])
-  if (entry.filesOnly) await expect(page.getByText('Use my camera')).toHaveCount(0)
 })
 
 test('a blocked location photo keeps the film and a usable map', async ({page}) => {

@@ -21,7 +21,7 @@ export function useCamera(active: boolean, onStop: (message: string) => void) {
     function interrupt() {
       if (stopped) return
       stop()
-      onStop('Camera stopped. You can reopen it or choose a photo.')
+      onStop('Camera stopped. You can reopen it.')
     }
 
     function handleVisibility() {
@@ -31,7 +31,7 @@ export function useCamera(active: boolean, onStop: (message: string) => void) {
     async function start() {
       try {
         if (!navigator.mediaDevices?.getUserMedia || !window.isSecureContext) {
-          onStop('Camera access requires a secure connection and a supported browser. Choose a photo instead.')
+          onStop('Camera access requires a secure connection and a supported browser.')
           return
         }
         stream = await navigator.mediaDevices.getUserMedia({
@@ -47,8 +47,8 @@ export function useCamera(active: boolean, onStop: (message: string) => void) {
         if (stopped) return
         stop()
         onStop(error instanceof DOMException && error.name === 'NotAllowedError'
-          ? 'Camera access was denied. Allow it in browser settings or choose a photo.'
-          : 'The camera is unavailable. Close other camera apps or choose a photo.')
+          ? 'Camera access was denied. Allow it in browser settings.'
+          : 'The camera is unavailable. Close other camera apps.')
       }
     }
 

@@ -33,9 +33,9 @@ Start with [*Rocky* (1976)](data/world/rocky-1976.json). On the [Philadelphia Mu
 *Steps photo by [LittleGun](https://commons.wikimedia.org/wiki/File:956_Running_the_stairs_of_Philadelphia_museum_of_fine_art.jpg), cropped, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
 
 1. Spin the globe and pick a pin. When a pin covers several locations, open it to see the list. Large lists have their own search box. Preview the real place on the globe. Press `/` to search by place, movie or year. Choose **Easy shots** for a short list of outdoor scenes you can frame from a public path or square. Check **Film frames only** to limit the results to sourced screen captures.
-2. Open a guide. Compare the film image with the real location, or choose **Slide to compare** and drag across the shot. Read how the composition works and see the cinematography and production credits. Each caption links to its source. You can expand the location photo.
+2. Open a guide. Compare the film image with the real location. Read how the composition works and see the cinematography and production credits. Each caption links to its source. You can expand the location photo.
 3. In *Tears of Steel*, tap a numbered point to highlight the matching instruction. Center the railing post between the actors, then check where the next post lands against the right edge.
-4. Choose **Match the shot** to align your camera or your own photo with the film image. Change the reference if you have a better frame. Venues with restrictions can use file comparison only.
+4. Where filming is allowed, choose **Match the shot** to line up the camera with a translucent guide.
 5. Save your cropped JPEG. Your photos stay on your device. The film image and guide marks stay out of the download.
 
 ![A hand-hatched globe centered on Southeast Asia with the Bangkok rooftop guide for The Hangover Part II](docs/screenshots/bangkok.png)
@@ -59,7 +59,7 @@ Start with [*Rocky* (1976)](data/world/rocky-1976.json). On the [Philadelphia Mu
 | Glenfinnan | In *Harry Potter and the Chamber of Secrets*, follow the curve of the viaduct from the hillside viewpoint. The camera in the film looks back from above the train. |
 | Fiji | The island of Monuriki fills the frame after the crash in *Cast Away* at 00:44:48. |
 | Inis Mór | Compare the cliffs of Dún Aonghasa with the view behind Pádraic and Dominic in *The Banshees of Inisherin* at 01:09:45. |
-| Bangkok | The Sirocco terrace in *The Hangover Part II*. See the aerial shot at 01:18:13 next to the rooftop today. The guide offers file comparison because of venue restrictions. |
+| Bangkok | The Sirocco terrace in *The Hangover Part II*. See the aerial shot at 01:18:13 next to the rooftop today. The camera stays off at this venue. |
 
 ## What the catalog contains
 
@@ -72,7 +72,7 @@ Every entry has a location, a description of the moment, an original reading of 
 | Timing | 563 guides have a sourced scene cue or frame time. A cue can refer to a sequence, and release cuts can differ. |
 | More comparisons | Every guide links to the image sources. 77 also include a `shot` link, sometimes to a different moment at the same venue. |
 
-The *Tears of Steel* frame at 00:00:40 is bundled under CC BY 3.0. The other 999 film images load over the network from [credited publishers](ATTRIBUTION.md#references-served-by-other-sites). Third-party URLs can change. If a film image fails, use the source link or choose a reference from your device. A failed location photo falls back to a regional map.
+The *Tears of Steel* frame at 00:00:40 is bundled under CC BY 3.0. The other 999 film images load over the network from [credited publishers](ATTRIBUTION.md#references-served-by-other-sites). Third-party URLs can change. If a film image fails, use the source link. A failed location photo falls back to a regional map.
 
 ### Finding films from the IMDb Top 250
 
@@ -99,7 +99,7 @@ npm ci
 npm start
 ```
 
-Open the web URL printed by Expo. Use localhost or HTTPS for camera access. You can also compare two local files without granting camera permission.
+Open the web URL printed by Expo. Use localhost or HTTPS for camera access.
 
 For a production preview, run the following commands.
 
@@ -121,8 +121,8 @@ For a pull request, choose **Add a scene** in the app footer. Preview the detail
 | Component | Responsibility |
 | --- | --- |
 | [Atlas](src/atlas/) | React, D3 geographic projection and Canvas draw the rotating globe from local Natural Earth coastlines. DOM buttons handle clustered pins. The searchable index exposes the same catalog. |
-| [Guide](src/guide/) | Displays the film and location side by side, links their sources, and offers a keyboard-accessible comparison slider. |
-| [Camera](src/capture/) | Browser camera access, file selection, crop geometry, opacity comparison and clean JPEG export. |
+| [Guide](src/guide/) | Displays the film and location side by side with credits, framing instructions and sources. |
+| [Camera](src/capture/) | Uses a translucent guide to line up a live shot. Saves only the user’s photo. |
 | [Catalog](tools/catalog.mjs) | Validates individual scene files with [Zod](src/catalog/schema.ts), checks frame hashes and joins [photo credits](data-credits/) at build time. |
 | [Contributions](src/contribute/) | Uses the same scene schema in the browser to generate a file for review. |
 
