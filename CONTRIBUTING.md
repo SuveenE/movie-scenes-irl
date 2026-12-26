@@ -32,7 +32,7 @@ For a documented fan recreation, add a `recreation` object with a short `title` 
 
 Look at the full film image and location photo together. Check which way the camera faces, how foreground objects overlap the background, and where lines such as steps or rails converge. Prefer a credited view taken from the same side and height. A crop or a mirror image can hide a mismatch.
 
-For an existing pair, update [data-angles.json](data-angles.json) whenever either image changes. For a new pair, set `angle` in the scene file once reviewed. Leave it out until you have compared both images. A missing review stays out of the angle filters.
+For an existing pair, update [data-angles.json](data-angles.json) whenever either image changes. For a new pair, set `angle` in the scene file once reviewed. Leave it out until you have compared both images. The angle filters only include reviewed pairs with both images in the catalog.
 
 | Value | What visitors see | When to use it |
 | --- | --- | --- |

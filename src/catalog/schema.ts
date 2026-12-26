@@ -114,7 +114,9 @@ export function withRemoteImages(catalog: Scene[], stills: unknown, views: unkno
     if (scene.placeView) throw new Error(`Duplicate location view for ${id}`)
     scene.placeView = view
   }
-  for (const {id, frame, still, photo, placeView} of byId.values()) {
+  for (const scene of byId.values()) {
+    const {id, frame, still, photo, placeView} = scene
+    if ((!frame && !still) || (!photo && !placeView)) delete scene.angle
     if (photo && placeView) throw new Error(`${id} already has a local photo`)
     if (!still) continue
     if (frame) throw new Error(`${id} already has a local frame`)
