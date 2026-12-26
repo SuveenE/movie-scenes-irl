@@ -1,0 +1,28 @@
+{
+  "id": "lady-bird-2017",
+  "film": "Lady Bird",
+  "year": 2017,
+  "place": "J Street Bridge",
+  "city": "Sacramento",
+  "country": "United States",
+  "lat": 38.568851,
+  "lon": -121.423101,
+  "scene": "Marion’s drive",
+  "description": "Sunlight filters through trees on the approach to the bridge.",
+  "hint": "Stay on the sidewalk. Use branches in the top right to shade the lens and keep the bridge low in the distance.",
+  "source": "https://moviemaps.org/movies/3gd#glw",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/16jd.13yuq9.940.jpg",
+    "credit": "© Interactivecorp Films, LLC",
+    "alt": "Sunlight filters through trees on the approach to the bridge.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/16jd"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/199v.g19a3l.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "J Street Bridge in Sacramento.",
+    "source": "https://moviemaps.org/images/199v"
+  },
+  "imdb": "tt4925292"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "shang-chi-and-the-legend-of-the-ten-rings-2021",
+  "film": "Shang-Chi and the Legend of the Ten Rings",
+  "year": 2021,
+  "place": "Fairmont San Francisco",
+  "city": "San Francisco",
+  "country": "United States",
+  "lat": 37.792474,
+  "lon": -122.410026,
+  "scene": "The valet stand",
+  "description": "A red car pulls up outside the hotel where Shaun works.",
+  "hint": "From the public pavement, lower the camera toward knee height. Put the car to the left and lead the eye along the paving.",
+  "source": "https://moviemaps.org/movies/438#nhs",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1zue.azbr3z.940.jpg",
+    "credit": "© Marvel",
+    "alt": "A red car pulls up outside the hotel where Shaun works.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1zue"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/269l.b2ivuu.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Fairmont San Francisco in San Francisco.",
+    "source": "https://moviemaps.org/images/269l"
+  },
+  "imdb": "tt9376612"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "interstellar-2014",
+  "film": "Interstellar",
+  "year": 2014,
+  "place": "Eldhraun Lava Field",
+  "city": "Kirkjubæjarklaustur",
+  "country": "Iceland",
+  "lat": 63.677413,
+  "lon": -18.147619,
+  "scene": "Edmunds’ planet",
+  "description": "A makeshift marker stands among rocks against a pale horizon.",
+  "hint": "From an established path, lower the camera toward the foreground rocks and keep distant ridges in the top quarter. Protect the moss.",
+  "source": "https://moviemaps.org/movies/2mt#jye",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/20a1.61bk82.940.jpg",
+    "credit": "© Warner Bros. Entertainment Inc. and Paramount Pictures Corporation",
+    "alt": "A makeshift marker stands among rocks against a pale horizon.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/20a1"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1s06.cbl0uc.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Eldhraun Lava Field in Kirkjubæjarklaustur.",
+    "source": "https://moviemaps.org/images/1s06"
+  },
+  "imdb": "tt0816692"
+}

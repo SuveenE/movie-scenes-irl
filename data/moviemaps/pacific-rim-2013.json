@@ -1,0 +1,28 @@
+{
+  "id": "pacific-rim-2013",
+  "film": "Pacific Rim",
+  "year": 2013,
+  "place": "Bluffer's Park Beach",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.714784,
+  "lon": -79.225732,
+  "scene": "Returning to shore",
+  "description": "Two figures emerge from the mist on an Alaskan beach filmed in Toronto.",
+  "hint": "From dry sand, frame two small figures left of center and keep the horizon faint behind them.",
+  "source": "https://moviemaps.org/movies/17p#5vb",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/g5q.e81ass.940.jpg",
+    "credit": "© Warner Bros. Entertainment Inc. and Legendary Pictures Funding, LLC",
+    "alt": "Two figures emerge from the mist on an Alaskan beach filmed in Toronto.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/g5q"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/13ra.5c17dn.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Bluffer's Park Beach in Toronto.",
+    "source": "https://moviemaps.org/images/13ra"
+  },
+  "imdb": "tt1663662"
+}

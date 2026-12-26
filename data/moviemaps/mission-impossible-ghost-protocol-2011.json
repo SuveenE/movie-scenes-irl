@@ -1,0 +1,28 @@
+{
+  "id": "mission-impossible-ghost-protocol-2011",
+  "film": "Mission: Impossible - Ghost Protocol",
+  "year": 2011,
+  "place": "Prague Castle",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.090173,
+  "lon": 14.399159,
+  "scene": "Inside the Kremlin",
+  "description": "The camera looks down into a palace courtyard standing in for Moscow.",
+  "hint": "From the visitor courtyard, use the corner where the palace wings meet as the vanishing point.",
+  "source": "https://moviemaps.org/movies/7e#181",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/rm.a90794.940.jpg",
+    "credit": "© Paramount Pictures",
+    "alt": "The camera looks down into a palace courtyard standing in for Moscow.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/rm"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1qd.4nw3s5.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Prague Castle in Prague.",
+    "source": "https://moviemaps.org/images/1qd"
+  },
+  "imdb": "tt1229238"
+}

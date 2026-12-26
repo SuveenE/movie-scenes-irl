@@ -1,0 +1,29 @@
+{
+  "id": "rogue-one-a-star-wars-story-2016",
+  "film": "Rogue One: A Star Wars Story",
+  "year": 2016,
+  "place": "Canary Wharf Underground Station",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.503496,
+  "lon": -0.0187,
+  "scene": "Inside the Citadel",
+  "description": "The disguised rebels enter the station on Scarif beneath a maze of grey beams.",
+  "hint": "From an upper concourse, put a concrete pier just left of center and let the escalator run diagonally behind it.",
+  "source": "https://moviemaps.org/movies/30h#d4k",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/qm8.edf7b2.940.jpg",
+    "credit": "© Lucasfilm Ltd.",
+    "alt": "The disguised rebels enter the station on Scarif beneath a maze of grey beams.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/qm8"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/18t0.9uygmd.940.jpg",
+    "credit": "(CC BY) Andrew Hitchcock",
+    "alt": "Canary Wharf Underground Station in London.",
+    "source": "https://moviemaps.org/images/18t0"
+  },
+  "imdb": "tt3748528",
+  "filesOnly": true
+}

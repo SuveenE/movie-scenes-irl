@@ -1,0 +1,30 @@
+{
+  "id": "beverly-hills-cop-1984",
+  "film": "Beverly Hills Cop",
+  "year": 1984,
+  "place": "Beverly Hills City Hall",
+  "city": "Beverly Hills",
+  "country": "United States",
+  "lat": 34.072927,
+  "lon": -118.400427,
+  "scene": "Outside police headquarters",
+  "description": "Patrol cars line the curb beside the building used as police headquarters.",
+  "hint": "From the public sidewalk, use the curb as a diagonal and leave room for the trees above parked vehicles.",
+  "source": "https://moviemaps.org/movies/nx#hzt",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1iho.1lcg7s.940.jpg",
+    "credit": "© Paramount Pictures Corporation",
+    "alt": "Patrol cars line the curb beside the building used as police headquarters.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1iho"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Beverly_Hills_City_Hall%2C_LA%2C_CA%2C_jjron_21.03.2012.jpg/960px-Beverly_Hills_City_Hall%2C_LA%2C_CA%2C_jjron_21.03.2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Beverly_Hills_City_Hall,_LA,_CA,_jjron_21.03.2012.jpg",
+    "credit": "jjron · GFDL 1.2",
+    "alt": "Beverly Hills City Hall in United States.",
+    "license": "GFDL 1.2",
+    "licenseUrl": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+  },
+  "imdb": "tt0086960"
+}

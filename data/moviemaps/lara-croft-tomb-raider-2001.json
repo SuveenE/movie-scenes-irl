@@ -1,0 +1,28 @@
+{
+  "id": "lara-croft-tomb-raider-2001",
+  "film": "Lara Croft: Tomb Raider",
+  "year": 2001,
+  "place": "Ta Prohm",
+  "city": "Siem Reap",
+  "country": "Cambodia",
+  "lat": 13.434823,
+  "lon": 103.889398,
+  "scene": "Entering the temple",
+  "description": "A vehicle pulls up beside the root-covered stone walls of the temple.",
+  "hint": "From a marked walkway, place a large tree trunk along the right edge and the carved doorway just left of center.",
+  "source": "https://moviemaps.org/movies/md#l8c",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1oeu.8ff1ck.940.jpg",
+    "credit": "© KFP Produktions GMBH & Co. KG",
+    "alt": "A vehicle pulls up beside the root-covered stone walls of the temple.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1oeu"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1y6v.fqzon5.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Ta Prohm in Siem Reap.",
+    "source": "https://moviemaps.org/images/1y6v"
+  },
+  "imdb": "tt0146316"
+}

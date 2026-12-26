@@ -1,0 +1,28 @@
+{
+  "id": "breakfast-at-tiffanys-1961",
+  "film": "Breakfast at Tiffany's",
+  "year": 1961,
+  "place": "New York Public Library",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.753178,
+  "lon": -73.982255,
+  "scene": "Outside the library",
+  "description": "Holly and Paul appear among pedestrians and taxis outside the library.",
+  "hint": "From the opposite sidewalk, zoom in until the entrance fills the background. Wait for a taxi to cross the frame.",
+  "source": "https://moviemaps.org/movies/7r#2yb",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/j5u.cyb2rg.940.jpg",
+    "credit": "© Paramount Pictures",
+    "alt": "Holly and Paul appear among pedestrians and taxis outside the library.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/j5u"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/27vq.dts1d2.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "New York Public Library in New York.",
+    "source": "https://moviemaps.org/images/27vq"
+  },
+  "imdb": "tt0054698"
+}

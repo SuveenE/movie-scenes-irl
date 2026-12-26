@@ -1,0 +1,28 @@
+{
+  "id": "ghostbusters-ii-1989",
+  "film": "Ghostbusters II",
+  "year": 1989,
+  "place": "Washington Square Park",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.730804,
+  "lon": -73.997468,
+  "scene": "Panic in the park",
+  "description": "A crowd rushes past a yellow taxi near Washington Square Park.",
+  "hint": "From the park edge, shoot across a row of people with a bright car behind them. Use a slower shutter to blur the movement.",
+  "source": "https://moviemaps.org/movies/oo#bog",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/sr9.43n90z.940.jpg",
+    "credit": "© Columbia Pictures Industries, Inc.",
+    "alt": "A crowd rushes past a yellow taxi near Washington Square Park.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/sr9"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/b8b.5rvp07.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Washington Square Park in New York.",
+    "source": "https://moviemaps.org/images/b8b"
+  },
+  "imdb": "tt0097428"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "resident-evil-afterlife-2010",
+  "film": "Resident Evil: Afterlife",
+  "year": 2010,
+  "place": "Oshawa Executive Airport",
+  "city": "Oshawa",
+  "country": "Canada",
+  "lat": 43.922008,
+  "lon": -78.895228,
+  "scene": "A field of planes",
+  "description": "A small plane crosses an open field beneath dark clouds.",
+  "hint": "From a permitted public viewpoint outside the airport, keep the grass in the lower half and the distant treeline level. Never enter the airfield.",
+  "source": "https://moviemaps.org/movies/47l#l1v",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1vcp.dq90f.940.jpg",
+    "credit": "© Davis Films/Impact Pictures Inc./Constantin Film International GmbH",
+    "alt": "A small plane crosses an open field beneath dark clouds.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1vcp"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1173.4dlk5w.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Oshawa Executive Airport in Oshawa.",
+    "source": "https://moviemaps.org/images/1173"
+  },
+  "imdb": "tt1220634",
+  "filesOnly": true
+}

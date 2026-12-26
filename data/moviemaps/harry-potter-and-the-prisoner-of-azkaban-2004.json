@@ -1,0 +1,28 @@
+{
+  "id": "harry-potter-and-the-prisoner-of-azkaban-2004",
+  "film": "Harry Potter and the Prisoner of Azkaban",
+  "year": 2004,
+  "place": "Lambeth Bridge",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.494542,
+  "lon": -0.123135,
+  "scene": "The Knight Bus",
+  "description": "The blue bus rushes across Lambeth Bridge at night.",
+  "hint": "From a public footpath, use the lamps to trace the crossing. Leave room on the right for a passing bus.",
+  "source": "https://moviemaps.org/movies/3a#8p7",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/otg.5qx162.940.jpg",
+    "credit": "© P of A Productions Limited",
+    "alt": "The blue bus rushes across Lambeth Bridge at night.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/otg"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1jdq.d5o65.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Lambeth Bridge in London.",
+    "source": "https://moviemaps.org/images/1jdq"
+  },
+  "imdb": "tt0304141"
+}

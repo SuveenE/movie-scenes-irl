@@ -1,0 +1,31 @@
+{
+  "id": "star-wars-episode-iii-revenge-of-the-sith-2005",
+  "film": "Star Wars: Episode III - Revenge of the Sith",
+  "year": 2005,
+  "place": "Chott el Djerid",
+  "city": "Nefta",
+  "country": "Tunisia",
+  "lat": 33.8428,
+  "lon": 7.778979,
+  "scene": "Returning to Tatooine",
+  "description": "Obi-Wan arrives on the flat horizon at dusk with Luke.",
+  "hint": "From an established viewpoint, frame a figure left of center and expose for the sunset. The moisture vaporators were added for the film.",
+  "source": "https://moviemaps.org/movies/18x#6n5",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/fxd.51lhg2.940.jpg",
+    "credit": "© Lucasfilm Ltd.",
+    "alt": "Obi-Wan arrives on the flat horizon at dusk with Luke.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/fxd"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chott_Djerid_003.jpg/960px-Chott_Djerid_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Chott_Djerid_003.jpg",
+    "credit": "Kais photographies",
+    "alt": "شط الجريد‎ (Chott el Djerid) in Tunisia.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "imdb": "tt0121766",
+  "filesOnly": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "captain-marvel-2019",
+  "film": "Captain Marvel",
+  "year": 2019,
+  "place": "Civic Center / Grand Park Station",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.055512,
+  "lon": -118.245231,
+  "scene": "Out of the subway",
+  "description": "Vers emerges beneath the metal canopy of a Los Angeles subway entrance.",
+  "hint": "Stand clear of foot traffic and center the canopy’s spine, with its curved rim stretching to both corners.",
+  "source": "https://moviemaps.org/movies/3jj#j4l",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1gg7.688eo1.940.jpg",
+    "credit": "© Marvel",
+    "alt": "Vers emerges beneath the metal canopy of a Los Angeles subway entrance.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1gg7"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2628.cxwsra.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Civic Center / Grand Park Station in Los Angeles.",
+    "source": "https://moviemaps.org/images/2628"
+  },
+  "imdb": "tt4154664",
+  "filesOnly": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "deadpool-2-2018",
+  "film": "Deadpool 2",
+  "year": 2018,
+  "place": "Hatley Castle",
+  "city": "Colwood",
+  "country": "Canada",
+  "lat": 48.434337,
+  "lon": -123.472686,
+  "scene": "Back to Xavier’s school",
+  "description": "Colossus hauls a bag toward the castle between flower-lined balustrades.",
+  "hint": "When the gardens are open, center the tower between the stone rails and keep flowers at both edges.",
+  "source": "https://moviemaps.org/movies/39a#elk",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1ce7.fwjhw3.940.jpg",
+    "credit": "© Twentieth Century Fox Film Corporation and TSG Entertainment Finance LLC",
+    "alt": "Colossus hauls a bag toward the castle between flower-lined balustrades.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1ce7"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/bvd.657tds.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Hatley Castle in Victoria.",
+    "source": "https://moviemaps.org/images/bvd"
+  },
+  "imdb": "tt5463162"
+}

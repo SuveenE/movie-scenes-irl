@@ -1,0 +1,31 @@
+{
+  "id": "terminator-dark-fate-2019",
+  "film": "Terminator: Dark Fate",
+  "year": 2019,
+  "place": "Aldeadávila Dam",
+  "city": "Aldeadávila de la Ribera",
+  "country": "Spain",
+  "lat": 41.211688,
+  "lon": -6.685834,
+  "scene": "Over the dam",
+  "description": "A line of lights traces the top of the dam across a dark gorge.",
+  "hint": "From a signed public overlook, frame the waterworks between the two walls of the gorge in daylight.",
+  "source": "https://moviemaps.org/movies/4er#n3z",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/21fu.anffco.940.jpg",
+    "credit": "© Skydance Productions, LLC.",
+    "alt": "A line of lights traces the top of the dam across a dark gorge.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/21fu"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Presa_de_Aldeadavila.jpg/960px-Presa_de_Aldeadavila.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Presa_de_Aldeadavila.jpg",
+    "credit": "JaBTy",
+    "alt": "Aldeadávila Dam in Spain.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "imdb": "tt6450804",
+  "filesOnly": true
+}

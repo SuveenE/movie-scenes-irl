@@ -1,0 +1,30 @@
+{
+  "id": "notting-hill-1999",
+  "film": "Notting Hill",
+  "year": 1999,
+  "place": "Kenwood House",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.571448,
+  "lon": -0.167428,
+  "scene": "Walking onto the set",
+  "description": "William approaches along a shaded path beside a bright green lawn.",
+  "hint": "On a public path, use trees to frame both sides and place the walker against the light beyond.",
+  "source": "https://moviemaps.org/movies/u#awo",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1qmm.2sfivb.940.jpg",
+    "credit": "© PolyGram Filmed Entertainment",
+    "alt": "William approaches along a shaded path beside a bright green lawn.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1qmm"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Kenwood_House_2.jpg/960px-Kenwood_House_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Kenwood_House_2.jpg",
+    "credit": "MrsEllacott",
+    "alt": "Kenwood House in United Kingdom.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "imdb": "tt0125439"
+}

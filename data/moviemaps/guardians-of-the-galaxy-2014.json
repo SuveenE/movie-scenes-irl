@@ -1,0 +1,28 @@
+{
+  "id": "guardians-of-the-galaxy-2014",
+  "film": "Guardians of the Galaxy",
+  "year": 2014,
+  "place": "Millennium Bridge",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.509529,
+  "lon": -0.098543,
+  "scene": "Attack on Xandar",
+  "description": "The footbridge cuts diagonally across the sky as the city comes under attack.",
+  "hint": "From the riverside path, aim upward so the bridge deck climbs from the lower left to the upper right.",
+  "source": "https://moviemaps.org/movies/182#5y4",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/kby.664u3m.940.jpg",
+    "credit": "© Marvel",
+    "alt": "The footbridge cuts diagonally across the sky as the city comes under attack.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/kby"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/db9.7efkf8.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Millennium Bridge in London.",
+    "source": "https://moviemaps.org/images/db9"
+  },
+  "imdb": "tt2015381"
+}

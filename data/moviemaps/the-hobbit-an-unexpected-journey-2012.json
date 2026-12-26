@@ -1,0 +1,28 @@
+{
+  "id": "the-hobbit-an-unexpected-journey-2012",
+  "film": "The Hobbit: An Unexpected Journey",
+  "year": 2012,
+  "place": "Hobbiton",
+  "city": "Matamata",
+  "country": "New Zealand",
+  "lat": -37.859019,
+  "lon": 175.680272,
+  "scene": "The hill above Hobbiton",
+  "description": "The round doors of Hobbiton climb a grassy hill crowned by a tree.",
+  "hint": "On the guided path, frame the whole hillside between two trees. Keep the hilltop tree above the center.",
+  "source": "https://moviemaps.org/movies/a4#1ae",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3rf.4cojiy.940.jpg",
+    "credit": "© Warner Bros. Pictures",
+    "alt": "The round doors of Hobbiton climb a grassy hill crowned by a tree.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/3rf"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3fm.7yg5lc.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Hobbiton in Matamata.",
+    "source": "https://moviemaps.org/images/3fm"
+  },
+  "imdb": "tt0903624"
+}

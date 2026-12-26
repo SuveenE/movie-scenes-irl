@@ -1,0 +1,28 @@
+{
+  "id": "avengers-endgame-2019",
+  "film": "Avengers: Endgame",
+  "year": 2019,
+  "place": "Cone Street Northwest & Williams Street Northwest",
+  "city": "Atlanta",
+  "country": "United States",
+  "lat": 33.758285,
+  "lon": -84.389517,
+  "scene": "Back in 2012",
+  "description": "The team arrives amid overturned vehicles in a New York street recreated in Atlanta.",
+  "hint": "From the sidewalk, frame the gap between buildings behind the traffic signal. Keep the crossing clear.",
+  "source": "https://moviemaps.org/movies/3z5#jw9",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1hip.7oe60z.940.jpg",
+    "credit": "© Marvel",
+    "alt": "The team arrives amid overturned vehicles in a New York street recreated in Atlanta.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1hip"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2b1w.42op1p.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Cone Street Northwest & Williams Street Northwest in Atlanta.",
+    "source": "https://moviemaps.org/images/2b1w"
+  },
+  "imdb": "tt4154796"
+}

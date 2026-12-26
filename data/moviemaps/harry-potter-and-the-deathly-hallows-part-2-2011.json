@@ -1,0 +1,30 @@
+{
+  "id": "harry-potter-and-the-deathly-hallows-part-2-2011",
+  "film": "Harry Potter and the Deathly Hallows: Part 2",
+  "year": 2011,
+  "place": "Freshwater West (Pembrokeshire Coast National Park)",
+  "city": "Pembrokeshire",
+  "country": "United Kingdom",
+  "lat": 51.657145,
+  "lon": -5.063184,
+  "scene": "At Shell Cottage",
+  "description": "Harry studies a shard of mirror beside Dobby’s grave among the dunes.",
+  "hint": "From a beach path, frame a pair of hands at the bottom right with the dune grass beyond. The cottage was a set.",
+  "source": "https://moviemaps.org/movies/1lp#8i3",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/ojk.773i13.940.jpg",
+    "credit": "© Warner Bros. Entertainment Inc.",
+    "alt": "Harry studies a shard of mirror beside Dobby’s grave among the dunes.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/ojk"
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Freshwater_West_Bay_-_geograph.org.uk_-_776983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Freshwater_West_Bay_-_geograph.org.uk_-_776983.jpg",
+    "credit": "John Firth",
+    "alt": "Freshwater West (Pembrokeshire Coast National Park) in United Kingdom.",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "imdb": "tt1201607"
+}

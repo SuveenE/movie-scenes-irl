@@ -1,0 +1,29 @@
+{
+  "id": "the-incredible-hulk-2008",
+  "film": "The Incredible Hulk",
+  "year": 2008,
+  "place": "Cherry Street Strauss Trunnion Bascule Bridge",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.641309,
+  "lon": -79.349078,
+  "scene": "In the rain",
+  "description": "Headlights catch a lone figure crossing the bridge on foot.",
+  "hint": "From the pedestrian path at dusk, expose for the lights and put a friend in silhouette on the left.",
+  "source": "https://moviemaps.org/movies/39n#equ",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1y3o.5ii3ts.940.jpg",
+    "credit": "© MVL Film Finance LLC.",
+    "alt": "Headlights catch a lone figure crossing the bridge on foot.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1y3o"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/zau.49ov11.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Cherry Street Strauss Trunnion Bascule Bridge in Toronto.",
+    "source": "https://moviemaps.org/images/zau"
+  },
+  "imdb": "tt0800080",
+  "filesOnly": true
+}

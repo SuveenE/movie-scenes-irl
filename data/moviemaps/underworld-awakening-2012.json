@@ -1,0 +1,29 @@
+{
+  "id": "underworld-awakening-2012",
+  "film": "Underworld: Awakening",
+  "year": 2012,
+  "place": "W.A.C. Bennett Library",
+  "city": "Burnaby",
+  "country": "Canada",
+  "lat": 49.279628,
+  "lon": -122.918741,
+  "scene": "Above the service lane",
+  "description": "A dark figure plunges toward a lane marked with bright arrows.",
+  "hint": "From a public elevated walkway, point the lens straight down at the pavement. Leave the stunt out of the recreation.",
+  "source": "https://moviemaps.org/movies/al#1gq",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/57l.bxjif4.940.jpg",
+    "credit": "© Lakeshore Entertainment",
+    "alt": "A dark figure plunges toward a lane marked with bright arrows.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/57l"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/12t.mumow.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "W.A.C. Bennett Library in Burnaby.",
+    "source": "https://moviemaps.org/images/12t"
+  },
+  "imdb": "tt1496025",
+  "filesOnly": true
+}

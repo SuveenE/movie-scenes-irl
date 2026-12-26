@@ -1,0 +1,28 @@
+{
+  "id": "iron-man-2-2010",
+  "film": "Iron Man 2",
+  "year": 2010,
+  "place": "Munger Research Center",
+  "city": "San Marino",
+  "country": "United States",
+  "lat": 34.128517,
+  "lon": -118.111937,
+  "scene": "The awards ceremony",
+  "description": "Tony and Rhodey stand in a row beside a speaker at the awards ceremony.",
+  "hint": "Face along a line of people at a shallow angle with the closest person on the left and the speaker on the right.",
+  "source": "https://moviemaps.org/movies/jn#2l5",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/5jc.78tkku.940.jpg",
+    "credit": "© Marvel",
+    "alt": "Tony and Rhodey stand in a row beside a speaker at the awards ceremony.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/5jc"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/25y5.9uoe0a.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Munger Research Center in San Marino.",
+    "source": "https://moviemaps.org/images/25y5"
+  },
+  "imdb": "tt1228705"
+}

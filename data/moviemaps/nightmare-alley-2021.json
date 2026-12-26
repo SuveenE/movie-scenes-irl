@@ -1,0 +1,28 @@
+{
+  "id": "nightmare-alley-2021",
+  "film": "Nightmare Alley",
+  "year": 2021,
+  "place": "Parkwood Estate & Gardens",
+  "city": "Oshawa",
+  "country": "Canada",
+  "lat": 43.904027,
+  "lon": -78.868243,
+  "scene": "The Grindle estate",
+  "description": "Figures climb snowy stairs below the stately home.",
+  "hint": "During public hours, stand below the stairs and turn until the stone railing leads up toward the house on the right.",
+  "source": "https://moviemaps.org/movies/4nj#nxu",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/25ow.45gdb2.940.jpg",
+    "credit": "© 20th Century Studios and TSG Entertainment Finance LLC",
+    "alt": "Figures climb snowy stairs below the stately home.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/25ow"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/117c.y0pog.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Parkwood Estate & Gardens in Oshawa.",
+    "source": "https://moviemaps.org/images/117c"
+  },
+  "imdb": "tt7740496"
+}

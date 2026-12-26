@@ -1,0 +1,28 @@
+{
+  "id": "parallel-mothers-2021",
+  "film": "Parallel Mothers",
+  "year": 2021,
+  "place": "URSO Hotel & Spa",
+  "city": "Madrid",
+  "country": "Spain",
+  "lat": 40.426914,
+  "lon": -3.698202,
+  "scene": "Arturo’s hotel",
+  "description": "Balconies run along the pale exterior of Arturo’s hotel.",
+  "hint": "From the pavement, aim up at an angle and zoom in until three rows of windows fill the shot.",
+  "source": "https://moviemaps.org/movies/4o0#o0p",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/224t.87xv44.940.jpg",
+    "credit": "© Remotamente Films AIE & El Deseo DA S.L.U.",
+    "alt": "Balconies run along the pale exterior of Arturo’s hotel.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/224t"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/27gr.eycodw.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "URSO Hotel & Spa in Madrid.",
+    "source": "https://moviemaps.org/images/27gr"
+  },
+  "imdb": "tt12618926"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "dune-part-two-2024",
+  "film": "Dune: Part Two",
+  "year": 2024,
+  "place": "Memoriale Brion",
+  "city": "Altivole",
+  "country": "Italy",
+  "lat": 45.751143,
+  "lon": 11.913711,
+  "scene": "House Corrino",
+  "description": "Two members of the imperial household face each other against sunlit greenery.",
+  "hint": "From a public garden path, keep one shoulder soft in the left foreground and focus on the second profile.",
+  "source": "https://moviemaps.org/movies/4x4#pic",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2alu.eixonw.940.jpg",
+    "credit": "© Legendary",
+    "alt": "Two members of the imperial household face each other against sunlit greenery.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/2alu"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/31_Tomba_Brion_-_San_Vito_d%27Altivole%2C_Treviso%2C_Italy_-_Carlo_Scarpa-FPPL3028.jpg/960px-31_Tomba_Brion_-_San_Vito_d%27Altivole%2C_Treviso%2C_Italy_-_Carlo_Scarpa-FPPL3028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:31_Tomba_Brion_-_San_Vito_d%27Altivole,_Treviso,_Italy_-_Carlo_Scarpa-FPPL3028.jpg",
+    "credit": "Filippo Poli",
+    "alt": "Memoriale Brion in Italy.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "imdb": "tt15239678"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "national-lampoons-european-vacation-1985",
+  "film": "National Lampoon's European Vacation",
+  "year": 1985,
+  "place": "Eiffel Tower",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.858296,
+  "lon": 2.294521,
+  "scene": "A Paris stop",
+  "description": "The Griswolds look up at the Eiffel Tower together.",
+  "hint": "Stand behind four people on the Champ de Mars. Frame their heads against the first level of the tower.",
+  "source": "https://moviemaps.org/movies/3m1#k8n",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1v9n.8d52a1.940.jpg",
+    "credit": "© Warner Bros. Inc.",
+    "alt": "The Griswolds look up at the Eiffel Tower together.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1v9n"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg/960px-Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg",
+    "credit": "Benh LIEU SONG · Public domain",
+    "alt": "Eiffel Tower in France."
+  },
+  "imdb": "tt0089670"
+}

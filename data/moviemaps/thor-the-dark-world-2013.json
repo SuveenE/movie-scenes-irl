@@ -1,0 +1,28 @@
+{
+  "id": "thor-the-dark-world-2013",
+  "film": "Thor: The Dark World",
+  "year": 2013,
+  "place": "Old Royal Naval College",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.483279,
+  "lon": -0.005582,
+  "scene": "The battle in Greenwich",
+  "description": "The college courts form a grid beneath the camera during the battle.",
+  "hint": "For a ground-level version, align the grass quadrangle between the matching colonnades.",
+  "source": "https://moviemaps.org/movies/wi#4xb",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/7s6.ccr80e.940.jpg",
+    "credit": "© Marvel",
+    "alt": "The college courts form a grid beneath the camera during the battle.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/7s6"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3u2.drkdld.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Old Royal Naval College in London.",
+    "source": "https://moviemaps.org/images/3u2"
+  },
+  "imdb": "tt1981115"
+}

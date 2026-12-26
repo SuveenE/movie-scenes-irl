@@ -1,0 +1,28 @@
+{
+  "id": "spider-man-homecoming-2017",
+  "film": "Spider-Man: Homecoming",
+  "year": 2017,
+  "place": "Park Drive Bridge",
+  "city": "Atlanta",
+  "country": "United States",
+  "lat": 33.786228,
+  "lon": -84.371148,
+  "scene": "Below the bridge",
+  "description": "A van sits in the shadows beneath the arch of a bridge at night.",
+  "hint": "Use the park path to place the arch on the left and let the railing descend toward the right.",
+  "source": "https://moviemaps.org/movies/39m#eq5",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/148d.dcrei4.940.jpg",
+    "credit": "© Columbia Pictures Industries, Inc. and LSC Film Corporation",
+    "alt": "A van sits in the shadows beneath the arch of a bridge at night.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/148d"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2b2a.dn6nck.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Park Drive Bridge in Atlanta.",
+    "source": "https://moviemaps.org/images/2b2a"
+  },
+  "imdb": "tt2250912"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "star-wars-the-force-awakens-2015",
+  "film": "Star Wars: The Force Awakens",
+  "year": 2015,
+  "place": "Skellig Michael",
+  "city": "County Kerry",
+  "country": "Ireland",
+  "lat": 51.770758,
+  "lon": -10.540368,
+  "scene": "Finding Luke",
+  "description": "A craggy island rises above the sea at the end of Rey’s search.",
+  "hint": "From an authorized boat trip, keep the horizon low and the taller island right of center.",
+  "source": "https://moviemaps.org/movies/190#6rx",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/ksl.e3zyku.940.jpg",
+    "credit": "© Lucasfilm Ltd.",
+    "alt": "A craggy island rises above the sea at the end of Rey’s search.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/ksl"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Skellig_Michael03%28js%29.jpg/960px-Skellig_Michael03%28js%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Skellig_Michael03(js).jpg",
+    "credit": "Jerzy Strzelecki",
+    "alt": "Skellig Michael in Ireland.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "imdb": "tt2488496"
+}

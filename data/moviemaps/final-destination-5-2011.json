@@ -1,0 +1,28 @@
+{
+  "id": "final-destination-5-2011",
+  "film": "Final Destination 5",
+  "year": 2011,
+  "place": "Lions Gate Bridge",
+  "city": "West Vancouver",
+  "country": "Canada",
+  "lat": 49.315284,
+  "lon": -123.138873,
+  "scene": "On the suspension bridge",
+  "description": "The roadway rises between dense trees before the bridge disaster.",
+  "hint": "From a pedestrian viewpoint, align the distant rise with the middle of the frame. Keep off the road and avoid filming while driving.",
+  "source": "https://moviemaps.org/movies/e2#1tv",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/4bd.5gyvdl.940.jpg",
+    "credit": "© New Line Cinema",
+    "alt": "The roadway rises between dense trees before the bridge disaster.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/4bd"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/10xh.5hwq3p.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Lions Gate Bridge in West Vancouver.",
+    "source": "https://moviemaps.org/images/10xh"
+  },
+  "imdb": "tt1622979"
+}

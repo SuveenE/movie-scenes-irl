@@ -1,0 +1,30 @@
+{
+  "id": "la-la-land-2016",
+  "film": "La La Land",
+  "year": 2016,
+  "place": "Chateau Marmont",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.098254,
+  "lon": -118.368453,
+  "scene": "Mia’s new address",
+  "description": "A billboard and a palm flank the hotel that plays Mia’s home years later.",
+  "hint": "From a public sidewalk across Sunset Boulevard, look up at the hotel and leave a slice of street along the bottom.",
+  "source": "https://moviemaps.org/movies/314#d61",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1fws.de1412.940.jpg",
+    "credit": "© Summit Entertainment, LLC",
+    "alt": "A billboard and a palm flank the hotel that plays Mia’s home years later.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1fws"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Chateau_Marmont_West_Hollywood_%2851017770156%29.jpg/960px-Chateau_Marmont_West_Hollywood_%2851017770156%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Chateau_Marmont_West_Hollywood_(51017770156).jpg",
+    "credit": "Tony Mariotti from Los Angeles, United States",
+    "alt": "Chateau Marmont in United States.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "imdb": "tt3783958"
+}

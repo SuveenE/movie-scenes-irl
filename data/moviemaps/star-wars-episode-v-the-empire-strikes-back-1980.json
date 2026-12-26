@@ -1,0 +1,31 @@
+{
+  "id": "star-wars-episode-v-the-empire-strikes-back-1980",
+  "film": "Star Wars: Episode V - The Empire Strikes Back",
+  "year": 1980,
+  "place": "Hardangerjøkulen Glacier",
+  "city": "Finse",
+  "country": "Norway",
+  "lat": 60.56882,
+  "lon": 7.467155,
+  "scene": "The ice of Hoth",
+  "description": "A dark probe droid hovers over snow on Hoth.",
+  "hint": "Stay in the village and zoom toward the ice. Place a dark object in the lower right to mimic the droid against white snow.",
+  "source": "https://moviemaps.org/movies/18y#6l1",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/g1s.fgit4r.940.jpg",
+    "credit": "© Lucasfilm Ltd.",
+    "alt": "A dark probe droid hovers over snow on Hoth.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/g1s"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Hardanger_Glacier_aerial.jpg/960px-Hardanger_Glacier_aerial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Hardanger_Glacier_aerial.jpg",
+    "credit": "kallerna",
+    "alt": "Hardangerjøkulen Glacier in Norway.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "imdb": "tt0080684",
+  "filesOnly": true
+}

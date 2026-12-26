@@ -1,0 +1,31 @@
+{
+  "id": "the-neon-demon-2016",
+  "film": "The Neon Demon",
+  "year": 2016,
+  "place": "Hollywood Forever Cemetery",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.089034,
+  "lon": -118.318893,
+  "scene": "At the mortuary",
+  "description": "A bright path beyond a dark entrance frames a distant figure.",
+  "hint": "In an accessible building with permission, frame a path through a doorway and expose for the trees outside.",
+  "source": "https://moviemaps.org/movies/1hl#izi",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1jim.c3o4tv.940.jpg",
+    "credit": "© Space Rocket, Gaumont, Wild Bunch",
+    "alt": "A bright path beyond a dark entrance frames a distant figure.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1jim"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Hollywood_Forever_Cemetery_Entrance_2026_02.jpg/960px-Hollywood_Forever_Cemetery_Entrance_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Hollywood_Forever_Cemetery_Entrance_2026_02.jpg",
+    "credit": "SDudley",
+    "alt": "Hollywood Forever Cemetery in United States.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "imdb": "tt1974419",
+  "filesOnly": true
+}

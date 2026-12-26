@@ -1,0 +1,30 @@
+{
+  "id": "back-to-the-future-part-iii-1990",
+  "film": "Back to the Future Part III",
+  "year": 1990,
+  "place": "Courthouse Square",
+  "city": "Universal City",
+  "country": "United States",
+  "lat": 34.14136,
+  "lon": -118.349772,
+  "scene": "Back in Hill Valley",
+  "description": "Marty catches up with Doc in the square at night.",
+  "hint": "The square is on a studio backlot. During a permitted tour, line up the two figures closely with street lights receding behind them.",
+  "source": "https://moviemaps.org/movies/1at#775",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/k8o.12rou0.940.jpg",
+    "credit": "© Universal City Studios, Inc. & U-Drive Productions, Inc.",
+    "alt": "Marty catches up with Doc in the square at night.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/k8o"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Universal_Studios_Lot_%282%29.jpg/960px-Universal_Studios_Lot_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Universal_Studios_Lot_(2).jpg",
+    "credit": "R.A. Perquin",
+    "alt": "Courthouse Square in United States.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "imdb": "tt0099088"
+}

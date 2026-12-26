@@ -1,0 +1,29 @@
+{
+  "id": "godzilla-2014",
+  "film": "Godzilla",
+  "year": 2014,
+  "place": "Vancouver Convention Centre",
+  "city": "Vancouver",
+  "country": "Canada",
+  "lat": 49.289141,
+  "lon": -123.116459,
+  "scene": "The airport attack",
+  "description": "Flames light up the glass wall of a Honolulu terminal recreated in Vancouver.",
+  "hint": "From the public promenade, keep the glass wall level and frame the reflections between its vertical supports.",
+  "source": "https://moviemaps.org/movies/pc#388",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/9i8.6gqnqj.940.jpg",
+    "credit": "© Warner Bros. Entertainment Inc.",
+    "alt": "Flames light up the glass wall of a Honolulu terminal recreated in Vancouver.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/9i8"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2ux.1mv45o.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Vancouver Convention Centre in Vancouver.",
+    "source": "https://moviemaps.org/images/2ux"
+  },
+  "imdb": "tt0831387",
+  "filesOnly": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "eastern-promises-2007",
+  "film": "Eastern Promises",
+  "year": 2007,
+  "place": "Farmiloe Building",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.520765,
+  "lon": -0.101269,
+  "scene": "Outside the restaurant",
+  "description": "A line of red brick buildings recedes along the road outside the restaurant.",
+  "hint": "Follow the pavement with your lens at chest height, keeping the curb low on the left.",
+  "source": "https://moviemaps.org/movies/19s#8ty",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1m4h.6mo9ce.940.jpg",
+    "credit": "© Eastern Promises Film Limited / Eastern Promises Film Productions Inc.",
+    "alt": "A line of red brick buildings recedes along the road outside the restaurant.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1m4h"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1jak.7zrhda.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Farmiloe Building in London.",
+    "source": "https://moviemaps.org/images/1jak"
+  },
+  "imdb": "tt0765443"
+}

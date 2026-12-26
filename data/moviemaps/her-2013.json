@@ -1,0 +1,30 @@
+{
+  "id": "her-2013",
+  "film": "Her",
+  "year": 2013,
+  "place": "Santa Monica Pier",
+  "city": "Santa Monica",
+  "country": "United States",
+  "lat": 34.009471,
+  "lon": -118.497322,
+  "scene": "At the fair",
+  "description": "Theodore closes his eyes as Samantha leads him through the fair.",
+  "hint": "Stand facing a friend by the game booths and frame just below the shoulders. Keep the prizes soft behind them.",
+  "source": "https://moviemaps.org/movies/1mg#cjh",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1exq.fv72iw.940.jpg",
+    "credit": "© Untitled Rick Howard Company LLC",
+    "alt": "Theodore closes his eyes as Samantha leads him through the fair.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1exq"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Santa_monica_pier_entrance_evening.jpg/960px-Santa_monica_pier_entrance_evening.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_monica_pier_entrance_evening.jpg",
+    "credit": "web4camguy",
+    "alt": "Santa Monica Pier in United States.",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "imdb": "tt1798709"
+}

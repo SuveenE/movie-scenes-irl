@@ -1,0 +1,28 @@
+{
+  "id": "sherlock-holmes-a-game-of-shadows-2011",
+  "film": "Sherlock Holmes: A Game of Shadows",
+  "year": 2011,
+  "place": "Old Royal Naval College",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.483279,
+  "lon": -0.005582,
+  "scene": "A London pursuit",
+  "description": "A woman in a dark hat moves through a street crowded with people in period clothing.",
+  "hint": "Face down the colonnade and place the subject in the center at eye level. Let the pillars blur behind them.",
+  "source": "https://moviemaps.org/movies/19u#6rb",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1pgw.f5jcl3.940.jpg",
+    "credit": "© Warner Bros. Entertainment Inc.",
+    "alt": "A woman in a dark hat moves through a street crowded with people in period clothing.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1pgw"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3u2.drkdld.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Old Royal Naval College in London.",
+    "source": "https://moviemaps.org/images/3u2"
+  },
+  "imdb": "tt1515091"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "10-things-i-hate-about-you-1999",
+  "film": "10 Things I Hate About You",
+  "year": 1999,
+  "place": "The Heritage Building",
+  "city": "Tacoma",
+  "country": "United States",
+  "lat": 47.252561,
+  "lon": -122.439605,
+  "scene": "Outside the record shop",
+  "description": "Patrick waits beside a car outside the music shop.",
+  "hint": "Shoot parallel to the shop windows, with a person slightly right of center and the doorway behind their left shoulder.",
+  "source": "https://moviemaps.org/movies/7#vf",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/fj6.dh1ozs.940.jpg",
+    "credit": "© Touchstone Pictures",
+    "alt": "Patrick waits beside a car outside the music shop.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/fj6"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/wsd.fzhjkg.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "The Heritage Building in Tacoma.",
+    "source": "https://moviemaps.org/images/wsd"
+  },
+  "imdb": "tt0147800"
+}

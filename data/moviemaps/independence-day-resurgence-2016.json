@@ -1,0 +1,30 @@
+{
+  "id": "independence-day-resurgence-2016",
+  "film": "Independence Day: Resurgence",
+  "year": 2016,
+  "place": "Bonneville Salt Flats",
+  "city": "Wendover",
+  "country": "United States",
+  "lat": 40.789404,
+  "lon": -113.850311,
+  "scene": "Across the salt",
+  "description": "A yellow bus crosses a huge expanse of pale salt beneath a distant mountain range.",
+  "hint": "From the public viewing area, keep the rocky horizon high and look for one small object against the open ground.",
+  "source": "https://moviemaps.org/movies/270#9z3",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1p3g.1paci1.940.jpg",
+    "credit": "© Twentieth Century Fox Film Corporation and TSG Entertainment Finance LLC",
+    "alt": "A yellow bus crosses a huge expanse of pale salt beneath a distant mountain range.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1p3g"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sunset_at_Salt_Flats.jpg/960px-Sunset_at_Salt_Flats.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Salt_Flats.jpg",
+    "credit": "Asibasm",
+    "alt": "Bonneville Salt Flats in United States.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "imdb": "tt1628841"
+}

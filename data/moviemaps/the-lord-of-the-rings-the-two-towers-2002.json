@@ -1,0 +1,28 @@
+{
+  "id": "the-lord-of-the-rings-the-two-towers-2002",
+  "film": "The Lord of the Rings: The Two Towers",
+  "year": 2002,
+  "place": "Mount Earnslaw",
+  "city": "Queenstown",
+  "country": "New Zealand",
+  "lat": -44.617217,
+  "lon": 168.386595,
+  "scene": "The mountain crossing",
+  "description": "A snow-dusted summit rises above the peaks of Middle-earth.",
+  "hint": "From an established lookout, zoom toward the nearest peak on the left with the distant ridgeline visible to its right.",
+  "source": "https://moviemaps.org/movies/a1#2rr",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/37f.avwvtk.940.jpg",
+    "credit": "© New Line Cinemas",
+    "alt": "A snow-dusted summit rises above the peaks of Middle-earth.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/37f"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3i1.6fdyxr.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Mount Earnslaw in Tāhuna (Queenstown).",
+    "source": "https://moviemaps.org/images/3i1"
+  },
+  "imdb": "tt0167261"
+}

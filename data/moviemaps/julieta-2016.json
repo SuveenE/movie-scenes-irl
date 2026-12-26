@@ -1,0 +1,28 @@
+{
+  "id": "julieta-2016",
+  "film": "Julieta",
+  "year": 2016,
+  "place": "Cines Princesa",
+  "city": "Madrid",
+  "country": "Spain",
+  "lat": 40.424961,
+  "lon": -3.71285,
+  "scene": "In line at the cinema",
+  "description": "A crowd gathers beneath the cinema signs.",
+  "hint": "From the public pavement, look along the queue at shoulder height with the nearest person at the right edge.",
+  "source": "https://moviemaps.org/movies/2oc#nay",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/20dq.2mqbgl.940.jpg",
+    "credit": "© Sony Pictures Classic",
+    "alt": "A crowd gathers beneath the cinema signs.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/20dq"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/27em.7tk0lt.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Cines Princesa in Madrid.",
+    "source": "https://moviemaps.org/images/27em"
+  },
+  "imdb": "tt4326444"
+}

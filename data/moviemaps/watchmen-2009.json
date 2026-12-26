@@ -1,0 +1,28 @@
+{
+  "id": "watchmen-2009",
+  "film": "Watchmen",
+  "year": 2009,
+  "place": "Nat Bailey Stadium",
+  "city": "Vancouver",
+  "country": "Canada",
+  "lat": 49.242949,
+  "lon": -123.106458,
+  "scene": "A presidential handshake",
+  "description": "Dr Manhattan shakes hands with the president on a lawn staged in Vancouver.",
+  "hint": "On an accessible lawn, shoot at eye level with the handshake centered between two groups of onlookers.",
+  "source": "https://moviemaps.org/movies/22#8d",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/21b.8nd0wp.940.jpg",
+    "credit": "© Warner Bros. Pictures",
+    "alt": "Dr Manhattan shakes hands with the president on a lawn staged in Vancouver.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/21b"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2by.b7a0ag.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Nat Bailey Stadium in Vancouver.",
+    "source": "https://moviemaps.org/images/2by"
+  },
+  "imdb": "tt0409459"
+}

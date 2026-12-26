@@ -1,0 +1,28 @@
+{
+  "id": "diary-of-a-wimpy-kid-dog-days-2012",
+  "film": "Diary of a Wimpy Kid: Dog Days",
+  "year": 2012,
+  "place": "Fisherman's Wharf",
+  "city": "Richmond",
+  "country": "Canada",
+  "lat": 49.123644,
+  "lon": -123.184328,
+  "scene": "On the pier",
+  "description": "The boys make their way along a sunlit wooden pier among holiday crowds.",
+  "hint": "Use a wide lens at chest height and stand to the side of the boardwalk. Keep the masts visible above the crowd.",
+  "source": "https://moviemaps.org/movies/cg#3at",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/497.g2j5ni.940.jpg",
+    "credit": "© Twentieth Century Fox",
+    "alt": "The boys make their way along a sunlit wooden pier among holiday crowds.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/497"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/13h.ba501u.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Fisherman's Wharf in Richmond.",
+    "source": "https://moviemaps.org/images/13h"
+  },
+  "imdb": "tt2023453"
+}

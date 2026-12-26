@@ -1,0 +1,30 @@
+{
+  "id": "indiana-jones-and-the-dial-of-destiny-2023",
+  "film": "Indiana Jones and the Dial of Destiny",
+  "year": 2023,
+  "place": "Temple of Segesta",
+  "city": "Calatafimi-Segesta",
+  "country": "Italy",
+  "lat": 37.941441,
+  "lon": 12.832374,
+  "scene": "At the ancient temple",
+  "description": "Helena and Indy pause among the sunlit stones of the temple.",
+  "hint": "From the visitor path, put two figures on opposite sides of center with columns rising behind their shoulders.",
+  "source": "https://moviemaps.org/movies/4th#one",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/25nb.18p6nj.940.jpg",
+    "credit": "Lucasfilm",
+    "alt": "Helena and Indy pause among the sunlit stones of the temple.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/25nb"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Segesta_AncientGreekTemple_0932.jpg/960px-Segesta_AncientGreekTemple_0932.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Segesta_AncientGreekTemple_0932.jpg",
+    "credit": "Ludvig14",
+    "alt": "Temple of Segesta in Italy.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "imdb": "tt1462764"
+}

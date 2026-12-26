@@ -1,0 +1,28 @@
+{
+  "id": "closer-2004",
+  "film": "Closer",
+  "year": 2004,
+  "place": "Postman's Park",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.516757,
+  "lon": -0.097747,
+  "scene": "On the way to the park",
+  "description": "A couple in coats walk abreast along a London pavement.",
+  "hint": "Walk ahead, stop clear of foot traffic and turn to frame two friends against the curve of the street.",
+  "source": "https://moviemaps.org/movies/2yu#lo0",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1qog.f5v9yy.940.jpg",
+    "credit": "© Columbia Pictures Industries, Inc.",
+    "alt": "A couple in coats walk abreast along a London pavement.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1qog"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1jel.czcho5.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Postman's Park in London.",
+    "source": "https://moviemaps.org/images/1jel"
+  },
+  "imdb": "tt0376541"
+}

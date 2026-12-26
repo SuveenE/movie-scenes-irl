@@ -1,0 +1,28 @@
+{
+  "id": "tron-legacy-2010",
+  "film": "TRON: Legacy",
+  "year": 2010,
+  "place": "Cambie Street Bridge",
+  "city": "Vancouver",
+  "country": "Canada",
+  "lat": 49.271498,
+  "lon": -123.114793,
+  "scene": "The motorcycle chase",
+  "description": "A motorcycle weaves through nighttime traffic on the bridge.",
+  "hint": "From the separated path, use a low camera angle with a parked bicycle at the right and streetlights receding to the left.",
+  "source": "https://moviemaps.org/movies/77#14b",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3t.bk26zx.940.jpg",
+    "credit": "© Walt Disney Pictures",
+    "alt": "A motorcycle weaves through nighttime traffic on the bridge.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/3t"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1cwv.4zgbql.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Cambie Street Bridge in Vancouver.",
+    "source": "https://moviemaps.org/images/1cwv"
+  },
+  "imdb": "tt1104001"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pirates-of-the-caribbean-on-stranger-tides-2011",
+  "film": "Pirates of the Caribbean: On Stranger Tides",
+  "year": 2011,
+  "place": "Old Royal Naval College",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.483279,
+  "lon": -0.005582,
+  "scene": "The streets of London",
+  "description": "A crowd fills the street between stone buildings in the London sequence.",
+  "hint": "Use an arch as a frame for the domes beyond. Keep the corner of the colonnade on the right.",
+  "source": "https://moviemaps.org/movies/am#6ra",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1pfp.apu8zu.940.jpg",
+    "credit": "© Disney Enterprises, Inc.",
+    "alt": "A crowd fills the street between stone buildings in the London sequence.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1pfp"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3u2.drkdld.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Old Royal Naval College in London.",
+    "source": "https://moviemaps.org/images/3u2"
+  },
+  "imdb": "tt1298650"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "shazam-2019",
+  "film": "Shazam!",
+  "year": 2019,
+  "place": "Front Street West & York Street",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.645291,
+  "lon": -79.382469,
+  "scene": "Looking up at Billy",
+  "description": "Freddy stops on a snowy sidewalk and looks up at his flying friend.",
+  "hint": "For a ground-level alternative, hold the camera above eye level and point it down, leaving the pavement visible around the figure.",
+  "source": "https://moviemaps.org/movies/3tu#k3h",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1iao.ezbkyp.940.jpg",
+    "credit": "© Warner Bros. Entertainment Inc.",
+    "alt": "Freddy stops on a snowy sidewalk and looks up at his flying friend.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/1iao"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/g7g.2t4awn.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Front Street West & York Street in Toronto.",
+    "source": "https://moviemaps.org/images/g7g"
+  },
+  "imdb": "tt0448115"
+}

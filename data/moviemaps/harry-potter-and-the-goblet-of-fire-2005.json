@@ -1,0 +1,29 @@
+{
+  "id": "harry-potter-and-the-goblet-of-fire-2005",
+  "film": "Harry Potter and the Goblet of Fire",
+  "year": 2005,
+  "place": "Loch Eilt (west end)",
+  "city": "Lochailort",
+  "country": "United Kingdom",
+  "lat": 56.882016,
+  "lon": -5.627935,
+  "scene": "The lakeside train",
+  "description": "The Hogwarts Express follows the edge of a dark loch.",
+  "hint": "From a public lakeside viewpoint, put the water on the left and frame the gap between the hills. Stay off the railway.",
+  "source": "https://moviemaps.org/movies/3b#8p2",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/ot1.edkh56.940.jpg",
+    "credit": "© Patalex IV Productions Limited",
+    "alt": "The Hogwarts Express follows the edge of a dark loch.",
+    "kind": "frame",
+    "source": "https://moviemaps.org/images/ot1"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1eur.d7yfzf.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "alt": "Loch Eilt (west end) in Lochailort.",
+    "source": "https://moviemaps.org/images/1eur"
+  },
+  "imdb": "tt0330373",
+  "filesOnly": true
+}
