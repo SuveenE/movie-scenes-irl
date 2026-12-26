@@ -1,0 +1,45 @@
+{
+  "id": "m-1931",
+  "film": "M",
+  "year": 1931,
+  "imdb": "tt0022100",
+  "place": "Former Staaken film studios",
+  "city": "Berlin",
+  "country": "Germany",
+  "lat": 52.530224,
+  "lon": 13.128498,
+  "source": "https://web.library.yale.edu/film/notes/fn00049",
+  "scene": "The shadow on the poster",
+  "description": "A man’s shadow crosses a reward poster on a street built inside a former airship hangar at Staaken.",
+  "analysis": "The profile cuts into the printed reward before the man himself comes into view. The angle of the light is enough to introduce a character.",
+  "hint": "Hang a sheet of large print on a wall indoors. Use a hard lamp from one side and move a friend in a brimmed hat between the lamp and paper until only the profile fills the right half.",
+  "caution": "View the former airfield only from public roads.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/04%20(639).jpg?bwg=1547234095",
+    "source": "https://film-grab.com/2015/03/19/m/",
+    "kind": "frame",
+    "credit": "M (1931) via FilmGrab",
+    "alt": "A dark shadow in a brimmed hat falls across a German reward notice."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Flugplatz_Staaken_Geb%C3%A4ude_Am_Zeppelinpark.jpg/960px-Flugplatz_Staaken_Geb%C3%A4ude_Am_Zeppelinpark.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flugplatz_Staaken_Geb%C3%A4ude_Am_Zeppelinpark.jpg",
+    "credit": "Dirk1981 · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A surviving building on the former Staaken airfield.",
+    "note": "The map marks the former airfield area. The pictured building is separate from the studio set."
+  },
+  "credits": {
+    "cinematography": [
+      "Fritz Arno Wagner"
+    ],
+    "production": [
+      "Nero-Film A.G."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/M_(1931_film)"
+    ]
+  }
+}

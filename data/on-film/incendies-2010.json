@@ -1,0 +1,45 @@
+{
+  "id": "incendies-2010",
+  "film": "Incendies",
+  "year": 2010,
+  "imdb": "tt1255953",
+  "place": "Parc du Pélican swimming pool",
+  "city": "Montréal",
+  "country": "Canada",
+  "lat": 45.5443,
+  "lon": -73.576675,
+  "source": "https://scenelocations.com/incendies-swimming-pool",
+  "scene": "A swimmer suspended in blue",
+  "description": "Seen from above, a solitary swimmer crosses the pale water in the Montréal pool sequence.",
+  "analysis": "All four edges cut through the same expanse of water. Without a lane line or the lip of the pool, even the direction of travel is hard to judge.",
+  "hint": "Try a miniature on a plain blue surface. Hold the camera directly above it, place a dark figure just left of center and leave space ahead of the head.",
+  "caution": "Respect pool rules and bathers’ privacy. Do not photograph swimmers or use a drone.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/Incendies_010.jpg?bwg=1600070184",
+    "source": "https://film-grab.com/2020/09/24/incendies/",
+    "kind": "frame",
+    "credit": "Incendies (2010) via FilmGrab",
+    "alt": "A single swimmer seen directly from above against pale blue water."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Parc_du_P%C3%A9lican%2C_pique-nique_pr%C3%A8s_de_la_piscine.jpg/960px-Parc_du_P%C3%A9lican%2C_pique-nique_pr%C3%A8s_de_la_piscine.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Parc_du_P%C3%A9lican,_pique-nique_pr%C3%A8s_de_la_piscine.jpg",
+    "credit": "Ptaff · Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Picnic tables under a shade canopy beside the outdoor pool at Parc du Pélican.",
+    "note": "The photograph looks toward the pool from the park. The film looks straight down into it."
+  },
+  "credits": {
+    "cinematography": [
+      "André Turpin"
+    ],
+    "production": [
+      "micro_scope"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Incendies"
+    ]
+  }
+}

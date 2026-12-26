@@ -1,0 +1,45 @@
+{
+  "id": "saving-private-ryan-1998",
+  "film": "Saving Private Ryan",
+  "year": 1998,
+  "imdb": "tt0120815",
+  "place": "Normandy American Cemetery",
+  "city": "Colleville-sur-Mer",
+  "country": "France",
+  "lat": 49.36,
+  "lon": -0.8575,
+  "source": "https://www.sceen-it.com/sceen/400/Saving-Private-Ryan/American-Cemetery-Colleville-sur-Mer",
+  "scene": "Ryan returns to Normandy",
+  "description": "Decades after the landings, James Ryan visits the Normandy American Cemetery above Omaha Beach.",
+  "analysis": "The white crosses stretch into the distance in even rows. Ryan enters at the far right, almost alone against the scale of the memorial.",
+  "hint": "From a visitor path look diagonally along the rows at standing height. Keep the tree line close to the top of the picture and let the nearest markers fill the bottom.",
+  "caution": "Treat this as a quiet landscape study. Respect mourners and site rules, and avoid staging poses at graves.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/savingprivateryan003.jpg?bwg=1546965005",
+    "source": "https://film-grab.com/2018/01/08/saving-private-ryan/",
+    "kind": "frame",
+    "credit": "Saving Private Ryan (1998) via FilmGrab",
+    "alt": "An older man walks at the right edge of a field of white grave markers."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Cimetiere_americain_Colleville-sur-Mer.jpg/960px-Cimetiere_americain_Colleville-sur-Mer.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cimetiere_americain_Colleville-sur-Mer.jpg",
+    "credit": "Myrabella · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "White crosses stand in rows across the lawn at Colleville-sur-Mer.",
+    "note": "The pin marks the cemetery grounds. The grave of the fictional captain was a film prop."
+  },
+  "credits": {
+    "cinematography": [
+      "Janusz Kamiński"
+    ],
+    "production": [
+      "Amblin Entertainment",
+      "Mutual Film Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saving_Private_Ryan"
+    ]
+  }
+}

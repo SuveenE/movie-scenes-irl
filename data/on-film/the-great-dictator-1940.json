@@ -1,0 +1,45 @@
+{
+  "id": "the-great-dictator-1940",
+  "film": "The Great Dictator",
+  "year": 1940,
+  "imdb": "tt0032553",
+  "place": "Pasadena City Hall",
+  "city": "Pasadena",
+  "country": "United States",
+  "lat": 34.147644,
+  "lon": -118.143842,
+  "source": "https://www.movie-locations.com/movies/g/Great-Dictator.php",
+  "scene": "Napaloni arrives at the palace",
+  "description": "A ceremonial welcome for Napaloni turns Pasadena City Hall into Hynkel’s palace.",
+  "analysis": "The central arch rises directly behind the dignitaries. The two lines of uniforms beneath it make the reception look as carefully staged as a pageant.",
+  "hint": "Face the main entrance from the public plaza. Use a low viewpoint and align two companions under the middle arch, cropping the dome near the top to match the film.",
+  "caution": "Leave the entrance and public walkways clear.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/49%20(1061).jpg?bwg=1547465958",
+    "source": "https://film-grab.com/2015/10/15/the-great-dictator/",
+    "kind": "frame",
+    "credit": "The Great Dictator (1940) via FilmGrab",
+    "alt": "A group in ceremonial uniforms gathers in front of an ornate civic building."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Pasadena_City_Hall_2016.jpg/960px-Pasadena_City_Hall_2016.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pasadena_City_Hall_2016.jpg",
+    "credit": "Cullen328 · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "The tower and arched entrance of Pasadena City Hall.",
+    "note": "The film adds ceremonial decoration to the real City Hall frontage."
+  },
+  "credits": {
+    "cinematography": [
+      "Karl Struss",
+      "Roland Totheroh"
+    ],
+    "production": [
+      "Charles Chaplin Film Corporation"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Great_Dictator"
+    ]
+  }
+}

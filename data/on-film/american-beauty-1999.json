@@ -1,0 +1,45 @@
+{
+  "id": "american-beauty-1999",
+  "film": "American Beauty",
+  "year": 1999,
+  "imdb": "tt0169547",
+  "place": "Sacramento suburbs",
+  "city": "Sacramento",
+  "country": "United States",
+  "lat": 38.581111,
+  "lon": -121.493889,
+  "source": "https://www.movie-locations.com/movies/a/American-Beauty.php",
+  "scene": "Lester introduces his street",
+  "description": "The opening glides above the tree-lined suburbs of Sacramento as Lester introduces his neighborhood.",
+  "analysis": "The road runs straight up the middle, then disappears into hundreds of similar streets. From that height, picking out Lester’s home seems almost impossible.",
+  "hint": "From a public overlook, line up a road with the center of the picture. Leave a narrow strip of blue sky above a broad expanse of rooftops.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/02%20(64).jpg?bwg=1547143685",
+    "source": "https://film-grab.com/2010/11/23/american-beauty/",
+    "kind": "frame",
+    "credit": "American Beauty (1999) via FilmGrab",
+    "alt": "An aerial view looks along a straight road through a grid of suburban homes."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Aerial_view_of_the_city_of_Sacramento.jpg/960px-Aerial_view_of_the_city_of_Sacramento.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_city_of_Sacramento.jpg",
+    "credit": "Amadscientist · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Aerial view across the outskirts of Sacramento.",
+    "note": "The photo and town pin give city context. The opening is an aerial shot and the house scenes used other locations."
+  },
+  "credits": {
+    "cinematography": [
+      "Conrad L. Hall"
+    ],
+    "production": [
+      "DreamWorks Pictures",
+      "Jinks/Cohen Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Beauty_(1999_film)"
+    ]
+  }
+}

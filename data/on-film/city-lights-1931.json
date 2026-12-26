@@ -1,0 +1,47 @@
+{
+  "id": "city-lights-1931",
+  "film": "City Lights",
+  "year": 1931,
+  "imdb": "tt0021749",
+  "place": "Charlie Chaplin Studios",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.096389,
+  "lon": -118.343056,
+  "source": "https://silentlocations.com/2013/11/13/new-city-lights-release-discoveries-and-assumptions/",
+  "scene": "An offer in the yard",
+  "description": "The Tramp learns of a chance to earn money boxing. The row of stalls behind him belonged to Chaplin’s studio garage.",
+  "analysis": "The two men talking hold the center while a third watches from the right. The row of dark openings steps away behind them, giving the little yard unexpected depth.",
+  "hint": "Find an accessible covered arcade. Look down its length at a shallow angle, keep two standing friends at mid-distance and seat a third near the right edge.",
+  "caution": "Choose a permitted public setting away from vehicles.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/28%20(248).jpg?bwg=1547204907",
+    "source": "https://film-grab.com/2014/10/14/city-lights/",
+    "kind": "frame",
+    "credit": "City Lights (1931) via FilmGrab",
+    "alt": "The Tramp talks with a man beside numbered stalls as another man watches from a seat."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Chaplin_Studios_postcard.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chaplin_Studios_postcard.jpg",
+    "credit": "Beam, Charles W. · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "An archival view of Charlie Chaplin Studios in Hollywood.",
+    "note": "The image shows the historic studio frontage. The garage scene was made on its backlot."
+  },
+  "credits": {
+    "cinematography": [
+      "Roland Totheroh",
+      "Gordon Pollock"
+    ],
+    "production": [
+      "United Artists"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q238211",
+      "https://en.wikipedia.org/wiki/City_Lights"
+    ]
+  }
+}

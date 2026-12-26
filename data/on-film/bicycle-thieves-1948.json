@@ -1,0 +1,44 @@
+{
+  "id": "bicycle-thieves-1948",
+  "film": "Bicycle Thieves",
+  "year": 1948,
+  "imdb": "tt0040522",
+  "place": "Traforo Umberto I",
+  "city": "Rome",
+  "country": "Italy",
+  "lat": 41.901097,
+  "lon": 12.487556,
+  "source": "https://www.bfi.org.uk/features/locations-bicycle-thieves-rome",
+  "scene": "The chase through the tunnel",
+  "description": "Antonio follows the thief into the tunnel under the Quirinal and loses him in the traffic.",
+  "analysis": "The mouth of the tunnel makes a second frame around the cars. Figures still inside the arch are almost black against the bright city outside.",
+  "hint": "Stay on the raised footway near the portal. Face out toward daylight, put the curve of the arch around the buildings and expose for the street beyond.",
+  "caution": "Keep the footway clear and stay away from moving traffic.",
+  "still": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2026-05/bicycle-thieves-1948-tunnel.jpg/1440x0/bicycle-thieves-1948-tunnel.jpg",
+    "source": "https://www.bfi.org.uk/features/locations-bicycle-thieves-rome",
+    "kind": "frame",
+    "credit": "Bicycle Thieves (1948) via BFI",
+    "alt": "Silhouettes and a car pass through the arched mouth of a tunnel into daylight."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Tunnel_Umberto_I_-_Rome_%28IT62%29_-_2021-08-30_-_4.jpg/960px-Tunnel_Umberto_I_-_Rome_%28IT62%29_-_2021-08-30_-_4.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tunnel_Umberto_I_-_Rome_(IT62)_-_2021-08-30_-_4.jpg",
+    "credit": "Chabe01 · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The lit tunnel with a pavement leading toward the street.",
+    "note": "The photo looks along the same tunnel from farther inside."
+  },
+  "credits": {
+    "cinematography": [
+      "Carlo Montuori"
+    ],
+    "production": [
+      "Produzioni De Sica"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bicycle_Thieves"
+    ]
+  }
+}

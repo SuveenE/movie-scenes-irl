@@ -1,0 +1,46 @@
+{
+  "id": "whiplash-2014",
+  "film": "Whiplash",
+  "year": 2014,
+  "imdb": "tt2582802",
+  "place": "Orpheum Theatre",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.04268,
+  "lon": -118.255341,
+  "source": "https://thecinemaholic.com/where-was-whiplash-filmed/",
+  "scene": "Andrew takes the stage",
+  "description": "The Orpheum Theatre in Los Angeles doubles for the interior of Carnegie Hall during Andrew’s final performance.",
+  "analysis": "An island of amber light picks out the band. The surrounding black space makes the stage look small enough to swallow the musicians.",
+  "hint": "At a permitted rehearsal or empty venue, center the stage from the back rows. Use a wide view and expose for the lit floor so the unlit seats fall away.",
+  "caution": "Attend an authorized event or tour and observe its photography rules.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/60%20(1169).jpg?bwg=1547480992",
+    "source": "https://film-grab.com/2015/05/22/whiplash/",
+    "kind": "frame",
+    "credit": "Whiplash (2014) via FilmGrab",
+    "alt": "A distant band appears in a pool of gold light against a dark auditorium."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Streamy_Awards_2010_Orpheum.jpg/960px-Streamy_Awards_2010_Orpheum.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Streamy_Awards_2010_Orpheum.jpg",
+    "credit": "The Bui Brothers · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "The stage and seating at the Los Angeles Orpheum during a different event.",
+    "note": "The comparison looks toward the same stage under brighter house lights."
+  },
+  "credits": {
+    "cinematography": [
+      "Sharone Meir"
+    ],
+    "production": [
+      "Bold Films",
+      "Blumhouse Productions",
+      "Right of Way Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Whiplash_(2014_film)"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "city-of-god-2002",
+  "film": "City of God",
+  "year": 2002,
+  "imdb": "tt0317248",
+  "place": "Grumari Beach",
+  "city": "Rio de Janeiro",
+  "country": "Brazil",
+  "lat": -23.048322,
+  "lon": -43.523509,
+  "source": "https://www.sceen-it.com/sceen/2484/City-of-God/Grumari-Beach",
+  "scene": "The walk down Grumari Beach",
+  "description": "The film introduces the seventies with a group walking along the shore. Rio’s Grumari Beach is the setting for Rocket and Angélica’s time by the sea.",
+  "analysis": "The water and open sky run together on the right. With the group facing away, the bright sand feels like a path out of the neighborhood.",
+  "hint": "Stand on dry sand with the sea on your right and a headland to the left. Keep the camera at waist height and have friends walk away in a loose line across the middle.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/City_of_God_025.jpg?bwg=1602064525",
+    "source": "https://film-grab.com/2020/12/17/city-of-god/",
+    "kind": "frame",
+    "credit": "City of God (2002) via FilmGrab",
+    "alt": "Four beachgoers walk away across white sand beneath the title The Seventies."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Praia.do.Grumari.Zona.Oeste.RJ.01.jpg/960px-Praia.do.Grumari.Zona.Oeste.RJ.01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Praia.do.Grumari.Zona.Oeste.RJ.01.jpg",
+    "credit": "Msadp06 · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A wooded slope borders the broad sand at Grumari Beach.",
+    "note": "The pin marks the beach area. The crowd and shoreline change with the season and tide."
+  },
+  "credits": {
+    "cinematography": [
+      "César Charlone"
+    ],
+    "production": [
+      "O2 Filmes",
+      "VideoFilmes",
+      "Hank Levine Film",
+      "Globo Filmes",
+      "Studio Canal",
+      "Wild Bunch"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/City_of_God_(2002_film)"
+    ]
+  }
+}

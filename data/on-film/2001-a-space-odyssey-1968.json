@@ -1,0 +1,45 @@
+{
+  "id": "2001-a-space-odyssey-1968",
+  "film": "2001: A Space Odyssey",
+  "year": 1968,
+  "imdb": "tt0062622",
+  "place": "Shepperton Studios",
+  "city": "Shepperton",
+  "country": "United Kingdom",
+  "lat": 51.40688889,
+  "lon": -0.46518056,
+  "source": "https://historyproject.org.uk/stanley-kubrick-archives/",
+  "scene": "The excavation at Tycho",
+  "description": "A floodlit pit on the Moon marks the discovery of the monolith. The crew built the excavation at Shepperton.",
+  "analysis": "The small blue Earth hangs over the lights like a third lamp. Its color separates the cold sky from the warm pool of light below.",
+  "hint": "Try a tabletop version with dark folded cloth around a shallow recess. Aim two small warm lights toward the lens from the far edge and leave the top third black.",
+  "caution": "The soundstages are private. Make the comparison off site.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/14%20(13).jpg?bwg=1547139642",
+    "source": "https://film-grab.com/2010/07/06/2001-a-space-odyssey/",
+    "kind": "frame",
+    "credit": "2001: A Space Odyssey (1968) via FilmGrab",
+    "alt": "Two banks of floodlights shine from a pit below a blue Earth."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Shepperton_film_studios_-_geograph.org.uk_-_4371226.jpg/960px-Shepperton_film_studios_-_geograph.org.uk_-_4371226.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shepperton_film_studios_-_geograph.org.uk_-_4371226.jpg",
+    "credit": "Alan Hunt · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "A large corrugated studio building seen from the road at Shepperton.",
+    "note": "The exterior identifies the production site. The lunar surface was a constructed set with visual effects."
+  },
+  "credits": {
+    "cinematography": [
+      "Geoffrey Unsworth"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey"
+    ]
+  }
+}

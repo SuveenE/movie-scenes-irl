@@ -1,0 +1,48 @@
+{
+  "id": "there-will-be-blood-2007",
+  "film": "There Will Be Blood",
+  "year": 2007,
+  "imdb": "tt0469494",
+  "place": "Greystone Mansion",
+  "city": "Beverly Hills",
+  "country": "United States",
+  "lat": 34.092,
+  "lon": -118.40133333,
+  "source": "https://lovebeverlyhills.com/articles/view/beverly-hills-movie-filming-locations",
+  "scene": "Plainview’s private bowling alley",
+  "description": "The confrontation between Daniel Plainview and Eli Sunday takes place in the two-lane bowling alley beneath Greystone Mansion.",
+  "analysis": "The lights repeat down the middle of the ceiling and again in the polished floor. They guide the eye straight down the empty lanes.",
+  "hint": "At a bowling alley that permits photography, stand behind the approach between two lanes. Level the camera and align the ceiling fixtures with their reflections.",
+  "caution": "Check estate access and photography rules before visiting.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/57%20(1123).jpg?bwg=1547475784",
+    "source": "https://film-grab.com/2010/08/16/there-will-be-blood/",
+    "kind": "frame",
+    "credit": "There Will Be Blood (2007) via FilmGrab",
+    "alt": "An empty pair of bowling lanes reflects a line of ceiling lights."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Greystone_courtyard-8690514669.jpg/960px-Greystone_courtyard-8690514669.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Greystone_courtyard-8690514669.jpg",
+    "credit": "Andrew Hitchcock · Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Stone arches around the paved courtyard of Greystone Mansion.",
+    "note": "The courtyard is an exterior reference for the estate. Access to the bowling alley is separate."
+  },
+  "credits": {
+    "cinematography": [
+      "Robert Elswit"
+    ],
+    "production": [
+      "Paramount Vantage",
+      "Miramax Films",
+      "Ghoulardi Film Company",
+      "Scott Rudin Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/There_Will_Be_Blood"
+    ]
+  }
+}

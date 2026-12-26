@@ -1,0 +1,44 @@
+{
+  "id": "requiem-for-a-dream-2000",
+  "film": "Requiem for a Dream",
+  "year": 2000,
+  "imdb": "tt0180093",
+  "place": "Pat Auletta Steeplechase Pier",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.570872,
+  "lon": -73.983612,
+  "source": "https://filmoblivion.com/2026/01/01/requiem-for-a-dream-2000/",
+  "scene": "The figure at the end of the pier",
+  "description": "Harry’s vision draws him out over the water at Coney Island toward a distant woman in red.",
+  "analysis": "The converging railings point straight at a tiny patch of red. A lamp on the right breaks the symmetry without pulling attention from her.",
+  "hint": "Face the ocean from the middle of the public walkway. Keep the end rail horizontal, put a companion in red far ahead and leave plenty of bare deck below.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/20%20(867).jpg?bwg=1547380447",
+    "source": "https://film-grab.com/2011/02/11/requiem-for-a-dream/",
+    "kind": "frame",
+    "credit": "Requiem for a Dream (2000) via FilmGrab",
+    "alt": "A small figure in red stands by the far rail of a pier beneath a pale sky."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Coney_Is_Beach_td_%282018-09-03%29_20_-_Steeplechase_Pier.jpg/960px-Coney_Is_Beach_td_%282018-09-03%29_20_-_Steeplechase_Pier.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coney_Is_Beach_td_(2018-09-03)_20_-_Steeplechase_Pier.jpg",
+    "credit": "Tdorante10 · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Visitors and anglers on the rebuilt Steeplechase Pier.",
+    "note": "The pier was rebuilt after Hurricane Sandy. The rails and lights have changed."
+  },
+  "credits": {
+    "cinematography": [
+      "Matthew Libatique"
+    ],
+    "production": [
+      "Thousand Words",
+      "Protozoa Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Requiem_for_a_Dream"
+    ]
+  }
+}

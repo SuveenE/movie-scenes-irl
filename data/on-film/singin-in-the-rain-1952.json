@@ -1,0 +1,45 @@
+{
+  "id": "singin-in-the-rain-1952",
+  "film": "Singin' in the Rain",
+  "year": 1952,
+  "imdb": "tt0045152",
+  "place": "Former MGM studio complex",
+  "city": "Culver City",
+  "country": "United States",
+  "lat": 34.01722222,
+  "lon": -118.40166667,
+  "source": "https://eatdrinkfilms.com/2019/02/24/singin-in-the-rain-forever/",
+  "scene": "Don swings out into the rain",
+  "description": "Don Lockwood swings from a lamppost on East Side Street, a standing set on MGM’s former Lot Two in Culver City.",
+  "analysis": "The lamp makes a bright vertical line against the brick. Don leans so far off it that his umbrella nearly touches the edge of the frame.",
+  "hint": "Find a globe lamp with a dark wall behind it. Put the lamp left of center and have a friend on the right extend an umbrella at arm’s length. Keep both feet on the ground.",
+  "caution": "Stay outside studio gates unless on an authorized visit.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/39%20(932).jpg?bwg=1547385152",
+    "source": "https://film-grab.com/2015/01/07/singin-in-the-rain/",
+    "kind": "frame",
+    "credit": "Singin' in the Rain (1952) via FilmGrab",
+    "alt": "Don leans to the right of a glowing street lamp with an umbrella in his hand."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Sony_Pictures_Studios_Motor_Gate.jpg/960px-Sony_Pictures_Studios_Motor_Gate.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sony_Pictures_Studios_Motor_Gate.jpg",
+    "credit": "Coolcaesar · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The entrance to Sony Pictures Studios in Culver City.",
+    "note": "The pin and gate mark the surviving main lot. East Side Street stood on the separate Lot Two, which has since been redeveloped."
+  },
+  "credits": {
+    "cinematography": [
+      "Harold Rosson"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Singin'_in_the_Rain"
+    ]
+  }
+}

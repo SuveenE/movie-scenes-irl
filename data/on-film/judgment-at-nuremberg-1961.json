@@ -1,0 +1,46 @@
+{
+  "id": "judgment-at-nuremberg-1961",
+  "film": "Judgment at Nuremberg",
+  "year": 1961,
+  "imdb": "tt0055031",
+  "place": "Palace of Justice",
+  "city": "Nuremberg",
+  "country": "Germany",
+  "lat": 49.4549,
+  "lon": 11.0465,
+  "source": "https://rijo.hier-im-netz.de/pdf/EN_NU_45_judgment.pdf#page=4",
+  "scene": "Outside the courthouse",
+  "description": "A military vehicle passes the Palace of Justice, establishing the real Nuremberg courthouse before the courtroom drama unfolds.",
+  "analysis": "The roofline climbs across the frame while the people and vehicle stay in a thin strip below. The building dwarfs everyone passing its doors.",
+  "hint": "From a public pavement opposite the complex, turn slightly along the facade. Include the dormer windows and let a passing vehicle cross the lower edge.",
+  "caution": "Observe courthouse security notices and avoid photographing identifiable visitors.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://i0.wp.com/classicmovieratings.com/wp-content/uploads/2024/02/On-Location-Judgment-at-Nuremberg-1961-2023_1.jpg?resize=800%2C493&ssl=1",
+    "source": "https://classicmovieratings.com/on-location-judgment-at-nuremberg-1961-2023/",
+    "kind": "frame",
+    "credit": "Judgment at Nuremberg (1961) via Classic Movie Ratings",
+    "alt": "Pedestrians and a military vehicle pass in front of the courthouse’s steep roof and rows of windows."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Nuremberg_Aerial_Justizpalast.JPG/960px-Nuremberg_Aerial_Justizpalast.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Nuremberg_Aerial_Justizpalast.JPG",
+    "credit": "Nicohofmann · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "The Palace of Justice complex seen from the air.",
+    "note": "The reference shows the wider complex. The courtroom interiors were recreated elsewhere."
+  },
+  "credits": {
+    "cinematography": [
+      "Ernest Laszlo"
+    ],
+    "production": [
+      "Roxlom Films",
+      "Amber Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Judgment_at_Nuremberg"
+    ]
+  }
+}

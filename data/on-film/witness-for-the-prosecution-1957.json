@@ -1,0 +1,45 @@
+{
+  "id": "witness-for-the-prosecution-1957",
+  "film": "Witness for the Prosecution",
+  "year": 1957,
+  "imdb": "tt0051201",
+  "place": "The Lot at Formosa",
+  "city": "West Hollywood",
+  "country": "United States",
+  "lat": 34.089575,
+  "lon": -118.346475,
+  "source": "https://catalog.afi.com/Film/52448-WITNESS-FOR-THE-PROSECUTION",
+  "scene": "Leonard in the dock",
+  "description": "Leonard Vole stands before a packed courtroom. The production rebuilt London’s Old Bailey inside the Samuel Goldwyn Studios in West Hollywood.",
+  "analysis": "An arch curves over the spectators while a rail cuts across Leonard at the waist. The two boundaries crowd him into the middle of an audience he can barely see.",
+  "hint": "In a hall you have permission to use, shoot upward from a seated position. Turn one companion in profile behind a low rail and line up an upper gallery or arch over their head.",
+  "caution": "Use an authorized venue for the study. The Lot is a working studio.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://i2.wp.com/thevintagecameo.com/wp-content/uploads/2014/06/Screen-Shot-2014-06-21-at-12.51.11-PM.png?resize=600%2C358&ssl=1",
+    "source": "https://thevintagecameo.com/2014/06/witness-prosecution-1957/",
+    "kind": "frame",
+    "credit": "Witness for the Prosecution (1957) via The Vintage Cameo",
+    "alt": "Leonard stands in profile between officers and a crowded courtroom gallery."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/The_Lot_at_Formosa_Entrance_%28July_2023%29.JPG/960px-The_Lot_at_Formosa_Entrance_%28July_2023%29.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Lot_at_Formosa_Entrance_(July_2023).JPG",
+    "credit": "Benoît Prieur · Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "The arched entrance of The Lot at Formosa, formerly the Samuel Goldwyn Studios.",
+    "note": "The photograph marks the studio site. The courtroom was a constructed interior."
+  },
+  "credits": {
+    "cinematography": [
+      "Russell Harlan"
+    ],
+    "production": [
+      "Edward Small Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Witness_for_the_Prosecution_(1957_film)"
+    ]
+  }
+}

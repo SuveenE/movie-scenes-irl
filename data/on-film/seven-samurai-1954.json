@@ -1,0 +1,44 @@
+{
+  "id": "seven-samurai-1954",
+  "film": "Seven Samurai",
+  "year": 1954,
+  "imdb": "tt0047478",
+  "place": "Tanna Basin",
+  "city": "Kannami",
+  "country": "Japan",
+  "lat": 35.1,
+  "lon": 139.016667,
+  "source": "https://www.jimovie.jp/%E4%B8%83%E4%BA%BA%E3%81%AE%E4%BE%8D.html",
+  "scene": "The bandits survey the village",
+  "description": "Mounted raiders look down on a village they plan to plunder. Kurosawa’s crew built the settlement seen in the distant views in the Tanna Basin.",
+  "analysis": "The riders’ backs form a dark barrier across the foreground. The roofs below fit into the spaces above their shoulders, putting the audience on the raiders’ side of the hill.",
+  "hint": "From a public overlook, frame the basin with little or no sky. Place companions several steps ahead with their backs to you and keep the valley floor just above their shoulders.",
+  "caution": "Choose a designated overlook. Stay off fields, rail property and steep slopes.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/0210%20(1).jpg?bwg=1547134770",
+    "source": "https://film-grab.com/2016/09/03/seven-samurai/",
+    "kind": "frame",
+    "credit": "Seven Samurai (1954) via FilmGrab",
+    "alt": "Horsemen overlook thatched roofs on the slopes below."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Tanna_Basin_01.jpg/960px-Tanna_Basin_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tanna_Basin_01.jpg",
+    "credit": "Batholith · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "The floor of the Tanna Basin seen through a gap in the vegetation.",
+    "note": "The pin marks the basin. The temporary village is gone and the film combines locations from several regions."
+  },
+  "credits": {
+    "cinematography": [
+      "Asakazu Nakai"
+    ],
+    "production": [
+      "Toho"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Seven_Samurai"
+    ]
+  }
+}

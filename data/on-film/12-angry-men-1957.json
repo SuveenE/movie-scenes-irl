@@ -1,0 +1,44 @@
+{
+  "id": "12-angry-men-1957",
+  "film": "12 Angry Men",
+  "year": 1957,
+  "imdb": "tt0050083",
+  "place": "New York County Courthouse",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.71422222,
+  "lon": -74.00152778,
+  "source": "https://catalog.afi.com/Catalog/moviedetails/53690",
+  "scene": "The courthouse looms",
+  "description": "Before the jurors debate the verdict, the film takes us up the steps of the courthouse on Foley Square.",
+  "analysis": "The columns converge as the camera looks up. That small lamp between them gives the building an intimidating scale before a single argument begins.",
+  "hint": "Stand on the public approach opposite the middle steps. Hold the camera low, line up the hanging lamp and tilt up until the two inner columns nearly touch the top corners.",
+  "caution": "Keep access clear and follow court photography rules.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/01%20(3).jpg?bwg=1547138407",
+    "source": "https://film-grab.com/2013/11/19/12-angry-men/",
+    "kind": "frame",
+    "credit": "12 Angry Men (1957) via FilmGrab",
+    "alt": "A hanging lantern appears between towering courthouse columns seen from below."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/New_York_County_Courthouse_-_2026_%2855313845776%29.jpg/960px-New_York_County_Courthouse_-_2026_%2855313845776%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_York_County_Courthouse_-_2026_(55313845776).jpg",
+    "credit": "Ajay Suresh · Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "The courthouse steps lead up to a stone portico in Manhattan.",
+    "note": "The exterior appears in the opening. The jury room was a set."
+  },
+  "credits": {
+    "cinematography": [
+      "Boris Kaufman"
+    ],
+    "production": [
+      "Orion-Nova Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/12_Angry_Men"
+    ]
+  }
+}

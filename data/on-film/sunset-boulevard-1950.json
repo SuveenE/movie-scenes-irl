@@ -1,0 +1,49 @@
+{
+  "id": "sunset-boulevard-1950",
+  "film": "Sunset Boulevard",
+  "year": 1950,
+  "imdb": "tt0043014",
+  "place": "Paramount Pictures Studios",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.085333,
+  "lon": -118.318944,
+  "source": "https://www.extstreet.com/Sunset_Boulevard.html",
+  "scene": "Joe visits Paramount",
+  "description": "Joe Gillis takes his script to Paramount. The studio plays itself in Billy Wilder’s portrait of a Hollywood writer.",
+  "analysis": "The arch encloses the entrance like a second frame. Its name towers over a lone pedestrian, a reminder of who controls the way in.",
+  "hint": "From a public sidewalk across from a studio entrance, center the arch and leave a generous strip of pavement below. Line up a companion on the right side of the opening.",
+  "caution": "Stay clear of vehicle entrances and visit the lot only with authorization.",
+  "cue": {
+    "time": "00:05:11",
+    "source": "https://www.extstreet.com/Sunset_Boulevard.html",
+    "note": "Ext.Street’s frame timing."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1883020862934814051301502175400.jpg",
+    "source": "https://www.extstreet.com/Sunset_Boulevard.html",
+    "kind": "frame",
+    "credit": "Sunset Boulevard (1950) via Ext.Street",
+    "alt": "A man on the right walks toward the arched Paramount Pictures gate."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Paramount_Pictures_Eingang.JPG/960px-Paramount_Pictures_Eingang.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Paramount_Pictures_Eingang.JPG",
+    "credit": "Patrick Pelster · Wikimedia Commons",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "alt": "A later entrance to the Paramount Pictures lot in Los Angeles.",
+    "note": "The pin marks the studio. The historic Bronson Gate seen in the film and the current visitor approaches differ."
+  },
+  "credits": {
+    "cinematography": [
+      "John F. Seitz"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunset_Boulevard_(film)"
+    ]
+  }
+}

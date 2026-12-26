@@ -1,0 +1,44 @@
+{
+  "id": "eternal-sunshine-of-the-spotless-mind-2004",
+  "film": "Eternal Sunshine of the Spotless Mind",
+  "year": 2004,
+  "imdb": "tt0338013",
+  "place": "Montauk Station",
+  "city": "Montauk",
+  "country": "United States",
+  "lat": 41.046793,
+  "lon": -71.954452,
+  "source": "https://moviesfilmedonlongisland.com/portfolio-item/eternal-sunshine-of-the-spotless-mind/",
+  "scene": "Orange on the platform",
+  "description": "Joel waits under cover at Montauk while Clementine’s orange sweatshirt stands out farther down the platform.",
+  "analysis": "Dark posts cut the picture into compartments. The gap between Joel’s face and the bright orange figure gives each a separate space.",
+  "hint": "From behind the platform safety line, face along the shelter with a companion close on the left. Place a second person in a bright coat beyond the last post.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/05%20(353).jpg?bwg=1547215441",
+    "source": "https://film-grab.com/2011/01/01/eternal-sunshine-of-the-spotless-mind/",
+    "kind": "frame",
+    "credit": "Eternal Sunshine of the Spotless Mind (2004) via FilmGrab",
+    "alt": "Joel in a black hat turns toward the camera while a figure in orange stands farther down the platform."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Old_station_house_Montauk_track_side.jpg/960px-Old_station_house_Montauk_track_side.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_station_house_Montauk_track_side.jpg",
+    "credit": "Beyond My Ken · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The white gabled station building at Montauk on Long Island.",
+    "note": "The photo shows the building from outside the shelter."
+  },
+  "credits": {
+    "cinematography": [
+      "Ellen Kuras"
+    ],
+    "production": [
+      "Anonymous Content",
+      "This is that"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eternal_Sunshine_of_the_Spotless_Mind"
+    ]
+  }
+}

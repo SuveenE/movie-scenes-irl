@@ -1,0 +1,46 @@
+{
+  "id": "reservoir-dogs-1992",
+  "film": "Reservoir Dogs",
+  "year": 1992,
+  "imdb": "tt0105236",
+  "place": "Johnie’s Coffee Shop",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.06326111,
+  "lon": -118.361475,
+  "source": "https://crimereads.com/reservoir-dogs-30-vista/",
+  "scene": "Mr. Orange rehearses his cover",
+  "description": "Holdaway coaches the undercover officer in a booth at Johnie’s on Wilshire Boulevard. The opening breakfast used a different diner.",
+  "analysis": "The pair lean in from opposite ends of the booth. The reflected neon just above the table fills the gap between their profiles.",
+  "hint": "In a diner where you have permission, take a seat across the aisle at table height. Frame both profiles against a dark window with a small reflection between them.",
+  "caution": "Treat the diner as a closed filming venue and stay on the public sidewalk.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/43%20(855).jpg?bwg=1547380536",
+    "source": "https://film-grab.com/2013/11/18/reservoir-dogs/",
+    "kind": "frame",
+    "credit": "Reservoir Dogs (1992) via FilmGrab",
+    "alt": "Two men lean toward each other in a pale booth with a glowing sign reflected behind them."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Interior_Johnie%27s_Coffee_Shop_2021_2.jpg/960px-Interior_Johnie%27s_Coffee_Shop_2021_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Interior_Johnie%27s_Coffee_Shop_2021_2.jpg",
+    "credit": "Downtowngal · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A view through the window at Johnie’s with counter seats and a pale booth at right.",
+    "note": "The panorama was photographed through the glass. The booth in the movie was filmed from inside."
+  },
+  "credits": {
+    "cinematography": [
+      "Andrzej Sekuła"
+    ],
+    "production": [
+      "Live Entertainment",
+      "Dog Eat Dog Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reservoir_Dogs"
+    ]
+  }
+}

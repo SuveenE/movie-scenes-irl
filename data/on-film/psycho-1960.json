@@ -1,0 +1,44 @@
+{
+  "id": "psycho-1960",
+  "film": "Psycho",
+  "year": 1960,
+  "imdb": "tt0054215",
+  "place": "Universal Studios Hollywood",
+  "city": "Universal City",
+  "country": "United States",
+  "lat": 34.136518,
+  "lon": -118.356051,
+  "source": "https://www.thestudiotour.com/wp/studios/universal-studios-hollywood/backlot/current-backlot-sets/psycho-house/",
+  "scene": "The house above the motel",
+  "description": "The path rises to the Bates house on the Universal backlot. Its dark front faces straight down the hill.",
+  "analysis": "The roof cuts a sharp outline against the pale sky. From this low angle even the porch sits above eye level, putting the viewer at a disadvantage.",
+  "hint": "From a permitted tour viewpoint aim uphill past the motel. Zoom enough to fill the middle half with the house and leave a band of rough ground below its porch.",
+  "caution": "View only from an authorized tour and follow crew instructions.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/53%20(794).jpg?bwg=1547297037",
+    "source": "https://film-grab.com/2012/12/28/psycho/",
+    "kind": "frame",
+    "credit": "Psycho (1960) via FilmGrab",
+    "alt": "A dark house with a steep roof stands above a scrubby slope."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Bates_Motel.jpg/960px-Bates_Motel.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bates_Motel.jpg",
+    "credit": "Ipsingh at English Wikipedia · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "The Bates house and motel façades on the Universal Studios Hollywood backlot.",
+    "note": "The set has moved and changed since 1960. The pin identifies the studio complex."
+  },
+  "credits": {
+    "cinematography": [
+      "John L. Russell"
+    ],
+    "production": [
+      "Shamley Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Psycho_(1960_film)"
+    ]
+  }
+}

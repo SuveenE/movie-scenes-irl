@@ -1,0 +1,46 @@
+{
+  "id": "alien-1979",
+  "film": "Alien",
+  "year": 1979,
+  "imdb": "tt0078748",
+  "place": "Shepperton Studios",
+  "city": "Shepperton",
+  "country": "United Kingdom",
+  "lat": 51.40688889,
+  "lon": -0.46518056,
+  "source": "https://www.movie-locations.com/movies/a/Alien.php",
+  "scene": "The crew wakes aboard the Nostromo",
+  "description": "The crew emerges from hypersleep in a bright chamber built for the live-action shoot at Shepperton Studios.",
+  "analysis": "The beds radiate from the middle of the room, with the nearest pair stretching into the corners. The orderly white surfaces make the crew look unusually exposed.",
+  "hint": "In a room you control, arrange two rows of pale cushions toward a central table. Lower the camera to table height and align the far doorway directly above it.",
+  "caution": "The studios are a working site. Make the study in a space you can use.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/image003%20(1).jpg?bwg=1547142831",
+    "source": "https://film-grab.com/2013/07/24/alien/",
+    "kind": "frame",
+    "credit": "Alien (1979) via FilmGrab",
+    "alt": "Open sleeping pods fan out from the center of a white room."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Shepperton_Studios.jpg/960px-Shepperton_Studios.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shepperton_Studios.jpg",
+    "credit": "alexander williams · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A production building at Shepperton Studios in Surrey.",
+    "note": "This is the studio complex where the live action was filmed. The spacecraft interior was a set."
+  },
+  "credits": {
+    "cinematography": [
+      "Derek Vanlint"
+    ],
+    "production": [
+      "20th Century-Fox",
+      "Brandywine Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alien_(film)"
+    ]
+  }
+}

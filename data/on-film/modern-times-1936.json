@@ -1,0 +1,46 @@
+{
+  "id": "modern-times-1936",
+  "film": "Modern Times",
+  "year": 1936,
+  "imdb": "tt0027977",
+  "place": "Charlie Chaplin Studios",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.09638889,
+  "lon": -118.34305556,
+  "source": "https://www.tcm.com/articles/191514/behind-the-camera-modern-times",
+  "scene": "Caught in the machine",
+  "description": "At the factory the Tramp gets drawn into a train of enormous gears. Chaplin built the factory sets at his Hollywood studio.",
+  "analysis": "The gears fill the frame so tightly that there is no visible room beyond them. The Tramp’s bent body starts to read as another piece of the machine.",
+  "hint": "Lay paper gear cutouts around a small articulated figure on a tabletop. Shoot straight down, cropping the biggest circles at the edges and leaving the figure visible across the center.",
+  "caution": "Use paper or a model for this study. Keep people away from working machinery.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/10%20(714).jpg?bwg=1547237342",
+    "source": "https://film-grab.com/2014/08/20/modern-times/",
+    "kind": "frame",
+    "credit": "Modern Times (1936) via FilmGrab",
+    "alt": "The Tramp lies between the teeth of giant interlocking gears."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/HensenStudios_Dec2006b.jpg/960px-HensenStudios_Dec2006b.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:HensenStudios_Dec2006b.jpg",
+    "credit": "Gary Minnaert · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "The former Chaplin studio entrance on La Brea Avenue in Hollywood.",
+    "note": "The photograph identifies the studio property. The factory machinery was a film set."
+  },
+  "credits": {
+    "cinematography": [
+      "Ira H. Morgan",
+      "Roland Totheroh"
+    ],
+    "production": [
+      "Charles Chaplin Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Modern_Times_(film)"
+    ]
+  }
+}

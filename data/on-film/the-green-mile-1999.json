@@ -1,0 +1,46 @@
+{
+  "id": "the-green-mile-1999",
+  "film": "The Green Mile",
+  "year": 1999,
+  "imdb": "tt0120689",
+  "place": "Tennessee State Prison",
+  "city": "Nashville",
+  "country": "United States",
+  "lat": 36.1772,
+  "lon": -86.8654,
+  "source": "https://www.movie-locations.com/movies/g/Green-Mile.php",
+  "scene": "The towers of Cold Mountain",
+  "description": "The old Tennessee State Prison in Nashville plays Cold Mountain Penitentiary. Its towers rise out of the trees.",
+  "analysis": "The gap in the foliage gives the building a natural border. A glimpse of the towers is enough to suggest the scale of the prison behind them.",
+  "hint": "Use the reference at home or find an accessible building with paired towers. Back away until trees bracket both sides and leave the tallest roofs clear against the sky.",
+  "caution": "The former prison is closed. Keep off the grounds and use a substitute location.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/The_Green_Mile_05.jpg?bwg=1703851133",
+    "source": "https://film-grab.com/2024/05/09/the-green-mile/",
+    "kind": "frame",
+    "credit": "The Green Mile (1999) via FilmGrab",
+    "alt": "Prison towers rise above trees in daylight."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/TSP_Main_Entrance.jpg/960px-TSP_Main_Entrance.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:TSP_Main_Entrance.jpg",
+    "credit": "Pepper6181 · Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "alt": "A closer view of the crenellated entrance to Tennessee State Prison.",
+    "note": "The pin identifies the former prison. This photograph shows the masonry in greater detail."
+  },
+  "credits": {
+    "cinematography": [
+      "David Tattersall"
+    ],
+    "production": [
+      "Castle Rock Entertainment",
+      "Darkwoods Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Green_Mile_(film)"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "metropolis-1927",
+  "film": "Metropolis",
+  "year": 1927,
+  "imdb": "tt0017136",
+  "place": "Babelsberg Studios",
+  "city": "Potsdam",
+  "country": "Germany",
+  "lat": 52.387711,
+  "lon": 13.117377,
+  "source": "https://adrc-asso.org/sites/default/files/adrc/fichiers/plaquette_film_metropolis.pdf#page=1",
+  "scene": "The workers descend into their city",
+  "description": "Uniformed workers arrive in an underground square. The lower part of the city and its gong were built outdoors at Babelsberg.",
+  "analysis": "The windows form a grid so regular that the workers look like another row of rectangles. Only the round gong interrupts the pattern.",
+  "hint": "Look across a public plaza toward a wall of repeating windows. Keep a standing group along the bottom edge and set a round object just off center.",
+  "caution": "Use designated visitor areas and respect studio boundaries.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/05%20(684).jpg?bwg=1547236405",
+    "source": "https://film-grab.com/2014/05/16/metropolis/",
+    "kind": "frame",
+    "credit": "Metropolis (1927) via FilmGrab",
+    "alt": "Workers face a wall of identical windows with a large round gong near its base."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Babelsberg_Filmpark_Maria_20220907_122235.jpg/960px-Babelsberg_Filmpark_Maria_20220907_122235.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Babelsberg_Filmpark_Maria_20220907_122235.jpg",
+    "credit": "Rigorius · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A statue of the robot Maria at Filmpark Babelsberg.",
+    "note": "The pin marks the film park by the production studios. The statue commemorates the film. The workers’ city was a set."
+  },
+  "credits": {
+    "cinematography": [
+      "Karl Freund",
+      "Günther Rittau"
+    ],
+    "production": [
+      "UFA"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Metropolis_(1927_film)"
+    ]
+  }
+}
