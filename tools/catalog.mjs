@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { basename, join } from 'node:path'
+import { applyHolds } from './holds.mjs'
 import { checkCommentary } from './editorial.mjs'
 import { photoSchema, catalogEntrySchema, withRemoteImages } from '../src/catalog/schema.ts'
 
@@ -39,8 +40,15 @@ const entries = files.map(file => {
 })
 for (const id of photos.keys()) if (!seen.has(id)) throw new Error(`Unknown scene for photo ${id}`)
 const readManifest = file => existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}
-const catalog = withRemoteImages(entries, readManifest('data-stills.json'), readManifest('data-views.json'))
-checkCommentary(catalog)
+const localFrames = new Set(entries.filter(s => s.frame).map(s => s.frame.file))
+for (const file of readdirSync('public/frames')) {
+  if (!file.endsWith('.txt') && !file.startsWith('.') && !localFrames.has(file)) {
+    throw new Error(file + ': unreferenced file in public/frames')
+  }
+}
+const joined = withRemoteImages(entries, readManifest('data-stills.json'), readManifest('data-views.json'))
+checkCommentary(joined)
+const catalog = applyHolds(joined, JSON.parse(readFileSync('data-holds.json', 'utf8')))
 const distinct = key => new Set(catalog.map(key)).size
 writeFileSync('src/catalog/generated.json', JSON.stringify(catalog))
 console.log(`${catalog.length} scenes, ${distinct(s => s.film.toLowerCase() + '|' + s.year)} films, ${distinct(s => s.country)} countries, ${catalog.filter(s => s.analysis && s.credits).length} with commentary and credits, ${catalog.filter(s => s.frame).length} local frames, ${catalog.filter(s => s.still).length} remote stills, ${photos.size} local photos, ${catalog.filter(s => s.placeView).length} remote views, ${catalog.filter(s => s.shot).length} scene links, ${catalog.filter(s => s.frame?.time || s.cue).length} with timings`)

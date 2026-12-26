@@ -6,12 +6,12 @@ Spin the globe, find a filming location and line up your own photo with the shot
 
 *Film frame © Blender Foundation, [mango.blender.org](https://mango.blender.org/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Canal photo by Fons Heijnsbroek, CC0. The app overlays the two markers. [Screenshot credits](docs/screenshots/README.md).*
 
-[Run locally](#run-locally) · [Add a scene](#add-a-scene) · [Photo and film credits](ATTRIBUTION.md) · [Suggest a correction](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=scene.yml)
+[Run locally](#run-locally) · [Add a scene](#add-a-scene) · [Photo and film credits](ATTRIBUTION.md) · [Copyright and takedowns](COPYRIGHT.md) · [Suggest a correction](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=scene.yml)
 
 ## Try a shot
 
-1. Spin the globe and pick a pin. When a pin covers several locations, open it to see the list. Large lists have their own search box. Select **Film** or **Location** to switch the preview. Press `/` to search by place, movie or year. Check **Film frames only** to limit the results to sourced screen captures.
-2. Open a guide. Compare the film image with the real location, or choose **Slide to compare** and drag across the shot. Each caption links to its source. The expand icons open the original views.
+1. Spin the globe and pick a pin. When a pin covers several locations, open it to see the list. Large lists have their own search box. Preview the real place on the globe. Press `/` to search by place, movie or year. Check **Film frames only** to limit the results to sourced screen captures.
+2. Open a guide. Compare the film image with the real location, or choose **Slide to compare** and drag across the shot. Read how the composition works and see the cinematography and production credits. Each caption links to its source. You can expand the location photo.
 3. In *Tears of Steel*, tap a numbered point to highlight the matching instruction. Center the railing post between the actors, then check where the next post lands against the right edge.
 4. Choose **Match the shot** to align your camera or your own photo with the film image. Change the reference if you have a better frame. Venues with restrictions can use file comparison only.
 5. Save your cropped JPEG. Your photos stay on your device. The film image and guide marks stay out of the download.
@@ -37,7 +37,7 @@ Spin the globe, find a filming location and line up your own photo with the shot
 
 ## What the catalog contains
 
-Every entry has a location, a source, a description of the moment and a tip on framing it. **Pins are starting points.** Exact camera positions have not been verified in the field. Check access and current photography rules before traveling. Some sets have disappeared.
+Every entry has a location, a description of the moment, an original reading of the shot and a tip on framing it. All 500 include sourced cinematography and production credits. These identify the filmmakers and selected companies. They do not establish current copyright ownership. **Pins are starting points.** Exact camera positions have not been verified in the field. Check access and current photography rules before traveling. Some sets have disappeared.
 
 | Reference | Coverage |
 | --- | --- |
@@ -47,6 +47,14 @@ Every entry has a location, a source, a description of the moment and a tip on f
 | More comparisons | Every guide links to the image sources. 75 also include a `shot` link, sometimes to a different moment at the same venue. |
 
 The *Tears of Steel* frame at 00:00:40 is bundled under CC BY 3.0. The other 499 film images load over the network from [credited publishers](ATTRIBUTION.md#references-served-by-other-sites). Third-party URLs can change. If a film image fails, use the source link or choose a reference from your device. A failed location photo falls back to a regional map.
+
+## Copyright and takedowns
+
+Movie Scenes IRL is free and ad-free. The globe, index and saved list show locations. A guide displays one film reference at up to 720 pixels wide. The comparison tool reuses that image. The browser may receive a larger file from its publisher. The app offers no standalone film download.
+
+[Report a rights concern](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=copyright.yml) or use the link in a guide to include its ID. GitHub requires repository access. The [policy](COPYRIGHT.md) explains removal requests and provides an alternative for viewers without access.
+
+The project code is open source under MIT. The repository is currently private. Review [source terms](ATTRIBUTION.md), [the publication checklist](CONTRIBUTING.md#before-public-release) and the rights to individual images before making a copy public.
 
 ## Run locally
 
@@ -72,7 +80,7 @@ Open [the globe](http://localhost:4173/), [Bangkok](http://localhost:4173/#scene
 
 **No setup needed.** [Suggest a scene on GitHub](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=scene.yml) with a film, venue and source. If you know where to stand, describe how two fixed landmarks line up.
 
-For a pull request, choose **Add a scene** in the app footer. Preview the details, download the validated JSON and add the file under `data/community/`. The form never submits your work automatically. Add `still` and `placeView` to the same file for a complete comparison. [This Kamakura example](data/tokyo-fox/around-the-world-in-80-days-1956.json) shows the fields for each image. Run `npm run check` and follow [the contribution guide](CONTRIBUTING.md) for media, permissions and review.
+For a pull request, choose **Add a scene** in the app footer. Preview the details, download the validated JSON and add the file under `data/community/`. The form never submits your work automatically. Add `analysis`, `credits`, `still` and `placeView` to the same file for a complete comparison. [This Kamakura example](data/tokyo-fox/around-the-world-in-80-days-1956.json) shows the fields for each image. Run `npm run check` and follow [the contribution guide](CONTRIBUTING.md) for media, permissions and review.
 
 ## How it works
 
@@ -102,7 +110,7 @@ The browser tests use local image fixtures so they can run independently of publ
 npm run check:pairs -- --list-stills
 ```
 
-Chromium visits every guide, checks that it displays the expected pair of URLs and decodes both images. The report includes every still awaiting confirmation as a frame. Review the linked source and visible landmarks by hand before promoting a still.
+Chromium visits every guide, checks the image requests, rendered reference dimensions and commentary, and decodes the location photo. It verifies that withheld images stay absent. The report includes every still awaiting confirmation as a frame. Review the linked source and visible landmarks by hand before promoting a still.
 
 To refresh the five README images, run `npm run preview` after building, then `npm run screenshots` in a second terminal. Update [image credits](docs/screenshots/README.md) if the featured scenes change.
 

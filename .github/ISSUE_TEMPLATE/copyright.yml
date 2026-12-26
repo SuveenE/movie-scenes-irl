@@ -1,0 +1,42 @@
+name: Copyright or takedown request
+description: Request removal of a film image, location photo or text, or correct a credit.
+title: "[Rights] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is visible to people with repository access and may become public.
+        Please keep personal details, signatures, private documents and image uploads out of the issue.
+        We can reply here using your GitHub account.
+  - type: input
+    id: guide
+    attributes:
+      label: Guide or file
+      description: Provide a public link, a scene ID or a repository file path.
+    validations:
+      required: true
+  - type: dropdown
+    id: material
+    attributes:
+      label: Which material is affected?
+      options:
+        - Film frame or still
+        - Location photo
+        - Text or data
+        - Other or multiple items
+    validations:
+      required: true
+  - type: textarea
+    id: work
+    attributes:
+      label: Identify the work
+      description: Describe the material, your connection to it and the rights or credit at issue. A public source link helps.
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: Requested action
+      description: Tell us what to remove or correct. Include any other affected guides.
+    validations:
+      required: true

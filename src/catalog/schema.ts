@@ -78,7 +78,10 @@ export const catalogEntrySchema = sceneSchema.extend({
   still: filmImage.optional(),
   placeView: remotePhoto.optional(),
 })
-export type Scene = z.infer<typeof catalogEntrySchema> & { photo?: z.infer<typeof photoSchema> }
+export type Scene = z.infer<typeof catalogEntrySchema> & {
+  photo?: z.infer<typeof photoSchema>
+  withheld?: ('film' | 'location')[]
+}
 
 export function withRemoteImages(catalog: Scene[], stills: unknown, views: unknown): Scene[] {
   const byId = new Map(catalog.map(scene => [scene.id, { ...scene }]))

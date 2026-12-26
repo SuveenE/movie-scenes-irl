@@ -1,0 +1,9 @@
+.directory.policy { max-width: 660px; padding-top: 32px; overflow-wrap: anywhere; }
+.policy h2 { margin-top: 32px; font-size: 25px; }
+.policy h2 + p, .policy p + p { margin-top: 12px; }
+.policy .return { display: inline-flex; gap: 8px; align-items: center; min-height: 44px; font-size: 14px; }
+.policy p a { text-decoration: underline; text-underline-offset: 3px; }
+.policy .subject { font-weight: 600; color: var(--ink); }
+.policy .access { margin-top: 12px; font-size: 14px; color: var(--muted); }
+.policy summary { cursor: pointer; font-weight: 550; }
+.policy textarea { margin-top: 10px; border: 1px solid var(--rule); background: white; font: 14px/1.5 var(--sans); padding: 12px; width: 100%; color: var(--ink); }

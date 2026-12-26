@@ -16,9 +16,9 @@ try {
     await page.goto(new URL(route, origin).href)
     await page.waitForSelector('h1')
     if (route.startsWith('#globe/')) {
-      await page.locator('.mat img.location-photo').waitFor()
+      await page.locator('.mat img.location-photo, .mat .locator').waitFor()
     }
-    if (route.startsWith('#scene/')) await page.locator('.pair-film[aria-busy=false] canvas').waitFor()
+    if (route.startsWith('#scene/')) await page.locator('.pair-film[aria-busy=false]').waitFor()
     await page.evaluate(async () => {
       document.activeElement?.blur()
       await Promise.all([document.fonts.ready, ...Array.from(document.images, image => image.decode())])
