@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useCallback, useState } from 'react'
 import { ArrowLeft, ArrowUpRight, Camera, Check, Copy, MapPin, Scan } from 'lucide-react'
 import { globeLink, newScene, region } from '../atlas/discovery'
 import { BookmarkButton } from '../atlas/Explore'
@@ -38,7 +38,8 @@ export function Guide(props: Selection) {
   const { scene } = props
   const { frame } = scene
   const [failed, fail] = useState(false)
-  const reference = failed ? undefined : filmImage(scene)
+  const [reference, setReference] = useState<HTMLCanvasElement>()
+  const onFail = useCallback(() => fail(true), [])
   const [focused, focus] = useState(0)
   const [capturing, capture] = useState(false)
   const allowCamera = !scene.filesOnly
@@ -52,7 +53,7 @@ export function Guide(props: Selection) {
     </div>
     <h1>{scene.film} <span className="year">{scene.year}</span></h1>
     <p className="address"><MapPin /> {scene.place} · {region(scene)}</p>
-    <Pair scene={scene} focused={focused} focus={focus} failed={failed} onFail={() => fail(true)} />
+    <Pair scene={scene} focused={focused} focus={focus} failed={failed} onFail={onFail} reference={reference} onReady={setReference} />
     <div className="spread">
       <section className="direction">
         <h2>{scene.scene}</h2>
@@ -74,7 +75,7 @@ export function Guide(props: Selection) {
         <button className="action" onClick={() => capture(true)}>
           {allowCamera ? <Camera /> : <Scan />} {allowCamera ? 'Match the shot' : 'Compare photos'}
         </button>
-        <p className="privacy">{reference ? 'Use the film image or choose your own.' : 'Choose a film frame to start.'} Your photos stay on this device.</p>
+        <p className="privacy">{!failed && filmImage(scene) ? 'Use the film image or choose your own.' : 'Choose a film frame to start.'} Your photos stay on this device.</p>
       </section>
     </div>
     <section className="directions">
