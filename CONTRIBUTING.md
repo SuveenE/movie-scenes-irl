@@ -1,6 +1,6 @@
 # Contributing a scene
 
-A useful guide helps someone recognize the place and stand somewhere safe. A film still is optional.
+A useful guide helps someone recognize the place and stand somewhere safe. A location suggestion can start with a source link. A finished comparison needs a film image and a separate photograph of the real place.
 
 ## Suggest a location without coding
 
@@ -25,18 +25,32 @@ For a ready-to-review file, select **Add a scene** in the site footer. Enter the
 | `scene`, `description` | Give the moment a short name and one or two original sentences. Avoid dialogue, plot summaries and unnecessary spoilers. |
 | `source` | HTTPS link supporting the film and venue. A press release, film commission, location specialist or documented visit can help. |
 | `hint`, `caution` | Optional. Choose visible landmarks or lines and explain how to align them. Mention changes since filming, permission and safe public access. Set `filesOnly` to `true` to disable live capture. |
-| `shot`, `reference` | Optional. Use `shot` for a page displaying the on-screen location. Put background reading in `reference`. No direct hotlinks to an image. |
+| `shot`, `reference` | Optional. Use `shot` for a page displaying the on-screen location. Put background reading in `reference`. Use a page URL here. The media manifests below handle images. |
 | `cue` | Optional. Record `time` as `HH:MM:SS` or `HH:MM` for minute precision, a `source` link and an optional `note` about the cut or moment. Do not estimate a time. |
 
 Do not publish the coordinates of a private residence, a restricted viewpoint or a dangerous camera position. A vanished set or a composited shot can still be documented if the limitations are explicit. Check current venue rules before visiting. Describe untested framing ideas as suggestions.
 
 ## Photos and film frames
 
-**Location photos** belong in `public/places/<id>.webp`. Add a JSON object keyed by the scene ID under `data-credits/`. Copy one entry from [the Asia manifest](data-credits/asia-photos.json). Supply the file name, alt text, photographer, license name, license URL and original file page. Use `area: true` for a nearby view that lacks the landmark. Keep the full aspect ratio. The guide displays the whole image, while the atlas crops its preview.
+**Location photos** belong in `public/places/<id>.webp`. Add a JSON object keyed by the scene ID under `data-credits/`. Copy one entry from [the Asia manifest](data-credits/asia-photos.json). Supply the file name, alt text, photographer, license name, license URL and original file page. Use `area: true` for a nearby view that lacks the landmark. Keep the full aspect ratio. The guide crops the place photo for comparison and links the full view.
 
-**Movie frames** require a documented grant covering redistribution. Keep the frame separate from the location photo. Use [Tears of Steel](data/guides/tears-of-steel.json) as the worked example. Preserve the original composition. Include the source, creator, license, edition, any required notice, optional time and at least two alignment anchors. Each point is a fraction of the full image from the top left. Store the WebP under `public/frames/` and compute its checksum with `shasum -a 256 public/frames/<file>.webp`. Add attribution to [ATTRIBUTION.md](ATTRIBUTION.md).
+**Bundled movie frames** require a documented grant covering redistribution. Keep the frame separate from the location photo. Use [Tears of Steel](data/guides/tears-of-steel.json) as the worked example. Preserve the original composition. Include the source, creator, license, edition, any required notice, optional time and at least two alignment anchors. Each point is a fraction of the full image from the top left. Store the WebP under `public/frames/` and compute its checksum with `shasum -a 256 public/frames/<file>.webp`. Add attribution to [ATTRIBUTION.md](ATTRIBUTION.md).
 
 When rights are uncertain, submit only a link to the scene page. An image visible online, a publicity photo or a screenshot from a paid stream does not establish permission to redistribute it. A personal comparison made in the browser stays local.
+
+## Adding a linked comparison
+
+Use [data-stills.json](data-stills.json) for the film and [data-views.json](data-views.json) for a location without a local photo. Both are keyed by scene ID. Each image needs its own HTTPS `url`, public `source` page, `credit` and descriptive `alt` text. Add a `note` when the camera angle, building or set has changed. A location photo must never serve as the movie reference.
+
+For the film, supply `kind` as well.
+
+- Use `frame` for an identifiable on-screen capture backed by a frame archive, shot comparison or time-coded film reference. Link to the page where reviewers can check the match. A time cue may cover a whole sequence. Only add one when you can cite it.
+- Use `still` for a published image of the scene when you cannot confirm that exact frame in the film. A studio can photograph the same moment from another angle.
+- Skip posters, unrelated backdrops, fan art, trailer thumbnails, composites and generated images. Check the visible landmarks and the staging against the guide.
+
+Use stable URLs from hosts that allow the intended display. Skip links that require sessions, expiring signatures or modified request headers. If the host blocks embedding, keep the page link in `shot` and look for a different permitted source. Do not work around host restrictions.
+
+After `npm run check`, run `npm run preview`. In a second terminal, run `npx playwright install chromium` once and `npm run check:pairs -- --list-stills`. The live check loads both images for each guide and lists references still awaiting frame-level confirmation. It contacts the publishers and checks availability. Review image identity and reuse terms separately.
 
 ## Review checklist
 

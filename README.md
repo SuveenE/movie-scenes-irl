@@ -2,34 +2,35 @@
 
 Spin the globe, find a filming location and line up your own photo with the shot. The atlas covers **100 films in 53 countries and territories**, from the rooftop in *The Hangover Part II* to the tea hills that stood in for Mayapore in *Indiana Jones and the Temple of Doom*.
 
-![A hand-hatched globe centered on Southeast Asia with the Bangkok rooftop guide for The Hangover Part II](docs/screenshots/bangkok.png)
+![Tears of Steel beside a present-day photograph of the Amsterdam canal, with two alignment points and framing instructions](docs/screenshots/amsterdam.png)
+
+*Film frame © Blender Foundation, [mango.blender.org](https://mango.blender.org/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Canal photo by Fons Heijnsbroek, CC0. The app overlays the two markers. [Screenshot credits](docs/screenshots/README.md).*
 
 [Run locally](#run-locally) · [Add a scene](#add-a-scene) · [Photo and film credits](ATTRIBUTION.md) · [Suggest a correction](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=scene.yml)
 
 ## Try a shot
 
-1. Drag the globe or use the on-screen arrows. A number groups several scenes. Zoom in, pick a location or press `/` to search the index by place, movie or year.
-2. Open **Tears of Steel** and tap either numbered point. Center the first railing post, then check where the next one lands against the right edge. Each point highlights the matching instruction.
-3. Choose **Match the shot**. Start with the supplied reference or choose a film frame you have permission to use. Align the camera or select an existing photo. Fade between the two images or compare them side by side.
-4. Save the cropped JPEG. The reference and guide marks stay out of the download. The comparison happens on your device. Bookmarks live in your browser.
+1. Spin the globe and pick a pin. Select **Film** or **Location** to switch the preview. Press `/` to search by place, movie or year. Check **Film frames only** to limit the results to sourced screen captures.
+2. Open a guide. Compare the film image with the real location, or choose **Slide to compare** and drag across the shot. Each caption links to its source. The expand icons open the original views.
+3. In *Tears of Steel*, tap a numbered point to highlight the matching instruction. Center the railing post between the actors, then check where the next post lands against the right edge.
+4. Choose **Match the shot** to align your camera or your own photo with the film image. Change the reference if you have a better frame. Venues with restrictions can use file comparison only.
+5. Save your cropped JPEG. Your photos stay on your device. The film image and guide marks stay out of the download.
 
-![The Tears of Steel guide shows two marked railing posts, the movie timestamp and framing instructions](docs/screenshots/amsterdam.png)
-
-*Film frame © Blender Foundation, [mango.blender.org](https://mango.blender.org/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). The app overlays the two markers. [Screenshot credits](docs/screenshots/README.md).*
+![A hand-hatched globe centered on Southeast Asia with the Bangkok rooftop guide for The Hangover Part II](docs/screenshots/bangkok.png)
 
 ## Explore on a phone
 
 <p>
   <img src="docs/screenshots/singapore.png" width="32%" alt="Globe and Newton Food Centre for Crazy Rich Asians in Singapore">
   <img src="docs/screenshots/sri-lanka.png" width="32%" alt="Four Sri Lankan filming locations in the index">
-  <img src="docs/screenshots/paris.png" width="32%" alt="The Amélie café guide in Paris with a source link and time cue">
+  <img src="docs/screenshots/amsterdam-mobile.png" width="32%" alt="The film and location photos stacked on a phone">
 </p>
 
 | Search | Places to try |
 | --- | --- |
-| Sri Lanka | Hanthana Tea Estate in *Indiana Jones and the Temple of Doom*, Mount Lavinia Hotel in *The Bridge on the River Kwai*, Maradana station in *Water*, Udawattakele Sanctuary in *The Second Jungle Book* |
-| Singapore | Newton Food Centre in *Crazy Rich Asians*, Henderson Waves in *Equals*, Gardens by the Bay in *Hitman: Agent 47*, Singapore Zoo in *Krrish* |
-| Bangkok | The Sirocco terrace in *The Hangover Part II*. Follow the comparison link to see the shot. The guide offers file comparison because of venue restrictions. |
+| Sri Lanka | Hanthana Tea Estate in *Indiana Jones and the Temple of Doom*, Mount Lavinia Hotel in *The Bridge on the River Kwai*, Bolgoda Lake in *Water*, Udawattakele Sanctuary in *The Second Jungle Book* |
+| Singapore | Newton Food Centre in *Crazy Rich Asians*, Henderson Waves in *Equals*, Gardens by the Bay in *Hitman: Agent 47*, Old Hill Street Police Station in *Krrish* |
+| Bangkok | The Sirocco terrace in *The Hangover Part II*. See the aerial shot at 01:18:13 next to the rooftop today. The guide offers file comparison because of venue restrictions. |
 
 ## What the catalog contains
 
@@ -37,13 +38,12 @@ Every entry has a location, a source, a description of the moment and a tip on f
 
 | Reference | Coverage |
 | --- | --- |
-| Bundled film frame | *Tears of Steel* has a licensed frame at 00:00:40 with two alignment points. |
-| Location photography | 96 credited photos, including three labeled area views. Photos can show a different angle, date or part of the site. |
-| Regional map | *Dr. No*, *Oldboy* and *The Godfather Part II* use a map in place of a local image. |
-| External film references | 74 links show the location on screen. Some show another moment at the same venue. |
-| Timing | 32 guides have a sourced cue or a frame time. Release cuts can differ. |
+| Film images | 88 guides identify a **Film frame** through a film archive, screenshot comparison or published shot reference. [12 guides](docs/frame-research.md) show a **Film still** where the exact frame in the release remains uncertain. |
+| Location photos | 96 photos are bundled and four load from their publishers. The three **Area photo** captions identify broader views. Photos may show a different angle, date or part of the site. |
+| Timing | 32 guides have a sourced scene cue or frame time. A cue can refer to a sequence, and release cuts can differ. |
+| More comparisons | 74 records include links to comparison pages. Some show another moment at the same venue. |
 
-The first three rows describe the main visual for each guide. Links and timing cues can overlap with them. The caption identifies the type of reference. When an open frame is unavailable, you can bring your own reference into the comparison tool.
+The *Tears of Steel* frame at 00:00:40 is bundled under CC BY 3.0. The other 99 film images load over the network from [credited publishers](data-stills.json). Third-party URLs can change. If a film image fails, use the source link or choose a reference from your device. A failed location photo falls back to a regional map.
 
 ## Run locally
 
@@ -63,7 +63,7 @@ npm run check
 npm run preview
 ```
 
-Open [the globe](http://localhost:4173/), [Bangkok](http://localhost:4173/#globe/the-hangover-part-ii), [Sri Lanka](http://localhost:4173/#index?q=Sri+Lanka), [Singapore](http://localhost:4173/#index?q=Singapore) or [the annotated shot](http://localhost:4173/#scene/tears-of-steel). The `dist/` directory is a static web export. Serve it at the root of an HTTPS site. Scene links use URL fragments so they work on a static host.
+Open [the globe](http://localhost:4173/), [Bangkok](http://localhost:4173/#scene/the-hangover-part-ii), [Rocky](http://localhost:4173/#scene/rocky-1976), [film frames](http://localhost:4173/#index?frames=1), [Sri Lanka](http://localhost:4173/#index?q=Sri+Lanka), [Singapore](http://localhost:4173/#index?q=Singapore) or [the annotated shot](http://localhost:4173/#scene/tears-of-steel). The `dist/` directory is a static web export. Serve it at the root of an HTTPS site. Scene links use URL fragments so they work on a static host.
 
 ## Add a scene
 
@@ -76,12 +76,12 @@ For a pull request, choose **Add a scene** in the app footer. Preview the detail
 | Component | Responsibility |
 | --- | --- |
 | [Atlas](src/atlas/) | React, D3 geographic projection and Canvas draw the rotating globe from local Natural Earth coastlines. DOM buttons handle clustered pins. The searchable index exposes the same catalog. |
-| [Guide](src/guide/) | Matches film metadata to credits, time cues, directions and optional points on a full frame. |
+| [Guide](src/guide/) | Displays the film and location side by side, links their sources, and offers a keyboard-accessible comparison slider. |
 | [Camera](src/capture/) | Browser camera access, file selection, crop geometry, opacity comparison and clean JPEG export. |
 | [Catalog](tools/catalog.mjs) | Validates individual scene files with [Zod](src/catalog/schema.ts), checks frame hashes and joins [photo credits](data-credits/) at build time. |
 | [Contributions](src/contribute/) | Uses the same scene schema in the browser to generate a file for review. |
 
-The catalog is assembled at build time. Browsing it makes no calls to image search, map tiles or film databases. Source and map links open third-party pages when selected.
+The catalog and globe are built locally. The browser requests external images directly from their hosts, which can see normal request information such as the visitor’s IP address. Source and map links open third-party pages when selected.
 
 ## Verify a change
 
@@ -93,8 +93,16 @@ npm run e2e
 
 The first command builds the catalog, checks TypeScript, runs unit tests and exports the site. Playwright starts an isolated server on port 4174. It opens every mobile guide and globe preview, exercises search and bookmarks, checks contribution downloads and uses a simulated video input for camera tests.
 
+The browser tests use local image fixtures so they can run independently of publishers. To check the real images, keep `npm run preview` running and use a second terminal.
+
+```sh
+npm run check:pairs -- --list-stills
+```
+
+Chromium visits every guide, checks that it displays the expected pair of URLs and decodes both images. The report includes every still awaiting confirmation as a frame. Review the linked source and visible landmarks by hand before promoting a still.
+
 To refresh the five README images, run `npm run preview` after building, then `npm run screenshots` in a second terminal. Update [image credits](docs/screenshots/README.md) if the featured scenes change.
 
 ## Credits and licenses
 
-Application code uses the [MIT license](LICENSE). Original catalog text is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Ninety records draw on [Wonwoo Yoon’s Metatake location dataset](https://zenodo.org/records/21336968). Film frames, photographs, fonts and map data retain their individual terms. See [credits and reuse](ATTRIBUTION.md) before redistributing assets.
+Application code uses the [MIT license](LICENSE). Original catalog text is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Eighty-seven records draw on [Wonwoo Yoon’s Metatake location dataset](https://zenodo.org/records/21336968). Film frames, photographs, fonts and map data retain their individual terms. See [credits and reuse](ATTRIBUTION.md) before redistributing assets.

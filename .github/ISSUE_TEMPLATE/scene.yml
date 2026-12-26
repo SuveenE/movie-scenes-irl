@@ -22,7 +22,7 @@ body:
     id: evidence
     attributes:
       label: Source links
-      description: Include a source for the filming location. Tell us if a listing needs correcting.
+      description: Link the filming location and the exact movie frame if available. Include a separate source for the real-world photo. Mention any errors in the current guide.
     validations:
       required: true
   - type: textarea

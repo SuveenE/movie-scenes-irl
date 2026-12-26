@@ -6,7 +6,7 @@ const shots = [
   ['amsterdam', '#scene/tears-of-steel', 1360, 920],
   ['singapore', '#globe/crazy-rich-asians', 390, 884],
   ['sri-lanka', '#index?q=Sri+Lanka', 390, 884],
-  ['paris', '#scene/amelie-2001', 390, 884],
+  ['amsterdam-mobile', '#scene/tears-of-steel', 390, 884],
 ]
 
 const browser = await chromium.launch()
@@ -15,6 +15,10 @@ try {
     const page = await browser.newPage({ viewport: { width, height }, deviceScaleFactor: width < 600 ? 2 : 1 })
     await page.goto(new URL(route, origin).href)
     await page.waitForSelector('h1')
+    if (route.startsWith('#globe/')) {
+      await page.getByRole('button', {name: 'Location', exact: true}).click()
+      await page.locator('.mat img.location-photo').waitFor()
+    }
     await page.evaluate(async () => {
       document.activeElement?.blur()
       await Promise.all([document.fonts.ready, ...Array.from(document.images, image => image.decode())])
