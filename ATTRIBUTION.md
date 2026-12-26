@@ -43,7 +43,7 @@ A license for a location image or record does not license the movie. Film images
 
 The location caption links to the photographer’s record and any recorded terms. Images may be resized or cropped to fit a preview. Follow the linked source for the original title, credit and modification history. The [audit](COPYRIGHT.md#audit-a-release) counts appearances in guides, so a shared view may appear more than once.
 
-Of 40 photographs without linked terms in the current catalog, 22 show a CC BY credit on MovieMaps without a license version. For the remaining 18 the catalog has a source and credit but no recorded reuse license. Confirm the grant, replace the photo or withhold it before a public release. Check the scope of the site-wide notice on the 447 Movieloci and LieuxTournage location photos separately from ownership of each film frame.
+Of 41 photographs without linked terms in the current catalog, 22 show a CC BY credit on MovieMaps without a license version. For the remaining 19 the catalog has a source and credit but no recorded reuse license. Confirm the grant, replace the photo or withhold it before a public release. Check the scope of the site-wide notice on the 447 Movieloci and LieuxTournage location photos separately from ownership of each film frame.
 
 ## Typography
 
@@ -54,6 +54,12 @@ Gelasio by the Gelasio Project Authors. The [original SIL Open Font License](pub
 Entries with a `metatake` field under `data/world` use the [Metatake Film Filming-Locations Dataset (2026)](https://zenodo.org/records/21336968) by Wonwoo Yoon, [Metatake](https://metatake.net), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We selected filming records for venues and landmarks, shortened names, and wrote scene summaries and composition suggestions. The geodata license does not grant rights to stills or film criticism.
 
 The [CSV snapshot](https://huggingface.co/datasets/wonwooyoon/metatake-filming-locations/tree/458c1a8f7cbad636a5402beead79066bb7f09305) has SHA-256 `a477030cbb8f96a8ee78c7f517569c42a411285baa9438b2d96ad613019f56aa`. Use each entry's `metatake` slug to find its original rows. Treat the coordinates as a starting point for research.
+
+## Frame requests
+
+The [research list](research/films.json) links to publishers’ film and comparison pages at [Genery](https://genery.io/), [Reelstreets](https://www.reelstreets.com/), [MovieMaps](https://moviemaps.org/), [Ext.Street](https://www.extstreet.com/), [Movieloci](https://movieloci.com/), [LieuxTournage](https://www.lieuxtournage.fr/), [FilmGrab](https://film-grab.com/) and [Movie & Game](https://www.movieandgame.fr/), and to five trailers on YouTube. The list contains page links only. Each publisher retains its own text and images.
+
+Where `metatake` appears, location leads derive from the [Metatake dataset](https://zenodo.org/records/21336968) by Wonwoo Yoon, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), using the CSV identified above. We selected one location per title, shortened addresses and standardized some place names. The app links the place to its record. We used [Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing) film types and genres to screen candidates and matched title IDs against a [dated historical chart](https://movies.rankhistory.fyi/250/history/2026/12/17).
 
 ## Cartography and type
 

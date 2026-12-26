@@ -3,6 +3,7 @@ import { ArrowLeft, CodeXml, Globe2, Bookmark, Search, Plus, Github } from 'luci
 import { destination } from './catalog'
 import { filterParams, github, globeLink, region, route, type Filters } from './atlas/discovery'
 import { Explore } from './atlas/Explore'
+import { MissingFrames } from './atlas/MissingFrames'
 import { Index } from './atlas/Index'
 import { Copyright } from './guide/Copyright'
 import { Developer } from './developer/Developer'
@@ -12,7 +13,7 @@ import { useCollection } from './atlas/useCollection'
 import './style.css'
 
 export default function App() {
-  const [{ view, scene, filters, report, popular, done }, setRoute] = useState(() => route(location.hash))
+  const [{ view, scene, filters, report, popular, research, done }, setRoute] = useState(() => route(location.hash))
   const saved = useCollection('saved')
   const completed = useCollection('completed')
   const total = new Set([...saved.items, ...completed.items]).size
@@ -20,6 +21,7 @@ export default function App() {
 
   const change = (patch: Partial<Filters>) => {
     const params = filterParams({ ...filters, ...patch })
+    if (research) params.set('missing', '1')
     if (popular) params.set('popular', '1')
     if (done) params.set('done', '1')
     history.replaceState(null, '', '#' + view + (params.size ? '?' + params.toString() : ''))
@@ -43,11 +45,11 @@ export default function App() {
   }, [])
   useEffect(() => {
     if (view === 'scene' || view === 'globe') remember(scene)
-    const city = view === 'index' && !popular && destination(filters.query)
-    const title = city ? 'Filmed in ' + city.city : view === 'developer' ? 'Developer' : view === 'copyright' ? 'Copyright & takedowns' : view === 'add' ? 'Add a scene' : view === 'scene' ? scene.film + ' · ' + region(scene) : done ? 'Recreated' : view === 'saved' ? 'Saved' : popular ? 'Popular reshoots' : view === 'index' ? 'Explore' : ''
+    const city = view === 'index' && !research && !popular && destination(filters.query)
+    const title = research ? 'Missing frames' : city ? 'Filmed in ' + city.city : view === 'developer' ? 'Developer' : view === 'copyright' ? 'Copyright & takedowns' : view === 'add' ? 'Add a scene' : view === 'scene' ? scene.film + ' · ' + region(scene) : done ? 'Recreated' : view === 'saved' ? 'Saved' : popular ? 'Popular reshoots' : view === 'index' ? 'Explore' : ''
     document.title = (title && title + ' | ') + 'Movie Scenes IRL'
-  }, [scene, view, popular, done, filters.query])
-  useEffect(() => { window.scrollTo(0, 0) }, [view])
+  }, [scene, view, popular, research, done, filters.query])
+  useEffect(() => { window.scrollTo(0, 0) }, [view, research])
 
   const selection = { scene, saved: saved.items.has(scene.id), toggle: () => saved.toggle(scene.id) }
   return <div className="page">
@@ -65,6 +67,7 @@ export default function App() {
       view === 'add' ? <AddScene /> : view === 'scene' ? <Guide key={scene.id} {...selection} completed={completed.items.has(scene.id)} toggleDone={() => completed.toggle(scene.id)} /> :
       view === 'globe' ? <Explore {...selection} /> :
       view === 'missing' ? <main className="directory"><h1>Scene unavailable</h1><a href="#index" className="action"><ArrowLeft /> Explore scenes</a></main> :
+      research ? <MissingFrames filters={filters} change={change} /> :
       <Index saved={saved.items} toggleSaved={saved.toggle} completed={completed.items} popular={popular} done={done}
         onlySaved={view === 'saved'} filters={filters} change={change} />}
     <footer>
