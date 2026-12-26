@@ -8,23 +8,36 @@ const failures = []
 const queue = [...scenes]
 
 async function visit(page, scene) {
+  const requests = new Set()
+  const record = request => requests.add(request.url().split('#')[0])
+  page.on('request', record)
+  try {
+    await loadGuide(page, scene, requests)
+  } finally {
+    page.off('request', record)
+  }
+}
+
+async function loadGuide(page, scene, requests) {
   await page.goto(new URL('#scene/' + scene.id, base).href, {waitUntil: 'domcontentloaded'})
   await page.getByRole('heading', {level: 1}).filter({hasText: scene.film}).waitFor()
   const film = scene.frame ? '/frames/' + scene.frame.file : scene.still?.url
   const photo = scene.photo ? '/places/' + scene.photo.file : scene.placeView?.url
   if (!film || !photo || film === photo) throw new Error('Expected two distinct image references')
-  for (const [selector, expected] of [['img.on-screen', film], ['img.in-person', photo]]) {
-    const image = page.locator(selector)
-    try {
-      await image.waitFor({timeout: 4000})
-      if (await image.getAttribute('src') !== expected) throw new Error('Loaded the wrong reference')
-      await image.evaluate(img => img.decode(), null, {timeout: 16000})
-      const [w, h] = await image.evaluate(img => [img.naturalWidth, img.naturalHeight])
-      if (w < 120 || h < 60) throw new Error(`Unexpected dimensions ${w}×${h}`)
-    } catch (error) {
-      failures.push([scene.id, selector, error.message.split('\n')[0]])
-    }
+  const reference = page.locator('.pair-film[aria-busy=false] canvas.on-screen')
+  await reference.waitFor()
+  const [w, h] = await reference.evaluate(canvas => [canvas.width, canvas.height])
+  if (w < 120 || w > 720 || h < 60) throw new Error(`Unexpected reference size ${w}×${h}`)
+  const source = new URL(film, base).href.split('#')[0]
+  if (!requests.has(source)) throw new Error('Missing request for the credited film image')
+  if (await page.locator('a').evaluateAll((links, url) => links.some(a => a.href === url), source)) {
+    throw new Error('Direct link to the film image')
   }
+  const location = page.locator('img.in-person')
+  if (await location.getAttribute('src') !== photo) throw new Error('Wrong location image')
+  await location.evaluate(img => img.decode())
+  const valid = await location.evaluate(img => img.naturalWidth >= 120 && img.naturalHeight >= 60)
+  if (!valid) throw new Error('Unexpected location photo dimensions')
 }
 
 async function check() {

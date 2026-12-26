@@ -42,30 +42,19 @@ export function locationImage(scene: Scene) {
 }
 
 export function Preview({ scene }: {scene: Scene}) {
-  const [location, switchView] = useState(false)
-  const [lostFilm, hideFilm] = useState(false)
-  const [lostPhoto, hidePhoto] = useState(false)
-  const film = lostFilm ? undefined : filmImage(scene)
-  const place = lostPhoto ? undefined : locationImage(scene)
-  const onScreen = film && !(location && place)
+  const [failed, fail] = useState(false)
   const photo = scene.photo || scene.placeView
-  const media = onScreen ? scene.frame || scene.still : photo
-  const url = onScreen ? film : place
-  const caption = onScreen ? filmLabel(scene) : place ? (scene.photo?.area ? 'Area photo' : 'Location photo') : 'Regional map'
+  const url = failed ? undefined : locationImage(scene)
   return <>
     <a className="mat" href={sceneLink(scene)} aria-label={'Explore ' + scene.film}>
-      {media && url ? <img className={onScreen ? 'film-frame' : 'location-photo'} key={url}
-        alt={media.alt} src={url} onError={() => onScreen ? hideFilm(true) : hidePhoto(true)} /> : <Locator scene={scene} />}
+      {photo && url ? <img className="location-photo" key={url}
+        alt={photo.alt} src={url} onError={() => fail(true)} /> : <Locator scene={scene} />}
     </a>
     <div className="metadata">
-      {film && place ? <div className="preview-choice">
-        <button aria-pressed={!!onScreen} onClick={() => switchView(false)}>Film</button>
-        <button aria-pressed={!onScreen} onClick={() => switchView(true)}>Location</button>
-      </div> : <span>{caption}</span>}
-      {media && url ? <span>
-        <a href={media.source} target="_blank" rel="noreferrer">{media.credit}</a>
-        {onScreen && scene.frame && <> · <a href={scene.frame.license}>License</a></>}
-        {!onScreen && photo?.licenseUrl && <> · <a href={photo.licenseUrl}>{photo.license}</a></>}
+      <span>{!url ? 'Regional map' : scene.photo?.area ? 'Area photo' : 'Location photo'}</span>
+      {photo && url ? <span>
+        <a href={photo.source} target="_blank" rel="noreferrer">{photo.credit}</a>
+        {photo.licenseUrl && <> · <a href={photo.licenseUrl}>{photo.license}</a></>}
       </span> : <span>Natural Earth</span>}
     </div>
   </>

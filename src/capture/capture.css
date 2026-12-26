@@ -82,7 +82,7 @@
 .capture .capture-stage { display: grid; place-items: center; isolation: isolate; }
 .capture .capture-layer { grid-area: 1 / 1; min-width: 0; position: relative; }
 .capture .capture-source { z-index: -1; }
-.capture .capture-layer :is(img, video) {
+.capture .capture-layer :is(img, video, canvas) {
   width: 100%;
   height: 100%;
   display: block;

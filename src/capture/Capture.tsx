@@ -6,7 +6,7 @@ import './capture.css'
 
 type Props = {
   film: string
-  frame?: string
+  frame?: HTMLCanvasElement
   label: string
   allowCamera?: boolean
   onClose: () => void
@@ -36,13 +36,17 @@ export default function Capture({ film, frame, label, allowCamera = true, onClos
   const pickFrame = useRef<HTMLInputElement>(null)
   const pickPhoto = useRef<HTMLInputElement>(null)
   const [reference, setReference] = useState<File>()
-  const [ratio, setRatio] = useState(0)
+  const [personalRatio, setRatio] = useState(0)
+  const ratio = !reference && frame ? frame.width / frame.height : personalRatio
+  const copyFrame = useCallback((canvas: HTMLCanvasElement | null) => {
+    if (canvas && frame) canvas.getContext('2d')?.drawImage(frame, 0, 0)
+  }, [frame])
   const [message, setMessage] = useState('')
   const [take, setTake] = useState<Take>({ kind: 'idle' })
   const [separate, setSeparate] = useState(false)
   const [opacity, setOpacity] = useState(45)
   const personalURL = usePhotoURL(reference)
-  const referenceURL = reference ? personalURL : frame
+  const available = reference ? personalURL : frame
   const referenceLabel = reference ? 'Film frame' : label
   const shotURL = usePhotoURL(take.kind === 'review' ? take.photo : undefined)
 
@@ -96,7 +100,12 @@ export default function Capture({ film, frame, label, allowCamera = true, onClos
   const comparing = (take.kind === 'camera' && take.ready) || !!shotURL
   const split = comparing && separate
   const width = ratio ? 'min(100%, ' + ratio * 48 + 'dvh)' : '100%'
-  const stageStyle = { aspectRatio: ratio || undefined, width }
+  const stageStyle = { aspectRatio: ratio || undefined, width, maxWidth: reference ? undefined : 720 }
+  const filmProps = {
+    className: 'capture-film',
+    style: { opacity: comparing && !split ? opacity / 100 : 1 },
+  }
+  const alt = referenceLabel + ' for ' + film
 
   return (
     <dialog
@@ -109,7 +118,7 @@ export default function Capture({ film, frame, label, allowCamera = true, onClos
         <header className="capture-header">
           <div>
             <h2 id="capture-title">Match the shot</h2>
-            <p>{film}{referenceURL ? ' · ' + referenceLabel : ''}</p>
+            <p>{film}{available ? ' · ' + referenceLabel : ''}</p>
           </div>
           <button className="capture-close" aria-label="Close comparison" onClick={onClose}>
             <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
@@ -121,7 +130,7 @@ export default function Capture({ film, frame, label, allowCamera = true, onClos
         <input hidden ref={pickFrame} type="file" accept={accepted} aria-label="Reference image" onChange={e => choose(e, true)} />
         <input hidden ref={pickPhoto} type="file" accept={accepted} aria-label="Your photo" onChange={e => choose(e, false)} />
 
-        {!referenceURL && (
+        {!available && (
           <div className="capture-empty">
             <svg width="52" height="36" viewBox="0 0 52 36" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
               <path d="M1 11V1h11m28 0h11v10m0 14v10H40m-28 0H1V25" />
@@ -133,21 +142,19 @@ export default function Capture({ film, frame, label, allowCamera = true, onClos
           </div>
         )}
 
-        {referenceURL && (
+        {available && (
           <div className={'capture-stage' + (split ? ' capture-split' : '')}>
             <div className="capture-layer" style={stageStyle}>
               {split && <span>{referenceLabel}</span>}
-              <img
-                className="capture-film"
-                alt={referenceLabel + ' for ' + film}
-                src={referenceURL}
-                style={{ opacity: comparing && !split ? opacity / 100 : 1 }}
+              {available instanceof HTMLCanvasElement ?
+                <canvas {...filmProps} role="img" aria-label={alt} ref={copyFrame} width={available.width} height={available.height} /> :
+                <img {...filmProps} alt={alt} src={available}
                 onLoad={({ currentTarget: image }) => setRatio(image.naturalWidth / image.naturalHeight)}
                 onError={() => {
                   setRatio(0)
                   reset('Could not open this reference. Choose a different image.')
                 }}
-              />
+              />}
             </div>
             <div className="capture-layer capture-source" style={stageStyle}>
               {split && <span>{shotURL ? 'Your photo' : 'Camera'}</span>}

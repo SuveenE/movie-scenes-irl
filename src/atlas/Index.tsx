@@ -1,7 +1,7 @@
 import { ArrowUpRight, Bookmark, Search, X } from 'lucide-react'
 import { search } from '../catalog'
 import type { Scene } from '../catalog'
-import { filmImage, locationImage } from './Media'
+import { locationImage } from './Media'
 import { alphabetical, location, sceneLink } from './discovery'
 
 type Props = {
@@ -12,8 +12,8 @@ type Props = {
   change: (query: string, framesOnly?: boolean) => void
 }
 
-function Thumbnail({ scene, frame }: {scene: Scene; frame: boolean}) {
-  const url = frame ? filmImage(scene) : locationImage(scene) || filmImage(scene)
+function Thumbnail({ scene }: {scene: Scene}) {
+  const url = locationImage(scene)
   return <span className="thumb">
     {url && <img key={url} loading="lazy" alt="" src={url} onError={e => { e.currentTarget.hidden = true }} />}
   </span>
@@ -46,7 +46,7 @@ export function Index({ saved, onlySaved, query, framesOnly, change }: Props) {
     <ul className="results">
       {results.map(s => <li key={s.id}>
         <a href={sceneLink(s)}>
-          <Thumbnail scene={s} frame={framesOnly} />
+          <Thumbnail scene={s} />
           <span><strong>{s.film}</strong> <small>{s.year}</small> {saved.has(s.id) && <Bookmark size={14} fill="currentColor" aria-label="Saved" />}</span>
           <span>{location(s)}</span>
           <ArrowUpRight />
@@ -54,7 +54,7 @@ export function Index({ saved, onlySaved, query, framesOnly, change }: Props) {
       </li>)}
     </ul>
     {!results.length && <div className="empty">
-      {matches.length ? <><p>These scenes have stills without a confirmed frame.</p><button className="action" onClick={() => change(query, false)}>Include stills</button></> :
+      {matches.length ? <><p>No confirmed frames for these scenes.</p><button className="action" onClick={() => change(query, false)}>Show all scenes</button></> :
         base.length ? <><p>No scenes match “{query}”.</p><button className="action" onClick={() => change('')}>Clear search</button></> :
         <><p>Use the bookmark on a scene to keep it here.</p><a href="#index" className="action">Browse all scenes</a></>}
     </div>}

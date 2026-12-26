@@ -111,7 +111,11 @@ test('every mobile guide fits, loads its media, and has a working map link', asy
     await page.evaluate(id => { location.hash = 'scene/' + id }, scene.id)
     await expect(page.locator('h1')).toContainText(scene.film)
     await expect(page.getByText('Open in Google Maps')).toHaveAttribute('href', /maps\/search/)
-    if (scene.frame || scene.still) await page.locator('img.on-screen').evaluate(img => img.decode())
+    if (scene.frame || scene.still) {
+      const film = page.locator('.pair-film[aria-busy=false] canvas')
+      await expect(film).toHaveAttribute('width', '720')
+      await expect(page.locator('.pair-film .pair-label a')).toHaveCount(0)
+    }
     if (scene.photo || scene.placeView) await page.locator('img.in-person').evaluate(img => img.decode())
     else await expect(page.locator('figure svg.locator')).toBeVisible()
     expect(await page.evaluate(() => document.body.scrollWidth), scene.id).toBe(360)
@@ -149,9 +153,9 @@ test('frame-only search filters out stills and preserves the selection in the UR
   await expect(page.getByLabel('Film frames only')).toBeChecked()
   await expect(page.getByRole('textbox')).toHaveValue('Bangkok')
   const entry = catalog.find(s => s.id === 'the-hangover-part-ii')
-  await expect(page.getByRole('link', {name: /The Hangover Part II/}).locator('img')).toHaveAttribute('src', entry.still.url)
+  await expect(page.getByRole('link', {name: /The Hangover Part II/}).locator('img')).toHaveAttribute('src', '/places/' + entry.photo.file)
   await page.getByRole('textbox').fill('The Second Jungle Book')
-  await page.getByText('Include stills').click()
+  await page.getByText('Show all scenes').click()
   await expect(page.getByRole('listitem')).toHaveCount(1)
 })
 
@@ -160,7 +164,7 @@ test('a published still stays labeled when used for alignment', async ({page}) =
   await expect(page.getByText('Film still', {exact: true})).toBeVisible()
   await expect(page.getByText(/exact frame in the released film is unconfirmed/)).toBeVisible()
   await page.getByText('Match the shot').click()
-  await expect(page.locator('.capture-film')).toHaveAttribute('alt', /Film still/)
+  await expect(page.locator('.capture-film')).toHaveAccessibleName(/Film still/)
 })
 
 test('a failed remote frame offers its source and a private replacement', async ({page}) => {
@@ -190,14 +194,22 @@ test('globe and menu stay inside a small phone screen for every film', async ({p
   }
 })
 
-test('a location can never become the film reference by switching previews', async ({page}) => {
+test('only guides load film images and the camera reuses the reduced reference', async ({page}) => {
+  const filmURLs = new Set(catalog.map(s => s.still?.url).filter(Boolean))
+  const requested = []
+  page.on('request', request => {
+    if (filmURLs.has(request.url()) || request.url().includes('/frames/')) requested.push(request.url())
+  })
+  await page.goto('/#index?frames=1')
+  await expect(page.locator('li img').first()).toBeVisible()
   await page.goto('/#globe/the-hangover-part-ii')
-  const film = page.locator('.mat img')
-  const src = await film.getAttribute('src')
-  await page.getByRole('button', {name:'Location', exact:true}).click()
-  await expect(film).toHaveAttribute('src','/places/the-hangover-part-ii.webp')
+  await expect(page.locator('.mat img')).toHaveAttribute('src','/places/the-hangover-part-ii.webp')
+  expect(requested).toEqual([])
   await page.getByText('View scene').click()
-  await expect(page.locator('img.on-screen')).toHaveAttribute('src',src)
+  await expect(page.locator('canvas.on-screen')).toHaveAttribute('width', '720')
+  const src = catalog.find(s => s.id === 'the-hangover-part-ii').still.url
+  expect(requested).toEqual([src])
+  expect(await page.locator('a').evaluateAll(links => links.map(a => a.href))).not.toContain(src)
   const location = page.locator('img.in-person')
   await expect(location).toHaveAttribute('src','/places/the-hangover-part-ii.webp')
   const frameBox = await page.locator('.pair-film').boundingBox()
@@ -208,7 +220,8 @@ test('a location can never become the film reference by switching previews', asy
   await expect(page.getByRole('slider')).toHaveAttribute('aria-valuetext','75% film image')
   await page.getByText('Side by side').click()
   await page.getByText('Compare photos').click()
-  await expect(page.locator('.capture-film')).toHaveAttribute('src', src)
+  await expect(page.locator('canvas.capture-film')).toHaveAttribute('width', '720')
+  expect(requested).toEqual([src])
   await expect(page.getByText('Use my camera')).toHaveCount(0)
 })
 
