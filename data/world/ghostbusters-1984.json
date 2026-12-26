@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/ghostbusters-1984",
   "imdb": "tt0087332",
   "metatake": "ghostbusters-1984",
-  "hint": "Frame the red door from across the street and keep the vehicle exit clear."
+  "hint": "Frame the red door from across the street and keep the vehicle exit clear.",
+  "shot": "https://www.sceen-it.com/sceen/343/Ghostbusters/Fire-station",
+  "cue": {
+    "time": "00:15:48",
+    "source": "https://www.extstreet.com/Ghostbusters.html",
+    "note": "The firehouse appears as the team’s headquarters."
+  }
 }

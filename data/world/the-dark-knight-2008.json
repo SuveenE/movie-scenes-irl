@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/the-dark-knight-2008",
   "imdb": "tt0468569",
   "metatake": "the-dark-knight-2008",
-  "hint": "Compare the tall windows and heavy stone façade with the bank exterior."
+  "hint": "Compare the tall windows and heavy stone façade with the bank exterior.",
+  "shot": "https://www.sceen-it.com/sceen/7190/The-Dark-Knight/The-Old-Post-Office",
+  "cue": {
+    "time": "00:02:08",
+    "source": "https://www.extstreet.com/The_Dark_Knight.html",
+    "note": "The opening bank robbery on West Van Buren Street."
+  }
 }

@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/the-shape-of-water-2017",
   "imdb": "tt5580390",
   "metatake": "the-shape-of-water-2017",
-  "hint": "Use the balcony curve and the edges of the stage to check the auditorium view."
+  "hint": "Use the balcony curve and the edges of the stage to check the auditorium view.",
+  "shot": "https://www.atlasofwonders.com/2017/12/shape-water-filming-locations.html",
+  "cue": {
+    "time": "00:04:03",
+    "source": "https://www.extstreet.com/The_Shape_of_Water.html",
+    "note": "The interior of the Orpheum cinema."
+  }
 }

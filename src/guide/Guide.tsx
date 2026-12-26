@@ -78,6 +78,10 @@ export function Guide(props: Selection) {
       <section className="direction">
         <h2>{scene.scene}</h2>
         <p>{scene.description}</p>
+        {scene.cue && <a className="cue" href={scene.cue.source} target="_blank" rel="noreferrer">
+          <strong>≈ {scene.cue.time}{scene.cue.time.length === 5 ? ' (h:mm)' : ''}</strong>
+          <span>{scene.cue.note} Timing may vary by cut.</span><ArrowUpRight />
+        </a>}
         <h3>How to frame it</h3>
         <p>{scene.hint ?? 'Choose a frame from the film. Start with a fixed point in the background and line up the horizon before placing your subject.'}</p>
         {frame && <div className="instructions">

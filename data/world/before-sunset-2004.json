@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/before-sunset-2004",
   "imdb": "tt0381681",
   "metatake": "before-sunset-2004",
-  "hint": "Frame the bookshop sign above the display windows on the street side."
+  "hint": "Frame the bookshop sign above the display windows on the street side.",
+  "shot": "https://www.sceen-it.com/sceen/2238/Before-Sunset/Shakespeare-and-Co",
+  "cue": {
+    "time": "00:01:40",
+    "source": "https://www.extstreet.com/Before_Sunset.html",
+    "note": "Jesse’s reading at the Paris bookshop."
+  }
 }

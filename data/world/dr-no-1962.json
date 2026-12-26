@@ -13,5 +13,11 @@
   "imdb": "tt0055928",
   "metatake": "dr-no-1962",
   "hint": "Compare the rocky shoreline with the waterline in the wide shot.",
-  "caution": "Beach access is restricted. Arrange an authorized visit before you travel."
+  "caution": "Beach access is restricted. Arrange an authorized visit before you travel.",
+  "shot": "https://www.sceen-it.com/sceen/586/Dr-No/Laughing-Waters",
+  "cue": {
+    "time": "01:03:26",
+    "source": "https://www.extstreet.com/Dr._No.html",
+    "note": "Honey Ryder comes ashore."
+  }
 }

@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/goldeneye-1995",
   "imdb": "tt0113189",
   "metatake": "goldeneye-1995",
-  "hint": "Use a public overlook to frame the arc of the dam wall."
+  "hint": "Use a public overlook to frame the arc of the dam wall.",
+  "shot": "https://www.sceen-it.com/sceen/3518/GoldenEye/Verzasca-Dam",
+  "cue": {
+    "time": "00:00:59",
+    "source": "https://www.extstreet.com/GoldenEye.html",
+    "note": "The opening sequence at the dam."
+  }
 }

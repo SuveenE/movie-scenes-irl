@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/the-dark-knight-rises-2012",
   "imdb": "tt1345836",
   "metatake": "the-dark-knight-rises-2012",
-  "hint": "Use a low perspective to keep the walls high above the figure."
+  "hint": "Use a low perspective to keep the walls high above the figure.",
+  "shot": "https://www.sceen-it.com/sceen/3058/The-Dark-Knight-Rises/Mehrengarh-Fort",
+  "cue": {
+    "time": "01:56:55",
+    "source": "https://www.extstreet.com/The_Dark_Knight_Rises.html",
+    "note": "Bruce Wayne emerges from the pit below the fort."
+  }
 }

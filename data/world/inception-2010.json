@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/inception-2010",
   "imdb": "tt1375666",
   "metatake": "inception-2010",
-  "hint": "Center the pedestrian path so the steel columns converge behind the walkers."
+  "hint": "Center the pedestrian path so the steel columns converge behind the walkers.",
+  "shot": "https://www.sceen-it.com/sceen/433/Inception/Pont-de-Bir-Hakeim",
+  "cue": {
+    "time": "00:32:30",
+    "source": "https://www.extstreet.com/Inception.html",
+    "note": "Cobb and Ariadne walk beneath the bridge."
+  }
 }

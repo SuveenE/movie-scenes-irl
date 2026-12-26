@@ -53,3 +53,6 @@
   .guide-nav { gap: 5px; }
   .guide-nav, .guide-nav button { font-size: 12px; }
 }
+.cue { display: flex; gap: 10px; align-items: center; color: var(--muted); font-size: 13px; margin-top: 16px; }
+.cue strong { white-space: nowrap; font: 13px ui-monospace, monospace; color: var(--ink); background: #fae9b7; padding: 4px 5px; }
+.cue .lucide { width: 15px; }

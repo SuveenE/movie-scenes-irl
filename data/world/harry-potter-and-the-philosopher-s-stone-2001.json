@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/harry-potter-and-the-philosopher-s-stone-2001",
   "imdb": "tt0241527",
   "metatake": "harry-potter-and-the-philosopher-s-stone-2001",
-  "hint": "Space the students across the lawn with the battlements above them."
+  "hint": "Space the students across the lawn with the battlements above them.",
+  "shot": "https://www.sceen-it.com/sceen/1889/Harry-Potter-and-the-Philosopher-s-Stone/Alnwick-Castle",
+  "cue": {
+    "time": "00:55:26",
+    "source": "https://www.extstreet.com/Harry_Potter_and_the_Philosopher's_Stone.html",
+    "note": "The students’ first flying lesson."
+  }
 }

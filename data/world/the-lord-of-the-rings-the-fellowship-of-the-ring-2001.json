@@ -13,5 +13,11 @@
   "imdb": "tt0120737",
   "metatake": "the-lord-of-the-rings-the-fellowship-of-the-ring-2001",
   "hint": "Look for the round door and the winding path climbing to Bag End.",
-  "caution": "This is a working farm. Access to the film set is by guided tour."
+  "caution": "This is a working farm. Access to the film set is by guided tour.",
+  "shot": "https://www.sceen-it.com/sceen/3133/The-Lord-of-the-Rings-The-Fellowship-of-the-Ring/Hobbiton",
+  "cue": {
+    "time": "00:09:22",
+    "source": "https://www.extstreet.com/The_Lord_of_the_Rings_The_Fellowship_of_the_Ring.html",
+    "note": "A view of Hobbiton in the Shire."
+  }
 }

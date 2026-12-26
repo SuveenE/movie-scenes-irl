@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/rocky-1976",
   "imdb": "tt0075148",
   "metatake": "rocky-1976",
-  "hint": "From the upper landing, place the runner in front of the avenue leading toward City Hall."
+  "hint": "From the upper landing, place the runner in front of the avenue leading toward City Hall.",
+  "shot": "https://www.sceen-it.com/sceen/1398/Rocky/The-stairs-of-the-Philadelphia-Museum-of-Art",
+  "cue": {
+    "time": "01:13:19",
+    "source": "https://www.extstreet.com/Rocky.html",
+    "note": "The earlier training run on these steps."
+  }
 }

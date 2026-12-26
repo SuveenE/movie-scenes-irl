@@ -10,8 +10,9 @@
   "scene": "The hospital by the sea",
   "description": "Shears recovers from his escape at a military hospital overlooking the coast. Mount Lavinia Hotel really did serve as a hospital during the Second World War.",
   "source": "https://www.movie-locations.com/movies/b/Bridge-On-The-River-Kwai.php",
-  "reference": "https://tokyofox.net/2017/07/17/sri-lanka-2017-pt-vi-the-bridge-on-the-river-kwai-filming-locations/",
+  "shot": "https://tokyofox.net/2017/07/17/sri-lanka-2017-pt-vi-the-bridge-on-the-river-kwai-filming-locations/",
+  "cue": { "time": "01:14", "source": "https://tokyofox.net/2017/07/17/sri-lanka-2017-pt-vi-the-bridge-on-the-river-kwai-filming-locations/" },
   "imdb": "tt0050212",
-  "hint": "From a permitted terrace, keep a strip of sea visible beyond the figures. Use the columns to frame the sides.",
+  "hint": "For the beach scene, keep the horizon level. Match the pair of rocks along the shore, then check the larger rock behind Warden.",
   "caution": "Check with the hotel before entering or taking photos."
 }

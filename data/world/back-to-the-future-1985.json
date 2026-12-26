@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/back-to-the-future-1985",
   "imdb": "tt0088763",
   "metatake": "back-to-the-future-1985",
-  "hint": "Compare the broad roof overhangs and the timber porch with the arrival shot."
+  "hint": "Compare the broad roof overhangs and the timber porch with the arrival shot.",
+  "shot": "https://www.sceen-it.com/sceen/1370/Back-to-the-Future/The-Gamble-House",
+  "cue": {
+    "time": "00:47:59",
+    "source": "https://www.extstreet.com/Back_to_the_Future.html",
+    "note": "Marty visits Doc’s house in 1955."
+  }
 }

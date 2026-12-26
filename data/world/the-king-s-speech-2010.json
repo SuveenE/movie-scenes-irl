@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/the-king-s-speech-2010",
   "imdb": "tt1504320",
   "metatake": "the-king-s-speech-2010",
-  "hint": "Follow the lines of the nave toward the space where the two men rehearse."
+  "hint": "Follow the lines of the nave toward the space where the two men rehearse.",
+  "shot": "https://www.extstreet.com/The_Kings_Speech.html",
+  "cue": {
+    "time": "01:21:33",
+    "source": "https://www.extstreet.com/The_Kings_Speech.html",
+    "note": "The king rehearses for his coronation."
+  }
 }

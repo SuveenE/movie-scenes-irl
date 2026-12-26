@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/spectre-2015",
   "imdb": "tt2379713",
   "metatake": "spectre-2015",
-  "hint": "Use the cathedral and the long edge of the square to place the crowd."
+  "hint": "Use the cathedral and the long edge of the square to place the crowd.",
+  "shot": "https://www.sceen-it.com/sceen/2642/Spectre/Z-calo",
+  "cue": {
+    "time": "00:09:41",
+    "source": "https://www.extstreet.com/Spectre.html",
+    "note": "The helicopter fight above the Zócalo."
+  }
 }

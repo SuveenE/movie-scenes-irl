@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/north-by-northwest-1959",
   "imdb": "tt0053125",
   "metatake": "north-by-northwest-1959",
-  "hint": "Use the large arched windows to orient the view across the concourse."
+  "hint": "Use the large arched windows to orient the view across the concourse.",
+  "shot": "https://www.sceen-it.com/sceen/687/North-by-Northwest/Grand-Central-Terminal",
+  "cue": {
+    "time": "00:41:30",
+    "source": "https://www.extstreet.com/North_by_Northwest.html",
+    "note": "Thornhill reaches Grand Central."
+  }
 }
