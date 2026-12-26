@@ -55,6 +55,18 @@ test('remote images join by scene ID while preserving ordering and separate cred
   assert.deepEqual(withRemoteImages([lead], {}, {}), [lead])
 })
 
+test('an angle review needs both images after joining the manifests', () => {
+  const scene = { ...lead, angle: 'aligned' }
+  const film = { [scene.id]: { ...remote, kind: 'frame' } }
+  const photo = { [scene.id]: { ...remote, url: 'https://example.org/view.jpg' } }
+  for (const [stills, views] of [[{}, {}], [film, {}], [{}, photo]]) {
+    assert.equal(withRemoteImages([scene], stills, views)[0].angle, undefined)
+  }
+  assert.equal(withRemoteImages([scene], film, photo)[0].angle, 'aligned')
+  assert.equal(withRemoteImages([{ ...sample, angle: 'similar' }], {}, photo)[0].angle, 'similar')
+  assert.equal(scene.angle, 'aligned')
+})
+
 test('remote images require HTTPS links and attribution, and reject undocumented fields', () => {
   for (const change of [{ url: 'http://example.org/a.jpg' }, { source: 'javascript:void(0)' },
     { credit: ' ' }, { alt: '' }, { note: '' }, { evidence: 'internal' }]) {
