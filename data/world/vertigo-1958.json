@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/vertigo-1958",
   "imdb": "tt0052357",
   "metatake": "vertigo-1958",
-  "hint": "Include the underside of the bridge above the bay from a marked public viewpoint."
+  "hint": "Include the underside of the bridge above the bay from a marked public viewpoint.",
+  "shot": "https://www.sceen-it.com/sceen/875/Vertigo/Ford-Point-at-Golden-Gate-Bridge",
+  "cue": {
+    "time": "00:42:34",
+    "source": "https://www.extstreet.com/Vertigo.html",
+    "note": "Madeleine plunges into the bay at Fort Point."
+  }
 }

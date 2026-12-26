@@ -13,5 +13,11 @@
   "imdb": "tt6723592",
   "metatake": "tenet-2020",
   "hint": "Use the broad exterior stairs to identify the building from a public viewpoint.",
-  "caution": "Use a public viewpoint outside the hall. Stay off any closed stairways."
+  "caution": "Use a public viewpoint outside the hall. Stay off any closed stairways.",
+  "shot": "https://www.sceen-it.com/sceen/4350/Tenet/Linnahall-Concert-Hall",
+  "cue": {
+    "time": "00:01:58",
+    "source": "https://www.extstreet.com/Tenet.html",
+    "note": "Tallinn’s concert hall appears as the opera house."
+  }
 }

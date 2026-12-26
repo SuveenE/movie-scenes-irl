@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/the-terminator",
   "imdb": "tt0088247",
   "metatake": "the-terminator",
-  "hint": "Use the city lights below the terrace as the background."
+  "hint": "Use the city lights below the terrace as the background.",
+  "shot": "https://www.sceen-it.com/sceen/5033/The-Terminator/Griffith-Observatory",
+  "cue": {
+    "time": "00:05:10",
+    "source": "https://www.extstreet.com/The_Terminator.html",
+    "note": "The Terminator looks out over Los Angeles."
+  }
 }

@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/ferris-bueller-s-day-off-1986",
   "imdb": "tt0091042",
   "metatake": "ferris-bueller-s-day-off-1986",
-  "hint": "Look for the frontal view of the canvas that alternates with Cameron's face."
+  "hint": "Look for the frontal view of the canvas that alternates with Cameron's face.",
+  "shot": "https://www.sceen-it.com/sceen/1860/Ferris-Bueller-s-Day-Off/Art-Institute-of-Chicago",
+  "cue": {
+    "time": "00:56:08",
+    "source": "https://www.extstreet.com/Ferris_Bueller's_Day_Off.html",
+    "note": "The trio visits the Art Institute."
+  }
 }

@@ -39,4 +39,4 @@ const catalog = files.map(file => {
 for (const id of photos.keys()) if (!seen.has(id)) throw new Error(`Unknown scene for photo ${id}`)
 const distinct = key => new Set(catalog.map(key)).size
 writeFileSync('src/catalog/generated.json', JSON.stringify(catalog))
-console.log(`${catalog.length} scenes, ${distinct(s => s.film + s.year)} films, ${distinct(s => s.country)} countries, ${catalog.filter(s => s.frame).length} with frames, ${photos.size} with photos`)
+console.log(`${catalog.length} scenes, ${distinct(s => s.film + s.year)} films, ${distinct(s => s.country)} countries, ${catalog.filter(s => s.frame).length} with frames, ${photos.size} with photos, ${catalog.filter(s => s.shot).length} scene links, ${catalog.filter(s => s.frame?.time || s.cue).length} with timings`)

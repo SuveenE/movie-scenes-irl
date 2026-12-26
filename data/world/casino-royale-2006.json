@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/casino-royale-2006",
   "imdb": "tt0381061",
   "metatake": "casino-royale-2006",
-  "hint": "Compare the central entrance canopy with the hotel arrival shot."
+  "hint": "Compare the central entrance canopy with the hotel arrival shot.",
+  "shot": "https://www.sceen-it.com/sceen/2275/Casino-Royale/Grandhotel-Pupp",
+  "cue": {
+    "time": "01:03:41",
+    "source": "https://www.extstreet.com/Casino_Royale_(2006).html",
+    "note": "Bond and Vesper arrive at the hotel."
+  }
 }

@@ -13,5 +13,12 @@
   "imdb": "tt9603212",
   "metatake": "mission-impossible-dead-reckoning-part-one-2023",
   "hint": "Identify the sweeping ceiling curves in the terminal wide shots.",
-  "caution": "Check airport photography restrictions and keep travelers and security areas out of your shot."
+  "caution": "Check airport photography restrictions and keep travelers and security areas out of your shot.",
+  "shot": "https://www.atlasofwonders.com/2023/07/where-was-mission-impossible-dead-reckoning-filmed.html",
+  "filesOnly": true,
+  "cue": {
+    "time": "00:48:01",
+    "source": "https://www.extstreet.com/Mission_Impossible_Dead_Reckoning_Part_One.html",
+    "note": "Hunt runs across the roof of the Abu Dhabi airport."
+  }
 }

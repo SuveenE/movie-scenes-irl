@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/time-bandits-1981",
   "imdb": "tt0081633",
   "metatake": "time-bandits-1981",
-  "hint": "Look for the stepped cluster of earthen buildings climbing the hillside."
+  "hint": "Look for the stepped cluster of earthen buildings climbing the hillside.",
+  "shot": "https://www.reelstreets.com/films/time-bandits/#tab-one-17",
+  "cue": {
+    "time": "00:49:07",
+    "source": "https://www.extstreet.com/Time_Bandits.html",
+    "note": "A view of Agamemnon’s city."
+  }
 }

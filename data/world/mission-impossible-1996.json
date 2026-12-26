@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/mission-impossible-1996",
   "imdb": "tt0117060",
   "metatake": "mission-impossible-1996",
-  "hint": "Match the line of statues to the tower at the end of the bridge."
+  "hint": "Match the line of statues to the tower at the end of the bridge.",
+  "shot": "https://www.sceen-it.com/sceen/149/Mission-Impossible/Charles-Bridge",
+  "cue": {
+    "time": "00:20:26",
+    "source": "https://www.extstreet.com/Mission_Impossible.html",
+    "note": "Jim Phelps crosses Charles Bridge."
+  }
 }

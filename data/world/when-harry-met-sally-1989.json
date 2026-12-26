@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/when-harry-met-sally-1989",
   "imdb": "tt0098635",
   "metatake": "when-harry-met-sally-1989",
-  "hint": "Frame two people facing one another across a small table in the dining room."
+  "hint": "Frame two people facing one another across a small table in the dining room.",
+  "shot": "https://www.sceen-it.com/sceen/2136/When-Harry-Met-Sally/Katz-s-Delicatessen",
+  "cue": {
+    "time": "00:44:45",
+    "source": "https://www.extstreet.com/When_Harry_Met_Sally.html",
+    "note": "Harry and Sally have lunch at Katz’s."
+  }
 }

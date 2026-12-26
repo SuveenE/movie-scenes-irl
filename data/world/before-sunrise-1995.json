@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/before-sunrise-1995",
   "imdb": "tt0112471",
   "metatake": "before-sunrise-1995",
-  "hint": "Frame the skyline through the cabin windows behind the two faces."
+  "hint": "Frame the skyline through the cabin windows behind the two faces.",
+  "shot": "https://www.sceen-it.com/sceen/6831/Before-Sunrise/Ferris-Wheel",
+  "cue": {
+    "time": "00:30:49",
+    "source": "https://www.extstreet.com/Before_Sunrise.html",
+    "note": "Jesse and Céline ride the Ferris wheel."
+  }
 }

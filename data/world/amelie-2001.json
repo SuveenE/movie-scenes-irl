@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/am-lie-2001",
   "imdb": "tt0211915",
   "metatake": "am-lie-2001",
-  "hint": "Look for the café name above the red frontage on Rue Lepic."
+  "hint": "Look for the café name above the red frontage on Rue Lepic.",
+  "shot": "https://www.sceen-it.com/sceen/1792/Am-lie/Caf-des-Deux-Moulins",
+  "cue": {
+    "time": "00:09:42",
+    "source": "https://www.extstreet.com/Amelie.html",
+    "note": "Amélie’s workplace in Montmartre."
+  }
 }

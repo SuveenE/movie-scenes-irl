@@ -7,10 +7,16 @@
   "country": "Ireland",
   "lat": 53.2938,
   "lon": -6.1289,
-  "scene": "Setting out for London",
-  "description": "Conor and Raphina set out by boat from the harbor at the end of their Dublin adventure.",
+  "scene": "The band films on the pier",
+  "description": "Conor and the band shoot a music video beside the water in Dún Laoghaire.",
   "source": "https://metatake.net/film/locations/sing-street-2016",
   "imdb": "tt3544112",
   "metatake": "sing-street-2016",
-  "hint": "Trace the breakwater toward the lighthouse at the end of the pier."
+  "hint": "Look along the pier, keeping the line of the harbour wall low enough to show the water.",
+  "shot": "https://extstreet.com/Sing_Street.html",
+  "cue": {
+    "time": "00:50:10",
+    "source": "https://www.extstreet.com/Sing_Street.html",
+    "note": "The band shoots a video beside the harbour."
+  }
 }

@@ -12,5 +12,11 @@
   "source": "https://metatake.net/film/locations/die-hard-1988",
   "imdb": "tt0095016",
   "metatake": "die-hard-1988",
-  "hint": "From a public street, compare the angled crown with the tower in the night shots."
+  "hint": "From a public street, compare the angled crown with the tower in the night shots.",
+  "shot": "https://www.sceen-it.com/sceen/2446/Die-Hard/Fox-Plaza",
+  "cue": {
+    "time": "00:07:16",
+    "source": "https://www.extstreet.com/Die_Hard.html",
+    "note": "The office tower appears as Nakatomi Plaza."
+  }
 }
