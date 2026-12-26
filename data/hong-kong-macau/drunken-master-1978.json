@@ -1,0 +1,47 @@
+{
+  "id": "drunken-master-1978",
+  "film": "Drunken Master",
+  "year": 1978,
+  "imdb": "tt0080179",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Tang Chung Ling Ancestral Hall",
+  "lat": 22.4975889,
+  "lon": 114.1528412,
+  "scene": "The hidden contracts",
+  "description": "The assassin collects his instructions in the rear courtyard.",
+  "hint": "Compare the courtyard’s worn columns and paving with the restored exterior.",
+  "analysis": "From above, the upright posts split the courtyard into small compartments. A strip of roof hides part of the floor and adds to the secrecy.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2024/04/drunken-master-jackie-chan-1978-tang.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYLj2TDSlKH7Jd5YhHanQIaoNmCR5hXyAFMoXaIO6vM_KIiqUmkCLpazqbLE9tawv7O4F4DJ5K2H1N_W7WI3dkqLqdv7BW5EMLtZIdEyYvfTEwVIZT6tkULaXnHIz-WpmvXcciYmJN60Z-yWit4okPqat4s2FV84jPLImxhTD8P4SdEOrp6MLQaboNFUU/w400-h170-rw/vlcsnap-2024-04-18-21h06m44s608.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2024/04/drunken-master-jackie-chan-1978-tang.html",
+    "credit": "Drunken Master (1978) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The assassin collects his instructions in the rear courtyard.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Tang_Chung_Ling_Ancestral_Hall.JPG/960px-Tang_Chung_Ling_Ancestral_Hall.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Tang_Chung_Ling_Ancestral_Hall.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "Isaac Wong ( 惡德神父 ) ( Father Vice (惡德神父) ) · Wikimedia Commons",
+    "alt": "Tang Chung Ling Ancestral Hall in Hong Kong.",
+    "note": "The hall was restored after filming. The photograph shows its front entrance."
+  },
+  "caution": "The camera overlooked a rear courtyard. Compare existing photographs.",
+  "filesOnly": true,
+  "credits": {
+    "cinematography": [
+      "Chang Hui"
+    ],
+    "production": [
+      "Orange Sky Golden Harvest",
+      "Seasonal Film Corporation"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q838514",
+      "https://en.wikipedia.org/wiki/Drunken_Master"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "the-unbearable-lightness-of-being-1988",
+  "film": "The Unbearable Lightness of Being",
+  "year": 1988,
+  "place": "Notre-Dame de Fourvière",
+  "city": "Lyon",
+  "country": "France",
+  "lat": 45.7625,
+  "lon": 4.8225,
+  "source": "https://movie-tourist.blogspot.com/2026/10/the-unbearable-lightness-of-being-1988.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgs2eUJ9a1g26MPTFu_YiayOMaBKkeTOgnNHmPgbkwjroNcNNNgmVhQXauirBxeeJFaBCk4gw9-knQ8e4uBbW7gIz-XKZwWMRtYb03clQDp0roRED1c4blGi-MZSc5oF13h4Q-biucfYQLaoQEx35x7_hdvwJ6ftN4dYne1G5-1ALMmWFDtGpTmi3yVDhQ/s800/PlaceStJeanFourviere1_LOB.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2026/10/the-unbearable-lightness-of-being-1988.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A tank fills the street beneath a hilltop basilica."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Fourviere_Lyon.jpg/960px-Fourviere_Lyon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fourviere_Lyon.jpg",
+    "credit": "Elwood j blues · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "White towers of Fourvière above the treetops."
+  },
+  "scene": "Armour in the square",
+  "description": "A tank rolls beneath the Fourvière skyline as Lyon stands in for Prague.",
+  "hint": "Look uphill from Place Saint-Jean. Put a dark foreground shape at lower left and the basilica high on the right.",
+  "analysis": "The tank and the church occupy opposite corners. That steep diagonal makes the skyline seem almost within reach of the soldiers.",
+  "caution": "The pin marks the basilica. The camera looks up from Place Saint-Jean below.",
+  "imdb": "tt0096332",
+  "credits": {
+    "cinematography": [
+      "Sven Nykvist"
+    ],
+    "production": [
+      "The Saul Zaentz Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Unbearable_Lightness_of_Being_(film)"
+    ]
+  }
+}

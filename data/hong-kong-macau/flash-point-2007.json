@@ -1,0 +1,47 @@
+{
+  "id": "flash-point-2007",
+  "film": "Flash Point",
+  "year": 2007,
+  "imdb": "tt0992911",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Nam Sang Wai",
+  "lat": 22.4591081,
+  "lon": 114.0348866,
+  "scene": "A waterside exchange",
+  "description": "Ma heads for the secluded waterside where Wilson is being held.",
+  "hint": "From a public path, keep the low jetty parallel to the bottom edge with water below.",
+  "analysis": "A tangle of poles and planks stretches across the frame. The uninterrupted band of water makes every small movement on the landing visible.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2023/08/flash-point-donnie-yen-2007-nam-sang.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-M8BSzXBozpRJQ4XOhmND9UWKmAWP1QKq6TbFIHrX32yjnbAmsInIxctqgvjBmGmOA7gbaPKVVbA5ZDdWKxa7DGAni9geySr9OFs6yUAbkbq73B3e25g4LwyDvYtAFSTs6qJngz5ljfmQ1VyUORayKy_YqDpGJZxWTXsJRlDo6vtv3NmbbH_bB70WhAA/w400-h178-rw/vlcsnap-2023-07-25-15h26m26s527.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2023/08/flash-point-donnie-yen-2007-nam-sang.html",
+    "credit": "Flash Point (2007) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Ma heads for the secluded waterside where Wilson is being held.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Nam_Sang_Wai_200808.jpg/960px-Nam_Sang_Wai_200808.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nam_Sang_Wai_200808.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "[2] · Wikimedia Commons",
+    "alt": "Nam Sang Wai in Hong Kong.",
+    "note": "Another landing in the same wetland."
+  },
+  "caution": "Stay on public paths and off boats and private jetties.",
+  "credits": {
+    "cinematography": [
+      "Cheung Man-po"
+    ],
+    "production": [
+      "Mandarin Films Distribution Co.",
+      "Chang Ying Group",
+      "Beijing Poly-bona Film Publishing Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flash_Point_(film)",
+      "https://fr.wikipedia.org/wiki/Flashpoint_%28film%2C_2007%29"
+    ]
+  }
+}

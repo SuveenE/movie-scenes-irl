@@ -1,0 +1,44 @@
+{
+  "id": "joy-house-1964",
+  "film": "Joy House",
+  "year": 1964,
+  "place": "Nice-Ville station",
+  "city": "Nice",
+  "country": "France",
+  "lat": 43.70444444,
+  "lon": 7.26194444,
+  "source": "https://movie-tourist.blogspot.com/2026/01/joy-house-1964.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg32J1L-uD1WTasVTpzIg8EMM-O-BwZSIfVzZTdhwmg506XiZa648MNVOcjPh4mchN3MPKu-jhyphenhyphenG8MdK6fvmfxgqwHu6sGGczI78p5Z0WQfF45FsnV0rBqSuexYSt8fn2WfP40WMZat9ZRQ9o7UVDFSOGxMrs4iokTB5F4y3uQihyqERHtesdMfrSWz8pQ/s800/NiceStation1_Felins.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2026/01/joy-house-1964.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A bus enters the crowded station forecourt."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Nice-Ville_Station_2014.jpg/960px-Nice-Ville_Station_2014.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nice-Ville_Station_2014.jpg",
+    "credit": "Adzhanoev · Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Sunlight through the glass roof at Nice-Ville.",
+    "note": "The location photo shows the covered platforms inside the station."
+  },
+  "scene": "Spotted at the station",
+  "description": "Marc reaches Nice station only to find someone looking for him.",
+  "hint": "From the pedestrian side of the forecourt, frame the clock over the arches and leave space for passing traffic at left.",
+  "analysis": "The bright clock draws attention to the entrance. People streaming through several doors give Marc plausible cover.",
+  "imdb": "tt0058123",
+  "credits": {
+    "cinematography": [
+      "Henri Decaë"
+    ],
+    "production": [
+      "Cité Films",
+      "Compagnie Internationale de Productions Cinématographiques"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joy_House_(film)"
+    ]
+  }
+}

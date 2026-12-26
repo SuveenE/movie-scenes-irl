@@ -34,10 +34,12 @@
     "kind": "frame"
   },
   "placeView": {
-    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4vr-BBjURFcrpcquQABsEoLkq23ban2UtBSI_j9DY7k8KiXI1TMSrF24nP_9DaGF8M9668gAyeNxCvNklp_nGbpLylSSl2oPDUHW3xjIEmv12auokD4-UHR384odcUnFIr3hwLxU3Hn4/s1600/1_2_Now.jpg",
-    "source": "https://movie-tourist.blogspot.com/2016/11/the-talented-mr-ripley-1999.html",
-    "credit": "Lois via Movie Tourist",
-    "alt": "Café tables and balconies line the orange façades around Piazza Navona."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Piazza_Navona_%28Rome%29_at_night.jpg/960px-Piazza_Navona_%28Rome%29_at_night.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_(Rome)_at_night.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "NikonZ7II · Wikimedia Commons",
+    "alt": "Piazza Navona in Rome."
   },
   "imdb": "tt0134119"
 }

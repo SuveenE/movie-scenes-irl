@@ -1,0 +1,42 @@
+{
+  "id": "stage-fright-1950",
+  "film": "Stage Fright",
+  "year": 1950,
+  "place": "Trafalgar Square",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.50805556,
+  "lon": -0.12805556,
+  "source": "https://movie-tourist.blogspot.com/2014/07/stage-fright-1950.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhI2XcH25xgGNvKIOOaF4_8dmAdETIxzf0242UdUMtghrKG_ZWUrKCVnqtNtjLE2e6ZzA1TKah0Dn8fIGTNPJFrOx7126ZfRaJXxVVt2n5aLRRDvGWet1AfcAumRb8W-Jo1lJUrK_4qg-i7/s1600/TrafalgarSquare1_North.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2014/07/stage-fright-1950.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Double-decker buses surround the foot of Nelson’s Column."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Trafalgar_Square%2C_London_2_-_Jun_2009.jpg/960px-Trafalgar_Square%2C_London_2_-_Jun_2009.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Trafalgar_Square,_London_2_-_Jun_2009.jpg",
+    "credit": "Diliff · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Trafalgar Square fountains and the National Gallery."
+  },
+  "scene": "Traffic in Trafalgar Square",
+  "description": "Buses circulate below Nelson’s Column in central London.",
+  "hint": "From the pedestrian terrace, put the column left of centre and keep the National Gallery behind it.",
+  "analysis": "The base of the column holds the middle of the picture steady. Buses moving around it make the square feel like a busy crossroads.",
+  "imdb": "tt0042994",
+  "credits": {
+    "cinematography": [
+      "Wilkie Cooper"
+    ],
+    "production": [
+      "Transatlantic Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stage_Fright_(1950_film)"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "l-a-confidential-1997",
+  "film": "L.A. Confidential",
+  "year": 1997,
+  "place": "Formosa Cafe",
+  "city": "West Hollywood",
+  "country": "United States",
+  "lat": 34.090558,
+  "lon": -118.34595,
+  "source": "https://movie-tourist.blogspot.com/2013/05/la-confidential-1997.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg9iqd6AZCS6hp10Tf2UjBK3QsLGlXtp369KEhwNsDlcQNa2ilebQUErZRURhndmx8xtz4R7epnoaoyzlSAxkiH3Lwi2EKOPWCTY67TsTplty6CEtuxkuCdvHpxMwsEhBQ3kmTUV4M1nem/s1600/FormosaCafe_LAConfidential.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/05/la-confidential-1997.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A driver sits beneath the red Formosa sign."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Formosa_Cafe.JPG/960px-Formosa_Cafe.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Formosa_Cafe.JPG",
+    "credit": "Cbl62 ( talk ) · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The painted cafe sign behind greenery."
+  },
+  "scene": "Outside the Formosa",
+  "description": "A car pulls up outside the Formosa, where Exley will make an embarrassing mistake.",
+  "hint": "From the opposite sidewalk, line up the painted sign above the roof of a parked car.",
+  "analysis": "The dark car cuts off most of the building. A strip of red and a few letters are enough to announce the bar.",
+  "imdb": "tt0119488",
+  "credits": {
+    "cinematography": [
+      "Dante Spinotti"
+    ],
+    "production": [
+      "Regency Enterprises",
+      "The Wolper Organization"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/L.A._Confidential_(film)"
+    ]
+  }
+}

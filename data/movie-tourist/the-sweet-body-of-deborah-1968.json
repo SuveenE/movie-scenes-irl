@@ -1,0 +1,44 @@
+{
+  "id": "the-sweet-body-of-deborah-1968",
+  "film": "The Sweet Body of Deborah",
+  "year": 1968,
+  "place": "Grand Théâtre de Genève",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "lat": 46.2017,
+  "lon": 6.1428,
+  "source": "https://movie-tourist.blogspot.com/2016/08/the-sweet-body-of-deborah-1968.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkNgYRWhoqvZQjfUIKx-eTg1mpEfJb0c3hGex9DFElvtrGy1euYv4KCoqkguslJUz1vvhUf0kZyVJFJ-ukDipSKBkpzmPP5ToWee1xnPwpMPPlP8r-q8QJ_Pb5ogPotUcNanEiRGEALa0/s1600/GrandTheatre1_Deborah.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2016/08/the-sweet-body-of-deborah-1968.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Cars pass the corner of the Grand Théâtre."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Grand_Th%C3%A9%C3%A2tre_de_Gen%C3%A8ve_%2846658466335%29.jpg/960px-Grand_Th%C3%A9%C3%A2tre_de_Gen%C3%A8ve_%2846658466335%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Th%C3%A9%C3%A2tre_de_Gen%C3%A8ve_(46658466335).jpg",
+    "credit": "Torbjorn Toby Jorgensen · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "alt": "The theatre’s symmetrical stone facade."
+  },
+  "scene": "A tour of Geneva",
+  "description": "Marcel shows Deborah the sights around the Grand Théâtre.",
+  "hint": "From Place de Neuve, let the theatre fill the right half and keep the road curving away to the left.",
+  "analysis": "The arches get smaller as they recede into the square. Their rhythm makes the theatre feel like one stop on a longer drive.",
+  "imdb": "tt0064243",
+  "credits": {
+    "cinematography": [
+      "Marcello Masciocchi"
+    ],
+    "production": [
+      "Flora Film",
+      "Zenith Cinematografica",
+      "Lux C.C.F."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Sweet_Body_of_Deborah"
+    ]
+  }
+}

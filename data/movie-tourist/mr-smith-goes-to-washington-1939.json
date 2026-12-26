@@ -1,0 +1,43 @@
+{
+  "id": "mr-smith-goes-to-washington-1939",
+  "film": "Mr. Smith Goes to Washington",
+  "year": 1939,
+  "place": "Lincoln Memorial",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "lat": 38.88927778,
+  "lon": -77.05013889,
+  "source": "https://movie-tourist.blogspot.com/2016/12/mr-smith-goes-to-washington-1939.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOWH7L3S9AafB_HFWcbs1nYcqAwPSIwpqMz_NBa1pmwDBwipQwXsYMRN61wNa4f2fpFqljDPBLuOGAXf8La_Atug8FpornmBpdYNfvwY8ZRvtJD9xgAHKsDGmDhqsI5ukag1f96JinTtk/s1600/LincolnMemorialFront_MrSmith.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2016/12/mr-smith-goes-to-washington-1939.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Small figures climb the broad steps of the memorial."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Lincoln_Memorial_east_side.JPG/960px-Lincoln_Memorial_east_side.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Lincoln_Memorial_east_side.JPG",
+    "credit": "Martin Falbisoner · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The colonnade viewed from the front."
+  },
+  "scene": "Smith at the memorial",
+  "description": "Jefferson Smith stops at the Lincoln Memorial during his first tour of Washington.",
+  "hint": "Centre the colonnade from the approach, crop just below the roofline and leave a few small figures on the steps.",
+  "analysis": "Each column dwarfs the visitors beneath it. The small scale of the people conveys Smith’s awe before we see his face.",
+  "imdb": "tt0031679",
+  "credits": {
+    "cinematography": [
+      "Joseph Walker, A.S.C."
+    ],
+    "production": [
+      "Columbia Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q866120",
+      "https://en.wikipedia.org/wiki/Mr._Smith_Goes_to_Washington"
+    ]
+  }
+}

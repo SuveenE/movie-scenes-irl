@@ -1,0 +1,44 @@
+{
+  "id": "a-view-to-a-kill-1985",
+  "film": "A View to a Kill",
+  "year": 1985,
+  "place": "Golden Gate Bridge",
+  "city": "San Francisco",
+  "country": "United States",
+  "lat": 37.81972222,
+  "lon": -122.47861111,
+  "source": "https://movie-tourist.blogspot.com/2015/07/a-view-to-kill-1985.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEju_K5KcyppjVT-hH8pgiEfjOQgtP5OOLcHmi9QMnfVW05t-rjK3pRIvll8OXORp80UE-jbF6FL55zZIniLYBj5EAfIs2Y0B855jucyF3YiifOjtEOcdJxx7iK3Hmo6GP-UX7_K4v7cRZTk/s1600/GoldenGateBridge1_Bond.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2015/07/a-view-to-kill-1985.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Cables dip towards the road between red bridge towers."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Golden_Gate_Bridge_as_seen_from_Battery_East.jpg/960px-Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+    "credit": "Frank Schulenburg · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "A side view of the bridge above the bay."
+  },
+  "scene": "Bond above the bay",
+  "description": "The Golden Gate Bridge sets the scene for Bond’s showdown with Zorin.",
+  "hint": "Use a public overlook at one end. Crop the nearest tower to a red strip and follow the dipping cable towards the far tower.",
+  "analysis": "The curve of the cable drops almost to the roadway before climbing again. The visible water beneath it makes the height of the action palpable.",
+  "caution": "The elevated film angle is approximate. Stay behind overlook barriers.",
+  "imdb": "tt0090264",
+  "credits": {
+    "cinematography": [
+      "Alan Hume"
+    ],
+    "production": [
+      "Eon Productions",
+      "United Artists"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_View_to_a_Kill"
+    ]
+  }
+}

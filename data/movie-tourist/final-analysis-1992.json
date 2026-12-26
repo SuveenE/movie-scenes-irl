@@ -1,0 +1,44 @@
+{
+  "id": "final-analysis-1992",
+  "film": "Final Analysis",
+  "year": 1992,
+  "place": "Pigeon Point Lighthouse",
+  "city": "Pescadero",
+  "country": "United States",
+  "lat": 37.18175,
+  "lon": -122.39391667,
+  "source": "https://movie-tourist.blogspot.com/2012/10/final-analysis-1992.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJMqPfUazdnX2HIjaq1U6GJ2hyqhlLZbR9IaG45GNU3Qp13OkpxJ5Io_RDdHNxXU9WtgR2O5W_5svUwhqAMBEkYQXtqPU_YI8Dro9Xo8p8BaFoevXdDjNmGomueyCHL0tSfLw-jxqPdds/s1600/PidgeonPointLighthouse_FinalAnalysis.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/10/final-analysis-1992.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A white house beside the cropped base of a lighthouse."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Pigeon_Point_Lighthouse_%282016%29.jpg/960px-Pigeon_Point_Lighthouse_%282016%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pigeon_Point_Lighthouse_(2016).jpg",
+    "credit": "Frank Schulenburg · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The full lighthouse on the rocky headland."
+  },
+  "scene": "The lighthouse",
+  "description": "Pigeon Point Lighthouse rises beside its keeper’s buildings.",
+  "hint": "From a marked visitor path, frame the small building just right of centre and crop the tower above its base.",
+  "analysis": "The little gabled roof gives away the width of the tower beside it. Empty blue sky across the left half makes the headland feel exposed.",
+  "caution": "Stay on open paths away from cliff edges.",
+  "imdb": "tt0104265",
+  "credits": {
+    "cinematography": [
+      "Jordan Cronenweth"
+    ],
+    "production": [
+      "Warner Bros.",
+      "Roven-Cavallo Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Final_Analysis"
+    ]
+  }
+}

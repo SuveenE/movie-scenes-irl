@@ -1,0 +1,43 @@
+{
+  "id": "st-elmos-fire-1985",
+  "film": "St. Elmo's Fire",
+  "year": 1985,
+  "place": "Francis Scott Key Bridge",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "lat": 38.90236111,
+  "lon": -77.06988889,
+  "source": "https://movie-tourist.blogspot.com/2012/09/stelmos-fire-1985.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaA2ZVrC0kZhKu5XQuhjT1-os_h3Rd-JcOurSMA8f6G75Xj1WVR6yFHUKhgF5qTdqPtk6Gq1IIowTAa1VIzEnmndPi8GyaBqj7cHBewA_ZgLc-Tbt-PZcFbkqjJQAXJQBbivdO_LVSBjQ/s1600/GeorgetownViewKeyBridge_StElmosFire.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/09/stelmos-fire-1985.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Georgetown rooftops and the end of Key Bridge across the water."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Key_Bridge_Georgetown_waterfront_Washington_DC_2023-10-28_07-53-55.jpg/960px-Key_Bridge_Georgetown_waterfront_Washington_DC_2023-10-28_07-53-55.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Key_Bridge_Georgetown_waterfront_Washington_DC_2023-10-28_07-53-55.jpg",
+    "credit": "G. Edward Johnson · Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "The bridge arches viewed close to the water.",
+    "note": "The frame is elevated. The riverbank gives a lower view of the same crossing."
+  },
+  "scene": "Georgetown across the water",
+  "description": "The Key Bridge and Georgetown waterfront appear beyond the Potomac.",
+  "hint": "From an open riverside path on the Virginia bank, leave the Georgetown skyline low and let the bridge enter from the right.",
+  "analysis": "The still water fills the foreground. The bridge reaching in at the edge gives the broad view a route into the neighbourhood.",
+  "imdb": "tt0090060",
+  "credits": {
+    "cinematography": [
+      "Stephen H. Burum"
+    ],
+    "production": [
+      "Channel-Lauren Shuler"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/St._Elmo's_Fire_(film)"
+    ]
+  }
+}

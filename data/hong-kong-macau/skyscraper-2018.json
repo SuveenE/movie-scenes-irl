@@ -1,0 +1,45 @@
+{
+  "id": "skyscraper-2018",
+  "film": "Skyscraper",
+  "year": 2018,
+  "imdb": "tt5758778",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Star Ferry Pier, Tsim Sha Tsui",
+  "lat": 22.293973,
+  "lon": 114.1684682,
+  "scene": "The harbour crossing",
+  "description": "A green and white ferry approaches the Tsim Sha Tsui terminal.",
+  "hint": "From a public promenade, line up the approaching bow against the distant towers and leave water below it.",
+  "analysis": "A dark strip at the left edge suggests a sheltered vantage point. The ferry approaches head-on, its green hull separating it from the pale city.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2019/03/skyscraper-dwayne-johnson-2018-central.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh89CCToihFQ9uMBnKphLpHrs20xvKu_D8f01dIR4-Ni3MwJDXhMxvbG9CdR2gRG8w9QvPTWt-77FcKMM3tyBrECMPaXxGTbxjKn_47JwOCie535PIiMe3DL_btrxJdw5u9-QqwJRY7-B4w/s400-rw/vlcsnap-00018.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2019/03/skyscraper-dwayne-johnson-2018-central.html",
+    "credit": "Skyscraper (2018) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A green and white ferry approaches the Tsim Sha Tsui terminal.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tsim_Sha_Tsui_Ferry_Pier.jpg/960px-Tsim_Sha_Tsui_Ferry_Pier.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Ferry_Pier.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "credit": "Baycrest · Wikimedia Commons",
+    "alt": "Star Ferry Pier, Tsim Sha Tsui in Hong Kong.",
+    "note": "The terminal and its berths are seen from above."
+  },
+  "credits": {
+    "cinematography": [
+      "Robert Elswit"
+    ],
+    "production": [
+      "Legendary Pictures",
+      "Flynn Picture Company",
+      "Seven Bucks Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Skyscraper_(2018_film)"
+    ]
+  }
+}

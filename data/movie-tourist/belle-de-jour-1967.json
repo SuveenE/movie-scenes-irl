@@ -1,0 +1,45 @@
+{
+  "id": "belle-de-jour-1967",
+  "film": "Belle de Jour",
+  "year": 1967,
+  "place": "Avenue des Champs-Élysées",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.8697,
+  "lon": 2.3075,
+  "source": "https://movie-tourist.blogspot.com/2014/08/belle-de-jour-1967.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhm6tWq3z1Pu3h2t4MEgaK9NIp_Y3Y_y0P5Vzftd6WwuTun8mGOYyafwrtVuGmmNhdWmevOT1_R6923p6dqA6a6jR-VOlT0uytgTu1A2OcbFZRVgoMYy41YLmWdBO7yuO5xPq8L7m5az4kZ/s1600/ClementiRobbery_79_AveChampsElysees.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2014/08/belle-de-jour-1967.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A figure walks past rows of shop windows."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Avenue_des_Champs-%C3%89lys%C3%A9es_July_24%2C_2009_N1.jpg/960px-Avenue_des_Champs-%C3%89lys%C3%A9es_July_24%2C_2009_N1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Avenue_des_Champs-%C3%89lys%C3%A9es_July_24,_2009_N1.jpg",
+    "credit": "Josh Hallett · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "note": "The shopfront has been remodelled. The location photo shows the avenue from above.",
+    "alt": "The avenue stretching into the distance between trees."
+  },
+  "scene": "The courier",
+  "description": "Marcel targets a courier on the Champs-Élysées.",
+  "hint": "Near number 79, angle down the sidewalk and let shop windows fill the left half of the frame. Place a friend mid-stride on the right.",
+  "analysis": "The windows divide the pavement into bright panels. A dark figure crossing them draws the eye away from the merchandise.",
+  "caution": "The pin marks the avenue. Use the public sidewalk near number 79 for the closest view.",
+  "imdb": "tt0061395",
+  "credits": {
+    "cinematography": [
+      "Sacha Vierny"
+    ],
+    "production": [
+      "Paris Film Production",
+      "Five Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belle_de_Jour_(film)"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "blackhat-2015",
+  "film": "Blackhat",
+  "year": 2015,
+  "imdb": "tt2717822",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Hong Kong–Macau Ferry Terminal",
+  "lat": 22.288858165768996,
+  "lon": 114.15183305740356,
+  "scene": "Boarding the helicopters",
+  "description": "The team races to helicopters on the ferry terminal roof before the raid.",
+  "hint": "Compare the low deck line against the distant hills in an existing image.",
+  "analysis": "The camera almost touches the deck. Running feet cut across the helicopter silhouette and make the space feel suddenly crowded.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2016/11/blackhat-chris-hemsworth-2015-hong-kong.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHV1qvWbXCK_YqDYlfW2mBzHExzR-bN9QuY8SUBLB3N7u0lacRVXPV0OdSIvPxMk5BhWZ2YOarEVSKIRD6xjG5CURDqt8dfa-8EBjyynFzQfQQhKq_JIXTnSj8O9H_n7LddMvHK1K6oSUz/s400-rw/vlcsnap-00045.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2016/11/blackhat-chris-hemsworth-2015-hong-kong.html",
+    "credit": "Blackhat (2015) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The team races to helicopters on the ferry terminal roof before the raid.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Hong_Kong-Macau_Ferry_Pier.jpg/960px-Hong_Kong-Macau_Ferry_Pier.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong-Macau_Ferry_Pier.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "credit": "Baycrest · Wikimedia Commons",
+    "alt": "Hong Kong–Macau Ferry Terminal in Hong Kong.",
+    "note": "The roof is visible above the ferry berths in the shore view."
+  },
+  "caution": "The helipad is restricted. Compare the roof from shore only.",
+  "filesOnly": true,
+  "credits": {
+    "cinematography": [
+      "Stuart Dryburgh"
+    ],
+    "production": [
+      "Legendary Pictures",
+      "Forward Pass"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackhat_(film)"
+    ]
+  }
+}

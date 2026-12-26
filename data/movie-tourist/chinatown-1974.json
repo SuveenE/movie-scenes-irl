@@ -1,0 +1,44 @@
+{
+  "id": "chinatown-1974",
+  "film": "Chinatown",
+  "year": 1974,
+  "place": "Echo Park Lake",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.0725,
+  "lon": -118.26083333,
+  "source": "https://movie-tourist.blogspot.com/2013/05/chinatown-1974.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_zrk-fbT8N7ZW_73X9nsp1q60WDJpNlZUBlXHcOCJgF3-3xHilJvj4pyRT78phZdJFw4UKntv5Obm78QNU3wBbYCBmRQe-lRFSDZ5nLng6s7sZWHT40M0IzaQMLr4lGYxpgCjU13SAqoq/s1600/EchoParkLake1_Chinatown.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/05/chinatown-1974.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Gittes points his camera across a boat on the lake."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Echo_Park_Lake_with_Downtown_Los_Angeles_Skyline.jpg/960px-Echo_Park_Lake_with_Downtown_Los_Angeles_Skyline.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Echo_Park_Lake_with_Downtown_Los_Angeles_Skyline.jpg",
+    "credit": "Adoramassey · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Echo Park Lake and the skyline at sunset.",
+    "note": "The location photo shows the whole lake from above."
+  },
+  "scene": "A photograph on the lake",
+  "description": "Gittes photographs Mulwray and his companion on Echo Park Lake.",
+  "hint": "On the shore, frame a friend in a hat on the left over the shoulder of a second friend holding a camera.",
+  "analysis": "Two hat brims point towards one another across a small gap. The camera between them makes even a sunny boat ride feel like surveillance.",
+  "imdb": "tt0071315",
+  "credits": {
+    "cinematography": [
+      "John A. Alonzo"
+    ],
+    "production": [
+      "Long Road Productions",
+      "Robert Evans Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinatown_(1974_film)"
+    ]
+  }
+}

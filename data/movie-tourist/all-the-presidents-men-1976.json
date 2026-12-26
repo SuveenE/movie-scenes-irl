@@ -1,0 +1,42 @@
+{
+  "id": "all-the-presidents-men-1976",
+  "film": "All the President's Men",
+  "year": 1976,
+  "place": "Thomas Jefferson Building, Library of Congress",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "lat": 38.8887,
+  "lon": -77.0046,
+  "source": "https://movie-tourist.blogspot.com/2012/07/all-presidents-men-1976.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKbXwB-r1wEXhPeOXWYvyfaJedT9S5nm6sMH0xGjYIVqpeDUqyF70uiAwecaMwyfJ4Cuj2dDHnQjU4e22YC_QIX8u1_ExSf2kzqCT0wk8QvEBYIZ7aC0FDvmBCCbjCuReB2FWXQCngUsQ/s1600/JeffersonBuildingSteps_AllThePresidentsMen.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/07/all-presidents-men-1976.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Visitors approach the library arches on a sweeping staircase."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Thomas_Jefferson_Building_Aerial_by_Carol_M._Highsmith.jpg/960px-Thomas_Jefferson_Building_Aerial_by_Carol_M._Highsmith.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Jefferson_Building_Aerial_by_Carol_M._Highsmith.jpg",
+    "credit": "Carol M. Highsmith · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The Thomas Jefferson Building seen from the air."
+  },
+  "scene": "Checking the records",
+  "description": "Woodward and Bernstein visit the Library of Congress to follow a lead.",
+  "hint": "From the base of the steps, face diagonally up to the arches and let the railing sweep towards the right.",
+  "analysis": "The broad staircase dwarfs the people climbing it. Its long sweep makes a search through government records look like a physical climb.",
+  "imdb": "tt0074119",
+  "credits": {
+    "cinematography": [
+      "Gordon Willis"
+    ],
+    "production": [
+      "Wildwood Enterprises"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/All_the_President's_Men_(film)"
+    ]
+  }
+}

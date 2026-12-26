@@ -31,10 +31,13 @@
     "kind": "frame"
   },
   "placeView": {
-    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipsK5U5lFDuX7buG-lKs_iU04b_Yol8ZrWkdT2WvS8HvVzaH4BrrYUkCwdbv_C4YDaj2e7AApEr7ztffciJDSppV8T9sxtFh7qNllBha27ZQvArm9sR60cT0ClKwJ7CteC-F4NwtcsempTVDuqcpbqFDDFfxig_EWG6FqHdY9HpYagL4kg1FCQ1Mk9E-k/s768/ArrivalStreet1_Now.jpg",
-    "source": "https://movie-tourist.blogspot.com/2023/08/the-magician-1958.html",
-    "credit": "Yuri G. · Movie Tourist",
-    "alt": "A lane of wooden houses in the open-air museum with tall blue shutters."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Skansen_huvudentre_2010.jpg/960px-Skansen_huvudentre_2010.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Skansen_huvudentre_2010.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Holger.Ellgaard · Wikimedia Commons",
+    "alt": "Skansen.",
+    "note": "The photograph identifies the open-air museum by its entrance."
   },
   "imdb": "tt0051365"
 }

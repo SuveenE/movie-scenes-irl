@@ -32,10 +32,12 @@
     "kind": "frame"
   },
   "placeView": {
-    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5Szna_VFzvmTDnhJztQ5LR_6exqJB8zP2kdjo59hHjQgq4lWChahV1Z6YCYnu0TuhLGBgNUeJFPQpobwad2ywKpwsatd6XwsGYmCABsCmZ_Ud5jcAoYE8S3F-EPftJR7wvIK2_ZwKeSAB/s1600/Koenigsplatz_GeneralView_Now.jpg",
-    "source": "https://movie-tourist.blogspot.com/2015/05/suspiria-1977.html",
-    "credit": "Yuri G. · Movie Tourist",
-    "alt": "The columned buildings and gateway of Königsplatz in daylight."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/MUC_K%C3%B6nigsplatzpano.jpg/960px-MUC_K%C3%B6nigsplatzpano.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:MUC_K%C3%B6nigsplatzpano.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Bbb · Wikimedia Commons",
+    "alt": "Königsplatz, Munich."
   },
   "imdb": "tt0076786"
 }

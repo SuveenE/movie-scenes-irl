@@ -1,0 +1,43 @@
+{
+  "id": "the-great-gatsby-1974",
+  "film": "The Great Gatsby",
+  "year": 1974,
+  "place": "Rosecliff",
+  "city": "Newport",
+  "country": "United States",
+  "lat": 41.46527778,
+  "lon": -71.30555556,
+  "source": "https://movie-tourist.blogspot.com/2016/04/the-great-gatsby-1974.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7pqxsLbf65ActK-AnL8ejR01H7X1Vul8S8_dYQVg2mD03nMcxtUmFmrgocQ7VnVunQ56P1h2UvS7GR-4u33AoxhycKZAPZwSq55L_HgvANi0YY_nXVtIhS8wjxmuMMsZwTwerHuP0dXGD/s1600/GatsbysMansionFront1_GreatGatsby.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2016/04/the-great-gatsby-1974.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A wide white mansion stands behind a green lawn."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Rosecliff_%281308020662%29.jpg/960px-Rosecliff_%281308020662%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rosecliff_(1308020662).jpg",
+    "credit": "n ole · Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "An oblique view of Rosecliff and its wings."
+  },
+  "scene": "Gatsby’s mansion",
+  "description": "Rosecliff appears as Gatsby’s Long Island estate.",
+  "hint": "From the visitor lawn, keep both wings in frame and give the sweep of grass nearly a third of the picture.",
+  "analysis": "The low, wide facade seems to stretch from one end of the lawn to the other. The empty foreground puts the house at a formal distance.",
+  "caution": "Check estate admission and photography rules before entering.",
+  "imdb": "tt0071577",
+  "credits": {
+    "cinematography": [
+      "Douglas Slocombe"
+    ],
+    "production": [
+      "Newdon Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Great_Gatsby_(1974_film)"
+    ]
+  }
+}

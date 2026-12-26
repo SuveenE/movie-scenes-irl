@@ -1,0 +1,43 @@
+{
+  "id": "baadshah-2013",
+  "film": "Baadshah",
+  "year": 2013,
+  "imdb": "tt2204243",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Jordan Road",
+  "lat": 22.3050895,
+  "lon": 114.1714444,
+  "scene": "Signs over Jordan Road",
+  "description": "An establishing shot looks west from the shopping district.",
+  "hint": "Aim west from the pavement near Nathan Road. Leave a thin gap of sky between the signs.",
+  "analysis": "Yellow light floods the gap between two dark walls of lettering. Even before the traffic registers, the signs announce a busy neighbourhood.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2026/08/baadshah-n-t-rama-rao-jr-2013-jordan.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpk22MuDgaqInoqOWYtT50pfasviBqXN2sIUiQ8dreOHDKFNpG99u_d84s4s89m52EurtAmHt7wiqXou50kdJUefVq6Z3EJ0-o3gofJP-ootGm6TyhxhN0s6ww-2TgDIFOuKXveCyrr7Mu8lU1rbhezGN3G_duNTegXR0NORzt8b5i227PLuil6WkjNvY/w400-h180-rw/Screenshot%202026-07-18%20113221.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2026/08/baadshah-n-t-rama-rao-jr-2013-jordan.html",
+    "credit": "Baadshah (2013) via Hong Kong and Macau Film & TV Locations",
+    "alt": "An establishing shot looks west from the shopping district.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/HK_Jordan_Road_2009.jpg/960px-HK_Jordan_Road_2009.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:HK_Jordan_Road_2009.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "WiNG · Wikimedia Commons",
+    "alt": "Jordan Road in Hong Kong.",
+    "note": "The shopfronts and signs have changed."
+  },
+  "credits": {
+    "cinematography": [
+      "K. V. Guhan"
+    ],
+    "production": [
+      "Parameswara Art Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baadshah_(2013_film)"
+    ]
+  }
+}

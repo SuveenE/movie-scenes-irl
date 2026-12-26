@@ -1,0 +1,45 @@
+{
+  "id": "absolute-power-1997",
+  "film": "Absolute Power",
+  "year": 1997,
+  "place": "Walters Art Museum",
+  "city": "Baltimore",
+  "country": "United States",
+  "lat": 39.296425,
+  "lon": -76.61649889,
+  "source": "https://movie-tourist.blogspot.com/2012/08/absolute-power-1997.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYteENdTPQmf2lG5rB1mRe1qeqDiPfcJ31AvN0OLcbO3xXgdDxJVNloTFMThVYYcnv1QQlxY6pCfnNJeQDhZQdSYg0ooKemGM-rJ43Y5QhaX7hIPHswCtawOWCZ31duY4X4oBduGpDzlo/s1600/GalleryWalterArtMuseum_AbsolutePower.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/08/absolute-power-1997.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Visitors sit among framed paintings in a long gallery."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Walters-museum-building_1.jpg/960px-Walters-museum-building_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Walters-museum-building_1.jpg",
+    "credit": "Dylan k · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The entrance to the Walters Art Museum.",
+    "note": "The reference photo shows the museum exterior. The gallery arrangement may differ."
+  },
+  "scene": "Sketching El Greco",
+  "description": "Luther Whitney studies an El Greco painting at the Walters.",
+  "hint": "Where photography is allowed, angle down a gallery wall and keep a seated friend low in the frame beneath the paintings.",
+  "analysis": "The paintings lead the eye deep into the room. Among all the seated visitors, a man quietly studying detail attracts little notice.",
+  "imdb": "tt0118548",
+  "credits": {
+    "cinematography": [
+      "Jack N. Green"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Castle Rock Entertainment",
+      "Malpaso Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Absolute_Power_(film)"
+    ]
+  }
+}

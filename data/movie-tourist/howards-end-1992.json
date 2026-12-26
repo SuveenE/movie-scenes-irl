@@ -1,0 +1,48 @@
+{
+  "id": "howards-end-1992",
+  "film": "Howards End",
+  "year": 1992,
+  "place": "Admiralty Arch",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.50678,
+  "lon": -0.12869,
+  "source": "https://movie-tourist.blogspot.com/2014/07/howards-end-1992.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2OPjYmxn3e38xrYkw1ucQunsY3Uk3MaQSEtcFaVcfzp89IySMzXrfGHNIH5n58Bq2S87iO347o4yDftmpH_LJyqs_0Xl_9EfOCKJ12jTKo2EGkE2qBqYZDMK2EUi2ZIsvrcu229LYBLYu/s1600/AdmiraltyArch_HowardsEnd.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2014/07/howards-end-1992.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Carriages cross in front of Admiralty Arch."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Admiralty_Arch%2C_London%2C_England_-_June_2009.jpg/960px-Admiralty_Arch%2C_London%2C_England_-_June_2009.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Admiralty_Arch,_London,_England_-_June_2009.jpg",
+    "credit": "Diliff · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The curved frontage facing The Mall."
+  },
+  "scene": "Christmas shopping",
+  "description": "Ruth and Margaret pass Admiralty Arch on their shopping trip.",
+  "hint": "From a pedestrian area by The Mall, look across the curve of the arches with the nearest opening on your right.",
+  "analysis": "The repeated arches carry the eye along the route of the carriages. A figure cut off at the edge adds to the sense of a crowded outing.",
+  "imdb": "tt0104454",
+  "credits": {
+    "cinematography": [
+      "Tony Pierce-Roberts"
+    ],
+    "production": [
+      "Merchant Ivory Productions",
+      "Sumitomo Corporation",
+      "Imagica Corporation",
+      "Cinema Ten",
+      "JSB Japan Satellite Broadcasting, Inc.",
+      "Ide Productions",
+      "FilmFour International"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Howards_End_(film)"
+    ]
+  }
+}

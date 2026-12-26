@@ -1,0 +1,48 @@
+{
+  "id": "the-hitchhikers-guide-to-the-galaxy-2005",
+  "film": "The Hitchhiker's Guide to the Galaxy",
+  "year": 2005,
+  "imdb": "tt0371724",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Wan Chai waterfront",
+  "lat": 22.2799097,
+  "lon": 114.1737282,
+  "scene": "The demolition announcement",
+  "description": "The city appears at night as the Vogons make their announcement to Earth.",
+  "hint": "Keep Central Plaza’s illuminated spire just right of centre with the shore curving away to the left.",
+  "analysis": "A scatter of cold lights follows the waterline. The tall triangular crown gives the eye one clear landmark in the darkness.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2026/11/the-hitchhikers-guide-to-galaxy-martin.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgknDLA59N_jZwMTkJkr7nOiFBGxFou8wpeZzS0ejAsnIN2vXeZ_fGvmfxYg8x5vFB5tWjGVAp2X8SmKShBfQDowp3g3c1NtLa1lLf8lHvkgeuaScUX6B5XqxWH0XtJ66pI9hdwZMCoTu0uBIFwUsPgqkBf6xVPCloWJ_5dLHEsfSi13cocedn78CJmtV8/w400-h165-rw/Screenshot%202026-10-17%20203643.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2026/11/the-hitchhikers-guide-to-galaxy-martin.html",
+    "credit": "The Hitchhiker's Guide to the Galaxy (2005) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The city appears at night as the Vogons make their announcement to Earth.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/%28HKG-Hong_Kong%29_Hong_Kong_Convention_and_Exhibition_Centre_2026-12-08.jpg/960px-%28HKG-Hong_Kong%29_Hong_Kong_Convention_and_Exhibition_Centre_2026-12-08.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:(HKG-Hong_Kong)_Hong_Kong_Convention_and_Exhibition_Centre_2026-12-08.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "S5A-0043 · Wikimedia Commons",
+    "alt": "Hong Kong Convention and Exhibition Centre in Hong Kong.",
+    "note": "This is a brief skyline insert. The comparison shows the Wan Chai waterfront by day."
+  },
+  "caution": "Use an existing skyline image for the elevated angle.",
+  "filesOnly": true,
+  "credits": {
+    "cinematography": [
+      "Igor Jadue-Lillo"
+    ],
+    "production": [
+      "Touchstone Pictures",
+      "Spyglass Entertainment",
+      "Hammer & Tongs Productions",
+      "Everyman Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hitchhiker's_Guide_to_the_Galaxy_(film)"
+    ]
+  }
+}

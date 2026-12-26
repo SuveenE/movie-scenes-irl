@@ -1,0 +1,44 @@
+{
+  "id": "double-indemnity-1944",
+  "film": "Double Indemnity",
+  "year": 1944,
+  "place": "Hollywood Bowl",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.11277778,
+  "lon": -118.33888889,
+  "source": "https://movie-tourist.blogspot.com/2013/01/double-indemnity-1944.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe22jQVCDhVPBvvYGENMJIE-P9tQ_weCJ5vblKeI0qkQT4jzBcGPweaJY8HJ0N28_eParCG65Rpg8hjNOMBCyraFd4QTfTHXCjrWoxMRXD-BLbXjUY1NMVHmDRQsp4p2Zw8nABf2hwsj0/s1600/HollywoodBowl1_DoubleIndemnity.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/01/double-indemnity-1944.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Two figures in shadow overlook the glowing concert shell."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Hollywood_Bowl_2024.jpg/960px-Hollywood_Bowl_2024.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hollywood_Bowl_2024.jpg",
+    "credit": "Edwardrhodes06 · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The Hollywood Bowl nestled into the hills.",
+    "note": "The location photo shows the shell from inside the amphitheatre."
+  },
+  "scene": "Overlooking the Bowl",
+  "description": "Walter and Lola talk in the hills above the Hollywood Bowl.",
+  "hint": "If the shell is visible from an open overlook, place two friends in shade on the right and leave the bright stage on the left.",
+  "analysis": "The concert is reduced to a tiny pool of light between the trees. The darkness around the pair makes their conversation feel hidden from the crowd.",
+  "caution": "The pin marks the venue. Use a public viewpoint and stay on marked paths.",
+  "imdb": "tt0036775",
+  "credits": {
+    "cinematography": [
+      "John Seitz"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Double_Indemnity"
+    ]
+  }
+}

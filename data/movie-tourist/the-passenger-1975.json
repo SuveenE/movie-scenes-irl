@@ -31,10 +31,13 @@
     "kind": "frame"
   },
   "placeView": {
-    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDTHU5SI0qFPA90LdFRbKJnjAo8D9UTMB1oWAhQ2F4thXycWlRKFZ9IkHtrdiHTIQZbVWOXImqCDVVp-Lo-Y9i8TSguBA77rxEZcGUF9aXbE6bXMeNjL9NIMKCOa_qgeW9dsBDBhyo8-lw/s1600/TheatinerStrNearOdeonsplatz_Now.jpg",
-    "source": "https://movie-tourist.blogspot.com/2012/06/passenger-1975.html",
-    "credit": "Yuri G. · Movie Tourist",
-    "alt": "The narrow street opens onto the square beside a stone façade."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Odeonsplatz2%2C_M%C3%BCnchen.jpg/960px-Odeonsplatz2%2C_M%C3%BCnchen.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Odeonsplatz2,_M%C3%BCnchen.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Gryffindor · Wikimedia Commons",
+    "alt": "Odeonsplatz in Munich.",
+    "note": "The photo shows the square beside the street."
   },
   "imdb": "tt0073580"
 }

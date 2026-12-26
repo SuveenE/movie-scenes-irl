@@ -1,0 +1,45 @@
+{
+  "id": "the-killer-1989",
+  "film": "The Killer",
+  "year": 1989,
+  "imdb": "tt0097202",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Yee Wo Street",
+  "lat": 22.2797411,
+  "lon": 114.1860337,
+  "scene": "Setting up the sting",
+  "description": "A night view looks west along Yee Wo Street before the police operation.",
+  "hint": "From a public footbridge, aim down the line of tram tracks as the signs come on.",
+  "analysis": "Pools of white neon bloom into the darkness on both sides. A single red sign rises above them to mark the centre of the street.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2023/03/the-killer-chow-yun-fat-1989-yee-wo.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpWNIfzmgZspSnOArFQykner2Je_aO7zj_bUojig6nqxDiwgynWCn3CM6gMMJ5u7ey4y8VB_BIeYvSnWc6MCAd6HUEXu-9ErxwzlDW4-QtU2LSrY_HFM8PfnRrdOECg0R9ICJPsp_jGyff6EOvvErI5eJBpj3pvsX8crfU0VWlyEpnUKyurStQofsn/w400-h221-rw/vlcsnap-2023-02-03-17h46m20s830.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2023/03/the-killer-chow-yun-fat-1989-yee-wo.html",
+    "credit": "The Killer (1989) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A night view looks west along Yee Wo Street before the police operation.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/HongKongCitizens.jpg/960px-HongKongCitizens.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:HongKongCitizens.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Toby Oxborrow · Wikimedia Commons",
+    "alt": "Yee Wo Street in Hong Kong.",
+    "note": "A brighter view down the shopping street."
+  },
+  "credits": {
+    "cinematography": [
+      "Peter Pau",
+      "Wing Hung Wong"
+    ],
+    "production": [
+      "Film Workshop",
+      "Magnum Presentations"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Killer_(1989_film)"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "barcelona-1994",
+  "film": "Barcelona",
+  "year": 1994,
+  "place": "Hospital de Sant Pau",
+  "city": "Barcelona",
+  "country": "Spain",
+  "lat": 41.41277778,
+  "lon": 2.17444444,
+  "source": "https://movie-tourist.blogspot.com/2012/09/barcelona-1994.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrwW6GXMCKo2KiNjFhsC032NIqZml0WppioYuSPHQOySLO-WPdQ3rGwz-7K7XDgcto7yS7hAX-vkR9Dn6Rpxcj0EqvmjpTZIin5ywcr6s8irxVSxUCbyrhPe7jLY1zhF0fSGIdYD3nlos/s1600/HospitalSanPau_Barcelona.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/09/barcelona-1994.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Iron gates flank the hospital entrance at night."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Hospital_Sant_Pau%2C_main_facade.jpg/960px-Hospital_Sant_Pau%2C_main_facade.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hospital_Sant_Pau,_main_facade.jpg",
+    "credit": "Thomas Ledl · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The main pavilion of the hospital in daylight."
+  },
+  "scene": "Fred at the hospital",
+  "description": "Fred is taken to the hospital after he is wounded.",
+  "hint": "From the public approach to the historic site, centre the entrance arch between the two iron gates.",
+  "analysis": "The gates form a dark border around the lit windows. The bright doorway at the centre promises a way inside.",
+  "imdb": "tt0109219",
+  "credits": {
+    "cinematography": [
+      "John Thomas"
+    ],
+    "production": [
+      "Castle Rock Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barcelona_(film)"
+    ]
+  }
+}

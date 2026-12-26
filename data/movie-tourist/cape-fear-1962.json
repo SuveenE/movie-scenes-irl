@@ -1,0 +1,44 @@
+{
+  "id": "cape-fear-1962",
+  "film": "Cape Fear",
+  "year": 1962,
+  "place": "Johnson Square",
+  "city": "Savannah",
+  "country": "United States",
+  "lat": 32.0799,
+  "lon": -81.0915,
+  "source": "https://movie-tourist.blogspot.com/2022/10/cape-fear-1962.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCy-xOtG-uC2-VF0umN8XKDIAHORKLm3BkOKU2dEkRheO3UHdyPYfEl84iDhxOZ4LdKeMN3m5BjbpiFA8IenLGZnKX8QWpmiHHx-042KUhiwrxE49ceCND9swCoYNN91jBGrVJIdf8O8sqkMic-6u1zw_-WEvHgLCzEEx8mO0y1CGkKAGGJZ_VM-uk/s720/JohnsonSqLookingAtBull.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2022/10/cape-fear-1962.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Cars cross Bull Street in the shade of a tree."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Nathanael_Greene_Monument_%28Savannah%2C_Georgia%29.jpg/960px-Nathanael_Greene_Monument_%28Savannah%2C_Georgia%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nathanael_Greene_Monument_(Savannah,_Georgia).jpg",
+    "credit": "Smallbones · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "The obelisk at the centre of Johnson Square.",
+    "note": "The location photo looks into the square. The film looks out from it and the corner buildings have changed."
+  },
+  "scene": "A street in Savannah",
+  "description": "The camera looks south from Johnson Square towards Bull Street.",
+  "hint": "From the park edge, use a tree trunk to divide the view of the buildings opposite. Include the flower bed at its foot.",
+  "analysis": "Dark foliage frames a bright intersection. Passing cars and pedestrians seem to enter and leave the picture in separate streams.",
+  "imdb": "tt0055824",
+  "credits": {
+    "cinematography": [
+      "Sam Leavitt"
+    ],
+    "production": [
+      "Melville Productions",
+      "Talbot Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cape_Fear_(1962_film)"
+    ]
+  }
+}

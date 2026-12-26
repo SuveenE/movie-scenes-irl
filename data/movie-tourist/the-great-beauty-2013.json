@@ -34,10 +34,12 @@
     "kind": "frame"
   },
   "placeView": {
-    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfc5IP6VPBi57swsPS05-LP2F7FHlINYn0blmjzRFqAROc-X2lgIW626fPf7brStPhX0-1MIMl4g0yOjcwHQSJmbdUJtQXnNHCC9G_f4d96y42sS0K0AenFNNrtub_YDz5BUBY8cARirDC/s1600/FontanaDellAquaPaola_Now.jpg",
-    "source": "https://movie-tourist.blogspot.com/2014/07/the-great-beauty-2013.html",
-    "credit": "Lois via Movie Tourist",
-    "alt": "A daylight view of the fountain’s five arches and the inscribed stone panel above them."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Fontanone_dell%27Acqua_Paola.jpg/960px-Fontanone_dell%27Acqua_Paola.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fontanone_dell%27Acqua_Paola.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Labicanense · Wikimedia Commons",
+    "alt": "Fontana dell'Acqua Paola in Rome."
   },
   "imdb": "tt2358891"
 }

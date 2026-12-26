@@ -1,0 +1,43 @@
+{
+  "id": "eat-pray-love-2010",
+  "film": "Eat Pray Love",
+  "year": 2010,
+  "place": "Colosseum",
+  "city": "Rome",
+  "country": "Italy",
+  "lat": 41.8903,
+  "lon": 12.4922,
+  "source": "https://movie-tourist.blogspot.com/2014/05/eat-pray-love-2010.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMH27K78XLqahtZ7AZX_C1I8bVxxzqx9fk8i_gsaGSZs0ZrF2qHaW_MwE0wgG1j24k5RGLu2a59VTzWdktttcj2_wUMHejlWFGec6A1PKLQvlnnLpIymg_lYxVFMP8e5qybG8tK2GAHEPT/s1600/Colosseum_EatPray.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2014/05/eat-pray-love-2010.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Rows of arches sweep across a warm-toned view of Rome."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+    "credit": "FeaturedPics · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The outer wall of the Colosseum."
+  },
+  "scene": "A glimpse of ancient Rome",
+  "description": "The curved outer wall of the Colosseum fills Liz’s view of Rome.",
+  "hint": "From the pedestrian approach, let the tiers of arches sweep into the right edge. Leave a wedge of open city at left.",
+  "analysis": "The rows of openings grow larger towards the right. Their curve draws us around the building as if we were moving past it.",
+  "imdb": "tt0879870",
+  "credits": {
+    "cinematography": [
+      "Robert Richardson"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Plan B Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eat_Pray_Love"
+    ]
+  }
+}

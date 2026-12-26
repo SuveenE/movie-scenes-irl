@@ -1,0 +1,43 @@
+{
+  "id": "the-day-the-earth-stood-still-1951",
+  "film": "The Day the Earth Stood Still",
+  "year": 1951,
+  "place": "The Ellipse",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "lat": 38.8939,
+  "lon": -77.0366,
+  "source": "https://movie-tourist.blogspot.com/2012/08/the-day-earth-stood-still-1951.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijadB0459uM7Isy-p9v_wGlL8q-XW1wjam3LomBSHuO95p16mH8m7ovJj-oU5VNHNpRXiSxMCZp_9HkmQmAkHNYtlO8ZSFA2QcRH88qg2oU9WV1APya3LucUSIwuyYL_FO4igzg7c2xgY/s1600/TheEllipse_DayThe+Earth.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/08/the-day-earth-stood-still-1951.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A crowd surrounds a flying saucer near the Washington Monument."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Aerial_view_of_White_House_and_the_Ellipse.jpg/960px-Aerial_view_of_White_House_and_the_Ellipse.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_White_House_and_the_Ellipse.jpg",
+    "credit": "Carol M. Highsmith · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "The open oval of grass south of the White House.",
+    "note": "The film adds the spacecraft to a raised view of the park."
+  },
+  "scene": "The landing",
+  "description": "A spacecraft touches down on the Ellipse near the Washington Monument.",
+  "hint": "From an open public viewpoint, keep the monument well to the left and leave open lawn on the right.",
+  "analysis": "A familiar vertical landmark offsets the low curve of the spacecraft. The ring of spectators makes the visitor from space look enormous.",
+  "imdb": "tt0043456",
+  "credits": {
+    "cinematography": [
+      "Leo Tover"
+    ],
+    "production": [
+      "20th Century-Fox"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Day_the_Earth_Stood_Still"
+    ]
+  }
+}

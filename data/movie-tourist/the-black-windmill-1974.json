@@ -1,0 +1,42 @@
+{
+  "id": "the-black-windmill-1974",
+  "film": "The Black Windmill",
+  "year": 1974,
+  "place": "Pont de Bercy",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.83805556,
+  "lon": 2.375,
+  "source": "https://movie-tourist.blogspot.com/2014/07/the-black-windmill-1974.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNiTTd97L4WghMQWkd_hpH2VVgr1PR0zXvw_imj1hfiFPnCm5OgMRGCdm6Cf5sATd6f1HXTgpm2iqAVGewdPkjfmV-GccWr3lfcrVYs716A4P-LSGe6cY6ZuOO03ef8tXTShAOQfRhL6pE/s1600/BridgeChase_BlackWindmill.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2014/07/the-black-windmill-1974.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "The upper arches of the bridge are lit against a black sky."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bercy_%28m%C3%A9tro_Paris%29_MP73_%282%29_par_Cramos.JPG/960px-Bercy_%28m%C3%A9tro_Paris%29_MP73_%282%29_par_Cramos.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Bercy_(m%C3%A9tro_Paris)_MP73_(2)_par_Cramos.JPG",
+    "credit": "Cramos · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "A train on the viaduct over the Pont de Bercy."
+  },
+  "scene": "Pursuit on the Seine",
+  "description": "Police pursue Tarrant across the Pont de Bercy.",
+  "hint": "From the riverbank after dusk, line up the two tiers of arches and let the deck slope down towards the right.",
+  "analysis": "The upper arches make a bright dotted line across the water. The darkness below narrows the search for movement to the bridge deck.",
+  "imdb": "tt0071229",
+  "credits": {
+    "cinematography": [
+      "Ousama Rawi"
+    ],
+    "production": [
+      "Zanuck/Brown Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Black_Windmill"
+    ]
+  }
+}

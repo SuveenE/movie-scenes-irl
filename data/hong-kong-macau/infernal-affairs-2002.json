@@ -1,0 +1,47 @@
+{
+  "id": "infernal-affairs-2002",
+  "film": "Infernal Affairs",
+  "year": 2002,
+  "imdb": "tt0338564",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Kwun Tong Ferry Pier",
+  "lat": 22.306185,
+  "lon": 114.221434,
+  "scene": "Hunting the mole",
+  "description": "Lau receives his new assignment at a driving range staged on a ferry pier roof.",
+  "hint": "In a harbour image, leave most of the frame to the clouds. Place silhouettes low against the skyline.",
+  "analysis": "A thin black roofline supports a handful of tiny figures. The high, bright clouds give the conversation an unusually exposed setting.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2020/12/infernal-affairs-andy-lau-2002-kwun.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2ZN3VaeLjbjrrLFabeyQQP-UuUJ2aABsDa8S91f26766IcEults0ACGPH8ODD54ntnJrFrgeEujkIM7J1XOS9irD20o63VehxMIIrMGvV534OcNOIN6sDqi6lffCSpM0_yfz6G0Af4HB-/w400-h248-rw/vlcsnap-2020-12-07-17h22m25s150.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2020/12/infernal-affairs-andy-lau-2002-kwun.html",
+    "credit": "Infernal Affairs (2002) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Lau receives his new assignment at a driving range staged on a ferry pier roof.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Kwun_Tong_Ferry_Pier_in_January_2014.jpg/960px-Kwun_Tong_Ferry_Pier_in_January_2014.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kwun_Tong_Ferry_Pier_in_January_2014.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Citobun · Wikimedia Commons",
+    "alt": "Kwun Tong Ferry Pier in Hong Kong.",
+    "note": "The terminal exterior shows the roof used for the driving range."
+  },
+  "caution": "The camera was on a rooftop. Stay in public passenger areas and compare existing images.",
+  "filesOnly": true,
+  "credits": {
+    "cinematography": [
+      "Andrew Lau",
+      "Lai Yiu-fai"
+    ],
+    "production": [
+      "Media Asia Films",
+      "Basic Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Infernal_Affairs"
+    ]
+  }
+}

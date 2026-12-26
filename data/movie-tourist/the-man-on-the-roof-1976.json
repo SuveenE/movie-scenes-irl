@@ -1,0 +1,43 @@
+{
+  "id": "the-man-on-the-roof-1976",
+  "film": "The Man on the Roof",
+  "year": 1976,
+  "place": "Kornhamnstorg",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "lat": 59.32277778,
+  "lon": 18.07138889,
+  "source": "https://movie-tourist.blogspot.com/2023/09/the-man-on-roof-1976.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpA3It94p3bfFPpcPov1t9Z-imzlBXXt2jxWNtSBELx-6yDK0XYPcIa8vDW2giObvt9bjGcUT-2PMjQYSWTwQhCqp56p3kAqHYVQHJIbQ8CgI9HOpPVbRR3yaUwNAjUprfedH3a2CTqOeVEObm_HmqB-AoVwNx8XR-5UY59CBYpyP4KIm1LKQz1cBogOQ/s955/PhoneBoothKornhamnstorg_ManOnThe%20Roof.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2023/09/the-man-on-roof-1976.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Beck stands beside a green telephone kiosk on the quay."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Kornhamnstorg_March_2026_01.jpg/960px-Kornhamnstorg_March_2026_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kornhamnstorg_March_2026_01.jpg",
+    "credit": "ArildV · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The waterfront buildings along Kornhamnstorg."
+  },
+  "scene": "Beck makes a call",
+  "description": "Beck stops at a telephone box on Kornhamnstorg.",
+  "hint": "Face the water from the square and use a vertical street fixture just right of centre to partially hide a friend.",
+  "analysis": "The booth interrupts a long band of waterfront buildings. Beck seems to slip out of the city’s flow for the length of the call.",
+  "imdb": "tt0074857",
+  "credits": {
+    "cinematography": [
+      "Odd Geir Sæther",
+      "Per Källberg"
+    ],
+    "production": [
+      "SF Studios, Swedish Film Institute, Bo Widerberg Film AB"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Man_on_the_Roof"
+    ]
+  }
+}

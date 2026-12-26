@@ -1,0 +1,44 @@
+{
+  "id": "the-vanishing-1988",
+  "film": "The Vanishing",
+  "year": 1988,
+  "place": "Nîmes Cathedral",
+  "city": "Nîmes",
+  "country": "France",
+  "lat": 43.83833333,
+  "lon": 4.36055556,
+  "source": "https://movie-tourist.blogspot.com/2026/07/the-vanishing-1988.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQQaNHFQaz9vhnmfGTuAWg2Dqai_6SeKG7QZ1T7KOOF8E7cb9DyCkDva8-qr5gG2NmDLoFR82QbBV2ClfHGcYoqikcYUonJ5gWkZkvvD3j3bc_OQoU8BX37I8JuuWpQu-xxsVZ3ZkauvO3GhvHoXouOqE0SJneKyhbFoNIhbIy7p8RgCwr0sKffSy5NxE/s800/PlAuxHerbesCathedral1_HQVS.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2026/07/the-vanishing-1988.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Café tables stand in front of the cathedral wall."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cathedral%2C_Nimes.JPG/960px-Cathedral%2C_Nimes.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Cathedral,_Nimes.JPG",
+    "credit": "Cancre · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The square bell tower of Nîmes Cathedral."
+  },
+  "scene": "Looking around the square",
+  "description": "Lieneke takes photographs of the cathedral while Rex waits in Place aux Herbes.",
+  "hint": "From a café terrace, keep the chairs low in the frame and let the cathedral wall fill the background.",
+  "analysis": "The pale stone makes even a distant passerby stand out. The seated figures give us the uneasy perspective of someone watching the square.",
+  "imdb": "tt0096163",
+  "credits": {
+    "cinematography": [
+      "Toni Kuhn"
+    ],
+    "production": [
+      "Golden Egg Films",
+      "Ingrid Productions",
+      "MGS Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Vanishing_(1988_film)"
+    ]
+  }
+}

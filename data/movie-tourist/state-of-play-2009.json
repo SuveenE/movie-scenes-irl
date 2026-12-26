@@ -1,0 +1,46 @@
+{
+  "id": "state-of-play-2009",
+  "film": "State of Play",
+  "year": 2009,
+  "place": "Ben's Chili Bowl",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "lat": 38.9172,
+  "lon": -77.0288,
+  "source": "https://movie-tourist.blogspot.com/2013/04/state-of-play-2009.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiigw8ADDngWjYNmkyJMvFC9FwRPgtMXurG0y7nteuZUkR13YOEnue7mPk67xcqAkXVjglqXoqYZvIwxZZYfoMf6OML6mFpgZ_WzOz6r4mW0kWesnseEBoYkd7ORva6Goj0odzDHbiS2Xo/s1600/BensChiliBowl1_StateOfPlay.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/04/state-of-play-2009.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Two people lean over a busy lunch counter."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Ben%27s_Chili_Bowl.jpg/960px-Ben%27s_Chili_Bowl.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ben%27s_Chili_Bowl.jpg",
+    "credit": "Ben Schumin · Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "alt": "The red and yellow frontage of Ben’s Chili Bowl.",
+    "note": "The location photo identifies the restaurant by its street sign."
+  },
+  "scene": "Cal’s missing briefcase",
+  "description": "Cal loses his briefcase during a visit to Ben’s Chili Bowl.",
+  "hint": "With permission, shoot along the counter and have two friends lean in from opposite sides.",
+  "analysis": "The counter points straight into the packed back of the diner. With both people intent on each other, the rest of the room slips out of focus.",
+  "imdb": "tt0473705",
+  "credits": {
+    "cinematography": [
+      "Rodrigo Prieto"
+    ],
+    "production": [
+      "Working Title Films",
+      "StudioCanal",
+      "Relativity Media",
+      "Andell Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/State_of_Play_(film)"
+    ]
+  }
+}

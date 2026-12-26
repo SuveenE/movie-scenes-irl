@@ -1,0 +1,45 @@
+{
+  "id": "the-world-of-suzie-wong-1960",
+  "film": "The World of Suzie Wong",
+  "year": 1960,
+  "imdb": "tt0054483",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Statue Square at Chater Road",
+  "lat": 22.281912363376176,
+  "lon": 114.16006696322938,
+  "scene": "Crossing Central",
+  "description": "A pedestrian carrying a box crosses near the Cenotaph.",
+  "hint": "Look across the corner from the square, with the façade on the left and an upright post near the centre.",
+  "analysis": "The pole briefly hides the walker’s face. A strong curve in the corner building leads the eye around that obstruction.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2012/01/the-world-of-suzie-wong-william-holden_10.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj21YqR-GCA9TnqdzKkj1UX9PPWKH5KJzY46SMWcYtGJkzZ4vFnMv-e9CDQ7ZtfGo8Wb9Krq8diUNgTel7oc43CLLVR47tJvfMHAx9T86ZVPAFFwi-yEopIullyM8m59POAXRQZCVzb08Y/s400-rw/vlcsnap-2015-05-14-21h34m32s32.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2012/01/the-world-of-suzie-wong-william-holden_10.html",
+    "credit": "The World of Suzie Wong (1960) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A pedestrian carrying a box crosses near the Cenotaph.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/HK_Statue_Square_Plaza_Overview.jpg/960px-HK_Statue_Square_Plaza_Overview.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:HK_Statue_Square_Plaza_Overview.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "WiNG · Wikimedia Commons",
+    "alt": "Statue Square in Hong Kong.",
+    "note": "The current comparison looks into the adjoining gardens."
+  },
+  "credits": {
+    "cinematography": [
+      "Geoffrey Unsworth"
+    ],
+    "production": [
+      "World Enterprises, Inc.",
+      "Worldfilm, Ltd",
+      "Paramount British Pictures, Ltd"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_World_of_Suzie_Wong_(film)"
+    ]
+  }
+}

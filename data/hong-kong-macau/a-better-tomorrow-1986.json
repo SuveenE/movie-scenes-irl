@@ -1,0 +1,45 @@
+{
+  "id": "a-better-tomorrow-1986",
+  "film": "A Better Tomorrow",
+  "year": 1986,
+  "imdb": "tt0092263",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Connaught Road Central",
+  "lat": 22.28513,
+  "lon": 114.15584,
+  "scene": "Sung at the wheel",
+  "description": "Sung’s taxi route takes him under the footbridges of Central.",
+  "hint": "Use a pedestrian walkway to look down the traffic lanes toward the next bridge.",
+  "analysis": "The overhead crossing forms a second horizon. Between the towers, even the buses look small.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2026/12/a-better-tomorrow-chow-yun-fat-1986_01465995908.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEFp_t4kyMS1lyw2IlvKUDvR-0aTPtFyfPkcOd3w3OP9SmZCc2Q01k-NlmLlk9e0tMheCVlWicGrndtAfUDQbcsQfUdTqCoZZVXMBI7newaiT1ddvMPM3zxd9GhdngpV0kqj4Q7p21x60hjAPwvq90t2xDMhUN680WJZHOku8otD9Lj4niwCpQ_kEnfYc/w400-h209-rw/Screenshot%202026-11-19%20005147.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2026/12/a-better-tomorrow-chow-yun-fat-1986_01465995908.html",
+    "credit": "A Better Tomorrow (1986) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Sung’s taxi route takes him under the footbridges of Central.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Connaught_Road_Central_near_Exchange_Square_at_night.jpg/960px-Connaught_Road_Central_near_Exchange_Square_at_night.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Connaught_Road_Central_near_Exchange_Square_at_night.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Exploringlife · Wikimedia Commons",
+    "alt": "Connaught Road in Hong Kong.",
+    "note": "A night view farther along Connaught Road."
+  },
+  "credits": {
+    "cinematography": [
+      "Horace Wong"
+    ],
+    "production": [
+      "Cinema City",
+      "Film Workshop"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q641346",
+      "https://en.wikipedia.org/wiki/A_Better_Tomorrow"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "end-of-the-game-1975",
+  "film": "End of the Game",
+  "year": 1975,
+  "place": "Nydeggbrücke",
+  "city": "Bern",
+  "country": "Switzerland",
+  "lat": 46.94833333,
+  "lon": 7.45888889,
+  "source": "https://movie-tourist.blogspot.com/2016/08/end-of-game-1975.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKH7n8ASQ_hh1ODdvBx7uEapN5oMdQLCGNTcZbmg_GKZqjQdI_0s8AJE3cfdtYmo706xx_0nLqPphERu9jz7j89HVeQenVsTguu8rQxmEjVX_tmBwvQmepuUzxUjce5j4giXNpAEuEWJc/s1600/Nydeggbrucke1_EndOfTheGame.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2016/08/end-of-game-1975.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A car crosses the stone arch beneath a row of roofs."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Nydeggbruecke_Untertorbruecke_Bern.jpg/960px-Nydeggbruecke_Untertorbruecke_Bern.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nydeggbruecke_Untertorbruecke_Bern.jpg",
+    "credit": "Baikonur · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The Nydeggbrücke above the Aare."
+  },
+  "scene": "The road into Bern",
+  "description": "Clenin arrives by way of the bridge over the Aare.",
+  "hint": "Look towards the western bank from a riverside path and position the roofline just above the bridge parapet.",
+  "analysis": "The road draws a fine horizontal line across a patchwork of roofs. A passing car is the only clue to how large the arch really is.",
+  "imdb": "tt0075140",
+  "credits": {
+    "cinematography": [
+      "Roberto Gerardi",
+      "Ennio Guarnieri",
+      "Klaus König"
+    ],
+    "production": [
+      "MFG-Film",
+      "T.R.A.C."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/End_of_the_Game"
+    ]
+  }
+}

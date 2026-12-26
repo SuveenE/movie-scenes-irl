@@ -1,0 +1,48 @@
+{
+  "id": "ghost-in-the-shell-2017",
+  "film": "Ghost in the Shell",
+  "year": 2017,
+  "imdb": "tt1219827",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Des Voeux Road Central at Jubilee Street",
+  "lat": 22.28449106516273,
+  "lon": 114.15574336137695,
+  "scene": "Major in Central",
+  "description": "Major appears in profile at a busy crossing in Central.",
+  "hint": "From the pavement, put a companion on the left in profile and leave the intersection open beyond.",
+  "analysis": "A dark profile holds steady against the luminous signs. The yellow markings and moving figures carry the eye across the street behind her.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2017/10/ghost-in-shell-scarlett-johansson-2017_22.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgak3jWFDRyfrEqgm1C-jP7kbo_lOSJCafAZYEvX9R00dKUq3jUKhfQjRbr7hAV26ZveCDFaYFBBLrLSRZVvckGK2t60NOQKxUYvwBKblCrQ8xwi9HT396TdETYCwJKCsgmAff6x3qdLYpC/s400-rw/vlcsnap-00007.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2017/10/ghost-in-shell-scarlett-johansson-2017_22.html",
+    "credit": "Ghost in the Shell (2017) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Major appears in profile at a busy crossing in Central.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Des_Voeux_Road_Central_at_night.jpg/960px-Des_Voeux_Road_Central_at_night.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Des_Voeux_Road_Central_at_night.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Exploringlife · Wikimedia Commons",
+    "alt": "Des Voeux Road in Hong Kong.",
+    "note": "A higher view along the same tram corridor. The film adds digital signs."
+  },
+  "credits": {
+    "cinematography": [
+      "Jess Hall"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "Amblin Partners",
+      "DreamWorks Pictures",
+      "Reliance Entertainment",
+      "Arad Productions",
+      "Steven Paul Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(2017_film)"
+    ]
+  }
+}

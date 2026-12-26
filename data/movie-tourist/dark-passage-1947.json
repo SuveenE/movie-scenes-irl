@@ -1,0 +1,43 @@
+{
+  "id": "dark-passage-1947",
+  "film": "Dark Passage",
+  "year": 1947,
+  "place": "Golden Gate Bridge",
+  "city": "San Francisco",
+  "country": "United States",
+  "lat": 37.81972222,
+  "lon": -122.47861111,
+  "source": "https://movie-tourist.blogspot.com/2015/08/dark-passage-1947.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSU5qaAer8GNri6L5jbIa9hDiD4TyzuDgT8vLjxAp1a2KEjenr2qOmYXSoiDlwj9fgQoGC_SEmMpyi5exzXbpO0imJVzi7hA16kQfA7JcFc1UYXEOio_bOnTxn-mzBBYdoAP175JOwkOe0/s1600/GoldenGateBridge_DarkPassage.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2015/08/dark-passage-1947.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Cars pass through a bridge tower in black and white."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Golden_Gate_Bridge_as_seen_from_Battery_East.jpg/960px-Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+    "credit": "Frank Schulenburg · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The Golden Gate Bridge seen from the shore."
+  },
+  "scene": "Past the roadblock",
+  "description": "Irene takes Vincent Parry across the Golden Gate Bridge.",
+  "hint": "From an open pedestrian path, look along the bridge with the nearest tower to one side and the suspension cables overhead.",
+  "analysis": "The evenly spaced cables divide the journey into small intervals. Each one marks a little more distance travelled with Parry hidden away.",
+  "caution": "Stay on the walkway and follow bridge access signs.",
+  "imdb": "tt0039302",
+  "credits": {
+    "cinematography": [
+      "Sidney Hickox"
+    ],
+    "production": [
+      "Warner Bros. Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dark_Passage_(film)"
+    ]
+  }
+}

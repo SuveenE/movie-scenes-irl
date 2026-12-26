@@ -1,0 +1,44 @@
+{
+  "id": "the-sting-1973",
+  "film": "The Sting",
+  "year": 1973,
+  "place": "Santa Monica Pier",
+  "city": "Santa Monica",
+  "country": "United States",
+  "lat": 34.00861111,
+  "lon": -118.49861111,
+  "source": "https://movie-tourist.blogspot.com/2013/03/the-sting-1973.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnJ_08ycAYqLlt8e1Tuu6H3wBJ9xauUNpioSB60JKpQAif7l_8FVrtU3jiQGH2D2CxrlzPV-Q-aEzWZxui5SIomZ8yVGlxpy5zoD8XN7VEAQfj-P6Z4Aft0JUALkhKCmUPVt37OBTVJeQ/s1600/SantaMonicaPierCarousel_Sting.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/03/the-sting-1973.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A car approaches the carousel beneath a fictional skyline."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Santa_monica_pier_entrance_evening.jpg/960px-Santa_monica_pier_entrance_evening.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_monica_pier_entrance_evening.jpg",
+    "credit": "web4camguy · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "alt": "Santa Monica Pier’s illuminated entrance arch.",
+    "note": "The photo shows the pier entrance. The film added the Chicago skyline with a matte painting."
+  },
+  "scene": "Gondorff’s carousel",
+  "description": "The carousel on Santa Monica Pier appears in a fictional Chicago streetscape.",
+  "hint": "From the public pier, line up the side of the carousel building with a receding rail and leave the skyline open.",
+  "analysis": "The rail and the building draw the eye down a narrow stretch of road. A painted skyline extends that short approach into a crowded city.",
+  "imdb": "tt0070735",
+  "credits": {
+    "cinematography": [
+      "Robert Surtees"
+    ],
+    "production": [
+      "Universal Pictures",
+      "The Zanuck/Brown Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Sting"
+    ]
+  }
+}

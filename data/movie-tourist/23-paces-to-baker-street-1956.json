@@ -1,0 +1,42 @@
+{
+  "id": "23-paces-to-baker-street-1956",
+  "film": "23 Paces to Baker Street",
+  "year": 1956,
+  "place": "Albert Memorial",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.50241,
+  "lon": -0.17774,
+  "source": "https://movie-tourist.blogspot.com/2014/08/23-paces-to-baker-street-1956.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMug10wfpBScX1y1Ie405KoP2B-vocX8KrIixPjKxGwzHYVi21hmB7JrmS8qJ7bxt25rNOlz4RjcX8M5odSb3fvcmSYVzblrA9mOGBMjhWHXyXVUunCwWLPR32ZFxTV-FPUGVVadxZeOra/s1600/AlbertMemorial23_KensingtonGardens.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2014/08/23-paces-to-baker-street-1956.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "The Albert Memorial stands in a gap between lines of trees."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Albert_Memorial%2C_London_-_May_2008.jpg/960px-Albert_Memorial%2C_London_-_May_2008.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Albert_Memorial,_London_-_May_2008.jpg",
+    "credit": "Diliff · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The gilded spire of the Albert Memorial."
+  },
+  "scene": "The Albert Memorial",
+  "description": "A distant view through Kensington Gardens frames the memorial between rows of trees.",
+  "hint": "Stand well back on a garden path and centre the spire in the gap between the trees.",
+  "analysis": "The trees make a narrowing corridor of light. The monument stands in silhouette at the far end, almost like a figure waiting there.",
+  "imdb": "tt0048919",
+  "credits": {
+    "cinematography": [
+      "Milton R. Krasner"
+    ],
+    "production": [
+      "20th Century Fox"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/23_Paces_to_Baker_Street"
+    ]
+  }
+}

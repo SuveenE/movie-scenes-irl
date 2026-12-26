@@ -33,10 +33,12 @@
     "kind": "frame"
   },
   "placeView": {
-    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisxNIrPbQx9qZA9fOE83cuuqD3vRPZjyKo8cjwGeKXw6hVJ0FOsIQKf17g4o6XXAf9YBUNVmlw1rWTe3ePoU_H-6v4j4wpD-5nLp1b0KGKw4hLSvQ9vO5SdPAKBZqyfkS-ORdK9oTyXzPjF1cif17YuS9z43K1De4C3oom0S__EGwDWoF4AAnX6HUP160/s800/Sheraton_Now.jpg",
-    "source": "https://movie-tourist.blogspot.com/2023/07/gorky-park-1983.html",
-    "credit": "Yuri G. · Movie Tourist",
-    "alt": "The Sheraton name above a canopy and revolving doors."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Sheraton_hotel_2009.jpg/960px-Sheraton_hotel_2009.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sheraton_hotel_2009.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Holger.Ellgaard · Wikimedia Commons",
+    "alt": "Sheraton Stockholm Hotel."
   },
   "imdb": "tt0085615"
 }

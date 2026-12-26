@@ -1,0 +1,43 @@
+{
+  "id": "the-long-goodbye-1973",
+  "film": "The Long Goodbye",
+  "year": 1973,
+  "place": "Former Convent of the Nativity",
+  "city": "Tepoztlán",
+  "country": "Mexico",
+  "lat": 18.985617,
+  "lon": -99.100236,
+  "source": "https://movie-tourist.blogspot.com/2012/08/the-long-goodbye-1973.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsdug11Zpw8LA8Cnix8byIG4MgnLhwGqVVpAZDBiNQKSHScZ7jnYc37lMkg5os1YilLJRU8wEdTTJUWQeqlDlmmsIVF0PU7JUH6HmtNryS8AcplKfJ-sIkjgIqD1dwkbJ65-LV9WExcjA/s1600/TepoztlanFuneral_LongGoodbye.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/08/the-long-goodbye-1973.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Hats and heads fill the foreground beneath old church towers."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/ExConventoDominicodelaNatividadTepotzlan.JPG/960px-ExConventoDominicodelaNatividadTepotzlan.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:ExConventoDominicodelaNatividadTepotzlan.JPG",
+    "credit": "Thelmadatter · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "The convent buildings and towers seen across the grass."
+  },
+  "scene": "The procession",
+  "description": "A funeral procession passes the former Dominican convent in Tepoztlán.",
+  "hint": "From the public square, keep the church towers near the top edge and a few friends’ hats low across the foreground.",
+  "analysis": "The hats block the lower part of the building. The partial view places us inside a moving crowd with the old towers as our landmark.",
+  "caution": "Respect local ceremonies and avoid photographing funerals.",
+  "imdb": "tt0070334",
+  "credits": {
+    "cinematography": [
+      "Vilmos Zsigmond"
+    ],
+    "production": [
+      "Lion's Gate Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Long_Goodbye_(film)"
+    ]
+  }
+}

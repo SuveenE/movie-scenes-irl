@@ -1,0 +1,44 @@
+{
+  "id": "basic-instinct-1992",
+  "film": "Basic Instinct",
+  "year": 1992,
+  "place": "San Francisco–Oakland Bay Bridge",
+  "city": "San Francisco",
+  "country": "United States",
+  "lat": 37.81805556,
+  "lon": -122.34666667,
+  "source": "https://movie-tourist.blogspot.com/2015/07/basic-instinct-1992.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicCquR9HTDZ546m8cWGMvrG78NcIHPYRZ0BbcmfPHOF10XHfUvOCQxgiWlgK2M5RLq0LZYO-2ik3D6eG9ZqJn5sVc0JbI42gMtk63PYXRp3r_tYTjbESNg5uU4rJK9MbEoEBv8js1H6gws/s1600/BayBridge1_DouglasWaiting.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2015/07/basic-instinct-1992.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Nick leans against a car beneath the lights of the Bay Bridge."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bay_Bridge_2022.jpg/960px-Bay_Bridge_2022.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bay_Bridge_2022.jpg",
+    "credit": "InvadingInvader · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "An aerial view of the San Francisco–Oakland Bay Bridge."
+  },
+  "scene": "Waiting for Gus",
+  "description": "Nick waits beside his car on the San Francisco waterfront beneath the Bay Bridge.",
+  "hint": "From the Embarcadero promenade, keep the bridge deck just above shoulder height and put your subject on the right.",
+  "analysis": "The line of bridge lights carries the eye out of the frame. Nick stays still beneath it, waiting for news from the other side.",
+  "caution": "The pin marks the bridge. Use the San Francisco waterfront for this view.",
+  "imdb": "tt0103772",
+  "credits": {
+    "cinematography": [
+      "Jan de Bont"
+    ],
+    "production": [
+      "Carolco Pictures",
+      "Le Studio Canal+"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Basic_Instinct"
+    ]
+  }
+}

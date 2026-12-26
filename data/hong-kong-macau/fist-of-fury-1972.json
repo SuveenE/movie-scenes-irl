@@ -1,0 +1,43 @@
+{
+  "id": "fist-of-fury-1972",
+  "film": "Fist of Fury",
+  "year": 1972,
+  "imdb": "tt0068767",
+  "city": "Macau",
+  "country": "Macau",
+  "place": "Luís de Camões Garden",
+  "lat": 22.199639021379436,
+  "lon": 113.53949563488777,
+  "scene": "Stopped at the park gate",
+  "description": "The entrance to a Macau garden doubles for the Shanghai park where Chen is refused entry.",
+  "hint": "Frame both gateposts squarely and keep the figures low against the shaded trees.",
+  "analysis": "Bright stone pillars flank a dark opening. The contrast makes the two figures at the threshold look like a barrier across the path.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2011/05/fist-of-fury-bruce-lee-1971-jardim-de.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJ5BD1MYagzis9JC6ieZBnxqaZZY9oobyJijNkXfLodhUobc7uP-7K1mGeV_NL5mpuHUvrdZlVhAxt3NTB4xeUpQ5X96zDHpeSLKZUR4ZEPAXjYBO0KBJX1uau4H9eAXSbUdc7_wiQDYA/s320-rw/Camoes+Gate+2.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2011/05/fist-of-fury-bruce-lee-1971-jardim-de.html",
+    "credit": "Fist of Fury (1972) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The entrance to a Macau garden doubles for the Shanghai park where Chen is refused entry.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Entrance_of_Camoes_Garden.jpg/960px-Entrance_of_Camoes_Garden.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Entrance_of_Camoes_Garden.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Doraemon.tvb · Wikimedia Commons",
+    "alt": "Luís de Camões Garden in Macau.",
+    "note": "The same gate is seen with modern decorations."
+  },
+  "credits": {
+    "cinematography": [
+      "Chen Ching-chu"
+    ],
+    "production": [
+      "Golden Harvest"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fist_of_Fury"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "crime-story-1993",
+  "film": "Crime Story",
+  "year": 1993,
+  "imdb": "tt0108656",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Stubbs Road",
+  "lat": 22.26627,
+  "lon": 114.18152,
+  "scene": "The chase on the bend",
+  "description": "A motorbike streaks past the trees during the kidnapping chase.",
+  "hint": "From a pavement, hold the railing level and let passing traffic blur across the lower half.",
+  "analysis": "The road sweeps diagonally across an otherwise still bank of green. The blurred wheels give away the speed of the pursuit.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2026/12/crime-story-jackie-chan-1993-stubbs.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaqz6EztLSi6mouI6TLBSRozunqDI4wW8YYDUt8MIon1NvGf99oZh0Q_iLgHENBvx1tKfu-I5KiYa_Zk_BPeLLE_W5dun6xsldXLSKOtxguyO_mflpyHse5v9u93iCo8Bnl0tzqx36k8gQx1i1rHK3wynsigPyF1hK5PbEnzFoDkEr1ZDQr9afCTPGV2I/w400-h223-rw/Screenshot%202026-11-20%20233701.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2026/12/crime-story-jackie-chan-1993-stubbs.html",
+    "credit": "Crime Story (1993) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A motorbike streaks past the trees during the kidnapping chase.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Stubbs_Road_2016.jpg/960px-Stubbs_Road_2016.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Stubbs_Road_2016.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Wpcpey · Wikimedia Commons",
+    "alt": "Stubbs Road in Hong Kong.",
+    "note": "A different stretch of the same hillside road."
+  },
+  "credits": {
+    "cinematography": [
+      "Chan Kwong Hung",
+      "Ardy Lam",
+      "Andrew Lau",
+      "Hang-Sang Poon",
+      "Arthur Wong"
+    ],
+    "production": [
+      "Orange Sky Golden Harvest"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1585023",
+      "https://en.wikipedia.org/wiki/Crime_Story_(1993_film)"
+    ]
+  }
+}

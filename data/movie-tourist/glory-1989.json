@@ -1,0 +1,42 @@
+{
+  "id": "glory-1989",
+  "film": "Glory",
+  "year": 1989,
+  "place": "Georgia State Railroad Museum",
+  "city": "Savannah",
+  "country": "United States",
+  "lat": 32.07571,
+  "lon": -81.10126,
+  "source": "https://movie-tourist.blogspot.com/2022/10/glory-1989.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwIlgQrnrDwsUJq7eF-vBHtz09vgS0iNOLAipuZshkA_6koQgrtsnbLJ0ckvC76_nBLgDgy8I3r-sEuT8PdHh3hgSczGN7nrBoKJ073E7d0do6oCwxvjpX-JK5NO9XLxoLbmcsMu8KXvg6dLvC4eG2fOIf6fB9NDklkLqHOjO_dkbxVUxYdGHe8Af-/s720/RailroadMuseum1.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2022/10/glory-1989.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Officers on horseback pass a brick workshop."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/GA_Savannah_Central_of_GA_RR_msm01.jpg/960px-GA_Savannah_Central_of_GA_RR_msm01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:GA_Savannah_Central_of_GA_RR_msm01.jpg",
+    "credit": "Ebyabe · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Museum buildings and a tall chimney behind the lawn."
+  },
+  "scene": "Readville training camp",
+  "description": "Mounted officers pass the brick workshops at the regiment’s training camp.",
+  "hint": "From the museum’s visitor route, crop the brick arches at the top and frame two people in profile against a dark opening.",
+  "analysis": "The shadows of the workshops echo the dark uniforms. Horses and riders fill the lower half, bringing the viewer into the camp.",
+  "imdb": "tt0097441",
+  "credits": {
+    "cinematography": [
+      "Freddie Francis"
+    ],
+    "production": [
+      "Freddie Fields Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glory_(1989_film)"
+    ]
+  }
+}

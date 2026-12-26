@@ -1,0 +1,44 @@
+{
+  "id": "hero-1992",
+  "film": "Hero",
+  "year": 1992,
+  "place": "Los Angeles Zoo",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.148146,
+  "lon": -118.28388,
+  "source": "https://movie-tourist.blogspot.com/2013/02/hero-1992.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyYyF2pwykGYV2Fq3mPqriAGnWdg8nLKVQ6Y4WDPc1s95pQLlGV1PfWevSQwB72MNQk12YMugFYqiNGcmWERKvPW4pdN8dzhH8Dv-7G_oHsLmi_REv0TLUQ7kH7NDofjqNcnr-AlQ2AJ4/s1600/Zoo1_Hero.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/02/hero-1992.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Bernie and his son look at elephants over a low fence."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/LAzoo.jpg/960px-LAzoo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:LAzoo.jpg",
+    "credit": "Geographer at English Wikipedia · Wikimedia Commons",
+    "license": "CC BY 1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/1.0/",
+    "alt": "The Los Angeles Zoo entrance sign among palms.",
+    "note": "The location photo shows the zoo entrance. Exhibits can change."
+  },
+  "scene": "Bernie and his son",
+  "description": "Bernie and his son watch the elephants at the zoo.",
+  "hint": "From a visitor path, place two figures of different heights beside the railing and leave the left half for the habitat.",
+  "analysis": "The diagonal fence sets the two visitors apart from the animals. Their shared gaze across it turns the scene into a quiet moment together.",
+  "imdb": "tt0104412",
+  "credits": {
+    "cinematography": [
+      "Oliver Stapleton"
+    ],
+    "production": [
+      "Columbia Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1305485",
+      "https://en.wikipedia.org/wiki/Hero_(1992_film)"
+    ]
+  }
+}

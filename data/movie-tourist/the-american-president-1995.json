@@ -1,0 +1,45 @@
+{
+  "id": "the-american-president-1995",
+  "film": "The American President",
+  "year": 1995,
+  "place": "Eisenhower Executive Office Building",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "lat": 38.89756667,
+  "lon": -77.03914722,
+  "source": "https://movie-tourist.blogspot.com/2012/11/the-american-president-1995.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhitJcUmfV0kTWR6lI8U1ATnG4e2CnwlZ6kKY83cDjo7HgKgeUe1x_iK-T95VSIj0TLXcEw6IYp8g4T4Z-54PU2XrTdV0k9RAp0hSA5XQsSZ84vTaiFxdDzYvpCb5kH9dRZZ281EBf-BY/s1600/OldExecutiveBuilding_AmericanPresident.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/11/the-american-president-1995.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Branches cross the ornate roofline of an office building."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Old_Executive_Office_Building_1981.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Executive_Office_Building_1981.jpg",
+    "credit": "White House photo office · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "An aerial view of the Eisenhower Executive Office Building."
+  },
+  "scene": "Counting votes",
+  "description": "The President’s team tallies support for an environmental bill in the executive offices.",
+  "hint": "From an open public sidewalk, angle along the ornate facade with a few branches crossing the roofline.",
+  "analysis": "The long perspective turns each window into another in a seemingly endless run of offices. It gives the vote count an institutional scale.",
+  "caution": "Observe any closures and remain outside restricted areas.",
+  "imdb": "tt0112346",
+  "credits": {
+    "cinematography": [
+      "John Seale"
+    ],
+    "production": [
+      "Castle Rock Entertainment",
+      "Universal Pictures",
+      "Wildwood Enterprises"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_American_President"
+    ]
+  }
+}

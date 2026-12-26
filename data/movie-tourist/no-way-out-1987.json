@@ -1,0 +1,43 @@
+{
+  "id": "no-way-out-1987",
+  "film": "No Way Out",
+  "year": 1987,
+  "place": "Omni Shoreham Hotel",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "lat": 38.9225,
+  "lon": -77.0535,
+  "source": "https://movie-tourist.blogspot.com/2012/09/no-way-out-1987.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitY-9SqhMpUcdNWQHzomZOXh6x0YGDtfqkOsEYOvk8clPtweV1d0GEotpMqr27jFAGUIx66DteJtyOEM_0mUohjCTQBbaf8QD9XnEeWcQOu6aXeMKjDMVhFkrYAf433yPn1ZuCupnBVXQ/s1600/OmniShorehamHotel_NoWayOut.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/09/no-way-out-1987.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Cars gather beneath a brightly lit hotel canopy."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Omni_Shoreham_Hotel_from_the_south_on_a_sunny_summer_morning.jpg/960px-Omni_Shoreham_Hotel_from_the_south_on_a_sunny_summer_morning.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Omni_Shoreham_Hotel_from_the_south_on_a_sunny_summer_morning.jpg",
+    "credit": "Jürgen Matern · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The entrance to the Shoreham across the lawn."
+  },
+  "scene": "The party at the Shoreham",
+  "description": "Farrell meets Susan at a hotel party.",
+  "hint": "From an authorised pedestrian viewpoint at dusk, frame the hotel canopy as a bright band beneath the sign.",
+  "analysis": "The lit columns separate arriving cars into little pools of light. Beyond the canopy the hotel almost disappears, keeping the party out of sight.",
+  "imdb": "tt0093640",
+  "credits": {
+    "cinematography": [
+      "John Alcott"
+    ],
+    "production": [
+      "Embassy Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1473878",
+      "https://en.wikipedia.org/wiki/No_Way_Out_(1987_film)"
+    ]
+  }
+}

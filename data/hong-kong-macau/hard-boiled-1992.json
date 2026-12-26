@@ -1,0 +1,46 @@
+{
+  "id": "hard-boiled-1992",
+  "film": "Hard Boiled",
+  "year": 1992,
+  "imdb": "tt0104684",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Causeway Bay Typhoon Shelter",
+  "lat": 22.2862599,
+  "lon": 114.1853077,
+  "scene": "Paying the informant",
+  "description": "Tequila meets Little Ko on the long stone breakwater.",
+  "hint": "In a coastal photograph, line up the tip of the breakwater with the hazy horizon.",
+  "analysis": "The wedge of stone narrows to a vanishing point surrounded by water. There is nowhere for a meeting here to hide.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2021/10/hard-boiled-chow-yun-fat-1992-causeway.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/a/AVvXsEhVtDJtKhZYn53lSp3kVqG9koANFB9C1OqHXCCCWT4SID7jY7CDeEGfrBB0fd9_gC8NuvIO-8pfzJnsqDlrPjD7Bd8h_vcZ_mjRgSmMeI0uJ6XLJjuRaAoKqSjM5EL77KA2TSWLoVboRrcCKyD9qxyMDz1CfZS7l_vhnahG13uH7V-lvf-uGeQNy6u96Q=w400-h225-rw",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2021/10/hard-boiled-chow-yun-fat-1992-causeway.html",
+    "credit": "Hard Boiled (1992) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Tequila meets Little Ko on the long stone breakwater.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/HK_Causeway_Bay_Typhoon_Shelter2006.jpg/960px-HK_Causeway_Bay_Typhoon_Shelter2006.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:HK_Causeway_Bay_Typhoon_Shelter2006.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "WiNG · Wikimedia Commons",
+    "alt": "Causeway Bay Typhoon Shelter in Hong Kong.",
+    "note": "An overview of the sheltered moorings from the shore."
+  },
+  "caution": "The breakwater is offshore. Compare images from land.",
+  "filesOnly": true,
+  "credits": {
+    "cinematography": [
+      "Wang Wing-heng"
+    ],
+    "production": [
+      "Golden Princess Film Production",
+      "Milestone Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hard_Boiled"
+    ]
+  }
+}

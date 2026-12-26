@@ -1,0 +1,47 @@
+{
+  "id": "johnny-english-reborn-2011",
+  "film": "Johnny English Reborn",
+  "year": 2011,
+  "imdb": "tt1634122",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "New Yau Ma Tei Typhoon Shelter",
+  "lat": 22.307917118516787,
+  "lon": 114.15696144104004,
+  "scene": "The harbour pursuit",
+  "description": "The boat chase reaches the sheltered water off West Kowloon.",
+  "hint": "In a waterfront photo, keep a dark ship high across the frame above a strip of disturbed water.",
+  "analysis": "The hull stretches almost the full width of the image. A small burst of white water below reveals the pursuer’s scale and speed.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2016/12/johnny-english-reborn-rowan-atkinson.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIhKqqe08CBsIO3LLNSiiBqYbjGoew_M4LVDchE2zzb4feZvl7-DuUUnTkHqwc1BTiqqToFY710Iceq76hgJg1gSsmfQobY_V7dAsap9nD6kj5brnJp_kVKa3mBkLG5mwkdFx-gVF1Sz1u/s400-rw/vlcsnap-00047.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2016/12/johnny-english-reborn-rowan-atkinson.html",
+    "credit": "Johnny English Reborn (2011) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The boat chase reaches the sheltered water off West Kowloon.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Union_Square_Overview_201008.jpg/960px-Union_Square_Overview_201008.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Union_Square_Overview_201008.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "WiNG · Wikimedia Commons",
+    "alt": "West Kowloon in Hong Kong.",
+    "note": "A shore view of West Kowloon beyond the shelter."
+  },
+  "caution": "The camera is on the water. Use a photograph taken from shore.",
+  "filesOnly": true,
+  "credits": {
+    "cinematography": [
+      "Danny Cohen"
+    ],
+    "production": [
+      "StudioCanal",
+      "Relativity Media",
+      "Working Title Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_English_Reborn"
+    ]
+  }
+}

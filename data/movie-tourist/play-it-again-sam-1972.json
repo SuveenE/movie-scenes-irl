@@ -1,0 +1,42 @@
+{
+  "id": "play-it-again-sam-1972",
+  "film": "Play It Again, Sam",
+  "year": 1972,
+  "place": "Music Concourse, Golden Gate Park",
+  "city": "San Francisco",
+  "country": "United States",
+  "lat": 37.7706,
+  "lon": -122.4675,
+  "source": "https://movie-tourist.blogspot.com/2015/07/play-it-again-sam-1972.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8AbxNMLoHU0wTuWO6uneQSo-HhVZ2nS1sIIMWNKGijTrf5I787R8bFutZ7-TsljhQmz4H2NfoCXeNoTIL_vBjAfQ8pk1fsWcGwoi8eEPz-ySb3AyoHoY31aKiJIUYz3J5I5CpFoTjSMvr/s1600/MusicConcourse_GoldenGatePark.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2015/07/play-it-again-sam-1972.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A pair walk behind rows of empty benches."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/MusicConcouse_B.jpg/960px-MusicConcouse_B.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:MusicConcouse_B.jpg",
+    "credit": "ABIJXY · Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "alt": "An elevated view across the Music Concourse."
+  },
+  "scene": "Making dinner plans",
+  "description": "Allan and Linda arrange a date among the benches in Golden Gate Park.",
+  "hint": "Face the rows of benches near the bandshell and place two people beyond them, turned slightly towards each other.",
+  "analysis": "The empty seats stack up in dark stripes. Against them, two people walking together look like the only pair in the park.",
+  "imdb": "tt0069097",
+  "credits": {
+    "cinematography": [
+      "Owen Roizman"
+    ],
+    "production": [
+      "APJAC Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Play_It_Again,_Sam_(film)"
+    ]
+  }
+}

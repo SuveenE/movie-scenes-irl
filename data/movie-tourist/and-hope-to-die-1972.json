@@ -1,0 +1,43 @@
+{
+  "id": "and-hope-to-die-1972",
+  "film": "And Hope to Die",
+  "year": 1972,
+  "place": "Westmount Park",
+  "city": "Westmount",
+  "country": "Canada",
+  "lat": 45.481175,
+  "lon": -73.597324,
+  "source": "https://movie-tourist.blogspot.com/2024/05/and-hope-to-die-1972.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRYaZkoqPnfK5-OcGlQb1koOoXj-A3V4yOhB9IaGPQlEzifVNwJanIjjJ0sycEXgZelu_7xUqENYzrH9Q9qd0YM6xB6sDs7bRqn0Tb0AEBstOPnDi0H-1Vm2AF6q2TkoN-IdExxTFnTt-ZDj3hFzNkqGDg43m-zQHeomvex8pXegfivNvp3kQlfeOaavc/s720/Westmount1_Course.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2024/05/and-hope-to-die-1972.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A marching band passes beneath red and white flags."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Westmount_Park_Pond_2026.JPG/960px-Westmount_Park_Pond_2026.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Westmount_Park_Pond_2026.JPG",
+    "credit": "Canmenwalker · Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "Trees reflected in the water in Westmount Park."
+  },
+  "scene": "The marching band",
+  "description": "Mattone follows a majorette through Westmount Park.",
+  "hint": "Stand back on a park path and keep your subject low enough to leave room for the flags above.",
+  "analysis": "The bright flags repeat across the top of the frame. At ground level the uniforms make it difficult to pick one person out of the crowd.",
+  "imdb": "tt0068420",
+  "credits": {
+    "cinematography": [
+      "Edmond Richard"
+    ],
+    "production": [
+      "Greenwich Film Productions",
+      "Medusa Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/And_Hope_to_Die"
+    ]
+  }
+}

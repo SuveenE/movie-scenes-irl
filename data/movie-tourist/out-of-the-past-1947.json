@@ -1,0 +1,42 @@
+{
+  "id": "out-of-the-past-1947",
+  "film": "Out of the Past",
+  "year": 1947,
+  "place": "Mono County Courthouse",
+  "city": "Bridgeport",
+  "country": "United States",
+  "lat": 38.25611111,
+  "lon": -119.2275,
+  "source": "https://movie-tourist.blogspot.com/2012/07/out-of-past-1947.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwWeDhwHQ1ZSNmBUbV4882O2ROHyGww3nKzSGhFjR26U-7tAYc2KqTi_awHH8ypV-pWqvuXnouChqTAZpjZWXdUcmK8h8OTnSxgIN0zx0GZirhVypUWdmKRkoWGchSmQ3EcrMENECTajs/s1600/Courthouse2_OutOfThePast.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/07/out-of-past-1947.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Cars line the road outside a white courthouse."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/The_Mono_County_Courthouse_in_Bridgeport%2C_California_LCCN2013633800.jpg/960px-The_Mono_County_Courthouse_in_Bridgeport%2C_California_LCCN2013633800.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Mono_County_Courthouse_in_Bridgeport,_California_LCCN2013633800.jpg",
+    "credit": "Carol M. Highsmith · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "The front of the Mono County Courthouse."
+  },
+  "scene": "The Bridgeport courthouse",
+  "description": "The white courthouse places the story back in Bridgeport.",
+  "hint": "From the opposite sidewalk, put the courthouse on the left and leave open sky and distant hills at right.",
+  "analysis": "The sunlit front stands out against the hills. Cars across the bottom give the scene the casual scale of a town street.",
+  "imdb": "tt0039689",
+  "credits": {
+    "cinematography": [
+      "Nicholas Musuraca"
+    ],
+    "production": [
+      "RKO Radio Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Out_of_the_Past"
+    ]
+  }
+}

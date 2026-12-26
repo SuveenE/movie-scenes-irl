@@ -1,0 +1,46 @@
+{
+  "id": "the-sixth-sense-1999",
+  "film": "The Sixth Sense",
+  "year": 1999,
+  "place": "St Augustine’s Church",
+  "city": "Philadelphia",
+  "country": "United States",
+  "lat": 39.955538,
+  "lon": -75.146511,
+  "source": "https://movie-tourist.blogspot.com/2013/07/the-sixth-sense-1999.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZYJlEzGQrFaGWTMkadJW4aKrIrwPrSUpP_AnCYpBnA31prHMaI_jcII5jw9y4GHvwoRSgc3IU2mVwCnYK-m3RSUsid9ilbl_5kHjfO9ldlj1VSrwD0DYs5ncpC6h2p0ZcrFolq45ORpst/s1600/Church1_StAugustine4StAtNew6thSense.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/07/the-sixth-sense-1999.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Cole reaches up against an ornate pair of red doors."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/St._Augustine_Church_entrance_WTP_C12_AMP_1.jpg/960px-St._Augustine_Church_entrance_WTP_C12_AMP_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:St._Augustine_Church_entrance_WTP_C12_AMP_1.jpg",
+    "credit": "Team AMP · Wikis Take Philadelphia · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The red entrance beneath a stone pediment."
+  },
+  "scene": "Cole seeks shelter",
+  "description": "Cole reaches for the red doors of St Augustine’s Church.",
+  "hint": "Face the doors squarely from a respectful distance. Put a friend just off the centre seam and include the iron scrolls.",
+  "analysis": "The doors tower over Cole and the deep red surrounds him on all sides. His raised hand shows how far he has to reach.",
+  "caution": "Leave the entrance free and avoid disturbing services.",
+  "imdb": "tt0167404",
+  "credits": {
+    "cinematography": [
+      "Tak Fujimoto"
+    ],
+    "production": [
+      "Hollywood Pictures",
+      "Spyglass Entertainment",
+      "The Kennedy/Marshall Company",
+      "Barry Mendel Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Sixth_Sense"
+    ]
+  }
+}

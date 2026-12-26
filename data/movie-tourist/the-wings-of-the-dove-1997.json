@@ -1,0 +1,42 @@
+{
+  "id": "the-wings-of-the-dove-1997",
+  "film": "The Wings of the Dove",
+  "year": 1997,
+  "place": "St Mark’s Basilica",
+  "city": "Venice",
+  "country": "Italy",
+  "lat": 45.43444444,
+  "lon": 12.33972222,
+  "source": "https://movie-tourist.blogspot.com/2014/08/the-wings-of-dove-1997.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjB04K1Xdl6_UgVsdlvs6Oq3DZenPCB8Gvr7WiEYRnjc6C2vjty3ryNpIxVMS03sDAM9clH3unfrOdbDIEv8HfU62cg_IxkxDs8YkFcHzz5WVnjyz9fFPzwgiyu6DZTXQlRqTw6V1kg-wbs/s1600/SanMarcoBasilica1_WingsOfTheDove.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2014/08/the-wings-of-dove-1997.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Visitors cross the square beneath the arches of St Mark’s."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Venezia_Basilica_di_San_Marco_Fassade_2.jpg/960px-Venezia_Basilica_di_San_Marco_Fassade_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Venezia_Basilica_di_San_Marco_Fassade_2.jpg",
+    "credit": "Zairon · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "The basilica seen head-on from the piazza."
+  },
+  "scene": "A visit to St Mark’s",
+  "description": "Milly, Kate and Merton visit the basilica in Venice.",
+  "hint": "From the piazza, square up to the central arch and keep a narrow strip of paving beneath the visitors.",
+  "analysis": "The five portals span almost the full width of the image. The figures below are small enough to turn the elaborate facade into the main event.",
+  "imdb": "tt0120520",
+  "credits": {
+    "cinematography": [
+      "Eduardo Serra"
+    ],
+    "production": [
+      "Renaissance Dove"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Wings_of_the_Dove_(1997_film)"
+    ]
+  }
+}

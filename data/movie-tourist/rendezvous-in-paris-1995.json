@@ -1,0 +1,42 @@
+{
+  "id": "rendezvous-in-paris-1995",
+  "film": "Rendezvous in Paris",
+  "year": 1995,
+  "place": "Medici Fountain",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.84805556,
+  "lon": 2.33916667,
+  "source": "https://movie-tourist.blogspot.com/2014/05/rendezvous-in-paris-1995.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSBh1iDiKUOFeLM-M6Qz_8_Yh_44qUTgGf5RVu_It4Ce1z1f2YzKGBUJIdjarb91KgNqUZOsqa39lSWeigjVr4CClZhgyLpwiBnndHYnZ-GKLAF1lRHv5HxcvA7FgHjMffh6hRLVHhbWr8/s1600/MediciFountain1.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2014/05/rendezvous-in-paris-1995.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A shaded pool leads between stone rails to the fountain."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Monument_a_cot%C3%A9_du_palais.jpg/960px-Monument_a_cot%C3%A9_du_palais.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Monument_a_cot%C3%A9_du_palais.jpg",
+    "credit": "Francis Bourgouin · Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The Medici Fountain reflected in its long pool."
+  },
+  "scene": "A second date",
+  "description": "The couple meet again by the Medici Fountain in the Luxembourg Gardens.",
+  "hint": "Stand on the centre line of the pool with equal lengths of balustrade on either side. Let the branches meet overhead.",
+  "analysis": "The trees and stone railings form a tunnel around the water. The fountain seems like a private destination even in a public garden.",
+  "imdb": "tt0114266",
+  "credits": {
+    "cinematography": [
+      "Diane Baratier"
+    ],
+    "production": [
+      "Compagnie Éric Rohmer"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rendezvous_in_Paris_(1995_film)"
+    ]
+  }
+}

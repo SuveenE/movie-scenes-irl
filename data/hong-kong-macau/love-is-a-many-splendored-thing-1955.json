@@ -1,0 +1,44 @@
+{
+  "id": "love-is-a-many-splendored-thing-1955",
+  "film": "Love is a Many-Splendored Thing",
+  "year": 1955,
+  "imdb": "tt0048316",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Deep Water Bay",
+  "lat": 22.240710028206557,
+  "lon": 114.18690480781243,
+  "scene": "Moonlight on the bay",
+  "description": "The beach sequence gives way to a dark view across Deep Water Bay.",
+  "hint": "Keep the far headland high in the frame and position glittering water near the centre.",
+  "analysis": "With nearly all detail gone from the hills, a broken trail of highlights on the surface becomes the brightest shape on screen.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2011/05/love-is-many-splendored-thing-william_8.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8JMTa_hyphenhyphenwrh0P-YdQ-hWJlxTZ95fel2MM8ihUlx83DUVj_IUvFtoVuq-puJSvT0PnCBnmQqev2_C1n87QW_A17IbaMgWOtndLnFTpp-HVWsnBacEqCFwENBwgCx8XuJXVI7hjO5qgAZpBexiiuTilteky119B0Asv2Fkw0M3afhgAVw4WzntqlX_iVok/w400-h156-rw/vlcsnap-00112.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2011/05/love-is-many-splendored-thing-william_8.html",
+    "credit": "Love is a Many-Splendored Thing (1955) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The beach sequence gives way to a dark view across Deep Water Bay.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Deep_Water_Bay_2018.jpg/960px-Deep_Water_Bay_2018.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Deep_Water_Bay_2018.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Wpcpey · Wikimedia Commons",
+    "alt": "Deep Water Bay in Hong Kong.",
+    "note": "The aerial comparison shows the curve of the beach by day."
+  },
+  "credits": {
+    "cinematography": [
+      "Leon Shamroy"
+    ],
+    "production": [
+      "20th Century Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q714941",
+      "https://en.wikipedia.org/wiki/Love_Is_a_Many-Splendored_Thing_(film)"
+    ]
+  }
+}

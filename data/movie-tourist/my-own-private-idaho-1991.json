@@ -1,0 +1,44 @@
+{
+  "id": "my-own-private-idaho-1991",
+  "film": "My Own Private Idaho",
+  "year": 1991,
+  "place": "Piazza del Popolo",
+  "city": "Rome",
+  "country": "Italy",
+  "lat": 41.9107,
+  "lon": 12.4763,
+  "source": "https://movie-tourist.blogspot.com/2012/10/my-own-private-idaho-1991.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7qh2Me1RqUOoJHMY3bMqnrfUZpVRo7TQm0NoBCXycB7vIjDxLuIDyD8bA-IPMX8glbIa6tGC_7D5fEey1mV0j4WcZSpE0b887RE_qCYRhdPsCh_YYUnfweiUzVQWIVweQNyyBCFxOkfg/s1600/PiazzaDelPopolo_MyOwnPrivateIdaho.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/10/my-own-private-idaho-1991.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Two domes rise against a golden sky on either side of a street."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Piazza_del_Popolo%2C_Roma_%28Rome%29.jpg/960px-Piazza_del_Popolo%2C_Roma_%28Rome%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Piazza_del_Popolo,_Roma_(Rome).jpg",
+    "credit": "Apaleutos25 · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Piazza del Popolo viewed from above."
+  },
+  "scene": "Waking up in Rome",
+  "description": "The twin churches of Piazza del Popolo announce the change of city.",
+  "hint": "Face south across the square with Via del Corso running up the centre and one dome on either side.",
+  "analysis": "The matching fronts make the narrow street between them hard to miss. One small figure gives the empty piazza the scale of a stage.",
+  "imdb": "tt0102494",
+  "credits": {
+    "cinematography": [
+      "Eric Alan Edwards",
+      "John Campbell"
+    ],
+    "production": [
+      "New Line Cinema"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1125451",
+      "https://en.wikipedia.org/wiki/My_Own_Private_Idaho"
+    ]
+  }
+}

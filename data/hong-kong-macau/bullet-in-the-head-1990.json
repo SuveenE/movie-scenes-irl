@@ -1,0 +1,49 @@
+{
+  "id": "bullet-in-the-head-1990",
+  "film": "Bullet in the Head",
+  "year": 1990,
+  "imdb": "tt0099426",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Kwai Chung Park",
+  "lat": 22.3559191,
+  "lon": 114.1201932,
+  "scene": "A walk beyond the factories",
+  "description": "Ben and Jane walk through the grass in Kwai Chung Park.",
+  "hint": "Keep grass across the bottom and a distant walker small against the buildings.",
+  "analysis": "The industrial block rises almost to the top of the frame. Just one pale figure interrupts the soft strip of grass beneath it.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2025/05/bullet-in-head-tony-leung-chiu-wai-1990_4.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7RGf-uV1QXCHoOooqF8J6Rgjw0FHQhK0D6-FeS41_TjJXNWLmH327EOdZZGwc6XVu6G9JGmkWLYvoKvuzKQfwjAKk8ihDpYx_YOxGHuxUdirvwpiaC7x85MZwNl8k-OqHYuLtQ8F34zh1pCvHavC-pLf7AicXSvXz5-ZSnovE7_Btp004cQ9yw0DQYqc/w400-h264-rw/vlcsnap-2025-04-12-10h59m17s245.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2025/05/bullet-in-head-tony-leung-chiu-wai-1990_4.html",
+    "credit": "Bullet in the Head (1990) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Ben and Jane walk through the grass in Kwai Chung Park.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Kwai_Chung_Park_Overview_201406.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kwai_Chung_Park_Overview_201406.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Wpcpey · Wikimedia Commons",
+    "alt": "Kwai Chung Park in Hong Kong.",
+    "note": "The location view identifies the park among the roads and industrial buildings."
+  },
+  "credits": {
+    "cinematography": [
+      "Wilson Chan",
+      "Horace Wong",
+      "Ardy Lam",
+      "Somchai Kittikun"
+    ],
+    "production": [
+      "Golden Princess Film Production",
+      "John Woo Film Production"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1004410",
+      "https://en.wikipedia.org/wiki/Bullet_in_the_Head",
+      "https://fr.wikipedia.org/wiki/Une_balle_dans_la_t%C3%AAte_%28film_hongkongais%2C_1990%29"
+    ]
+  }
+}

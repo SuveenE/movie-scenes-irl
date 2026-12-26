@@ -1,0 +1,43 @@
+{
+  "id": "love-in-the-afternoon-1957",
+  "film": "Love in the Afternoon",
+  "year": 1957,
+  "place": "Place Vendôme",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.8675,
+  "lon": 2.32944444,
+  "source": "https://movie-tourist.blogspot.com/2016/07/love-in-afternoon-1957.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMyvmZ6DaKn6b19rR1CyHq4Q-3ZO0pU6P588kHiH40QNY-sjyev21uGPGWcq6y3lvBEac-m6VEAd7g5YCxQlG24HDyxSEkm5kCGgLr7lmq7YULP-sOOomGjJt_XxpawOMAALQTAuphrj0/s1600/PlaceVendome_LoveInTheAfternoon.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2016/07/love-in-afternoon-1957.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "The base of the Vendôme Column among parked cars."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Place_Vendome%2C_Paris_20_April_2011.jpg/960px-Place_Vendome%2C_Paris_20_April_2011.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Place_Vendome,_Paris_20_April_2011.jpg",
+    "credit": "Giorgio Galeotti · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "alt": "The full column and the buildings around the square.",
+    "note": "The film uses a raised viewpoint. This is a street-level approximation."
+  },
+  "scene": "The detective’s lookout",
+  "description": "Claude Chavasse keeps watch from the column in Place Vendôme.",
+  "hint": "At ground level, line the foot of the column up with the corner of the square. Crop the shaft at the top.",
+  "analysis": "The dark column divides two nearly identical stretches of windows. The view invites us to search them as a detective might.",
+  "imdb": "tt0050658",
+  "credits": {
+    "cinematography": [
+      "William Mellor"
+    ],
+    "production": [
+      "Allied Artists Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Love_in_the_Afternoon_(1957_film)"
+    ]
+  }
+}

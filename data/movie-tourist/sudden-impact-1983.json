@@ -1,0 +1,43 @@
+{
+  "id": "sudden-impact-1983",
+  "film": "Sudden Impact",
+  "year": 1983,
+  "place": "Natural Bridges State Beach",
+  "city": "Santa Cruz",
+  "country": "United States",
+  "lat": 36.9525,
+  "lon": -122.0575,
+  "source": "https://movie-tourist.blogspot.com/2015/08/sudden-impact-1983.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVETfMVBdVF371uzESwdVbhHMQ_i1bymS8CMzZqE_qDD44ZltB3Q2LyPbPkq3UnAV-cB89SJ9Lenb9UAgCzAALsNxaL92IMTgOruxBWN06tckwIZh-QRfL3FjD95skGRx1kR8Jlp9jwwsZ/s1600/NaturalBridgesBeach1.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2015/08/sudden-impact-1983.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A woman approaches a seated man near a rock arch in the surf."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2025-08-11_16_34_37_The_beach_and_the_last_remaining_natural_bridge_at_Natural_Bridges_State_Beach_in_Santa_Cruz%2C_Santa_Cruz_County%2C_California.jpg/960px-2025-08-11_16_34_37_The_beach_and_the_last_remaining_natural_bridge_at_Natural_Bridges_State_Beach_in_Santa_Cruz%2C_Santa_Cruz_County%2C_California.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2025-08-11_16_34_37_The_beach_and_the_last_remaining_natural_bridge_at_Natural_Bridges_State_Beach_in_Santa_Cruz,_Santa_Cruz_County,_California.jpg",
+    "credit": "Famartin · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The wave-cut arch at Natural Bridges."
+  },
+  "scene": "A meeting on the beach",
+  "description": "Jennifer approaches Kruger on the sand at Natural Bridges.",
+  "hint": "From dry sand, put one friend close on the left and another seated farther off to the right, with the rock arch beyond.",
+  "analysis": "The arch gives the beach a distinctive horizon. Seeing the nearer figure from behind puts the viewer on the approach to the encounter.",
+  "caution": "Stay clear of the surf and keep to open paths.",
+  "imdb": "tt0086383",
+  "credits": {
+    "cinematography": [
+      "Bruce Surtees"
+    ],
+    "production": [
+      "The Malpaso Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sudden_Impact"
+    ]
+  }
+}

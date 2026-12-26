@@ -1,0 +1,43 @@
+{
+  "id": "the-paradine-case-1947",
+  "film": "The Paradine Case",
+  "year": 1947,
+  "place": "Old Bailey",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.51583333,
+  "lon": -0.10180556,
+  "source": "https://movie-tourist.blogspot.com/2014/07/the-paradine-case-1947.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRf_ihO-omhtErZK10eSbwzvJJT9Yg-AYXYBYQ_3uVV3iclNkQIrKsct2X7XaGqM1auGANnSP9os5aC7XW36yQtnFlgnInDlBl_3E7EWOlmWZQnCSjzlzIw3ml_JlBppIXRLlNQT_uGos0/s1600/OldBailey1.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2014/07/the-paradine-case-1947.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "The domed courthouse rises above a street corner."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Oldbaileylondon-900.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Oldbaileylondon-900.jpg",
+    "credit": "Nevilley at en.wikipedia · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The Old Bailey dome and facade from below.",
+    "note": "The film looks down from above. The location view shows the courthouse at street level."
+  },
+  "scene": "The trial venue",
+  "description": "The dome of the Old Bailey introduces the court where Mrs Paradine stands trial.",
+  "hint": "From the pavement, step back until you can include both the dome and a receding side wall.",
+  "analysis": "The dome dominates the block even among the surrounding towers. Its height gives the trial an imposing setting before anyone speaks.",
+  "imdb": "tt0039694",
+  "credits": {
+    "cinematography": [
+      "Lee Garmes"
+    ],
+    "production": [
+      "Vanguard Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Paradine_Case"
+    ]
+  }
+}

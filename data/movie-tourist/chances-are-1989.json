@@ -1,0 +1,43 @@
+{
+  "id": "chances-are-1989",
+  "film": "Chances Are",
+  "year": 1989,
+  "place": "Enid A. Haupt Garden",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "lat": 38.88805,
+  "lon": -77.026,
+  "source": "https://movie-tourist.blogspot.com/2012/07/chances-are-1989.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUe2TSNzDqb5EEciQGGV6hS56bxjSKsy4GHfd0-VO9lznhC8OaBmRYAVUqih4G_CtSIlJaEOvSvMoNAjUATTSIRU7zcXSqLdGceoeRclkZpA-EOP9Ff1SQzDbSkqudJ1XKFOg7Z9LLEjk/s1600/EnidHauptGarden_ChancesAre.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/07/chances-are-1989.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Alex walks past flower beds and the Smithsonian Castle."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/The_Smithsonian_Institution_Building.jpg/960px-The_Smithsonian_Institution_Building.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Smithsonian_Institution_Building.jpg",
+    "credit": "Jeff Tinsley · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "Formal gardens leading to the castle."
+  },
+  "scene": "Through the garden",
+  "description": "Alex passes the Smithsonian Castle on a walk through the garden.",
+  "hint": "Stand beside the path and capture a friend in profile on the right, mid-stride towards the left.",
+  "analysis": "The strip of flowers separates Alex from the castle. His stride cuts across the still garden like a line drawn along the path.",
+  "imdb": "tt0097044",
+  "credits": {
+    "cinematography": [
+      "William A. Fraker"
+    ],
+    "production": [
+      "TriStar Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1305541",
+      "https://en.wikipedia.org/wiki/Chances_Are_(film)"
+    ]
+  }
+}

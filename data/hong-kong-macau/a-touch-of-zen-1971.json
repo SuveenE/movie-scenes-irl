@@ -1,0 +1,44 @@
+{
+  "id": "a-touch-of-zen-1971",
+  "film": "A Touch of Zen",
+  "year": 1971,
+  "imdb": "tt0064451",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Shing Mun Reservoir",
+  "lat": 22.3919062,
+  "lon": 114.1493537,
+  "scene": "Among the paperbarks",
+  "description": "Gu and his child stop in a grove beside the reservoir.",
+  "hint": "From the marked path, put a small figure in a bright gap between two rows of trunks.",
+  "analysis": "A wash of green light deepens toward the centre. The tiny patch of red makes the figure visible even among dozens of competing verticals.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2024/03/a-touch-of-zen-hsu-feng-1971-shing-mun.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzhF4EH6SAYBdh-5wANriP0szMLG5X1MG6S5CuGagtxhJE-BOJoi4nCd1IsEei5BEayk2UwCIvYKM9aI2Ax3ewAm76YiJVaEfs1u9YfbqI4rQ9ezUoXuKvl7jwldn7eWZlvtW5marOndu3Olig5c0Zx2KggFEqU-v7qGTN8kZVTyjUiDz4tddcpIni0P8/w400-h180-rw/vlcsnap-2024-03-26-13h04m12s980.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2024/03/a-touch-of-zen-hsu-feng-1971-shing-mun.html",
+    "credit": "A Touch of Zen (1971) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Gu and his child stop in a grove beside the reservoir.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Shing_Mun_Reservoir_1.jpg/960px-Shing_Mun_Reservoir_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shing_Mun_Reservoir_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Minghong · Wikimedia Commons",
+    "alt": "Shing Mun Reservoir in Hong Kong.",
+    "note": "The wider photograph shows the reservoir surrounded by woodland."
+  },
+  "credits": {
+    "cinematography": [
+      "Hua Hui-ying"
+    ],
+    "production": [
+      "Union Film",
+      "International Film Production"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Touch_of_Zen"
+    ]
+  }
+}

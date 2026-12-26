@@ -1,0 +1,47 @@
+{
+  "id": "the-last-time-i-saw-macao-2012",
+  "film": "The Last Time I Saw Macao",
+  "year": 2012,
+  "imdb": "tt1843840",
+  "city": "Macau",
+  "country": "Macau",
+  "place": "A-Ma Temple",
+  "lat": 22.1861408,
+  "lon": 113.5312976,
+  "scene": "The temple after dark",
+  "description": "A figure approaches the dark steps at A-Ma Temple.",
+  "hint": "Frame the gate squarely with the stairs low and a sliver of open forecourt.",
+  "analysis": "Small lights pick out the edges of the architecture. The dark doorway remains the focal point even when much of the stone disappears into shadow.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2022/01/the-last-time-i-saw-macao-joao-rui_20.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/a/AVvXsEgyysDZS323UiA8L1qTzEbld1U7rwjfNfgNifCj5FUVziP7UJ_3MBHPHbP8aBw2dCq96Na9eXf_bjqwmcEoGJg0f75_xYU4XBrf5wOoOMguCuttGTcyb_LtqAR_bfPYwoJTnPbtpQgSFBs-RDWofv-Cd6SfVxClG0w0h4dWDzeZAtKz4h9fxCBtIKgfJw=w400-h225-rw",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2022/01/the-last-time-i-saw-macao-joao-rui_20.html",
+    "credit": "The Last Time I Saw Macao (2012) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A figure approaches the dark steps at A-Ma Temple.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/A_Ma_Temple_200907.jpg/960px-A_Ma_Temple_200907.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Ma_Temple_200907.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "WiNG · Wikimedia Commons",
+    "alt": "A-Ma Temple in Macau.",
+    "note": "A daytime view of the wider temple precinct."
+  },
+  "credits": {
+    "cinematography": [
+      "João Pedro Rodrigues",
+      "João Rui Guerra da Mata",
+      "Rui Poças"
+    ],
+    "production": [
+      "Blackmaria",
+      "Epicentre Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4661010",
+      "https://fr.wikipedia.org/wiki/La_Derni%C3%A8re_Fois_que_j%27ai_vu_Macao"
+    ]
+  }
+}

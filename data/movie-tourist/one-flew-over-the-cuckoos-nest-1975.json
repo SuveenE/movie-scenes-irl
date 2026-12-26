@@ -1,0 +1,43 @@
+{
+  "id": "one-flew-over-the-cuckoos-nest-1975",
+  "film": "One Flew Over the Cuckoo's Nest",
+  "year": 1975,
+  "place": "Depoe Bay Harbour",
+  "city": "Depoe Bay",
+  "country": "United States",
+  "lat": 44.80722222,
+  "lon": -124.06222222,
+  "source": "https://movie-tourist.blogspot.com/2012/07/one-flew-over-cuckoos-nest-1975.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCQexyJnq3pmobHkWrR072xj12RpNrGAfW-nBwZ7EDVkynmbKKRkxVKqRHG6jcUWOcB3tc0AZePWErDc0RIwFNoWR0JSWNIx21xPzBiB3mm7HnNvKRmw5nwtR-OrXCiUNM00_q6fO0rToQz_PpFM6b2OC5Hn8y4SczpM9820_TDeXyJ36g-zcXLJqNEBA/s720/DepoeBay2_CuckoosNest.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/07/one-flew-over-cuckoos-nest-1975.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Several figures face the marina below a bridge."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/USACE_Depoe_Bay_Oregon.jpg/960px-USACE_Depoe_Bay_Oregon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:USACE_Depoe_Bay_Oregon.jpg",
+    "credit": "Bob Heims, U.S. Army Corps of Engineers · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "Depoe Bay harbour and its narrow ocean entrance."
+  },
+  "scene": "The fishing expedition",
+  "description": "McMurphy leads the group to the boats at Depoe Bay.",
+  "hint": "From a public harbour viewpoint, put three friends low in the picture facing the masts. Include the bridge beyond them.",
+  "analysis": "The upright masts break the harbour into narrow strips. Seen from behind, the group looks ready to board one of the boats.",
+  "caution": "Stay off working docks unless authorised.",
+  "imdb": "tt0073486",
+  "credits": {
+    "cinematography": [
+      "Haskell Wexler"
+    ],
+    "production": [
+      "Fantasy Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo's_Nest_(film)"
+    ]
+  }
+}

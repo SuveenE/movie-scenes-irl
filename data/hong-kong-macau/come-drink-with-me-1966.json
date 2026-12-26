@@ -1,0 +1,45 @@
+{
+  "id": "come-drink-with-me-1966",
+  "film": "Come Drink With Me",
+  "year": 1966,
+  "imdb": "tt0059079",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Fei Ngo Shan Road, Kowloon Peak",
+  "lat": 22.3530452,
+  "lon": 114.2212808,
+  "scene": "Crossing the ridge",
+  "description": "The party moves through a narrow cutting on the mountainside.",
+  "hint": "Compare the low saddle of the ridge with the wider mountain view. Keep the dark slope high on the right.",
+  "analysis": "The cut in the ridge makes a notch of blue sky just above the procession. The title lettering runs across the darker grass below.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2024/03/come-drink-with-me-cheng-pei-pei-1966_23.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiujz5Dm_jgs9SSYzp3FRiJZXEmHnvlTu_ecAmH1x4VYnlMVHxTS3rsapRWNaSb-63crUlaHaxi5hYHE_d7rwlOz3kDhGrshs28_xWliTwa1mZp2fj_btAOCPBKPIieBylSDJ_9LINLX9dEoTotUd2G2U1IBFkv59NhXmIksitMazCvpx8YZL54t0oRvkg/w400-h185-rw/vlcsnap-2024-03-20-23h09m42s818.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2024/03/come-drink-with-me-cheng-pei-pei-1966_23.html",
+    "credit": "Come Drink With Me (1966) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The party moves through a narrow cutting on the mountainside.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Kowloon_Peak_2.jpg/960px-Kowloon_Peak_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kowloon_Peak_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Minghong · Wikimedia Commons",
+    "alt": "Kowloon Peak in Hong Kong.",
+    "note": "The wider photo locates the mountain, without showing the exact cutting."
+  },
+  "caution": "The camera looks along a road cutting. Use an existing landscape photo for comparison.",
+  "filesOnly": true,
+  "credits": {
+    "cinematography": [
+      "Nishimoto Tadashi"
+    ],
+    "production": [
+      "Shaw Brothers Studio"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Come_Drink_with_Me"
+    ]
+  }
+}

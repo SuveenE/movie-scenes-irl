@@ -1,0 +1,42 @@
+{
+  "id": "the-million-pound-note-1954",
+  "film": "The Million Pound Note",
+  "year": 1954,
+  "place": "The Serpentine, Hyde Park",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.50527778,
+  "lon": -0.16944444,
+  "source": "https://movie-tourist.blogspot.com/2014/07/the-million-pound-note-1954.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjtB78yDij5MlG7ay8DFqxtk2pzDA6MTsJ0nNU7zWXDOU-prJn8tni9DkcpFDkb_w5yNvAzgV6NH6BQuuDeqRbJw34ixufYuXRgDEItIMPCApQmi1CokQKehhFJkFgReCSyBWIOIIw0RhY/s1600/Serpentine1_HydePark.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2014/07/the-million-pound-note-1954.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Henry faces Portia with water and a green shore behind him."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Serpentine_Bridge_along_Long_Water.jpg/960px-Serpentine_Bridge_along_Long_Water.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Serpentine_Bridge_along_Long_Water.jpg",
+    "credit": "Iridescenti · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The Serpentine through trees and shoreline posts."
+  },
+  "scene": "Boating in Hyde Park",
+  "description": "Henry and Portia talk on the Serpentine.",
+  "hint": "From a lakeside path, shoot over one friend’s shoulder towards another with the far trees level behind their heads.",
+  "analysis": "The pale water separates Henry’s dark jacket from the trees. Portia’s shoulder at the edge keeps us inside the conversation.",
+  "imdb": "tt0046072",
+  "credits": {
+    "cinematography": [
+      "Geoffrey Unsworth"
+    ],
+    "production": [
+      "Group Film Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Million_Pound_Note"
+    ]
+  }
+}

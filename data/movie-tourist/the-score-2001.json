@@ -1,0 +1,42 @@
+{
+  "id": "the-score-2001",
+  "film": "The Score",
+  "year": 2001,
+  "place": "Bonsecours Market",
+  "city": "Montreal",
+  "country": "Canada",
+  "lat": 45.50888889,
+  "lon": -73.55138889,
+  "source": "https://movie-tourist.blogspot.com/2024/11/the-score-2001.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhu_FvZxNJXk7y80wGeLGLQ1kglpL1wCmfFPvaOVDCmTx70EOzp0fS_GflcGj6hWvtwyEMtXnxQK9L6IONJlUZt-nbIEzJiAg8El4WHSCL6ju_1X9ocTAyeaHCoYG0Zi8Kl6O8lLR69PS-qZvlabbov49miBDaC3sBax2A9za60DjkD3zLTctqqBghwdsY/s720/JackRunningRueCommune1_Score.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2024/11/the-score-2001.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "The market dome rises above tracks and waterfront paths."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/March%C3%A9_Bonsecours_in_Old_Montreal.jpg/960px-March%C3%A9_Bonsecours_in_Old_Montreal.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:March%C3%A9_Bonsecours_in_Old_Montreal.jpg",
+    "credit": "Dpalma01 · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The columned entrance to Bonsecours Market."
+  },
+  "scene": "The run to the bus station",
+  "description": "Jack runs along the Old Port below the dome of Bonsecours Market.",
+  "hint": "Stay on the promenade and line up a curved streetlamp at left with the dome high at right.",
+  "analysis": "The dome anchors one end of a long row of roofs. The parallel paths stretching into the distance suggest just how far Jack has to go.",
+  "imdb": "tt0227445",
+  "credits": {
+    "cinematography": [
+      "Rob Hahn"
+    ],
+    "production": [
+      "Mandalay Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Score_(2001_film)"
+    ]
+  }
+}

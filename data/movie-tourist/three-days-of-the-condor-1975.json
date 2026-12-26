@@ -1,0 +1,43 @@
+{
+  "id": "three-days-of-the-condor-1975",
+  "film": "Three Days of the Condor",
+  "year": 1975,
+  "place": "Hoboken Terminal",
+  "city": "Hoboken",
+  "country": "United States",
+  "lat": 40.735,
+  "lon": -74.0275,
+  "source": "https://movie-tourist.blogspot.com/2016/10/three-days-of-condor-1975.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNCYC1bU-FyZW9sBz3Sn_fbulQnFUPbkENNcZLrGjgGHyWWQuL6IuHyyikgrgYYF7QbXhOlrBjKsi8Ln6743cVRHxnTonUcRhbFxCHyyJognhs2n_zafTE162bSkGRDxK-TJqs33dOhao/s1600/HobokenStation1_Condor.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2016/10/three-days-of-condor-1975.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "The illuminated Hoboken Terminal sign at night."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Erie_Lackawanna_Terminal%2C_Hoboken%2C_New_Jersey%2C_20231001_1152_1068.jpg/960px-Erie_Lackawanna_Terminal%2C_Hoboken%2C_New_Jersey%2C_20231001_1152_1068.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Erie_Lackawanna_Terminal,_Hoboken,_New_Jersey,_20231001_1152_1068.jpg",
+    "credit": "Jakub Hałun · Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "A waterfront view of Hoboken Terminal.",
+    "note": "The location photo shows the terminal from across the water."
+  },
+  "scene": "A goodbye in Hoboken",
+  "description": "Joe and Kathy part at Hoboken Terminal.",
+  "hint": "From the public approach at dusk, look up along the station lettering so the far end drops towards the lower right.",
+  "analysis": "The slant of the lettering gives the otherwise dark frame a direction. The station name tells us where the farewell happens in a single glance.",
+  "imdb": "tt0073802",
+  "credits": {
+    "cinematography": [
+      "Owen Roizman"
+    ],
+    "production": [
+      "Dino De Laurentiis Corporation"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Three_Days_of_the_Condor"
+    ]
+  }
+}

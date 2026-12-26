@@ -1,0 +1,46 @@
+{
+  "id": "dangerous-moves-1984",
+  "film": "Dangerous Moves",
+  "year": 1984,
+  "place": "Place du Molard",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "lat": 46.2034,
+  "lon": 6.14793,
+  "source": "https://movie-tourist.blogspot.com/2026/10/dangerous-moves-1984.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuTp8JTl5neGlogEYQrr-BAWZ9VVg60xy7EJd1gqb1DKHa4-uih3by_OMF0YiWCUER1DSF4SQBE1Ijd_ghJJpZbIVIOtBUHW0HVEQ7eBSj4OdP4YiZZxhi07-ueJRX72G3Nks-s4GM3o0u7KXfeiIer786GPLJNSaw_h2QBa4iqq8XhkZZhMp-wQxh6Lc/s700/PlDuMolardRueRhone1_DM.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2026/10/dangerous-moves-1984.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "An umbrella crosses a wet street in front of stone arches."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/G7-GE-13juin26-138-RueRh%C3%B4ne-PlaceMolard.jpg/960px-G7-GE-13juin26-138-RueRh%C3%B4ne-PlaceMolard.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:G7-GE-13juin26-138-RueRh%C3%B4ne-PlaceMolard.jpg",
+    "credit": "MHM55 · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "The location photo shows the junction from another angle.",
+    "alt": "The corner of rue du Rhône and Place du Molard."
+  },
+  "scene": "A secret meeting",
+  "description": "Fromm meets Tac-Tac from the opposing chess team at the edge of Place du Molard.",
+  "hint": "Look across rue du Rhône from the pavement. Let a friend with an umbrella cross in front of the arches.",
+  "analysis": "Wet pavement doubles the walkers’ silhouettes. A succession of dark umbrellas makes a clandestine meeting look like an ordinary journey through the rain.",
+  "imdb": "tt0087144",
+  "credits": {
+    "cinematography": [
+      "Raoul Coutard"
+    ],
+    "production": [
+      "La Cécilia",
+      "Michael Arthur Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q677033",
+      "https://en.wikipedia.org/wiki/Dangerous_Moves",
+      "https://fr.wikipedia.org/wiki/La_Diagonale_du_fou"
+    ]
+  }
+}

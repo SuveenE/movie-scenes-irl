@@ -1,0 +1,43 @@
+{
+  "id": "trading-places-1983",
+  "film": "Trading Places",
+  "year": 1983,
+  "place": "Independence Hall",
+  "city": "Philadelphia",
+  "country": "United States",
+  "lat": 39.94888889,
+  "lon": -75.15,
+  "source": "https://movie-tourist.blogspot.com/2013/07/trading-places-1983.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiL-w_ZJABd_kHzRmsz9For2OWw16jpq451mxUh5lW6TRieS6a_GU0r66mMGi8faeUbygVtJbGXEPX43xZdV7lA8PuRhpSpVYD8N_6Dmh-qxplMTK1KRdIWnTsimJCpeR2rfFt2GcsoALiX/s1600/IndepHall1_520+Chestnut_TradingPlaces.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/07/trading-places-1983.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Vehicles pass a formal brick facade beneath a cropped roofline."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Independence_Hall.jpg/960px-Independence_Hall.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Independence_Hall.jpg",
+    "credit": "Rdsmith4 · Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "alt": "The full tower of Independence Hall."
+  },
+  "scene": "The passing limousine",
+  "description": "Louis catches sight of Billy Ray riding past Independence Hall.",
+  "hint": "From across Chestnut Street, centre the doorway and crop below the tower. Wait for a passing car to reach the middle.",
+  "analysis": "The straight rows of windows give the picture a still, formal quality. The car sliding across the bottom draws the eye precisely where Louis is looking.",
+  "imdb": "tt0086465",
+  "credits": {
+    "cinematography": [
+      "Robert Paynter"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q504151",
+      "https://en.wikipedia.org/wiki/Trading_Places"
+    ]
+  }
+}

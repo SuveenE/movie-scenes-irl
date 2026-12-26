@@ -31,10 +31,12 @@
     "kind": "frame"
   },
   "placeView": {
-    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXtilCBEjp44uBGXlSjngPjzrnj-ebt6Xn_iHQoP0ZKOKTOQiiRcfIH-RXTVsZzmsqb4JrsVUOEQI0U2vqbanHJEsBszapuQl9tyhu1FEdinh3DeLMvUC55vtglumV64HRc2TL5AwXqiQ/s1600/ParkGuellBench_Now.jpg",
-    "source": "https://movie-tourist.blogspot.com/2013/01/lauberge-espagnole-2002.html",
-    "credit": "Yuri G. · Movie Tourist",
-    "alt": "The serpentine mosaic bench overlooks the city from the terrace."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Parc_guell_-_panoramio.jpg/960px-Parc_guell_-_panoramio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Parc_guell_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "essetefano · Wikimedia Commons",
+    "alt": "Park Güell in Barcelona."
   },
   "caution": "Check access and ticket rules for the monumental zone.",
   "imdb": "tt0283900"

@@ -1,0 +1,43 @@
+{
+  "id": "dave-1993",
+  "film": "Dave",
+  "year": 1993,
+  "place": "Renwick Gallery",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "lat": 38.89911111,
+  "lon": -77.03905556,
+  "source": "https://movie-tourist.blogspot.com/2012/08/dave-1993.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjO6Strz0DBlf00pnZq3jskIw4f0QhQ3GF28s9OCPJZqDrasUP4F3elIfgT4Akp7MnCi-5B8x_9y_0FMNLLuVuapg2LDmkl3qeQL-YKVvkWndUZ7p_u29gfVm12p5sAVs2jg75y1I_AKh4/s1600/RenwickGallery_Dave.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/08/dave-1993.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Reporters crowd around a speaker on the gallery steps."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Renwick_Gallery_%2853844977480%29.jpg/960px-Renwick_Gallery_%2853844977480%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Renwick_Gallery_(53844977480).jpg",
+    "credit": "ajay_suresh · Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The red brick Renwick Gallery on a corner."
+  },
+  "scene": "Alexander faces the press",
+  "description": "Bob Alexander calls the press to the steps of the Renwick Gallery.",
+  "hint": "Look along the steps from one side, keeping the doorway on the left and a group of friends below on the right.",
+  "analysis": "The steps give one speaker a clear height advantage. The angle makes the raised hands below seem to press towards him.",
+  "imdb": "tt0106673",
+  "credits": {
+    "cinematography": [
+      "Adam Greenberg"
+    ],
+    "production": [
+      "Northern Lights Entertainment",
+      "Donner/Shuler-Donner"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dave_(film)"
+    ]
+  }
+}
