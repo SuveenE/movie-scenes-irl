@@ -1,12 +1,14 @@
 import { ArrowUpRight, Bookmark, CircleCheck, Search, X } from 'lucide-react'
-import { search } from '../catalog'
+import { destination, normalize, search, seriesName } from '../catalog'
 import type { Scene } from '../catalog'
 import { locationImage } from './Media'
 import { Ease } from './Ease'
-import { alphabetical, angleLabels, decades, filterParams, isEasyShot, location, sceneLink, sequence, type Filters } from './discovery'
+import { BookmarkButton } from './Explore'
+import { alphabetical, angleLabels, cityFilms, decades, filterParams, isEasyShot, location, sceneLink, sequence, type Filters } from './discovery'
 
 type Props = {
   saved: Set<string>
+  toggleSaved: (id: string) => void
   completed: Set<string>
   popular: boolean
   done: boolean
@@ -22,7 +24,30 @@ function Thumbnail({ scene }: {scene: Scene}) {
   </span>
 }
 
-export function Index({ saved, completed, onlySaved, done, popular, filters, change }: Props) {
+function FilmTitle({ scene }: { scene: Scene }) {
+  const series = seriesName(scene)
+  return <><strong>{scene.film}</strong> <small>{scene.year}{series && !scene.film.includes(series) && ' · ' + series}</small></>
+}
+
+function CityResults({ films, saved, toggleSaved, completed }: Pick<Props, 'saved' | 'toggleSaved' | 'completed'> & { films: Scene[][] }) {
+  return <ul className="city-results">
+    {films.map(group => <li key={group[0].id}>
+      {group.map((s, i) => <div className="city-stop" key={s.id}>
+        <a href={sceneLink(s)} aria-label={s.film + ' at ' + s.place}>
+          <Thumbnail scene={s} />
+          <span>{i === 0 ? <FilmTitle scene={s} /> : <small>{s.scene}</small>}
+            {completed.has(s.id) && <CircleCheck size={16} aria-label="Recreated" />}
+          </span>
+          <span>{s.place}<Ease scene={s} compact /></span>
+        </a>
+        <BookmarkButton scene={s} saved={saved.has(s.id)} toggle={() => toggleSaved(s.id)}
+          label={(saved.has(s.id) ? 'Unsave ' : 'Save ') + s.film + ' at ' + s.place} />
+      </div>)}
+    </li>)}
+  </ul>
+}
+
+export function Index({ saved, toggleSaved, completed, onlySaved, done, popular, filters, change }: Props) {
   const { query, framesOnly, ease, decade, angle } = filters
   const remaining = filterParams(filters).toString()
   const clearFilters = () => change({ ease: undefined, decade: undefined, angle: undefined, framesOnly: false })
@@ -35,8 +60,16 @@ export function Index({ saved, completed, onlySaved, done, popular, filters, cha
     (!angle || s.angle === angle) &&
     (ease === 'easy' ? isEasyShot(s) : !ease || s.ease === ease) &&
     (!decade || (s.year >= decade && s.year < decade + 10)))
+  const city = onlySaved || popular ? undefined : destination(query)
+  const films = city && cityFilms(results)
+  const cityName = city && normalize(city.city)
+  const title = cityName && alphabetical.find(s => normalize(s.film) === cityName && !matches.includes(s))
+  const savedHere = city && matches.filter(s => saved.has(s.id)).length
   return <main className="directory">
-    <h1>{onlySaved ? 'My scenes' : popular ? 'Popular reshoots' : 'Scene index'} <span className="year">{results.length}</span></h1>
+    {city && films ? <h1 className="destination">{city.city} <span className="year">
+      {films.length} {films.length === 1 ? 'film' : 'films'} · {results.length} {results.length === 1 ? 'scene' : 'scenes'}
+    </span></h1> :
+      <h1>{onlySaved ? 'My scenes' : popular ? 'Popular reshoots' : 'Scene index'} <span className="year">{results.length}</span></h1>}
     {onlySaved && <>
       <div className="library-tabs">
         <a href={remaining ? `#saved?${remaining}` : "#saved"} aria-current={!done ? 'page' : undefined}><Bookmark /> Saved <strong>{saved.size}</strong></a>
@@ -46,16 +79,19 @@ export function Index({ saved, completed, onlySaved, done, popular, filters, cha
     </>}
     {!onlySaved && <div className="collections">
       <a href={remaining ? `#index?${remaining}` : "#index"} aria-current={!popular ? 'page' : undefined}>All scenes</a>
-      <a href={remaining ? `#index?popular=1&${remaining}` : "#index?popular=1"} aria-current={popular ? 'page' : undefined}>Popular reshoots</a>
+      {(!city || matches.some(s => s.recreation)) &&
+        <a href={remaining ? `#index?popular=1&${remaining}` : "#index?popular=1"} aria-current={popular ? 'page' : undefined}>Popular reshoots</a>}
+      {!!savedHere && <a className="saved-here" href={'#saved?' + new URLSearchParams({ q: query })}>Saved here ({savedHere})</a>}
     </div>}
     {base.length > 0 && <>
       <div className="finder">
         <Search />
         <input id="search" type="text" autoFocus={!onlySaved && !popular} value={query} aria-label="Search films and places"
-          placeholder="Search films, years or places" onChange={e => change({query: e.target.value})} />
+          placeholder="Search cities, films or years" onChange={e => change({query: e.target.value})} />
         {query && <button className="round" aria-label="Clear search" onClick={() => { change({query: ''}); document.getElementById('search')?.focus() }}><X /></button>}
       </div>
-      {!onlySaved && !popular && <div className="suggest">Explore {['Sri Lanka', 'Singapore', 'Bangkok', 'Paris', 'Tokyo'].map(place =>
+      {title && <div className="suggest">Looking for the film? <a href={sceneLink(title)}>{title.film} ({title.year})</a></div>}
+      {!onlySaved && !popular && !city && <div className="suggest">Explore {['Chicago', 'Sri Lanka', 'Singapore', 'Bangkok', 'Paris', 'Tokyo'].map(place =>
         <button key={place} onClick={() => change({query: place})} aria-pressed={query === place}>{place}</button>)}
       </div>}
       <div className="index-filters">
@@ -87,11 +123,12 @@ export function Index({ saved, completed, onlySaved, done, popular, filters, cha
     </>}
     {popular && <p className="library-note">Each guide links to a fan example or visitor story. A higher score means an easier shot.</p>}
     {ease === 'easy' && results.length > 0 && <p>Rated 4 or 5 for ease. Check each guide for timing and access.</p>}
+    {films ? <CityResults films={films} saved={saved} toggleSaved={toggleSaved} completed={completed} /> :
     <ul className={popular || onlySaved ? 'results scene-cards' : 'results'}>
       {results.map(s => <li key={s.id}>
         <a href={sceneLink(s)}>
           <Thumbnail scene={s} />
-          <span><strong>{s.film}</strong> <small>{s.year}</small> {saved.has(s.id) && <Bookmark size={14} fill="currentColor" aria-label="Saved" />}
+          <span><FilmTitle scene={s} /> {saved.has(s.id) && <Bookmark size={14} fill="currentColor" aria-label="Saved" />}
             {completed.has(s.id) && <CircleCheck size={16} aria-label="Recreated" />}
             {popular && <span className="pose-title">{s.recreation?.title}</span>}
           </span>
@@ -99,7 +136,7 @@ export function Index({ saved, completed, onlySaved, done, popular, filters, cha
           <ArrowUpRight />
         </a>
       </li>)}
-    </ul>
+    </ul>}
     {!results.length && <div className="empty">
       {matches.length ? <><p>No scenes match these filters.</p><button className="action" onClick={clearFilters}>Show all scenes</button></> :
         base.length ? <><p>No scenes match “{query}”.</p><button className="action" onClick={() => change({query: ''})}>Clear search</button></> :
