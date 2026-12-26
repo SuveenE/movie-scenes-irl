@@ -1,0 +1,45 @@
+{
+  "id": "the-wicker-man-1973",
+  "film": "The Wicker Man",
+  "year": 1973,
+  "imdb": "tt0070917",
+  "credits": {
+    "cinematography": [
+      "Harry Waxman"
+    ],
+    "production": [
+      "British Lion Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Wicker_Man"
+    ]
+  },
+  "city": "Isle of Whithorn",
+  "country": "United Kingdom",
+  "place": "Burrow Head coastal path",
+  "lat": 54.678216,
+  "lon": -4.404509,
+  "scene": "The islanders gather at Burrow Head",
+  "description": "The islanders emerge on a grassy slope above the sea, their long shadows stretching towards the camera.",
+  "analysis": "The dark hollow at the right anchors the slope. The low sun turns a narrow strip of water to gold and sets the small figures against the glare.",
+  "hint": "From a safe inland stretch of the marked path, look down towards the rocky headland. Use a little zoom to place the hollow at the right and keep the horizon out. Try late afternoon light and expose for the glint on the water. Leave the slope empty.",
+  "caution": "The pin marks the area of the surviving prop base. Follow marked access through the holiday park and stay well back from the unguarded cliffs. Never enter the hollow or pose near the edge.",
+  "ease": 2,
+  "angle": "aligned",
+  "source": "https://www.bfi.org.uk/features/50-years-wicker-man-how-scottish-locations-look-today",
+  "reference": "https://scapetrust.org/sites-at-risk/12520/",
+  "still": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2023-04/the-wicker-man-1973-characters-by-coastline.jpg/1500x0/the-wicker-man-1973-characters-by-coastline.jpg",
+    "source": "https://www.bfi.org.uk/features/50-years-wicker-man-how-scottish-locations-look-today",
+    "kind": "frame",
+    "credit": "The Wicker Man (1973) · British Film Institute",
+    "alt": "The islanders on a grassy slope with their shadows pointing inland and the sunlit sea beyond."
+  },
+  "placeView": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2023-04/location-the-wicker-man-1973-cliffside-burrowhead.jpg/1500x0/location-the-wicker-man-1973-cliffside-burrowhead.jpg",
+    "source": "https://www.bfi.org.uk/features/50-years-wicker-man-how-scottish-locations-look-today",
+    "credit": "Adam Scovell · British Film Institute, Then and now",
+    "alt": "The grass and rocky shoreline at Burrow Head with a shallow hollow to the right.",
+    "note": "The BFI comparison lines up the rocky points and the hollow dug for the film. Use the pin as a landmark along the headland."
+  }
+}

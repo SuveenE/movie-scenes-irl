@@ -1,0 +1,44 @@
+{
+  "id": "the-rocky-horror-picture-show-1975",
+  "film": "The Rocky Horror Picture Show",
+  "year": 1975,
+  "imdb": "tt0073629",
+  "credits": {
+    "cinematography": [
+      "Peter Suschitzky"
+    ],
+    "production": [
+      "Michael White Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Rocky_Horror_Picture_Show"
+    ]
+  },
+  "place": "Oakley Court",
+  "city": "Water Oakley",
+  "country": "United Kingdom",
+  "lat": 51.49,
+  "lon": -0.6725,
+  "scene": "The castle on a stormy night",
+  "description": "A flag flies above the tall tower of Frank-N-Furter’s castle. Moonlight catches a curved bay between steep gables and ivy.",
+  "analysis": "The moon sits nearly level with the roofline. A single bright window below it draws the eye back to the wall, making the tower seem taller still.",
+  "hint": "With hotel permission, look up from the riverside lawn. Put the narrow tower just right of centre with the curved bay just to its left. Lower the camera to waist height and expose for the sky. Try a cool tint for the night effect.",
+  "caution": "The house is a hotel. Arrange access before visiting, keep to permitted guest areas and avoid photographing guests or looking into rooms.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://moviesandmania.com/2014/05/02/oakley-court-horror-film-location/",
+  "still": {
+    "url": "https://i0.wp.com/moviesandmania.com/wp-content/uploads/2014/05/rocky-horror-picture-show-oakley-court.jpg?resize=512%2C341&ssl=1",
+    "source": "https://moviesandmania.com/2014/05/02/oakley-court-horror-film-location/",
+    "kind": "frame",
+    "credit": "The Rocky Horror Picture Show (1975) · Movies & Mania",
+    "alt": "A flag flies above the tall tower of Frank-N-Furter’s castle. Moonlight catches a curved bay between steep gables and ivy."
+  },
+  "placeView": {
+    "url": "https://i0.wp.com/moviesandmania.com/wp-content/uploads/2014/05/oakley-court-bray-hammer-rocky-horror-picture-show-film-location.jpg?resize=517%2C344&ssl=1",
+    "source": "https://moviesandmania.com/2014/05/02/oakley-court-horror-film-location/",
+    "alt": "The river façade of Oakley Court in daylight, with a slim stone tower, steep gables and a fountain in the foreground.",
+    "credit": "Movies & Mania · Oakley Court",
+    "note": "The same narrow tower stands beside the rounded bay. Move to one side of the fountain for the film’s lower, tighter angle. The night sky and flag are part of the screen image."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "army-of-shadows-1969",
+  "film": "Army of Shadows",
+  "year": 1969,
+  "imdb": "tt0064040",
+  "credits": {
+    "cinematography": [
+      "Pierre Lhomme"
+    ],
+    "production": [
+      "Les Films Corona",
+      "Fono Roma"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Army_of_Shadows"
+    ]
+  },
+  "city": "Paris",
+  "country": "France",
+  "place": "Avenue Hoche near Parc Monceau",
+  "lat": 48.877804,
+  "lon": 2.304211,
+  "scene": "Mathilde on Avenue Hoche",
+  "description": "Mathilde walks towards the camera along the pale stone frontage of Avenue Hoche.",
+  "analysis": "The horizontal joints in the masonry narrow into the distance. A dark doorway on the right nearly fills the height of the frame, dwarfing Mathilde farther along the street.",
+  "hint": "Face along the pavement towards the park, keeping the stone wall on your right. Have a friend in a pale coat walk towards you several doorways away. Include a strip of kerb and leave the nearest doorway at the edge.",
+  "caution": "Use the public footway and leave building entrances free. Keep the pose to a quiet walk.",
+  "ease": 5,
+  "angle": "aligned",
+  "source": "https://www.bfi.org.uk/features/search-jean-pierre-melvilles-paris",
+  "still": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2026-11/army-of-shadows-1969-location-still-2.jpg/1440x0/army-of-shadows-1969-location-still-2.jpg",
+    "source": "https://www.bfi.org.uk/features/search-jean-pierre-melvilles-paris",
+    "alt": "Mathilde walks towards the camera along the pale stone frontage of Avenue Hoche.",
+    "credit": "Army of Shadows (1969) · British Film Institute",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2026-11/army-of-shadows-1969-location-2a.jpg/1440x0/army-of-shadows-1969-location-2a.jpg",
+    "source": "https://www.bfi.org.uk/features/search-jean-pierre-melvilles-paris",
+    "alt": "An ornate stone façade with a dark recessed doorway and bollards along the pavement.",
+    "credit": "Adam Scovell · British Film Institute, Then and now",
+    "note": "The carved bands still meet the door surround at the same height. The photograph includes more of the trees and street furniture."
+  }
+}

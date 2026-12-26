@@ -1,0 +1,45 @@
+{
+  "id": "brighton-rock-1947",
+  "film": "Brighton Rock",
+  "year": 1947,
+  "imdb": "tt0039220",
+  "credits": {
+    "cinematography": [
+      "Harry Waxman"
+    ],
+    "production": [
+      "Charter Film Productions",
+      "Associated British Picture Corporation"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brighton_Rock_(1948_film)"
+    ]
+  },
+  "city": "Brighton",
+  "country": "United Kingdom",
+  "place": "Brighton railway station forecourt",
+  "lat": 50.8286,
+  "lon": -0.1411,
+  "scene": "At the station gates",
+  "description": "A man in a hat walks out past the iron gates at Brighton station, a woman just behind him.",
+  "analysis": "Dark vertical bars divide the light station roof into small panes. The two pale coats cut through that pattern and draw the eye towards the exit.",
+  "hint": "Face the iron gates from the pedestrian forecourt and include the roof trusses across the top. Stage two friends walking towards you a step apart in light coats. Use a monochrome setting and stop the action as the front foot comes forward.",
+  "caution": "Keep out of taxi lanes and doorways. Work from a quiet pedestrian area and follow station directions.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://www.bfi.org.uk/features/brighton-rock-locations",
+  "still": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2021-06/brighton-rock-1948-characters-at-the-gates.jpg/1500x0/brighton-rock-1948-characters-at-the-gates.jpg",
+    "source": "https://www.bfi.org.uk/features/brighton-rock-locations",
+    "alt": "A man in a hat walks out past the iron gates at Brighton station, a woman just behind him.",
+    "credit": "Brighton Rock (1947) · British Film Institute",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2021-06/brighton-rock-1948-modern-location-gates.jpg/1500x0/brighton-rock-1948-modern-location-gates.jpg",
+    "source": "https://www.bfi.org.uk/features/brighton-rock-locations",
+    "alt": "Painted bars and a central iron post across the entrance to Brighton station.",
+    "credit": "Adam Scovell · British Film Institute, Then and now",
+    "note": "The same grid of gates and arched train shed remains. The station approach and vehicles have changed."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "the-lavender-hill-mob-1951",
+  "film": "The Lavender Hill Mob",
+  "year": 1951,
+  "imdb": "tt0044829",
+  "credits": {
+    "cinematography": [
+      "Douglas Slocombe"
+    ],
+    "production": [
+      "Ealing Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Lavender_Hill_Mob"
+    ]
+  },
+  "city": "London",
+  "country": "United Kingdom",
+  "place": "Bank Underground station by the Royal Exchange",
+  "lat": 51.513597,
+  "lon": -0.088327,
+  "scene": "Out of Bank station",
+  "description": "Commuters climb out of the Underground beneath the columns of the Royal Exchange.",
+  "analysis": "The station sign takes up almost as much space as the entire portico in the distance. The two landmarks stack up behind the figure on the last few steps.",
+  "hint": "From the wide pavement by the Bank exit, line up the Underground roundel just left of the Royal Exchange pediment. Frame a friend standing beside the railings in a dark coat. Try a square monochrome crop.",
+  "caution": "Stay away from the stair opening and give passengers room. Avoid rush hour and keep off the road.",
+  "ease": 5,
+  "angle": "aligned",
+  "source": "https://www.bfi.org.uk/features/lavender-hill-mob-london-locations",
+  "still": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2026-06/the-lavender-hill-mob-1951-people-exiting-bank-station.jpg/1440x0/the-lavender-hill-mob-1951-people-exiting-bank-station.jpg",
+    "source": "https://www.bfi.org.uk/features/lavender-hill-mob-london-locations",
+    "alt": "Commuters climb out of the Underground beneath the columns of the Royal Exchange.",
+    "credit": "The Lavender Hill Mob (1951) · British Film Institute",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2026-06/the-lavender-hill-mob-1951-modern-location-bank-tube-station-exit.jpg/1440x0/the-lavender-hill-mob-1951-modern-location-bank-tube-station-exit.jpg",
+    "source": "https://www.bfi.org.uk/features/lavender-hill-mob-london-locations",
+    "alt": "A modern Underground sign above the Bank stairwell with the Royal Exchange beyond.",
+    "credit": "Adam Scovell · British Film Institute, Then and now",
+    "note": "Use the triangular roof and the roundel to line up the shot. The modern towers rise well above the exchange."
+  }
+}

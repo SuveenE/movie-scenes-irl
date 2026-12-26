@@ -1,0 +1,50 @@
+{
+  "id": "little-women-2019",
+  "film": "Little Women",
+  "year": 2019,
+  "imdb": "tt3281548",
+  "metatake": "little-women-2019",
+  "credits": {
+    "cinematography": [
+      "Yorick Le Saux"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Regency Enterprises",
+      "Pascal Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Little_Women_(2019_film)"
+    ]
+  },
+  "city": "Waltham",
+  "country": "United States",
+  "place": "Lyman Estate, the Vale",
+  "scene": "The dance on the veranda",
+  "description": "Light spills from the windows of a large house at night as two figures move along the veranda.",
+  "analysis": "The pool of warm light stops just short of the lawn. The dark columns divide the veranda into narrow spaces for the two dancers.",
+  "hint": "From an open visitor area, face the veranda at an angle so the posts recede to one side. Keep a row of upper windows in the frame. Place two friends close together on the lawn with the house behind them.",
+  "lat": 42.383483,
+  "lon": -71.228789,
+  "ease": 3,
+  "angle": "different",
+  "caution": "Check visitor hours and event closures. Ask before taking posed photographs or stepping onto the veranda.",
+  "source": "https://www.sceen-it.com/sceen/3822/Little-Women/Lymann-Estate",
+  "reference": "https://www.historicnewengland.org/wp-content/uploads/2025/04/hne-2020-summer.pdf#page=11",
+  "still": {
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/47410.jpg/w/600/h/340/crop/true/nos/3822_little%20women_lymann%20estate_2.jpeg",
+    "source": "https://www.sceen-it.com/sceen/3822/Little-Women/Lymann-Estate",
+    "kind": "frame",
+    "alt": "Light spills from the windows of a large house at night as two figures move along the veranda.",
+    "credit": "Little Women (2019) · SCEEN IT"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Lyman_Estate%2C_Waltham%2C_Massachusetts_-_front_facade.JPG/960px-Lyman_Estate%2C_Waltham%2C_Massachusetts_-_front_facade.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Lyman_Estate,_Waltham,_Massachusetts_-_front_facade.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "Daderot at English Wikipedia · Wikimedia Commons",
+    "alt": "The Lyman Estate in daylight, with a columned veranda on the right side of the house.",
+    "note": "Follow the roofline to the covered veranda. The film shows that side after dark. The visitor view is across the lawn by day."
+  }
+}

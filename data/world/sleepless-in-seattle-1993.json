@@ -1,0 +1,48 @@
+{
+  "id": "sleepless-in-seattle-1993",
+  "film": "Sleepless in Seattle",
+  "year": 1993,
+  "imdb": "tt0108160",
+  "credits": {
+    "cinematography": [
+      "Sven Nykvist"
+    ],
+    "production": [
+      "TriStar Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q107167",
+      "https://en.wikipedia.org/wiki/Sleepless_in_Seattle"
+    ]
+  },
+  "place": "The Athenian, Pike Place Market",
+  "city": "Seattle",
+  "country": "United States",
+  "lat": 47.608883,
+  "lon": -122.341286,
+  "scene": "Sam and Jay at the lunch counter",
+  "description": "Sam and Jay talk about dating at a long counter in the crowded restaurant. Milky pendant lights hang over the diners and rows of glasses line the bar.",
+  "analysis": "The counter leads from the bottom right towards the back wall. The lamps above it form a second line that follows the uneven row of heads below.",
+  "hint": "With permission, face along the counter towards the back wall from a raised customer area. Put a hanging lamp near the top left and seat two companions together near the middle. If the restaurant is busy, use a tight crop of the counter.",
+  "caution": "Check with staff before taking pictures. Avoid other diners, stay out of service areas and keep stairways clear.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.sceen-it.com/sceen/3531/Sleepless-in-Seattle/The-Athenian-Seafood-Restaurant-and-Bar",
+  "still": {
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/43666.jpg/h/200/crop/false/scalebyheight/true/jpg/true/nos/3531_sleepless%20in%20seattle_the%20athenian%20seafood%20restaurant%20and%20bar_1.png",
+    "source": "https://www.sceen-it.com/sceen/3531/Sleepless-in-Seattle/The-Athenian-Seafood-Restaurant-and-Bar",
+    "kind": "frame",
+    "credit": "Sleepless in Seattle (1993) · SCEEN IT",
+    "alt": "Sam and Jay talk about dating at a long counter in the crowded restaurant. Milky pendant lights hang over the diners and rows of glasses line the bar."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Seattle%2C_February_11%2C_2023_-_03.jpg/960px-Seattle%2C_February_11%2C_2023_-_03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Seattle,_February_11,_2023_-_03.jpg",
+    "credit": "Another Believer · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The counter and red stools seen from above, with globe lamps and painted panels over the bar.",
+    "note": "The photo looks across the counter. The camera in the film looks farther along its length, towards the back wall."
+  },
+  "reference": "https://www.pikeplacemarket.org/vendor/the-athenian-seafood-restaurant-and-bar/"
+}

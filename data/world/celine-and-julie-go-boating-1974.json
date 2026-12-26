@@ -1,0 +1,51 @@
+{
+  "id": "celine-and-julie-go-boating-1974",
+  "film": "Celine and Julie Go Boating",
+  "year": 1974,
+  "imdb": "tt0071381",
+  "credits": {
+    "cinematography": [
+      "Jacques Renard"
+    ],
+    "production": [
+      "Action Films",
+      "Les Films Christian Fechner",
+      "Les Films du Losange",
+      "Les Films 7",
+      "Renn Productions",
+      "Saga",
+      "Simar Productions",
+      "V.M. Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Céline_and_Julie_Go_Boating"
+    ]
+  },
+  "city": "Paris",
+  "country": "France",
+  "place": "Place Casadesus steps, Montmartre",
+  "lat": 48.888612,
+  "lon": 2.337347,
+  "scene": "The chase up the steps",
+  "description": "Céline comes up the stone steps with a bag on one shoulder and a swirl of green beside her.",
+  "analysis": "The stair turns away below the balustrade. From above, the curve leaves a small wedge of space in which the green fabric stands out against pale stone.",
+  "hint": "Look down the staircase from the top landing, keeping the balustrade on the right. Place a friend partway up facing you, holding a bright scarf loosely in one hand. Let the curved street appear above their shoulder.",
+  "caution": "Use a still pose on dry steps and make space for passers-by. Keep the scarf clear of feet.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://www.bfi.org.uk/features/paris-jacques-rivette",
+  "still": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2025-03/celine-and-julie-go-boating-1974-celine-ascending-steps.jpg/1440x0/celine-and-julie-go-boating-1974-celine-ascending-steps.jpg",
+    "source": "https://www.bfi.org.uk/features/paris-jacques-rivette",
+    "alt": "Céline comes up the stone steps with a bag on one shoulder and a swirl of green beside her.",
+    "credit": "Celine and Julie Go Boating (1974) · British Film Institute",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2025-03/celine-and-julie-go-boating-1974-modern-location-footpath.jpg/1440x0/celine-and-julie-go-boating-1974-modern-location-footpath.jpg",
+    "source": "https://www.bfi.org.uk/features/paris-jacques-rivette",
+    "alt": "Stone stairs turn beside a carved balustrade and a small metal gate on Place Casadesus.",
+    "credit": "Adam Scovell · British Film Institute, Then and now",
+    "note": "The curve of the railing and the short wall beside the gate match the film. Look down across the turn from the landing."
+  }
+}
