@@ -25,6 +25,11 @@
   "source": "https://metatake.net/film/locations/rocky-1976",
   "imdb": "tt0075148",
   "metatake": "rocky-1976",
-  "hint": "On the upper landing, face down the steps. Place your runner slightly left of center, back to the camera. Line up the monument in Eakins Oval just below their raised right fist.",
-  "shot": "https://www.sceen-it.com/sceen/1398/Rocky/The-stairs-of-the-Philadelphia-Museum-of-Art"
+  "hint": "Face the skyline on the upper landing. Put your runner just left of center, back to the camera, fists raised in a V. Crouch slightly until both hands clear the buildings and the monument sits just below the right fist.",
+  "shot": "https://www.sceen-it.com/sceen/1398/Rocky/The-stairs-of-the-Philadelphia-Museum-of-Art",
+  "recreation": {
+    "title": "The victory pose",
+    "source": "https://www.visitphilly.com/things-to-do/attractions/the-rocky-statue-and-the-rocky-steps/"
+  },
+  "caution": "Leave a clear route on the steps and landing."
 }

@@ -29,7 +29,11 @@
   "source": "https://metatake.net/film/locations/joker-2019",
   "imdb": "tt7286456",
   "metatake": "joker-2019",
-  "hint": "From a landing, line up the handrails without blocking the stairs.",
-  "caution": "These steps are a neighborhood route. Keep the path clear for residents.",
-  "shot": "https://www.sceen-it.com/sceen/3260/Joker/Highbridge-stairs"
+  "hint": "From the lower landing, center the handrails. Have a friend in a bright jacket stand on a broad, level landing between them and open both arms. Tilt up to put the buildings behind their shoulders.",
+  "caution": "This staircase is a neighborhood route. Skip the pose if anyone needs to pass. Keep both feet planted.",
+  "shot": "https://www.sceen-it.com/sceen/3260/Joker/Highbridge-stairs",
+  "recreation": {
+    "title": "Arthur’s dance on the steps",
+    "source": "https://www.voanews.com/a/arts-culture_bronx-steps-joker-movie-become-tourist-attraction/6178481.html"
+  }
 }

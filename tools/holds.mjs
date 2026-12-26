@@ -27,6 +27,7 @@ export function applyHolds(scenes, input) {
     if (withheld.has('film')) {
       delete copy.still
       delete copy.shot
+      delete copy.recreation
     }
     if (withheld.has('location')) delete copy.placeView
     return copy

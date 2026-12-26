@@ -1,0 +1,49 @@
+{
+  "id": "breakfast-at-tiffanys-fifth-avenue",
+  "film": "Breakfast at Tiffany's",
+  "year": 1961,
+  "imdb": "tt0054698",
+  "place": "Tiffany & Co., 727 Fifth Avenue",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.7626,
+  "lon": -73.9738,
+  "source": "https://moviemaps.org/movies/7r#vu",
+  "scene": "Breakfast at the window",
+  "description": "Holly Golightly takes her pastry to the window of Tiffany’s on Fifth Avenue, still wearing her evening dress.",
+  "analysis": "The camera shares Holly’s side of the glass. The dark edge of the window runs beside her profile, leaving the empty right half of the frame for whatever has caught her eye.",
+  "hint": "Choose a quiet display window early in the day. Stand side-on in dark glasses with a pastry at chest height and a paper bag at your waist. Have a friend frame you from the waist up on the left, facing right into the glass, with the camera angled along the storefront.",
+  "caution": "Keep the entrance and the sidewalk clear. A handheld camera is enough.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/j4w.7dj367.940.jpg",
+    "source": "https://moviemaps.org/images/j4w",
+    "credit": "© Paramount Pictures · MovieMaps",
+    "kind": "frame",
+    "alt": "Holly in sunglasses and pearls holds a pastry and a white bag beside a Tiffany display window."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Tiffany_%26_Co._flagship_store_%2853872772975%29.jpg/960px-Tiffany_%26_Co._flagship_store_%2853872772975%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tiffany_%26_Co._flagship_store_(53872772975).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "ajay_suresh · Wikimedia Commons",
+    "alt": "The pale stone Tiffany flagship rises above the corner of Fifth Avenue and East 57th Street.",
+    "note": "Use the Fifth Avenue face of the corner building. The storefront and window displays have changed since filming."
+  },
+  "credits": {
+    "cinematography": [
+      "Franz F. Planer"
+    ],
+    "production": [
+      "Jurow-Shepherd",
+      "Spinel Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Breakfast_at_Tiffany's_(film)"
+    ]
+  },
+  "recreation": {
+    "title": "A pastry at the window",
+    "source": "https://mega-asia.com/lifestyle/culture/anne-curtis-breakfast-at-tiffanys-tribute/"
+  }
+}

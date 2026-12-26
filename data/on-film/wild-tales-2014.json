@@ -1,0 +1,48 @@
+{
+  "id": "wild-tales-2014",
+  "film": "Wild Tales",
+  "year": 2014,
+  "imdb": "tt3011894",
+  "place": "Old Puente Morales",
+  "city": "Quebrada de las Conchas",
+  "country": "Argentina",
+  "lat": -25.730689,
+  "lon": -65.696355,
+  "source": "https://www.mdzol.com/sociedad/2023/4/8/el-punto-fotografico-de-pelicula-que-no-te-podes-perder-si-vas-cafayate-328385.html",
+  "reference": "https://www.salta.gob.ar/prensa/noticias/habilitaron-el-nuevo-puente-sobre-el-rio-las-conchas-27327",
+  "scene": "A flat tire beside Puente Morales",
+  "description": "In the third story, El más fuerte, Diego pulls over near the old bridge across the Río de las Conchas in Salta.",
+  "analysis": "The two steel arches catch the bend in the road. With Diego’s car stranded at the far right, the whole empty approach remains visible for the other driver’s arrival.",
+  "hint": "From a permitted off-road viewpoint, frame the old bridge just left of center. Leave space on the lower right for a parked car and keep the layered hills across the top.",
+  "caution": "Use only designated parking and permitted viewpoints. Stay away from traffic and off the old bridge deck.",
+  "still": {
+    "url": "https://pics.imcdb.org/5169/6.103.jpg",
+    "source": "https://www.imcdb.org/v782603.html",
+    "kind": "frame",
+    "credit": "Wild Tales (2014) via IMCDb, capture by afonso",
+    "alt": "A dark Audi with its trunk open sits to the right of a narrow bridge beneath ocher cliffs."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Un_puente_de_pel%C3%ADcula_-_Lu%C3%ADs_Dellasanta_2.jpg/960px-Un_puente_de_pel%C3%ADcula_-_Lu%C3%ADs_Dellasanta_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Un_puente_de_pel%C3%ADcula_-_Lu%C3%ADs_Dellasanta_2.jpg",
+    "credit": "Luís Dellasanta · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The curved steel sides of the old Puente Morales on the former alignment of Route 68.",
+    "note": "The pin marks the old crossing. The current highway uses a separate bridge nearby."
+  },
+  "credits": {
+    "cinematography": [
+      "Javier Juliá"
+    ],
+    "production": [
+      "Kramer & Sigman Films",
+      "El Deseo",
+      "Telefe Productions",
+      "Corner Contenidos"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wild_Tales_(film)"
+    ]
+  }
+}

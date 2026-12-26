@@ -1,0 +1,53 @@
+{
+  "id": "the-sound-of-music-mirabell-steps",
+  "film": "The Sound of Music",
+  "year": 1965,
+  "imdb": "tt0059742",
+  "place": "Mirabell Gardens, Do-Re-Mi steps",
+  "city": "Salzburg",
+  "country": "Austria",
+  "lat": 47.805744,
+  "lon": 13.041158,
+  "source": "https://www.extstreet.com/The_Sound_of_Music.html",
+  "scene": "The last note of Do-Re-Mi",
+  "description": "Maria and the von Trapp children reach the top of the steps above the Pegasus Fountain.",
+  "analysis": "The garden path leads straight to Maria. Her raised hand continues that line up through the frame, turning the last note into a gesture you can read even in a photograph.",
+  "hint": "From the top landing, look through the iron gates toward the fountain with the palace on the left. Stand a few paces back and frame Maria head to toe in the middle. Face the camera, lift your right arm straight up and rest your left hand behind your head. Friends can fan out a step lower.",
+  "caution": "Wait for a gap in foot traffic. Hold the pose with both feet planted and leave a clear route through the gates.",
+  "cue": {
+    "time": "01:02:47",
+    "source": "https://www.extstreet.com/The_Sound_of_Music.html",
+    "note": "Ext.Street frame timing."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/56464076230185757497464509522954312.jpg",
+    "source": "https://www.extstreet.com/The_Sound_of_Music.html",
+    "credit": "The Sound of Music (1965) via Ext.Street",
+    "kind": "frame",
+    "alt": "Maria raises one arm above her head as the children spread out on the steps beside the iron gates."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Salzburg_-_panoramio_%287%29.jpg/960px-Salzburg_-_panoramio_%287%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Salzburg_-_panoramio_(7).jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Ralf Houven · Wikimedia Commons",
+    "alt": "The open iron gates lead down to the Pegasus Fountain, with Mirabell Palace on the left and the fortress beyond.",
+    "note": "The photograph looks in the film’s direction. Step back to include the landing and tilt down until the fortress leaves the frame."
+  },
+  "credits": {
+    "cinematography": [
+      "Ted McCord"
+    ],
+    "production": [
+      "Argyle Enterprises"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)"
+    ]
+  },
+  "recreation": {
+    "title": "Maria on the garden steps",
+    "source": "https://www.insideedition.com/media/videos/woman-recreates-sound-of-music-dance-moves-in-mirabell-gardens-88106"
+  }
+}

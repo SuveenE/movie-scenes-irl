@@ -1,0 +1,49 @@
+{
+  "id": "la-la-land-cathys-corner",
+  "film": "La La Land",
+  "year": 2016,
+  "imdb": "tt3783958",
+  "place": "Cathy’s Corner, Griffith Park",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.139245,
+  "lon": -118.308218,
+  "source": "https://www.discoverlosangeles.com/things-to-do/the-best-places-to-experience-la-la-land-in-los-angeles",
+  "scene": "A Lovely Night",
+  "description": "Mia and Sebastian stop looking for her car long enough to dance above the San Fernando Valley.",
+  "analysis": "The line from each dancer’s low hand to the raised one repeats at the same angle. Their fingertips almost meet in the center, with just enough sky between them to separate the two silhouettes.",
+  "hint": "Face the valley from the open side of the bend. Frame both dancers head to toe, with the skyline at hip height. Put yellow on the left and a white shirt on the right. Both look left, stretching their arms down to the left and up to the right. Bend one knee and freeze.",
+  "caution": "Approach on foot and allow daylight for the return. Keep clear of riders, service vehicles and the slope.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/lalal021.jpg?bwg=1551286196",
+    "source": "https://film-grab.com/2019/04/12/la-la-land/",
+    "credit": "La La Land (2016) via FilmGrab",
+    "kind": "frame",
+    "alt": "Mia in yellow and Sebastian in white balance side by side, arms slanting up toward the right against a pink and blue sky."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Burbank_media_district_from_Griffith_Park_2015-11-07.jpg/960px-Burbank_media_district_from_Griffith_Park_2015-11-07.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Burbank_media_district_from_Griffith_Park_2015-11-07.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Junkyardsparkle · Wikimedia Commons",
+    "alt": "Burbank and the valley floor in late light from the hills of Griffith Park.",
+    "note": "The pin marks the dance bend on Mount Hollywood Drive. The photograph looks across the same valley from about 500 meters farther north. The bench and streetlamp were props."
+  },
+  "credits": {
+    "cinematography": [
+      "Linus Sandgren"
+    ],
+    "production": [
+      "Starz Entertainment",
+      "Summit Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20856802"
+    ]
+  },
+  "recreation": {
+    "title": "The sunset dance",
+    "source": "https://www.rediff.com/news/report/pix-couple-travel-the-world-recreating-movie-scenes/20210629.htm"
+  }
+}
