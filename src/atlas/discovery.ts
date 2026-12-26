@@ -1,6 +1,6 @@
 import { destination, scenes } from '../catalog'
 import type { Scene } from '../catalog'
-import { chartLimits, type Filters } from '../catalog/filters'
+import { chartLimits, easeOrders, type Filters } from '../catalog/filters'
 export type { Filters }
 
 export const angleLabels = {
@@ -23,6 +23,7 @@ export function readFilters(params: URLSearchParams): Filters {
   const ease = selected('ease', scores)
   return {
     query: params.get('q') ?? '',
+    sort: easeOrders.find(key => key === params.get('sort')),
     framesOnly: params.get('frames') === '1',
     ease: !ease.length && params.get('easy') === '1' ? 'easy' : ease,
     decade: selected('decade', decades),
@@ -31,7 +32,7 @@ export function readFilters(params: URLSearchParams): Filters {
   }
 }
 
-export function filterParams({ query, framesOnly, ease, decade, angle, imdb }: Filters) {
+export function filterParams({ query, sort, framesOnly, ease, decade, angle, imdb }: Filters) {
   const params = new URLSearchParams()
   if (query) params.set('q', query)
   if (framesOnly) params.set('frames', '1')
@@ -39,6 +40,7 @@ export function filterParams({ query, framesOnly, ease, decade, angle, imdb }: F
   else for (const score of ease) params.append('ease', String(score))
   for (const year of decade) params.append('decade', String(year))
   for (const key of angle) params.append('angle', key)
+  if (sort) params.set('sort', sort)
   if (imdb) params.set('imdb', String(imdb))
   return params
 }
@@ -57,7 +59,7 @@ const cityHighlights = [...featured, 'the-dark-knight-2008', 'batman-begins-2005
   'the-batman-2022-adams-wabash', 'ferris-bueller-s-day-off-1986', 'home-alone-2-rookery-building-1992',
   'the-blues-brothers-1980', 'the-untouchables-1987']
 
-export function cityFilms(results: Scene[]) {
+export function cityFilms(results: Scene[], preserveOrder = false) {
   const films = new Map<string, Scene[]>()
   for (const scene of results) {
     const key = scene.imdb ?? scene.film + '|' + scene.year
@@ -70,6 +72,7 @@ export function cityFilms(results: Scene[]) {
     return pick >= 0 ? pick : cityHighlights.length + 5 - (scene.ease ?? 0)
   }
   const groups = [...films.values()]
+  if (preserveOrder) return groups
   for (const group of groups) group.sort((a, b) => priority(a) - priority(b))
   return groups.sort((a, b) => priority(a[0]) - priority(b[0]))
 }

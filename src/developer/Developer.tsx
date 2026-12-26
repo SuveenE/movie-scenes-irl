@@ -43,9 +43,9 @@ export function Developer() {
       <p>The last command prints your configuration. Add the <code>movie-scenes-irl</code> entry to your client’s <code>mcpServers</code> settings, then restart the client.</p>
     </section>
     <section>
-      <h2>Try a trip</h2>
-      <blockquote>“Which Batman scenes in Chicago score 4 or 5 for ease of recreation? Give me directions for the Joker’s street corner.”</blockquote>
-      <a href="#index?q=Batman+Chicago&ease=4&ease=5">See those scenes in Explore <ArrowUpRight /></a>
+      <h2>Plan a trip</h2>
+      <blockquote>“I’m going on a trip to Chicago. What interesting places can I visit to recreate scenes from movies? Which shots are easiest?”</blockquote>
+      <a href="#index?q=Chicago&sort=easiest">See Chicago scenes in Explore <ArrowUpRight /></a>
       <dl>
         <dt><code>search_scenes</code></dt><dd>Filter by title, location, decade, ease, photo angle or IMDb rank.</dd>
         <dt><code>get_scene</code></dt><dd>Pass a scene ID to get the guide, map and credited sources.</dd>

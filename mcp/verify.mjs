@@ -157,3 +157,15 @@ test('the complete catalog omits file names and direct image URLs', () => {
     })
   }
 })
+
+test('a Chicago trip can be ordered by ease before paging', async t => {
+  const client = await connect(t, 'legacy')
+  const all = await call(client, 'search_scenes', {query: 'Chicago'})
+  const easiest = await call(client, 'search_scenes', {query: 'Chicago', sort: 'easiest', limit: 3})
+  const hardest = await call(client, 'search_scenes', {query: 'Chicago', sort: 'hardest', limit: 3})
+  const scores = catalog.filter(s => s.city === 'Chicago' && !s.withheld?.length).map(s => s.ease).sort()
+  assert.equal(all.totalScenes, easiest.totalScenes)
+  assert.equal(hardest.totalScenes, easiest.totalScenes)
+  assert.deepEqual(hardest.scenes.map(s => s.ease), scores.slice(0,3))
+  assert.deepEqual(easiest.scenes.map(s => s.ease), scores.reverse().slice(0,3))
+})

@@ -1,6 +1,6 @@
 import { Check, ChevronDown } from 'lucide-react'
 import { useId, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
-import { chartLimits, type Filters } from '../catalog/filters'
+import { chartLimits, easeOrders, type Filters } from '../catalog/filters'
 import { angleLabels, angles, decades, scores } from './discovery'
 import './filters.css'
 
@@ -76,15 +76,21 @@ function Choices<T extends string | number>({ options, selected, label, onChange
   })
 }
 
+function orderLabel(order: Filters['sort']) {
+  if (order === 'easiest') return 'Easiest first'
+  if (order === 'hardest') return 'Hardest first'
+  return 'Default order'
+}
+
 export function FilterBar({ filters, change, clear, research = false }: {
   filters: Filters
   change: (patch: Partial<Filters>) => void
   clear: () => void
   research?: boolean
 }) {
-  const { ease, angle, decade, imdb, framesOnly } = filters
+  const { ease, angle, decade, imdb, framesOnly, sort } = filters
   const selected = ease === 'easy' ? [5, 4] : ease
-  const active = decade.length || imdb || (!research && (selected.length || angle.length || framesOnly))
+  const active = decade.length || imdb || (!research && (selected.length || angle.length || framesOnly || sort))
   return <div className={research ? 'scene-filters research-filters' : 'scene-filters'}>
     {!research && <FilterMenu label="Ease of recreation" active={!!selected.length} clear={() => change({ease: []})}
       summary={ease === 'easy' ? '4–5 · Easy' : !selected.length ? 'All scores' :
@@ -109,6 +115,12 @@ export function FilterBar({ filters, change, clear, research = false }: {
           {limit ? 'Top ' + limit : 'All films'}{imdb === limit && <Check aria-hidden="true" />}
         </button>)}
     </FilterMenu>
+    {!research && <FilterMenu label="Sort by" active={!!sort} summary={orderLabel(sort)}>
+      {close => [undefined, ...easeOrders].map(value =>
+        <button key={value ?? 'default'} aria-pressed={sort === value} onClick={() => { change({sort: value}); close() }}>
+          {orderLabel(value)}{sort === value && <Check aria-hidden="true" />}
+        </button>)}
+    </FilterMenu>}
     {!research && <label className="filter-frames">
       <input type="checkbox" checked={framesOnly} onChange={e => change({framesOnly: e.target.checked})} />
       Film frames only

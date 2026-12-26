@@ -47,7 +47,7 @@ nav a { gap: 8px; color: var(--muted); position: relative; font-size: 15px; font
 nav a[aria-current], nav a:hover { color: var(--ink); }
 nav a[aria-current]::after { position: absolute; bottom: 0; content: ''; background: var(--ink); width: 100%; height: 2px; }
 .round:hover { background: var(--wash); color: var(--ink); }
-nav kbd { font: 13px/19px var(--sans); color: var(--muted); border: 1px solid var(--rule); padding-inline: 6px; border-radius: 4px; }
+
 .explore { width: 100%; max-width: 1280px; margin: auto; display: grid; grid-template-columns: .97fr 1.03fr; gap: clamp(30px, 5vw, 84px); align-items: center; padding: clamp(24px, 3.5svh, 72px) 0; }
 .peek { min-width: 0; container-type: inline-size; }
 .peek-top, .peek-end, .sheet-heading { justify-content: space-between; gap: 8px; }
@@ -151,7 +151,6 @@ footer a:hover, .suggest button:hover, .suggest button[aria-pressed=true], .resu
 .pick-row { display: grid; justify-content: stretch; width: 100%; text-align: left; gap: 6px; padding: 16px 0; border-top: 1px solid var(--rule); }
 .pick-row:hover strong { color: var(--accent); }
 @media (max-width: 1050px) {
-  nav kbd { display: none; }
   .explore { grid-template-columns: 1fr 1fr; gap: 5vw; }
   .paging { gap: 0; }
   .action { padding: 12px 15px; gap: 8px; }

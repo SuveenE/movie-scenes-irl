@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { McpServer } from '@modelcontextprotocol/server'
 import { serveStdio } from '@modelcontextprotocol/server/stdio'
 import { z } from 'zod'
-import { chartLimits } from '../src/catalog/filters.ts'
+import { chartLimits, easeOrders } from '../src/catalog/filters.ts'
 import { createAtlas } from './atlas.mjs'
 import info from './package.json' with { type: 'json' }
 import requests from '../research/films.json' with { type: 'json' }
@@ -22,6 +22,7 @@ const searchInput = z.strictObject({
   query: z.string().trim().max(200).optional().describe('City, film, location, year or franchise. Try Batman Chicago.'),
   imdbTop: z.literal(chartLimits).optional().describe('Maximum rank in the dated IMDb chart snapshot.'),
   decades: z.array(z.int().min(1880).max(2100).multipleOf(10)).max(23).optional().describe('Decade start years, for example [1990, 2000].'),
+  sort: z.enum(easeOrders).optional().describe('Order by ease of recreation. Keeps all scores in the results.'),
   scores: z.array(z.int().min(1).max(5)).max(5).optional().describe('Ease of recreation. 5 is easiest.'),
   angles: z.array(z.enum(['aligned', 'similar', 'different', 'context'])).max(4).optional()
     .describe('How the location photo matches the frame. Context shows the location only.'),
