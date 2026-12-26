@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="#try-a-shot">Try a shot</a> · <a href="#explore-on-a-phone">Mobile</a> · <a href="#what-the-catalog-contains">Catalog</a> · <a href="#run-locally">Quick start</a> · <a href="#add-a-scene">Contribute</a> · <a href="COPYRIGHT.md">Copyright</a>
+  <a href="#try-a-shot">Try a shot</a> · <a href="#explore-on-a-phone">Mobile</a> · <a href="#what-the-catalog-contains">Catalog</a> · <a href="#run-locally">Quick start</a> · <a href="mcp/README.md">MCP</a> · <a href="#add-a-scene">Contribute</a> · <a href="COPYRIGHT.md">Copyright</a>
 </p>
 
 ---
@@ -37,6 +37,10 @@ Start with [*Rocky* (1976)](data/world/rocky-1976.json). On the [Philadelphia Mu
 3. In *Tears of Steel*, tap a numbered point to highlight the matching instruction. Center the railing post between the actors, then check where the next post lands against the right edge.
 4. Where filming is allowed, choose **Match the shot** to line up the camera with a translucent guide.
 5. Save your cropped JPEG. Your photos stay on your device. The film image and guide marks stay out of the download.
+
+### Connect your AI assistant
+
+Open [Developer](http://localhost:4173/#developer) for copyable setup commands or follow the [local MCP guide](mcp/README.md). The read-only server supports `search_scenes` and `get_scene`. It returns camera tips, access notes, map links and credited source pages. Your bookmarks and photos stay in your browser.
 
 ### Plan a trip
 

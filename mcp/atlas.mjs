@@ -1,0 +1,52 @@
+import { chartDate, chartSource, imdbRank } from '../src/catalog/chart.ts'
+import { filterScenes } from '../src/catalog/filters.ts'
+import { createSearch } from '../src/catalog/search.ts'
+import { applyHolds } from '../tools/holds.mjs'
+import { inventory } from '../tools/rights.mjs'
+
+const chart = { date: chartDate, source: chartSource }
+
+function summary(scene) {
+  const { id, film, year, imdb, place, city, country, ease, angle } = scene
+  return {
+    id, film, year, imdb, imdbRank: imdbRank(imdb), scene: scene.scene,
+    place, city, country, ease, angle, guide: '#scene/' + id,
+  }
+}
+
+export function createAtlas(catalog, holds) {
+  const scenes = applyHolds(catalog, holds)
+    .filter(s => !s.withheld?.length)
+    .sort((a, b) => a.film.localeCompare(b.film, 'en') || a.year - b.year || a.id.localeCompare(b.id, 'en'))
+  const byId = new Map(scenes.map(s => [s.id, s]))
+  const { search } = createSearch(scenes)
+
+  function searchScenes({ query = '', scores = [], decades = [], angles = [], imdbTop, framesOnly = false, offset = 0, limit = 10 }) {
+    const matches = filterScenes(search(scenes, query), {
+      query, ease: scores, decade: decades, angle: angles, imdb: imdbTop, framesOnly,
+    }, imdbRank)
+    return {
+      chart, totalScenes: matches.length,
+      totalFilms: new Set(matches.map(s => s.imdb ?? s.film + '|' + s.year)).size,
+      nextOffset: offset + limit < matches.length ? offset + limit : null,
+      scenes: matches.slice(offset, offset + limit).map(summary),
+    }
+  }
+
+  function getScene(id) {
+    const s = byId.get(id)
+    if (!s) return
+    return {
+      ...summary(s), chart, lat: s.lat, lon: s.lon,
+      maps: `https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lon}`,
+      description: s.description, analysis: s.analysis, hint: s.hint, caution: s.caution,
+      photoNote: (s.photo ?? s.placeView)?.note, anchors: s.frame?.anchors,
+      accessRules: s.recreation?.rules, filesOnly: s.filesOnly,
+      time: s.frame?.time, edition: s.frame?.edition, cue: s.cue,
+      source: s.source, reference: s.reference, shot: s.shot, credits: s.credits,
+      imageCredits: inventory([s]),
+    }
+  }
+
+  return { searchScenes, getScene }
+}

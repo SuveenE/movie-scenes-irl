@@ -1,0 +1,22 @@
+import { test, expect } from '@playwright/test'
+
+test('connect a local MCP client and try its Chicago example on a phone', async ({page, context}) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write'])
+  await page.setViewportSize({width: 320, height: 740})
+  await page.route(/^https:/, route => route.abort())
+  await page.goto('/#explore')
+  await expect(page.getByRole('link', {name:'Explore', exact:true})).toHaveCount(1)
+  await expect(page.getByRole('link', {name:/^Index$|^Search$/})).toHaveCount(0)
+  await page.getByRole('link', {name:'Developer'}).click()
+  await expect(page).toHaveTitle(/Developer/)
+  await expect(page.locator('body')).toHaveJSProperty('scrollWidth', 320)
+  await page.getByRole('button', {name:'Copy commands'}).click()
+  await expect(page.getByRole('button', {name:'Copied'})).toBeVisible()
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toContain('npm run --silent --prefix mcp config')
+  await page.getByText('See those scenes in Explore').click()
+  await expect(page.locator('h1')).toContainText('Chicago')
+  await expect(page.locator('main li a[href="#scene/the-dark-knight-2008-franklin"]')).toHaveCount(1)
+  await page.getByRole('link', {name:'Developer'}).click()
+  await page.keyboard.press('/')
+  await expect(page.getByRole('textbox')).toBeFocused()
+})
