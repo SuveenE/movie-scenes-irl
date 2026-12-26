@@ -1,0 +1,51 @@
+{
+  "id": "the-batman-2022-thompson-center",
+  "film": "The Batman",
+  "year": 2022,
+  "city": "Chicago",
+  "country": "United States",
+  "imdb": "tt1877830",
+  "credits": {
+    "cinematography": [
+      "Greig Fraser"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "DC Films",
+      "6th & Idaho",
+      "Dylan Clark Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q61117344",
+      "https://en.wikipedia.org/wiki/The_Batman_(film)"
+    ]
+  },
+  "place": "James R. Thompson Center",
+  "lat": 41.885278,
+  "lon": -87.631667,
+  "scene": "Outside Gotham Square Garden",
+  "description": "The curved frontage of the Thompson Center becomes the entrance to Gotham Square Garden. The visual effects team added the arena signs to footage of this Chicago street.",
+  "analysis": "The lights of the marquee spill down onto the wet crosswalk. With so little traffic in the frame, the reflections draw the eye across the empty intersection toward the entrance.",
+  "hint": "Stand on the southeast sidewalk at Clark and Randolph. Look west along Randolph with the rounded facade on your right. Shoot horizontally and leave the bottom third for the crosswalk. After rain, look for color reflected in the pavement.",
+  "caution": "The building has been under renovation. Stay on open sidewalks and follow temporary detours. The arena interior was filmed elsewhere.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.atlasofwonders.com/2022/04/where-was-the-batman-filmed.html",
+  "reference": "https://beforesandafters.com/2022/05/24/the-sims-that-destroyed-gotham/",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/The_Batman008.jpg?bwg=1653471984",
+    "source": "https://film-grab.com/2022/07/11/the-batman/",
+    "credit": "© 6th & Idaho Motion Picture Company, Dylan Clark Productions, DC Films, Warner Bros. Pictures via FilmGrab",
+    "kind": "frame",
+    "alt": "Neon signs above Gotham Square Garden cast red and green reflections across a wet intersection."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/DSC1909_%2827338423435%29.jpg/960px-DSC1909_%2827338423435%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:DSC1909_(27338423435).jpg",
+    "credit": "Boris Kasimov from Toronto, Canada · Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The curved glass wall and red columns of the Thompson Center beside West Randolph Street.",
+    "note": "This earlier daylight photo looks farther down Randolph. For the film composition, turn a little toward the columns and include the crossing."
+  }
+}

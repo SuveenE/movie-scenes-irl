@@ -5,12 +5,13 @@ type Props = {
   src: string
   alt: string
   screenRatio?: number
+  screenPosition?: 'top'
   maxWidth?: 360 | 720
   onReady: (canvas: HTMLCanvasElement) => void
   onFail: () => void
 }
 
-export default function FilmReference({ src, alt, screenRatio, maxWidth = 720, onReady, onFail }: Props) {
+export default function FilmReference({ src, alt, screenRatio, screenPosition, maxWidth = 720, onReady, onFail }: Props) {
   const ref = useRef<HTMLCanvasElement>(null)
   useEffect(() => {
     const canvas = ref.current!
@@ -23,12 +24,12 @@ export default function FilmReference({ src, alt, screenRatio, maxWidth = 720, o
       canvas.width = Math.min(Math.round(crop.width), maxWidth)
       canvas.height = Math.max(1, Math.round(canvas.width * crop.height / crop.width))
       context.imageSmoothingQuality = 'high'
-      context.drawImage(image, crop.x, crop.y, crop.width, crop.height, 0, 0, canvas.width, canvas.height)
+      context.drawImage(image, crop.x, screenPosition === 'top' ? 0 : crop.y, crop.width, crop.height, 0, 0, canvas.width, canvas.height)
       onReady(canvas)
     }
     image.onerror = onFail
     image.src = src
     return () => { image.onload = image.onerror = null }
-  }, [src, screenRatio, maxWidth, onReady, onFail])
+  }, [src, screenRatio, screenPosition, maxWidth, onReady, onFail])
   return <canvas ref={ref} className="on-screen" role="img" aria-label={alt} />
 }

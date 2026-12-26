@@ -1,0 +1,53 @@
+{
+  "id": "the-batman-2022-adams-wabash",
+  "film": "The Batman",
+  "year": 2022,
+  "city": "Chicago",
+  "country": "United States",
+  "imdb": "tt1877830",
+  "credits": {
+    "cinematography": [
+      "Greig Fraser"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "DC Films",
+      "6th & Idaho",
+      "Dylan Clark Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q61117344",
+      "https://en.wikipedia.org/wiki/The_Batman_(film)"
+    ]
+  },
+  "place": "Adams/Wabash station",
+  "lat": 41.879826,
+  "lon": -87.626116,
+  "scene": "The elevated train in Gotham",
+  "description": "A train approaches between the platforms at Adams/Wabash. The station exterior is in Chicago. The subway action was filmed on a set in London.",
+  "analysis": "The platform roofs form a dark wedge on either side of the tracks. The two approaching headlights stand out in the gap even as the office windows and streetlights crowd the rest of the frame.",
+  "hint": "Look north along Wabash from the station’s public pedestrian crossover. Hold the phone horizontally. Put the fire escapes on the left and the rows of vertical windows on the right. Wait until the train lights appear between the two platform roofs.",
+  "caution": "Use only open passenger areas, follow station rules and keep the walkway clear. Stay well back from the platform edge.",
+  "ease": 3,
+  "angle": "aligned",
+  "source": "https://www.atlasofwonders.com/2022/04/where-was-the-batman-filmed.html",
+  "reference": "https://www.fox32chicago.com/news/the-batman-showcases-chicagos-influence-on-gotham",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidvHr2xyNQwb3Z5PAF63LDF06gcamghFWVWtQf8jJV_qcIl5gLtUDSQCX17B7eoY1-KPGqN1DnRcr1vSCAVcdWNMwPqPRTvg74FI5X1HWZv-p2F3YNxSenl0b69t22JtJUWM5nyK_QOiyNpl4q7F_LS3ZpXooqWBa2iJAHzWH7e3zO9Q/s1600/9.jpg",
+    "source": "https://www.atlasofwonders.com/2022/04/where-was-the-batman-filmed.html",
+    "credit": "© Warner Bros. Pictures via Atlas of Wonders",
+    "kind": "frame",
+    "alt": "An elevated train approaches the platform at night, flanked by illuminated buildings.",
+    "screenRatio": 2.5,
+    "screenPosition": "top"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/CTA_Night.jpg/960px-CTA_Night.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:CTA_Night.jpg",
+    "credit": "Daniel Schwen · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "A northward view over both platform roofs at Adams/Wabash, with empty tracks between the buildings at night.",
+    "note": "The film changes the distant skyline. Use the fire escapes and the platform roofs to line up the view."
+  }
+}

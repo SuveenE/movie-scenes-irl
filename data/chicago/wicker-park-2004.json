@@ -1,0 +1,52 @@
+{
+  "id": "wicker-park-2004",
+  "film": "Wicker Park",
+  "year": 2004,
+  "imdb": "tt0324554",
+  "place": "The Drake Hotel, 140 East Walton Place",
+  "scene": "The pink sign above the hotel",
+  "description": "A view of the Drake’s rooftop sign introduces the hotel where Matthew searches for Lisa.",
+  "analysis": "The camera looks up at such a steep angle that the hotel name climbs across the frame. The pink letters stand out against a grid of dark windows, turning the sign into a clue Matthew can follow.",
+  "hint": "After dusk, find a clear view of the rooftop sign from a public sidewalk on the lake side of the hotel. Shift along the sidewalk until the lettering slopes up to the right. Zoom in to exclude the street and keep a few rows of windows below the sign.",
+  "caution": "Stay on pedestrian paths and use designated crossings.",
+  "reference": "https://www.thedrakehotel.com/explore/directions/",
+  "credits": {
+    "cinematography": [
+      "Peter Sova"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer",
+      "Lakeshore Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wicker_Park_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "city": "Chicago",
+  "country": "United States",
+  "lat": 41.900105,
+  "lon": -87.623396,
+  "source": "https://movieloci.com/3453-Wicker-Park#snapshot-41594",
+  "cue": {
+    "time": "00:13:14",
+    "source": "https://movieloci.com/3453-Wicker-Park#snapshot-41594"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2122-Wicker-Park/44822-Hotel-The-Drake@thumb.webp",
+    "source": "https://movieloci.com/3453-Wicker-Park#snapshot-41594",
+    "credit": "Wicker Park (2004) via Movieloci",
+    "alt": "The pink letters of The Drake glow above the hotel’s dark windows.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Drake_Hotel_%28Chicago%29.jpg/960px-Drake_Hotel_%28Chicago%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Drake_Hotel_(Chicago).jpg",
+    "credit": "Gregory Ford Henderson · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The Drake’s rooftop sign glows pink above the trees and streetlights at dusk.",
+    "note": "This wider view shows the whole approach. The film cuts out the trees and the lower floors."
+  }
+}

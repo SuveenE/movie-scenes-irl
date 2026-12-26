@@ -1,0 +1,50 @@
+{
+  "id": "the-dark-knight-2008-franklin",
+  "film": "The Dark Knight",
+  "year": 2008,
+  "city": "Chicago",
+  "country": "United States",
+  "credits": {
+    "cinematography": [
+      "Wally Pfister"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "Legendary Pictures",
+      "Syncopy"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q163872",
+      "https://en.wikipedia.org/wiki/The_Dark_Knight"
+    ]
+  },
+  "imdb": "tt0468569",
+  "place": "South Franklin Street and West Van Buren Street",
+  "lat": 41.8768325,
+  "lon": -87.6351843,
+  "scene": "The Joker waits at the corner",
+  "description": "Before the bank robbery, the Joker stands with his back to the camera, a clown mask in one hand and a bag in the other.",
+  "analysis": "The white lines of the crossing lead past the man, but his stillness holds our attention. With his face turned away, the only expression we can read belongs to the mask hanging by his knee.",
+  "hint": "Start on the southwest corner and face east along Van Buren. Stand your friend on the sidewalk with their back to you, a pale mask low in their left hand and a bag on their right shoulder. Keep the traffic pole at the left edge and the crosswalk just to their right.",
+  "caution": "Keep both people on the sidewalk, clear of the curb ramp and anyone crossing. Carry the mask in your hand.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://moviemaps.org/locations/t0",
+  "shot": "https://moviemaps.org/movies/1s#wj",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1wh.3mbelz.940.jpg",
+    "source": "https://moviemaps.org/images/1wh",
+    "credit": "© Warner Bros. Pictures",
+    "alt": "The Joker faces the crossing with a clown mask in his left hand and a blue bag at his right hip.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2b4w.g50mjd.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/55506972738/",
+    "credit": "Jeff Hitchcock · West Van Buren Street & South Franklin Street",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "A parking garage on the far corner of Franklin and Van Buren, with a green parking sign on the right.",
+    "note": "The photo looks diagonally across the intersection. Turn toward the green parking sign and put the garage on the left of your frame."
+  }
+}

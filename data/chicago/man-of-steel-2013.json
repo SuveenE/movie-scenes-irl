@@ -1,0 +1,54 @@
+{
+  "id": "man-of-steel-2013",
+  "film": "Man of Steel",
+  "year": 2013,
+  "imdb": "tt0770828",
+  "place": "Great Hall, Chicago Union Station",
+  "scene": "Superman and Zod in the station",
+  "description": "Superman and General Zod crash into the station as people scatter across the Great Hall.",
+  "analysis": "The camera holds the corner of the hall in a wide shot. The columns tower over the people running past them, giving the falling masonry on the left a frightening scale.",
+  "hint": "With permission, stand off to one side of the Great Hall and aim diagonally toward the corner where the two rows of columns meet. Keep the stairway to the right and the tops of the columns near the upper edge.",
+  "caution": "Chicago Union Station requires a photography permit. Follow staff instructions and leave the stairs and passenger paths clear.",
+  "source": "https://www.sceen-it.com/sceen/2730/Man-of-Steel/Union-Station-Chicago",
+  "reference": "https://chicagounionstation.com/information/faq",
+  "credits": {
+    "cinematography": [
+      "Amir Mokri"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "Legendary Pictures",
+      "Syncopy"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Man_of_Steel_(film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar",
+  "filesOnly": true,
+  "city": "Chicago",
+  "country": "United States",
+  "lat": 41.878673,
+  "lon": -87.640078,
+  "cue": {
+    "time": "02:06:57",
+    "source": "https://movieloci.com/2940-Man-of-Steel#snapshot-35277"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1818-Man-of-Steel/37915-Union-Station@thumb.webp",
+    "source": "https://movieloci.com/2940-Man-of-Steel#snapshot-35277",
+    "credit": "Man of Steel (2013) via Movieloci",
+    "alt": "Dust rises on the left as people run past the columns at the foot of the stairs.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Main_hall_at_Chicago_Union_Station.jpg/960px-Main_hall_at_Chicago_Union_Station.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Main_hall_at_Chicago_Union_Station.jpg",
+    "credit": "Ben Schumin · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Rows of benches lead toward the columns and the American flag at the far end of Chicago Union Station’s Great Hall.",
+    "note": "The film frames the corner more tightly. Look below the high windows for the columns on either side of the stairway."
+  }
+}

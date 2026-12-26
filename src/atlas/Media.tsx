@@ -61,7 +61,7 @@ export function Preview({ scene }: {scene: Scene}) {
         target={scene.still?.linkedPreview ? '_blank' : undefined} rel="noreferrer"
         aria-label={(scene.still?.linkedPreview ? 'Watch excerpt from ' : 'Explore ') + scene.film}>
         {still && film && frame !== 'failed' ? <>
-          <FilmReference src={still} alt={film.alt} screenRatio={scene.still?.screenRatio}
+          <FilmReference src={still} alt={film.alt} screenRatio={scene.still?.screenRatio} screenPosition={scene.still?.screenPosition}
             maxWidth={360} onReady={onReady} onFail={onFail} />
           {frame === 'loading' && <span>Loading frame…</span>}
         </> : <span>{scene.withheld?.includes('film') ? 'Frame withheld' : 'Frame unavailable'}</span>}

@@ -1,0 +1,50 @@
+{
+  "id": "batman-begins-2005-wayne-tower",
+  "film": "Batman Begins",
+  "year": 2005,
+  "city": "Chicago",
+  "country": "United States",
+  "credits": {
+    "cinematography": [
+      "Wally Pfister"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "Syncopy",
+      "Patalex III Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q166262",
+      "https://en.wikipedia.org/wiki/Batman_Begins"
+    ]
+  },
+  "imdb": "tt0372784",
+  "place": "Chicago Board of Trade Building",
+  "lat": 41.877709,
+  "lon": -87.632275,
+  "scene": "Wayne Enterprises above Gotham",
+  "description": "The Chicago Board of Trade Building becomes the headquarters of Wayne Enterprises in a view across Gotham.",
+  "analysis": "The tower rises above a patchwork of shorter rooftops. Its dark vertical window strips draw the eye up to the Wayne name, giving Bruce’s family a conspicuous place in the skyline.",
+  "hint": "For a street-level version, walk north on the LaSalle sidewalk from Jackson and look back south. Zoom toward the stepped crown of the building. Place the tower just right of center, with the upper rows of windows in view.",
+  "caution": "The film uses an elevated view. Stay on the public sidewalk for this version.",
+  "ease": 2,
+  "angle": "different",
+  "source": "https://moviemaps.org/locations/5o",
+  "shot": "https://moviemaps.org/movies/1r#6n",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2n1.71qwak.940.jpg",
+    "source": "https://moviemaps.org/images/2n1",
+    "credit": "© Warner Bros. Pictures",
+    "alt": "The Wayne name appears near the top of a stepped tower above the rooftops of Gotham.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "credit": "southie3 · Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/051608_-_chicago_board_of_trade-1_%282497829651%29.jpg/960px-051608_-_chicago_board_of_trade-1_%282497829651%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:051608_-_chicago_board_of_trade-1_(2497829651).jpg",
+    "alt": "A view up the north face of the Chicago Board of Trade Building, with the clock below the stepped tower.",
+    "note": "The film looks across the rooftops. From LaSalle the stepped outline is visible from below, without the fictional Wayne sign."
+  }
+}
