@@ -56,17 +56,22 @@ const remoteImage = z.strictObject({
 })
 const imageManifest = z.record(sceneSchema.shape.id, remoteImage)
 
+const filmImage = remoteImage.extend({
+  kind: z.enum(['frame', 'still']),
+})
+const filmManifest = z.record(sceneSchema.shape.id, filmImage)
+
 export type RemoteImage = z.infer<typeof remoteImage>
 export type Scene = z.infer<typeof sceneSchema> & {
   photo?: z.infer<typeof photoSchema>
-  still?: RemoteImage
+  still?: z.infer<typeof filmImage>
   placeView?: RemoteImage
 }
 
 export function withRemoteImages(catalog: Scene[], stills: unknown, views: unknown): Scene[] {
   const byId = new Map(catalog.map(scene => [scene.id, { ...scene }]))
   const used = new Map<string, string>()
-  for (const [id, still] of Object.entries(imageManifest.parse(stills))) {
+  for (const [id, still] of Object.entries(filmManifest.parse(stills))) {
     const scene = byId.get(id)
     if (!scene) throw new Error(`Unknown scene for still ${id}`)
     if (scene.frame) throw new Error(`${id} already has a local frame`)

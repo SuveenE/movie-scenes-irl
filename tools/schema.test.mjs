@@ -34,7 +34,7 @@ const remote = {
 }
 
 test('remote images join by scene ID while preserving ordering and separate credits', () => {
-  const still = { ...remote, note: 'Trailer frame' }
+  const still = { ...remote, kind: 'frame', note: 'Frame from the first scene' }
   const view = { ...remote, url: 'https://example.org/view.jpg', credit: 'Example Photographer' }
   const next = { ...lead, id: 'second' }
   const result = withRemoteImages([next, lead], { [lead.id]: still }, { [lead.id]: view })
@@ -46,18 +46,27 @@ test('remote images require HTTPS links and attribution, and reject undocumented
   for (const change of [{ url: 'http://example.org/a.jpg' }, { source: 'javascript:void(0)' },
     { credit: ' ' }, { alt: '' }, { note: '' }, { evidence: 'internal' }]) {
     const manifest = { [lead.id]: { ...remote, ...change } }
-    assert.throws(() => withRemoteImages([lead], manifest, {}))
+    assert.throws(() => withRemoteImages([lead], { [lead.id]: { ...manifest[lead.id], kind: 'frame' } }, {}))
     assert.throws(() => withRemoteImages([lead], {}, manifest))
   }
 })
 
+test('film source types are specific to the on-screen reference', () => {
+  const refs = { [lead.id]: { ...remote, kind: 'still' } }
+  assert.equal(withRemoteImages([lead], refs, {})[0].still.kind, 'still')
+  assert.throws(() => withRemoteImages([lead], {}, refs))
+  assert.throws(() => withRemoteImages([lead], { [lead.id]: { ...remote, kind: 'poster' } }, {}))
+})
+
 test('remote manifests reject orphan IDs, local media conflicts and repeated film frames', () => {
-  const refs = { [lead.id]: remote }
+  const refs = { [lead.id]: { ...remote, kind: 'frame' } }
+  const views = { [lead.id]: remote }
+  assert.throws(() => withRemoteImages([lead], views, {}))
   assert.throws(() => withRemoteImages([], refs, {}), /Unknown scene/)
-  assert.throws(() => withRemoteImages([], {}, refs), /Unknown scene/)
+  assert.throws(() => withRemoteImages([], {}, views), /Unknown scene/)
   assert.throws(() => withRemoteImages([sample], refs, {}), /local frame/)
-  assert.throws(() => withRemoteImages([{ ...lead, photo: {} }], {}, refs), /local photo/)
+  assert.throws(() => withRemoteImages([{ ...lead, photo: {} }], {}, views), /local photo/)
   const second = { ...lead, id: 'second' }
-  const repeated = { ...refs, second: { ...remote, url: remote.url + '#frame' } }
+  const repeated = { ...refs, second: { ...remote, kind: 'frame', url: remote.url + '#frame' } }
   assert.throws(() => withRemoteImages([lead, second], repeated, {}), /Duplicate still URL/)
 })

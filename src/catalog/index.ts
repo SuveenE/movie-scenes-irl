@@ -1,7 +1,7 @@
 import data from './generated.json'
 import type { Scene } from './schema'
 
-export const scenes: Scene[] = data
+export const scenes = data as Scene[]
 export type { Scene }
 
 const normalize = (s: string) => s.toLowerCase().normalize('NFD').replace(/\p{Mark}/gu, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
