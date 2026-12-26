@@ -1,0 +1,34 @@
+{
+  "id": "for-your-eyes-only-1981",
+  "film": "For Your Eyes Only",
+  "year": 1981,
+  "place": "Village road",
+  "city": "Pagi",
+  "country": "Greece",
+  "lat": 39.708024,
+  "lon": 19.702038,
+  "scene": "The overturned Citroën",
+  "description": "Bond’s yellow Citroën tips over in the village.",
+  "hint": "Follow the stone wall along the bend from a safe pedestrian area.",
+  "source": "https://movieloci.com/4213-For-Your-Eyes-Only#snapshot-54998",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2429-For-Your-Eyes-Only/54998-Automobilova-honicka@thumb.webp",
+    "source": "https://movieloci.com/4213-For-Your-Eyes-Only#snapshot-54998",
+    "credit": "For Your Eyes Only (1981) via Movieloci",
+    "alt": "Bond’s yellow Citroën tips over in the village.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2429-For-Your-Eyes-Only/1596485013-7356@thumb.webp",
+    "source": "https://movieloci.com/4213-For-Your-Eyes-Only#snapshot-54998",
+    "credit": "Emrys · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Village road in Pagi."
+  },
+  "imdb": "tt0082398",
+  "cue": {
+    "time": "00:25:07",
+    "source": "https://movieloci.com/4213-For-Your-Eyes-Only#snapshot-54998"
+  }
+}

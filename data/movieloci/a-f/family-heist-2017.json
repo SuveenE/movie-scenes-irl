@@ -1,0 +1,34 @@
+{
+  "id": "family-heist-2017",
+  "film": "Family Heist",
+  "year": 2017,
+  "place": "Jet d’Eau from the Jetée des Pâquis",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "lat": 46.209943,
+  "lon": 6.155091,
+  "scene": "The lake at Geneva",
+  "description": "The fountain rises above a passing boat as the film introduces Geneva.",
+  "hint": "From the promenade, keep the mountains halfway up the frame and the fountain just left of center. Wait for a boat to cross below it.",
+  "source": "https://movieloci.com/7506-Family-Heist#snapshot-102969",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3654-Mes-tresors/112583-Fontana@thumb.webp",
+    "source": "https://movieloci.com/7506-Family-Heist#snapshot-102969",
+    "credit": "Family Heist (2017) via Movieloci",
+    "alt": "The fountain rises above a passing boat as the film introduces Geneva.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3654-Mes-tresors/1689612593-870@thumb.webp",
+    "source": "https://movieloci.com/7506-Family-Heist#snapshot-102969",
+    "credit": "jised · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Jet d’Eau from the Jetée des Pâquis in Geneva."
+  },
+  "imdb": "tt5286268",
+  "cue": {
+    "time": "00:11:24",
+    "source": "https://movieloci.com/7506-Family-Heist#snapshot-102969"
+  }
+}

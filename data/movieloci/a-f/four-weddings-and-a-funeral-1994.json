@@ -1,0 +1,34 @@
+{
+  "id": "four-weddings-and-a-funeral-1994",
+  "film": "Four Weddings and a Funeral",
+  "year": 1994,
+  "place": "Waterloo Bridge",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.507001,
+  "lon": -0.116515,
+  "scene": "Catching up with Carrie",
+  "description": "Charles races to tell Carrie how he feels.",
+  "hint": "Frame the runners between trees with the bridge arch behind them.",
+  "source": "https://movieloci.com/2684-Four-Weddings-and-a-Funeral#snapshot-31887",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1621-Four-Weddings-and-a-Funeral/33869-Charles-bezi-za-Carrie@thumb.webp",
+    "source": "https://movieloci.com/2684-Four-Weddings-and-a-Funeral#snapshot-31887",
+    "credit": "Four Weddings and a Funeral (1994) via Movieloci",
+    "alt": "Charles races to tell Carrie how he feels.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1621-Four-Weddings-and-a-Funeral/1494707038-2196@thumb.webp",
+    "source": "https://movieloci.com/2684-Four-Weddings-and-a-Funeral#snapshot-31887",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Waterloo Bridge in London."
+  },
+  "imdb": "tt0109831",
+  "cue": {
+    "time": "01:07:12",
+    "source": "https://movieloci.com/2684-Four-Weddings-and-a-Funeral#snapshot-31887"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "die-another-day-2002",
+  "film": "Die Another Day",
+  "year": 2002,
+  "place": "Westminster Bridge steps",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.500987,
+  "lon": -0.119812,
+  "scene": "A secret meeting with M",
+  "description": "Bond heads to a clandestine meeting with M.",
+  "hint": "Keep the clock tower high to the right of the walker.",
+  "source": "https://movieloci.com/3016-Die-Another-Day#snapshot-36197",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1865-Die-Another-Day/38917-Secret-Meeting-with-M@thumb.webp",
+    "source": "https://movieloci.com/3016-Die-Another-Day#snapshot-36197",
+    "credit": "Die Another Day (2002) via Movieloci",
+    "alt": "Bond heads to a clandestine meeting with M.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1865-Die-Another-Day/1423295247-2196@thumb.webp",
+    "source": "https://movieloci.com/3016-Die-Another-Day#snapshot-36197",
+    "credit": "lubomir.halka.9 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Westminster Bridge steps in London."
+  },
+  "imdb": "tt0246460",
+  "cue": {
+    "time": "01:00:19",
+    "source": "https://movieloci.com/3016-Die-Another-Day#snapshot-36197"
+  }
+}

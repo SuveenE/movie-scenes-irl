@@ -1,0 +1,34 @@
+{
+  "id": "angelique-and-the-sultan-1968",
+  "film": "Angelique and the Sultan",
+  "year": 1968,
+  "place": "Rue du Maroc",
+  "city": "Sidi Bou Saïd",
+  "country": "Tunisia",
+  "lat": 36.871667,
+  "lon": 10.348611,
+  "scene": "A glimpse of Algiers",
+  "description": "The white tower introduces the film’s Algiers.",
+  "hint": "Aim up with the tower on the right and the roofline on the left.",
+  "source": "https://movieloci.com/275-Angelique-and-the-Sultan#snapshot-2668",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/130-Angelique-et-le-sultan/3070-Mesita@thumb.webp",
+    "source": "https://movieloci.com/275-Angelique-and-the-Sultan#snapshot-2668",
+    "credit": "Angelique and the Sultan (1968) via Movieloci",
+    "alt": "The white tower introduces the film’s Algiers.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/130-Angelique-et-le-sultan/2668-2074-Sidi-Bou-Sa-239-d-mesita@thumb.webp",
+    "source": "https://movieloci.com/275-Angelique-and-the-Sultan#snapshot-2668",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Rue du Maroc in Sidi Bou Saïd."
+  },
+  "imdb": "tt0061357",
+  "cue": {
+    "time": "00:20:27",
+    "source": "https://movieloci.com/275-Angelique-and-the-Sultan#snapshot-2668"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "crocodile-dundee-1986",
+  "film": "Crocodile Dundee",
+  "year": 1986,
+  "place": "The Plaza Hotel",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.764209,
+  "lon": -73.97382,
+  "scene": "Dundee in Manhattan",
+  "description": "The Plaza introduces Dundee’s stay in Manhattan.",
+  "hint": "Aim along the row of flags at dusk.",
+  "source": "https://movieloci.com/4301-Crocodile-Dundee#snapshot-56757",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2469-Crocodile-Dundee/56757-Hotel@thumb.webp",
+    "source": "https://movieloci.com/4301-Crocodile-Dundee#snapshot-56757",
+    "credit": "Crocodile Dundee (1986) via Movieloci",
+    "alt": "The Plaza introduces Dundee’s stay in Manhattan.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2469-Crocodile-Dundee/1546018889-6740@thumb.webp",
+    "source": "https://movieloci.com/4301-Crocodile-Dundee#snapshot-56757",
+    "credit": "fousekr · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "The Plaza Hotel in New York."
+  },
+  "imdb": "tt0090555",
+  "cue": {
+    "time": "00:44:07",
+    "source": "https://movieloci.com/4301-Crocodile-Dundee#snapshot-56757"
+  }
+}

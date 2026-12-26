@@ -1,0 +1,34 @@
+{
+  "id": "double-impact-1991",
+  "film": "Double Impact",
+  "year": 1991,
+  "place": "Catchick Street",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "lat": 22.283418,
+  "lon": 114.128969,
+  "scene": "Through Kennedy Town",
+  "description": "Chad is taken away through Kennedy Town.",
+  "hint": "Look between the storefronts below an overhead sign.",
+  "source": "https://movieloci.com/4234-Double-Impact#snapshot-56445",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2439-Double-Impact/56445-Chad-being-taken-by-Zan@thumb.webp",
+    "source": "https://movieloci.com/4234-Double-Impact#snapshot-56445",
+    "credit": "Double Impact (1991) via Movieloci",
+    "alt": "Chad is taken away through Kennedy Town.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2439-Double-Impact/1497332273-2307@thumb.webp",
+    "source": "https://movieloci.com/4234-Double-Impact#snapshot-56445",
+    "credit": "FilmDuka · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Catchick Street in Hong Kong."
+  },
+  "imdb": "tt0101764",
+  "cue": {
+    "time": "00:28:08",
+    "source": "https://movieloci.com/4234-Double-Impact#snapshot-56445"
+  }
+}

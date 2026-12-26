@@ -1,0 +1,34 @@
+{
+  "id": "closely-watched-trains-1966",
+  "film": "Closely Watched Trains",
+  "year": 1966,
+  "place": "Railway station",
+  "city": "Loděnice",
+  "country": "Czechia",
+  "lat": 49.992889,
+  "lon": 14.16295,
+  "scene": "Around the bend",
+  "description": "A train rounds the curve beside the wooded cutting.",
+  "hint": "Stay behind the platform line and follow the rails toward the trees.",
+  "source": "https://movieloci.com/131-Closely-Watched-Trains#snapshot-153719",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/80-Ostre-sledovane-vlaky/169808-Na-kolejich@thumb.webp",
+    "source": "https://movieloci.com/131-Closely-Watched-Trains#snapshot-153719",
+    "credit": "Closely Watched Trains (1966) via Movieloci",
+    "alt": "A train rounds the curve beside the wooded cutting.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/80-Ostre-sledovane-vlaky/1766868254-9267@thumb.webp",
+    "source": "https://movieloci.com/131-Closely-Watched-Trains#snapshot-153719",
+    "credit": "Cholerik · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Railway station in Loděnice."
+  },
+  "imdb": "tt0060802",
+  "cue": {
+    "time": "01:04:08",
+    "source": "https://movieloci.com/131-Closely-Watched-Trains#snapshot-153719"
+  }
+}

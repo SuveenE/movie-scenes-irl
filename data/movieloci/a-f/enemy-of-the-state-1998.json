@@ -1,0 +1,34 @@
+{
+  "id": "enemy-of-the-state-1998",
+  "film": "Enemy of the State",
+  "year": 1998,
+  "place": "Pennsylvania Avenue NW",
+  "city": "Washington, DC",
+  "country": "United States",
+  "lat": 38.891874,
+  "lon": -77.016435,
+  "scene": "Traffic near the Capitol",
+  "description": "Cars stream along the avenue with the Capitol beyond.",
+  "hint": "From the sidewalk, align the distant dome above the traffic.",
+  "source": "https://movieloci.com/2797-Enemy-of-the-State#snapshot-33475",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1720-Enemy-of-the-State/35654-The-Briefcase-is-gone-@thumb.webp",
+    "source": "https://movieloci.com/2797-Enemy-of-the-State#snapshot-33475",
+    "credit": "Enemy of the State (1998) via Movieloci",
+    "alt": "Cars stream along the avenue with the Capitol beyond.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1720-Enemy-of-the-State/1499816895-197@thumb.webp",
+    "source": "https://movieloci.com/2797-Enemy-of-the-State#snapshot-33475",
+    "credit": "georgecuthbert · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Pennsylvania Avenue NW in Washington, DC."
+  },
+  "imdb": "tt0120660",
+  "cue": {
+    "time": "00:49:19",
+    "source": "https://movieloci.com/2797-Enemy-of-the-State#snapshot-33475"
+  }
+}

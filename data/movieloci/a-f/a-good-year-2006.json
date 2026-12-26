@@ -1,0 +1,34 @@
+{
+  "id": "a-good-year-2006",
+  "film": "A Good Year",
+  "year": 2006,
+  "place": "Place Genty Pantaly",
+  "city": "Gordes",
+  "country": "France",
+  "lat": 43.910816,
+  "lon": 5.200194,
+  "scene": "Leaving the notary",
+  "description": "Max leaves the notary in the hill village.",
+  "hint": "Keep the sandstone lane narrow between the storefronts.",
+  "source": "https://movieloci.com/2313-A-Good-Year#snapshot-27361",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1386-A-Good-Year/28671-Na-ceste-od-notarky@thumb.webp",
+    "source": "https://movieloci.com/2313-A-Good-Year#snapshot-27361",
+    "credit": "A Good Year (2006) via Movieloci",
+    "alt": "Max leaves the notary in the hill village.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1386-A-Good-Year/1378329254-363@thumb.webp",
+    "source": "https://movieloci.com/2313-A-Good-Year#snapshot-27361",
+    "credit": "Kralyk · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place Genty Pantaly in Gordes."
+  },
+  "imdb": "tt0401445",
+  "cue": {
+    "time": "00:45:03",
+    "source": "https://movieloci.com/2313-A-Good-Year#snapshot-27361"
+  }
+}

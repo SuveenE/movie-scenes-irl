@@ -1,0 +1,34 @@
+{
+  "id": "amadeus-1984",
+  "film": "Amadeus",
+  "year": 1984,
+  "place": "Wallenstein Palace",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.090077,
+  "lon": 14.405435,
+  "scene": "A private concert",
+  "description": "The young Mozart performs for the pope.",
+  "hint": "Face the painted wall and place the performer in the gap between doors.",
+  "source": "https://movieloci.com/844-Amadeus#snapshot-9428",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/392-Amadeus/9428-Maly-Mozart@thumb.webp",
+    "source": "https://movieloci.com/844-Amadeus#snapshot-9428",
+    "credit": "Amadeus (1984) via Movieloci",
+    "alt": "The young Mozart performs for the pope.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/392-Amadeus/1368388106-188@thumb.webp",
+    "source": "https://movieloci.com/844-Amadeus#snapshot-9428",
+    "credit": "Teoretik · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Wallenstein Palace in Prague."
+  },
+  "imdb": "tt0086879",
+  "cue": {
+    "time": "00:10:58",
+    "source": "https://movieloci.com/844-Amadeus#snapshot-9428"
+  }
+}

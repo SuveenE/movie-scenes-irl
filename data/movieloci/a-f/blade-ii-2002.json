@@ -1,0 +1,34 @@
+{
+  "id": "blade-ii-2002",
+  "film": "Blade II",
+  "year": 2002,
+  "place": "Petrské náměstí",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.091389,
+  "lon": 14.433611,
+  "scene": "Between day and night",
+  "description": "The arch frames the city between day and night.",
+  "hint": "Expose for the street beyond the shadowed arch.",
+  "source": "https://movieloci.com/1301-Blade-II#snapshot-14404",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/631-Blade-2/14900-ulice@thumb.webp",
+    "source": "https://movieloci.com/1301-Blade-II#snapshot-14404",
+    "credit": "Blade II (2002) via Movieloci",
+    "alt": "The arch frames the city between day and night.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/631-Blade-2/1542655111-5756@thumb.webp",
+    "source": "https://movieloci.com/1301-Blade-II#snapshot-14404",
+    "credit": "roze · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Petrské náměstí in Prague."
+  },
+  "imdb": "tt0187738",
+  "cue": {
+    "time": "00:27:26",
+    "source": "https://movieloci.com/1301-Blade-II#snapshot-14404"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "empire-of-the-sun-1987",
+  "film": "Empire of the Sun",
+  "year": 1987,
+  "place": "Binjiang Avenue",
+  "city": "Shanghai",
+  "country": "China",
+  "lat": 31.238569,
+  "lon": 121.49528,
+  "scene": "Across the Huangpu",
+  "description": "The Bund appears across the Huangpu River early in the film.",
+  "hint": "Hold the skyline level with the river filling the bottom quarter.",
+  "source": "https://movieloci.com/1762-Empire-of-the-Sun#snapshot-20648",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1012-Empire-of-the-Sun/21440-In-Shanghai@thumb.webp",
+    "source": "https://movieloci.com/1762-Empire-of-the-Sun#snapshot-20648",
+    "credit": "Empire of the Sun (1987) via Movieloci",
+    "alt": "The Bund appears across the Huangpu River early in the film.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1012-Empire-of-the-Sun/1342552710-2196@thumb.webp",
+    "source": "https://movieloci.com/1762-Empire-of-the-Sun#snapshot-20648",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Binjiang Avenue in Shanghai."
+  },
+  "imdb": "tt0092965",
+  "cue": {
+    "time": "00:02:09",
+    "source": "https://movieloci.com/1762-Empire-of-the-Sun#snapshot-20648"
+  }
+}

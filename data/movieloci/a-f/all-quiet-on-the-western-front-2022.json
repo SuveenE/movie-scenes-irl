@@ -1,0 +1,34 @@
+{
+  "id": "all-quiet-on-the-western-front-2022",
+  "film": "All Quiet on the Western Front",
+  "year": 2022,
+  "place": "Sychrov Castle",
+  "city": "Sychrov",
+  "country": "Czechia",
+  "lat": 50.626545,
+  "lon": 15.089428,
+  "scene": "Through the archway",
+  "description": "A lone figure passes beneath the vaulted entrance to the German military headquarters.",
+  "hint": "Look straight down the passage from the public visitor route. Keep the arch symmetrical and expose for the courtyard at the far end.",
+  "source": "https://movieloci.com/10154-All-Quiet-on-the-Western-Front#snapshot-128010",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4424-Im-Westen-nichts-Neues/140791-Vojenske-velitelstvi@thumb.webp",
+    "source": "https://movieloci.com/10154-All-Quiet-on-the-Western-Front#snapshot-128010",
+    "credit": "All Quiet on the Western Front (2022) via Movieloci",
+    "alt": "A lone figure passes beneath the vaulted entrance to the German military headquarters.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4424-Im-Westen-nichts-Neues/1667128547-4@thumb.webp",
+    "source": "https://movieloci.com/10154-All-Quiet-on-the-Western-Front#snapshot-128010",
+    "credit": "kacer57 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Sychrov Castle in Sychrov."
+  },
+  "imdb": "tt1016150",
+  "cue": {
+    "time": "00:35:00",
+    "source": "https://movieloci.com/10154-All-Quiet-on-the-Western-Front#snapshot-128010"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "edge-of-tomorrow-2014",
+  "film": "Edge of Tomorrow",
+  "year": 2014,
+  "place": "Waterloo Bridge",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.508825,
+  "lon": -0.116976,
+  "scene": "Cage on the Thames",
+  "description": "Cage looks across the Thames during the invasion.",
+  "hint": "Place the figure to the right facing the distant skyline.",
+  "source": "https://movieloci.com/2863-Edge-of-Tomorrow#snapshot-34386",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1766-Edge-of-Tomorrow/36844-The-Invasion@thumb.webp",
+    "source": "https://movieloci.com/2863-Edge-of-Tomorrow#snapshot-34386",
+    "credit": "Edge of Tomorrow (2014) via Movieloci",
+    "alt": "Cage looks across the Thames during the invasion.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1766-Edge-of-Tomorrow/1560178476-6187@thumb.webp",
+    "source": "https://movieloci.com/2863-Edge-of-Tomorrow#snapshot-34386",
+    "credit": "vítek · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Waterloo Bridge in London."
+  },
+  "imdb": "tt1631867",
+  "cue": {
+    "time": "00:55:58",
+    "source": "https://movieloci.com/2863-Edge-of-Tomorrow#snapshot-34386"
+  }
+}

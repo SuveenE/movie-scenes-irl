@@ -1,0 +1,34 @@
+{
+  "id": "dunkirk-2017",
+  "film": "Dunkirk",
+  "year": 2017,
+  "place": "Jetée de Malo",
+  "city": "Dunkirk",
+  "country": "France",
+  "lat": 51.051603,
+  "lon": 2.366741,
+  "scene": "The evacuation",
+  "description": "Medics carry wounded soldiers along the pier.",
+  "hint": "Stay on the open promenade and frame the curve of the breakwater.",
+  "source": "https://movieloci.com/4874-Dunkirk#snapshot-64503",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2673-Dunkirk/69782-Medici-na-mole@thumb.webp",
+    "source": "https://movieloci.com/4874-Dunkirk#snapshot-64503",
+    "credit": "Dunkirk (2017) via Movieloci",
+    "alt": "Medics carry wounded soldiers along the pier.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2673-Dunkirk/1524240586-28@thumb.webp",
+    "source": "https://movieloci.com/4874-Dunkirk#snapshot-64503",
+    "credit": "jureff · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Jetée de Malo in Dunkirk."
+  },
+  "imdb": "tt5013056",
+  "cue": {
+    "time": "00:10:47",
+    "source": "https://movieloci.com/4874-Dunkirk#snapshot-64503"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "butch-cassidy-and-the-sundance-kid-1969",
+  "film": "Butch Cassidy and the Sundance Kid",
+  "year": 1969,
+  "place": "Grafton ghost town",
+  "city": "Rockville",
+  "country": "United States",
+  "lat": 37.167219,
+  "lon": -113.081745,
+  "scene": "Etta’s bicycle ride",
+  "description": "Butch takes Etta for a bicycle ride.",
+  "hint": "Keep the schoolhouse on the left beneath the ridge.",
+  "source": "https://movieloci.com/4060-Butch-Cassidy-and-the-Sundance-Kid#snapshot-51528",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2348-Butch-Cassidy-and-the-Sundance-Kid/55646-Ettin-dum@thumb.webp",
+    "source": "https://movieloci.com/4060-Butch-Cassidy-and-the-Sundance-Kid#snapshot-51528",
+    "credit": "Butch Cassidy and the Sundance Kid (1969) via Movieloci",
+    "alt": "Butch takes Etta for a bicycle ride.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2348-Butch-Cassidy-and-the-Sundance-Kid/1529510041-6471@thumb.webp",
+    "source": "https://movieloci.com/4060-Butch-Cassidy-and-the-Sundance-Kid#snapshot-51528",
+    "credit": "zuzinu · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Grafton ghost town in Rockville."
+  },
+  "imdb": "tt0064115",
+  "cue": {
+    "time": "00:30:37",
+    "source": "https://movieloci.com/4060-Butch-Cassidy-and-the-Sundance-Kid#snapshot-51528"
+  }
+}

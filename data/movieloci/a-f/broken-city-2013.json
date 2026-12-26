@@ -1,0 +1,34 @@
+{
+  "id": "broken-city-2013",
+  "film": "Broken City",
+  "year": 2013,
+  "place": "US Supreme Court",
+  "city": "Washington, DC",
+  "country": "United States",
+  "lat": 38.89058,
+  "lon": -77.003539,
+  "scene": "Billy’s trial",
+  "description": "The courthouse introduces Billy’s trial.",
+  "hint": "Aim up toward the triangular pediment from one side.",
+  "source": "https://movieloci.com/2522-Broken-City#snapshot-29894",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1546-Broken-City/31490-Billy-s-trial@thumb.webp",
+    "source": "https://movieloci.com/2522-Broken-City#snapshot-29894",
+    "credit": "Broken City (2013) via Movieloci",
+    "alt": "The courthouse introduces Billy’s trial.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1546-Broken-City/1499818560-197@thumb.webp",
+    "source": "https://movieloci.com/2522-Broken-City#snapshot-29894",
+    "credit": "georgecuthbert · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "US Supreme Court in Washington, DC."
+  },
+  "imdb": "tt1235522",
+  "cue": {
+    "time": "00:02:39",
+    "source": "https://movieloci.com/2522-Broken-City#snapshot-29894"
+  }
+}

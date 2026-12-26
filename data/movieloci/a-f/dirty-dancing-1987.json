@@ -1,0 +1,35 @@
+{
+  "id": "dirty-dancing-1987",
+  "film": "Dirty Dancing",
+  "year": 1987,
+  "place": "Mountain Lake Lodge",
+  "city": "Pembroke",
+  "country": "United States",
+  "lat": 37.355556,
+  "lon": -80.536944,
+  "scene": "A summer at Kellerman’s",
+  "description": "The opening credits look down the lawn toward the family cottages.",
+  "hint": "From the upper lawn, include the white cottage and foreground path.",
+  "source": "https://movieloci.com/80-Dirty-Dancing#snapshot-442",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/45-Dirty-Dancing/564-Pred-hotelem@thumb.webp",
+    "source": "https://movieloci.com/80-Dirty-Dancing#snapshot-442",
+    "credit": "Dirty Dancing (1987) via Movieloci",
+    "alt": "The opening credits look down the lawn toward the family cottages.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/45-Dirty-Dancing/442-344-Mountain-Lake-115-Hotel-Circl@thumb.webp",
+    "source": "https://movieloci.com/80-Dirty-Dancing#snapshot-442",
+    "credit": "ozzy · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Mountain Lake Lodge in Pembroke."
+  },
+  "imdb": "tt0092890",
+  "caution": "Ask the lodge about visitor access before walking onto the lawn.",
+  "cue": {
+    "time": "00:02:58",
+    "source": "https://movieloci.com/80-Dirty-Dancing#snapshot-442"
+  }
+}

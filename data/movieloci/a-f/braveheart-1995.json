@@ -1,0 +1,34 @@
+{
+  "id": "braveheart-1995",
+  "film": "Braveheart",
+  "year": 1995,
+  "place": "Glen Nevis",
+  "city": "Fort William",
+  "country": "United Kingdom",
+  "lat": 56.789416,
+  "lon": -5.052664,
+  "scene": "A family farewell",
+  "description": "William watches his father and brother leave.",
+  "hint": "Frame the distant figures between the mountain slopes.",
+  "source": "https://movieloci.com/2490-Braveheart#snapshot-29614",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1527-Braveheart/31148-Village-where-Wallace-is-raised@thumb.webp",
+    "source": "https://movieloci.com/2490-Braveheart#snapshot-29614",
+    "credit": "Braveheart (1995) via Movieloci",
+    "alt": "William watches his father and brother leave.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1527-Braveheart/1586859561-335@thumb.webp",
+    "source": "https://movieloci.com/2490-Braveheart#snapshot-29614",
+    "credit": "DaveCarr · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Glen Nevis in Fort William."
+  },
+  "imdb": "tt0112573",
+  "cue": {
+    "time": "00:06:31",
+    "source": "https://movieloci.com/2490-Braveheart#snapshot-29614"
+  }
+}

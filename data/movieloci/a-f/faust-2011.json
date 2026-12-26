@@ -1,0 +1,34 @@
+{
+  "id": "faust-2011",
+  "film": "Faust",
+  "year": 2011,
+  "place": "Ledeč nad Sázavou Castle",
+  "city": "Ledeč nad Sázavou",
+  "country": "Czechia",
+  "lat": 49.696594,
+  "lon": 15.280534,
+  "scene": "The funeral procession",
+  "description": "Faust watches a funeral procession.",
+  "hint": "Look past a figure toward the courtyard gate.",
+  "source": "https://movieloci.com/2452-Faust#snapshot-28976",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1494-Faust/30469-Pohreb@thumb.webp",
+    "source": "https://movieloci.com/2452-Faust#snapshot-28976",
+    "credit": "Faust (2011) via Movieloci",
+    "alt": "Faust watches a funeral procession.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1494-Faust/1533583705-226@thumb.webp",
+    "source": "https://movieloci.com/2452-Faust#snapshot-28976",
+    "credit": "Milsn · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Ledeč nad Sázavou Castle in Ledeč nad Sázavou."
+  },
+  "imdb": "tt1437357",
+  "cue": {
+    "time": "00:22:11",
+    "source": "https://movieloci.com/2452-Faust#snapshot-28976"
+  }
+}

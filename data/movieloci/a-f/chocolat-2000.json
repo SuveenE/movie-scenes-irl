@@ -1,0 +1,34 @@
+{
+  "id": "chocolat-2000",
+  "film": "Chocolat",
+  "year": 2000,
+  "place": "Place de l’Église",
+  "city": "Flavigny-sur-Ozerain",
+  "country": "France",
+  "lat": 47.512077,
+  "lon": 4.531153,
+  "scene": "Outside the chocolate shop",
+  "description": "Children play in the square near Vianne’s chocolate shop.",
+  "hint": "Include the uphill lane behind the players.",
+  "source": "https://movieloci.com/2263-Chocolat#snapshot-26692",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1352-Chocolat/27850-Obruc@thumb.webp",
+    "source": "https://movieloci.com/2263-Chocolat#snapshot-26692",
+    "credit": "Chocolat (2000) via Movieloci",
+    "alt": "Children play in the square near Vianne’s chocolate shop.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1352-Chocolat/1374139418-363@thumb.webp",
+    "source": "https://movieloci.com/2263-Chocolat#snapshot-26692",
+    "credit": "Kralyk · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place de l’Église in Flavigny-sur-Ozerain."
+  },
+  "imdb": "tt0241303",
+  "cue": {
+    "time": "00:11:56",
+    "source": "https://movieloci.com/2263-Chocolat#snapshot-26692"
+  }
+}

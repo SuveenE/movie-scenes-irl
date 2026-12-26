@@ -1,0 +1,30 @@
+{
+  "id": "an-american-werewolf-in-london-1981",
+  "film": "An American Werewolf in London",
+  "year": 1981,
+  "place": "St Luke’s, Redcliffe Gardens",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.487778,
+  "lon": -0.189444,
+  "scene": "David and Alex on foot",
+  "description": "David and Alex cross in front of the church.",
+  "hint": "Shoot from the pavement opposite, with the gable just left of center.",
+  "source": "https://movieloci.com/1-American-Wherewolf-in-London#snapshot-3",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1-American-Wherewolf-in-London/5-Kostel@thumb.webp",
+    "source": "https://movieloci.com/1-American-Wherewolf-in-London#snapshot-3",
+    "credit": "An American Werewolf in London (1981) via Movieloci",
+    "alt": "David and Alex cross in front of the church.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1-American-Wherewolf-in-London/3-3-St-Lukes-Redcliffe-Gardens-Ke@thumb.webp",
+    "source": "https://movieloci.com/1-American-Wherewolf-in-London#snapshot-3",
+    "credit": "ozzy · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "St Luke’s, Redcliffe Gardens in London."
+  },
+  "imdb": "tt0082010"
+}

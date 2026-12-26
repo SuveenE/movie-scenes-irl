@@ -1,0 +1,35 @@
+{
+  "id": "cast-away-2000",
+  "film": "Cast Away",
+  "year": 2000,
+  "place": "Monuriki",
+  "city": "Mamanuca Islands",
+  "country": "Fiji",
+  "lat": -17.610299,
+  "lon": 177.040988,
+  "scene": "After the crash",
+  "description": "The island comes into view after Chuck’s plane crashes.",
+  "hint": "Face the peak across the water with a low rock in the foreground.",
+  "source": "https://movieloci.com/4293-Cast-Away#snapshot-56529",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2462-Cast-Away/61309-Trosecnikuv-ostrov@thumb.webp",
+    "source": "https://movieloci.com/4293-Cast-Away#snapshot-56529",
+    "credit": "Cast Away (2000) via Movieloci",
+    "alt": "The island comes into view after Chuck’s plane crashes.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2462-Cast-Away/1497784556-6070@thumb.webp",
+    "source": "https://movieloci.com/4293-Cast-Away#snapshot-56529",
+    "credit": "djLAky · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Monuriki in Mamanuca Islands."
+  },
+  "imdb": "tt0162222",
+  "caution": "Arrange access with a local boat operator before going ashore.",
+  "cue": {
+    "time": "00:44:48",
+    "source": "https://movieloci.com/4293-Cast-Away#snapshot-56529"
+  }
+}

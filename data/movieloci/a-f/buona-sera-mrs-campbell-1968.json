@@ -1,0 +1,34 @@
+{
+  "id": "buona-sera-mrs-campbell-1968",
+  "film": "Buona Sera, Mrs. Campbell",
+  "year": 1968,
+  "place": "Piazza della Repubblica",
+  "city": "Ariccia",
+  "country": "Italy",
+  "lat": 41.721179,
+  "lon": 12.67214,
+  "scene": "Back in San Forino",
+  "description": "Mrs Campbell returns to the fictional town of San Forino.",
+  "hint": "Place the domed church above the open square.",
+  "source": "https://movieloci.com/2670-Buona-Sera-Mrs-Campbell#snapshot-31722",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1611-Buona-Sera--Mrs--Campbell/33657-Namesti@thumb.webp",
+    "source": "https://movieloci.com/2670-Buona-Sera-Mrs-Campbell#snapshot-31722",
+    "credit": "Buona Sera, Mrs. Campbell (1968) via Movieloci",
+    "alt": "Mrs Campbell returns to the fictional town of San Forino.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1611-Buona-Sera--Mrs--Campbell/1403613748-3884@thumb.webp",
+    "source": "https://movieloci.com/2670-Buona-Sera-Mrs-Campbell#snapshot-31722",
+    "credit": "MrLocation · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Piazza della Repubblica in Ariccia."
+  },
+  "imdb": "tt0062767",
+  "cue": {
+    "time": "00:02:47",
+    "source": "https://movieloci.com/2670-Buona-Sera-Mrs-Campbell#snapshot-31722"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "almost-famous-2000",
+  "film": "Almost Famous",
+  "year": 2000,
+  "place": "The Pond, Central Park",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.765742,
+  "lon": -73.973265,
+  "scene": "William and Penny",
+  "description": "William and Penny pass through Central Park.",
+  "hint": "Leave a strip of water beneath the trees and towers.",
+  "source": "https://movieloci.com/3139-Almost-Famous#snapshot-37266",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1910-Almost-Famous/37266-A-Walk-in-the-Park@thumb.webp",
+    "source": "https://movieloci.com/3139-Almost-Famous#snapshot-37266",
+    "credit": "Almost Famous (2000) via Movieloci",
+    "alt": "William and Penny pass through Central Park.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1910-Almost-Famous/1462475596-2196@thumb.webp",
+    "source": "https://movieloci.com/3139-Almost-Famous#snapshot-37266",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "The Pond, Central Park in New York."
+  },
+  "imdb": "tt0181875",
+  "cue": {
+    "time": "02:07:27",
+    "source": "https://movieloci.com/3139-Almost-Famous#snapshot-37266"
+  }
+}

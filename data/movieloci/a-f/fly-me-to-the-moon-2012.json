@@ -1,0 +1,34 @@
+{
+  "id": "fly-me-to-the-moon-2012",
+  "film": "Fly Me to the Moon",
+  "year": 2012,
+  "place": "Red Square",
+  "city": "Moscow",
+  "country": "Russia",
+  "lat": 55.75404,
+  "lon": 37.621157,
+  "scene": "Isabelle and Jean-Yves",
+  "description": "Isabelle and Jean-Yves walk across the square.",
+  "hint": "Place the colorful domes between the two profiles.",
+  "source": "https://movieloci.com/3620-Fly-Me-to-the-Moon#snapshot-43999",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2187-Un-Plan-Parfait/47468-V-Moskve@thumb.webp",
+    "source": "https://movieloci.com/3620-Fly-Me-to-the-Moon#snapshot-43999",
+    "credit": "Fly Me to the Moon (2012) via Movieloci",
+    "alt": "Isabelle and Jean-Yves walk across the square.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2187-Un-Plan-Parfait/1609630777-6159@thumb.webp",
+    "source": "https://movieloci.com/3620-Fly-Me-to-the-Moon#snapshot-43999",
+    "credit": "zmijovkar · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Red Square in Moscow."
+  },
+  "imdb": "tt1986843",
+  "cue": {
+    "time": "00:47:00",
+    "source": "https://movieloci.com/3620-Fly-Me-to-the-Moon#snapshot-43999"
+  }
+}
