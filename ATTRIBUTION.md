@@ -17,3 +17,9 @@ Gelasio by the Gelasio Project Authors. The [original SIL Open Font License](pub
 Entries under `data/world` use the [Metatake Film Filming-Locations Dataset (2026)](https://zenodo.org/records/21336968) by Wonwoo Yoon, [Metatake](https://metatake.net), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We selected filming records for venues and landmarks, shortened names, and wrote scene summaries and composition suggestions. The geodata license does not grant rights to stills or film criticism.
 
 The [CSV snapshot](https://huggingface.co/datasets/wonwooyoon/metatake-filming-locations/tree/458c1a8f7cbad636a5402beead79066bb7f09305) has SHA-256 `a477030cbb8f96a8ee78c7f517569c42a411285baa9438b2d96ad613019f56aa`. Use each entry's `metatake` slug to find its original rows. Treat the coordinates as a starting point for research.
+
+## Cartography and type
+
+Coastlines come from [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) via [world-atlas](https://github.com/topojson/world-atlas), converted to GeoJSON. Coastline data is in the public domain.
+
+[DM Sans](public/fonts/dm-sans-OFL.txt) and [Caveat](public/fonts/caveat-OFL.txt) are distributed with their SIL Open Font Licenses.
