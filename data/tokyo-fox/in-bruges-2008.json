@@ -1,0 +1,27 @@
+{
+  "id": "in-bruges-2008",
+  "film": "In Bruges",
+  "year": 2008,
+  "place": "Belfry of Bruges",
+  "city": "Bruges",
+  "country": "Belgium",
+  "lat": 51.20815,
+  "lon": 3.2248,
+  "scene": "The climb above Markt",
+  "description": "The camera looks up at the Belfry, the tower Ken climbs to see Bruges from above.",
+  "source": "https://tokyofox.net/2011/02/12/in-bruges-filming-locations-in-bruges/",
+  "hint": "Walk toward the base from Markt. Center the clock beneath the arched openings and tilt upward until the square disappears.",
+  "still": {
+    "url": "https://tokyofox.net/wp-content/uploads/2011/02/screen-shot-2013-06-14-at-15-33-53.png?w=300&h=180",
+    "source": "https://tokyofox.net/2011/02/12/in-bruges-filming-locations-in-bruges/",
+    "credit": "In Bruges (2008)",
+    "alt": "The camera looks up at the Belfry, the tower Ken climbs to see Bruges from above.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://tokyofox.net/wp-content/uploads/2011/01/dec2010-jan2011-353.jpg",
+    "source": "https://tokyofox.net/2011/02/12/in-bruges-filming-locations-in-bruges/",
+    "credit": "Tokyo Fox",
+    "alt": "A full view of the clock tower from the market square."
+  }
+}

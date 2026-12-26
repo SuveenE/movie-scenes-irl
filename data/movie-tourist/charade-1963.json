@@ -1,0 +1,28 @@
+{
+  "id": "charade-1963",
+  "film": "Charade",
+  "year": 1963,
+  "place": "Pont au Double",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.85264,
+  "lon": 2.34849,
+  "scene": "A walk beside the Seine",
+  "description": "Reggie and Peter walk beside the river, with the bridge arch behind their shoulders.",
+  "source": "https://movie-tourist.blogspot.com/2014/08/charade-1963.html",
+  "hint": "From the lower riverside walk, frame your pair from the waist up. Keep the arch rising above their heads and a little water visible on the right.",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCea4bVfYjxrdNwdWb558T85t3WQuwD5UJ_TDaN1N1pFK7Efu3tipfGfua1oOhr4tf6QFQa2X63QtAhlTggDnIq5lt7hp_Wxwa_5KyS-monX5V023cPX21Itz8GNsi6JVRoXRNZjjNUCOB/s1600/PontAuDouble_Charade.jpg",
+    "source": "https://movie-tourist.blogspot.com/2014/08/charade-1963.html",
+    "credit": "Charade (1963)",
+    "alt": "Reggie and Peter walk beside the river, with the bridge arch behind their shoulders.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwIqha1Fjpr_7jzRvzudc3rvr_FoL1yRFU6MI5t7FWUMRNSDQOHVAxhkhY-lmcofkOyu3wMswswL-3Hb1nANds3-VqrrXtqHuffS-BGW-tKiXnnzoHo97F0pHD7Va6_yatMQgdRwPvZFI6/s1600/PontAuDouble_Now.jpg",
+    "source": "https://movie-tourist.blogspot.com/2014/08/charade-1963.html",
+    "credit": "Yuri G. and Lois · Movie Tourist",
+    "alt": "The metal arch and riverside cobbles seen from the lower quay."
+  },
+  "caution": "Use the upper quay if the river walk is closed."
+}

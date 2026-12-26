@@ -1,0 +1,31 @@
+{
+  "id": "avengers-age-of-ultron-2015",
+  "film": "Avengers: Age of Ultron",
+  "year": 2015,
+  "place": "Sebitseom",
+  "city": "Seoul",
+  "country": "South Korea",
+  "lat": 37.51222,
+  "lon": 126.99525,
+  "scene": "The laboratory on the river",
+  "description": "A rounded glass pavilion surrounded by water becomes Helen Cho’s laboratory on the Han River.",
+  "source": "https://tokyofox.net/2015/06/17/south-korea-2015-pt-iv-avengers-filming-locations/",
+  "hint": "From the riverside path, line up the two glass pavilions with the nearer one on the right. Include a ribbon of water below the balconies.",
+  "still": {
+    "url": "https://tokyofox.net/wp-content/uploads/2015/06/screen-shot-2015-06-19-at-16-28-34.png",
+    "source": "https://tokyofox.net/2015/06/17/south-korea-2015-pt-iv-avengers-filming-locations/",
+    "credit": "Avengers: Age of Ultron (2015)",
+    "alt": "A rounded glass pavilion surrounded by water becomes Helen Cho’s laboratory on the Han River.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://tokyofox.net/wp-content/uploads/2015/06/img_0670.jpg",
+    "source": "https://tokyofox.net/2015/06/17/south-korea-2015-pt-iv-avengers-filming-locations/",
+    "credit": "Tokyo Fox",
+    "alt": "The curved glass front of the floating complex seen from the riverbank."
+  },
+  "cue": {
+    "time": "01:19",
+    "source": "https://tokyofox.net/2015/06/17/south-korea-2015-pt-iv-avengers-filming-locations/"
+  }
+}

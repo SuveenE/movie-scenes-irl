@@ -1,0 +1,27 @@
+{
+  "id": "last-tango-in-paris-1972",
+  "film": "Last Tango in Paris",
+  "year": 1972,
+  "place": "Pont de Bir-Hakeim",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.85556,
+  "lon": 2.28778,
+  "scene": "A passing Métro",
+  "description": "A train crosses the steel viaduct above the river around the time Paul and Jeanne meet.",
+  "source": "https://movie-tourist.blogspot.com/2014/04/last-tango-in-paris-1972.html",
+  "hint": "From the riverbank, aim across the lower arch so the viaduct climbs toward the upper right. Wait until a train reaches the middle of the span.",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC76pTM1eOw7rgaAaK3eDNbjfiaw0pvXz3FY1eGFsEZJKhoS6jFvu-DssMS08fvsHw_4tLEtM0SDdiViCNpp2-lniWlpOAUYJ0OeEbtHufHKvBhyphenhyphen_GfrJIkPwCxqImCWx7URCeSDqW1u8/s1600/PontBirHakeimView_LasTango.jpg",
+    "source": "https://movie-tourist.blogspot.com/2014/04/last-tango-in-paris-1972.html",
+    "credit": "Last Tango in Paris (1972)",
+    "alt": "A train crosses the steel viaduct above the river around the time Paul and Jeanne meet.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfQTbRqfqpjQf9jCLtkJRHnUlFAgii6n8wzm7Bb2jPUppAaUfRi2RGqEdr95YGXwyzQ96hBGVYnEg2Cc9U2rPtS9_H7V0CW5_LomWcMoZM0LEAe-xV05ypbc_gZq3kyeNeCUbjq5Z7M36n/s1600/PontBirHakeimView_Now.jpg",
+    "source": "https://movie-tourist.blogspot.com/2014/04/last-tango-in-paris-1972.html",
+    "credit": "Yuri G. · Movie Tourist",
+    "alt": "The arched road deck and elevated railway disappearing toward the far bank."
+  }
+}

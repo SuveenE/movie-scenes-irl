@@ -40,7 +40,9 @@ When rights are uncertain, submit only a link to the scene page. An image visibl
 
 ## Adding a linked comparison
 
-Use [data-stills.json](data-stills.json) for the film and [data-views.json](data-views.json) for a location without a local photo. Both are keyed by scene ID. Each image needs its own HTTPS `url`, public `source` page, `credit` and descriptive `alt` text. Add a `note` when the camera angle, building or set has changed. A location photo must never serve as the movie reference.
+For a new guide, keep the entire comparison in one JSON file. Add a `still` object for the film and a `placeView` object for the location photo to the JSON from the form. See the [Kamakura guide](data/tokyo-fox/around-the-world-in-80-days-1956.json) for a complete example. Add `license` and `licenseUrl` together when the photographer provides a license.
+
+Earlier guides use [data-stills.json](data-stills.json) and [data-views.json](data-views.json), keyed by scene ID. Edit those entries in place. Define each image in only one place. Each image needs its own HTTPS `url`, public `source` page, `credit` and descriptive `alt` text. Add a `note` when the camera angle, building or set has changed. A location photo must never serve as the movie reference.
 
 For the film, supply `kind` as well.
 

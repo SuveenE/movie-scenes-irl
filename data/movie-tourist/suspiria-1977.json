@@ -1,0 +1,28 @@
+{
+  "id": "suspiria-1977",
+  "film": "Suspiria",
+  "year": 1977,
+  "place": "Königsplatz",
+  "city": "Munich",
+  "country": "Germany",
+  "lat": 48.14578,
+  "lon": 11.56533,
+  "scene": "Daniel crosses the square",
+  "description": "Two floodlit classical façades face the darkness as Daniel and his guide dog cross the empty plaza.",
+  "source": "https://movie-tourist.blogspot.com/2015/05/suspiria-1977.html",
+  "hint": "Use a wide lens from the pedestrian edge of the plaza. Keep the columned museum on the left and a stretch of dark open space between the buildings.",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8R8toaQ9hm_hQ5IHN-brtY_pYElZIxJ9cDO48IO_06M0_9PdT2N6R6G-QnHUQ22VuZ_YYurdHBGfDtCfynUv3bR7ma5I9xeL7tBjsYT6Flrf5QCx-3HeASkm9RlrY0P8uEXCyzrr4bhsJ/s1600/Koenigsplatz_GeneralView1_Suspiria.jpg",
+    "source": "https://movie-tourist.blogspot.com/2015/05/suspiria-1977.html",
+    "credit": "Suspiria (1977)",
+    "alt": "Two floodlit classical façades face the darkness as Daniel and his guide dog cross the empty plaza.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5Szna_VFzvmTDnhJztQ5LR_6exqJB8zP2kdjo59hHjQgq4lWChahV1Z6YCYnu0TuhLGBgNUeJFPQpobwad2ywKpwsatd6XwsGYmCABsCmZ_Ud5jcAoYE8S3F-EPftJR7wvIK2_ZwKeSAB/s1600/Koenigsplatz_GeneralView_Now.jpg",
+    "source": "https://movie-tourist.blogspot.com/2015/05/suspiria-1977.html",
+    "credit": "Yuri G. · Movie Tourist",
+    "alt": "The columned buildings and gateway of Königsplatz in daylight."
+  },
+  "imdb": "tt0076786"
+}

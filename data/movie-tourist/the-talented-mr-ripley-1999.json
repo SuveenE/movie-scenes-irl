@@ -1,0 +1,27 @@
+{
+  "id": "the-talented-mr-ripley-1999",
+  "film": "The Talented Mr. Ripley",
+  "year": 1999,
+  "place": "Piazza Navona",
+  "city": "Rome",
+  "country": "Italy",
+  "lat": 41.89913,
+  "lon": 12.47329,
+  "scene": "Freddie joins the party",
+  "description": "Freddie and Dickie walk past the café tables during Tom’s visit to Rome.",
+  "source": "https://movie-tourist.blogspot.com/2016/11/the-talented-mr-ripley-1999.html",
+  "hint": "Near the café terraces, position two people in the right half of the shot. Let the row of parasols run level across the upper third.",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6N7usL-kJ2uQ0g4ghSC4Y8lC9X6LeD1h433bIKrpQTqmHskS_nowqlYmcK1XLhcc0Zk_v1i9QzPzvRBGI0G2F0EYf9TOE3QpXCkBYTlH9ievlwRUweCqfxDP7BUWpFZq8HC5cNSaZUiE/s1600/1_2_MrRipley.jpg",
+    "source": "https://movie-tourist.blogspot.com/2016/11/the-talented-mr-ripley-1999.html",
+    "credit": "The Talented Mr. Ripley (1999)",
+    "alt": "Freddie and Dickie walk past the café tables during Tom’s visit to Rome.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4vr-BBjURFcrpcquQABsEoLkq23ban2UtBSI_j9DY7k8KiXI1TMSrF24nP_9DaGF8M9668gAyeNxCvNklp_nGbpLylSSl2oPDUHW3xjIEmv12auokD4-UHR384odcUnFIr3hwLxU3Hn4/s1600/1_2_Now.jpg",
+    "source": "https://movie-tourist.blogspot.com/2016/11/the-talented-mr-ripley-1999.html",
+    "credit": "Lois via Movie Tourist",
+    "alt": "Café tables and balconies line the orange façades around Piazza Navona."
+  }
+}
