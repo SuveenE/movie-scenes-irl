@@ -9,7 +9,7 @@ export default defineConfig({
     screenshot: 'only-on-failure',
   },
   webServer: {
-    command: 'npx --no-install serve dist --listen tcp://127.0.0.1:4174',
+    command: 'serve dist --listen tcp://127.0.0.1:4174',
     url: 'http://127.0.0.1:4174',
     reuseExistingServer: false,
   },
