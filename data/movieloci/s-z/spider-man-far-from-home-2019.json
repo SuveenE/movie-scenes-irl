@@ -9,7 +9,7 @@
   "lon": 15.057829,
   "scene": "The festival",
   "description": "A Ferris wheel lights up the night beside the town hall as Liberec stands in for Prague.",
-  "analysis": "The Ferris wheel traces a circle of light beside the pointed spire of the town hall. Those distinct silhouettes let the carnival take over the night without obscuring the old square.",
+  "analysis": "The musicians form dark silhouettes against rows of lit windows. The burst of fireworks above their heads extends the festival into the sky beside the town hall.",
   "credits": {
     "cinematography": [
       "Matthew J. Lloyd"
@@ -24,13 +24,13 @@
       "https://en.wikipedia.org/wiki/Spider-Man:_Far_From_Home"
     ]
   },
-  "hint": "From the square, put the town hall just left of center with the spire clear of the roofline. The carnival lights belong to the film.",
+  "hint": "From the square, keep the lit town hall left of center and crop the top of the building. Leave a strip of dark sky at the right where the fireworks and carnival lights appear in the film.",
   "source": "https://movieloci.com/10975-Spider-Man-Far-from-Home#snapshot-133106",
   "still": {
     "url": "https://storage.filmovamista.cz/filmovamista-images/img/4634-Spider-Man--Far-from-Home/146840-Namesti@thumb.webp",
     "source": "https://movieloci.com/10975-Spider-Man-Far-from-Home#snapshot-133106",
     "credit": "Spider-Man: Far From Home (2019) via Movieloci",
-    "alt": "A Ferris wheel lights up the night beside the town hall as Liberec stands in for Prague.",
+    "alt": "Musicians fill the foreground below fireworks and carnival lights in Liberec, standing in for Prague.",
     "kind": "frame"
   },
   "placeView": {
