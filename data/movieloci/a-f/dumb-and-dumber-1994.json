@@ -9,6 +9,18 @@
   "lon": -111.896611,
   "scene": "The bus stop",
   "description": "Lloyd pulls up beside a woman at the bus stop.",
+  "analysis": "A shoulder intrudes into the view of the car, putting us close to one side of an unexpected conversation. The distance across the curb becomes small enough for a remarkably personal exchange.",
+  "credits": {
+    "cinematography": [
+      "Mark Irwin"
+    ],
+    "production": [
+      "New Line Cinema"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q462418"
+    ]
+  },
   "hint": "Shoot over one shoulder toward a parked car.",
   "source": "https://movieloci.com/1943-Dumb-and-Dumber#snapshot-43710",
   "still": {

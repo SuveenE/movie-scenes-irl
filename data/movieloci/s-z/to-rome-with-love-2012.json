@@ -9,6 +9,18 @@
   "lon": 12.483081,
   "scene": "A glimpse of the fountain",
   "description": "Michelangelo shows Hayley the fountain.",
+  "analysis": "Both faces appear in profile on one side of the fountain’s sculpted rock. Keeping them together there gives us a chance to study their reactions as closely as the attraction itself.",
+  "credits": {
+    "cinematography": [
+      "Darius Khondji"
+    ],
+    "production": [
+      "MFE - MediaForEurope"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q29658"
+    ]
+  },
   "hint": "Keep both profiles on the right of the sculpted rock.",
   "source": "https://movieloci.com/2673-To-Rome-with-love#snapshot-31746",
   "still": {

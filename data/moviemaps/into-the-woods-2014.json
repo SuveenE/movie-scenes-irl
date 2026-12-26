@@ -9,6 +9,20 @@
   "lon": -0.613041,
   "scene": "Between the trees",
   "description": "A rider passes through the shadows of a dense stand of trees.",
+  "analysis": "Looking across the rider’s path lets tree trunks interrupt the view at irregular intervals. Each glimpse through the shadows gives a little more information about where the rider is headed.",
+  "credits": {
+    "cinematography": [
+      "Dion Beebe"
+    ],
+    "production": [
+      "Lucamar Productions",
+      "Marc Platt Productions",
+      "Walt Disney Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q14847067"
+    ]
+  },
   "hint": "From a visitor path, shoot sideways through several trunks. Pan gently to follow a friend walking behind them.",
   "source": "https://moviemaps.org/movies/re#42h",
   "still": {

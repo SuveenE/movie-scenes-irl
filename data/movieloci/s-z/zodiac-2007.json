@@ -9,6 +9,18 @@
   "lon": -122.406956,
   "scene": "Graysmith at work",
   "description": "Graysmith arrives for work at the newspaper.",
+  "analysis": "A diagonal band of sunlight picks out the newspaper’s name above the shaded figure of Graysmith. Our eyes go first to the institution, then to the employee arriving for work.",
+  "credits": {
+    "cinematography": [
+      "Haris Savides"
+    ],
+    "production": [
+      "Phoenix Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q218172"
+    ]
+  },
   "hint": "Angle up past the subject to the lettering above the windows.",
   "source": "https://movieloci.com/2677-Zodiac#snapshot-31766",
   "still": {

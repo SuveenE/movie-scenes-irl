@@ -9,6 +9,18 @@
   "lon": -5.345746,
   "scene": "Up the Rock",
   "description": "Bond chases the killer up the Rock.",
+  "analysis": "Seen against the slope of the Rock, the road divides into two clear possibilities. We can spot the decision facing Bond before we know which way the chase will go.",
+  "credits": {
+    "cinematography": [
+      "Alec Mills"
+    ],
+    "production": [
+      "Eon Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q272064"
+    ]
+  },
   "hint": "From a safe viewpoint, frame the fork below the hillside.",
   "source": "https://movieloci.com/3892-Living-Daylights#snapshot-56401",
   "still": {

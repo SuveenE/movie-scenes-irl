@@ -9,6 +9,19 @@
   "lon": 14.258604,
   "scene": "Watching the Cadillac",
   "description": "Maréchal watches the Cadillac at the harbor.",
+  "analysis": "Maréchal occupies a small corner below the ship, looking out across the harbor. From that distance the task of keeping track of a single Cadillac looks almost comically ambitious.",
+  "credits": {
+    "cinematography": [
+      "Henri Decaë",
+      "Wladimir Ivanov"
+    ],
+    "production": [
+      "Les Films Corona"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q406936"
+    ]
+  },
   "hint": "Place a figure facing the ship in the lower right.",
   "source": "https://movieloci.com/1709-The-Sucker#snapshot-27256",
   "still": {

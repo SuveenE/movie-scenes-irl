@@ -9,6 +9,18 @@
   "lon": -121.423101,
   "scene": "Marion’s drive",
   "description": "Sunlight filters through trees on the approach to the bridge.",
+  "analysis": "Sun filtering through the branches gives the nearby leaves more visual weight than the distant bridge. The pleasure of the shot lies in the familiar details along the way.",
+  "credits": {
+    "cinematography": [
+      "Sam Levy"
+    ],
+    "production": [
+      "A24"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q27480769"
+    ]
+  },
   "hint": "Stay on the sidewalk. Use branches in the top right to shade the lens and keep the bridge low in the distance.",
   "source": "https://moviemaps.org/movies/3gd#glw",
   "still": {

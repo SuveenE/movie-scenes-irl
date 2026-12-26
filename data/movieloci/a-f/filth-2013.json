@@ -9,6 +9,26 @@
   "lon": -3.198241,
   "scene": "Bruce on the way to work",
   "description": "Bruce strides toward the camera on his way to work.",
+  "analysis": "With a torch on either side, Bruce gets a remarkably grand entrance for a man on his way to work. His direct stride toward us suits the exaggerated importance of the setting.",
+  "credits": {
+    "cinematography": [
+      "Matthew Jensen"
+    ],
+    "production": [
+      "Film House Germany",
+      "Maven Pictures",
+      "Logie Pictures",
+      "Steel Mill Pictures",
+      "Creative Scotland",
+      "Film i Väst",
+      "Studio Mao",
+      "Altitude Film Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3072241",
+      "https://en.wikipedia.org/wiki/Filth_(film)"
+    ]
+  },
   "hint": "Center the walker between the torches at the gate.",
   "source": "https://movieloci.com/4848-Filth#snapshot-64104",
   "still": {

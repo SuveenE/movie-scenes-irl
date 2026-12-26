@@ -9,6 +9,18 @@
   "lon": -89.6237,
   "scene": "The Rebel base on Yavin 4",
   "description": "Maya temples rising above the Guatemalan forest introduce the Rebel base on the moon of Yavin 4.",
+  "analysis": "The treetops form a nearly continuous surface with only the temple roofs breaking through. That familiar measure of altitude lets us judge the flight of an unfamiliar craft crossing the sky above the forest.",
+  "credits": {
+    "cinematography": [
+      "Gilbert Taylor"
+    ],
+    "production": [
+      "Lucasfilm"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q17738"
+    ]
+  },
   "source": "https://metatake.net/film/locations/star-wars-1977",
   "imdb": "tt0076759",
   "metatake": "star-wars-1977",

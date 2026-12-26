@@ -9,6 +9,18 @@
   "lon": -99.1333215,
   "scene": "Day of the Dead",
   "description": "Bond's pursuit spills into the city's main square during the opening Day of the Dead procession.",
+  "analysis": "The cathedral provides a fixed point from which to trace the crowd out of the square and into the surrounding streets. Each apparent exit turns out to be full of people too, a problem for anyone giving chase.",
+  "credits": {
+    "cinematography": [
+      "Hoyte van Hoytema"
+    ],
+    "production": [
+      "Eon Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18602670"
+    ]
+  },
   "source": "https://metatake.net/film/locations/spectre-2015",
   "imdb": "tt2379713",
   "metatake": "spectre-2015",

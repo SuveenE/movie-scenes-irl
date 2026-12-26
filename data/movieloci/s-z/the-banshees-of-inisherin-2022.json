@@ -9,6 +9,20 @@
   "lon": -9.76569,
   "scene": "A drink by the sea",
   "description": "Pádraic and Dominic look out over the Atlantic from the cliffs of Inis Mór.",
+  "analysis": "The cliffs recede into one corner, leaving a wide expanse of Atlantic beside the two men. Their company looks especially precious with so little else to hold the eye out there.",
+  "credits": {
+    "cinematography": [
+      "Ben Davis"
+    ],
+    "production": [
+      "Blueprint Pictures",
+      "Film4 Productions",
+      "TSG Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q108314506"
+    ]
+  },
   "hint": "Stay well back from the cliff on the visitor route. Put the ocean to the right and leave the receding coastline in the upper left. Use a zoom for the figures.",
   "source": "https://movieloci.com/10314-The-Banshees-of-Inisherin#snapshot-129394",
   "still": {

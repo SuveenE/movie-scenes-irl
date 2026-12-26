@@ -9,6 +9,22 @@
   "lon": 14.52747,
   "scene": "Acacius returns to Rome",
   "description": "General Acacius walks between the obelisks. The crew built a Roman street inside Fort Ricasoli and extended the Colosseum digitally.",
+  "analysis": "The two obelisks and their guards give the procession a rigid symmetry. The Colosseum rises beyond them on an even larger scale, making the people in the street look like a small part of a vast ceremony.",
+  "credits": {
+    "cinematography": [
+      "John Mathieson"
+    ],
+    "production": [
+      "DreamWorks",
+      "Paramount Pictures",
+      "Red Wagon Entertainment",
+      "Scott Free Productions",
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q115789958"
+    ]
+  },
   "source": "https://www.cntraveller.com/article/where-was-gladiator-ii-filmed",
   "imdb": "tt9218128",
   "hint": "Center the distant arch between the two obelisks. Adjust the zoom until each one sits a quarter of the way in from the edge. Keep the figure in the center.",

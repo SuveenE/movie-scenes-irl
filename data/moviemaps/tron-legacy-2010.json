@@ -9,6 +9,19 @@
   "lon": -123.114793,
   "scene": "The motorcycle chase",
   "description": "A motorcycle weaves through nighttime traffic on the bridge.",
+  "analysis": "The streetlights mark out a steady sequence of distances across the dark bridge. The motorcycle’s changes of direction look especially quick against those straight, evenly spaced points of light.",
+  "credits": {
+    "cinematography": [
+      "Claudio Miranda"
+    ],
+    "production": [
+      "Sean Bailey Productions",
+      "Walt Disney Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18954"
+    ]
+  },
   "hint": "From the separated path, use a low camera angle with a parked bicycle at the right and streetlights receding to the left.",
   "source": "https://moviemaps.org/movies/77#14b",
   "still": {

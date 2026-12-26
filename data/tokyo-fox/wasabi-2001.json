@@ -9,6 +9,19 @@
   "lon": 139.75822,
   "scene": "Checking in with Yumi",
   "description": "A taxi rounds the hotel drive as Hubert and Yumi arrive at the Imperial Hotel.",
+  "analysis": "The hedge behind the taxi gives its roof a clean outline as it rounds the bend. The open stretch of drive ahead lets us anticipate where Hubert and Yumi will step out.",
+  "credits": {
+    "cinematography": [
+      "Gerard Stérin"
+    ],
+    "production": [
+      "EuropaCorp"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q906639",
+      "https://en.wikipedia.org/wiki/Wasabi_(film)"
+    ]
+  },
   "source": "https://tokyofox.net/2011/12/14/tokyo-filming-locations-pt-ix-wasabi-new/",
   "hint": "From a permitted pedestrian spot, face the bend in the driveway. Frame the far hedge just above the car roof and leave space on the right for the turn.",
   "still": {

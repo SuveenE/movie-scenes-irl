@@ -9,6 +9,19 @@
   "lon": -87.82027,
   "scene": "An embrace at the station",
   "description": "Alex sees Kate embrace Morgan at the station.",
+  "analysis": "A broad brick pillar separates Alex from the embracing couple beside the station wall. We can see all three people clearly at once and feel just how effectively that corner keeps one man apart.",
+  "credits": {
+    "cinematography": [
+      "Alar Kivilo"
+    ],
+    "production": [
+      "Vertigo Entertainment",
+      "Village Roadshow Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q487138"
+    ]
+  },
   "hint": "Place a couple on the right of the station corner, away from the platform edge.",
   "source": "https://movieloci.com/4502-The-Lake-House#snapshot-59426",
   "still": {

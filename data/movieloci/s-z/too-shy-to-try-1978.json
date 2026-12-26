@@ -9,6 +9,20 @@
   "lon": 7.258873,
   "scene": "Looking for Agnès",
   "description": "Pierre reaches the hotel where Agnès is staying.",
+  "analysis": "The hotel’s rounded corner turns our gaze toward a lit arch. Even before Pierre reaches the doorway, the light has singled out the promise of finding Agnès inside.",
+  "credits": {
+    "cinematography": [
+      "Claude Agostini"
+    ],
+    "production": [
+      "Albina Productions",
+      "Fideline Films"
+    ],
+    "sources": [
+      "https://www.cinematheque.fr/film/55258.html",
+      "https://fr.wikipedia.org/wiki/Je_suis_timide_mais_je_me_soigne"
+    ]
+  },
   "hint": "Use the curved corner to frame the illuminated arch.",
   "source": "https://movieloci.com/2469-Too-Shy-to-Try#snapshot-29235",
   "still": {

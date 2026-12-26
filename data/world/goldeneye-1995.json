@@ -9,6 +9,19 @@
   "lon": 8.8322,
   "scene": "The opening drop",
   "description": "The Verzasca Valley dam doubles for a Soviet installation in Bond's opening mission.",
+  "analysis": "The smooth arc of concrete stands out against the uneven mountain slopes. Following it from one side of the valley to the other gives us a measure of the sheer span of Bond’s obstacle.",
+  "credits": {
+    "cinematography": [
+      "Phil Méheux"
+    ],
+    "production": [
+      "Eon Productions",
+      "United Artists"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q19089"
+    ]
+  },
   "source": "https://metatake.net/film/locations/goldeneye-1995",
   "imdb": "tt0113189",
   "metatake": "goldeneye-1995",

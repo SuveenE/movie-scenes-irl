@@ -9,6 +9,19 @@
   "lon": -78.868243,
   "scene": "The Grindle estate",
   "description": "Figures climb snowy stairs below the stately home.",
+  "analysis": "The snow picks out each level of the staircase as the figures climb. From below, the house seems to occupy the very top of a rigid social order.",
+  "credits": {
+    "cinematography": [
+      "Dan Laustsen"
+    ],
+    "production": [
+      "Double Dare You Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q82430214",
+      "https://en.wikipedia.org/wiki/Nightmare_Alley_(2021_film)"
+    ]
+  },
   "hint": "During public hours, stand below the stairs and turn until the stone railing leads up toward the house on the right.",
   "source": "https://moviemaps.org/movies/4nj#nxu",
   "still": {

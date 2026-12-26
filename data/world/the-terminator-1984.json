@@ -9,6 +9,20 @@
   "lon": -118.3004,
   "scene": "Arrival above Los Angeles",
   "description": "The Terminator first encounters a group of punks on the observatory grounds at night.",
+  "analysis": "The branching flash cuts across the solid wall and reaches an ordinary parked truck. Seeing the same light strike both gives a strange arrival a very specific place in the familiar surroundings of a car park.",
+  "credits": {
+    "cinematography": [
+      "Adam Greenberg"
+    ],
+    "production": [
+      "Hemdale films",
+      "Orion Pictures",
+      "Pacific Western Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q162255"
+    ]
+  },
   "source": "https://metatake.net/film/locations/the-terminator",
   "imdb": "tt0088247",
   "metatake": "the-terminator",

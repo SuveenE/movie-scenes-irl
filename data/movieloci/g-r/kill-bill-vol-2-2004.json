@@ -9,6 +9,19 @@
   "lon": -117.776281,
   "scene": "A desert reunion",
   "description": "The Bride meets Bill outside the desert chapel.",
+  "analysis": "The bell arch and the tree stand apart against the open desert. With so few distractions around the chapel, the simple distance separating two people outside it can hold our attention.",
+  "credits": {
+    "cinematography": [
+      "Robert Richardson"
+    ],
+    "production": [
+      "A Band Apart",
+      "Miramax"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q928019"
+    ]
+  },
   "hint": "From a permitted viewpoint put the bell arch to the left of the tree.",
   "source": "https://movieloci.com/2192-Kill-Bill-Volume-2#snapshot-26030",
   "still": {

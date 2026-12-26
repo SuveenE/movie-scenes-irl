@@ -9,6 +9,18 @@
   "lon": 14.482222,
   "scene": "A visit to Anna",
   "description": "Van Helsing arrives to protect Anna from Dracula.",
+  "analysis": "One figure stands slightly apart from the center beneath a cluster of pointed roofs. The uneven skyline gives the eye several places to look for danger above the solitary arrival.",
+  "credits": {
+    "cinematography": [
+      "Allen Daviau"
+    ],
+    "production": [
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q211009"
+    ]
+  },
   "hint": "Place one figure left of center against the pointed roofs.",
   "source": "https://movieloci.com/233-Van-Helsing#snapshot-2174",
   "still": {

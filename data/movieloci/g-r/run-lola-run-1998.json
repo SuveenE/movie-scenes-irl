@@ -9,6 +9,20 @@
   "lon": 13.392833,
   "scene": "Lola on the run",
   "description": "Lola runs across the square.",
+  "analysis": "Lola is tiny in the gap between the concert hall and the tower. The buildings stay perfectly legible while she races past, making her haste seem peculiarly hers alone.",
+  "credits": {
+    "cinematography": [
+      "Frank Griebe"
+    ],
+    "production": [
+      "Arte",
+      "Westdeutscher Rundfunk",
+      "X-Filme Creative Pool"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q468697"
+    ]
+  },
   "hint": "Place the tiny runner between the concert hall and the domed tower.",
   "source": "https://movieloci.com/3404-Run-Lola-Run#snapshot-44995",
   "still": {

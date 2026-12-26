@@ -9,6 +9,18 @@
   "lon": 15.280534,
   "scene": "The funeral procession",
   "description": "Faust watches a funeral procession.",
+  "analysis": "We have to look past a figure to see the procession at the gate. The obstruction makes us conscious of watching a funeral from the sidelines, sharing Faust’s position outside the gathering.",
+  "credits": {
+    "cinematography": [
+      "Bruno Delbonnel"
+    ],
+    "production": [
+      "Proline Film"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q541354"
+    ]
+  },
   "hint": "Look past a figure toward the courtyard gate.",
   "source": "https://movieloci.com/2452-Faust#snapshot-28976",
   "still": {

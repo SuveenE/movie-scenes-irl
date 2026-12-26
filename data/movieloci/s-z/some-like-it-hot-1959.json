@@ -9,6 +9,19 @@
   "lon": -117.179926,
   "scene": "Meeting the millionaire",
   "description": "Sugar meets Joe in his wealthy disguise on the beach.",
+  "analysis": "The hotel turret is easy to recognize over the pair on the beach. Keeping that expensive resort in view lends Joe’s performance of wealth a wonderfully convenient piece of supporting evidence.",
+  "credits": {
+    "cinematography": [
+      "Charles Lang"
+    ],
+    "production": [
+      "The Mirisch Company",
+      "United Artists"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q190086"
+    ]
+  },
   "hint": "Place two people against the hotel with its turret on the left.",
   "source": "https://movieloci.com/2982-Some-Like-It-Hot#snapshot-35572",
   "still": {

@@ -9,6 +9,19 @@
   "lon": -3.361755,
   "scene": "Back in Scotland",
   "description": "Renton returns to Scotland.",
+  "analysis": "Travellers with bags pass in front of the large letters spelling out Edinburgh. Renton comes home to a city presenting itself in the outsized lettering of a tourist welcome.",
+  "credits": {
+    "cinematography": [
+      "Anthony Dod Mantle"
+    ],
+    "production": [
+      "Miramax",
+      "TriStar Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23758755"
+    ]
+  },
   "hint": "From the public forecourt, frame walkers beside the large city lettering.",
   "source": "https://movieloci.com/4852-T2-Trainspotting#snapshot-64120",
   "still": {

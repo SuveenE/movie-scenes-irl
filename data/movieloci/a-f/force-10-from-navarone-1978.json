@@ -9,6 +9,18 @@
   "lon": 19.281349,
   "scene": "Surveying the bridge",
   "description": "Mallory and Barnsby study the bridge across the gorge.",
+  "analysis": "The men stand well to one side of the arches, giving us the same opportunity they have to study the span. Their small size makes the task posed by the bridge immediately apparent.",
+  "credits": {
+    "cinematography": [
+      "Christopher Challis"
+    ],
+    "production": [
+      "Columbia Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q572736"
+    ]
+  },
   "hint": "From a safe lookout, place the figures left of the arches.",
   "source": "https://movieloci.com/2513-Force-10-from-Navarone#snapshot-29791",
   "still": {

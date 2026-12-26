@@ -9,6 +9,18 @@
   "lon": 0.206616,
   "scene": "Two silhouettes by the sea",
   "description": "The couple stand against the light with the arch and needle of Étretat on the left.",
+  "analysis": "Against the light, the couple become two distinct outlines beside the distant arch and needle. Their closeness is easy to read even at a distance where facial expressions would be lost.",
+  "credits": {
+    "cinematography": [
+      "Nicolas Bolduc"
+    ],
+    "production": [
+      "Les Films du Kiosque"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q27477640"
+    ]
+  },
   "hint": "Stay well inside the marked path. Expose for the sky and put the pair just to the right of the distant arch.",
   "source": "https://movieloci.com/5816-Monsieur-amp-Madame-Adelman#snapshot-80099",
   "still": {

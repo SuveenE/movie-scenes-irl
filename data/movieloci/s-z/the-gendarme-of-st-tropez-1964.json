@@ -9,6 +9,20 @@
   "lon": 6.640937,
   "scene": "Home from the market",
   "description": "Cruchot and Nicole return from the market along the sea wall.",
+  "analysis": "The sea wall guides us from one edge toward the walkers at a bright corner. Their return from the market takes on the unhurried rhythm of a stroll along the shore.",
+  "credits": {
+    "cinematography": [
+      "Marc Fossard"
+    ],
+    "production": [
+      "Société nouvelle de cinématographie",
+      "Franca Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q117464",
+      "https://fr.wikipedia.org/wiki/Le_Gendarme_de_Saint-Tropez"
+    ]
+  },
   "hint": "Place the walkers against the sunlit corner and let the wall lead in from the left.",
   "source": "https://movieloci.com/6-The-Gendarme-of-St-Tropez#snapshot-19735",
   "still": {

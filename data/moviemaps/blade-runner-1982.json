@@ -9,6 +9,20 @@
   "lon": -118.247861,
   "scene": "The Bradbury at night",
   "description": "The city crowds in on the dimly lit Bradbury Building.",
+  "analysis": "Only scattered lights separate the dim Bradbury Building from the surrounding street at night. Having to search among so many upright façades makes this part of the city feel particularly dense.",
+  "credits": {
+    "cinematography": [
+      "Jordan Cronenweth"
+    ],
+    "production": [
+      "Tandem Productions",
+      "The Ladd Company",
+      "Warner Bros. Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q184843"
+    ]
+  },
   "hint": "From the sidewalk, look along the street after dark. Keep the buildings upright and expose for the lights.",
   "source": "https://moviemaps.org/movies/2h#9q",
   "still": {

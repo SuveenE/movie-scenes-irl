@@ -9,6 +9,20 @@
   "lon": 2.17436,
   "scene": "A first look at Gaudí",
   "description": "Vicky and Cristina take in the soaring pierced towers of the Sagrada Família.",
+  "analysis": "Bits of sky remain visible through the openings in the towers. Looking up so close to the stonework gives two quite different impressions at once, enormous height and surprising delicacy.",
+  "credits": {
+    "cinematography": [
+      "Javier Aguirresarobe"
+    ],
+    "production": [
+      "Mediapro",
+      "The Weinstein Company",
+      "Wild Bunch"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q212123"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2016/09/vicky-cristina-barcelona-2008.html",
   "hint": "From the park facing the Nativity façade, step toward the basilica until the nearest spires fill most of the sky. Tilt up to exaggerate their height.",
   "still": {

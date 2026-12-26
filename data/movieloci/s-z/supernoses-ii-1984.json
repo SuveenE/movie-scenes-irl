@@ -9,6 +9,20 @@
   "lon": 14.041953,
   "scene": "The motorcycle outing",
   "description": "The group starts its motorcycle outing.",
+  "analysis": "The hotel corner marks a turn in the street behind the motorcycles. Seeing the riders gathered against that fixed landmark gives their outing a clear point of departure.",
+  "credits": {
+    "cinematography": [
+      "Franz Xaver Lederle"
+    ],
+    "production": [
+      "Lisa Film GmbH",
+      "K. S. Film Karl Spiehs"
+    ],
+    "sources": [
+      "https://www.filmportal.de/film/zwei-nasen-tanken-super-die-supernasen-ii_9af0044f70364e0ca837fa163dbd3b0e",
+      "https://www.filmdienst.de/film/details/7550/zwei-nasen-tanken-super-die-supernasen-ii"
+    ]
+  },
   "hint": "Place the corner hotel behind the riders from the footpath.",
   "source": "https://movieloci.com/4168-Supernoses-II#snapshot-54148",
   "still": {

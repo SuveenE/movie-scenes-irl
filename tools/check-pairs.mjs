@@ -26,6 +26,7 @@ async function loadGuide(page, scene, requests) {
   if (!film || !photo || film === photo) throw new Error('Expected two distinct image references')
   const reference = page.locator('.pair-film[aria-busy=false] canvas.on-screen')
   await reference.waitFor()
+  if (await page.locator('.reading p').textContent() !== scene.analysis) throw new Error('Wrong shot analysis')
   const [w, h] = await reference.evaluate(canvas => [canvas.width, canvas.height])
   if (w < 120 || w > 720 || h < 60) throw new Error(`Unexpected reference size ${w}×${h}`)
   const source = new URL(film, base).href.split('#')[0]

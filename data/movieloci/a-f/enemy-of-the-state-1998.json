@@ -9,6 +9,19 @@
   "lon": -77.016435,
   "scene": "Traffic near the Capitol",
   "description": "Cars stream along the avenue with the Capitol beyond.",
+  "analysis": "The distant dome holds its position above a shifting stream of cars. That difference in scale makes it easy to recognize the seat of government and difficult to keep track of any one vehicle.",
+  "credits": {
+    "cinematography": [
+      "Dan Mindel"
+    ],
+    "production": [
+      "Scott Free Productions",
+      "Touchstone Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q177930"
+    ]
+  },
   "hint": "From the sidewalk, align the distant dome above the traffic.",
   "source": "https://movieloci.com/2797-Enemy-of-the-State#snapshot-33475",
   "still": {

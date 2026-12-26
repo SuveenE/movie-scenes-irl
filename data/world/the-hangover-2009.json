@@ -9,6 +9,18 @@
   "lon": -115.1745,
   "scene": "A night at Caesars Palace",
   "description": "A limousine passes under the illuminated canopy of the Las Vegas hotel where the friends stay.",
+  "analysis": "The headlights low on the right meet a much broader spread of light from the canopy above. Even a limousine looks modest on arrival at a hotel that can stage a welcome on this scale.",
+  "credits": {
+    "cinematography": [
+      "Lawrence Sher"
+    ],
+    "production": [
+      "Legendary Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q219315"
+    ]
+  },
   "source": "https://metatake.net/film/locations/the-hangover-2009",
   "imdb": "tt1119646",
   "metatake": "the-hangover-2009",

@@ -9,6 +9,19 @@
   "lon": -71.202832,
   "scene": "Closing in on Frank",
   "description": "Hanratty approaches Frank’s hideout in a supposed French village.",
+  "analysis": "The illuminated church door draws attention away from Hanratty’s profile for a moment. Our eyes travel across the intervening space much as his might while he considers his approach.",
+  "credits": {
+    "cinematography": [
+      "Janusz Kamiński"
+    ],
+    "production": [
+      "Amblin Entertainment",
+      "DreamWorks"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q208108"
+    ]
+  },
   "hint": "Place a profile left of the illuminated church door.",
   "source": "https://movieloci.com/2642-Catch-Me-If-You-Can#snapshot-31193",
   "still": {

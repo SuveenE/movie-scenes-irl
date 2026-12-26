@@ -9,6 +9,20 @@
   "lon": -118.250539,
   "scene": "At the traffic light",
   "description": "Butch spots Marsellus crossing at the light.",
+  "analysis": "Marsellus crosses the street cradling a carton of drinks against his chest. The narrow strip of dashboard below him puts us right beside Butch for an encounter neither man saw coming.",
+  "credits": {
+    "cinematography": [
+      "Andrzej Sekuła"
+    ],
+    "production": [
+      "A Band Apart",
+      "Jersey Films",
+      "Miramax"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q104123"
+    ]
+  },
   "hint": "From the sidewalk, keep the crosswalk horizontal below the figure.",
   "source": "https://movieloci.com/1238-Pulp-Fiction#snapshot-13624",
   "still": {

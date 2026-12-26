@@ -9,6 +9,19 @@
   "lon": 12.7075408,
   "scene": "Chess with Death",
   "description": "On the rocky shore, a knight returning from the Crusades challenges Death to a game of chess.",
+  "analysis": "The gap between the players opens onto a stretch of water with little to interrupt the view. Against that emptiness, the small chessboard takes on enormous importance as the one thing both figures can reach.",
+  "credits": {
+    "cinematography": [
+      "Gunnar Fischer"
+    ],
+    "production": [
+      "Svensk Filmindustri"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q217189",
+      "https://www.ingmarbergman.se/en/production/seventh-seal"
+    ]
+  },
   "source": "https://metatake.net/film/locations/the-seventh-seal-1957",
   "imdb": "tt0050976",
   "metatake": "the-seventh-seal-1957",

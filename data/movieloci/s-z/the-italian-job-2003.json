@@ -9,6 +9,19 @@
   "lon": 12.338056,
   "scene": "A call home",
   "description": "John calls his daughter in the square.",
+  "analysis": "Pigeons occupy the space nearest us, leaving the basilica visible off to one side. The familiar bustle of the square keeps John’s call to his daughter feeling casual amid extraordinary surroundings.",
+  "credits": {
+    "cinematography": [
+      "Wally Pfister"
+    ],
+    "production": [
+      "Donald De Line",
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q648312"
+    ]
+  },
   "hint": "Place the basilica on the right behind the pigeons.",
   "source": "https://movieloci.com/1942-The-Italian-Job#snapshot-22131",
   "still": {

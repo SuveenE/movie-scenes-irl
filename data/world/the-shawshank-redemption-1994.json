@@ -9,6 +9,18 @@
   "lon": -82.502481,
   "scene": "Arrival at Shawshank",
   "description": "The prison gates and stone towers greet Andy Dufresne as the new inmates arrive at Shawshank.",
+  "analysis": "Trees on both sides of the drive draw our gaze along the route of the bus. At the end of that inviting approach, two stone towers narrow the view to a single prison entrance.",
+  "credits": {
+    "cinematography": [
+      "Roger Deakins"
+    ],
+    "production": [
+      "Columbia Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q172241"
+    ]
+  },
   "source": "https://metatake.net/film/locations/the-shawshank-redemption-1994",
   "imdb": "tt0111161",
   "metatake": "the-shawshank-redemption-1994",

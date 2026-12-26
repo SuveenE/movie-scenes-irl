@@ -9,6 +9,18 @@
   "lon": 14.430689,
   "scene": "A grand reception",
   "description": "Guests gather in the grand hall for an evening event.",
+  "analysis": "The twin staircases give equal weight to each side of the hall. A guest reaching the central landing would have the attention of the whole room, much like a performer making an entrance.",
+  "credits": {
+    "cinematography": [
+      "Jonathan Sela"
+    ],
+    "production": [
+      "20th Century Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q518863"
+    ]
+  },
   "hint": "From an open gallery, center the landing between the staircases.",
   "source": "https://movieloci.com/4327-The-Omen#snapshot-62800",
   "still": {

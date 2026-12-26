@@ -9,6 +9,19 @@
   "lon": 16.186944,
   "scene": "Lunch at Peklo",
   "description": "Horst brings Marie to the timber restaurant.",
+  "analysis": "The decorated timber gable gives this restaurant a distinctive outline from a distance. The terrace umbrellas beside it bring the eye down to the scale of a table for two.",
+  "credits": {
+    "cinematography": [
+      "Jan Malíř"
+    ],
+    "production": [
+      "Total HelpArt  - T.H.A.",
+      "Česká televize"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1678575"
+    ]
+  },
   "hint": "Place the decorated gable left of the terrace umbrellas.",
   "source": "https://movieloci.com/140-Divided-We-Fall#snapshot-1315",
   "still": {

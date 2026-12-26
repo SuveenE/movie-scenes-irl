@@ -9,6 +9,18 @@
   "lon": -90.068517,
   "scene": "Alley in blue",
   "description": "A man looks up under blue light in a narrow alley.",
+  "analysis": "The tilted alley walls rob the shot of a reliable vertical. The man’s upward glance draws us beyond the blue light, toward something we can’t yet see.",
+  "credits": {
+    "cinematography": [
+      "Steve Yedlin"
+    ],
+    "production": [
+      "TriStar Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q53719"
+    ]
+  },
   "hint": "From a public sidewalk, tilt the camera clockwise and aim slightly up at a friend near a blue light.",
   "source": "https://moviemaps.org/movies/n4#2w6",
   "still": {

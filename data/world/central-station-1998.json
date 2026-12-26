@@ -9,6 +9,23 @@
   "lon": -43.1958,
   "scene": "Dora writes letters",
   "description": "Dora runs her letter-writing business among commuters at Rio's central station. A customer arrives with a boy named Josué.",
+  "analysis": "The passengers behind the woman have a whole concourse to cross while her face stays in one place. That difference in pace lets us concentrate on the private words being spoken in a very public room.",
+  "credits": {
+    "cinematography": [
+      "Walter Carvalho"
+    ],
+    "production": [
+      "VideoFilmes",
+      "Riofilme",
+      "MACT Productions",
+      "E.S.R. Films L.T.D.",
+      "Cinematográfica Superfilmes"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1054036",
+      "https://en.wikipedia.org/wiki/Central_Station_(film)"
+    ]
+  },
   "source": "https://metatake.net/film/locations/central-station-1998",
   "imdb": "tt0140888",
   "metatake": "central-station-1998",

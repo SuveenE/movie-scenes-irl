@@ -9,6 +9,19 @@
   "lon": -0.005582,
   "scene": "The streets of London",
   "description": "A crowd fills the street between stone buildings in the London sequence.",
+  "analysis": "The arch encloses a slice of skyline above the packed street. The domes help us keep our bearings even when the crowd obscures almost everything at ground level.",
+  "credits": {
+    "cinematography": [
+      "Dariusz Wolski"
+    ],
+    "production": [
+      "Jerry Bruckheimer Films",
+      "Walt Disney Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q183555"
+    ]
+  },
   "hint": "Use an arch as a frame for the domes beyond. Keep the corner of the colonnade on the right.",
   "source": "https://moviemaps.org/movies/am#6ra",
   "still": {

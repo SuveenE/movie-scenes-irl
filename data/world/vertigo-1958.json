@@ -9,6 +9,18 @@
   "lon": -122.4773,
   "scene": "Madeleine by the bay",
   "description": "Scottie follows Madeleine to the water below the southern end of the Golden Gate Bridge.",
+  "analysis": "The underside of the bridge draws the eye out across the bay above Madeleine. The difference in scale makes her look especially exposed at the water’s edge, even with such a massive structure overhead.",
+  "credits": {
+    "cinematography": [
+      "Robert Burks"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q202548"
+    ]
+  },
   "source": "https://metatake.net/film/locations/vertigo-1958",
   "imdb": "tt0052357",
   "metatake": "vertigo-1958",

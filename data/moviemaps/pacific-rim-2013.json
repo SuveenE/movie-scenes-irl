@@ -9,6 +9,19 @@
   "lon": -79.225732,
   "scene": "Returning to shore",
   "description": "Two figures emerge from the mist on an Alaskan beach filmed in Toronto.",
+  "analysis": "Mist softens the boundary between sea and sky until the two figures become the clearest measure of distance. The empty stretch beside them makes it hard to tell what else might emerge.",
+  "credits": {
+    "cinematography": [
+      "Guillermo Navarro"
+    ],
+    "production": [
+      "Legendary Pictures",
+      "Warner Bros. Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1388653"
+    ]
+  },
   "hint": "From dry sand, frame two small figures left of center and keep the horizon faint behind them.",
   "source": "https://moviemaps.org/movies/17p#5vb",
   "still": {

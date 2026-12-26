@@ -9,6 +9,19 @@
   "lon": -79.37996,
   "scene": "An aspiring superhero",
   "description": "A costumed figure looks down on the downtown street grid from a rooftop.",
+  "analysis": "From above, whole streets shrink to a pattern the costumed figure seems able to survey at once. The drop also makes a single human body look especially vulnerable.",
+  "credits": {
+    "cinematography": [
+      "Ben Davis"
+    ],
+    "production": [
+      "Marv Studios",
+      "Plan B Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2201"
+    ]
+  },
   "hint": "For a safe alternative, photograph a figure at a public observation window with the camera looking down through glass. Avoid rooftops and ledges.",
   "source": "https://moviemaps.org/movies/4w#p1",
   "still": {

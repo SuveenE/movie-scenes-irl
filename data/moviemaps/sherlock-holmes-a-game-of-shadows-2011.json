@@ -9,6 +9,19 @@
   "lon": -0.005582,
   "scene": "A London pursuit",
   "description": "A woman in a dark hat moves through a street crowded with people in period clothing.",
+  "analysis": "The dark hat gives us one distinctive shape to follow among dozens of costumed pedestrians. Looking straight down the colonnade keeps the woman visible even as the people around her crowd closer.",
+  "credits": {
+    "cinematography": [
+      "Philippe Rousselot"
+    ],
+    "production": [
+      "Silver Pictures",
+      "Village Roadshow Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q243643"
+    ]
+  },
   "hint": "Face down the colonnade and place the subject in the center at eye level. Let the pillars blur behind them.",
   "source": "https://moviemaps.org/movies/19u#6rb",
   "still": {

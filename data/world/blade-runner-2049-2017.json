@@ -9,6 +9,22 @@
   "lon": 19.0488786,
   "scene": "A casino in the desert",
   "description": "K tracks Deckard to a deserted casino in Las Vegas. The filmmakers shot the interior at the old stock exchange on Liberty Square.",
+  "analysis": "The amber light gives each arch a distinct outline while leaving the hall conspicuously empty. K supplies a measure of how many people this room once had space to hold.",
+  "credits": {
+    "cinematography": [
+      "Roger Deakins"
+    ],
+    "production": [
+      "Alcon Entertainment",
+      "Columbia Pictures",
+      "Scott Free Productions",
+      "Thunderbird Entertainment",
+      "Warner Bros. Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q21500755"
+    ]
+  },
   "source": "https://metatake.net/film/locations/blade-runner-2049-2017",
   "imdb": "tt1856101",
   "metatake": "blade-runner-2049-2017",

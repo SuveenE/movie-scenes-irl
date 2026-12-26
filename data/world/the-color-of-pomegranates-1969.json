@@ -9,6 +9,18 @@
   "lon": 44.7147,
   "scene": "The poet at the monastery",
   "description": "The stone monastery supplies the setting for tableaux from the spiritual life of the poet Sayat-Nova.",
+  "analysis": "The wall presents people, ladders and books to us on much the same flat plane. Our eyes can climb from one group to another at leisure, picking out relationships that a single close view would conceal.",
+  "credits": {
+    "cinematography": [
+      "Suren Shakhbazyan"
+    ],
+    "production": [
+      "Armenfilm"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2235380"
+    ]
+  },
   "source": "https://metatake.net/film/locations/the-color-of-pomegranates-1969",
   "imdb": "tt0063555",
   "metatake": "the-color-of-pomegranates-1969",

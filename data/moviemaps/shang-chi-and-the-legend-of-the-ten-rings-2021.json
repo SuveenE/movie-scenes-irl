@@ -9,6 +9,18 @@
   "lon": -122.410026,
   "scene": "The valet stand",
   "description": "A red car pulls up outside the hotel where Shaun works.",
+  "analysis": "From close to the pavement, the red car takes up a striking amount of space beside the grand hotel. The low view gives a routine moment in Shaun’s working day the excitement of a grand entrance.",
+  "credits": {
+    "cinematography": [
+      "Bill Pope"
+    ],
+    "production": [
+      "Marvel Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q65768589"
+    ]
+  },
   "hint": "From the public pavement, lower the camera toward knee height. Put the car to the left and lead the eye along the paving.",
   "source": "https://moviemaps.org/movies/438#nhs",
   "still": {

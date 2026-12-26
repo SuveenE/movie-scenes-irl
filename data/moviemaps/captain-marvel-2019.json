@@ -9,6 +9,18 @@
   "lon": -118.245231,
   "scene": "Out of the subway",
   "description": "Vers emerges beneath the metal canopy of a Los Angeles subway entrance.",
+  "analysis": "The metal canopy spreads out from a central spine until its curved rim touches both corners. Above Vers, an ordinary subway entrance looks uncannily like a piece of a spacecraft.",
+  "credits": {
+    "cinematography": [
+      "Ben Davis"
+    ],
+    "production": [
+      "Marvel Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23781129"
+    ]
+  },
   "hint": "Stand clear of foot traffic and center the canopy’s spine, with its curved rim stretching to both corners.",
   "source": "https://moviemaps.org/movies/3jj#j4l",
   "still": {

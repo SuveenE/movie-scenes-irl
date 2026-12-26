@@ -9,6 +9,20 @@
   "lon": -0.167428,
   "scene": "Walking onto the set",
   "description": "William approaches along a shaded path beside a bright green lawn.",
+  "analysis": "The shaded trees on either side leave a bright opening behind William. His outline is easy to follow from a distance, so we have time to anticipate his arrival.",
+  "credits": {
+    "cinematography": [
+      "Michael Coulter"
+    ],
+    "production": [
+      "Notting HIll Pictures",
+      "PolyGram Filmed Entertainment",
+      "Working Title Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q200672"
+    ]
+  },
   "hint": "On a public path, use trees to frame both sides and place the walker against the light beyond.",
   "source": "https://moviemaps.org/movies/u#awo",
   "still": {

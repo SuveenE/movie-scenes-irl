@@ -9,6 +9,20 @@
   "lon": 15.057829,
   "scene": "The festival",
   "description": "A Ferris wheel lights up the night beside the town hall as Liberec stands in for Prague.",
+  "analysis": "The Ferris wheel traces a circle of light beside the pointed spire of the town hall. Those distinct silhouettes let the carnival take over the night without obscuring the old square.",
+  "credits": {
+    "cinematography": [
+      "Matthew J. Lloyd"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Marvel Studios",
+      "Sony Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q27985819"
+    ]
+  },
   "hint": "From the square, put the town hall just left of center with the spire clear of the roofline. The carnival lights belong to the film.",
   "source": "https://movieloci.com/10975-Spider-Man-Far-from-Home#snapshot-133106",
   "still": {

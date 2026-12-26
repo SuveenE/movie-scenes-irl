@@ -9,6 +9,19 @@
   "lon": -0.113398,
   "scene": "Outside the courts",
   "description": "A crowd gathers by the Gothic entrance of the Royal Courts of Justice.",
+  "analysis": "The Gothic arch draws the crowd toward one side of the view, with a streetlamp marking the other. From across the road we can see public interest spilling out onto the pavement.",
+  "credits": {
+    "cinematography": [
+      "Stuart Dryburgh"
+    ],
+    "production": [
+      "StudioCanal",
+      "Working Title Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q752313"
+    ]
+  },
   "hint": "From the opposite pavement, put the main arch left of center and keep a streetlamp near the right edge.",
   "source": "https://moviemaps.org/movies/q#2o",
   "still": {

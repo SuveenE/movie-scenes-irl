@@ -9,6 +9,19 @@
   "lon": 2.332134,
   "scene": "The Paris overture",
   "description": "The opera house appears in the introduction to Paris.",
+  "analysis": "Matching flashes of gold on either side of the roof bring the eye back to the center. The opera house makes a suitably theatrical first impression of the city.",
+  "credits": {
+    "cinematography": [
+      "Alfred Gilks",
+      "John Alton"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q747570"
+    ]
+  },
   "hint": "Center the roof between the two gilded statues.",
   "source": "https://movieloci.com/2555-An-American-in-Paris#snapshot-30560",
   "still": {

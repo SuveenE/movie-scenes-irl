@@ -9,6 +9,20 @@
   "lon": 72.8355,
   "scene": "Dancing at the terminus",
   "description": "Jamal and Latika lead a dance on the station platform during the end credits.",
+  "analysis": "Two stationary trains leave a long strip of platform open between them. Movement belongs to Jamal and Latika for once, a satisfying reversal in a place where people usually stand around waiting for something to depart.",
+  "credits": {
+    "cinematography": [
+      "Anthony Dod Mantle"
+    ],
+    "production": [
+      "CPL Productions",
+      "Film4 Productions",
+      "Pathé"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q125076"
+    ]
+  },
   "source": "https://metatake.net/film/locations/slumdog-millionaire-2008",
   "imdb": "tt1010048",
   "metatake": "slumdog-millionaire-2008",

@@ -9,6 +9,18 @@
   "lon": -79.937907,
   "scene": "An evening at the movies",
   "description": "The lit marquee hangs over a pair of figures outside the cinema.",
+  "analysis": "The marquee is big enough to shelter both figures in a single pool of light. Even seen from across the street, they look like a pair beneath that enormous sign.",
+  "credits": {
+    "cinematography": [
+      "Robert Fraisse"
+    ],
+    "production": [
+      "New Line Cinema"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q223374"
+    ]
+  },
   "hint": "From the opposite sidewalk, keep the illuminated sign across the top half and leave room for people below.",
   "source": "https://moviemaps.org/movies/36#c5",
   "still": {

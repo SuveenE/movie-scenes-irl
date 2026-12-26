@@ -9,6 +9,20 @@
   "lon": 14.314139,
   "scene": "The run across the bridge",
   "description": "Marcel runs toward the camera under the steel trusses.",
+  "analysis": "Steel crossbars repeat above Marcel, each one wider than the last as he comes toward us. With the rails hemming him in on either side, running straight ahead seems his only option.",
+  "credits": {
+    "cinematography": [
+      "M.I. Littin-Menz"
+    ],
+    "production": [
+      "Bliss Media",
+      "Ingenious Media"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q60737594",
+      "https://en.wikipedia.org/wiki/Resistance_(2020_film)"
+    ]
+  },
   "hint": "Where pedestrian access is open, center the overhead crossbars and place your subject at the point where the rails converge.",
   "source": "https://movieloci.com/7302-Resistance#snapshot-104873",
   "still": {

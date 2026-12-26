@@ -9,6 +9,19 @@
   "lon": 15.412778,
   "scene": "A tavern argument",
   "description": "William’s companions argue in a medieval tavern.",
+  "analysis": "From table height the faces share a low band of space beneath the broad stone vault. That proximity lets us follow the argument from one companion to the next as fellow diners might.",
+  "credits": {
+    "cinematography": [
+      "Richard Greatrex"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Escape Artists"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q114076"
+    ]
+  },
   "hint": "Frame a group at table height beneath the stone vault.",
   "source": "https://movieloci.com/2107-A-Knight-s-Tale#snapshot-24613",
   "still": {

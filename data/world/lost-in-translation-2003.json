@@ -9,6 +9,19 @@
   "lon": 139.6905,
   "scene": "A drink above Shinjuku",
   "description": "Bob and Charlotte meet in the New York Bar high above Tokyo. Windows behind the bar reveal the skyline.",
+  "analysis": "Behind the two people at the bar, the windows reduce a whole city to points of light. The counter gives Bob and Charlotte a small space to share while the rest of Tokyo seems impossibly far away.",
+  "credits": {
+    "cinematography": [
+      "Lance Acord"
+    ],
+    "production": [
+      "American Zoetrope",
+      "Tohokushinsha Film"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q107270"
+    ]
+  },
   "source": "https://metatake.net/film/locations/lost-in-translation-2003",
   "imdb": "tt0335266",
   "metatake": "lost-in-translation-2003",

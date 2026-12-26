@@ -9,6 +9,19 @@
   "lon": -73.977229,
   "scene": "Above the commuters",
   "description": "Agnes arrives in New York as a high view takes in the crowd on the main concourse.",
+  "analysis": "From above, the clock stays fixed while paths through the crowd cross and diverge below it. A new arrival like Agnes can disappear into that pattern almost immediately.",
+  "credits": {
+    "cinematography": [
+      "Chris Norr"
+    ],
+    "production": [
+      "Big Beach"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q47486520",
+      "https://en.wikipedia.org/wiki/Puzzle_(2018_film)"
+    ]
+  },
   "hint": "From an open balcony, aim down past the central clock. Leave the entire lower half to the moving crowd.",
   "source": "https://movieloci.com/5817-Puzzle#snapshot-80185",
   "still": {

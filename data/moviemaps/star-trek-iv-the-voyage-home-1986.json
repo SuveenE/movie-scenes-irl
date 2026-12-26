@@ -9,6 +9,18 @@
   "lon": -118.31588,
   "scene": "On Vulcan",
   "description": "A tiny silhouette stands against the rising ridge of Vulcan.",
+  "analysis": "A single dark figure gives the slanting ridge a human scale. Following that steep diagonal across the sky suggests just how much ground lies beyond the tiny patch the figure occupies.",
+  "credits": {
+    "cinematography": [
+      "Donald Peterman"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q471842"
+    ]
+  },
   "hint": "Shoot from a marked trail below the ridge. Let the sloping rock cut diagonally across the sky.",
   "source": "https://moviemaps.org/movies/3eh#f8y",
   "still": {

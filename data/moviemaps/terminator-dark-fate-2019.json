@@ -9,6 +9,21 @@
   "lon": -6.685834,
   "scene": "Over the dam",
   "description": "A line of lights traces the top of the dam across a dark gorge.",
+  "analysis": "The lights trace a remarkably thin line from one side of the gorge to the other. With so little detail visible below them, the eye has to imagine the drop.",
+  "credits": {
+    "cinematography": [
+      "Ken Seng"
+    ],
+    "production": [
+      "Lightstorm Entertainment",
+      "Paramount Pictures",
+      "Skydance Media",
+      "Tencent Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q39072454"
+    ]
+  },
   "hint": "From a signed public overlook, frame the waterworks between the two walls of the gorge in daylight.",
   "source": "https://moviemaps.org/movies/4er#n3z",
   "still": {

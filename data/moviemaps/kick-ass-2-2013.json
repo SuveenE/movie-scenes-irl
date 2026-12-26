@@ -9,6 +9,21 @@
   "lon": -79.38023,
   "scene": "At the subway stop",
   "description": "The costumed group stands among pillars at a New York stop filmed in Toronto.",
+  "analysis": "Patches of shadow around the pillars give the costumes a clear outline. The narrow gap brings the group together visually, like a team posing for a portrait in the middle of the city.",
+  "credits": {
+    "cinematography": [
+      "Tim Maurice-Jones"
+    ],
+    "production": [
+      "Marv Studios",
+      "Matthew Vaughn",
+      "Plan B Entertainment",
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1758468"
+    ]
+  },
   "hint": "Use a public covered walkway and frame the group between columns, leaving the edges in shadow.",
   "source": "https://moviemaps.org/movies/175#5to",
   "still": {

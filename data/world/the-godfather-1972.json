@@ -9,6 +9,19 @@
   "lon": 15.3396898,
   "scene": "Michael arrives at Bar Vitelli",
   "description": "Michael and his companions arrive at the bar in Savoca. The owner turns out to be the father of the woman Michael hopes to meet.",
+  "analysis": "The low awning puts a ceiling just above the arriving group, with plants closing in on either side. That snug arrangement gives the men very little space to keep their distance on the way into the bar.",
+  "credits": {
+    "cinematography": [
+      "Gordon Willis"
+    ],
+    "production": [
+      "Alfran Productions",
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q47703"
+    ]
+  },
   "source": "https://metatake.net/film/locations/the-godfather-1972",
   "imdb": "tt0068646",
   "metatake": "the-godfather-1972",

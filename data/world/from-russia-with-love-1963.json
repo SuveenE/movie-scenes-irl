@@ -9,6 +9,18 @@
   "lon": 28.9779,
   "scene": "Beneath the consulate",
   "description": "Bond and Kerim Bey travel by boat between the columns beneath Istanbul to spy on the Soviet consulate.",
+  "analysis": "Each pair of pillars offers a way forward for the boat and hides the water on either side. The very regularity of the rows makes it difficult to tell how far the two men have traveled underground.",
+  "credits": {
+    "cinematography": [
+      "Ted Moore"
+    ],
+    "production": [
+      "Eon Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q106571"
+    ]
+  },
   "source": "https://metatake.net/film/locations/from-russia-with-love-1963",
   "imdb": "tt0057076",
   "metatake": "from-russia-with-love-1963",

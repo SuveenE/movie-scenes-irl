@@ -9,6 +9,19 @@
   "lon": -115.174108,
   "scene": "Stark and his entourage",
   "description": "Tony Stark and his bodyguards head to the car.",
+  "analysis": "The statues stand out against the night on either side of Tony and his guards. Even the short trip to a car takes on the proportions of a public appearance.",
+  "credits": {
+    "cinematography": [
+      "Matthew Libatique"
+    ],
+    "production": [
+      "Marvel Studios",
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q192724"
+    ]
+  },
   "hint": "Place the group between the illuminated statues at night.",
   "source": "https://movieloci.com/2834-Iron-Man#snapshot-34028",
   "still": {

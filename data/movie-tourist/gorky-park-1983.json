@@ -9,6 +9,20 @@
   "lon": 18.06172,
   "scene": "Renko’s hotel",
   "description": "A dark car passes under the lights of the Sheraton during Renko’s stay in Stockholm.",
+  "analysis": "Against the bright hotel entrance, the passing car reads as a dark shape before we can pick out details. The contrast makes a routine arrival feel like something observed from a distance.",
+  "credits": {
+    "cinematography": [
+      "Ralf D. Bode"
+    ],
+    "production": [
+      "Kock/Kirkwood Productions",
+      "Eagle Associates"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q594307",
+      "https://en.wikipedia.org/wiki/Gorky_Park_(film)"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2023/07/gorky-park-1983.html",
   "hint": "Face the entrance from across the street. Center the canopy lettering above the doors and use a passing car to fill the lower edge.",
   "still": {

@@ -9,6 +9,19 @@
   "lon": 2.333429,
   "scene": "A diversion at the Louvre",
   "description": "Sophie tricks the police tracking Langdon near the Louvre.",
+  "analysis": "The retreating line of the street carries our gaze straight toward the palace. That obvious path for the eye is especially effective in a scene about misleading someone following a trail.",
+  "credits": {
+    "cinematography": [
+      "Salvatore Totino"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Imagine Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q160560"
+    ]
+  },
   "hint": "From the pavement, align the palace behind the receding street.",
   "source": "https://movieloci.com/713-The-Da-Vinci-Code#snapshot-7553",
   "still": {

@@ -9,6 +9,22 @@
   "lon": 103.8155,
   "scene": "Under the arches of Henderson Waves",
   "description": "Silas pauses beneath the blue glow of the footbridge. The timber ribs curve overhead and repeat in the distance.",
+  "analysis": "The blue arch curves over Silas like a shelter. Its repetition farther along the bridge makes his solitude more conspicuous, since there’s room under the next arch for someone else.",
+  "credits": {
+    "cinematography": [
+      "John Guleserian"
+    ],
+    "production": [
+      "Route One Films",
+      "Scott Free Productions",
+      "Freedom Media",
+      "Infinite Frameworks Studio"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18015682",
+      "https://en.wikipedia.org/wiki/Equals_(film)"
+    ]
+  },
   "source": "https://popspoken.com/arts/2016/06/unequalled-experience-singapore-welcomes-sci-fi-romance-equals",
   "reference": "https://mothership.sg/2016/05/marina-barrage-henderson-waves-feature-in-equals-movie-starring-kristen-stewart-nicholas-hoult/",
   "imdb": "tt3289728",

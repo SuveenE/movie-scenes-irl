@@ -9,6 +9,20 @@
   "lon": 12.478653,
   "scene": "Solo checks in",
   "description": "Solo arrives at the hotel on Via del Corso.",
+  "analysis": "From across the street, the hotel canopy projects toward us at an angle. It singles out the precise spot where Solo will pass from a public thoroughfare into the hotel.",
+  "credits": {
+    "cinematography": [
+      "John Mathieson"
+    ],
+    "production": [
+      "Davis Entertainment",
+      "RatPac-Dune Entertainment",
+      "Warner Bros. Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q14488725"
+    ]
+  },
   "hint": "Angle across the street toward the entrance canopy.",
   "source": "https://movieloci.com/3641-The-Man-from-U-N-C-L-E#snapshot-44341",
   "still": {

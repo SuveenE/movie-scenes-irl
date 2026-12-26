@@ -9,6 +9,19 @@
   "lon": 13.188707,
   "scene": "Arrival at Schloss Adler",
   "description": "Rosemeyer arrives at the fictional Schloss Adler.",
+  "analysis": "The red flags and a dark procession stand out against snow on the courtyard and roofs. The approach to Schloss Adler makes it especially easy to spot anyone crossing that unbroken white ground.",
+  "credits": {
+    "cinematography": [
+      "Arthur Ibbetson"
+    ],
+    "production": [
+      "Winkast Film Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q392806",
+      "https://en.wikipedia.org/wiki/Where_Eagles_Dare"
+    ]
+  },
   "hint": "Frame the snow-covered roofs behind the courtyard.",
   "source": "https://movieloci.com/4133-Where-Eagles-Dare#snapshot-53429",
   "still": {

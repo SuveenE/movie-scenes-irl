@@ -9,6 +9,18 @@
   "lon": 14.314871,
   "scene": "The town square",
   "description": "A man in a hat crosses an open stretch of cobbles in the black-and-white town sequence.",
+  "analysis": "In black and white, the shape of a hat distinguishes the walker against the open cobbles. The expanse between him and the gabled houses leaves him looking unusually alone in town.",
+  "credits": {
+    "cinematography": [
+      "Vladimír Smutný"
+    ],
+    "production": [
+      "Česká televize"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q33101290"
+    ]
+  },
   "hint": "Stand beside the building line. Put the gables just above the middle and place a walker in the foreground on the right.",
   "source": "https://movieloci.com/6431-The-Painted-Bird#snapshot-111775",
   "still": {

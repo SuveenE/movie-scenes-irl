@@ -9,6 +9,18 @@
   "lon": -118.144481,
   "scene": "Matrix’s flight",
   "description": "The terminal establishes the destination of Matrix’s flight.",
+  "analysis": "Seen at an angle, the terminal canopy stretches well beyond its nearest supports. A brief exterior view establishes the airport and gives the eye a route to follow along the building.",
+  "credits": {
+    "cinematography": [
+      "Matthew F. Leonetti"
+    ],
+    "production": [
+      "Silver Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q744551"
+    ]
+  },
   "hint": "Where permitted, take an angled exterior view along the canopy.",
   "source": "https://movieloci.com/4300-Commando#snapshot-56709",
   "still": {

@@ -9,6 +9,19 @@
   "lon": 54.6421225,
   "scene": "The airport pursuit",
   "description": "Ethan Hunt pursues a key through the new terminal, filmed before the building opened to travelers.",
+  "analysis": "The sweep of the roof carries our gaze ahead of Ethan toward the bright sun. With so few interruptions along that curve, we can see just how much exposed ground he has to cover.",
+  "credits": {
+    "cinematography": [
+      "Fraser Taggart"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "Skydance Media"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q61876370"
+    ]
+  },
   "source": "https://metatake.net/film/locations/mission-impossible-dead-reckoning-part-one-2023",
   "imdb": "tt9603212",
   "metatake": "mission-impossible-dead-reckoning-part-one-2023",

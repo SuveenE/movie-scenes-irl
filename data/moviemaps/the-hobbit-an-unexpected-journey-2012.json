@@ -9,6 +9,21 @@
   "lon": 175.680272,
   "scene": "The hill above Hobbiton",
   "description": "The round doors of Hobbiton climb a grassy hill crowned by a tree.",
+  "analysis": "The round doors repeat at different heights, drawing the eye from one home to the next. The single tree above them gives the whole village a shared point of reference.",
+  "credits": {
+    "cinematography": [
+      "Andrew Lesnie"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer",
+      "New Line Cinema",
+      "Warner Bros. Entertainment",
+      "WingNut Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q80379"
+    ]
+  },
   "hint": "On the guided path, frame the whole hillside between two trees. Keep the hilltop tree above the center.",
   "source": "https://moviemaps.org/movies/a4#1ae",
   "still": {

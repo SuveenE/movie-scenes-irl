@@ -9,6 +9,18 @@
   "lon": 2.323493,
   "scene": "Steam over the tracks",
   "description": "Steam rises in front of the train sheds as the visitors reach Paris.",
+  "analysis": "The tracks draw together beneath a succession of peaked roofs. Steam softens those precise lines, giving the first glimpse of Paris the fleeting quality of a view from a train.",
+  "credits": {
+    "cinematography": [
+      "Christian Matras"
+    ],
+    "production": [
+      "United Artists"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q634809"
+    ]
+  },
   "hint": "From the public bridge, look toward the station and align the roof peaks across the upper third. Keep the converging tracks below.",
   "source": "https://movieloci.com/7336-Paris-Blues#snapshot-100318",
   "still": {

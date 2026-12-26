@@ -9,6 +9,19 @@
   "lon": 2.34775,
   "scene": "A ride past the cinema",
   "description": "The gleaming corner marquee of the Grand Rex appears during a shared ride from prison.",
+  "analysis": "The marquee’s two bright edges meet in a point that seems to project into the street. Seen from below during the ride, the cinema briefly commands the whole corner.",
+  "credits": {
+    "cinematography": [
+      "Jean Collomb"
+    ],
+    "production": [
+      "Les Films 13",
+      "Rizzoli Film"
+    ],
+    "sources": [
+      "https://www.cinematheque.fr/film/la-bonne-annee-57973"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2025/07/happy-new-year-1973.html",
   "hint": "From the opposite pavement, aim up at the corner. Put the tip of the marquee in the center and keep the two sloping sides even.",
   "still": {

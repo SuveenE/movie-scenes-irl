@@ -9,6 +9,18 @@
   "lon": -0.140998,
   "scene": "The military parade",
   "description": "Spectators gather for a military parade.",
+  "analysis": "The spectators fill the space closest to us, putting us among the people waiting for the parade. The gates remain visible above their heads, marking the limit of public access.",
+  "credits": {
+    "cinematography": [
+      "Donald McAlpine"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q855222"
+    ]
+  },
   "hint": "Place the gates high behind the spectators.",
   "source": "https://movieloci.com/3878-Patriot-Games#snapshot-48827",
   "still": {

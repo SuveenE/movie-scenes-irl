@@ -9,6 +9,21 @@
   "lon": -121.937454,
   "scene": "Cyberdyne headquarters",
   "description": "The office block becomes Cyberdyne headquarters.",
+  "analysis": "Thin lines of blue light wrap around the projecting corner above the Cyberdyne sign. Their electric glow gives an ordinary office building the appearance of a piece of its own technology.",
+  "credits": {
+    "cinematography": [
+      "Adam Greenberg"
+    ],
+    "production": [
+      "Carolco Pictures",
+      "Lightstorm Entertainment",
+      "Pacific Western Productions",
+      "StudioCanal"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q170564"
+    ]
+  },
   "hint": "From the public sidewalk, aim up at the projecting corner.",
   "source": "https://movieloci.com/2300-Terminator-2-Judgment-Day#snapshot-98508",
   "still": {

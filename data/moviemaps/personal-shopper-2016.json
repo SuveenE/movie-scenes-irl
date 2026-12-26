@@ -9,6 +9,26 @@
   "lon": -0.125819,
   "scene": "Passing St Pancras",
   "description": "Traffic moves along the brick side of the station.",
+  "analysis": "Each brick arch repeats a little smaller down the street. The passing traffic gives that long perspective a sense of speed, especially where the cab crosses the nearest stretch of wall.",
+  "credits": {
+    "cinematography": [
+      "Yorick Le Saux"
+    ],
+    "production": [
+      "CG Cinéma",
+      "Vortex Sutra",
+      "Detailfilm",
+      "Sirena Film",
+      "Arte France Cinéma",
+      "Arte Deutschland/WDR",
+      "Canal+",
+      "Ciné+"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23823461",
+      "https://en.wikipedia.org/wiki/Personal_Shopper"
+    ]
+  },
   "hint": "From the pavement, aim along the building with its arches on the left. Leave room for a black cab below.",
   "source": "https://moviemaps.org/movies/393#fz5",
   "still": {

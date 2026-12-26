@@ -9,6 +9,18 @@
   "lon": 79.8619,
   "scene": "The hospital by the sea",
   "description": "Shears recovers from his escape at a military hospital overlooking the coast. Mount Lavinia Hotel really did serve as a hospital during the Second World War.",
+  "analysis": "A leaning palm breaks the long horizontal sweep of the beach. Shears passes this near landmark while the distant hotel seems almost stationary, giving the walk a leisurely pace.",
+  "credits": {
+    "cinematography": [
+      "Jack Hildyard"
+    ],
+    "production": [
+      "Horizon Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q188718"
+    ]
+  },
   "source": "https://www.movie-locations.com/movies/b/Bridge-On-The-River-Kwai.php",
   "shot": "https://tokyofox.net/2017/07/17/sri-lanka-2017-pt-vi-the-bridge-on-the-river-kwai-filming-locations/",
   "cue": { "time": "01:14", "source": "https://tokyofox.net/2017/07/17/sri-lanka-2017-pt-vi-the-bridge-on-the-river-kwai-filming-locations/" },

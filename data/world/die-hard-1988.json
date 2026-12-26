@@ -9,6 +9,19 @@
   "lon": -118.4144,
   "scene": "Christmas at Nakatomi Plaza",
   "description": "The office tower in Century City becomes the headquarters where John McClane attends a Christmas party gone wrong.",
+  "analysis": "The evening light gives the office tower a golden glow while traffic passes below. Seeing both in one view makes it easy to imagine everyone going home, a deceptively peaceful start to a long night inside.",
+  "credits": {
+    "cinematography": [
+      "Jan de Bont"
+    ],
+    "production": [
+      "Gordon Company",
+      "Silver Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q105598"
+    ]
+  },
   "source": "https://metatake.net/film/locations/die-hard-1988",
   "imdb": "tt0095016",
   "metatake": "die-hard-1988",

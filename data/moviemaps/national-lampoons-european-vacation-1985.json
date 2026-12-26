@@ -9,6 +9,18 @@
   "lon": 2.294521,
   "scene": "A Paris stop",
   "description": "The Griswolds look up at the Eiffel Tower together.",
+  "analysis": "Seeing the family from behind makes their upturned heads the starting point for our own glance. Even the first level of the tower looks enormous beside four heads in a row.",
+  "credits": {
+    "cinematography": [
+      "Robert Paynter"
+    ],
+    "production": [
+      "Warner Bros. Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1538224"
+    ]
+  },
   "hint": "Stand behind four people on the Champ de Mars. Frame their heads against the first level of the tower.",
   "source": "https://moviemaps.org/movies/3m1#k8n",
   "still": {

@@ -9,6 +9,21 @@
   "lon": 55.304832,
   "scene": "Life in Yorktown",
   "description": "The sweeping stands of a Dubai racecourse become a futuristic space station.",
+  "analysis": "The dark sweep of the roof cuts off any clear view of the sky above the supports. With little to indicate where the building ends, the stands can pass for part of a much larger station.",
+  "credits": {
+    "cinematography": [
+      "Stephen F. Windon"
+    ],
+    "production": [
+      "Bad Robot Productions",
+      "K/O Paper Products",
+      "Skydance Media",
+      "Sneaky Shark"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q15929448"
+    ]
+  },
   "hint": "On an authorized visit, place the diagonal supports at center and let the dark roof cut across the upper edge.",
   "source": "https://moviemaps.org/movies/1he#b20",
   "still": {

@@ -9,6 +9,19 @@
   "lon": 9.190053,
   "scene": "The fashion capital",
   "description": "Brüno arrives in the fashion capital.",
+  "analysis": "Seen from the waist up against the cathedral portals, Brüno gets the prominence usually reserved for a fashion portrait. Even this elaborate part of Milan has to compete for attention behind him.",
+  "credits": {
+    "cinematography": [
+      "Wolfgang Held"
+    ],
+    "production": [
+      "MRC",
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q926309"
+    ]
+  },
   "hint": "Frame a waist-up figure against the cathedral portals.",
   "source": "https://movieloci.com/3430-Bruno#snapshot-41587",
   "still": {

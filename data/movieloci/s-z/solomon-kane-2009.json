@@ -9,6 +9,18 @@
   "lon": 14.191512,
   "scene": "An English stronghold",
   "description": "The riverside castle stands in for England.",
+  "analysis": "A round tower emerges through the mist above the dark bank. With the near shore lost in shadow, it’s the first clear shape we can pick out in this forbidding vision of England.",
+  "credits": {
+    "cinematography": [
+      "Dan Laustsen"
+    ],
+    "production": [
+      "Davis Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1781432"
+    ]
+  },
   "hint": "Place the round tower at right above the rocky bank.",
   "source": "https://movieloci.com/4889-Solomon-Kane#snapshot-64794",
   "still": {

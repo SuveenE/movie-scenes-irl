@@ -1,3 +1,4 @@
+import { checkCommentary } from './editorial.mjs'
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
@@ -82,4 +83,19 @@ test('a paired scene travels in one file and cannot override another credit', ()
   assert.throws(() => withRemoteImages([entry, { ...entry, id: 'second' }], {}, {}), /Duplicate still URL/)
   assert.throws(() => catalogEntrySchema.parse({ ...entry, still: remote }))
   assert.throws(() => catalogEntrySchema.parse({ ...entry, placeView: { ...placeView, license: 'CC0' } }))
+})
+
+test('film references need distinct analysis, credit sources and separate browsing photos', () => {
+  const still = { ...remote, kind: 'frame' }
+  const good = { ...lead, still }
+  assert.doesNotThrow(() => checkCommentary([good, { ...lead, analysis: undefined }]))
+  for (const change of [{ analysis: undefined }, { analysis: lead.hint }, { credits: undefined },
+    { shot: remote.url + '#foo' }, { still: { ...still, source: 'https://example.org/raw.png' } }]) {
+    assert.throws(() => checkCommentary([{ ...good, ...change }]))
+  }
+  assert.throws(() => checkCommentary([good, { ...sample, id: 'copy' }]), /analysis/)
+  assert.throws(() => checkCommentary([good, { ...lead, id: 'other', placeView: remote }]), /preview/)
+  for (const change of [{ production: [] }, { sources: [] }, { cinematography: [' '] }, { sources: ['http://example.com'] }]) {
+    assert.throws(() => catalogEntrySchema.parse({ ...good, credits: { ...good.credits, ...change } }))
+  }
 })

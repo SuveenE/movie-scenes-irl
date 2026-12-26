@@ -9,6 +9,21 @@
   "lon": -0.090823,
   "scene": "Lights at the market",
   "description": "Festive lights stretch across the market beneath its iron roof.",
+  "analysis": "Strings of festive lights cross the long aisle at intervals below the iron roof. The glow draws attention to the shelter of the market and gives the busy passage a sense of warmth.",
+  "credits": {
+    "cinematography": [
+      "Andrew Dunn"
+    ],
+    "production": [
+      "Miramax",
+      "StudioCanal",
+      "Universal Pictures",
+      "Working Title Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q11909982"
+    ]
+  },
   "hint": "Aim along a covered aisle and keep the roof truss above the center. Let the strings of lights cross the frame.",
   "source": "https://moviemaps.org/movies/1ji#8di",
   "still": {

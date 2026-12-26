@@ -9,6 +9,21 @@
   "lon": 12.329576,
   "scene": "The hotel on the canal",
   "description": "The camera travels past the palazzi on the way to the hotel.",
+  "analysis": "The nearest palazzi slip past one edge while the more distant façades stay in view along the canal. The difference in their apparent speed makes the ride feel remarkably smooth.",
+  "credits": {
+    "cinematography": [
+      "John Seale"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "GK Films",
+      "Spyglass Media Group",
+      "StudioCanal"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q629975"
+    ]
+  },
   "hint": "From a public landing, let the façades recede from the left edge. Leave open water in the lower right and keep the verticals straight.",
   "source": "https://movieloci.com/6402-The-Tourist#snapshot-88722",
   "still": {

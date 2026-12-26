@@ -9,6 +9,18 @@
   "lon": 12.302768,
   "scene": "The train heist",
   "description": "The crew surveys an elevated rail bridge between the peaks of Vandor.",
+  "analysis": "The rail bridge draws a thin line between three immense peaks. Adding that single piece of engineering to the landscape makes the height and exposure of the crew’s target immediately apparent.",
+  "credits": {
+    "cinematography": [
+      "Bradford Young"
+    ],
+    "production": [
+      "Lucasfilm"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q27038847"
+    ]
+  },
   "hint": "From a designated overlook, zoom until the three peaks fill the width. The rail bridge was added for the film.",
   "source": "https://moviemaps.org/movies/3ft#hcr",
   "still": {

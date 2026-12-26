@@ -9,6 +9,19 @@
   "lon": 8.390862,
   "scene": "A mountain drive",
   "description": "Goldfinger drives into the mountains.",
+  "analysis": "The hotel looks unexpectedly small below the glacier. Recognizing the scale of a building in that position helps us grasp the much greater distances involved in Goldfinger’s mountain drive.",
+  "credits": {
+    "cinematography": [
+      "Ted Moore"
+    ],
+    "production": [
+      "Eon Productions",
+      "United Artists"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q106440"
+    ]
+  },
   "hint": "From a designated viewpoint, keep the hotel below the glacier.",
   "source": "https://movieloci.com/2386-Goldfinger#snapshot-28145",
   "still": {

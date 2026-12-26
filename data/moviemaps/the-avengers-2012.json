@@ -9,6 +9,19 @@
   "lon": -73.977291,
   "scene": "Above the terminal",
   "description": "Iron Man climbs past Grand Central toward Stark Tower.",
+  "analysis": "The sculptures on Grand Central’s roof mark a height that would ordinarily end a street view. Iron Man’s climb carries the eye past that familiar limit to the fictional tower above.",
+  "credits": {
+    "cinematography": [
+      "Seamus McGarvey"
+    ],
+    "production": [
+      "Marvel Studios",
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q182218"
+    ]
+  },
   "hint": "From a sidewalk, aim past the rooftop sculptures and leave room for the tower above. Stark Tower is fictional.",
   "source": "https://moviemaps.org/movies/k3#2my",
   "still": {

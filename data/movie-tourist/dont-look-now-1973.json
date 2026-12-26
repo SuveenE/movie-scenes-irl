@@ -9,6 +9,21 @@
   "lon": 12.33963,
   "scene": "John near the lagoon",
   "description": "John walks through the open square past the lamps and two columns on the waterfront.",
+  "analysis": "Each lamp and column offers a fixed point against which to measure John’s progress. The gaps between them leave him in full view for an uncomfortably long stretch of open square.",
+  "credits": {
+    "cinematography": [
+      "Anthony B. Richmond",
+      "Nicolas Roeg"
+    ],
+    "production": [
+      "Casey Productions",
+      "Eldorado Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q660245",
+      "https://en.wikipedia.org/wiki/Don't_Look_Now"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2013/11/dont-look-now-1973.html",
   "hint": "Face the lagoon with the Doge’s Palace along the left edge. Place the nearer lamp left of center and let the walker enter from the right.",
   "still": {

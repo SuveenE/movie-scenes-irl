@@ -9,6 +9,19 @@
   "lon": 12.48235,
   "scene": "Rome on foot",
   "description": "The friends explore Rome on foot.",
+  "analysis": "The stairs lead up past the friends to a pair of towers. Following that climb with our eyes gives us a little of the effort of exploring Rome on foot.",
+  "credits": {
+    "cinematography": [
+      "Tom Stern"
+    ],
+    "production": [
+      "Malpaso Productions",
+      "Warner Bros. Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q31204331"
+    ]
+  },
   "hint": "Aim up the steps with the twin towers above your subjects.",
   "source": "https://movieloci.com/5115-The-15-17-to-Paris#snapshot-68915",
   "still": {

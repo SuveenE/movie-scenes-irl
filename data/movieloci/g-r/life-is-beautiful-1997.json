@@ -9,6 +9,20 @@
   "lon": 11.884844,
   "scene": "Guido in the piazza",
   "description": "Guido strolls across the sloping piazza with a friend.",
+  "analysis": "The doorway and steps give the eye a level reference against which to notice the slope of the paving. Even a casual stroll across this square has a little physical comedy built into it.",
+  "credits": {
+    "cinematography": [
+      "Tonino Delli Colli"
+    ],
+    "production": [
+      "Cecchi Gori Group",
+      "Melampo Cinematografica",
+      "Miramax"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q19355"
+    ]
+  },
   "hint": "Center the doorway above the steps and leave paving below the pair.",
   "source": "https://movieloci.com/4-Life-Is-Beautiful#snapshot-9",
   "still": {

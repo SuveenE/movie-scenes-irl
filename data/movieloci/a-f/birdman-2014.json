@@ -9,6 +9,19 @@
   "lon": -73.985316,
   "scene": "Caught on Broadway",
   "description": "Riggan finds himself in the middle of a Broadway crowd.",
+  "analysis": "The billboards compete fiercely with Riggan for our attention. Having to pick him out among all those people and lights makes his very public predicament feel oddly lonely.",
+  "credits": {
+    "cinematography": [
+      "Emmanuel Lubezki"
+    ],
+    "production": [
+      "Searchlight Pictures",
+      "Worldview Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q13255497"
+    ]
+  },
   "hint": "Set a walking figure against the lit billboards.",
   "source": "https://movieloci.com/3164-Birdman#snapshot-37674",
   "still": {

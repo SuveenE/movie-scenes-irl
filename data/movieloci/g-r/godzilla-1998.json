@@ -9,6 +9,19 @@
   "lon": -74.010209,
   "scene": "An interrupted speech",
   "description": "Godzilla interrupts a speech in the financial district.",
+  "analysis": "Looking up from the steps makes the pediment loom over an already small crowd. The building gives us a useful idea of what usually counts as enormous on this street.",
+  "credits": {
+    "cinematography": [
+      "Ueli Steiger"
+    ],
+    "production": [
+      "Centropolis Entertainment",
+      "TriStar Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q24075"
+    ]
+  },
   "hint": "Aim up from the foot of the steps and keep the pediment above the crowd.",
   "source": "https://movieloci.com/26-Godzilla#snapshot-86163",
   "still": {

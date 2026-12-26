@@ -9,6 +9,20 @@
   "lon": -3.7095,
   "scene": "A meeting on the bench",
   "description": "María and a stranger glance at each other with the arched doorway of the square behind them.",
+  "analysis": "The arch occupies the space between the two profiles. It holds our attention exactly where their glances meet, making a small turn of the head feel like an event.",
+  "credits": {
+    "cinematography": [
+      "Ángel Luis Fernández Recuero"
+    ],
+    "production": [
+      "Compañía Iberoamericana de TV",
+      "Televisión Española"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q276734",
+      "https://en.wikipedia.org/wiki/Matador_(film)"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2016/05/matador-1986.html",
   "hint": "Photograph two seated people from behind at shoulder height. Leave a gap between their profiles and center the arch in that gap.",
   "still": {

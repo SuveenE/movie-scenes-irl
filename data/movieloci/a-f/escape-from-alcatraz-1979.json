@@ -9,6 +9,19 @@
   "lon": -122.422864,
   "scene": "The first night inside",
   "description": "Frank spends his first night in prison.",
+  "analysis": "Both sides of the corridor offer the same repeated view of cells. The eye can travel a long way down the middle without finding much evidence of a way out for Frank.",
+  "credits": {
+    "cinematography": [
+      "Bruce Surtees"
+    ],
+    "production": [
+      "Malpaso Productions",
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q496316"
+    ]
+  },
   "hint": "On the visitor route, center the corridor between the cell blocks.",
   "source": "https://movieloci.com/2665-Escape-from-Alcatraz#snapshot-31599",
   "still": {

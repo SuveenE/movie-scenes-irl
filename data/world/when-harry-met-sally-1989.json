@@ -9,6 +9,18 @@
   "lon": -73.9874,
   "scene": "Lunch on the Lower East Side",
   "description": "An argument over lunch gives Sally a chance to prove a point to Harry in front of a roomful of diners.",
+  "analysis": "The small table puts Harry and Sally within easy reach of each other. Keeping the surrounding diners in view makes us aware of exactly how many people are also within earshot as their argument escalates.",
+  "credits": {
+    "cinematography": [
+      "Barry Sonnenfeld"
+    ],
+    "production": [
+      "Columbia Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q471169"
+    ]
+  },
   "source": "https://metatake.net/film/locations/when-harry-met-sally-1989",
   "imdb": "tt0098635",
   "metatake": "when-harry-met-sally-1989",

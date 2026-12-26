@@ -9,6 +9,20 @@
   "lon": -79.610803,
   "scene": "A plan goes awry",
   "description": "Remy and Beth make a dash after their plan goes wrong.",
+  "analysis": "Remy and Beth run against a wall of horizontal stripes with their reflections on the wet paving below. The near symmetry makes the pair look like a single moving target.",
+  "credits": {
+    "cinematography": [
+      "Enrique Chediak"
+    ],
+    "production": [
+      "Relativity Media",
+      "Scott Stuber",
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1460779"
+    ]
+  },
   "hint": "Where permitted, frame two figures against the striped terminal building.",
   "source": "https://movieloci.com/3041-Repo-Men#snapshot-36457",
   "still": {

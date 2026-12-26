@@ -9,6 +9,18 @@
   "lon": 18.10586,
   "scene": "Vogler arrives in town",
   "description": "Vogler’s troupe enters a narrow town street lined with low timber buildings at Skansen.",
+  "analysis": "The row of windows carries the eye along the street until the bend cuts off the view. We get a good look at the approaching troupe while their destination remains out of sight.",
+  "credits": {
+    "cinematography": [
+      "Gunnar Fischer"
+    ],
+    "production": [
+      "SF Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1078890"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2023/08/the-magician-1958.html",
   "hint": "From a path in the old town quarter, frame the nearest row of windows on the right. Aim along the street toward the bend at the left.",
   "still": {

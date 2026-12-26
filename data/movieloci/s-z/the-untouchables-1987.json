@@ -9,6 +9,18 @@
   "lon": -87.639772,
   "scene": "Approaching the station",
   "description": "Ness and Stone approach the station.",
+  "analysis": "Repeated columns draw the eye down the length of the approach to Union Station. Doorways along the side give Ness and Stone one potential interruption after another to pass.",
+  "credits": {
+    "cinematography": [
+      "Stephen H. Burum"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q108525"
+    ]
+  },
   "hint": "Aim along the colonnade with doorways on the left.",
   "source": "https://movieloci.com/2813-The-Untouchables#snapshot-33751",
   "still": {

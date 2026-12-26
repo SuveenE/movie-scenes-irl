@@ -9,6 +9,19 @@
   "lon": 6.14908,
   "scene": "Passing under the bridge",
   "description": "Auguste crosses the wet street beneath the bridge as Valentine drives by.",
+  "analysis": "Pools of reflected light extend the lamps down across the wet road. The eye has to travel from Auguste on the left to the lights on the right to take in the passing encounter.",
+  "credits": {
+    "cinematography": [
+      "Piotr Sobociński"
+    ],
+    "production": [
+      "Canal+",
+      "France 3"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q952142"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2016/08/three-colors-red-1994.html",
   "hint": "Stay on the pavement and look along the underside of the bridge. Place the walker on the left and let the lamps and reflections fill the right.",
   "still": {

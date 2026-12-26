@@ -9,6 +9,19 @@
   "lon": 15.089428,
   "scene": "Through the archway",
   "description": "A lone figure passes beneath the vaulted entrance to the German military headquarters.",
+  "analysis": "The figure takes up so little of the symmetrical passage that the arch commands attention first. The bright courtyard then picks out the solitary traveler, giving the military entrance a forbidding scale.",
+  "credits": {
+    "cinematography": [
+      "James Friend"
+    ],
+    "production": [
+      "Amusement Park"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q108837349",
+      "https://en.wikipedia.org/wiki/All_Quiet_on_the_Western_Front_(2022_film)"
+    ]
+  },
   "hint": "Look straight down the passage from the public visitor route. Keep the arch symmetrical and expose for the courtyard at the far end.",
   "source": "https://movieloci.com/10154-All-Quiet-on-the-Western-Front#snapshot-128010",
   "still": {

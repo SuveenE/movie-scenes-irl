@@ -9,6 +9,18 @@
   "lon": 4.87041,
   "scene": "The factory gates open",
   "description": "Workers on foot and a cyclist file past the broad opening of the Lumière works.",
+  "analysis": "The off-center gate leaves room to see workers turn and disperse as they emerge. A cyclist covers that same stretch much faster, giving the flow of people a sudden change of pace.",
+  "credits": {
+    "cinematography": [
+      "Louis Lumière"
+    ],
+    "production": [
+      "Société Lumière"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8665"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2026/10/workers-leaving-lumiere-factory-1895.html",
   "hint": "Frame the preserved entrance from the front in a nearly square crop. Put the left doorpost a little right of center and let a subject walk across the foreground.",
   "still": {

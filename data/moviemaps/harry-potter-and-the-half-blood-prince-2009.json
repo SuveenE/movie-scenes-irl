@@ -9,6 +9,19 @@
   "lon": -0.098543,
   "scene": "Attack on the bridge",
   "description": "The crowd flees across the Millennium Bridge beneath a dark sky.",
+  "analysis": "The railings meet in the distance beneath the dome of Saint Paul’s. Their precise symmetry makes the confusion of the fleeing crowd especially alarming on a bridge with such a clear route across.",
+  "credits": {
+    "cinematography": [
+      "Bruno Delbonnel"
+    ],
+    "production": [
+      "Heyday Films",
+      "Warner Bros. Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q161687"
+    ]
+  },
   "hint": "From the south approach, align the railings symmetrically with the dome of St Paul’s in the distance.",
   "source": "https://moviemaps.org/movies/bd#5y3",
   "still": {

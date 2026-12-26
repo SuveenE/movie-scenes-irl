@@ -9,6 +9,23 @@
   "lon": 0.19889,
   "scene": "Cyrano at the doorway",
   "description": "Cyrano delivers part of his famous monologue on the steps of the cathedral, standing in for a Paris theater.",
+  "analysis": "The dark portal gives Cyrano a ready backdrop for his gestures. Even out on the steps, the threshold marks a stage edge and puts the viewer squarely in the audience.",
+  "credits": {
+    "cinematography": [
+      "Pierre Lhomme"
+    ],
+    "production": [
+      "Caméra One",
+      "DD Productions",
+      "Films A2",
+      "Hachette Première",
+      "UGC"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q128982",
+      "https://fr.wikipedia.org/wiki/Cyrano_de_Bergerac_(film,_1990)"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2026/10/cyrano-de-bergerac-1990.html",
   "hint": "Face the portal squarely from the plaza. Leave the dark doorway in the middle and place a figure a step below the threshold.",
   "still": {

@@ -9,6 +9,18 @@
   "lon": 7.778979,
   "scene": "Returning to Tatooine",
   "description": "Obi-Wan arrives on the flat horizon at dusk with Luke.",
+  "analysis": "The flat horizon leaves Obi-Wan’s outline exposed against the last light. Amid so much empty land, the arrival of one small figure carrying a child feels almost private.",
+  "credits": {
+    "cinematography": [
+      "David Tattersall"
+    ],
+    "production": [
+      "Lucasfilm"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q42051"
+    ]
+  },
   "hint": "From an established viewpoint, frame a figure left of center and expose for the sunset. The moisture vaporators were added for the film.",
   "source": "https://moviemaps.org/movies/18x#6n5",
   "still": {

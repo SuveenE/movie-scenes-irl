@@ -112,6 +112,9 @@ test('every mobile guide fits, loads its media, and has a working map link', asy
     await expect(page.locator('h1')).toContainText(scene.film)
     await expect(page.getByText('Open in Google Maps')).toHaveAttribute('href', /maps\/search/)
     if (scene.frame || scene.still) {
+      await expect(page.locator('.reading p')).toHaveText(scene.analysis)
+      await expect(page.locator('.film-credits')).toContainText(scene.credits.cinematography[0])
+      await expect(page.locator('.film-credits')).toContainText(scene.credits.production[0])
       const film = page.locator('.pair-film[aria-busy=false] canvas')
       await expect(film).toHaveAttribute('width', '720')
       await expect(page.locator('.pair-film .pair-label a')).toHaveCount(0)

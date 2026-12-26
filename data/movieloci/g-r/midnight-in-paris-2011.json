@@ -9,6 +9,19 @@
   "lon": 2.320852,
   "scene": "Morning in Paris",
   "description": "Morning light falls on the fountain in the opening montage.",
+  "analysis": "The fountain catches the morning light well in front of the distant colonnade. Moving our attention between them gives a sense of the breadth of the square in just a brief glimpse.",
+  "credits": {
+    "cinematography": [
+      "Darius Khondji"
+    ],
+    "production": [
+      "Mediapro",
+      "Television of Catalonia"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q206124"
+    ]
+  },
   "hint": "Place the fountain left of the distant colonnade.",
   "source": "https://movieloci.com/1775-Midnight-in-Paris#snapshot-20385",
   "still": {

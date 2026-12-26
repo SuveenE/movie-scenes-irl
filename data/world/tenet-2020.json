@@ -9,6 +9,19 @@
   "lon": 24.7508,
   "scene": "The opera siege",
   "description": "Tallinn's concrete concert hall stands in for the Kyiv opera house in the opening siege.",
+  "analysis": "The dark vans mark the starting point of the rush toward the hall. Across the broad steps the armed figures have little cover, which lets us follow the advance and gauge how exposed they are.",
+  "credits": {
+    "cinematography": [
+      "Hoyte van Hoytema"
+    ],
+    "production": [
+      "Syncopy Inc.",
+      "Warner Bros. Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q63985561"
+    ]
+  },
   "source": "https://metatake.net/film/locations/tenet-2020",
   "imdb": "tt6723592",
   "metatake": "tenet-2020",

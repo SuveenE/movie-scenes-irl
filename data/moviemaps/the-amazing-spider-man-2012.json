@@ -9,6 +9,19 @@
   "lon": -73.97263,
   "scene": "The bridge rescue",
   "description": "A figure looks down at the traffic far below the bridge.",
+  "analysis": "The traffic looks small enough to take in at a glance from this height. Looking down with the figure gives ordinary cars a second function as a measure of the fall.",
+  "credits": {
+    "cinematography": [
+      "John Schwartzman"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Marvel Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q229808"
+    ]
+  },
   "hint": "Use a safe riverside view to frame the bridge deck against the water. The high-angle stunt used a separate set.",
   "source": "https://moviemaps.org/movies/af#2qe",
   "still": {

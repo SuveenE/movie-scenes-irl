@@ -9,6 +9,19 @@
   "lon": 2.297209,
   "scene": "The pursuit",
   "description": "A dark car crosses the avenue beneath the Arc de Triomphe during the search for Michel.",
+  "analysis": "Between the trees the arch makes this stretch of Paris instantly recognizable. Down at street level the dark car is just one more vehicle crossing the avenue, a useful distinction in a search for one man.",
+  "credits": {
+    "cinematography": [
+      "Raoul Coutard"
+    ],
+    "production": [
+      "Les Films Impéria"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q86427",
+      "https://en.wikipedia.org/wiki/Breathless_(1960_film)"
+    ]
+  },
   "hint": "From a pedestrian viewpoint, zoom toward the arch between the rows of trees. Leave the lower third open for passing traffic.",
   "source": "https://movieloci.com/7360-Breathless#snapshot-100224",
   "still": {

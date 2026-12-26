@@ -9,6 +9,18 @@
   "lon": -69.9334416,
   "scene": "Business in Havana",
   "description": "A hotel terrace in the Dominican Republic stands in for Havana during Michael's business trip to Cuba.",
+  "analysis": "A low white wall separates the guests from the sweep of city visible beyond the terrace. The gathering enjoys a remarkable view of life below from a position comfortably removed from it.",
+  "credits": {
+    "cinematography": [
+      "Gordon Willis"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q184768"
+    ]
+  },
   "source": "https://metatake.net/film/locations/the-godfather-part-ii-1974",
   "imdb": "tt0071562",
   "metatake": "the-godfather-part-ii-1974",

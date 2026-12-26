@@ -9,6 +9,20 @@
   "lon": -115.173188,
   "scene": "A night in Vegas",
   "description": "The evening in Vegas gets underway.",
+  "analysis": "The palms give us a familiar measure of height for the illuminated signs above them. Looking up from the sidewalk makes the scale of an evening in Vegas feel wonderfully excessive.",
+  "credits": {
+    "cinematography": [
+      "Matthew F. Leonetti"
+    ],
+    "production": [
+      "Arnon Milchan",
+      "RatPac-Dune Entertainment",
+      "Regency Enterprises"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q675472"
+    ]
+  },
   "hint": "Frame the lit signs above the palms from the sidewalk.",
   "source": "https://movieloci.com/2814-What-Happens-in-Vegas#snapshot-33737",
   "still": {

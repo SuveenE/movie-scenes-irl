@@ -9,6 +9,20 @@
   "lon": -8.026749,
   "scene": "A flight to Abu Dhabi",
   "description": "The airport doubles for the arrival in Abu Dhabi.",
+  "analysis": "The people at the entrance barely reach the bottom of the great diamond openings. Looking at the airport from ground level makes the building itself the first spectacle of the trip.",
+  "credits": {
+    "cinematography": [
+      "John Thomas"
+    ],
+    "production": [
+      "HBO Films",
+      "New Line Cinema",
+      "Village Roadshow Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q739502"
+    ]
+  },
   "hint": "Where permitted, place a figure beneath the exterior diamond pattern.",
   "source": "https://movieloci.com/4249-Sex-and-the-City-2#snapshot-55449",
   "still": {

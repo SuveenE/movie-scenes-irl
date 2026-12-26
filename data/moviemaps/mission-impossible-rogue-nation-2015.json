@@ -9,6 +9,19 @@
   "lon": -1.360972,
   "scene": "At the auction",
   "description": "Cars fill the illuminated forecourt during the auction sequence.",
+  "analysis": "The towers give the forecourt a formal symmetry that the cars interrupt at ground level. The grand setting and the busy drive suggest both the prestige of the event and the commotion of getting in.",
+  "credits": {
+    "cinematography": [
+      "Robert Elswit"
+    ],
+    "production": [
+      "Bad Robot Productions",
+      "Skydance Media"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q17548046"
+    ]
+  },
   "hint": "From the visitor route, frame the courtyard with a tower near either edge. Leave the bottom quarter for the drive.",
   "source": "https://moviemaps.org/movies/14z#5ms",
   "still": {

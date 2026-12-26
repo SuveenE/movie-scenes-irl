@@ -9,6 +9,21 @@
   "lon": 11.253457,
   "scene": "The reward",
   "description": "Pazzi calls about the reward.",
+  "analysis": "Pazzi occupies one side of the view while the arcade stretches away behind him. With so much public space still visible, it is hard to regard the call as entirely private.",
+  "credits": {
+    "cinematography": [
+      "John Mathieson"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer",
+      "Scott Free Productions",
+      "United Artists",
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q722682"
+    ]
+  },
   "hint": "Place the caller at right with the arcade receding behind.",
   "source": "https://movieloci.com/2695-Hannibal#snapshot-32337",
   "still": {

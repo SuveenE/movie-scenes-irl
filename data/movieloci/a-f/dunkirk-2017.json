@@ -9,6 +9,24 @@
   "lon": 2.366741,
   "scene": "The evacuation",
   "description": "Medics carry wounded soldiers along the pier.",
+  "analysis": "The pier bends far enough for us to see the route ahead of the medics. Knowing how much exposed ground remains makes each step with a wounded soldier feel costly.",
+  "credits": {
+    "cinematography": [
+      "Hoyte van Hoytema"
+    ],
+    "production": [
+      "Canal+",
+      "Dombey Street Productions",
+      "Kaap Holland Film",
+      "RatPac-Dune Entertainment",
+      "StudioCanal",
+      "Syncopy Inc.",
+      "Warner Bros. Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q21935651"
+    ]
+  },
   "hint": "Stay on the open promenade and frame the curve of the breakwater.",
   "source": "https://movieloci.com/4874-Dunkirk#snapshot-64503",
   "still": {

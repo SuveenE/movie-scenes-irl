@@ -9,6 +9,20 @@
   "lon": 14.281389,
   "scene": "Crossing into Narnia",
   "description": "The children cross a snow-covered arch in Narnia.",
+  "analysis": "Ridges of snow trace a narrow route across the dark rock. At this distance the travelers all but disappear into the broken pattern of white, making this part of Narnia look immense.",
+  "credits": {
+    "cinematography": [
+      "Donald McAlpine"
+    ],
+    "production": [
+      "Mark Johnson",
+      "Walden Media",
+      "Walt Disney Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q485803"
+    ]
+  },
   "hint": "From a marked lookout, keep the rock span level in the upper third.",
   "source": "https://movieloci.com/120-The-Chronicles-of-Narnia-The-Lion-the-Witch-and-the-Wardrobe#snapshot-913",
   "still": {

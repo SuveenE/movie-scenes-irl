@@ -9,6 +9,21 @@
   "lon": -123.472686,
   "scene": "Back to Xavier’s school",
   "description": "Colossus hauls a bag toward the castle between flower-lined balustrades.",
+  "analysis": "Flowers border a perfectly straight approach to the tower between stone rails. Watching Colossus haul a bag down such an elegant garden walk makes the job look all the more undignified.",
+  "credits": {
+    "cinematography": [
+      "Jonathan Sela"
+    ],
+    "production": [
+      "20th Century Studios",
+      "Genre Films",
+      "Marvel Entertainment",
+      "The Donners' Company"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q25431158"
+    ]
+  },
   "hint": "When the gardens are open, center the tower between the stone rails and keep flowers at both edges.",
   "source": "https://moviemaps.org/movies/39a#elk",
   "still": {

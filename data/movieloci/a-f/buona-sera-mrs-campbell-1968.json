@@ -9,6 +9,18 @@
   "lon": 12.67214,
   "scene": "Back in San Forino",
   "description": "Mrs Campbell returns to the fictional town of San Forino.",
+  "analysis": "Plenty of open ground separates us from the church, so the dome is easy to recognize from a distance. The view gives Mrs Campbell’s return a familiar point of reference even in an invented town.",
+  "credits": {
+    "cinematography": [
+      "Gábor Pogány"
+    ],
+    "production": [
+      "United Artists"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1040848"
+    ]
+  },
   "hint": "Place the domed church above the open square.",
   "source": "https://movieloci.com/2670-Buona-Sera-Mrs-Campbell#snapshot-31722",
   "still": {

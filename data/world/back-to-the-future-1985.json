@@ -9,6 +9,19 @@
   "lon": -118.1609624,
   "scene": "Looking for Doc in 1955",
   "description": "Marty goes looking for the younger Doc Brown. A Pasadena architectural landmark supplies the exterior of Doc's home.",
+  "analysis": "The lit address sign gives Marty and the viewer a small, legible clue in the dark. Beyond it, the broad overhangs leave much of the house and its occupant a mystery.",
+  "credits": {
+    "cinematography": [
+      "Dean Cundey"
+    ],
+    "production": [
+      "Amblin Entertainment",
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q91540"
+    ]
+  },
   "source": "https://metatake.net/film/locations/back-to-the-future-1985",
   "imdb": "tt0088763",
   "metatake": "back-to-the-future-1985",

@@ -9,6 +9,22 @@
   "lon": 2.346055,
   "scene": "A flight above Les Halles",
   "description": "A suspended capsule carries Colin and Chloé past the roof of Saint-Eustache.",
+  "analysis": "The church roof gives us a familiar measure of height for a very unlikely ride. Seeing the capsule pass at that level makes the couple’s flight feel almost plausible for a moment.",
+  "credits": {
+    "cinematography": [
+      "Christophe Beaucarne"
+    ],
+    "production": [
+      "France 2",
+      "Proximus Group",
+      "RTBF",
+      "Scope Pictures",
+      "StudioCanal"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3005861"
+    ]
+  },
   "hint": "Face the church from the gardens at Les Halles. Let the roofline rise from the lower left to the center. The capsule was a screen effect.",
   "source": "https://movieloci.com/5788-Mood-Indigo#snapshot-79982",
   "still": {

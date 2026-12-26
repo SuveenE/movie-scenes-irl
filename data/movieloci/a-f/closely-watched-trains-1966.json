@@ -9,6 +9,18 @@
   "lon": 14.16295,
   "scene": "Around the bend",
   "description": "A train rounds the curve beside the wooded cutting.",
+  "analysis": "At the bend the rails vanish among the trees. We can follow the train’s course as it emerges from the cutting, though the curve keeps us guessing how much more of it is still to come.",
+  "credits": {
+    "cinematography": [
+      "Jaromír Šofr"
+    ],
+    "production": [
+      "Barrandov Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q738526"
+    ]
+  },
   "hint": "Stay behind the platform line and follow the rails toward the trees.",
   "source": "https://movieloci.com/131-Closely-Watched-Trains#snapshot-153719",
   "still": {

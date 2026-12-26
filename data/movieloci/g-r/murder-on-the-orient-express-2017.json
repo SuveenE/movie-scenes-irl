@@ -9,6 +9,20 @@
   "lon": 14.518699,
   "scene": "Waiting for the boat",
   "description": "Two men stand against a sunlit view of the Grand Harbour as Poirot prepares to travel.",
+  "analysis": "The far shore is visible in the gap between two dark figures. Our attention slips past their faces to the sunlit harbour, anticipating the journey even as the men stand still.",
+  "credits": {
+    "cinematography": [
+      "Haris Zambarloukos"
+    ],
+    "production": [
+      "20th Century Studios",
+      "Genre Films",
+      "Scott Free Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q27689100"
+    ]
+  },
   "hint": "From an accessible arch facing the harbour, meter for the sky. Leave the two people in silhouette with the far shore between them.",
   "source": "https://movieloci.com/10541-Murder-on-the-Orient-Express#snapshot-130761",
   "still": {

@@ -9,6 +9,19 @@
   "lon": 114.17153,
   "scene": "Cars at the Peninsula",
   "description": "A yellow convertible pulls past the hotel entrance beneath the Peninsula lettering.",
+  "analysis": "The bright yellow convertible draws attention as soon as it crosses the entrance. The hotel name stays legible above it, identifying the destination without interrupting the car’s movement.",
+  "credits": {
+    "cinematography": [
+      "Oswald Morris",
+      "Ted Moore"
+    ],
+    "production": [
+      "Eon Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q309289"
+    ]
+  },
   "source": "https://tokyofox.net/2012/05/16/hong-kong-2012-pt-iv-james-bond-filming-locations/",
   "hint": "Stay on the pavement across the drive. Keep the entrance canopy near the upper edge and time the shot as a car crosses the foreground.",
   "still": {

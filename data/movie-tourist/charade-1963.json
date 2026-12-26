@@ -9,6 +9,18 @@
   "lon": 2.34849,
   "scene": "A walk beside the Seine",
   "description": "Reggie and Peter walk beside the river, with the bridge arch behind their shoulders.",
+  "analysis": "The arch spans both walkers, enclosing them in a single curve as they talk. A glimpse of water beside them keeps the walk connected to the river passing behind.",
+  "credits": {
+    "cinematography": [
+      "Charles Lang"
+    ],
+    "production": [
+      "Stanley Donen Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q496266"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2014/08/charade-1963.html",
   "hint": "From the lower riverside walk, frame your pair from the waist up. Keep the arch rising above their heads and a little water visible on the right.",
   "still": {

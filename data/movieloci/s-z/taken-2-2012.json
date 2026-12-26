@@ -9,6 +9,21 @@
   "lon": 28.973329,
   "scene": "Across the Golden Horn",
   "description": "A broad view takes in the ferries and mosque above the Golden Horn.",
+  "analysis": "Ferry decks stretch across the water beneath the thin uprights of the minarets. One broad view ties the everyday traffic of the Golden Horn to the skyline that identifies Istanbul.",
+  "credits": {
+    "cinematography": [
+      "Romain Lacourbas"
+    ],
+    "production": [
+      "Canal+",
+      "EuropaCorp",
+      "M6"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1057015",
+      "https://en.wikipedia.org/wiki/Taken_2"
+    ]
+  },
   "hint": "Align the minarets over the ferry decks.",
   "source": "https://movieloci.com/2845-Taken-2#snapshot-34286",
   "still": {

@@ -9,6 +9,18 @@
   "lon": 12.48218641748991,
   "scene": "The troupe in Rome",
   "description": "The dance troupe passes the Spanish Steps.",
+  "analysis": "The obelisk divides the space between the two towers with remarkable precision. Against this fixed arrangement above the steps, the changing positions of the dancers become particularly easy to appreciate.",
+  "credits": {
+    "cinematography": [
+      "Jean Rabier"
+    ],
+    "production": [
+      "Gaumont"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q377422"
+    ]
+  },
   "hint": "Align the obelisk between the twin towers.",
   "source": "https://movieloci.com/2252-L-homme-orchestre#snapshot-26559",
   "still": {

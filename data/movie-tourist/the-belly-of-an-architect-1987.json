@@ -9,6 +9,18 @@
   "lon": 12.45639,
   "scene": "A postcard to Boullée",
   "description": "Kracklite writes outdoors in silhouette, with the dome of St. Peter’s beyond him.",
+  "analysis": "Kracklite’s head and the dome each have a distinct outline against the bright stone. With Kracklite in silhouette, the building gets the detail we might ordinarily look for in his face.",
+  "credits": {
+    "cinematography": [
+      "Sacha Vierny"
+    ],
+    "production": [
+      "Brunswick Corporation"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q573762"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2013/01/the-belly-of-architect-1987.html",
   "hint": "Face the basilica across the square. Place the writer on the right, separate the head from the dome and expose for the bright stone behind.",
   "still": {

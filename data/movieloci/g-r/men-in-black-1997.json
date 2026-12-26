@@ -9,6 +9,19 @@
   "lon": -73.959496,
   "scene": "A museum chase",
   "description": "A fugitive runs past the museum.",
+  "analysis": "The broad white spiral gives the running figure a clean background across the street. Its long curves draw the eye upwards while the fugitive cuts straight across our field of view.",
+  "credits": {
+    "cinematography": [
+      "Donald Peterman"
+    ],
+    "production": [
+      "Amblin Entertainment",
+      "Columbia Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q51416"
+    ]
+  },
   "hint": "Keep the white spiral behind the runner from the opposite sidewalk.",
   "source": "https://movieloci.com/3599-Men-in-Black#snapshot-43828",
   "still": {

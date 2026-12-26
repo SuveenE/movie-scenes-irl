@@ -9,6 +9,19 @@
   "lon": -3.187303,
   "scene": "Renton on the run",
   "description": "Renton bounds down the steps during the opening escape.",
+  "analysis": "Looking up the flight of steps puts us directly in Renton’s path. The bend of the handrail marks the sudden turn he has to negotiate on his way down.",
+  "credits": {
+    "cinematography": [
+      "Brian Tufano"
+    ],
+    "production": [
+      "Figment Films",
+      "Film4 Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q109135"
+    ]
+  },
   "hint": "Aim up toward the bend in the handrail.",
   "source": "https://movieloci.com/2196-Trainspotting#snapshot-26174",
   "still": {

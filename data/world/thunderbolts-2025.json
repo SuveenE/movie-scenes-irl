@@ -9,6 +9,18 @@
   "lon": 101.6969,
   "scene": "Yelena above the city",
   "description": "The opening jump begins at the top of the Kuala Lumpur skyscraper.",
+  "analysis": "The roof tapers to the small patch beneath Yelena’s feet while a ridge stretches across the distance. The eye has plenty of room to travel in a view that leaves her almost nowhere to step.",
+  "credits": {
+    "cinematography": [
+      "Andrew Droz Palermo"
+    ],
+    "production": [
+      "Marvel Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q112322474"
+    ]
+  },
   "source": "https://metatake.net/film/locations/thunderbolts-2025",
   "shot": "https://pinthescene.com/marvel/merdeka-118",
   "imdb": "tt20969586",

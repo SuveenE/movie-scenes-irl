@@ -9,6 +9,21 @@
   "lon": 15.281111,
   "scene": "Arriving in Karlstadt",
   "description": "The brothers arrive in Karlstadt.",
+  "analysis": "From the path below, the arches divide our view into separate openings in heavy masonry. The brothers’ introduction to Karlstadt carries a sense of the weight of the town overhead.",
+  "credits": {
+    "cinematography": [
+      "Newton Thomas Sigel",
+      "Nicola Pecorini"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer",
+      "Summit Entertainment",
+      "The Weinstein Company"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q707880"
+    ]
+  },
   "hint": "Look up through the masonry arches from the path below.",
   "source": "https://movieloci.com/1380-The-Brothers-Grimm#snapshot-15090",
   "still": {

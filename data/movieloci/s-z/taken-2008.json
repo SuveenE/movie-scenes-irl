@@ -9,6 +9,21 @@
   "lon": 2.337813,
   "scene": "Watching the boat",
   "description": "Bryan watches the boat from the footbridge.",
+  "analysis": "Bryan’s dark profile holds one edge of the picture, leaving the bright dome in clear view. We can follow his line of sight while his expression remains hard to read.",
+  "credits": {
+    "cinematography": [
+      "Michel Abramowicz"
+    ],
+    "production": [
+      "Canal+",
+      "EuropaCorp",
+      "M6",
+      "TPS Star"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q277080"
+    ]
+  },
   "hint": "Keep a dark profile to the left of the bright dome.",
   "source": "https://movieloci.com/2779-Taken#snapshot-33206",
   "still": {

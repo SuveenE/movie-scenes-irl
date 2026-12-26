@@ -9,6 +9,22 @@
   "lon": -118.318893,
   "scene": "At the mortuary",
   "description": "A bright path beyond a dark entrance frames a distant figure.",
+  "analysis": "The dark doorway leaves the eye only a narrow path toward the light. Spotting a person at the far end feels a little like watching someone who can’t see us.",
+  "credits": {
+    "cinematography": [
+      "Natasha Braier"
+    ],
+    "production": [
+      "Space Rocket Nation",
+      "Gaumont",
+      "Vendian Entertainment",
+      "Bold Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q19750881",
+      "https://en.wikipedia.org/wiki/The_Neon_Demon"
+    ]
+  },
   "hint": "In an accessible building with permission, frame a path through a doorway and expose for the trees outside.",
   "source": "https://moviemaps.org/movies/1hl#izi",
   "still": {

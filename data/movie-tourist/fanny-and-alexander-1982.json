@@ -9,6 +9,18 @@
   "lon": 17.63256,
   "scene": "The family theater",
   "description": "An Uppsala parish building doubles as the theater, with the cathedral rising behind its triangular gable.",
+  "analysis": "The little round window draws attention to the point of the theater gable. Just above it, a glimpse of the cathedral puts two very different kinds of ceremony side by side.",
+  "credits": {
+    "cinematography": [
+      "Sven Nykvist"
+    ],
+    "production": [
+      "Gaumont"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q165651"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2023/08/fanny-and-alexander-1982.html",
   "hint": "From the square, tilt up until the small circular window sits above the middle row of windows. Include a sliver of the cathedral at the top.",
   "still": {

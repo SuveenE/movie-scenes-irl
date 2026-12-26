@@ -9,6 +9,19 @@
   "lon": -0.176165,
   "scene": "The explorer’s daughter",
   "description": "The explorer’s daughter works at the museum.",
+  "analysis": "The arch sits well to one side, so the eye travels along the museum wall before finding a way in. In the fading light, the entrance feels particularly remote.",
+  "credits": {
+    "cinematography": [
+      "Erik Wilson"
+    ],
+    "production": [
+      "Heyday Films",
+      "StudioCanal UK"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q15055478"
+    ]
+  },
   "hint": "Shoot across the façade at dusk with the arched entrance on the right.",
   "source": "https://movieloci.com/5055-Paddington#snapshot-68198",
   "still": {

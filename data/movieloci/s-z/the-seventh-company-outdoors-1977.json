@@ -9,6 +9,19 @@
   "lon": 1.849221,
   "scene": "Looking for the mayor",
   "description": "The soldiers arrive in search of the mayor.",
+  "analysis": "A dark car sits outside the pink storefront, its roof just below the display windows. That cheerful splash of color gives the soldiers’ search for the mayor a decidedly domestic setting.",
+  "credits": {
+    "cinematography": [
+      "Marcel Grignon"
+    ],
+    "production": [
+      "Gaumont"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3212805",
+      "https://en.wikipedia.org/wiki/The_Seventh_Company_Outdoors"
+    ]
+  },
   "hint": "Face the former storefront with a parked car low in the frame.",
   "source": "https://movieloci.com/3656-The-Seventh-Company-Outdoors#snapshot-45044",
   "still": {

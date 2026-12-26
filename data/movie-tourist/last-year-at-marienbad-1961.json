@@ -9,6 +9,18 @@
   "lon": 11.56096,
   "scene": "The ceiling above the lobby",
   "description": "The opening camera movement traces elaborate ceiling panels and a column inside the palace.",
+  "analysis": "As the view glides along the ornate ceiling, the column interrupts a pattern we’ve begun to follow. Each new panel offers another detail to study and little sense of where we are.",
+  "credits": {
+    "cinematography": [
+      "Sacha Vierny"
+    ],
+    "production": [
+      "Cineriz"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q225355"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2015/05/last-year-at-marienbad-1961.html",
   "hint": "Where photography is allowed, stand a step to one side of a column. Aim up so its capital interrupts the curve between two ceiling panels.",
   "still": {

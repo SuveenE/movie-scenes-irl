@@ -9,6 +9,21 @@
   "lon": -77.034066,
   "scene": "A lakeside memorial",
   "description": "The Jefferson Memorial appears beside the water.",
+  "analysis": "The dome is tucked to one side, leaving a generous expanse of water in view. We recognize the memorial immediately, then have time to appreciate how far away it stands across the basin.",
+  "credits": {
+    "cinematography": [
+      "Caleb Deschanel"
+    ],
+    "production": [
+      "Jerry Bruckheimer Films",
+      "Junction Entertainment",
+      "Saturn Films",
+      "Walt Disney Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q309366"
+    ]
+  },
   "hint": "Leave the domed memorial on the left across the basin.",
   "source": "https://movieloci.com/2865-National-Treasure#snapshot-34387",
   "still": {

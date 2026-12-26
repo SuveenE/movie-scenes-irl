@@ -9,6 +9,20 @@
   "lon": 14.1975,
   "scene": "Collecting Aurora",
   "description": "Toorop reaches the monastery to collect Aurora.",
+  "analysis": "The strip of water at the bottom of the quarry gives the eye a level surface from which to measure the rock face. Seen from high above, the approach to the monastery looks daunting.",
+  "credits": {
+    "cinematography": [
+      "Thierry Arbogast"
+    ],
+    "production": [
+      "20th Century Studios",
+      "Canal+",
+      "StudioCanal"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q797938"
+    ]
+  },
   "hint": "Use the designated overlook to frame water below the rock wall.",
   "source": "https://movieloci.com/1433-Babylon-A-D#snapshot-15834",
   "still": {

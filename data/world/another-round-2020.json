@@ -9,6 +9,20 @@
   "lon": 12.5985,
   "scene": "Martin's last dance",
   "description": "The graduation celebrations spill onto the harbor quay where Martin starts to dance.",
+  "analysis": "Martin’s raised can links his movement to the students’ celebration behind him. With the crowd still visible, the gesture can read as both a public toast and the beginning of a solo dance.",
+  "credits": {
+    "cinematography": [
+      "Sturla Brandth Grøvlen"
+    ],
+    "production": [
+      "Film i Väst",
+      "Topkapi Films",
+      "Zentropa"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q69303989"
+    ]
+  },
   "source": "https://metatake.net/film/locations/another-round-2020",
   "imdb": "tt10288566",
   "metatake": "another-round-2020",

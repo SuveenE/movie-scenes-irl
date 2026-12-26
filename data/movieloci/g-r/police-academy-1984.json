@@ -9,6 +9,18 @@
   "lon": -79.385909,
   "scene": "A parking dispute",
   "description": "Mahoney argues with a driver about parking.",
+  "analysis": "With both faces in profile, we can judge the distance between Mahoney and the driver. The straight lines of the office blocks make even a slight forward lean look confrontational.",
+  "credits": {
+    "cinematography": [
+      "Michael D. Margulies"
+    ],
+    "production": [
+      "The Ladd Company"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1248429"
+    ]
+  },
   "hint": "Place two facing profiles against the office blocks.",
   "source": "https://movieloci.com/2586-Police-Academy#snapshot-30937",
   "still": {

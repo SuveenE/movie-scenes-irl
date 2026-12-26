@@ -9,6 +9,19 @@
   "lon": -0.124838,
   "scene": "On the Underground",
   "description": "Harry and Arthur navigate the ticket barriers together.",
+  "analysis": "The gleaming escalator rails funnel streams of commuters into the station beside Harry and Arthur. Everyone else seems to know exactly where to go, making the pair’s uncertainty especially funny.",
+  "credits": {
+    "cinematography": [
+      "Sławomir Idziak"
+    ],
+    "production": [
+      "Heyday Films",
+      "Warner Bros. Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q102235"
+    ]
+  },
   "hint": "Where permitted, line up the gates across the foreground and frame the escalator behind them. Avoid photographing commuters.",
   "source": "https://moviemaps.org/movies/1lq#8nn",
   "still": {

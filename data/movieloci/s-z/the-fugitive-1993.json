@@ -9,6 +9,18 @@
   "lon": -87.624119,
   "scene": "The cardiology conference",
   "description": "The hotel hosts the cardiology conference.",
+  "analysis": "The canopy extends well beyond the hotel doors on each side. By looking straight into the entrance, we have a good position to watch for one person among the conference arrivals.",
+  "credits": {
+    "cinematography": [
+      "Michael Chapman"
+    ],
+    "production": [
+      "Warner Bros. Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q156309"
+    ]
+  },
   "hint": "Aim directly at the doors beneath the broad canopy.",
   "source": "https://movieloci.com/4512-The-Fugitive#snapshot-59528",
   "still": {

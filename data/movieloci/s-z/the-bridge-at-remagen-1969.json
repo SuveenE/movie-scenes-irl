@@ -9,6 +9,18 @@
   "lon": 14.40143,
   "scene": "A stand-in for the Rhine",
   "description": "The Vltava doubles for the Rhine in the opening sequence.",
+  "analysis": "The diagonal view takes in both banks and the length of the crossing between them. We get a sense of the military problem immediately from the sheer width of the river.",
+  "credits": {
+    "cinematography": [
+      "Stanley Cortez"
+    ],
+    "production": [
+      "Wolper Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q714920"
+    ]
+  },
   "hint": "Look diagonally across both banks from a public overlook.",
   "source": "https://movieloci.com/375-The-Bridge-at-Remagen#snapshot-3988",
   "still": {

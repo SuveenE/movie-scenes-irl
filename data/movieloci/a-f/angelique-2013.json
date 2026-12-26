@@ -9,6 +9,18 @@
   "lon": 15.451809,
   "scene": "Torches in the garden",
   "description": "Soldiers carry torches through the garden.",
+  "analysis": "The curving path lets us see several stages of the soldiers’ approach at once. Their torches trace the turn through the garden before the eye reaches the arcade.",
+  "credits": {
+    "cinematography": [
+      "Peter Zeitlinger"
+    ],
+    "production": [
+      "EuropaCorp"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2849856"
+    ]
+  },
   "hint": "Use the curve of the garden path to lead toward the arcade.",
   "source": "https://movieloci.com/3547-Angelique#snapshot-42506",
   "still": {

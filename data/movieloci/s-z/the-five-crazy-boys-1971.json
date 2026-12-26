@@ -9,6 +9,19 @@
   "lon": -0.189887,
   "scene": "A shiny red car",
   "description": "The boys show off their new red car.",
+  "analysis": "The new car takes up a small strip of the picture below the stone church. Its vivid red manages to steal our attention from the whole building, just as the boys might hope.",
+  "credits": {
+    "cinematography": [
+      "Paul Bonis"
+    ],
+    "production": [
+      "Les Productions Belles Rives"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q834146",
+      "https://fr.wikipedia.org/wiki/Les_Bidasses_en_folie"
+    ]
+  },
   "hint": "Keep a parked car low against the stone church.",
   "source": "https://movieloci.com/2191-The-Five-Crazy-Boys#snapshot-26024",
   "still": {

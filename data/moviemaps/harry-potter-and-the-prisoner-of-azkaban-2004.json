@@ -9,6 +9,21 @@
   "lon": -0.123135,
   "scene": "The Knight Bus",
   "description": "The blue bus rushes across Lambeth Bridge at night.",
+  "analysis": "A series of lamps marks out the length of the bridge in the dark. Each one the blue bus passes gives us another chance to register its extraordinary speed.",
+  "credits": {
+    "cinematography": [
+      "Michael Seresin"
+    ],
+    "production": [
+      "1492 Pictures",
+      "Heyday Films",
+      "Warner Bros. Entertainment",
+      "Warner Bros. Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q102448"
+    ]
+  },
   "hint": "From a public footpath, use the lamps to trace the crossing. Leave room on the right for a passing bus.",
   "source": "https://moviemaps.org/movies/3a#8p7",
   "still": {

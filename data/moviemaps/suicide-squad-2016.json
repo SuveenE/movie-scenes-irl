@@ -9,6 +9,19 @@
   "lon": -79.38023,
   "scene": "Midway Square",
   "description": "The squad crosses a dark urban square lit by blue columns.",
+  "analysis": "Blue columns divide the darkness into separate pools of light. As the squad crosses the square, those bright intervals let us pick out individual silhouettes within the group.",
+  "credits": {
+    "cinematography": [
+      "Roman Vasyanov"
+    ],
+    "production": [
+      "DC Studios",
+      "RatPac-Dune Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18604504"
+    ]
+  },
   "hint": "From the pedestrian plaza, place figures against the brightest signs and expose for the lights.",
   "source": "https://moviemaps.org/movies/1hh#atd",
   "still": {

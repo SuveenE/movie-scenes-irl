@@ -9,6 +9,19 @@
   "lon": -3.193602,
   "scene": "At the Gothic monument",
   "description": "A man in a hat approaches the Gothic monument.",
+  "analysis": "The brim of the walker’s hat gives us a measure of human scale close at hand. Looking past his shoulder, we have to follow his gaze high above street level to take in the spire.",
+  "credits": {
+    "cinematography": [
+      "Frank Griebe",
+      "John Toll"
+    ],
+    "production": [
+      "X-Filme Creative Pool"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28936"
+    ]
+  },
   "hint": "Look over the walker’s right shoulder toward the spire.",
   "source": "https://movieloci.com/4188-Cloud-Atlas#snapshot-63571",
   "still": {

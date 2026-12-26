@@ -9,6 +9,19 @@
   "lon": 168.386595,
   "scene": "The mountain crossing",
   "description": "A snow-dusted summit rises above the peaks of Middle-earth.",
+  "analysis": "The near summit overlaps a ridge that continues out to the right. That small glimpse of peaks beyond the first makes the distance across Middle-earth difficult to take in.",
+  "credits": {
+    "cinematography": [
+      "Andrew Lesnie"
+    ],
+    "production": [
+      "New Line Cinema",
+      "WingNut Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q164963"
+    ]
+  },
   "hint": "From an established lookout, zoom toward the nearest peak on the left with the distant ridgeline visible to its right.",
   "source": "https://moviemaps.org/movies/a1#2rr",
   "still": {

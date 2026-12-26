@@ -9,6 +9,19 @@
   "lon": 15.228864,
   "scene": "Below the tower",
   "description": "Sammy passes below the stone tower.",
+  "analysis": "The stone tower has a stark outline against the sky, easily recognizable on one side of the view. Its height becomes much more impressive once we spot Sammy passing underneath.",
+  "credits": {
+    "cinematography": [
+      "Michael Coulter"
+    ],
+    "production": [
+      "Castle Rock Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q938790",
+      "https://en.wikipedia.org/wiki/My_Giant"
+    ]
+  },
   "hint": "Silhouette the tower against the sky on the left.",
   "source": "https://movieloci.com/2122-My-Giant#snapshot-24879",
   "still": {

@@ -9,6 +9,18 @@
   "lon": 2.108661,
   "scene": "The queen’s retreat",
   "description": "Marie Antoinette walks through the gardens with the Petit Trianon rising behind the party.",
+  "analysis": "The upper windows sit in a regular row above a much less orderly group of people. Watching the party move through the garden, we remain conscious of the formality they have just stepped away from.",
+  "credits": {
+    "cinematography": [
+      "Lance Acord"
+    ],
+    "production": [
+      "American Zoetrope"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q829695"
+    ]
+  },
   "hint": "Face the garden façade from beyond the steps. Center the upper windows and keep the people in the lower half.",
   "source": "https://movieloci.com/9758-Marie-Antoinette#snapshot-125998",
   "still": {

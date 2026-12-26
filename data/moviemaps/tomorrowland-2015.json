@@ -9,6 +9,19 @@
   "lon": -123.144425,
   "scene": "The World’s Fair",
   "description": "Visitors queue beneath the sweeping roof of the invention exhibition.",
+  "analysis": "The low sweep of the canopy extends over the heads of the waiting visitors. The building offers a first glimpse of the exhibition’s appetite for invention before anyone gets inside.",
+  "credits": {
+    "cinematography": [
+      "Claudio Miranda"
+    ],
+    "production": [
+      "A113",
+      "Walt Disney Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7820305"
+    ]
+  },
   "hint": "From the approach, aim just above head height to keep the curve of the canopy above the entrance.",
   "source": "https://moviemaps.org/movies/wk#50c",
   "still": {

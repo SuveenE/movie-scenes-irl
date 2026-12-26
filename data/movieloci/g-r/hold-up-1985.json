@@ -9,6 +9,18 @@
   "lon": -73.555897,
   "scene": "The hostage",
   "description": "Grimm appears outside the bank with a hostage.",
+  "analysis": "The columns rise high above the steps where Grimm appears with a hostage. The contrast in scale makes the two figures seem vulnerable, conspicuously exposed in front of such a solid building.",
+  "credits": {
+    "cinematography": [
+      "Michael Chapman"
+    ],
+    "production": [
+      "Cinévidéo"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1192633"
+    ]
+  },
   "hint": "Frame the front steps beneath the stone columns.",
   "source": "https://movieloci.com/4968-Hold-up#snapshot-66793",
   "still": {

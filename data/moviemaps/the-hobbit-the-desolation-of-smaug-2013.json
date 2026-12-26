@@ -9,6 +9,20 @@
   "lon": 173.571513,
   "scene": "Escape in barrels",
   "description": "The dwarves drift between rocky banks after escaping the orcs.",
+  "analysis": "A broad wall of rock confines the drifting dwarves to one side of the image. The open channel on the other side gives the eye a clear route downstream after the chase.",
+  "credits": {
+    "cinematography": [
+      "Andrew Lesnie"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer",
+      "New Line Cinema",
+      "WingNut Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q719915"
+    ]
+  },
   "hint": "From the public lookout near the bridge, leave the rock face on the right and the river channel open on the left.",
   "source": "https://moviemaps.org/movies/mp#2ui",
   "still": {

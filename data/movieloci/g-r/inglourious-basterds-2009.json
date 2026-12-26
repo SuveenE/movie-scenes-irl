@@ -9,6 +9,21 @@
   "lon": 14.292742,
   "scene": "The hillside farm",
   "description": "The opening farm sequence unfolds on the grassy ridge.",
+  "analysis": "A lone tree interrupts the long line of the grassy ridge. With so little else to catch the eye in all that open country, any movement on the horizon would be hard to miss.",
+  "credits": {
+    "cinematography": [
+      "Robert Richardson"
+    ],
+    "production": [
+      "A Band Apart",
+      "Babelsberg Studio",
+      "The Weinstein Company",
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q153723"
+    ]
+  },
   "hint": "Leave the horizon just above center and the lone tree on the right.",
   "source": "https://movieloci.com/2185-Inglourious-Basterds#snapshot-26006",
   "still": {

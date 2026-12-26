@@ -9,6 +9,18 @@
   "lon": -86.1369589,
   "scene": "Shopping in Seahaven",
   "description": "The grocery store in Seaside's central square appears as a local shop in Truman's carefully arranged town.",
+  "analysis": "A clerk reaches so close to us that the camera seems to occupy a spot among the merchandise. Truman enters in the distance, already under observation before he has crossed the shop.",
+  "credits": {
+    "cinematography": [
+      "Peter Biziou"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q214801"
+    ]
+  },
   "source": "https://metatake.net/film/locations/the-truman-show-1998",
   "imdb": "tt0120382",
   "metatake": "the-truman-show-1998",

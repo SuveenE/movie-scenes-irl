@@ -9,6 +9,19 @@
   "lon": 4.89607,
   "scene": "The bridge conversation",
   "description": "Thom and Celia face each other by the canal. The curve of the iron railing frames the gap between them.",
+  "analysis": "The central post puts a boundary between two people close enough to touch. The canal receding through that narrow gap makes the distance between them feel much greater.",
+  "credits": {
+    "cinematography": [
+      "Joris Kerbosch"
+    ],
+    "production": [
+      "Blender Foundation"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1173161",
+      "https://en.wikipedia.org/wiki/Tears_of_Steel"
+    ]
+  },
   "source": "https://www.quollism.com/b/archives/2105",
   "reference": "https://polyhaven.com/a/tears_of_steel_bridge",
   "imdb": "tt2285752",

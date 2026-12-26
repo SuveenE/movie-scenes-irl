@@ -9,6 +9,18 @@
   "lon": 116.3971621,
   "scene": "The child emperor",
   "description": "A young Puyi looks out over the assembled court at his coronation in the palace complex.",
+  "analysis": "The court fills both sides of the view right up to the central path. Leaving that long stretch empty makes the space reserved for a single child as striking as the number of people waiting for him.",
+  "credits": {
+    "cinematography": [
+      "Vittorio Storaro"
+    ],
+    "production": [
+      "Recorded Picture Company"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q212775"
+    ]
+  },
   "source": "https://metatake.net/film/locations/the-last-emperor-1987",
   "imdb": "tt0093389",
   "metatake": "the-last-emperor-1987",

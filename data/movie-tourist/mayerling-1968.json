@@ -9,6 +9,19 @@
   "lon": 16.36478,
   "scene": "The student demonstration",
   "description": "A crowd surges across the palace courtyard below the monument to Emperor Franz I.",
+  "analysis": "The emperor stays fixed above the crowd as people pour across the courtyard. The rows of windows give us a measure of how much ground that surge covers.",
+  "credits": {
+    "cinematography": [
+      "Henri Alekan"
+    ],
+    "production": [
+      "Associated British Picture Corporation",
+      "Les Films Corona"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1914469"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2015/06/mayerling-1968.html",
   "hint": "Stand on the side opposite the long Chancellery Wing. Keep the statue to the left and angle the right-hand windows toward the center of the square.",
   "still": {

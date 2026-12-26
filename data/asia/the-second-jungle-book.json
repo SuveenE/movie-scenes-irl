@@ -9,6 +9,21 @@
   "lon": 80.6389,
   "scene": "Mowgli’s forest",
   "description": "Mowgli and Baloo roam an Indian jungle on screen. The crew filmed much of their adventure in a forest reserve above Kandy.",
+  "analysis": "At Mowgli’s level, the monkey in the red jacket becomes a companion of comparable size. The patch of dark foliage behind them makes the jacket unusually vivid.",
+  "credits": {
+    "cinematography": [
+      "Adolfo Bartoli"
+    ],
+    "production": [
+      "Kiplinbook",
+      "Raju Productions",
+      "MDP Worldwide"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3989175",
+      "https://en.wikipedia.org/wiki/The_Second_Jungle_Book:_Mowgli_&_Baloo"
+    ]
+  },
   "source": "https://timesofindia.indiatimes.com/entertainment/bengali/movies/news/heres-why-sri-lanka-is-a-favourite-with-filmmakers/articleshow/68992294.cms",
   "imdb": "tt0120087",
   "hint": "Stay on a marked path. Lower the camera to knee height and place a crouching subject on the left against a dark patch of foliage.",

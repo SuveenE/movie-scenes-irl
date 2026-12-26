@@ -9,6 +9,18 @@
   "lon": -118.808379,
   "scene": "Along the shore",
   "description": "The camera looks down on waves breaking against a narrow strip of sand.",
+  "analysis": "From the bluff, the breaking waves trace the narrow passage between water and rock. The land pressing in at both lower corners makes the beach look particularly difficult to escape.",
+  "credits": {
+    "cinematography": [
+      "Leon Shamroy"
+    ],
+    "production": [
+      "20th Century Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q59534"
+    ]
+  },
   "hint": "From a marked overlook, aim down and keep the foam line high enough to leave both corners of the near bluff in view.",
   "source": "https://moviemaps.org/movies/1do#7vi",
   "still": {

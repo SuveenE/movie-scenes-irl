@@ -9,6 +9,18 @@
   "lon": 2.313724,
   "scene": "The presidential motorcade",
   "description": "The presidential motorcade moves through Paris.",
+  "analysis": "Bridge pylons bracket a distant view of Les Invalides and mark the route of the motorcade. The same clear sightline that gives the procession its grandeur also makes it look vulnerable.",
+  "credits": {
+    "cinematography": [
+      "Jean Tournier"
+    ],
+    "production": [
+      "Warwick Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q901140"
+    ]
+  },
   "hint": "Look between the bridge pylons toward Les Invalides from the footpath.",
   "source": "https://movieloci.com/2296-The-Day-of-the-Jackal#snapshot-27184",
   "still": {

@@ -9,6 +9,18 @@
   "lon": -89.519318,
   "scene": "The crowd at the bar",
   "description": "Nick discovers a crowd outside his bar.",
+  "analysis": "The corner sign makes it easy to identify Nick’s bar above the gathering. The eye drops from that familiar marker to the people outside, registering just how public his arrival will be.",
+  "credits": {
+    "cinematography": [
+      "Jeff Cronenweth"
+    ],
+    "production": [
+      "20th Century Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q14920425"
+    ]
+  },
   "hint": "Keep the corner sign at right and the streetlights low.",
   "source": "https://movieloci.com/2983-Gone-Girl#snapshot-35618",
   "still": {

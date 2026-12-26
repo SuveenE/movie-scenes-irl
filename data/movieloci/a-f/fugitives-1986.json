@@ -9,6 +9,18 @@
   "lon": -0.566536,
   "scene": "On the way to the bank",
   "description": "Lucas crosses toward the bank before his plans go awry.",
+  "analysis": "The corner storefront makes an ordinary landmark by which to follow Lucas across the square. Seeing him so plainly in open space gives his approach to the bank an air of disarming simplicity.",
+  "credits": {
+    "cinematography": [
+      "Luciano Tovoli"
+    ],
+    "production": [
+      "Gaumont"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q176053"
+    ]
+  },
   "hint": "Keep the corner storefront behind the pedestrian crossing the square.",
   "source": "https://movieloci.com/2203-Fugitives#snapshot-26115",
   "still": {

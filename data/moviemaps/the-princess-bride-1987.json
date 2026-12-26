@@ -9,6 +9,18 @@
   "lon": -9.43786,
   "scene": "The Cliffs of Insanity",
   "description": "The climbers make their way up the cliff face with open sea behind them.",
+  "analysis": "The strip of open sea beside the wall makes it possible to see exactly where the rock ends. Even without looking down, we can appreciate how little separates the climbers from a fall.",
+  "credits": {
+    "cinematography": [
+      "Adrian Biddle"
+    ],
+    "production": [
+      "20th Century Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q506418"
+    ]
+  },
   "hint": "Stay behind the barriers and use the zoom to isolate the rock wall on the right with a strip of sea on the left.",
   "source": "https://moviemaps.org/movies/1mk#9zs",
   "still": {

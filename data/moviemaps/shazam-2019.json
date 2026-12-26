@@ -9,6 +9,22 @@
   "lon": -79.382469,
   "scene": "Looking up at Billy",
   "description": "Freddy stops on a snowy sidewalk and looks up at his flying friend.",
+  "analysis": "The broad patch of snowy pavement around Freddy makes him look unusually small. When he looks up toward us, we get a sense of how high his friend has climbed.",
+  "credits": {
+    "cinematography": [
+      "Maxime Alexandre"
+    ],
+    "production": [
+      "DC Entertainment",
+      "New Line Cinema",
+      "Seven Bucks Productions",
+      "The Safran Company",
+      "Warner Bros. Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23685878"
+    ]
+  },
   "hint": "For a ground-level alternative, hold the camera above eye level and point it down, leaving the pavement visible around the figure.",
   "source": "https://moviemaps.org/movies/3tu#k3h",
   "still": {

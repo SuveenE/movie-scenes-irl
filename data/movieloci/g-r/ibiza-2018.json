@@ -9,6 +9,19 @@
   "lon": 2.152247,
   "scene": "Barcelona sightseeing",
   "description": "The friends tour Barcelona after arriving in Spain.",
+  "analysis": "The fountains draw the eye up to a dome sitting neatly above them in the afternoon light. The formal symmetry has the pleasing completeness of a photograph the friends might take home.",
+  "credits": {
+    "cinematography": [
+      "Daniel Moder"
+    ],
+    "production": [
+      "Gary Sanchez Productions",
+      "Good Universe"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q54153094"
+    ]
+  },
   "hint": "Center the dome above the fountains in late afternoon light.",
   "source": "https://movieloci.com/5157-Ibiza#snapshot-69360",
   "still": {

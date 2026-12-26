@@ -9,6 +9,20 @@
   "lon": 24.923198,
   "scene": "Outside the Ritz",
   "description": "Ansa and Holappa meet again outside the Ritz, the cinema where they had their first date. The film uses the entrance of a billiard hall in Töölö.",
+  "analysis": "A narrow window frame separates Ansa and Holappa even as they turn toward each other. With a red curtain and a poster for company, their hesitant reunion has the formality of a scene onstage.",
+  "credits": {
+    "cinematography": [
+      "Timo Salminen"
+    ],
+    "production": [
+      "Bufo",
+      "Pandora Film",
+      "Sputnik"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q113396073"
+    ]
+  },
   "source": "https://www.kinoafisha.info/en/movies/8371220/locations/",
   "imdb": "tt21027780",
   "hint": "Frame both people from the waist up, facing each other. Keep the window frame between them and leave a little of the poster case visible at the left.",

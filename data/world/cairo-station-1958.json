@@ -9,6 +9,20 @@
   "lon": 31.2461,
   "scene": "A newspaper seller at work",
   "description": "Qinawi sells papers among the crowds at the station. The concourse and platforms supply much of the action.",
+  "analysis": "The steel roof spans several trains at once, holding the crossing streams of passengers in a single view. A person can slip out of sight here without ever leaving the station.",
+  "credits": {
+    "cinematography": [
+      "Alevise Orfanelli"
+    ],
+    "production": [
+      "Gabriel Talhami Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q765535",
+      "https://en.wikipedia.org/wiki/Cairo_Station",
+      "https://www.kviff.com/en/programme/film/52/28411-cairo-station"
+    ]
+  },
   "source": "https://metatake.net/film/locations/cairo-station-1958",
   "imdb": "tt0051390",
   "metatake": "cairo-station-1958",

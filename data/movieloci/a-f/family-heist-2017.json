@@ -9,6 +9,19 @@
   "lon": 6.155091,
   "scene": "The lake at Geneva",
   "description": "The fountain rises above a passing boat as the film introduces Geneva.",
+  "analysis": "A passing boat gives the fountain a startling measure of scale. Even the line of the mountains sits well below the top of the spray, making the jet the most prominent feature of Geneva’s skyline.",
+  "credits": {
+    "cinematography": [
+      "Vincent Gallot"
+    ],
+    "production": [
+      "Radar Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28214951",
+      "https://en.wikipedia.org/wiki/Mes_trésors"
+    ]
+  },
   "hint": "From the promenade, keep the mountains halfway up the frame and the fountain just left of center. Wait for a boat to cross below it.",
   "source": "https://movieloci.com/7506-Family-Heist#snapshot-102969",
   "still": {

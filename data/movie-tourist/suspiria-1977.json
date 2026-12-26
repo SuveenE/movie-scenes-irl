@@ -9,6 +9,19 @@
   "lon": 11.56533,
   "scene": "Daniel crosses the square",
   "description": "Two floodlit classical façades face the darkness as Daniel and his guide dog cross the empty plaza.",
+  "analysis": "The floodlights make the edges of the plaza exceptionally clear while leaving its center hard to read. We have to search that darkness for Daniel and his dog.",
+  "credits": {
+    "cinematography": [
+      "Luciano Tovoli"
+    ],
+    "production": [
+      "Seda Spettacoli"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q546900",
+      "https://en.wikipedia.org/wiki/Suspiria"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2015/05/suspiria-1977.html",
   "hint": "Use a wide lens from the pedestrian edge of the plaza. Keep the columned museum on the left and a stretch of dark open space between the buildings.",
   "still": {

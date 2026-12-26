@@ -9,6 +9,20 @@
   "lon": 2.478979,
   "scene": "Meeting the warden",
   "description": "Alexander encounters his prison warden.",
+  "analysis": "A row of trees makes it easy to judge the distance along the pavement. With such a long view ahead, an encounter with a familiar face seems particularly difficult to avoid.",
+  "credits": {
+    "cinematography": [
+      "Henri Decaë"
+    ],
+    "production": [
+      "Cerito Films",
+      "Gaumont International"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q937140",
+      "https://fr.wikipedia.org/wiki/Le_Guignolo"
+    ]
+  },
   "hint": "Look down the pavement with the row of trees receding on the right.",
   "source": "https://movieloci.com/5199-Le-Guignolo#snapshot-70260",
   "still": {

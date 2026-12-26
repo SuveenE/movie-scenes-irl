@@ -9,6 +9,22 @@
   "lon": 168.723838,
   "scene": "Wolverine’s hideaway",
   "description": "Clouds gather in the mountains above the valley where Logan settles.",
+  "analysis": "The peaks rise high enough to make the valley look sheltered on all sides. Clouds gathering just above them give the same landscape a hint of danger for Logan.",
+  "credits": {
+    "cinematography": [
+      "Donald McAlpine"
+    ],
+    "production": [
+      "20th Century Studios",
+      "Ingenious Media",
+      "Marvel Entertainment",
+      "RatPac-Dune Entertainment",
+      "Seed Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q217552"
+    ]
+  },
   "hint": "At a signed lookout during visiting hours, zoom past the foreground hill until the peaks fill the upper half.",
   "source": "https://moviemaps.org/movies/1a#3cd",
   "still": {

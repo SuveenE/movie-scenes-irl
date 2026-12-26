@@ -9,6 +9,18 @@
   "lon": -117.870367,
   "scene": "Following Crisp",
   "description": "Kimble trails Cullen Crisp through the shopping center.",
+  "analysis": "The column comes close to cutting a face in profile out of the picture. Following someone through the mall suddenly seems a matter of keeping them in view from one pillar to the next.",
+  "credits": {
+    "cinematography": [
+      "Michael Chapman"
+    ],
+    "production": [
+      "Imagine Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q257630"
+    ]
+  },
   "hint": "With permission, frame a side profile beside an upper-level column.",
   "source": "https://movieloci.com/4143-Kindergarten-Cop#snapshot-53842",
   "still": {

@@ -9,6 +9,19 @@
   "lon": -84.371148,
   "scene": "Below the bridge",
   "description": "A van sits in the shadows beneath the arch of a bridge at night.",
+  "analysis": "The arch leaves a pocket of darkness big enough to conceal a van. Once the vehicle becomes visible, the curve of the bridge keeps drawing our attention back to its hiding place.",
+  "credits": {
+    "cinematography": [
+      "Salvatore Totino"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Marvel Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23010088"
+    ]
+  },
   "hint": "Use the park path to place the arch on the left and let the railing descend toward the right.",
   "source": "https://moviemaps.org/movies/39m#eq5",
   "still": {

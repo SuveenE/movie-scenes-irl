@@ -9,6 +9,22 @@
   "lon": 4.404923,
   "scene": "The road into Brussels",
   "description": "The triumphal arch appears above the tree-lined approach to the city.",
+  "analysis": "Trees screen the sides of the approach and leave the central opening clearly visible. The chariot above the arch gives the eye a precise destination long before the road reaches the city.",
+  "credits": {
+    "cinematography": [
+      "Priscila Guedes"
+    ],
+    "production": [
+      "Ici et Là Productions",
+      "Detailfilm",
+      "La Compagnie Cinématographique",
+      "Panache Productions"
+    ],
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Un_profil_pour_deux",
+      "https://www.crew-united.com/fr/Un-Profil-pour-deux__201828.html"
+    ]
+  },
   "hint": "Use the public park path to frame the middle arch between the trees. Keep the quadriga clear of the top edge.",
   "source": "https://movieloci.com/7454-Mr-Stein-Goes-Online#snapshot-101148",
   "still": {

@@ -9,6 +9,18 @@
   "lon": 9.6883,
   "scene": "An afternoon in the piazza",
   "description": "Oliver asks Elio how people spend their time as they sit outside a café in Crema's central square.",
+  "analysis": "Oliver and Elio face each other across a gap that opens onto the square. The distant arcade remains visible between them, giving their tentative conversation a conspicuously public setting.",
+  "credits": {
+    "cinematography": [
+      "Sayombhu Mukdeeprom"
+    ],
+    "production": [
+      "Sony Pictures Classics"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q25136757"
+    ]
+  },
   "source": "https://metatake.net/film/locations/call-me-by-your-name-2017",
   "imdb": "tt5726616",
   "metatake": "call-me-by-your-name-2017",

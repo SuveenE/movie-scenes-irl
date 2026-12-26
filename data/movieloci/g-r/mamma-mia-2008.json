@@ -9,6 +9,18 @@
   "lon": 23.489317,
   "scene": "The last boat",
   "description": "Harry and Sam race to catch the last boat.",
+  "analysis": "Water on both sides reduces the pier to a narrow strip pointing straight out of the port. With only one route to the boat, every remaining meter of the race is easy to count.",
+  "credits": {
+    "cinematography": [
+      "Haris Zambarloukos"
+    ],
+    "production": [
+      "Playtone"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q188850"
+    ]
+  },
   "hint": "Center the pier with open water on either side.",
   "source": "https://movieloci.com/2799-Mamma-Mia#snapshot-33513",
   "still": {

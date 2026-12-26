@@ -9,6 +9,20 @@
   "lon": -118.401522,
   "scene": "At the hospital",
   "description": "A vehicle follows the curved drive toward the fictional hospital.",
+  "analysis": "The bend takes the car out of a straight line with its destination. The pale wall and dense trees on either side keep our attention on how much of the approach remains hidden.",
+  "credits": {
+    "cinematography": [
+      "Dan Mindel"
+    ],
+    "production": [
+      "Bad Robot Productions",
+      "Paramount Pictures",
+      "Skydance Media"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q171711"
+    ]
+  },
   "hint": "When the grounds are open, follow the driveway with the lens, balancing the light stone wall on the left against trees on the right.",
   "source": "https://moviemaps.org/movies/ly#341",
   "still": {

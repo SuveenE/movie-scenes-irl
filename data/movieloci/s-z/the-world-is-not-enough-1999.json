@@ -9,6 +9,18 @@
   "lon": -2.932051,
   "scene": "Evading the police",
   "description": "Bond evades the police on the bridge.",
+  "analysis": "The rail dwindles to a thin line beside the walker on the bridge. That long view lets us see how far Bond has to go with very few places to turn aside.",
+  "credits": {
+    "cinematography": [
+      "Adrian Biddle"
+    ],
+    "production": [
+      "Eon Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q212145"
+    ]
+  },
   "hint": "Shoot along the footpath with the rail receding beside the walker.",
   "source": "https://movieloci.com/4232-The-World-Is-Not-Enough#snapshot-55321",
   "still": {

@@ -9,6 +9,18 @@
   "lon": -118.349772,
   "scene": "Back in Hill Valley",
   "description": "Marty catches up with Doc in the square at night.",
+  "analysis": "Streetlights diminish into the distance behind Marty and Doc, who stand close together in front. That contrast in depth gives them a little patch of privacy in the open square.",
+  "credits": {
+    "cinematography": [
+      "Dean Cundey"
+    ],
+    "production": [
+      "Amblin Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q230552"
+    ]
+  },
   "hint": "The square is on a studio backlot. During a permitted tour, line up the two figures closely with street lights receding behind them.",
   "source": "https://moviemaps.org/movies/1at#775",
   "still": {

@@ -9,6 +9,19 @@
   "lon": 4.896092,
   "scene": "Across the canal",
   "description": "Bond’s car crosses a brick canal bridge.",
+  "analysis": "The brick arch lifts the road above the canal and briefly puts Bond’s car on display. The railing marks its path in a clean horizontal line between the lamps and the water.",
+  "credits": {
+    "cinematography": [
+      "Ted Moore"
+    ],
+    "production": [
+      "Eon Productions",
+      "United Artists"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q107914"
+    ]
+  },
   "hint": "Face the center arch across the canal with railing and lamps above it.",
   "source": "https://movieloci.com/3214-Diamonds-Are-Forever#snapshot-38136",
   "still": {

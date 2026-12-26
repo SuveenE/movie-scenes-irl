@@ -9,6 +9,18 @@
   "lon": -0.270337,
   "scene": "Gathering for the hunt",
   "description": "Riders assemble for the hunt outside the château.",
+  "analysis": "The round towers rise in a pair above the riders, leaving a broad stretch of lawn for the gathering. The scale of the château lends even the preparations for a hunt a ceremonial quality.",
+  "credits": {
+    "cinematography": [
+      "Marcel Grignon"
+    ],
+    "production": [
+      "Gaumont"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1395971"
+    ]
+  },
   "hint": "Leave lawn below the paired round towers for the riders.",
   "source": "https://movieloci.com/4177-Fantomas-vs-Scotland-Yard#snapshot-54215",
   "still": {

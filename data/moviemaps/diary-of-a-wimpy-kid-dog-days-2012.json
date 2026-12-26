@@ -9,6 +9,20 @@
   "lon": -123.184328,
   "scene": "On the pier",
   "description": "The boys make their way along a sunlit wooden pier among holiday crowds.",
+  "analysis": "Masts stick up above the holiday crowd on the bright wooden pier. They keep the harbor in sight even as we’re drawn into the bustle at the boys’ level.",
+  "credits": {
+    "cinematography": [
+      "Anthony B. Richmond"
+    ],
+    "production": [
+      "20th Century Studios",
+      "Color Force",
+      "TSG Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2155483"
+    ]
+  },
   "hint": "Use a wide lens at chest height and stand to the side of the boardwalk. Keep the masts visible above the crowd.",
   "source": "https://moviemaps.org/movies/cg#3at",
   "still": {

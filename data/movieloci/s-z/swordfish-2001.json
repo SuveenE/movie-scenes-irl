@@ -9,6 +9,19 @@
   "lon": 7.285121,
   "scene": "Gabriel’s getaway",
   "description": "Gabriel escapes by boat with the money.",
+  "analysis": "Rows of masts narrow our view of open water to the harbor mouth. That small gap in a crowded scene tells us where Gabriel can slip away by boat.",
+  "credits": {
+    "cinematography": [
+      "Paul Cameron"
+    ],
+    "production": [
+      "Silver Pictures",
+      "Village Roadshow Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q486954"
+    ]
+  },
   "hint": "Face the harbor mouth between the rows of masts.",
   "source": "https://movieloci.com/2245-Swordfish#snapshot-26397",
   "still": {

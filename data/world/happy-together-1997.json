@@ -9,6 +9,22 @@
   "lon": -54.4367,
   "scene": "A journey from a lampshade",
   "description": "An image on a lamp draws the couple toward Iguazú. One of them finally reaches the falls alone.",
+  "analysis": "The dark cliff gives way to mist so thick that even the far side of the view disappears. Only one person stands at the rail, a painful detail at a destination two people had imagined visiting together.",
+  "credits": {
+    "cinematography": [
+      "Christopher Doyle"
+    ],
+    "production": [
+      "Jet Tone Production",
+      "Block 2 Pictures",
+      "Seowoo Film Company",
+      "Prénom H Co. Ltd."
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1204213",
+      "https://en.wikipedia.org/wiki/Happy_Together_(1997_film)"
+    ]
+  },
   "source": "https://metatake.net/film/locations/happy-together-1997",
   "shot": "https://transcendentalist.substack.com/p/happy-together",
   "imdb": "tt0118845",

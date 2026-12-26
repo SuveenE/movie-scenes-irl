@@ -9,6 +9,21 @@
   "lon": -77.030188,
   "scene": "Precrime headquarters",
   "description": "Anderton heads to Precrime headquarters.",
+  "analysis": "A dark arch closely bounds our first view of the curved courtyard. The change from a tight passage to a broad enclosure gives Anderton’s arrival at headquarters the feel of passing through a checkpoint.",
+  "credits": {
+    "cinematography": [
+      "Janusz Kamiński"
+    ],
+    "production": [
+      "20th Century Studios",
+      "Amblin Entertainment",
+      "Cruise/Wagner Productions",
+      "DreamWorks"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q244604"
+    ]
+  },
   "hint": "Look through the dark arch toward the curved courtyard.",
   "source": "https://movieloci.com/4117-Minority-Report#snapshot-52901",
   "still": {

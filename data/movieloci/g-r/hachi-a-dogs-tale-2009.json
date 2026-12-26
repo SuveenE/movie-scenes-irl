@@ -9,6 +9,25 @@
   "lon": 139.700594,
   "scene": "Hachikō at the station",
   "description": "The bronze dog stands outside Shibuya station.",
+  "analysis": "In profile the bronze dog has a clear outline against the many details of the shopping district. That fixed posture makes the idea of waiting particularly vivid outside a busy station.",
+  "credits": {
+    "cinematography": [
+      "Ron Fortunato"
+    ],
+    "production": [
+      "Stage 6 Films",
+      "Affirm Films",
+      "Hachiko, LLC",
+      "Grand Army Entertainment",
+      "Opperman Viner Chrystyn Entertainment",
+      "Scion Films",
+      "Inferno Production"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q59249",
+      "https://en.wikipedia.org/wiki/Hachi:_A_Dog's_Tale"
+    ]
+  },
   "hint": "Photograph the statue in profile against the shopping district.",
   "source": "https://movieloci.com/2882-Hachi-A-Dog-s-Tale#snapshot-34627",
   "still": {

@@ -9,6 +9,18 @@
   "lon": 15.138889,
   "scene": "Hannibal and his sister",
   "description": "Hannibal plays with his sister beside the pond.",
+  "analysis": "The tower and its reflection form an almost continuous upright line in the pond. Off to one side the jetty brings the scene back to the much smaller scale of the children’s play.",
+  "credits": {
+    "cinematography": [
+      "Ben Davis"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3114616"
+    ]
+  },
   "hint": "Place the jetty on the left and the tower above its reflection.",
   "source": "https://movieloci.com/1334-Hannibal-Rising#snapshot-14729",
   "still": {

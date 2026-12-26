@@ -9,6 +9,21 @@
   "lon": 15.606744,
   "scene": "The waterfall confrontation",
   "description": "A waterfall fills the background during the confrontation.",
+  "analysis": "A man is barely visible in the shadow of the rock beside the bright waterfall. The rush of white draws our gaze away from precisely the place worth watching during a confrontation.",
+  "credits": {
+    "cinematography": [
+      "Ernst Wilhelm Kalinke"
+    ],
+    "production": [
+      "Rialto Film",
+      "Jadran Film"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q535427",
+      "https://de.wikipedia.org/wiki/Winnetou_3._Teil",
+      "https://wilder-westen.org/western/karl-may-filme/"
+    ]
+  },
   "hint": "Stay on the boardwalk and frame the cascade between darker rocks.",
   "source": "https://movieloci.com/79-Winnetou-3-Teil#snapshot-29651",
   "still": {

@@ -9,6 +9,20 @@
   "lon": -84.49215,
   "scene": "The Christmas tree lot",
   "description": "Carol stands beside a row of trees at the snowy Christmas market.",
+  "analysis": "Carol’s pale coat and hair stand out against the dark evergreens and a red market sign. Looking down at her gloved hands, she seems briefly alone in the middle of the bustle.",
+  "credits": {
+    "cinematography": [
+      "Edward Lachman"
+    ],
+    "production": [
+      "Film4 Productions",
+      "Killer Films",
+      "Number 9 Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q15963780"
+    ]
+  },
   "hint": "Choose a spot beside evergreens and frame a light coat to the left of a darker group. The market was temporary.",
   "source": "https://moviemaps.org/movies/191#6x3",
   "still": {

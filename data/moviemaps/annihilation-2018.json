@@ -9,6 +9,20 @@
   "lon": 0.804823,
   "scene": "On the beach",
   "description": "A figure stands against light reflecting off the wet shore.",
+  "analysis": "Reflected light on the wet shore gives the lower half of the picture almost the brightness of the sky. The figure beside that reflection seems to have very little solid ground underfoot.",
+  "credits": {
+    "cinematography": [
+      "Rob Hardy"
+    ],
+    "production": [
+      "Alcon Entertainment",
+      "Scott Rudin Productions",
+      "Skydance Media"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q25136228"
+    ]
+  },
   "hint": "On dry sand, position your subject just left of the reflection. Keep the horizon near the middle.",
   "source": "https://moviemaps.org/movies/3nq#gnk",
   "still": {

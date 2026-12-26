@@ -9,6 +9,23 @@
   "lon": 14.398333,
   "scene": "An audience at the palace",
   "description": "Uhl arrives at the palace that stands in for Schönbrunn.",
+  "analysis": "Dark statues interrupt the light across the palace façade. Their silhouettes are prominent enough to suggest figures standing guard, lending a watchful air to Uhl’s arrival after dark.",
+  "credits": {
+    "cinematography": [
+      "Dick Pope",
+      "Ervín Sanders"
+    ],
+    "production": [
+      "Bob Yari Productions",
+      "Contagious Entertainment",
+      "Miracle Pictures",
+      "Stillking Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q645735",
+      "https://en.wikipedia.org/wiki/The_Illusionist_(2006_film)"
+    ]
+  },
   "hint": "Keep the statues in silhouette against the illuminated façade.",
   "source": "https://movieloci.com/815-The-Illusionist#snapshot-8943",
   "still": {

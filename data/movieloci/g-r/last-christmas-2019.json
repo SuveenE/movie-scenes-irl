@@ -9,6 +9,22 @@
   "lon": -0.128848,
   "scene": "The hidden garden",
   "description": "Tom shows Kate the bench beneath the painted figures in a quiet garden.",
+  "analysis": "A painted figure sits directly above the couple, almost a third presence at the bench. The plants closing in from both edges give this small gathering a welcome sense of privacy.",
+  "credits": {
+    "cinematography": [
+      "John Schwartzman"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Feigco Entertainment",
+      "Perfect World Pictures",
+      "Calamity Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q60370884",
+      "https://en.wikipedia.org/wiki/Last_Christmas_(film)"
+    ]
+  },
   "hint": "Face the mural from the path. Center the seated pair beneath the middle figure and let the planting frame both edges.",
   "source": "https://movieloci.com/7030-Last-Christmas#snapshot-95386",
   "still": {

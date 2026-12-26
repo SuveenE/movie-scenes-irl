@@ -9,6 +9,18 @@
   "lon": -1.360972,
   "scene": "On the estate",
   "description": "A car approaches through the grounds of the country estate.",
+  "analysis": "The drive and the strip of water divide the grounds into two long bands. The approaching car supplies the only obvious measure of how far the estate stretches into the distance.",
+  "credits": {
+    "cinematography": [
+      "Roger Pratt"
+    ],
+    "production": [
+      "Warner Bros. Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q494985"
+    ]
+  },
   "hint": "From an allowed visitor path, line up the drive at the left with a strip of water on the right.",
   "source": "https://moviemaps.org/movies/19p#8nt",
   "still": {

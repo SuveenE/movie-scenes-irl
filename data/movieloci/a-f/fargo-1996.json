@@ -9,6 +9,19 @@
   "lon": -93.269723,
   "scene": "The road to Minneapolis",
   "description": "The kidnappers head toward Minneapolis.",
+  "analysis": "From above, the road and the skyline fit into a single glance. The city looks close enough to reach, yet all the ground still to cover gives the journey a strangely drawn-out quality.",
+  "credits": {
+    "cinematography": [
+      "Roger Deakins"
+    ],
+    "production": [
+      "PolyGram Filmed Entertainment",
+      "Working Title Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q222720"
+    ]
+  },
   "hint": "Use a public overlook to place the skyline above the road.",
   "source": "https://movieloci.com/2859-Fargo#snapshot-34363",
   "still": {

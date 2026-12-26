@@ -9,6 +9,18 @@
   "lon": 7.467155,
   "scene": "The ice of Hoth",
   "description": "A dark probe droid hovers over snow on Hoth.",
+  "analysis": "The probe’s dark outline breaks up an expanse of nearly uninterrupted white. Off to one side, it looks like the first sign of an intrusion that could spread across the snow.",
+  "credits": {
+    "cinematography": [
+      "Peter Suschitzky"
+    ],
+    "production": [
+      "Lucasfilm"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q181795"
+    ]
+  },
   "hint": "Stay in the village and zoom toward the ice. Place a dark object in the lower right to mimic the droid against white snow.",
   "source": "https://moviemaps.org/movies/18y#6l1",
   "still": {

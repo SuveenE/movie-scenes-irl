@@ -9,6 +9,19 @@
   "lon": 14.404149,
   "scene": "Looking for Kolya",
   "description": "František searches the station for Kolya.",
+  "analysis": "The lines between the floor tiles draw the eye unerringly to an orange sign. The contrast between finding one’s way so easily and finding a particular child in the station gives the search its urgency.",
+  "credits": {
+    "cinematography": [
+      "Vladimír Smutný"
+    ],
+    "production": [
+      "Biograf Jan Svěrák",
+      "Portobello Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1141186"
+    ]
+  },
   "hint": "Use the tiled floor to lead toward the orange station sign.",
   "source": "https://movieloci.com/329-Kolya#snapshot-3386",
   "still": {

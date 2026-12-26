@@ -9,6 +9,19 @@
   "lon": -113.850311,
   "scene": "Across the salt",
   "description": "A yellow bus crosses a huge expanse of pale salt beneath a distant mountain range.",
+  "analysis": "The yellow bus stands out even when it occupies a tiny fraction of the frame. Between the bus and the distant mountains, the bare salt offers almost no way to judge how far it still has to go.",
+  "credits": {
+    "cinematography": [
+      "Markus Förderer"
+    ],
+    "production": [
+      "20th Century Studios",
+      "Centropolis Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q19614711"
+    ]
+  },
   "hint": "From the public viewing area, keep the rocky horizon high and look for one small object against the open ground.",
   "source": "https://moviemaps.org/movies/270#9z3",
   "still": {

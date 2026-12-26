@@ -9,6 +9,20 @@
   "lon": 12.478112,
   "scene": "A wedding in Rome",
   "description": "A high view establishes Rome with the obelisk of Piazza del Popolo in the foreground.",
+  "analysis": "Looking steeply down makes the two curves of the piazza easy to trace around the obelisk. With very little sky in view, the streets of Rome seem to extend almost to the horizon.",
+  "credits": {
+    "cinematography": [
+      "Hubert Taczanowski"
+    ],
+    "production": [
+      "Notorious Pictures",
+      "Tempo Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q63565845",
+      "https://en.wikipedia.org/wiki/Love_Wedding_Repeat"
+    ]
+  },
   "hint": "From the terrace, center the obelisk between the two curving sides of the square. Tilt down until the horizon nearly touches the top.",
   "source": "https://movieloci.com/7353-Love-Wedding-Repeat#snapshot-100043",
   "still": {

@@ -9,6 +9,19 @@
   "lon": 12.832374,
   "scene": "At the ancient temple",
   "description": "Helena and Indy pause among the sunlit stones of the temple.",
+  "analysis": "The two figures divide the sunlit space between the columns. Seeing Helena and Indy at the same scale makes their pause feel like a moment of equality, even as the ruins dwarf them both.",
+  "credits": {
+    "cinematography": [
+      "Janusz Kamiński"
+    ],
+    "production": [
+      "Lucasfilm",
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q24278982"
+    ]
+  },
   "hint": "From the visitor path, put two figures on opposite sides of center with columns rising behind their shoulders.",
   "source": "https://moviemaps.org/movies/4th#one",
   "still": {

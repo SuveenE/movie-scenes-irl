@@ -9,6 +9,20 @@
   "lon": 7.4708615,
   "scene": "Nathan's retreat",
   "description": "The hotel's glass cabins and forest surroundings form part of Nathan's secluded home and research facility.",
+  "analysis": "The glass lets us see as far into the forest as Caleb can. The dark divisions across that expansive view keep reminding us how completely the building separates him from the river outside.",
+  "credits": {
+    "cinematography": [
+      "Rob Hardy"
+    ],
+    "production": [
+      "DNA Films",
+      "Film4 Productions",
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16635326"
+    ]
+  },
   "source": "https://metatake.net/film/locations/ex-machina-2014",
   "imdb": "tt0470752",
   "metatake": "ex-machina-2014",

@@ -9,6 +9,18 @@
   "lon": -0.101269,
   "scene": "Outside the restaurant",
   "description": "A line of red brick buildings recedes along the road outside the restaurant.",
+  "analysis": "The curb and a row of red brick façades run away together down the road. From pavement level the restaurant appears to belong to an entirely ordinary stretch of the neighborhood.",
+  "credits": {
+    "cinematography": [
+      "Peter Suschitzky"
+    ],
+    "production": [
+      "Focus Features"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q752017"
+    ]
+  },
   "hint": "Follow the pavement with your lens at chest height, keeping the curb low on the left.",
   "source": "https://moviemaps.org/movies/19s#8ty",
   "still": {

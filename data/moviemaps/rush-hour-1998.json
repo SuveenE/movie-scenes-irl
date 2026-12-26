@@ -9,6 +9,18 @@
   "lon": -118.270244,
   "scene": "The China exposition",
   "description": "Red lanterns hang above the carpet at the exposition entrance.",
+  "analysis": "A canopy of red lanterns fills the space above the visitors’ heads. Seen straight on against the glass entrance, the decorations announce the occasion well before we can study anyone arriving.",
+  "credits": {
+    "cinematography": [
+      "Adam Greenberg"
+    ],
+    "production": [
+      "New Line Cinema"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q255342"
+    ]
+  },
   "hint": "Face the glass entrance directly and leave enough space above the figures to include the canopy.",
   "source": "https://moviemaps.org/movies/wt#jkz",
   "still": {

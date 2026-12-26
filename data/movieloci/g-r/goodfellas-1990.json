@@ -9,6 +9,18 @@
   "lon": -73.899225,
   "scene": "Waiting for a truck",
   "description": "Henry and Tommy wait outside the diner for a truck.",
+  "analysis": "Neon draws the eye to the diner corner before it settles on the two men off to the side. Henry and Tommy have found a surprisingly inconspicuous place to wait beside such a conspicuous sign.",
+  "credits": {
+    "cinematography": [
+      "Michael Ballhaus"
+    ],
+    "production": [
+      "Warner Bros. Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q42047"
+    ]
+  },
   "hint": "Keep two figures left of the neon corner sign.",
   "source": "https://movieloci.com/2184-Goodfellas#snapshot-25979",
   "still": {

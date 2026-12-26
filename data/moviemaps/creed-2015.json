@@ -9,6 +9,18 @@
   "lon": -75.180881,
   "scene": "At the Rocky statue",
   "description": "Visitors pose under the statue with the museum behind them.",
+  "analysis": "Visitors raise their hands directly below the statue with the museum roof behind them. The tight grouping makes it easy to compare a famous gesture with the delight of copying it.",
+  "credits": {
+    "cinematography": [
+      "Maryse Alberti"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18822138"
+    ]
+  },
   "hint": "At the foot of the steps, line up the statue with the museum roof and crop just above the visitors’ raised hands.",
   "source": "https://moviemaps.org/movies/1ar#75c",
   "still": {

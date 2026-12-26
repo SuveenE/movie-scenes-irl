@@ -9,6 +9,18 @@
   "lon": -0.111288,
   "scene": "The crossword test",
   "description": "Turing recruits candidates through a crossword test.",
+  "analysis": "Stone façades recede above a line of sandbags along the pavement. The contrast between elegant masonry and improvised defenses gives the seemingly ordinary business of recruiting crossword enthusiasts a wartime urgency.",
+  "credits": {
+    "cinematography": [
+      "Óscar Faura"
+    ],
+    "production": [
+      "Black Bear Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q14918344"
+    ]
+  },
   "hint": "Look past the arches along the line of stone façades.",
   "source": "https://movieloci.com/3177-The-Imitation-Game#snapshot-37885",
   "still": {

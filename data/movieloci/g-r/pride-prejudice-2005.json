@@ -9,6 +9,19 @@
   "lon": -1.640302,
   "scene": "Elizabeth above the moors",
   "description": "Elizabeth pauses above the open moors.",
+  "analysis": "From this distance Elizabeth occupies very little of the picture, yet her outline is easy to find against the open moors. Her stillness gives us time to take in the extent of the view.",
+  "credits": {
+    "cinematography": [
+      "Roman Osin"
+    ],
+    "production": [
+      "StudioCanal",
+      "Working Title Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q270385"
+    ]
+  },
   "hint": "Use a distant viewpoint and keep your subject well back from the drop.",
   "source": "https://movieloci.com/2423-Pride-amp-Prejudice#snapshot-30095",
   "still": {
