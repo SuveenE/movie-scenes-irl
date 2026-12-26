@@ -1,16 +1,9 @@
 import { scenes } from '../catalog'
 import type { Scene } from '../catalog'
 
-// Outdoor compositions you can frame from a public path or square with a phone.
-const easyShots = new Set([
-  'rocky-1976', 'rocky-ii-1979', 'tears-of-steel', 'the-matrix-1999',
-  'home-alone-2-lost-in-new-york-1992', 'spider-man-2002', 'spider-man-homecoming-2017',
-  'harry-potter-and-the-half-blood-prince-2009', '28-days-later-2002',
-  'the-devil-wears-prada-2006', 'amelie-2001', 'roman-holiday-1953',
-])
-export const isEasyShot = (scene: Scene) => easyShots.has(scene.id) && !scene.filesOnly && !scene.withheld?.length
+export const isEasyShot = (scene: Scene) => (scene.ease ?? 0) >= 4 && !scene.filesOnly && !scene.withheld?.length
 
-const featured = ['rocky-1976', 'tears-of-steel', 'crazy-rich-asians', 'the-bridge-on-the-river-kwai', 'the-hangover-part-ii', 'amelie-2001', 'equals', '28-days-later-2002']
+const featured = ['rocky-1976', 'the-hangover-part-ii', 'la-la-land-cathys-corner', 'the-sound-of-music-mirabell-steps', 'good-will-hunting-1997', 'joker-2019', 'tears-of-steel', 'crazy-rich-asians', 'the-bridge-on-the-river-kwai', 'amelie-2001', 'equals', '28-days-later-2002']
 const byId = new Map(scenes.map(s => [s.id, s]))
 export const sequence = Array.from(new Set([...featured.flatMap(id => byId.get(id) ?? []), ...scenes]))
 export const alphabetical = [...scenes].sort((a, b) => a.film.localeCompare(b.film, 'en'))
@@ -30,6 +23,8 @@ export function route(hash: string) {
     report: view === 'copyright' ? match : undefined,
     view: view === 'copyright' ? 'copyright' : view === 'add' ? 'add' : view === 'scene' ? match ? 'scene' : 'missing' : view === 'saved' || view === 'index' ? view : 'globe',
     scene: match ?? sequence[0],
+    popular: view === 'index' && params.get('popular') === '1',
+    done: view === 'saved' && params.get('done') === '1',
     easyOnly: params.get('easy') === '1',
     framesOnly: params.get('frames') === '1',
     query: params.get('q') || '',

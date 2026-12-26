@@ -9,7 +9,7 @@
 .pair-label a:hover { color: var(--accent); }
 .pair-image { position: relative; aspect-ratio: var(--ratio); background: var(--wash); width: 100%; align-self: start; }
 .pair-image img, .pair-image canvas, .pair-image .locator { display: block; width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; }
-.pair-image .in-person { object-position: 50% 35%; }
+.pair-image .in-person { object-fit: contain; }
 .pair-image .on-screen { object-fit: contain; background: #101319; }
 .pair figcaption { padding-top: 10px; overflow-wrap: anywhere; }
 .pair figcaption a { display: inline-flex; gap: 3px; }

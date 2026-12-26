@@ -3,6 +3,7 @@ import { scenes } from '../catalog'
 import type { Scene } from '../catalog'
 import { globeLink, region, sceneLink, sequence } from './discovery'
 import Globe from './Globe'
+import { Ease } from './Ease'
 import { Preview } from './Media'
 
 export interface Selection {
@@ -34,6 +35,7 @@ export function Explore(props: Selection) {
       <Preview key={scene.id} scene={scene} />
       <div aria-live="polite">
         <h1>{scene.film} <span className="year">{scene.year}</span></h1>
+        <div className="peek-links"><Ease scene={scene} compact /><a href="#index?popular=1">Popular reshoots <ArrowUpRight /></a></div>
         <p>{scene.description}</p>
       </div>
       <div className="peek-end">
