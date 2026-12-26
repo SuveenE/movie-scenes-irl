@@ -112,8 +112,11 @@ footer a:hover, .suggest button:hover, .suggest button[aria-pressed=true], .resu
 .finder { border-bottom: 1px solid var(--muted); gap: 16px; }
 .finder input { width: 100%; min-width: 0; padding: 14px 0; font-size: 20px; outline: none; }
 .finder:focus-within { border-color: var(--accent); }
-.index-filters { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 4px 20px; }
-.index-filters label { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; font-size: 14px; cursor: pointer; }
+.index-filters { display: flex; align-items: end; flex-wrap: wrap; gap: 10px 20px; }
+.index-filters label:has(select) { display: grid; gap: 5px; color: var(--muted); font-size: 13px; }
+.index-filters select { background: var(--paper); color: var(--ink); border: 1px solid #a2a6aa; border-radius: 5px; padding: 0 8px; font: 500 15px var(--sans); height: 40px; width: 100%; cursor: pointer; }
+.reset-filters { height: 40px; font-size: 14px; text-decoration: underline; text-underline-offset: 3px; color: var(--accent); }
+.index-filters label { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; font-size: 14px; cursor: pointer; }
 .index-filters input { margin: 0; width: 16px; height: 16px; accent-color: var(--accent); }
 .suggest { display: flex; flex-wrap: wrap; color: var(--muted); gap: 8px 17px; font-size: 14px; }
 .suggest button { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
@@ -167,6 +170,11 @@ footer a:hover, .suggest button:hover, .suggest button[aria-pressed=true], .resu
   .results .thumb { grid-row: 1/3; aspect-ratio: 1; }
   .results a > :nth-child(3) { grid-column: 2; }
   .finder input { font-size: 17px; }
+  .directory > * + * { margin-top: 14px; }
+  .index-filters { display: grid; grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr); gap: 6px 12px; }
+  .index-filters label:has(select) { grid-template-columns: minmax(0, 1fr); }
+  .index-filters select { min-width: 0; font-size: 16px; padding-inline: 5px; }
+  .reset-filters { justify-self: start; }
   .suggest { gap: 0 16px; align-items: center; }
   .suggest button { min-height: 36px; }
   .paging { font-size: 12px; }
@@ -174,6 +182,7 @@ footer a:hover, .suggest button:hover, .suggest button[aria-pressed=true], .resu
   .action { font-size: 14px; }
 }
 @media (max-width: 410px) {
+  .peek .ease-label { display: none; }
   .peek-end .action { padding-inline: 10px; gap: 4px; }
 }
 @media (max-width: 370px) {

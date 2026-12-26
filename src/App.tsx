@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { ArrowLeft, BookOpen, Globe2, Bookmark, Search, Plus, Github } from 'lucide-react'
 import { scenes } from './catalog'
-import { countries, github, globeLink, region, route } from './atlas/discovery'
+import { countries, filterParams, github, globeLink, region, route, type Filters } from './atlas/discovery'
 import { Explore } from './atlas/Explore'
 import { Index } from './atlas/Index'
 import { Copyright } from './guide/Copyright'
@@ -11,19 +11,16 @@ import { useCollection } from './atlas/useCollection'
 import './style.css'
 
 export default function App() {
-  const [{ view, scene, query, framesOnly, easyOnly, report, popular, done }, setRoute] = useState(() => route(location.hash))
+  const [{ view, scene, filters, report, popular, done }, setRoute] = useState(() => route(location.hash))
   const saved = useCollection('saved')
   const completed = useCollection('completed')
   const total = new Set([...saved.items, ...completed.items]).size
   const [last, remember] = useState(scene)
 
-  const change = (q: string, frames = framesOnly, easy = easyOnly) => {
-    const params = new URLSearchParams()
+  const change = (patch: Partial<Filters>) => {
+    const params = filterParams({ ...filters, ...patch })
     if (popular) params.set('popular', '1')
     if (done) params.set('done', '1')
-    if (q) params.set('q', q)
-    if (easy) params.set('easy', '1')
-    if (frames) params.set('frames', '1')
     history.replaceState(null, '', '#' + view + (params.size ? '?' + params.toString() : ''))
     setRoute(route(location.hash))
   }
@@ -68,7 +65,7 @@ export default function App() {
       view === 'globe' ? <Explore {...selection} /> :
       view === 'missing' ? <main className="directory"><h1>Scene unavailable</h1><a href="#index" className="action"><ArrowLeft /> Browse the index</a></main> :
       <Index saved={saved.items} completed={completed.items} popular={popular} done={done}
-        onlySaved={view === 'saved'} query={query} framesOnly={framesOnly} easyOnly={easyOnly} change={change} />}
+        onlySaved={view === 'saved'} filters={filters} change={change} />}
     <footer>
       <a href="#index">{scenes.length} scenes · {countries.size} countries &amp; territories</a>
       <span><a href="https://metatake.net/">Metatake</a> · <a href="https://moviemaps.org/">MovieMaps</a> · <a href="https://movieloci.com/">Movieloci</a> · <a href={github + '/blob/main/ATTRIBUTION.md'}>All credits</a> · <a href={view === 'scene' || view === 'globe' ? '#copyright/' + scene.id : '#copyright'}>Copyright &amp; takedowns</a></span>
