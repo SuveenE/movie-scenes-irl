@@ -1,0 +1,48 @@
+{
+  "id": "captain-fantastic-2016",
+  "film": "Captain Fantastic",
+  "year": 2016,
+  "imdb": "tt3553976",
+  "city": "Fidalgo Island",
+  "country": "United States",
+  "credits": {
+    "cinematography": [
+      "Stéphane Fontaine"
+    ],
+    "production": [
+      "Electric City Entertainment",
+      "ShivHans Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Captain_Fantastic_(film)"
+    ]
+  },
+  "place": "Rosario Head, Deception Pass State Park",
+  "lat": 48.41632,
+  "lon": -122.664393,
+  "reference": "https://parks.wa.gov/sites/default/files/2024-05/Deception%20Pass%20Park%20Brochure.pdf#page=2",
+  "scene": "The family gathers at Rosario Head",
+  "description": "A family stands around a funeral pyre on a grassy headland, with a small wooded island beyond them.",
+  "analysis": "The figure in red stands almost directly below the right tip of the island. The wide stretch of still water around that little group gives their farewell a sense of privacy.",
+  "hint": "From a level section of the Rosario Head Trail well inland, look across the water toward a wooded island. Ask friends to stand in a loose arc on the broad path, one in red near the middle. Step back along the trail to keep them small below the horizon.",
+  "caution": "Stay well back from cliffs and on designated paths. Skip the pyre and leave the vegetation undisturbed.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://moviemaps.org/movies/1ep#820",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/sje.579ly4.940.jpg",
+    "source": "https://moviemaps.org/images/sje",
+    "credit": "© Captain Fantastic Productions, LLC",
+    "kind": "frame",
+    "alt": "A family stands around a funeral pyre on a grassy headland, with a small wooded island beyond them."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/129v.autrrx.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/37655113746/",
+    "credit": "Jeff Hitchcock · Rosario Head",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "A dry path passes trees and an exposed rocky bluff at Rosario Head, with water to the left.",
+    "note": "The photograph follows the headland. The film faces out toward an island."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "line-walker-2-invisible-spy-2019",
+  "film": "Line Walker 2: Invisible Spy",
+  "year": 2019,
+  "imdb": "tt10295602",
+  "city": "Madrid",
+  "country": "Spain",
+  "credits": {
+    "cinematography": [
+      "Jason Kwan"
+    ],
+    "production": [
+      "Shaw Brothers International Pictures (Hong Kong)",
+      "Television Broadcasts Limited (Hong Kong)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Line_Walker_2:_Invisible_Spy"
+    ]
+  },
+  "place": "Palace of Linares",
+  "lat": 40.419885,
+  "lon": -3.692087,
+  "reference": "https://www.casamerica.es/node/19309",
+  "scene": "The office beyond the columns",
+  "description": "A solitary figure stands at a bright window behind a gold sofa, flanked by two seated people and dark pillars.",
+  "analysis": "The pillars repeat the verticals of the curtains and turn the room into a series of smaller frames. All that gilding leads back to the tiny patch of daylight behind the standing figure.",
+  "hint": "If your tour includes this room and photography is allowed, line up a doorway with the centre of a tall window beyond it. Step back until a dark strip on each side cuts the visible room to a narrow rectangle.",
+  "caution": "Room access varies. Check tour and photography rules with Casa de América. Keep to the visitor route.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://moviemaps.org/movies/4p6#of0",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/23mk.14hdr4.940.jpg",
+    "source": "https://moviemaps.org/images/23mk",
+    "credit": "© Shaw Brothers Pictures International Ltd. & J.Q. Pictures Limited",
+    "kind": "frame",
+    "alt": "A solitary figure stands at a bright window behind a gold sofa, flanked by two seated people and dark pillars."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/277n.9scxdr.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/52886106457/",
+    "credit": "Jeff Hitchcock · Palace of Linares",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The pale stone facade and rounded corner of Palacio de Linares at Plaza de Cibeles.",
+    "note": "The exterior identifies the palace. The office scene was shot inside."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "i-m-so-excited-2013",
+  "film": "I'm So Excited!",
+  "year": 2013,
+  "imdb": "tt2243389",
+  "city": "Madrid",
+  "country": "Spain",
+  "credits": {
+    "cinematography": [
+      "José Luis Alcaine"
+    ],
+    "production": [
+      "El Deseo"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/I'm_So_Excited!"
+    ]
+  },
+  "place": "Viaducto de Segovia",
+  "lat": 40.414164,
+  "lon": -3.713609,
+  "scene": "Madrid through the glass",
+  "description": "Reflections of a Madrid street overlap the back of a woman standing behind glass.",
+  "analysis": "The pane puts the roofline and bright lettering on top of the figure. The upright join just to her left holds those overlapping streets together.",
+  "hint": "For a safe version, photograph a friend facing a ground-floor shop window near the viaduct. Keep both people on the pavement, place a vertical seam just left of the figure and shift sideways until roofs reflect across their shoulders.",
+  "caution": "Use a ground-level reflection away from traffic and the bridge edge. Leave all barriers untouched.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://moviemaps.org/movies/4kz#nnx",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/22a8.2bao6s.940.jpg",
+    "source": "https://moviemaps.org/images/22a8",
+    "credit": "© El Deseo D.A.S.L.U.",
+    "kind": "frame",
+    "alt": "Reflections of a Madrid street overlap the back of a woman standing behind glass."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/27gu.4zpa85.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/52938581786/",
+    "credit": "Jeff Hitchcock · Viaducto de Segovia",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The arches of the Viaducto de Segovia span the street below in Madrid.",
+    "note": "The photograph shows the bridge from below. The scene is composed through glass on the upper level."
+  }
+}

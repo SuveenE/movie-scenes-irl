@@ -1,0 +1,45 @@
+{
+  "id": "almost-adults-2016",
+  "film": "Almost Adults",
+  "year": 2016,
+  "imdb": "tt4686862",
+  "city": "Toronto",
+  "country": "Canada",
+  "credits": {
+    "cinematography": [
+      "Ryan Glover"
+    ],
+    "production": [
+      "Unsolicited Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Almost_Adults"
+    ]
+  },
+  "place": "Queen's Park",
+  "lat": 43.664431,
+  "lon": -79.392405,
+  "scene": "A day out under the trees",
+  "description": "The view opens on a wide stretch of lawn, with small figures between trees and benches on a path beyond.",
+  "analysis": "The trunks divide the view into narrow openings. The figures are small enough to disappear behind the next tree, giving their walk a rhythm even in a single image.",
+  "hint": "Look across a lawn toward a path with several trees between you and the walkers. Put one broad trunk just left of centre. Wait for two friends to enter the opening to its right, keeping their feet above the strip of bright grass.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/34h#dla",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/qka.e27srr.940.jpg",
+    "source": "https://moviemaps.org/images/qka",
+    "credit": "© Unsolicited Pictures Inc.",
+    "kind": "frame",
+    "alt": "The view opens on a wide stretch of lawn, with small figures between trees and benches on a path beyond."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/13nv.ejtykx.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/38471629461/",
+    "credit": "Jeff Hitchcock · Queen's Park",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "A narrow path winds across a green lawn under mature trees in Queen’s Park.",
+    "note": "The photograph shows more of the canopy and curves into the park. The scene looks across the walkers’ path."
+  }
+}

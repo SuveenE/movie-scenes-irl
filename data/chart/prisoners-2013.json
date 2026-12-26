@@ -1,0 +1,54 @@
+{
+  "id": "prisoners-2013",
+  "imdb": "tt1392214",
+  "film": "Prisoners",
+  "year": 2013,
+  "credits": {
+    "cinematography": [
+      "Roger A. Deakins"
+    ],
+    "production": [
+      "Alcon Entertainment",
+      "8:38 Productions",
+      "Madhouse Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Prisoners_(2013_film)",
+      "https://www.wikidata.org/wiki/Q3404003"
+    ]
+  },
+  "place": "Porterdale Mill on the Yellow River",
+  "city": "Porterdale",
+  "country": "United States",
+  "lat": 33.57012,
+  "lon": -83.89718,
+  "scene": "The search boat passes the mill",
+  "description": "The search for the missing girls moves to the water. A boat crosses the Yellow River in front of Porterdale’s red brick mill.",
+  "analysis": "The boat takes up a sliver of the lower left corner. Row after row of dark windows makes the search party look small, even before the eye follows the water downstream.",
+  "hint": "Look across the river from the public bank near the Main Street bridge. Turn your phone sideways. Put the tallest square tower just right of center and the waterline halfway up the picture. Leave space on the left for a passing boat.",
+  "caution": "Use a public path or overlook. Stay off the rocks and out of the water. The mill contains private residences.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://movieloci.com/2427-Prisoners#snapshot-28788",
+  "reference": "https://www.atlasofwonders.com/2022/12/where-was-prisoners-filmed.html",
+  "cue": {
+    "time": "00:33:10",
+    "source": "https://movieloci.com/2427-Prisoners#snapshot-28788"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1478-Prisoners/30266-Hledani-pokracuje@thumb.webp",
+    "source": "https://movieloci.com/2427-Prisoners#snapshot-28788",
+    "credit": "Prisoners (2013) via Movieloci · Kocourvbotach",
+    "alt": "A search boat at the lower left passes a long mill with two square towers on the opposite bank.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Porterdale%2C_Georgia_mill.JPG/960px-Porterdale%2C_Georgia_mill.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Porterdale,_Georgia_mill.JPG",
+    "credit": "Thomson200 · Wikimedia Commons",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "The brick mill and its square towers reflected in a broad stretch of the Yellow River.",
+    "note": "The photo looks across the same stretch of river from slightly farther back. Trees now cover part of the façade."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "bugonia-2025",
+  "film": "Bugonia",
+  "year": 2025,
+  "imdb": "tt12300742",
+  "city": "Atlanta",
+  "country": "United States",
+  "credits": {
+    "cinematography": [
+      "Robbie Ryan"
+    ],
+    "production": [
+      "Element Pictures",
+      "Square Peg",
+      "CJ ENM",
+      "Pith",
+      "Fruit Tree Enterprises"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bugonia_(film)"
+    ]
+  },
+  "place": "Pryor Street SW between Martin Luther King Jr. Drive and Alabama Street",
+  "lat": 33.751968,
+  "lon": -84.39052,
+  "scene": "At the back of the ambulance",
+  "description": "At night a figure leans around the open rear door of an ambulance, lit against a dark parking structure.",
+  "analysis": "The bright panel of the open door isolates a bent silhouette at the right. The roof line of the van cuts against the horizontal bands of the garage.",
+  "hint": "Use an ordinary parked van with permission and work from the pavement after dusk. Let the vehicle fill the left two thirds, then have a friend lean slightly into the open space at the right. Expose for the brightest panel.",
+  "caution": "Stay on the sidewalk for the entire shot. Give emergency vehicles and active driveways a wide berth.",
+  "ease": 2,
+  "angle": "different",
+  "source": "https://moviemaps.org/movies/4we#pfz",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2agt.do9lda.940.jpg",
+    "source": "https://moviemaps.org/images/2agt",
+    "credit": "© ENM/Fremantlemedia limited",
+    "kind": "frame",
+    "alt": "At night a figure leans around the open rear door of an ambulance, lit against a dark parking structure."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2b91.4e3360.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/55521247514/",
+    "credit": "Jeff Hitchcock · Pryor Street Southwest (between M.L.K. & Alabama)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "A parking structure on the right of Pryor Street SW with parked cars along the curb.",
+    "note": "The daylight photo looks down the street. The night scene faces the rows of openings across it."
+  }
+}

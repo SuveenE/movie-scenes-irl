@@ -1,0 +1,47 @@
+{
+  "id": "closed-circuit-2013",
+  "film": "Closed Circuit",
+  "year": 2013,
+  "imdb": "tt2218003",
+  "city": "London",
+  "country": "United Kingdom",
+  "credits": {
+    "cinematography": [
+      "Adriano Goldman"
+    ],
+    "production": [
+      "Working Title Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Closed_Circuit_(2013_film)"
+    ]
+  },
+  "place": "Borough Market",
+  "lat": 51.505501,
+  "lon": -0.090823,
+  "reference": "https://boroughmarket.org.uk/filming-and-photography/",
+  "scene": "Borough Market opens onto the street",
+  "description": "Shoppers cross beneath the white Borough Market sign as a figure heads straight into the covered aisle.",
+  "analysis": "The name spans most of the upper right, but the roof trusses point inward to a much darker triangle. The converging lines invite us to follow the solitary shopper into the crowd.",
+  "hint": "From the pavement outside the signed entrance, step back until a second arch shows at far left. Keep the peak of the glass roof near the top and wait for someone facing away to reach the middle of the opening.",
+  "caution": "Keep to one side of the entrance and follow the market’s photography guidance.",
+  "ease": 5,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/376#kwq",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1oq4.5griif.940.jpg",
+    "source": "https://moviemaps.org/images/1oq4",
+    "credit": "© Focus Features LLC",
+    "kind": "frame",
+    "alt": "Shoppers cross beneath the white Borough Market sign as a figure heads straight into the covered aisle."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1gqw.fsbjos.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/48353441512/",
+    "credit": "Jeff Hitchcock · Borough Market",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The Borough Market sign crosses a glass canopy above a busy London entrance.",
+    "note": "The photo is closer and tilts farther up. Leave more street and a little more of the adjoining facade on the left."
+  }
+}

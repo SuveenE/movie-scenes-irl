@@ -1,0 +1,51 @@
+{
+  "id": "the-night-caller-1975",
+  "film": "The Night Caller",
+  "year": 1975,
+  "imdb": "tt0073535",
+  "credits": {
+    "cinematography": [
+      "Jean Penzer"
+    ],
+    "production": [
+      "Cerito Films",
+      "Mondial Te.Fi."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Night_Caller_(1975_film)"
+    ]
+  },
+  "place": "Métro viaduct at Rue Nationale",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.832778,
+  "lon": 2.362222,
+  "scene": "The commissioner arrives",
+  "description": "Two men in long coats flank the bonnet of a dark car beneath the steel girders of the elevated Métro.",
+  "analysis": "The repeated diagonals of the steel truss run above both heads. The low camera gives the men and the car equal weight.",
+  "hint": "From the pavement at Rue Nationale, face across Boulevard Vincent-Auriol. Stand two friends apart with their shoulders below the steel span. Lower the lens to waist height and keep a strip of sky at upper right.",
+  "caution": "Keep the pose on the pavement, away from the cycle lane.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://movieloci.com/1420-The-Night-Caller#snapshot-15651",
+  "cue": {
+    "time": "01:31:54",
+    "source": "https://movieloci.com/1420-The-Night-Caller#snapshot-15651"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/716-Peur-sur-la-ville/16147-Komisar-si-jede-pro-pachatele@thumb.webp",
+    "source": "https://movieloci.com/1420-The-Night-Caller#snapshot-15651",
+    "credit": "The Night Caller (1975) via Movieloci",
+    "kind": "frame",
+    "alt": "Two men in long coats flank the bonnet of a dark car beneath the steel girders of the elevated Métro."
+  },
+  "placeView": {
+    "source": "https://movieloci.com/1420-The-Night-Caller#snapshot-15651",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/716-Peur-sur-la-ville/1667291787-20@thumb.webp",
+    "alt": "The Métro viaduct and the café on the far corner of the junction.",
+    "note": "The photo takes in more of the crossing. Crop to the centre of one span."
+  }
+}

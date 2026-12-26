@@ -1,0 +1,49 @@
+{
+  "id": "amelia-2009",
+  "film": "Amelia",
+  "year": 2009,
+  "imdb": "tt1129445",
+  "city": "Toronto",
+  "country": "Canada",
+  "credits": {
+    "cinematography": [
+      "Stuart Dryburgh"
+    ],
+    "production": [
+      "Mirabai Films",
+      "2S Films",
+      "Avalon Pictures",
+      "AE Electra Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amelia_(film)"
+    ]
+  },
+  "place": "Toronto Union Station",
+  "lat": 43.645181,
+  "lon": -79.380659,
+  "scene": "Two travellers beneath the wings",
+  "description": "A woman in a cloche and a man in a fedora exchange a look between the wings of two model aircraft outside Union Station.",
+  "analysis": "The dark wings dip into the bright space around the two hats. At this distance the little aircraft appear large enough to hem the travellers in.",
+  "hint": "Face the columns from the station forecourt. Have two friends stand close, the shorter on the left, turning toward one another. Hold a pair of small paper planes at the upper corners close to the lens and focus on the faces.",
+  "caution": "Choose a quiet spot away from queues and station doors.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://moviemaps.org/movies/rt#aum",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1x99.ezfj0s.940.jpg",
+    "source": "https://moviemaps.org/images/1x99",
+    "credit": "© Twentieth Century Fox Film Corporation, Avalon Pictures, LLC and Dune Entertainment III LLLC",
+    "kind": "frame",
+    "alt": "A woman in a cloche and a man in a fedora exchange a look between the wings of two model aircraft outside Union Station."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/hfv.ae6dnz.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/23745102702/",
+    "credit": "Jeff Hitchcock · Toronto Union Station",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "Toronto Union Station’s columned frontage with a row of banners and the CN Tower to the right.",
+    "note": "The film uses a tight crop of the station behind the hats and foreground display."
+  }
+}

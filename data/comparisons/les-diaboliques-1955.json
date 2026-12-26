@@ -1,0 +1,51 @@
+{
+  "id": "les-diaboliques-1955",
+  "film": "Les Diaboliques",
+  "year": 1955,
+  "imdb": "tt0046911",
+  "credits": {
+    "cinematography": [
+      "Armand Thirard"
+    ],
+    "production": [
+      "Filmsonor",
+      "Vera Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Les_Diaboliques_(film)"
+    ]
+  },
+  "place": "Carrefour Saint-Laurent",
+  "city": "Le Mesnil-Saint-Denis",
+  "country": "France",
+  "lat": 48.719745,
+  "lon": 2.002408,
+  "scene": "The roadside stop",
+  "description": "A dark van stops beside a small building on the right as the road dips away into open country.",
+  "analysis": "The empty left half of the frame makes the little group at the roadside stand out. The strip of road behind them disappears at the horizon.",
+  "hint": "From a public pedestrian viewpoint at the junction, put the pitched roof at the upper right. Keep the road low and leave most of the left side empty. Try a monochrome crop.",
+  "caution": "Skip the shot if there is no safe pedestrian space. Stay clear of private entrances.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://www.lieuxtournage.fr/7569-Les-Diaboliques#snapshot-102910",
+  "cue": {
+    "time": "00:51:25",
+    "source": "https://www.lieuxtournage.fr/7569-Les-Diaboliques#snapshot-102910"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3673-Les-Diaboliques/102910-Ravitaillement-en-essence-@thumb.webp",
+    "source": "https://www.lieuxtournage.fr/7569-Les-Diaboliques#snapshot-102910",
+    "credit": "Les Diaboliques (1955) via Lieuxtournage.fr",
+    "kind": "frame",
+    "alt": "A dark van stops beside a small building on the right as the road dips away into open country."
+  },
+  "placeView": {
+    "source": "https://www.lieuxtournage.fr/7569-Les-Diaboliques#snapshot-102910",
+    "credit": "allec · Lieuxtournage.fr",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3673-Les-Diaboliques/1592477680-9780@thumb.webp",
+    "alt": "A bend in the road beside a red roof and blue shutters.",
+    "note": "The junction has changed and trees interrupt the old view across the fields."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "bastille-day-the-take-2016",
+  "film": "Bastille Day (The Take)",
+  "year": 2016,
+  "imdb": "tt2368619",
+  "city": "London",
+  "country": "United Kingdom",
+  "credits": {
+    "cinematography": [
+      "Tim Maurice-Jones"
+    ],
+    "production": [
+      "Anonymous Content",
+      "Vendôme Pictures",
+      "StudioCanal",
+      "TF1 Films Production"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bastille_Day_(2016_film)"
+    ]
+  },
+  "place": "Old Royal Naval College",
+  "lat": 51.483279,
+  "lon": -0.005582,
+  "reference": "https://ornc.org/plan-a-visit/photography-and-filming-guidelines/",
+  "scene": "The crowd fills the courtyard",
+  "description": "A crowd presses into a narrow opening between pale stone buildings beneath a single dome.",
+  "analysis": "The crowd spreads across the bottom like a dark wedge. Its tip leads into the gap beneath the dome, turning that tiny opening into the focus of a huge gathering.",
+  "hint": "On a public visit to Greenwich, face along the buildings until a dome rises above the space between two wings. Keep a stretch of colonnade in the left foreground and use a wide horizontal crop. The architecture alone conveys the narrowing space.",
+  "caution": "The film uses a high viewpoint and a staged crowd. Stay at ground level and check the college’s rules for organised photography.",
+  "ease": 2,
+  "angle": "different",
+  "source": "https://moviemaps.org/movies/234#9o6",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1n75.da2fpu.940.jpg",
+    "source": "https://moviemaps.org/images/1n75",
+    "credit": "© StudioCanal S.A. TF1 Films Production S.A.S.",
+    "kind": "frame",
+    "alt": "A crowd presses into a narrow opening between pale stone buildings beneath a single dome."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Royal_Naval_College_Greenwich_view_from_the_Thames.jpg/960px-Royal_Naval_College_Greenwich_view_from_the_Thames.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Naval_College_Greenwich_view_from_the_Thames.jpg",
+    "credit": "Dmitry Tonkonog · Wikimedia Commons",
+    "alt": "The Old Royal Naval College seen across the Thames with two domes above the long river frontage.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "note": "The river view shows the wider college. The film sets the action inside the complex and frames a single dome."
+  }
+}

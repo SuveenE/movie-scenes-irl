@@ -1,0 +1,54 @@
+{
+  "id": "the-last-metro-1980",
+  "film": "The Last Metro",
+  "year": 1980,
+  "imdb": "tt0080610",
+  "credits": {
+    "cinematography": [
+      "Néstor Almendros"
+    ],
+    "production": [
+      "Les Films du Carrosse",
+      "Andrea Films",
+      "SEDIF",
+      "SFP",
+      "TF1 Films Production"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Last_Metro"
+    ]
+  },
+  "place": "Avenue de Camoëns overlook",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.85949,
+  "lon": 2.286852,
+  "scene": "The jeep on the terrace",
+  "description": "A jeep stops beside a stone balustrade. The ironwork of the Eiffel Tower fills the gap between the buildings.",
+  "analysis": "The tower is so large that its top disappears. Its lower arch gives the passengers a bright backdrop against the shaded wall on the left.",
+  "hint": "From the top of the public steps, back up along the avenue until the lamp is near the left third. Face the tower and crop it above the lower arch. Put a friend in profile against the balustrade.",
+  "caution": "Leave the steps and gateways clear.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://movieloci.com/7331-The-Last-Metro#snapshot-99709",
+  "cue": {
+    "time": "02:00:17",
+    "source": "https://movieloci.com/7331-The-Last-Metro#snapshot-99709"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3588-Le-Dernier-metro/108886-Auto@thumb.webp",
+    "source": "https://movieloci.com/7331-The-Last-Metro#snapshot-99709",
+    "credit": "The Last Metro (1980) via Movieloci",
+    "kind": "frame",
+    "alt": "A jeep stops beside a stone balustrade. The ironwork of the Eiffel Tower fills the gap between the buildings."
+  },
+  "placeView": {
+    "source": "https://movieloci.com/7331-The-Last-Metro#snapshot-99709",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3588-Le-Dernier-metro/1760450447-20@thumb.webp",
+    "alt": "The stone railing and lamp on Avenue de Camoëns with trees below the terrace.",
+    "note": "The modern view is tighter and foliage hides much of the tower."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "the-company-you-keep-2012",
+  "film": "The Company You Keep",
+  "year": 2012,
+  "imdb": "tt1381404",
+  "city": "Vancouver",
+  "country": "Canada",
+  "credits": {
+    "cinematography": [
+      "Adriano Goldman"
+    ],
+    "production": [
+      "Voltage Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Company_You_Keep_(film)"
+    ]
+  },
+  "place": "Rosewood Hotel Georgia",
+  "lat": 49.283503,
+  "lon": -123.119059,
+  "scene": "An evening outside the hotel",
+  "description": "A yellow taxi occupies the lower left while people gather along the brightly lit hotel pavement.",
+  "analysis": "The yellow car catches the eye first. Its open door points toward the cluster of dark coats, linking the street to the busy entrance in a single diagonal.",
+  "hint": "At dusk, face along the sidewalk with the hotel wall on the right. Wait for a parked car to fill the lower left and have a friend turn toward it halfway down the frame. Let the lamps recede above their head.",
+  "caution": "Keep clear of the hotel doors, passenger loading area and curb.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://moviemaps.org/movies/m5#2tf",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/gbl.b7gth0.940.jpg",
+    "source": "https://moviemaps.org/images/gbl",
+    "credit": "© TCYK, LLC",
+    "kind": "frame",
+    "alt": "A yellow taxi occupies the lower left while people gather along the brightly lit hotel pavement."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/vxw.40bg71.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/33961093775/",
+    "credit": "Jeff Hitchcock · Rosewood Hotel Georgia",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The Rosewood Hotel Georgia on a Vancouver corner in daylight, with taller glass towers behind it.",
+    "note": "The location photo faces the building across the street. The scene looks along the curb at night."
+  }
+}

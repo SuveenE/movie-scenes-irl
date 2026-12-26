@@ -1,0 +1,52 @@
+{
+  "id": "ghost-1990",
+  "film": "Ghost",
+  "year": 1990,
+  "imdb": "tt0099653",
+  "credits": {
+    "cinematography": [
+      "Adam Greenberg"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "Howard W. Koch Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghost_(1990_film)"
+    ]
+  },
+  "place": "Federal Hall on Wall Street",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.707086,
+  "lon": -74.010665,
+  "scene": "Looking down on Wall Street",
+  "description": "From high above Wall Street, the camera looks down past a row of columns to a yellow cab and the figures on the pavement.",
+  "analysis": "The parallel lines of the steps and the kerb compress the crowd into a narrow strip. From this height even the cab is a small patch of colour.",
+  "hint": "Use the statue to identify Federal Hall. For a street-level variation, face along Wall Street with the columns on your left. Angle the steps from the bottom left towards the upper right and let pedestrians supply the scale.",
+  "caution": "The elevated viewpoint is unavailable from the street. Stay on public paving and respect any barriers.",
+  "ease": 1,
+  "angle": "different",
+  "source": "https://movieloci.com/1848-Ghost#snapshot-21219",
+  "reference": "https://www.nps.gov/feha/planyourvisit/directions.htm",
+  "cue": {
+    "time": "01:18:53",
+    "source": "https://movieloci.com/1848-Ghost#snapshot-21219"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1072-Ghost/22075-Pred-bankou@thumb.webp",
+    "source": "https://movieloci.com/1848-Ghost#snapshot-21219",
+    "credit": "Ghost (1990) via Movieloci",
+    "kind": "frame",
+    "alt": "From high above Wall Street, the camera looks down past a row of columns to a yellow cab and the figures on the pavement."
+  },
+  "placeView": {
+    "source": "https://movieloci.com/1848-Ghost#snapshot-21219",
+    "credit": "pavlacov · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1072-Ghost/1477648720-5749@thumb.webp",
+    "alt": "Federal Hall’s columns and the Washington statue seen from the foot of the steps.",
+    "note": "The camera in the film looks down from above. This is the reverse view from street level."
+  }
+}

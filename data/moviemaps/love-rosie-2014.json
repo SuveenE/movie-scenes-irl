@@ -1,0 +1,48 @@
+{
+  "id": "love-rosie-2014",
+  "film": "Love, Rosie",
+  "year": 2014,
+  "imdb": "tt1638002",
+  "city": "Toronto",
+  "country": "Canada",
+  "credits": {
+    "cinematography": [
+      "Christian Rein"
+    ],
+    "production": [
+      "Constantin Film",
+      "Canyon Creek Films",
+      "Octagon Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Love,_Rosie_(film)"
+    ]
+  },
+  "place": "Roy Thomson Hall",
+  "lat": 43.646612,
+  "lon": -79.386407,
+  "scene": "Rosie walks out into the night",
+  "description": "Rosie walks toward the camera on the right, leaving a second figure by the glass doors behind her.",
+  "analysis": "A red poster rises just above Rosie and picks up the colour in her dress. The other figure is much smaller against the revolving door, making her lead over him easy to measure.",
+  "hint": "Find a lit glass entrance beside the hall after dusk. Set a friend several paces ahead of the doors on your right and have them walk toward you looking down. Keep the dark street in the left quarter and crop just below the waist.",
+  "caution": "Leave space for people using the entrance.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://moviemaps.org/movies/4d9#mhb",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1uy3.6m9d7w.940.jpg",
+    "source": "https://moviemaps.org/images/1uy3",
+    "credit": "© Constantin Film Produktion GmbH",
+    "kind": "frame",
+    "alt": "Rosie walks toward the camera on the right, leaving a second figure by the glass doors behind her."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/hnm.a222j9.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/24260557055/",
+    "credit": "Jeff Hitchcock · Roy Thomson Hall",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The curved lattice roof of Roy Thomson Hall rises above a concrete canopy in daylight.",
+    "note": "The hall’s distinctive roof is above the tight nighttime view of the entrance."
+  }
+}

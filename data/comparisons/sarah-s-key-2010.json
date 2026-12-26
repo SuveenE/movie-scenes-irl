@@ -1,0 +1,53 @@
+{
+  "id": "sarah-s-key-2010",
+  "film": "Sarah's Key",
+  "year": 2010,
+  "imdb": "tt1668200",
+  "credits": {
+    "cinematography": [
+      "Pascal Ridao"
+    ],
+    "production": [
+      "Hugo Productions",
+      "Studio 37",
+      "TF1 Droits Audiovisuels",
+      "France 2 Cinema"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sarah's_Key"
+    ]
+  },
+  "place": "Rue Nélaton towards the Eiffel Tower",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.852976,
+  "lon": 2.287795,
+  "scene": "A glimpse of the tower",
+  "description": "The Eiffel Tower appears above the rooftops at the far end of a narrow, shadowed street lined with parked cars.",
+  "analysis": "The tall façades form a dark corridor. At its far end a sliver of bright sky makes the distant tower hard to miss.",
+  "hint": "From the pavement along Rue Nélaton, look northeast. Put the long row of light façades on the left and let the tower sit just right of centre. Zoom slightly and lower exposure to keep the sky pale.",
+  "caution": "Stay on the pavement and keep the view down the street, away from windows.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://movieloci.com/6070-Sarah-s-Key#snapshot-87318",
+  "cue": {
+    "time": "00:17:18",
+    "source": "https://movieloci.com/6070-Sarah-s-Key#snapshot-87318"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3217-Elle-s-appelait-Sarah/95317-Pred-domem@thumb.webp",
+    "source": "https://movieloci.com/6070-Sarah-s-Key#snapshot-87318",
+    "credit": "Sarah's Key (2010) via Movieloci",
+    "kind": "frame",
+    "alt": "The Eiffel Tower appears above the rooftops at the far end of a narrow, shadowed street lined with parked cars."
+  },
+  "placeView": {
+    "source": "https://movieloci.com/6070-Sarah-s-Key#snapshot-87318",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3217-Elle-s-appelait-Sarah/1761034206-20@thumb.webp",
+    "alt": "Rue Nélaton in daylight with parked cars, trees on the right and the Eiffel Tower above the far roofs.",
+    "note": "The sightline matches in daylight. A little less sky brings the roofline closer to the film crop."
+  }
+}

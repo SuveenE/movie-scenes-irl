@@ -1,0 +1,48 @@
+{
+  "id": "harakiri-1962-konkai-komyo-ji",
+  "film": "Harakiri",
+  "year": 1962,
+  "imdb": "tt0056058",
+  "credits": {
+    "cinematography": [
+      "Yoshio Miyajima"
+    ],
+    "production": [
+      "Shochiku"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1584406",
+      "https://en.wikipedia.org/wiki/Harakiri_(1962_film)"
+    ]
+  },
+  "city": "Kyoto",
+  "country": "Japan",
+  "place": "Konkai Kōmyō-ji temple steps",
+  "lat": 35.01892,
+  "lon": 135.787395,
+  "scene": "Hanshirō hurries down the temple steps",
+  "description": "Hanshirō rushes down a broad stone staircase. At Kurodani in Kyoto, the steps descend from the main hall toward the Sanmon gate.",
+  "analysis": "Every line runs straight across the widescreen frame except for the man in the middle. His dark sleeves and the slant of his legs make his movement legible even at this distance.",
+  "hint": "From the Sanmon side, face uphill toward the main hall. Keep the step edges level and zoom until the buildings and both sides of the staircase disappear. Ask a friend in a dark coat to pause halfway down, one foot on the next tread.",
+  "caution": "This is an active temple. Check photography rules, leave the stairs clear for worshippers and walk slowly on the stone.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://agua.jpn.org/film/c751.html",
+  "reference": "https://agua.jpn.org/film/f43c.html",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/Harakiri_22.jpg?bwg=1719483632",
+    "source": "https://film-grab.com/2025/09/23/harakiri/",
+    "credit": "© Shochiku via FilmGrab",
+    "kind": "frame",
+    "alt": "A lone figure in dark robes descends a wide flight of pale stone steps."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Konkai_Komyo-ji_-_panoramio.jpg/960px-Konkai_Komyo-ji_-_panoramio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Konkai_Komyo-ji_-_panoramio.jpg",
+    "credit": "ccfarmer · Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "alt": "Stone steps rise between trees toward the temple halls at Kurodani.",
+    "note": "This wider view shows the trees and rooftops above the steps. The film crops them out."
+  }
+}

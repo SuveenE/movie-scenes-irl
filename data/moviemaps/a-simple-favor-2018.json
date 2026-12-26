@@ -1,0 +1,47 @@
+{
+  "id": "a-simple-favor-2018",
+  "film": "A Simple Favor",
+  "year": 2018,
+  "imdb": "tt7040874",
+  "city": "Toronto",
+  "country": "Canada",
+  "credits": {
+    "cinematography": [
+      "John Schwartzman"
+    ],
+    "production": [
+      "Feigco Entertainment",
+      "Bron Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Simple_Favor_(film)"
+    ]
+  },
+  "place": "University College, University of Toronto",
+  "lat": 43.662883,
+  "lon": -79.395671,
+  "scene": "Stephanie crosses campus",
+  "description": "Stephanie walks to the right, just about to pass behind the Goodell College sign.",
+  "analysis": "The block of lettering gives the college its fictional identity. Stephanie is still in a patch of light to its left, a beat before the broad rectangle hides her.",
+  "hint": "Frame a campus path from across the lawn, leaving a tree at the right edge. Photograph a friend mid-stride in the left third. Add a sign in the foreground with a paper cutout held close to the lens.",
+  "caution": "Use open campus paths and keep signs and entrances clear.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://moviemaps.org/movies/3w3#jt4",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1guk.n1ugq.940.jpg",
+    "source": "https://moviemaps.org/images/1guk",
+    "credit": "© Lions Gate Films Inc.",
+    "kind": "frame",
+    "alt": "Stephanie walks to the right, just about to pass behind the Goodell College sign."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/jt9.3wri47.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/25207559040/",
+    "credit": "Jeff Hitchcock · University College",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "University College’s stone tower rises above an arched doorway and a lawn in Toronto.",
+    "note": "The real building identifies the campus. The Goodell College sign belongs to the film."
+  }
+}

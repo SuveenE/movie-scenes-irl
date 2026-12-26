@@ -1,0 +1,50 @@
+{
+  "id": "amazing-grace-2006",
+  "film": "Amazing Grace",
+  "year": 2006,
+  "imdb": "tt0454776",
+  "city": "London",
+  "country": "United Kingdom",
+  "credits": {
+    "cinematography": [
+      "Remi Adefarasin"
+    ],
+    "production": [
+      "FourBoys Films",
+      "Walden Media",
+      "Bristol Bay Productions",
+      "Ingenious Film Partners"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amazing_Grace_(2006_film)"
+    ]
+  },
+  "place": "Old Royal Naval College",
+  "lat": 51.483279,
+  "lon": -0.005582,
+  "reference": "https://ornc.org/plan-a-visit/photography-and-filming-guidelines/",
+  "scene": "Arrivals at the spa",
+  "description": "Riders and a carriage frame people in period dress on sunlit steps below a long colonnade.",
+  "analysis": "Light catches each pair of columns while the foreground stays in shadow. The eye follows that alternating pattern down to the people gathered at the steps.",
+  "hint": "Face the colonnade from a slight angle in the courtyard. Frame the steps across the lower third and crop just above the capitals, leaving out the dome. Try late side light so the spaces between columns go dark.",
+  "caution": "Take a handheld architectural photo during a public visit. Staged shoots require advance arrangements with the college.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/19t#6rd",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1oyw.1i0apo.940.jpg",
+    "source": "https://moviemaps.org/images/1oyw",
+    "credit": "© Walden Media, LLC",
+    "kind": "frame",
+    "alt": "Riders and a carriage frame people in period dress on sunlit steps below a long colonnade."
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/882-Charlotte-Gray/1714388151-8980@thumb.webp",
+    "source": "https://movieloci.com/1596-Charlotte-Gray#snapshot-18747",
+    "credit": "RidleyScott · Movieloci",
+    "alt": "A close view across the steps toward the Old Royal Naval College’s colonnade and dome.",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "note": "The photograph includes the dome and a corner. The film concentrates on the long run of columns below."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "cosmopolis-2012",
+  "film": "Cosmopolis",
+  "year": 2012,
+  "imdb": "tt1480656",
+  "city": "Toronto",
+  "country": "Canada",
+  "credits": {
+    "cinematography": [
+      "Peter Suschitzky"
+    ],
+    "production": [
+      "Alfama Films",
+      "Prospero Pictures",
+      "Kinologic Films (DC)",
+      "France 2 Cinéma"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cosmopolis_(film)"
+    ]
+  },
+  "place": "Toronto Union Station",
+  "lat": 43.645181,
+  "lon": -79.380659,
+  "scene": "A limousine outside Union Station",
+  "description": "A white limousine stretches from the left edge almost to a suited figure at the far right.",
+  "analysis": "The low camera turns the strip of chrome into a line aimed at the man. Even a sliver of pavement below the car helps sell its extraordinary length.",
+  "hint": "Use a stationary car by a permitted passenger area. From the sidewalk, crouch near the side panel and angle the phone along it. Put the nearest handle at upper left and a friend beyond the far door on the right.",
+  "caution": "Work beside a parked car with permission. Keep out of the roadway and leave doors and foot traffic clear.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://moviemaps.org/movies/80#aug",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1u5x.93027w.940.jpg",
+    "source": "https://moviemaps.org/images/1u5x",
+    "credit": "© Cosmopolis Productions Inc./Alfama Films Production/France 2 Cinéma",
+    "kind": "frame",
+    "alt": "A white limousine stretches from the left edge almost to a suited figure at the far right."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/hfv.ae6dnz.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/23745102702/",
+    "credit": "Jeff Hitchcock · Toronto Union Station",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "A row of stone columns runs along the front of Toronto Union Station beneath the CN Tower.",
+    "note": "The photo shows the station from across the street. Most of the facade is hidden behind the car in the scene."
+  }
+}

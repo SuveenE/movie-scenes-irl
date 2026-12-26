@@ -1,0 +1,50 @@
+{
+  "id": "sorry-baby-2025",
+  "film": "Sorry, Baby",
+  "year": 2025,
+  "imdb": "tt32843349",
+  "city": "Gloucester",
+  "country": "United States",
+  "credits": {
+    "cinematography": [
+      "Mia Cioffi Henry"
+    ],
+    "production": [
+      "Tango Entertainment",
+      "High Frequency Entertainment",
+      "Big Beach",
+      "Pastel"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sorry,_Baby_(2025_film)"
+    ]
+  },
+  "place": "Annisquam Harbor Light",
+  "lat": 42.661931,
+  "lon": -70.681505,
+  "reference": "https://www.gloucester-ma.gov/299/Beach-Information",
+  "scene": "Friends on the shore",
+  "description": "Two friends in brown coats sit with their backs to us, looking across a windswept beach toward a distant white lighthouse.",
+  "analysis": "The horizon floats just above the two heads. The white tower is tiny but stands out against blue water, giving the pair something to look toward without showing their faces.",
+  "hint": "For a public alternative, look toward Annisquam Harbor Light from Wingaersheek Beach. Seat two friends on dry sand facing the water. Step back until the lighthouse is small in the right third and the horizon passes just above their heads.",
+  "caution": "The pin identifies the lighthouse. Use public beach access, respect private property and check Gloucester’s seasonal parking arrangements.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/4wb#pf1",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2ai4.1uwlm2.940.jpg",
+    "source": "https://moviemaps.org/images/2ai4",
+    "credit": "© Project Alpha, LLC",
+    "kind": "frame",
+    "alt": "Two friends in brown coats sit with their backs to us, looking across a windswept beach toward a distant white lighthouse."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/GloucesterMA_AnnisquamLight_2.jpg/960px-GloucesterMA_AnnisquamLight_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:GloucesterMA_AnnisquamLight_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "User:Magicpiano · Wikimedia Commons",
+    "alt": "A white lighthouse with a black lantern above a rocky point on the Gloucester coast.",
+    "note": "The photograph is much closer to the tower. The public beach offers a different angle from the film’s seated viewpoint."
+  }
+}

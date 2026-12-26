@@ -1,0 +1,51 @@
+{
+  "id": "3-idiots-2009-shimla",
+  "imdb": "tt1187043",
+  "film": "3 Idiots",
+  "year": 2009,
+  "credits": {
+    "cinematography": [
+      "C. K. Muraleedharan"
+    ],
+    "production": [
+      "Vinod Chopra Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/3_Idiots",
+      "https://www.wikidata.org/wiki/Q229633"
+    ]
+  },
+  "place": "The Ridge facing Christ Church",
+  "city": "Shimla",
+  "country": "India",
+  "lat": 31.10461,
+  "lon": 77.17493,
+  "scene": "A stop on the Ridge",
+  "description": "Raju, Farhan and Chatur arrive in Shimla to look for Rancho. A red car divides two friends on the Ridge, with the yellow church tower rising behind them.",
+  "analysis": "The red bonnet acts like an arrow pointing toward the man in white. Across the car, the other man’s raised arms echo the pinnacles of the church behind him.",
+  "hint": "Face Christ Church from the open square. Place the yellow tower a little in from the right edge and keep the red roofs to its left. Leave the middle clear for the car’s place in the shot. Have one friend stride left in a light shirt while another stretches both arms overhead on the right.",
+  "caution": "Make the pose on foot, away from traffic. Leave space for other visitors to cross the square.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://movieloci.com/2965-3-Idiots#snapshot-35441",
+  "cue": {
+    "time": "01:25:27",
+    "source": "https://movieloci.com/2965-3-Idiots#snapshot-35441"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1824-3-Idiots/38090-In-the-Shimla-City@thumb.webp",
+    "source": "https://movieloci.com/2965-3-Idiots#snapshot-35441",
+    "credit": "3 Idiots (2009) via Movieloci · DanielSann",
+    "kind": "frame",
+    "alt": "A man in white walks past a red SUV while another man stretches overhead in front of the tower of Christ Church."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Ridge_Shimla_3.jpg/960px-The_Ridge_Shimla_3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Ridge_Shimla_3.jpg",
+    "credit": "Virusism · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Pedestrians cross the Ridge in front of the yellow church tower and red roofs in Shimla.",
+    "note": "The camera faces the same tower from farther across the square. Move closer to the railing to align the roofs."
+  }
+}

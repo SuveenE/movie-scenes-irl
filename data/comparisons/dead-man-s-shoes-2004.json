@@ -1,0 +1,54 @@
+{
+  "id": "dead-man-s-shoes-2004",
+  "film": "Dead Man's Shoes",
+  "year": 2004,
+  "imdb": "tt0419677",
+  "credits": {
+    "cinematography": [
+      "Danny Cohen"
+    ],
+    "production": [
+      "Warp Films",
+      "Big Arty Productions",
+      "EM Media",
+      "Film4"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dead_Man's_Shoes_(2004_film)"
+    ]
+  },
+  "place": "Riber Castle",
+  "city": "Matlock",
+  "country": "United Kingdom",
+  "lat": 53.1278,
+  "lon": -1.543,
+  "scene": "The towers on the hill",
+  "description": "Three crenellated towers stand dark against a pink sky. The tallest fills the right side of the frame.",
+  "analysis": "A low camera makes the two outer towers lean inward. The small, dark windows give almost no clue to the scale of the building.",
+  "hint": "From a public viewpoint overlooking Riber, zoom in on the skyline. Align the lower central tower between the two taller ones, keep a little sky above the right tower and expose for the sunset.",
+  "caution": "The castle is private. Stay on a signed public right of way and use a distant view.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://www.extstreet.com/Dead_Mans_Shoes.html",
+  "reference": "https://historicengland.org.uk/listing/the-list/list-entry/1248137",
+  "cue": {
+    "time": "01:13:44",
+    "source": "https://www.extstreet.com/Dead_Mans_Shoes.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1546470361848321132132415077444.jpg",
+    "source": "https://www.extstreet.com/Dead_Mans_Shoes.html",
+    "credit": "Dead Man's Shoes (2004) via Ext. Street",
+    "kind": "frame",
+    "alt": "Three crenellated towers stand dark against a pink sky. The tallest fills the right side of the frame."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ribercastleexteriorrealok2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ribercastleexteriorrealok2.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "AxG at English Wikipedia · Wikimedia Commons",
+    "alt": "Riber Castle seen through trees with square towers on either side of the central entrance.",
+    "note": "The photo shows the front more squarely. The film looks up from much closer to the building."
+  }
+}

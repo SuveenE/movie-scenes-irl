@@ -1,0 +1,48 @@
+{
+  "id": "possession-2002",
+  "film": "Possession",
+  "year": 2002,
+  "imdb": "tt0256276",
+  "city": "London",
+  "country": "United Kingdom",
+  "credits": {
+    "cinematography": [
+      "Jean-Yves Escoffier"
+    ],
+    "production": [
+      "Baltimore Pictures",
+      "Spring Creek Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Possession_(2002_film)"
+    ]
+  },
+  "place": "British Museum, Montague Place",
+  "lat": 51.51936,
+  "lon": -0.126957,
+  "reference": "https://www.britishmuseum.org/visit",
+  "scene": "A red coach by the museum",
+  "description": "A small red coach waits beyond two pedestrians, a bicycle and a tree outside the British Museum.",
+  "analysis": "The stone columns get smaller toward the left, ending in the bright red coach. The tree at the other end balances the weight of the coach.",
+  "hint": "Go to the Montague Place side of the museum. Look along the building from the opposite pavement and let the windows diminish toward the left. Use a tree at far right as a border and wait for a bright vehicle farther along the road.",
+  "caution": "Keep the pavement and drop-off points clear.",
+  "ease": 4,
+  "angle": "context",
+  "source": "https://moviemaps.org/movies/3e2#le3",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1pk4.yhdzx.940.jpg",
+    "source": "https://moviemaps.org/images/1pk4",
+    "credit": "© Gramercy Films LLC and Warner Bros.",
+    "kind": "frame",
+    "alt": "A small red coach waits beyond two pedestrians, a bicycle and a tree outside the British Museum."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1lwi.afl7fv.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/29488354254/",
+    "credit": "Jeff Hitchcock · The British Museum",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The British Museum’s pediment and deep portico seen from its main forecourt.",
+    "note": "This is the Great Russell Street entrance. The scene looks along the opposite facade on Montague Place."
+  }
+}

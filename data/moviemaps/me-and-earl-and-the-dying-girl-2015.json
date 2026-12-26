@@ -1,0 +1,47 @@
+{
+  "id": "me-and-earl-and-the-dying-girl-2015",
+  "film": "Me and Earl and the Dying Girl",
+  "year": 2015,
+  "imdb": "tt2582496",
+  "city": "Pittsburgh",
+  "country": "United States",
+  "credits": {
+    "cinematography": [
+      "Chung-hoon Chung"
+    ],
+    "production": [
+      "Indian Paintbrush",
+      "Rhode Island Ave. Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Me_and_Earl_and_the_Dying_Girl_(film)"
+    ]
+  },
+  "place": "North Shore Riverfront Park",
+  "lat": 40.444793,
+  "lon": -80.014653,
+  "scene": "The Seven Seals on the riverbank",
+  "description": "Beside a homemade title card, a pale-faced figure in a dark cloak stands by the water in Greg and Earl’s parody.",
+  "analysis": "The numbered animal faces in the left panel set up a visual pun. The solitary figure on the right looks even more solemn because the two pictures share the same black-and-white palette.",
+  "hint": "For the live-action half, line up the river at the left of a public waterfront path. Frame a friend head to toe in a long dark coat, facing you just right of centre. Leave a band of hills above their head and convert to black and white.",
+  "caution": "Keep a generous distance from the water and leave the path clear.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://moviemaps.org/movies/1bj#7i8",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/nht.9urjmw.940.jpg",
+    "source": "https://moviemaps.org/images/nht",
+    "credit": "© Twentieth Century Fox Film Corporation",
+    "kind": "frame",
+    "alt": "Beside a homemade title card, a pale-faced figure in a dark cloak stands by the water in Greg and Earl’s parody."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Pittsburgh_northshorepark.jpg/960px-Pittsburgh_northshorepark.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pittsburgh_northshorepark.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "PerryPlanet · Wikimedia Commons",
+    "alt": "A high view over the lawns and paved river walk at North Shore Riverfront Park.",
+    "note": "The frame includes the film’s title card. The photograph shows the wider riverfront. The exact spot on the stones is unclear."
+  }
+}

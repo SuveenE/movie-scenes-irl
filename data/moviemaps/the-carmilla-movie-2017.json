@@ -1,0 +1,46 @@
+{
+  "id": "the-carmilla-movie-2017",
+  "film": "The Carmilla Movie",
+  "year": 2017,
+  "imdb": "tt7427856",
+  "city": "Toronto",
+  "country": "Canada",
+  "credits": {
+    "cinematography": [
+      "James Poremba"
+    ],
+    "production": [
+      "Eggplant Picture & Sound",
+      "Shaftesbury Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Carmilla_Movie"
+    ]
+  },
+  "place": "Riverdale Park East",
+  "lat": 43.6696,
+  "lon": -79.355187,
+  "scene": "A picnic above the city",
+  "description": "Six friends sit on a blanket at the foot of the frame with Toronto’s skyline beyond the grass.",
+  "analysis": "The little gaps between the heads echo the gaps between the towers. A broad strip of empty grass separates the friends’ conversation from the city behind them.",
+  "hint": "On the east side of the valley, face the downtown towers. Seat friends in a loose semicircle on the grass and move uphill until you can see lawn above every head. Put a blue cooler at far left and keep a leafy branch in the top corner.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/3bu#ekl",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/12p3.d4ed0h.940.jpg",
+    "source": "https://moviemaps.org/images/12p3",
+    "credit": "© Shaftesbury Carmilla Movie Inc.",
+    "kind": "frame",
+    "alt": "Six friends sit on a blanket at the foot of the frame with Toronto’s skyline beyond the grass."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/10tz.fgxp00.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/37335994711/",
+    "credit": "Jeff Hitchcock · Riverdale Park East",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "An open lawn at Riverdale Park East slopes down toward trees beneath Toronto’s towers.",
+    "note": "The park photograph gives more space to the sky and includes the playing fields."
+  }
+}

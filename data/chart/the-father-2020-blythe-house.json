@@ -1,0 +1,55 @@
+{
+  "id": "the-father-2020-blythe-house",
+  "film": "The Father",
+  "year": 2020,
+  "imdb": "tt10272386",
+  "credits": {
+    "cinematography": [
+      "Ben Smithard"
+    ],
+    "production": [
+      "F comme Film",
+      "Trademark Films",
+      "Ciné-@",
+      "AG Studios",
+      "Les Films du Cru",
+      "Film4",
+      "Orange Studio",
+      "Canal+",
+      "Ciné+"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q65066669",
+      "https://en.wikipedia.org/wiki/The_Father_(2020_film)"
+    ]
+  },
+  "city": "London",
+  "country": "United Kingdom",
+  "place": "Blythe House entrance",
+  "lat": 51.49687,
+  "lon": -0.21379,
+  "scene": "Anne walks through the arch",
+  "description": "Anne walks out of the courtyard at Blythe House in West Kensington, carrying a large shoulder bag.",
+  "analysis": "The dark columns on either side narrow the strip of daylight behind Anne. Her bag echoes the blue doors in the distance, tying her to the courtyard even as she leaves it.",
+  "hint": "From the public pavement on Blythe Road, line up the middle arch with the courtyard visible through it. For a portrait, use an open public colonnade instead. Place a friend just inside the shade and frame them from the waist up, with a shoulder bag on the left of the picture.",
+  "caution": "The approach and courtyard have restricted access. Stay outside the gates and keep driveways clear.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://www.sceen-it.com/sceen/4933/The-Father/Blythe-House",
+  "still": {
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/62818.jpg/h/200/crop/false/scalebyheight/true/jpg/true/nos/4933_the%20father_blythe%20house_1.jpg",
+    "source": "https://www.sceen-it.com/sceen/4933/The-Father/Blythe-House",
+    "credit": "The Father (2020) · SCEEN IT",
+    "kind": "frame",
+    "alt": "Anne walks toward the camera between stone columns with a blue bag on her shoulder."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Blythe_House_-_geograph.org.uk_-_8211722.jpg/960px-Blythe_House_-_geograph.org.uk_-_8211722.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Blythe_House_-_geograph.org.uk_-_8211722.jpg",
+    "credit": "Mr Ignavy · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "alt": "The central stone arch at Blythe House frames a gated passage into the courtyard.",
+    "note": "The street photograph looks through the entrance from farther back. The film camera was inside the passage."
+  }
+}

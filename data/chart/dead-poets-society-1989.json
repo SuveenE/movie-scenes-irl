@@ -1,0 +1,54 @@
+{
+  "id": "dead-poets-society-1989",
+  "imdb": "tt0097165",
+  "film": "Dead Poets Society",
+  "year": 1989,
+  "credits": {
+    "cinematography": [
+      "John Seale"
+    ],
+    "production": [
+      "Touchstone Pictures",
+      "Silver Screen Partners IV"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dead_Poets_Society",
+      "https://www.wikidata.org/wiki/Q106316"
+    ]
+  },
+  "place": "Everett Theatre, 51 West Main Street",
+  "city": "Middletown",
+  "country": "United States",
+  "lat": 39.449531,
+  "lon": -75.718378,
+  "scene": "Neil as Puck",
+  "description": "Neil appears as Puck in A Midsummer Night’s Dream. The production used the stage of the Everett Theatre on Middletown’s Main Street.",
+  "analysis": "The dark tree trunks frame a broad patch of light. Against it, the fine branches in Neil’s crown stand out as clearly as the outline of his face. The empty space to the right keeps the actor slightly off balance.",
+  "hint": "With permission, photograph a friend in front of a softly lit backdrop, or make the portrait at home. Turn the phone sideways and put their face just left of center. Frame from the chest up and leave a thin strip of light above a twig crown.",
+  "caution": "View the marquee from the public sidewalk. Stage access and photography require the theater’s permission.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://www.movie-locations.com/movies/d/Dead-Poets-Society.php",
+  "reference": "https://clip.cafe/dead-poets-society-1989/if-we-shadows-have-offended-think-but-this-and-all-is-mended/",
+  "cue": {
+    "time": "01:36:22",
+    "source": "https://clip.cafe/dead-poets-society-1989/if-we-shadows-have-offended-think-but-this-and-all-is-mended/",
+    "note": "The clip locates Puck’s closing speech. The pictured shot has a brighter backdrop."
+  },
+  "still": {
+    "url": "https://heathermcreads.wordpress.com/wp-content/uploads/2025/05/dead_poets_society_robert_sean_leonard_play.jpg?w=605",
+    "source": "https://heathermcreads.wordpress.com/2025/05/23/dead-poets-society-1989-film-review-analysis/",
+    "kind": "frame",
+    "credit": "Dead Poets Society (1989) via Heather McReads",
+    "alt": "Neil in a crown of twigs stands just left of center between two dark trees on the stage."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Middletown_HD_DE1.jpg/960px-Middletown_HD_DE1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Middletown_HD_DE1.jpg",
+    "credit": "Acroterion · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The Everett Theatre marquee projects over the sidewalk on West Main Street.",
+    "note": "The marquee identifies the theater. The frame shows the stage inside."
+  }
+}

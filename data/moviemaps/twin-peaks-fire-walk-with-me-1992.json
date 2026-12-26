@@ -1,0 +1,48 @@
+{
+  "id": "twin-peaks-fire-walk-with-me-1992",
+  "film": "Twin Peaks: Fire Walk with Me",
+  "year": 1992,
+  "imdb": "tt0105665",
+  "city": "Fall City",
+  "country": "United States",
+  "credits": {
+    "cinematography": [
+      "Ron Garcia"
+    ],
+    "production": [
+      "CIBY Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Twin_Peaks:_Fire_Walk_with_Me"
+    ]
+  },
+  "place": "Former Fall City Bistro",
+  "lat": 47.570733,
+  "lon": -121.886956,
+  "filesOnly": true,
+  "reference": "https://twinpeaksblog.com/2024/07/08/say-goodbye-to-haps-diner-as-location-demolished/",
+  "scene": "The neon clown at Hap’s Diner",
+  "description": "A glowing clown sign fills the left foreground beside a low diner with blue lettering on its roof.",
+  "analysis": "The two patches of neon pull in opposite directions. The clown takes up almost as much space as the building, making its uneven glow the first detail to register.",
+  "hint": "To echo the shot at another diner after dusk, line up a lit sign on the left and a low roof across the right half. Lower exposure until the letters separate from their glow and most of the sky turns black.",
+  "caution": "The Fall City building was demolished in 2024. The location is historical. Use another public streetscape for the composition.",
+  "ease": 1,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/qp#3wn",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/ypr.9yepe5.940.jpg",
+    "source": "https://moviemaps.org/images/ypr",
+    "credit": "© Twin Peaks Productions, Inc.",
+    "kind": "frame",
+    "alt": "A glowing clown sign fills the left foreground beside a low diner with blue lettering on its roof."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/pkl.6stlnb.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/30116584125/",
+    "credit": "Jeff Hitchcock · Fall City Bistro",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "An older daytime photograph of the low Fall City Bistro with its freestanding sign on the left.",
+    "note": "This photograph predates the demolition. The clown and rooftop lettering were part of the film’s design."
+  }
+}

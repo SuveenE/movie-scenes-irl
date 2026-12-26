@@ -1,0 +1,47 @@
+{
+  "id": "the-theory-of-everything-2014",
+  "film": "The Theory of Everything",
+  "year": 2014,
+  "imdb": "tt2980516",
+  "city": "London",
+  "country": "United Kingdom",
+  "credits": {
+    "cinematography": [
+      "Benoît Delhomme"
+    ],
+    "production": [
+      "Working Title Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Theory_of_Everything_(2014_film)"
+    ]
+  },
+  "place": "Hampton Court Palace",
+  "lat": 51.403388,
+  "lon": -0.337787,
+  "reference": "https://www.hrp.org.uk/hampton-court-palace/visit/itineraries/",
+  "scene": "A medal in the palace gardens",
+  "description": "Stephen sits in a red-backed chair wearing a medal while Jane stands beside him in pale clothes and a light hat.",
+  "analysis": "The two figures make an uneven pair inside a very formal arrangement of hedges. A bright strip of path behind the chair holds them together against the darker greenery.",
+  "hint": "From a garden path with tall clipped hedges on both sides, frame a seated friend slightly left of centre. Have a second friend in pale clothes stand at their right shoulder. Keep the camera at the seated person’s eye level and fill the top with foliage.",
+  "caution": "Check garden admission and photography rules. Use available seating and keep the paths open.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://moviemaps.org/movies/1lu#l9g",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1pg2.qaqkz.940.jpg",
+    "source": "https://moviemaps.org/images/1pg2",
+    "credit": "© Universal Studios",
+    "kind": "frame",
+    "alt": "Stephen sits in a red-backed chair wearing a medal while Jane stands beside him in pale clothes and a light hat."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Hampton_Court_Palace%2C_West_Front_Richmond_upon_Thames_1193127_20230823_0050.jpg/960px-Hampton_Court_Palace%2C_West_Front_Richmond_upon_Thames_1193127_20230823_0050.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hampton_Court_Palace,_West_Front_Richmond_upon_Thames_1193127_20230823_0050.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Tilman2007 · Wikimedia Commons",
+    "alt": "Hampton Court Palace’s brick west front beyond a long approach lined with short posts.",
+    "note": "Hampton Court stands in for Buckingham Palace. The photograph shows the approach, while this moment takes place in the gardens."
+  }
+}

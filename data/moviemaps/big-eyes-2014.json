@@ -1,0 +1,48 @@
+{
+  "id": "big-eyes-2014",
+  "film": "Big Eyes",
+  "year": 2014,
+  "imdb": "tt1126590",
+  "city": "New Westminster",
+  "country": "Canada",
+  "credits": {
+    "cinematography": [
+      "Bruno Delbonnel"
+    ],
+    "production": [
+      "Electric City Entertainment",
+      "Silverwood Films",
+      "Tim Burton Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Big_Eyes"
+    ]
+  },
+  "place": "New Westminster Police Service",
+  "lat": 49.203686,
+  "lon": -122.907617,
+  "scene": "Out of the police station",
+  "description": "Two people hurry left from a recessed entrance toward red and yellow newspaper boxes.",
+  "analysis": "A long stretch of grey wall gives the pair room to move. The bright boxes at the opposite end show where their path will take them.",
+  "hint": "Look down the sidewalk from a public corner, keeping the building on the left and its doorway near the right edge. Have two friends walk toward you a step apart. Keep the upper windows in the frame to show the scale of the wall.",
+  "caution": "Stay clear of police operations, doors and vehicles. Frame only your own group.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://moviemaps.org/movies/45d#kd6",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1kb3.ayzvr8.940.jpg",
+    "source": "https://moviemaps.org/images/1kb3",
+    "credit": "© Big Eyes SPV, LLC.",
+    "kind": "frame",
+    "alt": "Two people hurry left from a recessed entrance toward red and yellow newspaper boxes."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/qg0.3gs0ks.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/32756526024/",
+    "credit": "Jeff Hitchcock · New Westminster Police Service",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "A pale stone building on a New Westminster street corner with flags and long rows of windows.",
+    "note": "The photo shows two sides of the building. The shot runs close along one wall, with period newspaper boxes in front."
+  }
+}

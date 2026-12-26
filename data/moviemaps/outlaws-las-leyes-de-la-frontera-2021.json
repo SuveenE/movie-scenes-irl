@@ -1,0 +1,49 @@
+{
+  "id": "outlaws-las-leyes-de-la-frontera-2021",
+  "film": "Outlaws (Las leyes de la frontera)",
+  "year": 2021,
+  "imdb": "tt11892272",
+  "city": "Girona",
+  "country": "Spain",
+  "credits": {
+    "cinematography": [
+      "Carles Gusi"
+    ],
+    "production": [
+      "La Terraza Films",
+      "Ikiru Films",
+      "Atresmedia Cine",
+      "Buendía Estudios",
+      "Las Leyes de la Frontera AIE"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Outlaws_(2021_film)"
+    ]
+  },
+  "place": "Pont d’en Gómez",
+  "lat": 41.986664,
+  "lon": 2.824102,
+  "scene": "A footbridge across the Onyar",
+  "description": "A slim footbridge cuts across the river beneath yellow and rust-coloured houses in Girona.",
+  "analysis": "The bridge sits just beneath the lower windows and almost disappears against the river wall. Its dark line separates the solid blocks of colour from their broken reflections.",
+  "hint": "Follow the public river walk away from the end of the bridge until you can see it side-on. Frame the row of houses along the left bank, leave the bottom third for water and keep the narrow deck just below mid-height.",
+  "ease": 5,
+  "angle": "different",
+  "source": "https://moviemaps.org/movies/4nl#nx8",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/21q6.fhl03f.940.jpg",
+    "source": "https://moviemaps.org/images/21q6",
+    "credit": "© Ikiru Films SL, La Terraza Films SL, Atresmedia Cine SLU, Las Leyes de la Frontera, AIE",
+    "kind": "frame",
+    "alt": "A slim footbridge cuts across the river beneath yellow and rust-coloured houses in Girona."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/276d.dsm09c.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/52869723831/",
+    "credit": "Jeff Hitchcock · Pont d'en Gómez o de la Princesa",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "A paved footbridge leads straight to the colourful houses across the Onyar.",
+    "note": "The photo looks along the deck. In the film the entire span runs across the picture."
+  }
+}

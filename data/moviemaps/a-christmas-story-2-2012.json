@@ -1,0 +1,49 @@
+{
+  "id": "a-christmas-story-2-2012",
+  "film": "A Christmas Story 2",
+  "year": 2012,
+  "imdb": "tt2281069",
+  "city": "Vancouver",
+  "country": "Canada",
+  "credits": {
+    "cinematography": [
+      "Jan Kiesser"
+    ],
+    "production": [
+      "Warner Premiere",
+      "Hollywood Media Bridge",
+      "Telvan Productions",
+      "Turner Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Christmas_Story_2"
+    ]
+  },
+  "place": "Pacific Central Station",
+  "lat": 49.273744,
+  "lon": -123.097879,
+  "scene": "Christmas at Higbee’s",
+  "description": "Shoppers carrying parcels cross in front of two decorated trees beneath the clock at Higbee’s.",
+  "analysis": "The clock and the gap between the two trees give the display a clear centre. The shoppers move in opposite directions across it, making the arrangement feel much busier than a window display.",
+  "hint": "If photography is allowed in the concourse, face the wall beneath the projecting clock. Frame the clock at the top centre and use the tall architectural bays to balance each side. Have a friend with a paper bag walk across the lower left.",
+  "caution": "The department store was a set inside an active station. Ask staff first, avoid restricted areas and leave travellers out of your shot.",
+  "ease": 2,
+  "angle": "different",
+  "source": "https://moviemaps.org/movies/hz#29m",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/4s3.89xx8a.940.jpg",
+    "source": "https://moviemaps.org/images/4s3",
+    "credit": "© Warner Bros.",
+    "kind": "frame",
+    "alt": "Shoppers carrying parcels cross in front of two decorated trees beneath the clock at Higbee’s."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Pacific_Central_Station_concourse_2026.JPG/960px-Pacific_Central_Station_concourse_2026.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Pacific_Central_Station_concourse_2026.JPG",
+    "credit": "Canmenwalker · Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "Wooden benches and pendant lights in Pacific Central Station’s high entrance hall, with a clock on the left.",
+    "note": "The photograph looks along the concourse. The film looks toward the clock and replaces the station furnishings with Christmas displays."
+  }
+}

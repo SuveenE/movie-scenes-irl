@@ -1,0 +1,48 @@
+{
+  "id": "the-hunt-2012-hoje-taastrup-kirke",
+  "film": "The Hunt",
+  "year": 2012,
+  "imdb": "tt2106476",
+  "credits": {
+    "cinematography": [
+      "Charlotte Bruus Christensen"
+    ],
+    "production": [
+      "Zentropa"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q32303",
+      "https://en.wikipedia.org/wiki/The_Hunt_(2012_film)"
+    ]
+  },
+  "city": "Taastrup",
+  "country": "Denmark",
+  "place": "Høje Taastrup Kirke",
+  "lat": 55.65163,
+  "lon": 12.260581,
+  "scene": "Lucas turns in the aisle",
+  "description": "At the Christmas Eve service, Lucas turns to look back down the aisle. The church is Høje Taastrup Kirke, west of Copenhagen.",
+  "analysis": "Two rows of candle flames converge on the altar. Lucas stands just right of their meeting point, so the light on his cheek separates him from the dark pews.",
+  "hint": "With permission, face the altar from the back of the nave. Center the aisle and zoom past the arches. Ask a friend in a dark jacket to stand just right of center, turn sideways and look back over one shoulder.",
+  "caution": "Ask the parish before taking photos. Visit outside services, keep the aisle clear and leave candles and decorations untouched.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www2.danskefilm.dk/lokation.php?id=1224",
+  "reference": "https://www.latlong.net/location/jagten-the-hunt-locations-313",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_k3n3xkhz4639/i/5469_ocn9ne_650.jpg",
+    "source": "https://genery.io/title/the-hunt-2012",
+    "credit": "The Hunt (2012) · Genery",
+    "kind": "frame",
+    "alt": "Lucas turns toward the camera between two rows of candles, with the altar behind him."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/H%C3%B8je_Taastrup_Kirkes_kirkerum_%282017%29.jpg/960px-H%C3%B8je_Taastrup_Kirkes_kirkerum_%282017%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:H%C3%B8je_Taastrup_Kirkes_kirkerum_(2017).jpg",
+    "credit": "Virkelighed · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Red and green pews flank the central aisle under the white vaults of Høje Taastrup Kirke.",
+    "note": "The wider daylight view includes the vaults and pulpit. The film closes in on the pew ends and altar."
+  }
+}
