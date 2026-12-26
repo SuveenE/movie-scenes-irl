@@ -1,0 +1,43 @@
+{
+  "id": "speed-1994",
+  "imdb": "tt0111257",
+  "film": "Speed",
+  "year": 1994,
+  "lat": 34.053695,
+  "lon": -118.242741,
+  "country": "United States",
+  "city": "Los Angeles",
+  "place": "Los Angeles City Hall",
+  "scene": "The awards ceremony",
+  "description": "Guests fill the vaulted hall for the awards ceremony.",
+  "hint": "If public access permits, sight through several archways. Let a dark shoulder interrupt the first arch on the left.",
+  "analysis": "Repeating ceiling lights pinpoint the center of the hall. The figure blocking the left side makes the formal symmetry feel observed from the sidelines.",
+  "source": "https://moviemaps.org/movies/2r2#bug",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1e2j.3hgr7d.940.jpg",
+    "source": "https://moviemaps.org/images/1e2j",
+    "credit": "© Twentieth Century Fox Film Corporation",
+    "kind": "frame",
+    "alt": "Guests fill the vaulted hall for the awards ceremony."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Los_Angeles_City_Hall_2013.jpg/960px-Los_Angeles_City_Hall_2013.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_City_Hall_2013.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Michael J Fromholtz · Wikimedia Commons",
+    "alt": "Los Angeles City Hall.",
+    "note": "The photograph shows the exterior of City Hall."
+  },
+  "credits": {
+    "cinematography": [
+      "Andrzej Bartkowiak"
+    ],
+    "production": [
+      "Mark Gordon Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Speed_(1994_film)"
+    ]
+  }
+}

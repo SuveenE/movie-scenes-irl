@@ -1,0 +1,43 @@
+{
+  "id": "a-star-is-born-1937",
+  "imdb": "tt0029606",
+  "film": "A Star Is Born",
+  "year": 1937,
+  "lat": 34.102037,
+  "lon": -118.340926,
+  "country": "United States",
+  "city": "Los Angeles",
+  "place": "Grauman’s Chinese Theatre",
+  "scene": "Along Hollywood Boulevard",
+  "description": "A vertical theatre sign appears through the palms on Hollywood Boulevard.",
+  "hint": "From the public pavement, look along the frontage and use a palm trunk to divide the view between stonework and sky.",
+  "analysis": "The letters run in the same direction as the palms. That repetition makes the tall sign feel like one more tree on the boulevard.",
+  "source": "https://moviemaps.org/movies/207#9jj",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1dc6.bkf9hu.940.jpg",
+    "source": "https://moviemaps.org/images/1dc6",
+    "credit": "© Selznick International Pictures, Inc.",
+    "kind": "frame",
+    "alt": "A vertical theatre sign appears through the palms on Hollywood Boulevard."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Grauman%27s_Chinese_Theatre%2C_by_Carol_Highsmith_fixed_%26_straightened.jpg/960px-Grauman%27s_Chinese_Theatre%2C_by_Carol_Highsmith_fixed_%26_straightened.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Grauman%27s_Chinese_Theatre,_by_Carol_Highsmith_fixed_%26_straightened.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Carol M. Highsmith · Wikimedia Commons",
+    "alt": "Grauman's Chinese Theatre.",
+    "note": "The photograph faces the entrance head-on."
+  },
+  "credits": {
+    "cinematography": [
+      "W. Howard Greene"
+    ],
+    "production": [
+      "Selznick International Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Star_Is_Born_(1937_film)"
+    ]
+  }
+}

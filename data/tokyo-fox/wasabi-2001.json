@@ -32,10 +32,12 @@
     "kind": "frame"
   },
   "placeView": {
-    "url": "https://tokyofox.net/wp-content/uploads/2011/10/april-2011-018.jpg?w=300&h=225",
-    "source": "https://tokyofox.net/2011/12/14/tokyo-filming-locations-pt-ix-wasabi-new/",
-    "credit": "Tokyo Fox",
-    "alt": "The hotel driveway curves under the entrance canopy past a waiting car."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Imperial_Hotel_Tokyo.JPG/960px-Imperial_Hotel_Tokyo.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Imperial_Hotel_Tokyo.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Kakidai · Wikimedia Commons",
+    "alt": "Imperial Hotel, Tokyo."
   },
   "cue": {
     "time": "00:47",

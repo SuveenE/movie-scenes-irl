@@ -19,10 +19,12 @@
     "source": "https://moviemaps.org/images/1lsc"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/1c3i.4xwezl.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "alt": "London City Hall in London.",
-    "source": "https://moviemaps.org/images/1c3i",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/London_City_Hall.jpg/960px-London_City_Hall.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:London_City_Hall.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Garry Knight · Wikimedia Commons",
+    "alt": "110 The Queen's Walk.",
     "note": "The film shows an interior. The location photo identifies the venue from outside."
   },
   "imdb": "tt0314331",

@@ -1,0 +1,42 @@
+{
+  "id": "bridesmaids-2011",
+  "imdb": "tt1478338",
+  "film": "Bridesmaids",
+  "year": 2011,
+  "lat": 34.052675,
+  "lon": -118.247413,
+  "country": "United States",
+  "city": "Los Angeles",
+  "place": "Redwood Bar & Grill",
+  "scene": "A drink with Nathan",
+  "description": "Annie joins Nathan at the bar after the Las Vegas trip goes wrong.",
+  "hint": "With permission, face along the counter and place a friend slightly off center between two pools of warm light.",
+  "analysis": "The counter sweeps in from the lower right. Light on the faces catches the eye before the clutter of bottles and figures behind them.",
+  "source": "https://moviemaps.org/movies/ak#2a7",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2cz.1y2v9h.940.jpg",
+    "source": "https://moviemaps.org/images/2cz",
+    "credit": "© Universal Pictures",
+    "kind": "frame",
+    "alt": "Annie joins Nathan at the bar after the Las Vegas trip goes wrong."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/262v.gefz8w.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "source": "https://moviemaps.org/images/262v",
+    "alt": "Redwood Bar & Grill in Los Angeles.",
+    "note": "The photograph identifies the bar from the street."
+  },
+  "credits": {
+    "cinematography": [
+      "Robert Yeoman"
+    ],
+    "production": [
+      "Relativity Media",
+      "Apatow Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bridesmaids_(2011_film)"
+    ]
+  }
+}

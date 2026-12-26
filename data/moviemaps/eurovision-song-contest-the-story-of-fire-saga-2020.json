@@ -1,0 +1,45 @@
+{
+  "id": "eurovision-song-contest-the-story-of-fire-saga-2020",
+  "imdb": "tt8580274",
+  "film": "Eurovision Song Contest: The Story of Fire Saga",
+  "year": 2020,
+  "lat": 51.519841,
+  "lon": -0.118228,
+  "country": "United Kingdom",
+  "city": "London",
+  "place": "Conway Hall",
+  "scene": "The qualifying show",
+  "description": "Two presenters address the audience during the competition.",
+  "hint": "With permission, seat two friends at the same height against a blue background. Leave a small gap between them.",
+  "analysis": "The warm sequins separate the hosts from the blue crowd. The little squares of light between them keep the eye moving from one face to the other.",
+  "source": "https://moviemaps.org/movies/48x#lew",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1t5y.5vg9jw.940.jpg",
+    "source": "https://moviemaps.org/images/1t5y",
+    "credit": "© Netflix US, LLC",
+    "kind": "frame",
+    "alt": "Two presenters address the audience during the competition."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Conway_hall_2019.JPG/960px-Conway_hall_2019.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Conway_hall_2019.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Geni · Wikimedia Commons",
+    "alt": "Conway Hall.",
+    "note": "The photograph shows the hall entrance. The frame is from inside the venue."
+  },
+  "credits": {
+    "cinematography": [
+      "Danny Cohen"
+    ],
+    "production": [
+      "Gary Sanchez Productions",
+      "Gloria Sanchez Productions",
+      "European Broadcasting Union"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eurovision_Song_Contest:_The_Story_of_Fire_Saga"
+    ]
+  }
+}

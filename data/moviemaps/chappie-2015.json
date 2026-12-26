@@ -1,0 +1,47 @@
+{
+  "id": "chappie-2015",
+  "imdb": "tt1823672",
+  "film": "Chappie",
+  "year": 2015,
+  "lat": -26.253462,
+  "lon": 27.924386,
+  "country": "South Africa",
+  "city": "Soweto",
+  "place": "Orlando Power Station",
+  "scene": "The gang’s hideout",
+  "description": "Daylight cuts across the abandoned industrial hall used for the hideout.",
+  "hint": "Use an accessible covered walkway elsewhere. Put a companion at the bright far end and expose for the opening.",
+  "analysis": "The heavy floor slabs eat into the light on the right. A small bright square at the end of the passage becomes the only way out.",
+  "filesOnly": true,
+  "source": "https://moviemaps.org/movies/vj#7fr",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/olx.baubt5.940.jpg",
+    "source": "https://moviemaps.org/images/olx",
+    "credit": "© Columbia Pictures Industries, Inc., LSC Film Corporation, and MRC II Distribution Company LP",
+    "kind": "frame",
+    "alt": "Daylight cuts across the abandoned industrial hall used for the hideout."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Soweto_Cooling_Towers.JPG/960px-Soweto_Cooling_Towers.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Soweto_Cooling_Towers.JPG",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Tim giddings · Wikimedia Commons",
+    "alt": "Orlando Power Station.",
+    "note": "The exterior photograph identifies the power station. Never enter the derelict structures."
+  },
+  "credits": {
+    "cinematography": [
+      "Trent Opaloch"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "MRC",
+      "LStar Capital",
+      "Kinberg Genre"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chappie_(film)"
+    ]
+  }
+}

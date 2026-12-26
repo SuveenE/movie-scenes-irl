@@ -1,0 +1,42 @@
+{
+  "id": "juno-2007",
+  "imdb": "tt0467406",
+  "film": "Juno",
+  "year": 2007,
+  "lat": 49.043233,
+  "lon": -122.815755,
+  "country": "Canada",
+  "city": "Surrey",
+  "place": "South Surrey Athletic Park",
+  "scene": "Winter training",
+  "description": "Bleeker and the team train beside a snow-covered track.",
+  "hint": "Use the spectator area. Position friends in bright tops at the bend and let the track curve away to the right.",
+  "analysis": "The runners carry the red of the track into the white foreground. Their tight cluster makes the field behind them look particularly cold and empty.",
+  "source": "https://moviemaps.org/movies/20#1wp",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/4ep.ve60m.940.jpg",
+    "source": "https://moviemaps.org/images/4ep",
+    "credit": "© Twentieth Century Fox",
+    "kind": "frame",
+    "alt": "Bleeker and the team train beside a snow-covered track."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1q.cn0ind.940.jpg",
+    "credit": "(CC BY) Jeff Hitchcock",
+    "source": "https://moviemaps.org/images/1q",
+    "alt": "South Surrey Athletic Park in Surrey.",
+    "note": "The location photo shows the athletic complex in a different season. Keep other athletes out of the picture."
+  },
+  "credits": {
+    "cinematography": [
+      "Eric Steelberg"
+    ],
+    "production": [
+      "Mandate Pictures",
+      "Mr. Mudd"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juno_(film)"
+    ]
+  }
+}

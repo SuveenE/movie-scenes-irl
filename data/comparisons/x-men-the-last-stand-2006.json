@@ -19,10 +19,12 @@
     "source": "https://moviemaps.org/images/9kp"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/bvd.657tds.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "alt": "Hatley Castle in Colwood.",
-    "source": "https://moviemaps.org/images/bvd",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Hatley_Castle.jpg/960px-Hatley_Castle.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hatley_Castle.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Smably at English Wikipedia · Wikimedia Commons",
+    "alt": "Hatley Park National Historic Site in Colwood.",
     "note": "The film shows an interior. The location photo identifies the venue from outside."
   },
   "imdb": "tt0376994",

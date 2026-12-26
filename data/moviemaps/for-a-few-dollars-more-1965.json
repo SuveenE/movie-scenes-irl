@@ -1,0 +1,44 @@
+{
+  "id": "for-a-few-dollars-more-1965",
+  "imdb": "tt0059578",
+  "film": "For a Few Dollars More",
+  "year": 1965,
+  "lat": 37.020003,
+  "lon": -2.431304,
+  "country": "Spain",
+  "city": "Tabernas",
+  "place": "MiniHollywood",
+  "scene": "Arrival in El Paso",
+  "description": "Wagons and riders raise dust along the main street of El Paso.",
+  "hint": "Stay on the visitor route. Put a shaded porch at one edge and line up the road with a notch in the mountains.",
+  "analysis": "Against the stationary ridge the pale dust becomes a second horizon. It makes the movement of the horses legible even at this distance.",
+  "source": "https://moviemaps.org/movies/4lq#nrr",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/23d2.7o4amd.940.jpg",
+    "source": "https://moviemaps.org/images/23d2",
+    "credit": "© Sergio Leone and Fulvio Morsella",
+    "kind": "frame",
+    "alt": "Wagons and riders raise dust along the main street of El Paso."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Town_square_in_Mini_Hollywood.jpg/960px-Town_square_in_Mini_Hollywood.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Town_square_in_Mini_Hollywood.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Emilio del Prado · Wikimedia Commons",
+    "alt": "Mini Hollywood."
+  },
+  "credits": {
+    "cinematography": [
+      "Massimo Dallamano"
+    ],
+    "production": [
+      "Produzioni Europee Associati",
+      "Arturo González Producciones Cinematográficas",
+      "Constantin Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/For_a_Few_Dollars_More"
+    ]
+  }
+}

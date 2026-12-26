@@ -1,0 +1,44 @@
+{
+  "id": "guernica-2016",
+  "imdb": "tt2556114",
+  "film": "Guernica",
+  "year": 2016,
+  "lat": 43.447236,
+  "lon": -2.784875,
+  "country": "Spain",
+  "city": "Bermeo",
+  "place": "Gaztelugatxe",
+  "scene": "The island off the coast",
+  "description": "The headland curves down toward the narrow causeway at Gaztelugatxe.",
+  "hint": "Use a marked overlook. Let the green slope fill the left half and put the island low on the right. Stay behind barriers.",
+  "analysis": "The coastline traces a long diagonal to the island. Its small patch of sunlight stands out against the much larger shaded hillside.",
+  "source": "https://moviemaps.org/movies/4pq#o7f",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/22wy.89y4qi.940.jpg",
+    "source": "https://moviemaps.org/images/22wy",
+    "credit": "© Pecado Films, SL, Travis Producciones, SL, Sayaka Producciones, SL, Gernika The Movie, AIE",
+    "kind": "frame",
+    "alt": "The headland curves down toward the narrow causeway at Gaztelugatxe."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Gaztelugatxe_en_espagne.jpg/960px-Gaztelugatxe_en_espagne.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gaztelugatxe_en_espagne.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Clementp.fr · Wikimedia Commons",
+    "alt": "Gaztelugatxe in Bermeo."
+  },
+  "credits": {
+    "cinematography": [
+      "Unax Mendia"
+    ],
+    "production": [
+      "Pecado Films",
+      "Travis Producciones",
+      "Sayaka Producciones"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guernica_(2016_film)"
+    ]
+  }
+}

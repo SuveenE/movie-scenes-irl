@@ -32,10 +32,12 @@
     "source": "https://moviemaps.org/images/9i8"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/2ux.1mv45o.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "alt": "Vancouver Convention Centre in Vancouver.",
-    "source": "https://moviemaps.org/images/2ux"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2009-0604-VancouverConventionCentreW.JPG/960px-2009-0604-VancouverConventionCentreW.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:2009-0604-VancouverConventionCentreW.JPG",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Bobak Ha'Eri · Wikimedia Commons",
+    "alt": "Vancouver Convention Centre."
   },
   "imdb": "tt0831387",
   "filesOnly": true

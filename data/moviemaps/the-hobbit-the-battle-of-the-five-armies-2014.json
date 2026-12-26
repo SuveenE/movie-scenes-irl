@@ -33,10 +33,12 @@
     "source": "https://moviemaps.org/images/9ey"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/3hq.bmqrk8.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "alt": "Shore of Lake Pukaki in Lake Pukaki.",
-    "source": "https://moviemaps.org/images/3hq"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/LakePukakiNov232024_01.jpg/960px-LakePukakiNov232024_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:LakePukakiNov232024_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר · Wikimedia Commons",
+    "alt": "Lake Pukaki."
   },
   "imdb": "tt2310332"
 }

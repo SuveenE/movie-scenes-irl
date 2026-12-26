@@ -31,12 +31,12 @@
     "source": "https://moviemaps.org/images/1iho"
   },
   "placeView": {
-    "credit": "Carol M. Highsmith · Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Highsmithbeverlyhillscityhall.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Highsmithbeverlyhillscityhall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "alt": "Beverly Hills City Hall in California.",
-    "license": "Public domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Bev_hall_2.jpg/960px-Bev_hall_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bev_hall_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Caterpillar84 · Wikimedia Commons",
+    "alt": "Beverly Hills City Hall and its tower in California."
   },
   "imdb": "tt0086960"
 }

@@ -1,0 +1,43 @@
+{
+  "id": "bill-and-teds-bogus-journey-1991",
+  "imdb": "tt0101452",
+  "film": "Bill & Ted's Bogus Journey",
+  "year": 1991,
+  "lat": 34.482777,
+  "lon": -118.31588,
+  "country": "United States",
+  "city": "Agua Dulce",
+  "place": "Vasquez Rocks",
+  "scene": "Into the desert",
+  "description": "The view through a windscreen opens onto the jagged rocks of the valley.",
+  "hint": "Use a safely parked car in a designated space. Photograph from the back seat with a shoulder in each lower corner and the rocks between them.",
+  "analysis": "The windscreen gives the landscape its own narrow frame. The two dark silhouettes read almost as part of the ridge beyond the glass.",
+  "source": "https://moviemaps.org/movies/459#kb4",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1kcd.fd2fzm.940.jpg",
+    "source": "https://moviemaps.org/images/1kcd",
+    "credit": "© Orion Pictures Corporation",
+    "kind": "frame",
+    "alt": "The view through a windscreen opens onto the jagged rocks of the valley."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Vasquez_Rocks_County_Park.jpg/960px-Vasquez_Rocks_County_Park.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vasquez_Rocks_County_Park.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Thomas from USA · Wikimedia Commons",
+    "alt": "Vasquez Rocks in Agua Dulce."
+  },
+  "credits": {
+    "cinematography": [
+      "Oliver Wood"
+    ],
+    "production": [
+      "Nelson Entertainment",
+      "Interscope Communications"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_&_Ted's_Bogus_Journey"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "the-good-the-bad-and-the-ugly-1966",
+  "imdb": "tt0060196",
+  "film": "The Good, the Bad and the Ugly",
+  "year": 1966,
+  "lat": 37.020003,
+  "lon": -2.431304,
+  "country": "Spain",
+  "city": "Tabernas",
+  "place": "MiniHollywood",
+  "scene": "Santa Fe at night",
+  "description": "A solitary figure sits in shadow beside a post on the edge of the town square.",
+  "hint": "Use the visitor street near dusk. Leave most of the frame empty to the left of a seated friend and keep the storefronts dim.",
+  "analysis": "A strip of pale dirt separates the figure from the dark row of porches. That stretch of exposed ground makes the distance across the street feel dangerous.",
+  "source": "https://moviemaps.org/movies/4gk#n47",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/23ll.ab2hqx.940.jpg",
+    "source": "https://moviemaps.org/images/23ll",
+    "credit": "© Metro-Goldwin-Mayer Studios Inc.",
+    "kind": "frame",
+    "alt": "A solitary figure sits in shadow beside a post on the edge of the town square."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Town_square_in_Mini_Hollywood.jpg/960px-Town_square_in_Mini_Hollywood.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Town_square_in_Mini_Hollywood.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Emilio del Prado · Wikimedia Commons",
+    "alt": "Mini Hollywood."
+  },
+  "credits": {
+    "cinematography": [
+      "Tonino Delli Colli"
+    ],
+    "production": [
+      "PEA"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Good,_the_Bad_and_the_Ugly"
+    ]
+  }
+}

@@ -32,10 +32,12 @@
     "source": "https://moviemaps.org/images/37f"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/3i1.6fdyxr.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "alt": "Mount Earnslaw in Tāhuna (Queenstown).",
-    "source": "https://moviemaps.org/images/3i1"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mt_Earnslaw_from_Bennetts_Bluff_lookout.jpg/960px-Mt_Earnslaw_from_Bennetts_Bluff_lookout.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mt_Earnslaw_from_Bennetts_Bluff_lookout.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Pseudopanax at English Wikipedia · Wikimedia Commons",
+    "alt": "Mount Earnslaw in Queenstown."
   },
   "imdb": "tt0167261"
 }

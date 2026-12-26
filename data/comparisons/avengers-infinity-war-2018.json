@@ -19,10 +19,13 @@
     "source": "https://moviemaps.org/images/19di"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/19hg.6nit19.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "alt": "St. Giles' Cathedral in Edinburgh.",
-    "source": "https://moviemaps.org/images/19hg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/St_Giles_Cathedral_-_01.jpg/960px-St_Giles_Cathedral_-_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:St_Giles_Cathedral_-_01.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Carlos Delgado · Wikimedia Commons",
+    "alt": "St Giles' Cathedral in Edinburgh.",
+    "note": "The photo shows St Giles’ from the street. The frame isolates its stained glass."
   },
   "imdb": "tt4154756",
   "analysis": "The curved edge of the stained glass splits the picture diagonally. The bright figures in the window hold still while the struggle on the dark side of the stone is harder to follow.",

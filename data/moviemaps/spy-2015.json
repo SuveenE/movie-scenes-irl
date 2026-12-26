@@ -1,0 +1,43 @@
+{
+  "id": "spy-2015",
+  "imdb": "tt3079380",
+  "film": "Spy",
+  "year": 2015,
+  "lat": 47.499879,
+  "lon": 19.048051,
+  "country": "Hungary",
+  "city": "Budapest",
+  "place": "Gresham Palace",
+  "scene": "Outside the hotel",
+  "description": "The camera takes in the long front of the hotel on the Pest side of the river.",
+  "hint": "From a public walkway across the square, angle along the façade. Keep the nearest trees low in the left corner.",
+  "analysis": "The rows of windows shrink quickly toward the right. The bright green leaves in front give a close point of reference for the enormous building.",
+  "source": "https://moviemaps.org/movies/2ae#a9o",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1xkh.1j23e4.940.jpg",
+    "source": "https://moviemaps.org/images/1xkh",
+    "credit": "© Twentieth Century Fox Film Corporation and TSG Entertainment Finance LLC",
+    "kind": "frame",
+    "alt": "The camera takes in the long front of the hotel on the Pest side of the river."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Gresham_Palace_-_Stierch_01.jpg/960px-Gresham_Palace_-_Stierch_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gresham_Palace_-_Stierch_01.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Sarah Stierch · Wikimedia Commons",
+    "alt": "Gresham Palace."
+  },
+  "credits": {
+    "cinematography": [
+      "Robert Yeoman"
+    ],
+    "production": [
+      "Chernin Entertainment",
+      "Feigco Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spy_(2015_film)"
+    ]
+  }
+}

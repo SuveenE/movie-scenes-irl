@@ -19,10 +19,12 @@
     "source": "https://moviemaps.org/images/1tr2"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/hq0.68kezv.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "alt": "Knox College in Toronto.",
-    "source": "https://moviemaps.org/images/hq0",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Knox_College_DSCF0688.jpg/960px-Knox_College_DSCF0688.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Knox_College_DSCF0688.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "R Prazeres · Wikimedia Commons",
+    "alt": "Knox College, Toronto.",
     "note": "The film shows an interior. The location photo identifies the venue from outside."
   },
   "imdb": "tt2316411",

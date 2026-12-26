@@ -1,0 +1,47 @@
+{
+  "id": "velvet-goldmine-1998",
+  "imdb": "tt0120879",
+  "film": "Velvet Goldmine",
+  "year": 1998,
+  "lat": 51.545501,
+  "lon": -0.055714,
+  "country": "United Kingdom",
+  "city": "London",
+  "place": "Hackney Empire",
+  "scene": "Under the spotlight",
+  "description": "A lone performer holds the stage between two red curtains.",
+  "hint": "For a permitted photo in a theatre, sit behind the front rows and let heads just break the bottom of the stage.",
+  "analysis": "The gap between the curtains makes a triangle. With so little room at its apex the performer appears trapped in the light.",
+  "source": "https://moviemaps.org/movies/1fv#8zq",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1phf.gfdm0j.940.jpg",
+    "source": "https://moviemaps.org/images/1phf",
+    "credit": "© Channel Four Television Corporation",
+    "kind": "frame",
+    "alt": "A lone performer holds the stage between two red curtains."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Frank_Matcham_Hackney_Empiire_291_Mare_Street_291_London_E8_1EJ_3.jpg/960px-Frank_Matcham_Hackney_Empiire_291_Mare_Street_291_London_E8_1EJ_3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Frank_Matcham_Hackney_Empiire_291_Mare_Street_291_London_E8_1EJ_3.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Spudgun67 · Wikimedia Commons",
+    "alt": "Hackney Empire.",
+    "note": "The location photograph shows the theatre entrance."
+  },
+  "credits": {
+    "cinematography": [
+      "Maryse Alberti"
+    ],
+    "production": [
+      "Zenith Productions",
+      "Killer Films",
+      "Newmarket Capital Group",
+      "Goldwyn Films",
+      "Film Four"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Velvet_Goldmine"
+    ]
+  }
+}

@@ -19,10 +19,12 @@
     "source": "https://moviemaps.org/images/111d"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/1lwi.afl7fv.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "alt": "The British Museum in London.",
-    "source": "https://moviemaps.org/images/1lwi",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/British_Museum_from_NE_2.JPG/960px-British_Museum_from_NE_2.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:British_Museum_from_NE_2.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "Ham · Wikimedia Commons",
+    "alt": "British Museum in London.",
     "note": "The film shows an interior. The location photo identifies the venue from outside."
   },
   "imdb": "tt0451279",

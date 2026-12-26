@@ -1,0 +1,45 @@
+{
+  "id": "barry-lyndon-1975",
+  "imdb": "tt0072684",
+  "film": "Barry Lyndon",
+  "year": 1975,
+  "lat": 51.841365,
+  "lon": -1.360972,
+  "country": "United Kingdom",
+  "city": "Woodstock",
+  "place": "Blenheim Palace",
+  "scene": "By the fountains",
+  "description": "Two figures pass a statue beside the formal water gardens.",
+  "hint": "From an open garden path, hold a statue on the right edge and let a pair of walkers pass in front of the fountain.",
+  "analysis": "The stone body towers over the two people. Their costumes almost match the sculpture, making their walk seem as carefully arranged as the garden itself.",
+  "source": "https://moviemaps.org/movies/jz#bdh",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1ozx.bhma9j.940.jpg",
+    "source": "https://moviemaps.org/images/1ozx",
+    "credit": "© Warner Bros Inc.",
+    "kind": "frame",
+    "alt": "Two figures pass a statue beside the formal water gardens."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Blenheim_Palace_North_Gate_2014.jpg/960px-Blenheim_Palace_North_Gate_2014.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Blenheim_Palace_North_Gate_2014.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Blenheim Palace · Wikimedia Commons",
+    "alt": "Blenheim Palace in Woodstock.",
+    "note": "The photograph shows the north entrance. The walk takes place on the garden side."
+  },
+  "credits": {
+    "cinematography": [
+      "John Alcott"
+    ],
+    "production": [
+      "Hawk Films",
+      "Peregrine Productions",
+      "Warner Bros."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barry_Lyndon"
+    ]
+  }
+}

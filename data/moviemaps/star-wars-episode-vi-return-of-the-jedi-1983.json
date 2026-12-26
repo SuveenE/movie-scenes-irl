@@ -1,0 +1,43 @@
+{
+  "id": "star-wars-episode-vi-return-of-the-jedi-1983",
+  "imdb": "tt0086190",
+  "film": "Star Wars: Episode VI – Return of the Jedi",
+  "year": 1983,
+  "lat": 40.482387,
+  "lon": -123.96046,
+  "country": "United States",
+  "city": "Carlotta",
+  "place": "Cheatham Grove",
+  "scene": "The speeder bike chase",
+  "description": "Leia leans forward on the speeder bike as the trees of Endor streak past.",
+  "hint": "Stay on a marked path. Put a friend in a riding pose close to the camera and pan a short distance with their movement to blur the trunks behind them.",
+  "analysis": "The sharp curve of the helmet cuts across a wall of straight trunks. A small streak of light at the bottom is enough to suggest the speed of travel.",
+  "caution": "The grove supplied forest background plates. The riders were composited into the chase. Respect the forest floor and stay on the trail.",
+  "source": "https://moviemaps.org/movies/18z#6kb",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/gkn.bwgdyl.940.jpg",
+    "source": "https://moviemaps.org/images/gkn",
+    "credit": "© Lucasfilm Ltd.",
+    "kind": "frame",
+    "alt": "Leia leans forward on the speeder bike as the trees of Endor streak past."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Redwood_%28993232132%29.jpg/960px-Redwood_%28993232132%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Redwood_(993232132).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Jason Hollinger · Wikimedia Commons",
+    "alt": "Redwood (993232132).jpg."
+  },
+  "credits": {
+    "cinematography": [
+      "Alan Hume"
+    ],
+    "production": [
+      "Lucasfilm Ltd."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Return_of_the_Jedi"
+    ]
+  }
+}

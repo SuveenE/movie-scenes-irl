@@ -31,10 +31,13 @@
     "source": "https://moviemaps.org/images/qm8"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/18t0.9uygmd.940.jpg",
-    "credit": "(CC BY) Andrew Hitchcock",
-    "alt": "Canary Wharf Underground Station in London.",
-    "source": "https://moviemaps.org/images/18t0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Canary_Wharf_Tube_Station_-_July_2009.jpg/960px-Canary_Wharf_Tube_Station_-_July_2009.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Canary_Wharf_Tube_Station_-_July_2009.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Diliff · Wikimedia Commons",
+    "alt": "Canary Wharf tube station.",
+    "note": "The entrance leads down to the station interior used in the film."
   },
   "imdb": "tt3748528",
   "filesOnly": true

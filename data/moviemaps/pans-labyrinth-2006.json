@@ -1,0 +1,46 @@
+{
+  "id": "pans-labyrinth-2006",
+  "imdb": "tt0457430",
+  "film": "Pan's Labyrinth",
+  "year": 2006,
+  "lat": 41.302921,
+  "lon": -0.748855,
+  "country": "Spain",
+  "city": "Belchite",
+  "place": "Old Belchite",
+  "scene": "The ruined church",
+  "description": "Daylight breaks through the vault of a ruined church in the vision of the old kingdom.",
+  "hint": "On an authorized tour, look along the arches and expose for a patch of sky beyond the stone. Keep clear of unstable walls.",
+  "analysis": "The arch encloses a patch of blue while a second opening cuts through the vault above it. Seeing the same sky in both places tells us how much of the ceiling is gone.",
+  "source": "https://moviemaps.org/movies/42q#jqo",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1xkt.fnxsdn.940.jpg",
+    "source": "https://moviemaps.org/images/1xkt",
+    "credit": "© Estudios Picasso, Tequila Gang y Esperanto Filmoj",
+    "kind": "frame",
+    "alt": "Daylight breaks through the vault of a ruined church in the vision of the old kingdom."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Arag%C3%B3%2C_vista_del_poble_vell_de_Belchite.JPG/960px-Arag%C3%B3%2C_vista_del_poble_vell_de_Belchite.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Arag%C3%B3,_vista_del_poble_vell_de_Belchite.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Joanbanjo · Wikimedia Commons",
+    "alt": "Aragó, vista del poble vell de Belchite.JPG.",
+    "note": "The photograph shows the old town from outside. Access to the ruins is controlled."
+  },
+  "credits": {
+    "cinematography": [
+      "Guillermo Navarro"
+    ],
+    "production": [
+      "Estudios Picasso",
+      "Tequila Gang",
+      "Esperanto Filmoj",
+      "Sententia Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pan's_Labyrinth"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "kimi-2022",
+  "imdb": "tt14128670",
+  "film": "Kimi",
+  "year": 2022,
+  "lat": 47.598037,
+  "lon": -122.328005,
+  "country": "United States",
+  "city": "Seattle",
+  "place": "International District/Chinatown Station",
+  "scene": "Hood up",
+  "description": "Angela pulls up her hood as she approaches the transit station.",
+  "hint": "From a wide sidewalk, keep the camera low and place the walker on the right. Tilt the skyline slightly as the coat swings open.",
+  "analysis": "The diagonal building lines pull against Angela’s stride. Her hands close around her face while the coat opens in the other direction.",
+  "source": "https://moviemaps.org/movies/4lg#nqq",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/214k.a1bfw5.940.jpg",
+    "source": "https://moviemaps.org/images/214k",
+    "credit": "© Warner Bros. Entertainment, Inc.",
+    "kind": "frame",
+    "alt": "Angela pulls up her hood as she approaches the transit station."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/International_District_station_with_several_Metro_buses_%282010%29.jpg/960px-International_District_station_with_several_Metro_buses_%282010%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:International_District_station_with_several_Metro_buses_(2010).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Steve Morgan · Wikimedia Commons",
+    "alt": "International District/Chinatown station.",
+    "note": "The photograph looks into the transit station. The shot follows the approach outside."
+  },
+  "credits": {
+    "cinematography": [
+      "Peter Andrews"
+    ],
+    "production": [
+      "New Line Cinema",
+      "Extension 765"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kimi_(film)"
+    ]
+  }
+}

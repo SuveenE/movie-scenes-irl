@@ -1,0 +1,45 @@
+{
+  "id": "jersey-boys-2014",
+  "imdb": "tt1742044",
+  "film": "Jersey Boys",
+  "year": 2014,
+  "lat": 34.049379,
+  "lon": -118.253783,
+  "country": "United States",
+  "city": "Los Angeles",
+  "place": "Biltmore Hotel",
+  "scene": "Hall of Fame",
+  "description": "The ballroom fills for a musical celebration.",
+  "hint": "With permission, frame a lit stage across a room from the rear. Include a row of heads at the bottom.",
+  "analysis": "The points of light above the band repeat in the illuminated tables. The musicians occupy a tiny corner of their own celebration.",
+  "source": "https://moviemaps.org/movies/3g8#k8m",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1jn2.fb452l.940.jpg",
+    "source": "https://moviemaps.org/images/1jn2",
+    "credit": "© Warner Bros. Entertainment Inc., RatPac-Dune Entertainment LLC and RatPac Entertainment, LLC",
+    "kind": "frame",
+    "alt": "The ballroom fills for a musical celebration."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Millennium_Biltmore_Hotel%2C_Los_Angeles-198394941.jpg/960px-Millennium_Biltmore_Hotel%2C_Los_Angeles-198394941.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Millennium_Biltmore_Hotel,_Los_Angeles-198394941.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Chris Eason · Wikimedia Commons",
+    "alt": "The Biltmore Los Angeles.",
+    "note": "The photograph shows the outside of the hotel."
+  },
+  "credits": {
+    "cinematography": [
+      "Tom Stern"
+    ],
+    "production": [
+      "RatPac-Dune Entertainment",
+      "GK Films",
+      "Malpaso Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jersey_Boys_(film)"
+    ]
+  }
+}
