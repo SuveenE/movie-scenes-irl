@@ -1,7 +1,10 @@
 import { chromium } from '@playwright/test'
 import { readFileSync } from 'node:fs'
 
-const scenes = JSON.parse(readFileSync('src/catalog/generated.json', 'utf8'))
+const catalog = JSON.parse(readFileSync('src/catalog/generated.json', 'utf8'))
+const only = new Set(process.argv.slice(2).filter(arg => !arg.startsWith('--')))
+const scenes = only.size ? catalog.filter(scene => only.has(scene.id)) : catalog
+if (only.size && scenes.length !== only.size) throw new Error('Unknown scene ID in requested checks')
 const base = process.env.ATLAS_PREVIEW || 'http://127.0.0.1:4173/'
 const browser = await chromium.launch()
 const failures = []
@@ -38,7 +41,8 @@ async function loadGuide(page, scene, requests) {
 
 async function checkFilm(page, scene, film, requests) {
   const reference = page.locator('.pair-film[aria-busy=false] canvas.on-screen')
-  await reference.waitFor()
+  await page.locator('.pair-film[aria-busy=false]').waitFor()
+  if (!await reference.count()) throw new Error('Film image unavailable')
   if (await page.locator('.reading p').textContent() !== scene.analysis) throw new Error('Wrong shot analysis')
   const [w, h] = await reference.evaluate(canvas => [canvas.width, canvas.height])
   if (w < 120 || w > 720 || h < 60) throw new Error(`Unexpected reference size ${w}×${h}`)
@@ -63,16 +67,19 @@ async function check() {
   while (queue.length) {
     const scene = queue.shift()
     try { await visit(page, scene) }
-    catch (error) { failures.push([scene.id, 'page', error.message.split('\n')[0]]) }
+    catch (error) {
+      const detail = [scene.id, 'page', error.message.split('\n')[0]]
+      failures.push(detail)
+      console.error(detail.join('  '))
+    }
   }
 }
 
 try {
-  await Promise.all([check(), check(), check()])
+  await Promise.all(Array.from({length: Math.min(5, scenes.length)}, check))
 } finally {
   await browser.close()
 }
-for (const failure of failures) console.error(failure.join('  '))
 const passed = scenes.filter(s => !failures.some(([id]) => id === s.id))
 const pairs = scenes.filter(s => !s.withheld)
 console.log(`${passed.filter(s => !s.withheld).length}/${pairs.length} guides loaded both images, ${passed.filter(s => s.withheld).length} holds verified`)
