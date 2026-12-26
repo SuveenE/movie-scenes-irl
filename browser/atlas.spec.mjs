@@ -30,7 +30,7 @@ test.beforeEach(async ({page}) => {
 
 test('turn, zoom, open a cluster and follow its first scene', async ({ page }) => {
   await page.goto('/#globe/tears-of-steel')
-  const map = page.locator('canvas')
+  const map = page.locator('.globe canvas')
   await expect(page.locator('.map-pin.selected')).toBeVisible()
   const before = await map.evaluate(c => c.toDataURL())
   const box = await page.locator('.map-pin.selected').boundingBox()
@@ -270,7 +270,38 @@ test('globe and menu stay inside a small phone screen for every film', async ({p
   }
 })
 
-test('only guides load film images and the camera reuses the reduced reference', async ({page}) => {
+test('the opening pair shows the entire selected frame beside its location even on a phone', async ({page}) => {
+  await page.setViewportSize({width: 375, height: 810})
+  await page.goto('/')
+  const frame = page.locator('.peek .on-screen')
+  const photo = page.locator('.peek .location-photo')
+  await expect(frame).toHaveAccessibleName(/Rocky/)
+  await expect(frame).toBeInViewport()
+  await expect(photo).toBeInViewport()
+  const left = await frame.boundingBox()
+  const right = await photo.boundingBox()
+  expect(left.x + left.width).toBeLessThan(right.x)
+  expect(left.y).toBeCloseTo(right.y, 0)
+  await page.getByLabel('Next scene').click()
+  await expect(frame).toHaveAccessibleName(/Phil.*Stu.*Alan/)
+  await expect(photo).toHaveAttribute('src', '/places/the-hangover-part-ii.webp')
+  await expect(frame).toHaveAttribute('height', '150')
+  await frame.click()
+  await expect(page).toHaveURL(/#scene\/the-hangover-part-ii$/)
+})
+
+test('if a frame fails on the globe, the location stays visible and the next film recovers', async ({page}) => {
+  const rocky = catalog.find(s => s.id === 'rocky-1976')
+  await page.route(rocky.still.url, route => route.abort())
+  await page.goto('/')
+  await expect(page.getByText('Frame unavailable')).toBeVisible()
+  await expect(page.locator('.peek .location-photo')).toBeVisible()
+  await page.getByLabel('Next scene').click()
+  await expect(page.locator('.peek .on-screen')).toHaveAccessibleName(/Phil.*Stu.*Alan/)
+  await expect(page.getByText('Frame unavailable')).toHaveCount(0)
+})
+
+test('the index loads only locations, the globe loads one frame and the camera reuses the guide reference', async ({page}) => {
   const filmURLs = new Set(catalog.map(s => s.still?.url).filter(Boolean))
   const requested = []
   page.on('request', request => {
@@ -279,13 +310,18 @@ test('only guides load film images and the camera reuses the reduced reference',
   await page.goto('/#index?frames=1')
   await expect(page.locator('li img').first()).toBeVisible()
   const entry = catalog.find(s => !s.filesOnly && s.still && !s.still.linkedPreview && s.photo)
+  expect(requested).toEqual([])
   await page.goto('/#globe/' + entry.id)
   await expect(page.locator('.mat img')).toHaveAttribute('src','/places/' + entry.photo.file)
-  expect(requested).toEqual([])
-  await page.getByText('View scene').click()
-  await expect(page.locator('canvas.on-screen')).toHaveAttribute('width', '720')
+  await expect(page.locator('.peek .on-screen')).toHaveAttribute('width', '360')
   const src = entry.still.url
   expect(requested).toEqual([src])
+  await expect(page.locator('.peek figcaption a').first()).toHaveAttribute('href', entry.still.source)
+  expect(await page.locator('.peek a').evaluateAll(links => links.map(a => a.href))).not.toContain(src)
+  await page.getByText('View scene').click()
+  await expect(page.locator('canvas.on-screen')).toHaveAttribute('width', '720')
+  expect(new Set(requested)).toEqual(new Set([src]))
+  const guideRequests = requested.length
   expect(await page.locator('a').evaluateAll(links => links.map(a => a.href))).not.toContain(src)
   const location = page.locator('img.in-person')
   await expect(location).toHaveAttribute('src','/places/' + entry.photo.file)
@@ -295,7 +331,7 @@ test('only guides load film images and the camera reuses the reduced reference',
   await expect(page.getByText('Slide to compare')).toHaveCount(0)
   await page.getByText('Match the shot').click()
   await expect(page.locator('canvas.capture-film')).toHaveAttribute('width', '720')
-  expect(requested).toEqual([src])
+  expect(requested).toHaveLength(guideRequests)
 })
 
 test('a blocked location photo keeps the film and a usable map', async ({page}) => {
@@ -332,6 +368,8 @@ test('a visitor can find a popular pose and keep a local record independently of
   const label = page.locator('.map-pin.selected .callout')
   await expect(label).toHaveText('Philadelphia')
   expect((await label.boundingBox()).height).toBeLessThan(60)
+  await expect(page.getByRole('link', {name:'Popular reshoots'})).toHaveCount(0)
+  await page.getByRole('link', {name:'Index'}).click()
   await page.getByRole('link', {name:'Popular reshoots'}).click()
   await expect(page.getByRole('listitem')).toHaveCount(catalog.filter(s => s.recreation).length)
   await page.getByRole('textbox').fill('phone call')

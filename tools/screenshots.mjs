@@ -2,10 +2,9 @@ import { chromium } from '@playwright/test'
 
 const origin = process.env.ATLAS_PREVIEW || 'http://127.0.0.1:4173/'
 const shots = [
-  ['rocky', '#globe/rocky-1976', 1440, 900],
-  ['bangkok', '#globe/the-hangover-part-ii', 1440, 900],
+  ['globe', '#globe/tears-of-steel', 1440, 900],
   ['amsterdam', '#scene/tears-of-steel', 1360, 920],
-  ['singapore', '#globe/crazy-rich-asians', 390, 884],
+  ['globe-mobile', '#globe/tears-of-steel', 390, 884],
   ['sri-lanka', '#index?q=Sri+Lanka', 390, 884],
   ['amsterdam-mobile', '#scene/tears-of-steel', 390, 884],
 ]
@@ -17,7 +16,8 @@ try {
     await page.goto(new URL(route, origin).href)
     await page.waitForSelector('h1')
     if (route.startsWith('#globe/')) {
-      await page.locator('.mat img.location-photo, .mat .locator').waitFor()
+      await page.locator('.mat .on-screen[width="360"]').waitFor()
+      await page.locator('.mat img.location-photo').waitFor()
     }
     if (route.startsWith('#scene/')) await page.locator('.pair-film[aria-busy=false]').waitFor()
     await page.evaluate(async () => {

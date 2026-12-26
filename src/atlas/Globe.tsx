@@ -18,7 +18,7 @@ function describePin(items: Scene[]) {
   if (items.length === 1) return { title: location(first), detail: first.film }
   const cities = [...new Set(items.map(region))]
   const names = cities.length <= 3 ? cities : [...new Set(items.map(s => s.country))]
-  const places = names.slice(0, 8).join(' · ') + (names.length > 8 ? ' +' + (names.length - 8) + ' more' : '')
+  const places = names.slice(0, 8).join(cities.length <= 3 ? '\n' : ' · ') + (names.length > 8 ? ' +' + (names.length - 8) + ' more' : '')
   return { title: places, detail: items.length + ' scenes' }
 }
 

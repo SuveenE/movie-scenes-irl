@@ -35,7 +35,7 @@ export function Explore(props: Selection) {
       <Preview key={scene.id} scene={scene} />
       <div aria-live="polite">
         <h1>{scene.film} <span className="year">{scene.year}</span></h1>
-        <div className="peek-links"><Ease scene={scene} compact /><a href="#index?popular=1">Popular reshoots <ArrowUpRight /></a></div>
+        <Ease scene={scene} />
         <p>{scene.description}</p>
       </div>
       <div className="peek-end">
