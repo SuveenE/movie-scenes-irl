@@ -23,3 +23,9 @@ The [CSV snapshot](https://huggingface.co/datasets/wonwooyoon/metatake-filming-l
 Coastlines come from [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) via [world-atlas](https://github.com/topojson/world-atlas), converted to GeoJSON. Coastline data is in the public domain.
 
 [DM Sans](public/fonts/dm-sans-OFL.txt) and [Caveat](public/fonts/caveat-OFL.txt) are distributed with their SIL Open Font Licenses.
+
+## Location photography
+
+The location photos are separate from the movie frames. Each entry in the [Asia](data-credits/asia-photos.json), [world A](data-credits/world-a.json), and [world B](data-credits/world-b.json) manifests credits the photographer, links the original file page with its title, and identifies the applicable license or public-domain status. Follow the source link for the original resolution and full attribution. Each photo remains under its individual terms, including the corresponding ShareAlike terms where applicable.
+
+We resized photos and transcoded them to WebP. The atlas and index crop previews to fit. Guides include the original aspect ratio. Any documentation screenshots that include a photo use the same attribution by film ID. The three area views cover the Hanthana hills, the Maradana railway yard, and the shops near Modica Market. None establishes an exact camera position.

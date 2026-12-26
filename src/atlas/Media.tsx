@@ -29,9 +29,21 @@ function Locator({ scene }: { scene: Scene }) {
 }
 
 export function Media({ scene }: { scene: Scene }) {
-  const { frame } = scene
+  const { frame, photo } = scene
   if (frame) return <img className="film-frame" src={'/frames/' + frame.file} alt={frame.alt} />
+  if (photo) return <img className="location-photo" src={`/places/${photo.file}`} alt={photo.alt} />
   return <Locator scene={scene} />
 }
 
-export const mediaLabel = (scene: Scene) => scene.frame ? 'Film frame' : 'Regional map'
+export const mediaLabel = (scene: Scene) => scene.frame ? 'Film frame' : scene.photo ? scene.photo.area ? 'Area photo' : 'Location photo' : 'Regional map'
+
+export function Credit({scene}: {scene: Scene}) {
+  if (scene.frame) return <span>
+    <a href={scene.frame.source}>{scene.frame.credit}</a> · <a href={scene.frame.license}>License</a>
+  </span>
+  const p = scene.photo
+  if (!p) return <span>Natural Earth</span>
+  return <span>
+    <a href={p.source}>{p.credit}</a> · <a href={p.licenseUrl}>{p.license}</a>
+  </span>
+}

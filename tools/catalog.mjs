@@ -1,9 +1,23 @@
 import { createHash } from 'node:crypto'
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { basename, join } from 'node:path'
-import { sceneSchema } from '../src/catalog/schema.ts'
+import { photoSchema, sceneSchema } from '../src/catalog/schema.ts'
 
 const seen = new Set()
+const photos = new Map()
+for (const manifest of readdirSync('data-credits').filter(f => f.endsWith('.json'))) {
+  const records = JSON.parse(readFileSync(join('data-credits', manifest), 'utf8'))
+  for (const [id, credit] of Object.entries(records)) {
+    const photo = photoSchema.parse(credit)
+    if (photos.has(id) || photo.file !== id + '.webp') throw new Error(`${manifest}: check photo ID ${id}`)
+    const bytes = readFileSync(join('public/places', photo.file))
+    if (bytes.toString('ascii', 8, 12) !== 'WEBP') throw new Error(`${id}: expected WebP`)
+    photos.set(id, photo)
+  }
+}
+for (const file of readdirSync('public/places')) {
+  if (!photos.has(basename(file, '.webp')) && !file.startsWith('.')) throw new Error(`${file}: missing photo credit`)
+}
 const files = readdirSync('data', { recursive: true }).filter(name => name.endsWith('.json')).sort()
 if (!files.length) throw new Error('No film locations in data/')
 const catalog = files.map(file => {
@@ -19,8 +33,10 @@ const catalog = files.map(file => {
     const digest = createHash('sha256').update(bytes).digest('hex')
     if (digest !== entry.frame.sha256) throw new Error(`${file}: check the frame rights and checksum`)
   }
+  if (photos.has(entry.id)) return { ...entry, photo: photos.get(entry.id) }
   return entry
 })
+for (const id of photos.keys()) if (!seen.has(id)) throw new Error(`Unknown scene for photo ${id}`)
 const distinct = key => new Set(catalog.map(key)).size
 writeFileSync('src/catalog/generated.json', JSON.stringify(catalog))
-console.log(`${catalog.length} scenes, ${distinct(s => s.film + s.year)} films, ${distinct(s => s.country)} countries, ${catalog.filter(s => s.frame).length} with frames`)
+console.log(`${catalog.length} scenes, ${distinct(s => s.film + s.year)} films, ${distinct(s => s.country)} countries, ${catalog.filter(s => s.frame).length} with frames, ${photos.size} with photos`)

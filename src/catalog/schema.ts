@@ -37,4 +37,11 @@ export const sceneSchema = z.strictObject({
   frame: frame.optional(),
 })
 
-export type Scene = z.infer<typeof sceneSchema>
+export const photoSchema = z.strictObject({
+  file: z.string().regex(/^[a-z0-9-]+\.webp$/),
+  alt: text, credit: text, source: url, license: text,
+  licenseUrl: z.string().regex(/^https:\/\/creativecommons\.org\/(licenses\/by(-sa)?\/[234]\.[05]\/(\w{2}\/)?|publicdomain\/(mark|zero)\/1\.0\/)$/),
+  area: z.boolean().optional(),
+})
+
+export type Scene = z.infer<typeof sceneSchema> & { photo?: z.infer<typeof photoSchema> }
