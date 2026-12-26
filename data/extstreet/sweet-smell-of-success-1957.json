@@ -1,0 +1,51 @@
+{
+  "id": "sweet-smell-of-success-1957",
+  "film": "Sweet Smell of Success",
+  "year": 1957,
+  "imdb": "tt0051036",
+  "credits": {
+    "cinematography": [
+      "James Wong Howe"
+    ],
+    "production": [
+      "Hecht-Hill-Lancaster Productions",
+      "Norma Productions",
+      "Curtleigh Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sweet_Smell_of_Success"
+    ]
+  },
+  "source": "https://www.extstreet.com/Sweet_Smell_Of_Success.html",
+  "city": "New York City",
+  "country": "United States",
+  "place": "Flatiron Building from Flatiron Plaza",
+  "lat": 40.741111,
+  "lon": -73.989722,
+  "scene": "Sidney in the plaza",
+  "description": "A man in a cap faces away from the camera on the right. A second figure approaches beneath the narrow end of the Flatiron Building.",
+  "analysis": "The nearer shoulder hides almost half the plaza. The wedge of the building points at the gap between the men.",
+  "hint": "From the pedestrian plaza north of 23rd Street, look south. Put a friend’s back close to the right edge and the building in the middle. Frame a second person walking towards the lens on the left. Try black and white.",
+  "ease": 5,
+  "angle": "different",
+  "cue": {
+    "time": "00:46:42",
+    "source": "https://www.extstreet.com/Sweet_Smell_Of_Success.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/51839436019259814410144063155543217777064.jpg",
+    "source": "https://www.extstreet.com/Sweet_Smell_Of_Success.html",
+    "credit": "Sweet Smell of Success (1957) · Ext.Street",
+    "kind": "frame",
+    "alt": "A man in a cap faces away from the camera on the right. A second figure approaches beneath the narrow end of the Flatiron Building."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Edificio_Fuller_%28Flatiron%29_en_2010_desde_el_Empire_State_crop_boxin.jpg/960px-Edificio_Fuller_%28Flatiron%29_en_2010_desde_el_Empire_State_crop_boxin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Edificio_Fuller_(Flatiron)_en_2010_desde_el_Empire_State_crop_boxin.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Imelenchon (original work) · Wikimedia Commons",
+    "alt": "The Flatiron Building seen from above, with streets diverging on either side.",
+    "note": "The high view identifies the wedge. Shoot from the plaza below for Sidney’s perspective."
+  }
+}

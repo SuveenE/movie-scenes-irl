@@ -1,0 +1,53 @@
+{
+  "id": "alan-partridge-alpha-papa-2013",
+  "film": "Alan Partridge: Alpha Papa",
+  "year": 2013,
+  "imdb": "tt0469021",
+  "credits": {
+    "cinematography": [
+      "Ben Smithard"
+    ],
+    "production": [
+      "StudioCanal",
+      "BBC Films",
+      "BFI",
+      "Baby Cow Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Partridge:_Alpha_Papa"
+    ]
+  },
+  "source": "https://www.extstreet.com/Alan_Partridge_Alpha_Papa.html",
+  "city": "Cromer",
+  "country": "United Kingdom",
+  "place": "Cromer Pier",
+  "lat": 52.934278,
+  "lon": 1.301622,
+  "scene": "Last light over the pier",
+  "description": "The pier runs out from the seafront beneath an orange sky. A dark curve of promenade fills the right edge.",
+  "analysis": "The thin line of the deck divides sea from sky. The larger silhouette of the seafront anchors the view on the right.",
+  "hint": "From the seafront west of the pier, face along the coast. Hold the phone level and leave the pier head to the left. Include the curve of the promenade on the right, then lower exposure until the buildings turn dark.",
+  "ease": 4,
+  "angle": "different",
+  "cue": {
+    "time": "00:01:19",
+    "source": "https://www.extstreet.com/Alan_Partridge_Alpha_Papa.html"
+  },
+  "caution": "Keep to the public promenade away from the edge.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/1267702292576564673390266816147669915302285.jpg",
+    "source": "https://www.extstreet.com/Alan_Partridge_Alpha_Papa.html",
+    "credit": "Alan Partridge: Alpha Papa (2013) · Ext.Street",
+    "kind": "frame",
+    "alt": "The pier runs out from the seafront beneath an orange sky. A dark curve of promenade fills the right edge."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Teal_blue_sea_%2820578198155%29_crop.jpg/960px-Teal_blue_sea_%2820578198155%29_crop.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Teal_blue_sea_(20578198155)_crop.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "John Fielding · Wikimedia Commons",
+    "alt": "Cromer Pier projects into the sea below a row of brightly painted seafront buildings.",
+    "note": "The photograph looks down the length of the pier from above. The film shows its side from the shore."
+  }
+}

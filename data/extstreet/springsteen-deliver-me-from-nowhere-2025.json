@@ -1,0 +1,53 @@
+{
+  "id": "springsteen-deliver-me-from-nowhere-2025",
+  "film": "Springsteen: Deliver Me from Nowhere",
+  "year": 2025,
+  "imdb": "tt31923069",
+  "credits": {
+    "cinematography": [
+      "Masanobu Takayanagi"
+    ],
+    "production": [
+      "20th Century Studios",
+      "Gotham Group",
+      "Night Exterior",
+      "Bluegrass 7 Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Springsteen:_Deliver_Me_from_Nowhere"
+    ]
+  },
+  "source": "https://www.extstreet.com/Springsteen_Deliver_Me_From_Nowhere.html",
+  "city": "Asbury Park",
+  "country": "United States",
+  "place": "Asbury Park Convention Hall",
+  "lat": 40.223611,
+  "lon": -73.998889,
+  "scene": "An empty boardwalk",
+  "description": "A lone figure approaches Convention Hall along the planks of the boardwalk. The building closes off the entire view ahead.",
+  "analysis": "The lines in the timber make a long runway for one small silhouette. Repeated panels across the façade hold the far end nearly flat.",
+  "hint": "On the boardwalk, face the hall head on. Keep the top of the entrance level and put a friend near the lower centre, several paces ahead. Leave enough decking to show the converging lines.",
+  "ease": 5,
+  "angle": "different",
+  "cue": {
+    "time": "01:51:09",
+    "source": "https://www.extstreet.com/Springsteen_Deliver_Me_From_Nowhere.html"
+  },
+  "caution": "Check for events and keep doorways clear.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/1262703338993769521103673892290533205892414268430358774810437.jpg",
+    "source": "https://www.extstreet.com/Springsteen_Deliver_Me_From_Nowhere.html",
+    "credit": "Springsteen: Deliver Me from Nowhere (2025) · Ext.Street",
+    "kind": "frame",
+    "alt": "A lone figure approaches Convention Hall along the planks of the boardwalk. The building closes off the entire view ahead."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/AsburyConventionHallWestView.jpg/960px-AsburyConventionHallWestView.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:AsburyConventionHallWestView.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "DCwom at English Wikipedia · Wikimedia Commons",
+    "alt": "The brick building of Convention Hall seen across the lawn.",
+    "note": "The film approaches the complex along the boardwalk, around the corner from the lawn view."
+  }
+}

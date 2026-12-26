@@ -1,0 +1,50 @@
+{
+  "id": "nashville-1975",
+  "film": "Nashville",
+  "year": 1975,
+  "imdb": "tt0073440",
+  "credits": {
+    "cinematography": [
+      "Paul Lohmann"
+    ],
+    "production": [
+      "ABC Motion Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nashville_(film)"
+    ]
+  },
+  "source": "https://www.extstreet.com/Nashville.html",
+  "city": "Nashville",
+  "country": "United States",
+  "place": "The Parthenon, Centennial Park",
+  "lat": 36.150166,
+  "lon": -86.813539,
+  "scene": "A rally at the Parthenon",
+  "description": "An American flag hangs above a campaign banner between the columns. Small groups of people cross the grass in front of the stage.",
+  "analysis": "The colonnade stretches across the full width of the picture. Each group on the lawn takes up only a fraction of the height of one column.",
+  "hint": "Look squarely at the long side of the replica temple from the lawn. Move back until the roof fits across the frame. Keep a few friends low on the left, facing the middle columns.",
+  "ease": 5,
+  "angle": "similar",
+  "cue": {
+    "time": "02:19:34",
+    "source": "https://www.extstreet.com/Nashville.html"
+  },
+  "caution": "Use the open lawn outside scheduled events.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/1983982329912302817613.jpg",
+    "source": "https://www.extstreet.com/Nashville.html",
+    "credit": "Nashville (1975) · Ext.Street",
+    "kind": "frame",
+    "alt": "An American flag hangs above a campaign banner between the columns. Small groups of people cross the grass in front of the stage."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Nashville_Parthenon%2C_Centennial_Park%2C_West_End_Avenue%2C_Midtown%2C_Nashville%2C_TN_%2854385253609%29.jpg/960px-Nashville_Parthenon%2C_Centennial_Park%2C_West_End_Avenue%2C_Midtown%2C_Nashville%2C_TN_%2854385253609%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nashville_Parthenon,_Centennial_Park,_West_End_Avenue,_Midtown,_Nashville,_TN_(54385253609).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Warren LeMay from Chicago, IL, United States · Wikimedia Commons",
+    "alt": "The long colonnade of the Nashville Parthenon seen at a slight angle in daylight.",
+    "note": "The camera is nearer the broadside axis in the film. The flag and stage were temporary."
+  }
+}

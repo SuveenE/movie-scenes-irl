@@ -1,0 +1,50 @@
+{
+  "id": "house-of-games-1987",
+  "film": "House of Games",
+  "year": 1987,
+  "imdb": "tt0093223",
+  "credits": {
+    "cinematography": [
+      "Juan Ruiz Anchía"
+    ],
+    "production": [
+      "Filmhaus"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/House_of_Games_(film)"
+    ]
+  },
+  "source": "https://www.extstreet.com/House_of_Games.html",
+  "city": "Seattle",
+  "country": "United States",
+  "place": "Pacific Tower",
+  "lat": 47.5928,
+  "lon": -122.3158,
+  "scene": "A conversation outside the hospital",
+  "description": "Two women sit facing one another. A grid of brick and windows fills the space behind them.",
+  "analysis": "The lower row of windows sits at eye level. Each face breaks the repeated pattern and stands out against a different shade of brick.",
+  "hint": "From a public vantage point facing the long wing, put a pair of friends in profile at opposite thirds. Lower the phone to seated eye height. Zoom until the tower disappears above the frame.",
+  "ease": 3,
+  "angle": "similar",
+  "cue": {
+    "time": "00:39:34",
+    "source": "https://www.extstreet.com/House_of_Games.html"
+  },
+  "caution": "Keep to public paths. Avoid entrances, occupied rooms and anyone using the facility.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/52922807934986153685717830789.jpg",
+    "source": "https://www.extstreet.com/House_of_Games.html",
+    "credit": "House of Games (1987) · Ext.Street",
+    "kind": "frame",
+    "alt": "Two women sit facing one another. A grid of brick and windows fills the space behind them."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Pacific_Medical_Center_pano_01_crop.jpg/960px-Pacific_Medical_Center_pano_01_crop.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pacific_Medical_Center_pano_01_crop.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Joe Mabel · Wikimedia Commons",
+    "alt": "The brick wings of Pacific Tower spread out on either side of its central block.",
+    "note": "The film crops away the stair-step top and holds only the windows behind the seated pair."
+  }
+}

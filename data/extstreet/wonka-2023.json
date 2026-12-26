@@ -1,0 +1,52 @@
+{
+  "id": "wonka-2023",
+  "film": "Wonka",
+  "year": 2023,
+  "imdb": "tt6166392",
+  "credits": {
+    "cinematography": [
+      "Chung Chung-hoon"
+    ],
+    "production": [
+      "Village Roadshow Pictures",
+      "The Roald Dahl Story Company",
+      "Heyday Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wonka_(film)"
+    ]
+  },
+  "source": "https://www.extstreet.com/Wonka.html",
+  "city": "Oxford",
+  "country": "United Kingdom",
+  "place": "Radcliffe Camera",
+  "lat": 51.7534,
+  "lon": -1.2539,
+  "scene": "Noodle reaches the library",
+  "description": "The round library appears between a dark wall and an open iron gate. A figure in red stands below the columns.",
+  "analysis": "The gate turns the sides of the picture into a second frame. Cutting off the dome makes the tiny figure at the bottom look even smaller.",
+  "hint": "Look across Radcliffe Square from the public path. Hold the phone low, with the central doorway facing you. Move beside a railing to catch the ironwork at the right edge, then crop just below the dome.",
+  "ease": 4,
+  "angle": "similar",
+  "cue": {
+    "time": "01:46:45",
+    "source": "https://www.extstreet.com/Wonka.html"
+  },
+  "caution": "Keep gates and college entrances free. Use public paths around the lawn.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/2398042250002774.jpg",
+    "source": "https://www.extstreet.com/Wonka.html",
+    "credit": "Wonka (2023) · Ext.Street",
+    "kind": "frame",
+    "alt": "The round library appears between a dark wall and an open iron gate. A figure in red stands below the columns."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg/960px-Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Radcliffe_Camera,_Oxford_-_Oct_2006.jpg",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "credit": "Diliff · Wikimedia Commons",
+    "alt": "The circular stone library with its entire dome visible above the columns.",
+    "note": "The daylight photo includes the roof and lawn. The film uses a much lower viewpoint."
+  }
+}

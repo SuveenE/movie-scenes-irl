@@ -1,0 +1,50 @@
+{
+  "id": "jason-and-the-argonauts-1963",
+  "film": "Jason and the Argonauts",
+  "year": 1963,
+  "imdb": "tt0057197",
+  "credits": {
+    "cinematography": [
+      "Wilkie Cooper"
+    ],
+    "production": [
+      "Morningside Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jason_and_the_Argonauts_(film)"
+    ]
+  },
+  "source": "https://www.extstreet.com/Jason_and_the_Argonauts.html",
+  "city": "Capaccio Paestum",
+  "country": "Italy",
+  "place": "Archaeological Park of Paestum",
+  "lat": 40.419,
+  "lon": 15.0051,
+  "scene": "The columns of Phineas’s temple",
+  "description": "A row of columns stands in silhouette against the afternoon sky. The nearest corner of the ruined temple points towards the camera.",
+  "analysis": "Looking up along the long side turns the lintel into a diagonal. The gap at the corner looks much taller than the narrow gaps in the distance.",
+  "hint": "From a visitor path near the first temple of Hera, line up its corner on the right third. Move the phone lower and let the row of columns run away to the left. Leave enough sky to see daylight between the columns.",
+  "ease": 3,
+  "angle": "context",
+  "cue": {
+    "time": "00:49:27",
+    "source": "https://www.extstreet.com/Jason_and_the_Argonauts.html"
+  },
+  "caution": "Admission rules apply. Keep to the visitor paths and stay off the ruins.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/1427836673307257886637743394766956710602940.jpg",
+    "source": "https://www.extstreet.com/Jason_and_the_Argonauts.html",
+    "credit": "Jason and the Argonauts (1963) · Ext.Street",
+    "kind": "frame",
+    "alt": "A row of columns stands in silhouette against the afternoon sky. The nearest corner of the ruined temple points towards the camera."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Veduta_di_Paestum_2010.jpg/960px-Veduta_di_Paestum_2010.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Veduta_di_Paestum_2010.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Oliver-Bonjoch · Wikimedia Commons",
+    "alt": "The temples of Paestum and grassy remains seen across the archaeological site.",
+    "note": "The photograph shows the wider site. The movie isolates the long colonnade of the first Hera temple."
+  }
+}

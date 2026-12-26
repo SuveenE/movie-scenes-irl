@@ -1,0 +1,50 @@
+{
+  "id": "slaughterhouse-five-1972",
+  "film": "Slaughterhouse-Five",
+  "year": 1972,
+  "imdb": "tt0069280",
+  "credits": {
+    "cinematography": [
+      "Miroslav Ondříček"
+    ],
+    "production": [
+      "Vanadas Productions, Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Slaughterhouse-Five_(film)"
+    ]
+  },
+  "source": "https://www.extstreet.com/Slaughterhouse-Five.html",
+  "city": "Prague",
+  "country": "Czechia",
+  "place": "Legion Bridge",
+  "lat": 50.081347,
+  "lon": 14.410294,
+  "scene": "Crossing the river in Dresden",
+  "description": "A column of dark silhouettes crosses a stone bridge. The city on the far bank is almost lost in the haze.",
+  "analysis": "The pale reflection under the arch makes the bridge deck a sharp horizontal line. The figures merge into its top edge like a moving railing.",
+  "hint": "From the public riverside path, look across the Vltava at Most Legií. Zoom in on a single arch and leave a strip of skyline above the walkers. Try a low-contrast monochrome crop on an overcast morning.",
+  "ease": 4,
+  "angle": "similar",
+  "cue": {
+    "time": "01:07:55",
+    "source": "https://www.extstreet.com/Slaughterhouse-Five.html"
+  },
+  "caution": "Use an open riverside path and stay back from the water.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/1732929642945020972357925932762699143.jpg",
+    "source": "https://www.extstreet.com/Slaughterhouse-Five.html",
+    "credit": "Slaughterhouse-Five (1972) · Ext.Street",
+    "kind": "frame",
+    "alt": "A column of dark silhouettes crosses a stone bridge. The city on the far bank is almost lost in the haze."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Most_legii-pravy_breh.jpg/960px-Most_legii-pravy_breh.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Most_legii-pravy_breh.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "Jvs · Wikimedia Commons",
+    "alt": "The stone arches and paired towers of Most Legií over the Vltava.",
+    "note": "The film uses Prague for Dresden. It crops in much more closely on one span."
+  }
+}

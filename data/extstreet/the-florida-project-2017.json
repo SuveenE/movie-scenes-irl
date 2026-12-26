@@ -1,0 +1,54 @@
+{
+  "id": "the-florida-project-2017",
+  "film": "The Florida Project",
+  "year": 2017,
+  "imdb": "tt5649144",
+  "credits": {
+    "cinematography": [
+      "Alexis Zabé"
+    ],
+    "production": [
+      "Cre Film",
+      "Freestyle Picture Company",
+      "Cinereach",
+      "June Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Florida_Project"
+    ]
+  },
+  "source": "https://www.extstreet.com/The_Florida_Project.html",
+  "city": "Bay Lake",
+  "country": "United States",
+  "place": "Cinderella Castle, Magic Kingdom",
+  "lat": 28.418611,
+  "lon": -81.581111,
+  "scene": "The run towards the castle",
+  "description": "Two children run away from the camera through the crowd towards Cinderella Castle under a pink sky.",
+  "analysis": "The spires rise from the narrow space between the runners. The low horizon leaves the sky almost as prominent as the people.",
+  "hint": "From the public guest path on Main Street, face the castle. Keep the tallest spire in the middle. Have two friends walk away beside one another in the lower third. Take a short burst at walking speed.",
+  "ease": 3,
+  "angle": "similar",
+  "cue": {
+    "time": "01:48:13",
+    "source": "https://www.extstreet.com/The_Florida_Project.html"
+  },
+  "reference": "https://www.netflix.com/tudum/articles/the-florida-project-ending-explained",
+  "caution": "Park admission is required. Follow staff directions and leave other visitors room to pass.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/1750386079187766157416404352926813904.jpg",
+    "source": "https://www.extstreet.com/The_Florida_Project.html",
+    "credit": "The Florida Project (2017) · Ext.Street",
+    "kind": "frame",
+    "alt": "Two children run away from the camera through the crowd towards Cinderella Castle under a pink sky."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Cinderella_Castle%2C_Magic_Kingdom_%282026%29.jpg/960px-Cinderella_Castle%2C_Magic_Kingdom_%282026%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinderella_Castle,_Magic_Kingdom_(2026).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "TheWanderingTraders · Wikimedia Commons",
+    "alt": "Cinderella Castle in daylight at the end of the main approach.",
+    "note": "The same central spire is visible. Back up along the main path to include more of the crowd."
+  }
+}

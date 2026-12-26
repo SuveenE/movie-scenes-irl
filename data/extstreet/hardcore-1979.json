@@ -1,0 +1,50 @@
+{
+  "id": "hardcore-1979",
+  "film": "Hardcore",
+  "year": 1979,
+  "imdb": "tt0079271",
+  "credits": {
+    "cinematography": [
+      "Michael Chapman"
+    ],
+    "production": [
+      "A-Team Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hardcore_(1979_film)"
+    ]
+  },
+  "source": "https://www.extstreet.com/Hardcore.html",
+  "city": "San Diego",
+  "country": "United States",
+  "place": "Santa Fe Depot",
+  "lat": 32.716667,
+  "lon": -117.169444,
+  "scene": "Crossing in front of the depot",
+  "description": "Jake and Niki walk past a bus outside the tall arched entrance of Santa Fe Depot.",
+  "analysis": "The travellers are nearly out of the left edge by the time the eye reaches the arch. The bus divides the tiny figures from the entrance behind them.",
+  "hint": "From the public pavement opposite the station, centre the great arch on Kettner Boulevard. Put two friends at the lower left walking out of the frame. Hold the camera just below their shoulders.",
+  "ease": 4,
+  "angle": "different",
+  "cue": {
+    "time": "01:15:25",
+    "source": "https://www.extstreet.com/Hardcore.html"
+  },
+  "caution": "Use the public pavement, away from the bus lane and the tracks.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/59272511872927902841.jpg",
+    "source": "https://www.extstreet.com/Hardcore.html",
+    "credit": "Hardcore (1979) · Ext.Street",
+    "kind": "frame",
+    "alt": "Jake and Niki walk past a bus outside the tall arched entrance of Santa Fe Depot."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/San_Diego_Train_Station.jpg/960px-San_Diego_Train_Station.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Diego_Train_Station.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Doug Letterman · Wikimedia Commons",
+    "alt": "The lower arches of the depot run alongside the tracks beneath a Santa Fe sign.",
+    "note": "The photograph shows the rail side. Look for the much taller arch on the street side."
+  }
+}

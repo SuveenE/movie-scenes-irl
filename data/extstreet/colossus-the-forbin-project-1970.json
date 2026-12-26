@@ -1,0 +1,51 @@
+{
+  "id": "colossus-the-forbin-project-1970",
+  "film": "Colossus: The Forbin Project",
+  "year": 1970,
+  "imdb": "tt0064177",
+  "credits": {
+    "cinematography": [
+      "Gene Polito"
+    ],
+    "production": [
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://catalog.afi.com/Catalog/moviedetails/23505",
+      "https://www.universalpicturesathome.com/movies/colossus-the-forbin-project"
+    ]
+  },
+  "source": "https://www.extstreet.com/Colossus.html",
+  "city": "Rome",
+  "country": "Italy",
+  "place": "Tiber Island",
+  "lat": 41.890833,
+  "lon": 12.477222,
+  "scene": "A meeting by the river",
+  "description": "Small figures stand on a pale landing at the tip of Tiber Island, with the river on either side.",
+  "analysis": "The sloping banks converge at the bottom of the frame. The pale paving makes the two figures readable from a distance.",
+  "hint": "From a public bridge with a view of the island, aim down at the pointed bank. Zoom until the near water occupies a thin strip below the stone. Use a wide horizontal crop.",
+  "ease": 4,
+  "angle": "similar",
+  "cue": {
+    "time": "00:51:35",
+    "source": "https://www.extstreet.com/Colossus.html"
+  },
+  "caution": "Stay on a public footway. Avoid the lower river banks in high water.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/55685303456027044523.jpg",
+    "source": "https://www.extstreet.com/Colossus.html",
+    "credit": "Colossus: The Forbin Project (1970) · Ext.Street",
+    "kind": "frame",
+    "alt": "Small figures stand on a pale landing at the tip of Tiber Island, with the river on either side."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Isola_Tiberina%2C_Rome_%2824824736817%29.jpg/960px-Isola_Tiberina%2C_Rome_%2824824736817%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Isola_Tiberina,_Rome_(24824736817).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Deensel · Wikimedia Commons",
+    "alt": "The tree-lined island divides the Tiber into two channels.",
+    "note": "The location view includes the full tip and both channels. The film isolates the steps."
+  }
+}

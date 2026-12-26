@@ -1,0 +1,52 @@
+{
+  "id": "short-cuts-1993",
+  "film": "Short Cuts",
+  "year": 1993,
+  "imdb": "tt0108122",
+  "credits": {
+    "cinematography": [
+      "Walt Lloyd"
+    ],
+    "production": [
+      "Spelling Films International",
+      "Cary Brokaw Productions",
+      "Avenue Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Short_Cuts"
+    ]
+  },
+  "source": "https://www.extstreet.com/Short_Cuts.html",
+  "city": "Downey",
+  "country": "United States",
+  "place": "Bob’s Big Boy Broiler",
+  "lat": 33.9477,
+  "lon": -118.1472,
+  "scene": "The diner after dark",
+  "description": "Neon lettering glows above a long diner roof. Rows of parked cars fill the foreground in the dark.",
+  "analysis": "The line of blue light seems to float above the parking spaces. The distant view reduces the people and vehicles to small spots of light.",
+  "hint": "From a public pavement across Firestone Boulevard, turn sideways to include the full roofline. Try the last light of dusk and expose for the neon. Keep a row of parked cars at the bottom.",
+  "ease": 3,
+  "angle": "different",
+  "cue": {
+    "time": "00:05:39",
+    "source": "https://www.extstreet.com/Short_Cuts.html"
+  },
+  "caution": "Use a public viewpoint. Keep clear of the driveway and moving cars.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/2111490147001461437039.jpg",
+    "source": "https://www.extstreet.com/Short_Cuts.html",
+    "credit": "Short Cuts (1993) · Ext.Street",
+    "kind": "frame",
+    "alt": "Neon lettering glows above a long diner roof. Rows of parked cars fill the foreground in the dark."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Bob%27s_Big_Boy_Broiler_%28Downey%2C_California%29%2C_April_2023.jpg/960px-Bob%27s_Big_Boy_Broiler_%28Downey%2C_California%29%2C_April_2023.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bob%27s_Big_Boy_Broiler_(Downey,_California),_April_2023.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Josh Lim ( Sky Harbor ) · Wikimedia Commons",
+    "alt": "The diner and roadside sign on Firestone Boulevard in daylight.",
+    "note": "The historic diner has been reconstructed and renamed. The street view is lower than the original shot."
+  }
+}

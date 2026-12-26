@@ -1,0 +1,53 @@
+{
+  "id": "once-upon-a-time-in-hollywood-2019",
+  "film": "Once Upon a Time in Hollywood",
+  "year": 2019,
+  "imdb": "tt7131622",
+  "credits": {
+    "cinematography": [
+      "Robert Richardson"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Bona Film Group",
+      "Heyday Films",
+      "Visiona Romantica"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_Hollywood"
+    ]
+  },
+  "source": "https://www.extstreet.com/Once_Upon_a_Time_in_Hollywood.html",
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "Casa Vega",
+  "lat": 34.146806,
+  "lon": -118.422778,
+  "scene": "The red neon at Casa Vega",
+  "description": "Red letters glow above the arches of Casa Vega. A passing car fills the lower right of the night view.",
+  "analysis": "The dark gap between the restaurant and the road sign lets the two pools of light stand apart. The car gives the camera a passing glance at the façade.",
+  "hint": "Stay on the public pavement on Ventura Boulevard. At dusk, turn diagonally along the frontage and put the red wall sign on the left. Expose for the letters, then wait for a car to enter the far edge.",
+  "ease": 4,
+  "angle": "different",
+  "cue": {
+    "time": "02:02:02",
+    "source": "https://www.extstreet.com/Once_Upon_a_Time_in_Hollywood.html"
+  },
+  "caution": "Use the pavement and leave driveways open.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/1355826594546379896846804482881923008641151893779210.jpg",
+    "source": "https://www.extstreet.com/Once_Upon_a_Time_in_Hollywood.html",
+    "credit": "Once Upon a Time in Hollywood (2019) · Ext.Street",
+    "kind": "frame",
+    "alt": "Red letters glow above the arches of Casa Vega. A passing car fills the lower right of the night view."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Casa_vega_sign.jpg/960px-Casa_vega_sign.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Casa_vega_sign.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Caterpillar84 · Wikimedia Commons",
+    "alt": "The freestanding blue and red Casa Vega sign under a palm tree.",
+    "note": "The restaurant name appears on two signs. The film favours the wall lettering while the photograph shows the roadside sign."
+  }
+}

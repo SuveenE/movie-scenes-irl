@@ -1,0 +1,51 @@
+{
+  "id": "coda-2021",
+  "film": "CODA",
+  "year": 2021,
+  "imdb": "tt10366460",
+  "credits": {
+    "cinematography": [
+      "Paula Huidobro"
+    ],
+    "production": [
+      "Pathé",
+      "Vendôme Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/CODA_(2021_film)"
+    ]
+  },
+  "source": "https://www.extstreet.com/CODA.html",
+  "city": "Gloucester",
+  "country": "United States",
+  "place": "Lane’s Cove",
+  "lat": 42.6797,
+  "lon": -70.6588,
+  "scene": "Between the breakwaters",
+  "description": "A figure in a jacket faces the gap between the two stone walls of a small fishing cove at low tide.",
+  "analysis": "The silhouette on the left draws the eye down the slope. The long straight line of the breakwater stops at a thin sliver of bright sea.",
+  "hint": "From the shore at the landing, face the open water. Line up the gap between the stone walls just right of centre. Put a friend a few steps ahead to the left, looking out towards the gap.",
+  "ease": 4,
+  "angle": "similar",
+  "cue": {
+    "time": "01:19:42",
+    "source": "https://www.extstreet.com/CODA.html"
+  },
+  "caution": "Stay on dry ground, leave boat access clear and follow local parking restrictions.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/59379496506707.jpg",
+    "source": "https://www.extstreet.com/CODA.html",
+    "credit": "CODA (2021) · Ext.Street",
+    "kind": "frame",
+    "alt": "A figure in a jacket faces the gap between the two stone walls of a small fishing cove at low tide."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lanes_Cove%2C_Lanesville_MA.jpg/500px-Lanes_Cove%2C_Lanesville_MA.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lanes_Cove,_Lanesville_MA.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "John Phelan · Wikimedia Commons",
+    "alt": "The stone breakwaters of Lane’s Cove from the grassy bank, with boats in the channel.",
+    "note": "The photograph looks across the same gap from a little higher up the bank."
+  }
+}

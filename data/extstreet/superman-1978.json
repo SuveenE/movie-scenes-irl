@@ -1,0 +1,51 @@
+{
+  "id": "superman-1978",
+  "film": "Superman",
+  "year": 1978,
+  "imdb": "tt0078346",
+  "credits": {
+    "cinematography": [
+      "Geoffrey Unsworth"
+    ],
+    "production": [
+      "Dovemead Ltd.",
+      "International Film Production"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Superman_(1978_film)"
+    ]
+  },
+  "source": "https://www.extstreet.com/Superman_(1978).html",
+  "city": "Boulder City",
+  "country": "United States",
+  "place": "Hoover Dam",
+  "lat": 36.015556,
+  "lon": -114.737778,
+  "scene": "The curve of the dam",
+  "description": "The camera looks down on Hoover Dam, where the pale concrete crest curves around the dark water.",
+  "analysis": "The arc separates a nearly black reservoir from a bleached cliff. From this height the concrete seems as thin as a ribbon.",
+  "hint": "Use a designated public overlook. Face the dam at an angle and turn the phone sideways. Let the crest curl down from the top left. Keep a thin wedge of rock at the far edge and crop out the sky.",
+  "ease": 2,
+  "angle": "different",
+  "cue": {
+    "time": "01:42:40",
+    "source": "https://www.extstreet.com/Superman_(1978).html"
+  },
+  "caution": "Remain behind barriers. The original aerial angle is out of reach from the public walkway.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/1883056080614181955160528008443.jpg",
+    "source": "https://www.extstreet.com/Superman_(1978).html",
+    "credit": "Superman (1978) · Ext.Street",
+    "kind": "frame",
+    "alt": "The camera looks down on Hoover Dam, where the pale concrete crest curves around the dark water."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2017_Aerial_view_Hoover_Dam_4774.jpg/960px-2017_Aerial_view_Hoover_Dam_4774.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Aerial_view_Hoover_Dam_4774.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Mariordo (Mario Roberto Durán Ortiz) · Wikimedia Commons",
+    "alt": "The reservoir, intake towers and curved dam wall seen from the air.",
+    "note": "This aerial view looks across the opposite face of the dam. Use a legal overlook for a lower variation."
+  }
+}

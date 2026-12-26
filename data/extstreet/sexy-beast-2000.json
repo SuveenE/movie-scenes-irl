@@ -1,0 +1,53 @@
+{
+  "id": "sexy-beast-2000",
+  "film": "Sexy Beast",
+  "year": 2000,
+  "imdb": "tt0203119",
+  "credits": {
+    "cinematography": [
+      "Ivan Bird"
+    ],
+    "production": [
+      "FilmFour",
+      "Kanzaman S.A.",
+      "Recorded Picture Company",
+      "Jeremy Thomas Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sexy_Beast"
+    ]
+  },
+  "source": "https://www.extstreet.com/Sexy_Beast.html",
+  "city": "London",
+  "country": "United Kingdom",
+  "place": "Victoria House, Bloomsbury",
+  "lat": 51.5193,
+  "lon": -0.1221,
+  "scene": "At the depository entrance",
+  "description": "A man in black turns in front of the steps while another man in a grey suit stands near a fluted column.",
+  "analysis": "The vertical stone edges box the men into the narrow space before the stairs. A third figure heads away, giving the doorway depth.",
+  "hint": "On the public side of the pavement, frame the steps between two columns. Stagger two friends a pace apart on the right. Have the nearer one look back towards the lens as the other stays in profile.",
+  "ease": 4,
+  "angle": "different",
+  "cue": {
+    "time": "00:30:28",
+    "source": "https://www.extstreet.com/Sexy_Beast.html"
+  },
+  "caution": "Do not block or enter the building for the shot.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/65390140821163572338938.jpg",
+    "source": "https://www.extstreet.com/Sexy_Beast.html",
+    "credit": "Sexy Beast (2000) · Ext.Street",
+    "kind": "frame",
+    "alt": "A man in black turns in front of the steps while another man in a grey suit stands near a fluted column."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Victoria_House.jpg/960px-Victoria_House.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Victoria_House.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Tiia Monto · Wikimedia Commons",
+    "alt": "The long colonnaded frontage of Victoria House seen from a street corner.",
+    "note": "The whole building is visible in the photograph. The movie uses only the entrance bay."
+  }
+}
