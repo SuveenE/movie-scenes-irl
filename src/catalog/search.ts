@@ -28,7 +28,8 @@ export function seriesName(scene: Scene) {
   return aliases.get(scene.imdb ?? '')?.series
 }
 
-type Destination = Pick<Scene, 'city' | 'country'>
+const seriesTerms = new Set([...aliases.values()].flatMap(entry => entry.names.map(normalize)))
+type Destination = Pick<Scene, 'city' | 'country'> & { term?: string }
 const cityNames = [
   ['Chicago', 'Chicago IL', 'Chicago Illinois'],
   ['New York City', 'New York', 'NYC', 'New York NY'],
@@ -42,6 +43,9 @@ const countryAliases = new Map([
   ['United States', ['USA', 'US']],
   ['United Kingdom', ['UK']],
 ])
+
+const countryNames = new Map([...countryAliases].flatMap(([country, names]) =>
+  [country, ...names].map(name => [normalize(name), country] as const)))
 
 function queryText(text: string) {
   return normalize(text).replace(
@@ -76,14 +80,31 @@ export function createSearch(catalog: Scene[]) {
     return places.get(query) ?? places.get(trip.replace(/ (?:movies|films|filming locations)$/, ''))
   }
 
+  function resolve(query: string): Destination | undefined {
+    const place = lookup(query)
+    if (place || titles.has(query)) return place
+    const separator = query.lastIndexOf(' in ')
+    if (separator >= 0) {
+      const city = lookup(query.slice(separator + 4))
+      if (city) return { ...city, term: query.slice(0, separator) }
+    }
+    for (const term of seriesTerms) {
+      const rest = query.startsWith(term + ' ') ? query.slice(term.length + 1)
+        : query.endsWith(' ' + term) ? query.slice(0, -term.length - 1) : ''
+      const city = rest && lookup(rest)
+      if (city) return { ...city, term }
+    }
+  }
+
   function search(collection: Scene[], text: string) {
     const query = queryText(text)
     if (!query) return collection
-    const separator = query.lastIndexOf(' in ')
-    const scoped = separator >= 0 && !titles.has(query) && lookup(query.slice(separator + 4))
-    const place = scoped || lookup(query)
+    const country = countryNames.get(query)
+    if (country) return collection.filter(scene => scene.country === country)
+    const place = resolve(query)
     const city = place && normalize(place.city)
-    const words = scoped ? query.slice(0, separator).split(' ') : place ? [] : query.split(' ')
+    const term = place ? place.term : query
+    const words = term ? term.split(' ') : []
     return collection.filter(scene => {
       const entry = entries.get(scene.id)
       if (!entry || (place && (entry.city !== city || scene.country !== place.country))) return false
@@ -91,5 +112,5 @@ export function createSearch(catalog: Scene[]) {
     })
   }
 
-  return { search, destination: (text: string) => lookup(queryText(text)) }
+  return { search, destination: (text: string) => resolve(queryText(text)) }
 }

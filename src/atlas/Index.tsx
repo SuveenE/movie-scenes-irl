@@ -30,19 +30,26 @@ function FilmTitle({ scene }: { scene: Scene }) {
 }
 
 function CityResults({ films, saved, toggleSaved, completed }: Pick<Props, 'saved' | 'toggleSaved' | 'completed'> & { films: Scene[][] }) {
+  function stop(s: Scene, lead = false) {
+    return <div className="city-stop" key={s.id}>
+      <a href={sceneLink(s)} aria-label={s.film + ' at ' + s.place}>
+        <Thumbnail scene={s} />
+        <span>{lead ? <FilmTitle scene={s} /> : <small>{s.scene}</small>}
+          {completed.has(s.id) && <CircleCheck size={16} aria-label="Recreated" />}
+        </span>
+        <span>{s.place}<Ease scene={s} compact /></span>
+      </a>
+      <BookmarkButton scene={s} saved={saved.has(s.id)} toggle={() => toggleSaved(s.id)}
+        label={(saved.has(s.id) ? 'Unsave ' : 'Save ') + s.film + ' at ' + s.place} />
+    </div>
+  }
   return <ul className="city-results">
-    {films.map(group => <li key={group[0].id}>
-      {group.map((s, i) => <div className="city-stop" key={s.id}>
-        <a href={sceneLink(s)} aria-label={s.film + ' at ' + s.place}>
-          <Thumbnail scene={s} />
-          <span>{i === 0 ? <FilmTitle scene={s} /> : <small>{s.scene}</small>}
-            {completed.has(s.id) && <CircleCheck size={16} aria-label="Recreated" />}
-          </span>
-          <span>{s.place}<Ease scene={s} compact /></span>
-        </a>
-        <BookmarkButton scene={s} saved={saved.has(s.id)} toggle={() => toggleSaved(s.id)}
-          label={(saved.has(s.id) ? 'Unsave ' : 'Save ') + s.film + ' at ' + s.place} />
-      </div>)}
+    {films.map(([first, ...others]) => <li key={first.id}>
+      {stop(first, true)}
+      {others.length > 0 && <details>
+        <summary>{others.length} more {others.length === 1 ? 'location' : 'locations'}</summary>
+        {others.map(s => stop(s))}
+      </details>}
     </li>)}
   </ul>
 }
@@ -63,12 +70,15 @@ export function Index({ saved, toggleSaved, completed, onlySaved, done, popular,
   const city = onlySaved || popular ? undefined : destination(query)
   const films = city && cityFilms(results)
   const cityName = city && normalize(city.city)
-  const title = cityName && alphabetical.find(s => normalize(s.film) === cityName && !matches.includes(s))
+  const title = cityName && !city.term && alphabetical.find(s => normalize(s.film) === cityName && !matches.includes(s))
   const savedHere = city && matches.filter(s => saved.has(s.id)).length
   return <main className="directory">
-    {city && films ? <h1 className="destination">{city.city} <span className="year">
-      {films.length} {films.length === 1 ? 'film' : 'films'} · {results.length} {results.length === 1 ? 'scene' : 'scenes'}
-    </span></h1> :
+    {city && films ? <div className="city-heading">
+      <h1 className="destination">{city.city} <span className="year">
+        {films.length} {films.length === 1 ? 'film' : 'films'} · {results.length} {results.length === 1 ? 'scene' : 'scenes'}
+      </span></h1>
+      {!!savedHere && <a className="saved-here" href={'#saved?' + new URLSearchParams({ q: query })}>Saved here ({savedHere})</a>}
+    </div> :
       <h1>{onlySaved ? 'My scenes' : popular ? 'Popular reshoots' : 'Scene index'} <span className="year">{results.length}</span></h1>}
     {onlySaved && <>
       <div className="library-tabs">
@@ -77,11 +87,9 @@ export function Index({ saved, toggleSaved, completed, onlySaved, done, popular,
       </div>
       <p className="library-note">Kept in this browser. Your photos stay on your device.</p>
     </>}
-    {!onlySaved && <div className="collections">
+    {!onlySaved && (!city || matches.some(s => s.recreation)) && <div className="collections">
       <a href={remaining ? `#index?${remaining}` : "#index"} aria-current={!popular ? 'page' : undefined}>All scenes</a>
-      {(!city || matches.some(s => s.recreation)) &&
-        <a href={remaining ? `#index?popular=1&${remaining}` : "#index?popular=1"} aria-current={popular ? 'page' : undefined}>Popular reshoots</a>}
-      {!!savedHere && <a className="saved-here" href={'#saved?' + new URLSearchParams({ q: query })}>Saved here ({savedHere})</a>}
+      <a href={remaining ? `#index?popular=1&${remaining}` : "#index?popular=1"} aria-current={popular ? 'page' : undefined}>Popular reshoots</a>
     </div>}
     {base.length > 0 && <>
       <div className="finder">
