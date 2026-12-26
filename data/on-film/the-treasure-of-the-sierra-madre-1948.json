@@ -1,0 +1,44 @@
+{
+  "id": "the-treasure-of-the-sierra-madre-1948",
+  "film": "The Treasure of the Sierra Madre",
+  "year": 1948,
+  "imdb": "tt0040897",
+  "place": "Centro Histórico",
+  "city": "Tampico",
+  "country": "Mexico",
+  "lat": 22.21575,
+  "lon": -97.85777,
+  "source": "https://oem.com.mx/elsoldetampico/local/video-centro-historico-de-tampico-una-melodia-visual-de-arquitectura-y-encanto-15873391",
+  "scene": "Dobbs finds a seat",
+  "description": "Short of cash in Tampico, Fred C. Dobbs settles on a bench among the other men in the shade.",
+  "analysis": "The trees form a dark arch around the benches. A bright opening in the leaves keeps the bustle of the street visible behind the men.",
+  "hint": "In a tree-lined plaza find a position across from two benches. Include a trunk at each edge and frame the seated figures below the sunlit shopfronts in the background.",
+  "caution": "Use willing companions and keep the public paths open.",
+  "still": {
+    "kind": "frame",
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJIj9pBhBjeWuKaREPaYjU3LuXkZrFxEJ3hU9In8RFDzaKZaCX5U2GjfEc-g4AnbYTgGxoYg5JPIFAxevgpJ42CpWd-Zw79nNsNHvXf4W6IJ4jbsAuSjmY3s-lbBx5Q3vlXu74_u_wKdVN/s320/05.jpg",
+    "source": "https://bloggingbycinemalight.blogspot.com/2017/05/dont-make-scene-treasure-of-sierra-madre.html",
+    "credit": "The Treasure of the Sierra Madre (1948) via Blogging by Cinema-light",
+    "alt": "Several men rest on benches between the broad trunks of trees in a Mexican plaza."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Tampico%2C_Centro_Historico_%2812059306706%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tampico,_Centro_Historico_(12059306706).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Comisión Mexicana de Filmaciones from México D. F., México · Wikimedia Commons",
+    "alt": "A view across the gardens and buildings of Tampico’s historic center.",
+    "note": "The photograph and pin show Plaza de Armas in the historic center. The precise square and bench in the film are unconfirmed."
+  },
+  "credits": {
+    "cinematography": [
+      "Ted D. McCord"
+    ],
+    "production": [
+      "Warner Bros.-First National"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Treasure_of_the_Sierra_Madre_(film)"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ben-hur-1959",
+  "film": "Ben-Hur",
+  "year": 1959,
+  "imdb": "tt0052618",
+  "place": "Cinecittà Studios",
+  "city": "Rome",
+  "country": "Italy",
+  "lat": 41.85194444,
+  "lon": 12.57722222,
+  "source": "https://www.youtube.com/watch?v=1LVp4tvl5O4",
+  "scene": "Two teams in the arena",
+  "description": "The chariots race side by side on the track built at Cinecittà for the circus at Antioch.",
+  "analysis": "The teams of white and dark horses divide the picture in two. Seen almost head-on, the gap between them looks perilously narrow.",
+  "hint": "Use two groups of light and dark objects on a tabletop to study the arrangement. Photograph them from slightly above, angle both rows to the right and keep a strip of bare surface in front.",
+  "caution": "Use an existing stadium view with permission. Studio visits are limited to designated areas.",
+  "filesOnly": true,
+  "still": {
+    "kind": "frame",
+    "url": "https://media.doblu.com/wp-content/uploads/2026/03/C-Users-barry-Desktop-4K-Screens-Ben-Hur-1959-.mkv_snapshot_00.25.59.600-768x432.jpg",
+    "source": "https://www.doblu.com/2026/03/06/ben-hur-1959-4k-uhd-review/",
+    "credit": "Ben-Hur (1959) via DoBlu, 4K UHD review",
+    "alt": "A team of white horses and a team of dark horses race toward the camera on a sandy track."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Ingressostorico_cinecitta.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ingressostorico_cinecitta.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Andrea Martella · Wikimedia Commons",
+    "alt": "The pale yellow entrance to Cinecittà in Rome beneath two umbrella pines.",
+    "note": "The photo identifies the studio entrance. The arena was a film set and cannot be seen from this gate."
+  },
+  "credits": {
+    "cinematography": [
+      "Robert L. Surtees"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ben-Hur_(1959_film)"
+    ]
+  }
+}

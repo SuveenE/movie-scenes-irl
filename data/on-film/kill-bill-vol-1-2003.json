@@ -1,0 +1,45 @@
+{
+  "id": "kill-bill-vol-1-2003",
+  "film": "Kill Bill: Vol. 1",
+  "year": 2003,
+  "imdb": "tt0266697",
+  "place": "Yasukuni-dori, Shinjuku",
+  "city": "Tokyo",
+  "country": "Japan",
+  "lat": 35.69253,
+  "lon": 139.7056,
+  "source": "https://tokyofox.net/2011/11/30/tokyo-filming-locations-pt-iii-kill-bill-updated/",
+  "scene": "On O-Ren’s trail",
+  "description": "The Bride follows O-Ren’s party through Shinjuku on a yellow motorcycle.",
+  "analysis": "The white crossing stripes fan out below a blur of shop signs. The single block of yellow pulls the rider clear of all that color.",
+  "hint": "From a wide pavement after dark, look across a striped crossing and keep a stationary subject in yellow on the right third. Focus close so the signs soften into patches of color.",
+  "caution": "Stay on the sidewalk and keep the crossing clear.",
+  "still": {
+    "kind": "frame",
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/34%20(556).jpg?bwg=1547225040",
+    "source": "https://film-grab.com/2012/12/02/kill-bill-vol-1/",
+    "credit": "Kill Bill: Vol. 1 (2003) via FilmGrab",
+    "alt": "A rider in yellow fills the right side of a neon-lit crossing."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Yasukuni-dori_Avenue_at_night_with_vehicles_and_colorful_neon_street_signs%2C_Shinjuku%2C_Tokyo%2C_Japan.jpg/960px-Yasukuni-dori_Avenue_at_night_with_vehicles_and_colorful_neon_street_signs%2C_Shinjuku%2C_Tokyo%2C_Japan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Yasukuni-dori_Avenue_at_night_with_vehicles_and_colorful_neon_street_signs,_Shinjuku,_Tokyo,_Japan.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Basile Morin · Wikimedia Commons",
+    "alt": "Bright commercial signs rise above taxis on Yasukuni-dori after dark.",
+    "note": "The pin marks a public crossing along the filmed stretch of Yasukuni-dori. The precise moving camera position is unconfirmed."
+  },
+  "credits": {
+    "cinematography": [
+      "Robert Richardson"
+    ],
+    "production": [
+      "A Band Apart",
+      "Super Cool ManChu"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kill_Bill:_Volume_1"
+    ]
+  }
+}

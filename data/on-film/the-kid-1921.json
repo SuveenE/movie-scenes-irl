@@ -1,0 +1,44 @@
+{
+  "id": "the-kid-1921",
+  "film": "The Kid",
+  "year": 1921,
+  "imdb": "tt0012349",
+  "place": "Chaplin-Keaton-Lloyd Alley",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.1012,
+  "lon": -118.3294,
+  "source": "https://silentlocations.com/2013/08/10/the-kid-cops-safety-last-three-comic-masterpieces-filmed-at-a-common-hollywood-alley-you-can-still-visit-today/",
+  "scene": "A walk through the alley",
+  "description": "The Tramp strolls past the bins in a Hollywood service alley just before a discovery changes his life.",
+  "analysis": "The dark bins break up the pale ground around Chaplin’s legs. His body neatly fills the space between them, making his walk readable even in a busy alley.",
+  "hint": "From the public entrance look along the brick wall, keeping it on the right edge. Place a companion just right of center and leave the far bend visible over their other shoulder.",
+  "caution": "Stay outside closed gates and leave service access clear.",
+  "still": {
+    "kind": "frame",
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/11%20(1119).jpg?bwg=1547467300",
+    "source": "https://film-grab.com/2014/07/09/the-kid/",
+    "credit": "The Kid (1921) via FilmGrab",
+    "alt": "Chaplin adjusts his gloves between two bins beside a brick wall."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Chaplin_Keaton_Lloyd_Alley.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chaplin_Keaton_Lloyd_Alley.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Gb321 · Wikimedia Commons",
+    "alt": "A metal gate closes the alley entrance between Hollywood storefronts.",
+    "note": "The entrance and buildings have changed since Chaplin filmed here. The photo shows the approach."
+  },
+  "credits": {
+    "cinematography": [
+      "R. H. Totheroh"
+    ],
+    "production": [
+      "Charles Chaplin Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Kid_(1921_film)"
+    ]
+  }
+}

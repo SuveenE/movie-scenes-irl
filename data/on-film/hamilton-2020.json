@@ -1,0 +1,49 @@
+{
+  "id": "hamilton-2020",
+  "film": "Hamilton",
+  "year": 2020,
+  "imdb": "tt8503618",
+  "place": "Richard Rodgers Theatre",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.75903,
+  "lon": -73.98675,
+  "source": "https://thewaltdisneycompany.com/news/hamilton-trailer-arrives/",
+  "scene": "Hamilton and Eliza",
+  "description": "Alexander raises an open hand while Eliza holds his other hand on the Broadway stage. The production was recorded here in June 2016.",
+  "analysis": "The raised palm reaches into one corner while their joined hands sit close to the opposite edge. The near-black backdrop keeps both gestures readable.",
+  "hint": "In a permitted portrait setting, stand two companions close together against a dark background. Frame them waist up with the left person’s hand raised toward the lens.",
+  "caution": "Do not record performances. Use an original photo taken with permission for this exercise.",
+  "filesOnly": true,
+  "still": {
+    "kind": "frame",
+    "url": "https://www.provideocoalition.com/wp-content/uploads/Reel_Grab_Hamilton_06.jpg",
+    "source": "https://www.provideocoalition.com/aotc-hamilton/",
+    "credit": "Hamilton (2020) via ProVideo Coalition",
+    "alt": "Hamilton raises a hand toward the audience beside Eliza in a turquoise dress."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Rodgers_Theater_-_Hamilton_%2848193460677%29.jpg/960px-Rodgers_Theater_-_Hamilton_%2848193460677%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rodgers_Theater_-_Hamilton_(48193460677).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Ajay Suresh from New York, NY, USA · Wikimedia Commons",
+    "alt": "Three arches and a bright marquee mark the Richard Rodgers Theatre on West 46th Street.",
+    "note": "The photograph shows the Broadway venue from the street. The camera was inside the auditorium."
+  },
+  "credits": {
+    "cinematography": [
+      "Declan Quinn"
+    ],
+    "production": [
+      "Walt Disney Pictures",
+      "5000 Broadway Productions",
+      "Nevis Productions",
+      "Old 320 Sycamore Pictures",
+      "RadicalMedia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hamilton_(2020_film)"
+    ]
+  }
+}

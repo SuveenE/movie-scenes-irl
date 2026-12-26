@@ -1,0 +1,49 @@
+{
+  "id": "project-hail-mary-2026",
+  "film": "Project Hail Mary",
+  "year": 2026,
+  "imdb": "tt12042730",
+  "place": "Shepperton Studios",
+  "city": "Shepperton",
+  "country": "United Kingdom",
+  "lat": 51.40688889,
+  "lon": -0.46518056,
+  "source": "https://www.movie-locations.com/movies/p/Project-Hail-Mary.php",
+  "scene": "Inside the Hail Mary",
+  "description": "Ryland Grace moves through the cramped interior of his spacecraft. The crew built the ship’s rooms on stages in Surrey.",
+  "analysis": "Concentric rings of green light surround a patch of red fabric. The tilted view gives the eye no reliable floor to settle on.",
+  "hint": "In a permitted interior, frame a companion wearing red inside a round opening. Turn the camera slightly and use a strip of side light to pick out the curved edge.",
+  "caution": "Shepperton is a working studio. Use a photo from a space you have permission to access.",
+  "filesOnly": true,
+  "still": {
+    "kind": "frame",
+    "url": "https://media.doblu.com/wp-content/uploads/2026/08/C-Users-barry-Desktop-4K-Screens-Project-Hail-Mary-.mkv_snapshot_01.44.49.440-768x432.jpg",
+    "source": "https://www.doblu.com/2026/08/11/project-hail-mary-4k-uhd-review/",
+    "credit": "Project Hail Mary (2026) via DoBlu, 4K UHD review",
+    "alt": "A figure in red is framed by green reflections and the rounded walls of a spacecraft."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Shepperton_Studios.jpg/960px-Shepperton_Studios.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shepperton_Studios.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "alexander williams · Wikimedia Commons",
+    "alt": "A pale soundstage building bearing the Shepperton Studios name.",
+    "note": "The photo identifies the studio. The spaceship was a constructed interior on the lot."
+  },
+  "credits": {
+    "cinematography": [
+      "Greig Fraser"
+    ],
+    "production": [
+      "Amazon MGM Studios",
+      "Lord Miller Productions",
+      "Pascal Pictures",
+      "Open Invite Entertainment",
+      "Waypoint Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Project_Hail_Mary_(film)"
+    ]
+  }
+}

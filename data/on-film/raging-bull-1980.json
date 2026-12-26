@@ -1,0 +1,45 @@
+{
+  "id": "raging-bull-1980",
+  "film": "Raging Bull",
+  "year": 1980,
+  "imdb": "tt0081398",
+  "place": "Tony Dapolito Recreation Center",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.7295,
+  "lon": -74.0056,
+  "source": "https://filmoblivion.com/2022/05/19/raging-bull-1980/",
+  "scene": "Jake looks up at Vickie",
+  "description": "Jake talks to Vickie through the fence at the outdoor pool on Carmine Street.",
+  "analysis": "The metal squares stay sharp even across Vickie’s face. Jake has to look up past a heavy crossbar to make eye contact.",
+  "hint": "Use a photo of a fence taken somewhere you have permission. Place one face low on the left and a second face high on the other side of a vertical post.",
+  "caution": "Keep the pool private. Use your own photo away from swimmers.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/11%20(854).jpg?bwg=1547379845",
+    "source": "https://film-grab.com/2010/08/02/raging-bull/",
+    "credit": "Raging Bull (1980) via FilmGrab",
+    "kind": "frame",
+    "alt": "Jake looks up from the lower left at Vickie behind wire mesh."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Recreation_Center_%2837225647750%29.jpg/960px-Recreation_Center_%2837225647750%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Recreation_Center_(37225647750).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Billie Grace Ward from New York, USA · Wikimedia Commons",
+    "alt": "Brick entrance and steps at the Tony Dapolito Recreation Center.",
+    "note": "The pool was behind the recreation center. The photo shows the street entrance."
+  },
+  "credits": {
+    "cinematography": [
+      "Michael Chapman"
+    ],
+    "production": [
+      "Chartoff-Winkler Productions, Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raging_Bull"
+    ]
+  }
+}

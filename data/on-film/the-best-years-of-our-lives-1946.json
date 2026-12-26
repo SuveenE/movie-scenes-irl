@@ -1,0 +1,45 @@
+{
+  "id": "the-best-years-of-our-lives-1946",
+  "film": "The Best Years of Our Lives",
+  "year": 1946,
+  "imdb": "tt0036868",
+  "place": "Former Ontario Army Air Field",
+  "city": "Ontario",
+  "country": "United States",
+  "lat": 34.05611111,
+  "lon": -117.60111111,
+  "source": "https://en.wikipedia.org/wiki/The_Best_Years_of_Our_Lives",
+  "scene": "Fred walks through the boneyard",
+  "description": "Fred Derry wanders between rows of surplus aircraft waiting to be scrapped.",
+  "analysis": "The empty corridor separates nearly identical wings. A human figure crosses it at an angle, breaking the rigid pattern for a moment.",
+  "hint": "Use a photo of two rows of parked bicycles from an elevated public path. Place the gap a little left of center and catch a friend walking across the near end of it.",
+  "caution": "The airfield is restricted. Use an existing photo taken elsewhere.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/bestyears55.jpg?bwg=1547053348",
+    "source": "https://film-grab.com/2018/01/09/the-best-years-of-our-lives/",
+    "credit": "The Best Years of Our Lives (1946) via FilmGrab",
+    "kind": "frame",
+    "alt": "Fred crosses an aisle between long rows of discarded aircraft."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Aerial_view_of_Ontario_International_Airport_%28Quintin_Soloviev%29.jpg/960px-Aerial_view_of_Ontario_International_Airport_%28Quintin_Soloviev%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Ontario_International_Airport_(Quintin_Soloviev).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Quintin Soloviev · Wikimedia Commons",
+    "alt": "An aerial view of the airport runways and surrounding streets in Ontario.",
+    "note": "The military disposal field is gone. The photo shows the airport that occupies the site."
+  },
+  "credits": {
+    "cinematography": [
+      "Gregg Toland"
+    ],
+    "production": [
+      "Samuel Goldwyn Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Best_Years_of_Our_Lives"
+    ]
+  }
+}

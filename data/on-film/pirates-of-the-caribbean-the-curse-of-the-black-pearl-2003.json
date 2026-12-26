@@ -1,0 +1,45 @@
+{
+  "id": "pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003",
+  "film": "Pirates of the Caribbean: The Curse of the Black Pearl",
+  "year": 2003,
+  "imdb": "tt0325980",
+  "place": "Wallilabou Bay",
+  "city": "Saint Vincent",
+  "country": "Saint Vincent and the Grenadines",
+  "lat": 13.247,
+  "lon": -61.2712,
+  "source": "https://www.sceen-it.com/sceen/1770/Pirates-of-the-Caribbean-The-Curse-of-the-Black-Pearl/Wallilabou-Bay-Saint-Vincent",
+  "scene": "Jack sails into Port Royal",
+  "description": "Jack Sparrow stands on the mast of his sinking boat as he approaches the dock.",
+  "analysis": "The little mast puts Jack at the same height as the ships behind him. The piece of dock creeping into the left corner gives away how little boat is left.",
+  "hint": "Stay on shore. Hold the camera low with a safe strip of shore in the lower left. Put a friend on the right against bright water and fit a distant mast in the gap.",
+  "caution": "Stay on permitted dry ground, away from moorings and dock edges.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/Pirates_of_the_Caribbean_006.jpg?bwg=1601292037",
+    "source": "https://film-grab.com/2021/03/01/pirates-of-the-caribbean-the-curse-of-the-black-pearl/",
+    "credit": "Pirates of the Caribbean: The Curse of the Black Pearl (2003) via FilmGrab",
+    "kind": "frame",
+    "alt": "Jack stands high on a sinking mast with two tall ships behind him."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Saint-Vincent_Wallilabou_Bay.jpg/960px-Saint-Vincent_Wallilabou_Bay.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint-Vincent_Wallilabou_Bay.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Waielbi · Wikimedia Commons",
+    "alt": "A white sailboat lies at anchor beneath the wooded shore of Wallilabou Bay.",
+    "note": "The bay doubled for Port Royal. The dock and ships belonged to the production."
+  },
+  "credits": {
+    "cinematography": [
+      "Dariusz Wolski"
+    ],
+    "production": [
+      "Walt Disney Pictures",
+      "Jerry Bruckheimer Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl"
+    ]
+  }
+}

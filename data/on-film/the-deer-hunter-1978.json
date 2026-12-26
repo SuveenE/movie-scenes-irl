@@ -1,0 +1,45 @@
+{
+  "id": "the-deer-hunter-1978",
+  "film": "The Deer Hunter",
+  "year": 1978,
+  "imdb": "tt0077416",
+  "place": "St. Theodosius Russian Orthodox Cathedral",
+  "city": "Cleveland",
+  "country": "United States",
+  "lat": 41.47722222,
+  "lon": -81.68166667,
+  "source": "https://www.movie-locations.com/movies/d/Deer-Hunter.php",
+  "scene": "The wedding in Cleveland",
+  "description": "Steven and Angela stand before the icon screen as their friends gather for the wedding.",
+  "analysis": "The aisle leads to a bright opening in the gold screen. Even the standing guests look small under the high rows of painted figures.",
+  "hint": "In a hall where photography is welcome, face the center of the far wall. Put two people low in the middle with dark figures on either side. Keep the camera level.",
+  "caution": "Use a different hall with permission and respect the privacy of worshippers.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/04%20(1032).jpg?bwg=1547463575",
+    "source": "https://film-grab.com/2013/10/01/the-deer-hunter/",
+    "credit": "The Deer Hunter (1978) via FilmGrab",
+    "kind": "frame",
+    "alt": "Wedding guests line the aisle below a tall screen of gilded icons."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/St._Theodosius_Russian_Orthodox_Cathedral%2C_Tremont%2C_Cleveland%2C_OH_-_52048996485.jpg/960px-St._Theodosius_Russian_Orthodox_Cathedral%2C_Tremont%2C_Cleveland%2C_OH_-_52048996485.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:St._Theodosius_Russian_Orthodox_Cathedral,_Tremont,_Cleveland,_OH_-_52048996485.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "w_lemay · Wikimedia Commons",
+    "alt": "The domes and arched windows of St. Theodosius Cathedral.",
+    "note": "The photo shows the Cleveland exterior. The wedding was filmed inside."
+  },
+  "credits": {
+    "cinematography": [
+      "Vilmos Zsigmond"
+    ],
+    "production": [
+      "EMI Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Deer_Hunter"
+    ]
+  }
+}

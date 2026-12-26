@@ -1,0 +1,47 @@
+{
+  "id": "spider-man-no-way-home-2021",
+  "film": "Spider-Man: No Way Home",
+  "year": 2021,
+  "imdb": "tt10872600",
+  "place": "Trilith Studios",
+  "city": "Fayetteville",
+  "country": "United States",
+  "lat": 33.4724084,
+  "lon": -84.513209,
+  "source": "https://mculocationscout.com/2022/03/20/statue-of-liberty-new-york-mcu-location-scout/",
+  "scene": "Three Spider-Men land together",
+  "description": "Three versions of Peter Parker converge on the scaffolding around the Statue of Liberty.",
+  "analysis": "The middle figure reaches forward while the two outside figures turn in opposite directions. That small break in symmetry makes each silhouette legible against the night sky.",
+  "hint": "Try a photo of three friends crouching on flat ground. Stagger the middle person forward by one step. Lower the phone and leave a strip of clear background between the shoulders.",
+  "caution": "The set is unavailable. Use level ground elsewhere and stay off scaffolding.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/SpiderManNoWayHome048.jpg?bwg=1651848635",
+    "source": "https://film-grab.com/2022/07/18/spider-man-no-way-home/",
+    "credit": "Spider-Man: No Way Home (2021) via FilmGrab",
+    "kind": "frame",
+    "alt": "Three Spider-Men crouch along a dark metal surface at night."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/TrilithWatertower.jpg/960px-TrilithWatertower.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:TrilithWatertower.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Yoshiman6464 · Wikimedia Commons",
+    "alt": "A white water tower marked Trilith Studios above a grassy verge.",
+    "note": "The New York finale used Georgia soundstages. This photo identifies the studio complex."
+  },
+  "credits": {
+    "cinematography": [
+      "Mauro Fiore"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Marvel Studios",
+      "Pascal Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home"
+    ]
+  }
+}

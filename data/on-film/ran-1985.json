@@ -1,0 +1,48 @@
+{
+  "id": "ran-1985",
+  "film": "Ran",
+  "year": 1985,
+  "imdb": "tt0089881",
+  "place": "Kumamoto Castle",
+  "city": "Kumamoto",
+  "country": "Japan",
+  "lat": 32.806063,
+  "lon": 130.705972,
+  "source": "https://www.imdb.com/title/tt0089881/locations/",
+  "scene": "The second castle",
+  "description": "The high keep establishes the fortress held by Jiro, Hidetora’s second son.",
+  "analysis": "The repeated roof peaks form a steep staircase up the picture. Cutting off the top makes the tower feel too large for the screen.",
+  "hint": "From an open visitor path below the keep, step sideways until the nearest gable sits under the upper tiers. Tilt up and let the top eaves cross the upper edge.",
+  "caution": "Follow posted visitor routes around the castle.",
+  "still": {
+    "kind": "frame",
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/ran015.jpg?bwg=1546980862",
+    "source": "https://film-grab.com/2017/03/04/ran/",
+    "credit": "Ran (1985) via FilmGrab",
+    "alt": "Dark timber and white gables stack above a foreground roof against cumulus clouds."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Kumamoto_Castle_Keep_Tower_20221022-3.jpg/960px-Kumamoto_Castle_Keep_Tower_20221022-3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_Keep_Tower_20221022-3.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Suicasmo · Wikimedia Commons",
+    "alt": "The tiers of Kumamoto Castle rise above the stone foundations in a wider view.",
+    "note": "The photograph gives a more distant view of the keep. Restoration work can change sight lines."
+  },
+  "credits": {
+    "cinematography": [
+      "Takao Saito",
+      "Shoji Ueda",
+      "Asakazu Nakai"
+    ],
+    "production": [
+      "Herald Ace",
+      "Nippon Herald Films",
+      "Greenwich Film Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ran_(film)"
+    ]
+  }
+}

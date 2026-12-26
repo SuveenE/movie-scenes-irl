@@ -1,0 +1,50 @@
+{
+  "id": "rush-2013",
+  "film": "Rush",
+  "year": 2013,
+  "imdb": "tt1979320",
+  "place": "Brands Hatch",
+  "city": "West Kingsdown",
+  "country": "United Kingdom",
+  "lat": 51.35666667,
+  "lon": 0.2625,
+  "source": "https://kentfilmoffice.co.uk/filmed-in-kent/tag/brands-hatch/",
+  "scene": "Rain on the grid",
+  "description": "The teams prepare on a wet starting grid. The production used Brands Hatch for parts of the German race sequence.",
+  "analysis": "The mechanics form two lines around a dark center. A sliver of light on the tarmac connects the nearest pair of cars to the storm clouds beyond.",
+  "hint": "Use two model cars on a glossy surface. Place the lens just above them in the gap and let a reflection lead up the middle toward a dark backdrop.",
+  "caution": "Stay in designated spectator areas and use a model for the low angle.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/38%20(885).jpg?bwg=1547382659",
+    "source": "https://film-grab.com/2015/07/03/rush/",
+    "credit": "Rush (2013) via FilmGrab",
+    "kind": "frame",
+    "alt": "Mechanics surround two cars on the glistening grid beneath heavy clouds."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/0_Brands_Hatch_Spectators_gf.jpg/960px-0_Brands_Hatch_Spectators_gf.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:0_Brands_Hatch_Spectators_gf.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Gillfoto · Wikimedia Commons",
+    "alt": "Spectators gather beside the circuit at Brands Hatch.",
+    "note": "Brands Hatch doubled for the Nürburgring in the German race sequence. Multiple tracks and visual effects contributed to the race. The pin identifies one production venue."
+  },
+  "credits": {
+    "cinematography": [
+      "Anthony Dod Mantle"
+    ],
+    "production": [
+      "Cross Creek Pictures",
+      "Exclusive Media",
+      "Imagine Entertainment",
+      "Revolution Films",
+      "Working Title Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1768437",
+      "https://en.wikipedia.org/wiki/Rush_(2013_film)"
+    ]
+  }
+}

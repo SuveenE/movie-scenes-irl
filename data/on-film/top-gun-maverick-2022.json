@@ -1,0 +1,47 @@
+{
+  "id": "top-gun-maverick-2022",
+  "film": "Top Gun: Maverick",
+  "year": 2022,
+  "imdb": "tt1745960",
+  "place": "Coronado Beach",
+  "city": "Coronado",
+  "country": "United States",
+  "lat": 32.68,
+  "lon": -117.18,
+  "source": "https://www.sceen-it.com/sceen/6222/Top-Gun-Maverick/Breakers-Beach",
+  "scene": "Dogfight football at sunset",
+  "description": "Maverick brings the pilots to the sand for a game of dogfight football. The production used Breakers Beach on North Island.",
+  "analysis": "The football hangs against an uninterrupted patch of gold. The gap between the ball and the player’s head makes the gesture clear even in silhouette.",
+  "hint": "On a public beach near sunset, place a companion on the left against the brighter sky and have them hold a ball to the right of their face. Expose for the sky to darken the outline.",
+  "caution": "Stay on the public beach and respect all access and photography restrictions.",
+  "still": {
+    "kind": "frame",
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/Top_Gun_Maverick_33.jpg?bwg=1699904069",
+    "source": "https://film-grab.com/2024/02/12/top-gun-maverick/",
+    "credit": "Top Gun: Maverick (2022) via FilmGrab",
+    "alt": "A player in silhouette balances a football beside the setting sun."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Coronado_Beach.JPG/960px-Coronado_Beach.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Coronado_Beach.JPG",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Myukie · Wikimedia Commons",
+    "alt": "The sun approaches the Pacific horizon beyond the sand at Coronado Beach.",
+    "note": "The pin and comparison show the public Coronado shore nearby. The original filming beach is on restricted grounds."
+  },
+  "credits": {
+    "cinematography": [
+      "Claudio Miranda"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "Skydance Media",
+      "TC Productions",
+      "Don Simpson/Jerry Bruckheimer Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Top_Gun:_Maverick"
+    ]
+  }
+}

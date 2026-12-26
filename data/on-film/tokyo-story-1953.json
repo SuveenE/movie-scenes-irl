@@ -1,0 +1,45 @@
+{
+  "id": "tokyo-story-1953",
+  "film": "Tokyo Story",
+  "year": 1953,
+  "imdb": "tt0046438",
+  "place": "Jōdo-ji Temple",
+  "city": "Onomichi",
+  "country": "Japan",
+  "lat": 34.412167,
+  "lon": 133.210306,
+  "source": "https://www.channelnewsasia.com/lifestyle/travel/onomichi-japan-hiroshima-ozu-tokyo-story-4219096",
+  "scene": "Noriko finds Shūkichi",
+  "description": "Noriko joins her father-in-law by the temple lanterns overlooking the water in Onomichi.",
+  "analysis": "The hanging eave and the pillar give a hard border to the open sky. The two people stand almost as far apart as the lanterns allow, with a sliver of water between them.",
+  "hint": "Where photography is permitted, look out from the temple grounds. Lower the lens to waist height, place a stone lantern on either side of two friends and let a roof corner enter at upper right.",
+  "caution": "Check temple signs, keep entrances clear and avoid photographing worshippers.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/Tokyo_Story_53.jpg?bwg=1717405198",
+    "source": "https://film-grab.com/2026/12/22/tokyo-story/",
+    "credit": "Tokyo Story (1953) via FilmGrab",
+    "kind": "frame",
+    "alt": "Two figures stand between stone lanterns with an eave at upper right."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Onomichi_Jodoji_05.JPG/960px-Onomichi_Jodoji_05.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Onomichi_Jodoji_05.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "by Reggaeman · Wikimedia Commons",
+    "alt": "A hall and pagoda stand across the courtyard of Jōdo-ji.",
+    "note": "The photo looks into the temple grounds. The movie camera faces out toward the channel."
+  },
+  "credits": {
+    "cinematography": [
+      "Yūharu Atsuta"
+    ],
+    "production": [
+      "Shochiku"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q26060",
+      "https://en.wikipedia.org/wiki/Tokyo_Story"
+    ]
+  }
+}

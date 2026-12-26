@@ -1,0 +1,48 @@
+{
+  "id": "casino-1995",
+  "film": "Casino",
+  "year": 1995,
+  "imdb": "tt0112641",
+  "place": "Former Riviera Hotel and Casino",
+  "city": "Las Vegas",
+  "country": "United States",
+  "lat": 36.135,
+  "lon": -115.162,
+  "source": "https://neon.reviewjournal.com/entertainment/movies/casino-at-25-the-stories-behind-the-quintessential-las-vegas-movie-2186071/",
+  "scene": "The Tangiers floor",
+  "description": "Players crowd the tables of the fictional Tangiers. The production filmed on the casino floor of the Riviera on the Strip.",
+  "analysis": "Two patches of green felt catch the light among the red carpets and dark suits. The gap between the tables draws the eye deeper into the crowd.",
+  "hint": "For a tabletop study, put green mats in the lower corners with a narrow aisle between them. Raise the camera just above the standing group and light the mats from overhead.",
+  "caution": "The site has been redeveloped. Use a staged photograph somewhere you have permission.",
+  "filesOnly": true,
+  "still": {
+    "kind": "frame",
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/casino022.jpg?bwg=1546957096",
+    "source": "https://film-grab.com/2017/09/27/casino/",
+    "credit": "Casino (1995) via FilmGrab",
+    "alt": "A high view across two green gaming tables, dealers and a crowded casino aisle."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Riviera_Hotel_%26_Casino%2C_Las_Vagas.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Riviera_Hotel_%26_Casino,_Las_Vagas.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "kokalola · Wikimedia Commons",
+    "alt": "Palm trees flank the curve of the former Riviera casino on the Strip.",
+    "note": "The reference is an archival exterior of the hotel that supplied the gaming floor. The Riviera has since been demolished."
+  },
+  "credits": {
+    "cinematography": [
+      "Robert Richardson"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Syalis D.A.",
+      "Légende Entreprises",
+      "De Fina/Cappa"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Casino_(1995_film)"
+    ]
+  }
+}

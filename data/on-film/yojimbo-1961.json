@@ -1,0 +1,46 @@
+{
+  "id": "yojimbo-1961",
+  "film": "Yojimbo",
+  "year": 1961,
+  "imdb": "tt0055630",
+  "place": "Toho Studios",
+  "city": "Tokyo",
+  "country": "Japan",
+  "lat": 35.63562,
+  "lon": 139.60516,
+  "source": "https://note.com/seijo_university/n/na91d6415b147?hl=en",
+  "scene": "Sanjuro steps into the street",
+  "description": "A lone swordsman advances along the dusty main street. Toho built the town on its open-air set in Seijo.",
+  "analysis": "Dark shopfronts make hard edges on both sides of the frame. In the gap between them, a shifting curtain of dust softens everything except the approaching silhouette.",
+  "hint": "Find an empty pedestrian lane where you have permission. Put the camera low, let the buildings fill the ends of a wide crop and keep a single distant walker against the pale opening.",
+  "caution": "This is a working studio. Do not enter production areas.",
+  "filesOnly": true,
+  "still": {
+    "kind": "frame",
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/yojimbo59.jpg?bwg=1547036361",
+    "source": "https://film-grab.com/2017/01/28/yojimbo/",
+    "credit": "Yojimbo (1961) via FilmGrab",
+    "alt": "A solitary man emerges through dust between wooden buildings in a wide black-and-white view."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Toho_Studios.jpg/960px-Toho_Studios.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Toho_Studios.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Akonnchiroll · Wikimedia Commons",
+    "alt": "The Toho Studios entrance sign spans a tree-lined drive in Seijo.",
+    "note": "The studio gate marks the production site. The period street was a purpose-built set on the grounds."
+  },
+  "credits": {
+    "cinematography": [
+      "Kazuo Miyagawa"
+    ],
+    "production": [
+      "Kurosawa Production",
+      "Toho"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yojimbo"
+    ]
+  }
+}

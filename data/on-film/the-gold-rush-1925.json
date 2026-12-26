@@ -1,0 +1,45 @@
+{
+  "id": "the-gold-rush-1925",
+  "film": "The Gold Rush",
+  "year": 1925,
+  "imdb": "tt0015864",
+  "place": "Sugar Bowl, Donner Summit",
+  "city": "Norden",
+  "country": "United States",
+  "lat": 39.30444,
+  "lon": -120.33583,
+  "source": "https://ejournals.sierracollege.edu/jsnhb/v1n3/chaplin.html",
+  "scene": "A line across the snow",
+  "description": "A file of prospectors crosses a Sierra Nevada slope standing in for Chilkoot Pass.",
+  "analysis": "Two tall trees interrupt the thin dark line of people. As the procession recedes into the snow, the trees make each traveler look smaller still.",
+  "hint": "From an open, level path, aim across a gentle slope. Wait for walkers to pass two trunks. Leave enough white space beneath their feet to show the bend in the line.",
+  "caution": "Respect trail closures. Stay off ski runs and use a flat path for the photo.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/01%20(1067).jpg?bwg=1547465546",
+    "source": "https://film-grab.com/2015/02/03/the-gold-rush/",
+    "credit": "The Gold Rush (1925) via FilmGrab",
+    "kind": "frame",
+    "alt": "A single file of people snakes between trees across bright snow."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Mount_Lincoln%2C_Donner_Pass%2C_California.jpg/960px-Mount_Lincoln%2C_Donner_Pass%2C_California.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Lincoln,_Donner_Pass,_California.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Ken Lund · Wikimedia Commons",
+    "alt": "A snowy shoulder of Mount Lincoln dotted with conifers.",
+    "note": "The pin marks the Sugar Bowl area. The resort lies around Mount Lincoln and the original cleared path is gone."
+  },
+  "credits": {
+    "cinematography": [
+      "Roland Totheroh"
+    ],
+    "production": [
+      "Charles Chaplin Productions"
+    ],
+    "sources": [
+      "https://catalog.afi.com/Film/9427-THE-GOLD-RUSH",
+      "https://en.wikipedia.org/wiki/The_Gold_Rush"
+    ]
+  }
+}
