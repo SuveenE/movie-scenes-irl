@@ -44,6 +44,8 @@ The [12 fan favorites](http://localhost:4173/#index?popular=1) link to visitor a
 
 In the index, pick an exact score from 1 to 5 or choose the easy shots rated 4 or 5. Combine it with the film’s release decade, a place or a title. [Browse 1990s films rated 4/5](http://localhost:4173/#index?ease=4&decade=1990). The URL keeps the filters when you share it.
 
+Choose [Matching angle](http://localhost:4173/#index?angle=aligned) for photos where the main landmarks line up with the film. **Similar angle** faces the same way with some differences in framing. **Different angle** shows the subject from another side. **Location only** helps identify the site. These are visual judgments. The ease score measures how hard the shot is to recreate, independent of the photo.
+
 | Shot | Ease | How to start |
 | --- | --- | --- |
 | [Rocky](data/world/rocky-1976.json) | 5/5 | Face the skyline with both fists up. |

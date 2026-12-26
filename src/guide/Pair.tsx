@@ -2,6 +2,7 @@ import { useState } from 'react'
 import type { CSSProperties } from 'react'
 import { ArrowUpRight, Camera, Clapperboard, ImageOff, Maximize2 } from 'lucide-react'
 import type { Scene } from '../catalog'
+import { angleLabels } from '../atlas/discovery'
 import { filmImage, filmLabel, locationImage, Locator } from '../atlas/Media'
 import FilmReference from './FilmReference'
 import './pair.css'
@@ -75,7 +76,7 @@ export default function Pair(props: Props) {
       </figcaption>
     </figure>
     <figure className="pair-place">
-      <Label label={placeLabel} image={view} />
+      <Label label={view && still && scene.angle ? placeLabel + ' · ' + angleLabels[scene.angle] : placeLabel} image={view} />
       <div className="pair-image">
         {view && place ? <img className="in-person" src={view} alt={place.alt} onError={() => loseView(true)} /> : <Locator scene={scene} />}
       </div>
@@ -84,7 +85,7 @@ export default function Pair(props: Props) {
           <a href={place.source} target="_blank" rel="noreferrer">{place.credit} <ArrowUpRight /></a>
           {place.licenseUrl && <> · <a href={place.licenseUrl}>{place.license}</a></>}
           {scene.photo?.area && <p>{place.alt}</p>}
-          {scene.placeView?.note && <p>{scene.placeView.note}</p>}
+          {place.note && <p>{place.note}</p>}
         </> : <>Natural Earth {viewFailed && place && <> · <a href={place.source}>Open location photo source <ArrowUpRight /></a></>}</>}
       </figcaption>
     </figure>

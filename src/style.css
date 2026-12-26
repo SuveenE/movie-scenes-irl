@@ -68,8 +68,7 @@ kbd { font: 14px var(--sans); border: 1px solid var(--rule); padding: 0 6px; bor
 .preview-pair small a { text-decoration: underline; white-space: nowrap; flex: none; }
 .mat { aspect-ratio: 1.85; display: grid; place-items: center; position: relative; background: var(--wash); }
 .mat .on-screen, .mat .location-photo, .mat .locator { position: absolute; inset: 0; width: 100%; height: 100%; }
-.mat .on-screen { object-fit: contain; background: #12161b; }
-.mat .location-photo { object-fit: cover; object-position: center 35%; }
+.mat .on-screen, .mat .location-photo { object-fit: contain; background: #12161b; }
 .mat span { position: relative; font-size: 13px; color: var(--muted); text-align: center; padding: 5px; background: var(--wash); }
 .mat::before, .mat::after { content: ''; position: absolute; inset: -5px; pointer-events: none; background: linear-gradient(currentColor,currentColor) left top / 13px 1px, linear-gradient(currentColor,currentColor) left top / 1px 13px, linear-gradient(currentColor,currentColor) right top / 13px 1px, linear-gradient(currentColor,currentColor) right top / 1px 13px; background-repeat: no-repeat; }
 .mat::after { transform: rotate(180deg); }
@@ -174,6 +173,7 @@ footer a:hover, .suggest button:hover, .suggest button[aria-pressed=true], .resu
   .index-filters { display: grid; grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr); gap: 6px 12px; }
   .index-filters label:has(select) { grid-template-columns: minmax(0, 1fr); }
   .index-filters select { min-width: 0; font-size: 16px; padding-inline: 5px; }
+  .index-filters label:has(input) { align-self: end; font-size: 13px; gap: 5px; }
   .reset-filters { justify-self: start; }
   .suggest { gap: 0 16px; align-items: center; }
   .suggest button { min-height: 36px; }
@@ -241,4 +241,4 @@ footer a:hover, .suggest button:hover, .suggest button[aria-pressed=true], .resu
   .results.scene-cards { grid-template-columns: minmax(0,1fr); gap: 26px; }
   .peek .peek-end { margin-top: 8px; }
 }
-.thumb img[src$="/the-hangover-part-ii.webp"], .peek img[src$="/the-hangover-part-ii.webp"] { object-position: center bottom; }
+.thumb img[src$="/the-hangover-part-ii.webp"] { object-position: center bottom; }

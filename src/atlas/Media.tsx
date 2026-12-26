@@ -4,7 +4,7 @@ import { ArrowUpRight } from 'lucide-react'
 import FilmReference from '../guide/FilmReference'
 import type { Scene } from '../catalog'
 import land from './land.json'
-import { sceneLink } from './discovery'
+import { angleLabels, sceneLink } from './discovery'
 
 export function coordinates(s: Scene) {
   return `${Math.abs(s.lat).toFixed(4)}°${s.lat >= 0 ? 'N' : 'S'}  ${Math.abs(s.lon).toFixed(4)}°${s.lon >= 0 ? 'E' : 'W'}`
@@ -53,6 +53,8 @@ export function Preview({ scene }: {scene: Scene}) {
   const photo = scene.photo || scene.placeView
   const url = viewFailed ? undefined : locationImage(scene)
   const link = sceneLink(scene)
+  const label = scene.photo?.area ? 'Area photo' : 'Location photo'
+  const angle = still && frame !== 'failed' && scene.angle ? angleLabels[scene.angle] : undefined
   return <div className="preview-pair">
     <figure>
       <a className="mat" href={scene.still?.linkedPreview ? scene.still.source : link}
@@ -78,7 +80,9 @@ export function Preview({ scene }: {scene: Scene}) {
       </a>
       <figcaption>
         {photo && url ? <>
-          <a href={photo.source} target="_blank" rel="noreferrer">{scene.photo?.area ? 'Area photo' : 'Location photo'} <ArrowUpRight /></a>
+          <a href={photo.source} target="_blank" rel="noreferrer" title={label}>
+            {angle || label} <ArrowUpRight />
+          </a>
           <small>
             <span title={photo.credit}>{photo.credit}</span>
             {photo.licenseUrl && <> · <a href={photo.licenseUrl}>{photo.license}</a></>}

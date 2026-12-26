@@ -28,6 +28,21 @@ For a ready-to-review file, select **Add a scene** in the site footer. Enter the
 
 For a documented fan recreation, add a `recreation` object with a short `title` and an HTTPS `source` describing the visitor example. Put the pose and camera steps in `hint` and restrictions in `caution`. Add an optional `rules` link for the venue. To point to a specific pose in an excerpt, supply both `clip` and its `offset` in m:ss. A film timestamp belongs in a separate `cue`. See the [Bangkok example](data/asia/the-hangover-part-ii.json). Link to fan work and leave personal photos out of the repository.
 
+## Compare the camera angles
+
+Look at the full film image and location photo together. Check which way the camera faces, how foreground objects overlap the background, and where lines such as steps or rails converge. Prefer a credited view taken from the same side and height. A crop or a mirror image can hide a mismatch.
+
+For an existing pair, update [data-angles.json](data-angles.json) whenever either image changes. For a new pair, set `angle` in the scene file once reviewed. Leave it out until you have compared both images. A missing review stays out of the angle filters.
+
+| Value | What visitors see | When to use it |
+| --- | --- | --- |
+| `aligned` | Matching angle | The landmarks line up from nearly the same viewpoint. |
+| `similar` | Similar angle | The camera faces the same way but distance, height or framing differs. |
+| `different` | Different angle | The same subject is visible from another direction. |
+| `context` | Location only | The photo identifies the venue or area without showing the subject clearly. |
+
+Add a short `note` to the photo record when an important detail falls outside the picture. Keep the photographer, source and license with the replacement.
+
 ## What to record
 
 | Field | How to check it |

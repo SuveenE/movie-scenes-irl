@@ -135,6 +135,21 @@ test('filter by exact recreation score and release decade, then reset without lo
   await expect(page.getByRole('textbox')).toHaveValue('Rocky 1976')
 })
 
+test('the matching angle filter uses reviewed pairs and keeps the link shareable', async ({page}) => {
+  await page.goto('/#index?angle=aligned')
+  const filter = page.getByRole('combobox', {name: 'Location photo'})
+  await expect(filter).toHaveValue('aligned')
+  const rows = page.getByRole('listitem')
+  await expect(rows).toHaveCount(catalog.filter(s => s.angle === 'aligned').length)
+  await filter.selectOption('similar')
+  await page.reload()
+  await expect(rows).toHaveCount(catalog.filter(s => s.angle === 'similar').length)
+  await rows.first().getByRole('link').click()
+  await expect(page.locator('.pair-place .pair-label')).toContainText('Similar angle')
+  await page.getByText('Show on globe').click()
+  await expect(page.locator('.peek figcaption').last()).toContainText('Similar angle')
+})
+
 test('search, regional filters and saved scenes survive navigation', async ({page}) => {
   await page.goto('/')
   await page.keyboard.press('/')

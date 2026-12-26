@@ -24,6 +24,7 @@ export function applyHolds(scenes, input) {
     if (!withheld.size) return scene
 
     const copy = { ...scene, withheld: [...withheld] }
+    delete copy.angle
     if (withheld.has('film')) {
       delete copy.still
       delete copy.shot

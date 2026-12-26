@@ -3,7 +3,7 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { basename, join } from 'node:path'
 import { applyHolds } from './holds.mjs'
 import { checkCommentary } from './editorial.mjs'
-import { easeRatings, photoSchema, catalogEntrySchema, withRemoteImages } from '../src/catalog/schema.ts'
+import { angleReviews, easeRatings, photoSchema, catalogEntrySchema, withRemoteImages } from '../src/catalog/schema.ts'
 
 const seen = new Set()
 const films = new Map()
@@ -54,12 +54,18 @@ for (const file of readdirSync('public/frames')) {
     throw new Error(file + ': unreferenced file in public/frames')
   }
 }
+const angles = angleReviews.parse(readManifest('data-angles.json'))
+for (const id of Object.keys(angles)) {
+  if (!seen.has(id)) throw new Error(`Unknown scene angle for ${id}`)
+}
 const ratings = easeRatings.parse(readManifest('data-ease.json'))
 for (const id of Object.keys(ratings)) {
   if (!seen.has(id)) throw new Error(`Unknown scene rating for ${id}`)
 }
 for (const entry of entries) {
   if (entry.ease && ratings[entry.id]) throw new Error(`Duplicate ease rating for ${entry.id}`)
+  if (entry.angle && angles[entry.id]) throw new Error(`Duplicate photo angle for ${entry.id}`)
+  entry.angle ??= angles[entry.id]
   entry.ease ??= ratings[entry.id]
   if (!entry.ease) throw new Error(`Add an ease rating from 1 to 5 to ${entry.id}`)
 }

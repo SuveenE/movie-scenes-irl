@@ -3,7 +3,7 @@ import { search } from '../catalog'
 import type { Scene } from '../catalog'
 import { locationImage } from './Media'
 import { Ease } from './Ease'
-import { alphabetical, decades, filterParams, isEasyShot, location, sceneLink, sequence, type Filters } from './discovery'
+import { alphabetical, angleLabels, decades, filterParams, isEasyShot, location, sceneLink, sequence, type Filters } from './discovery'
 
 type Props = {
   saved: Set<string>
@@ -23,15 +23,16 @@ function Thumbnail({ scene }: {scene: Scene}) {
 }
 
 export function Index({ saved, completed, onlySaved, done, popular, filters, change }: Props) {
-  const { query, framesOnly, ease, decade } = filters
+  const { query, framesOnly, ease, decade, angle } = filters
   const remaining = filterParams(filters).toString()
-  const clearFilters = () => change({ ease: undefined, decade: undefined, framesOnly: false })
+  const clearFilters = () => change({ ease: undefined, decade: undefined, angle: undefined, framesOnly: false })
   const library = done ? completed : saved
   const base = onlySaved ? alphabetical.filter(s => library.has(s.id))
     : popular ? sequence.filter(s => s.recreation) : alphabetical
   const matches = search(base, query)
   const results = matches.filter(s =>
     (!framesOnly || s.frame || s.still?.kind === 'frame') &&
+    (!angle || s.angle === angle) &&
     (ease === 'easy' ? isEasyShot(s) : !ease || s.ease === ease) &&
     (!decade || (s.year >= decade && s.year < decade + 10)))
   return <main className="directory">
@@ -71,11 +72,17 @@ export function Index({ saved, completed, onlySaved, done, popular, filters, cha
             {decades.map(year => <option key={year} value={year}>{year}s</option>)}
           </select>
         </label>
+        <label>Location photo
+          <select value={angle ?? ''} onChange={e => change({angle: (e.target.value || undefined) as Scene['angle']})}>
+            <option value="">All angles</option>
+            {Object.entries(angleLabels).map(([key, label]) => <option key={key} value={key}>{label}</option>)}
+          </select>
+        </label>
         <label>
           <input type="checkbox" checked={framesOnly} onChange={e => change({framesOnly: e.target.checked})} />
           Film frames only
         </label>
-        {(framesOnly || ease || decade) && <button className="reset-filters" onClick={clearFilters}>Clear filters</button>}
+        {(framesOnly || ease || decade || angle) && <button className="reset-filters" onClick={clearFilters}>Clear filters</button>}
       </div>
     </>}
     {popular && <p className="library-note">Each guide links to a fan example or visitor story. A higher score means an easier shot.</p>}
