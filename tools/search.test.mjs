@@ -24,6 +24,7 @@ test('a trip to Chicago finds local shoots, while a title and year still find th
 test('franchise searches work in either order and respect the active collection', () => {
   assert.deepEqual(search(scenes, 'Batman'), [knight, rises, begins])
   for (const query of ['Chicago Batman', 'Batman Chicago', 'Gotham City Chicago', 'Batman in Chicago', 'Batman movies filmed in Chicago']) {
+    assert.equal(destination(query)?.city, 'Chicago')
     assert.deepEqual(search(scenes, query), [knight, begins])
   }
   assert.deepEqual(search([begins, knight], 'Batman'), [begins, knight])
@@ -49,6 +50,15 @@ test('city spellings combine, ambiguous cities stay distinct, and text search st
   assert.deepEqual(search(records, 'Woodstock USA'), [c])
   assert.deepEqual(search(records, 'Amelie Paris'), [e])
   assert.deepEqual(search(records, ''), records)
+})
+
+test('country abbreviations filter locations without matching part of a word', () => {
+  const busan = { id: 'busan', film: 'Train to Busan', city: 'Busan', country: 'South Korea' }
+  const records = [...scenes, busan]
+  const { search } = createSearch(records)
+  for (const query of ['USA', 'US', 'United States']) {
+    assert.deepEqual(search(records, query), [knight, begins])
+  }
 })
 
 test('phrases inside a film title are preserved and franchise numbers do not match release years', () => {

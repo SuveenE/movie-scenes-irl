@@ -513,6 +513,15 @@ test('plan a Chicago visit, save a stop and reopen just the local list', async (
   await expect(rows.first()).toContainText('The Dark Knight')
   await expect(rows.first()).toContainText('Batman')
   await expect(rows.nth(1)).toContainText('Batman Begins')
+  await expect(rows.nth(2)).toContainText('The Batman')
+  const more = rows.first().locator('summary')
+  const extra = page.locator('a[href="#scene/the-dark-knight-2008-franklin"]')
+  await expect(more).toContainText('more locations')
+  await expect(extra).toBeHidden()
+  await more.press('Enter')
+  await expect(extra).toBeVisible()
+  await more.click()
+  await expect(extra).toBeHidden()
   await expect(page.locator('main li a')).toHaveCount(chicago.length)
   await expect(page.getByRole('link', {name:'Chicago (2002)'})).toHaveAttribute('href', '#scene/chicago-2002')
   await expect(page.getByText(/Canada Life Building/)).toHaveCount(0)
@@ -544,6 +553,10 @@ test('the globe and the index both recognize the Batman series in Chicago', asyn
   await page.getByRole('link', {name:'Films shot in Chicago, United States'}).click()
   const search = page.getByLabel('Search films and places')
   await search.fill('Batman Chicago')
+  await expect(page.locator('h1')).toContainText('Chicago')
+  await expect(page.getByRole('listitem')).toHaveCount(3)
+  await expect(page.locator('main li a')).toHaveCount(7)
+  await expect(page.getByRole('link', {name:'Chicago (2002)'})).toHaveCount(0)
   await expect(page.getByText('The Dark Knight', {exact: true}).first()).toBeVisible()
   await expect(page.getByText('Batman Begins', {exact: true}).first()).toBeVisible()
   await expect(page.getByText('The Dark Knight Rises')).toHaveCount(0)
@@ -555,7 +568,7 @@ test('the globe and the index both recognize the Batman series in Chicago', asyn
 
 test('the station comparison displays only the upper film panel on the globe and in the guide', async ({page}) => {
   const station = catalog.find(s => s.id === 'the-batman-2022-adams-wabash')
-  if (!station?.still) return
+  expect(station?.still?.url).toBeTruthy()
   await page.route(station.still.url, route => route.fulfill({
     contentType: 'image/svg+xml',
     body: '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="660"><rect width="800" height="660" fill="blue"/><rect width="800" height="320" fill="red"/></svg>',

@@ -40,7 +40,7 @@ Start with [*Rocky* (1976)](data/world/rocky-1976.json). On the [Philadelphia Mu
 
 ### Plan a trip
 
-Search for [Chicago](http://localhost:4173/#index?q=Chicago) to see the films shot there. Each film lists its stops. Bookmark a stop and choose **Saved here** to get your list for the city. Your bookmarks stay in this browser. Select the city on the globe preview or a scene guide to get back to all its films.
+Search for [Chicago](http://localhost:4173/#index?q=Chicago) to see the films shot there. Each film shows one stop. Expand **more locations** to see the rest. Bookmark a stop and choose **Saved here** to get your list for the city. Your bookmarks stay in this browser. Select the city on the globe preview or a scene guide to get back to all its films.
 
 Try [Batman Chicago](http://localhost:4173/#index?q=Batman+Chicago) for seven stops from *Batman Begins*, *The Dark Knight* and *The Batman*, including [the Joker at the crossing](data/chicago/the-dark-knight-2008-franklin.json) and [the elevated train at Adams/Wabash](data/chicago/the-batman-2022-adams-wabash.json). If a film shares a name with a city, add the year to find the [movie](http://localhost:4173/#index?q=Chicago+2002).
 

@@ -55,7 +55,8 @@ export function cityLink(scene: Scene) {
 }
 
 const cityHighlights = [...featured, 'the-dark-knight-2008', 'batman-begins-2005',
-  'ferris-bueller-s-day-off-1986', 'the-blues-brothers-1980', 'the-untouchables-1987']
+  'the-batman-2022-adams-wabash', 'ferris-bueller-s-day-off-1986', 'home-alone-2-rookery-building-1992',
+  'the-blues-brothers-1980', 'the-untouchables-1987']
 
 export function cityFilms(results: Scene[]) {
   const films = new Map<string, Scene[]>()
