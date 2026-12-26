@@ -87,7 +87,7 @@ export function route(hash: string) {
   const match = byId.get(id)
   return {
     report: view === 'copyright' ? match : undefined,
-    view: view === 'copyright' ? 'copyright' : view === 'add' ? 'add' : view === 'scene' ? match ? 'scene' : 'missing' : view === 'saved' || view === 'index' ? view : 'globe',
+    view: view === 'copyright' ? 'copyright' : view === 'add' ? 'add' : view === 'scene' ? match ? 'scene' : 'missing' : view === 'saved' || view === 'index' || view === 'developer' ? view : 'globe',
     scene: match ?? sequence[0],
     popular: view === 'index' && params.get('popular') === '1',
     done: view === 'saved' && params.get('done') === '1',

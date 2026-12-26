@@ -1,10 +1,11 @@
 import { useEffect, useState } from 'react'
-import { ArrowLeft, Globe2, Bookmark, Search, Plus, Github } from 'lucide-react'
+import { ArrowLeft, CodeXml, Globe2, Bookmark, Search, Plus, Github } from 'lucide-react'
 import { destination } from './catalog'
 import { filterParams, github, globeLink, region, route, type Filters } from './atlas/discovery'
 import { Explore } from './atlas/Explore'
 import { Index } from './atlas/Index'
 import { Copyright } from './guide/Copyright'
+import { Developer } from './developer/Developer'
 import { Guide } from './guide/Guide'
 import { AddScene } from './contribute/AddScene'
 import { useCollection } from './atlas/useCollection'
@@ -43,7 +44,7 @@ export default function App() {
   useEffect(() => {
     if (view === 'scene' || view === 'globe') remember(scene)
     const city = view === 'index' && !popular && destination(filters.query)
-    const title = city ? 'Filmed in ' + city.city : view === 'copyright' ? 'Copyright & takedowns' : view === 'add' ? 'Add a scene' : view === 'scene' ? scene.film + ' · ' + region(scene) : done ? 'Recreated' : view === 'saved' ? 'Saved' : popular ? 'Popular reshoots' : view === 'index' ? 'Explore' : ''
+    const title = city ? 'Filmed in ' + city.city : view === 'developer' ? 'Developer' : view === 'copyright' ? 'Copyright & takedowns' : view === 'add' ? 'Add a scene' : view === 'scene' ? scene.film + ' · ' + region(scene) : done ? 'Recreated' : view === 'saved' ? 'Saved' : popular ? 'Popular reshoots' : view === 'index' ? 'Explore' : ''
     document.title = (title && title + ' | ') + 'Movie Scenes IRL'
   }, [scene, view, popular, done, filters.query])
   useEffect(() => { window.scrollTo(0, 0) }, [view])
@@ -57,9 +58,10 @@ export default function App() {
         <a href="#index" aria-current={view === 'index' ? 'page' : undefined} aria-keyshortcuts="/"><Search /> Explore <kbd aria-hidden="true">/</kbd></a>
         <a href={saved.items.size || !completed.items.size ? '#saved' : '#saved?done=1'} aria-current={view === 'saved' ? 'page' : undefined}><Bookmark /> Saved{total > 0 && ` (${total})`}</a>
       </nav>
+      <a className="developer-link" href="#developer" aria-current={view === 'developer' ? 'page' : undefined}><CodeXml /> Developer</a>
     </header>
     {(saved.temporary || completed.temporary) && <div role="status">Storage unavailable. Changes last until you reload.</div>}
-    {view === 'copyright' ? <Copyright scene={report} /> :
+    {view === 'developer' ? <Developer /> : view === 'copyright' ? <Copyright scene={report} /> :
       view === 'add' ? <AddScene /> : view === 'scene' ? <Guide key={scene.id} {...selection} completed={completed.items.has(scene.id)} toggleDone={() => completed.toggle(scene.id)} /> :
       view === 'globe' ? <Explore {...selection} /> :
       view === 'missing' ? <main className="directory"><h1>Scene unavailable</h1><a href="#index" className="action"><ArrowLeft /> Explore scenes</a></main> :

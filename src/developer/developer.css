@@ -1,0 +1,27 @@
+.developer-link { justify-self: end; min-height: 44px; display: flex; align-items: center; gap: 7px; font-size: 14px; font-weight: 550; color: var(--muted); }
+.developer-link[aria-current], .developer-link:hover { color: var(--accent); }
+@media (max-width: 420px) {
+  .developer-link { font-size: 13px; gap: 5px; }
+  .developer-link .lucide { width: 16px; }
+}
+@media (max-width: 345px) { .developer-link .lucide { display: none; } }
+.directory.developer { max-width: 740px; }
+.developer section { margin-top: 32px; }
+.developer section > * + * { margin: 14px 0 0; }
+.developer a { display: inline-flex; align-items: center; gap: 5px; text-decoration: underline; text-underline-offset: 4px; }
+.developer a:hover { color: var(--accent); }
+.developer code { font-size: .92em; }
+.commands { background: var(--ink); color: var(--paper); padding: 4px 20px 18px; border-radius: 10px; }
+.commands > div { display: flex; align-items: center; justify-content: space-between; font-size: 14px; border-bottom: 1px solid #435265; }
+.commands button { min-height: 44px; gap: 7px; }
+.commands :focus-visible { outline-color: var(--paper); }
+.commands svg { width: 16px; }
+.commands pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 15px; line-height: 1.7; margin: 14px 0 0; }
+.developer blockquote { padding-left: 16px; border-left: 2px solid var(--accent); font: 500 21px/1.5 var(--serif); letter-spacing: -.02em; }
+.developer dl { display: grid; grid-template-columns: auto 1fr; gap: 12px 22px; padding-block: 20px; border-block: 1px solid var(--rule); }
+.developer dd { margin: 0; color: var(--muted); }
+@media (max-width: 600px) {
+  .developer dl { grid-template-columns: 1fr; gap: 5px; }
+  .developer dt + dd { margin-bottom: 6px; }
+  .commands { padding-inline: 14px; }
+}
