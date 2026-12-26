@@ -31,12 +31,13 @@
     "source": "https://moviemaps.org/images/fxd"
   },
   "placeView": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chott_Djerid_003.jpg/960px-Chott_Djerid_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Chott_Djerid_003.jpg",
-    "credit": "Kais photographies",
-    "alt": "شط الجريد‎ (Chott el Djerid) in Tunisia.",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Chott_el_Djerid_-_Lars_homestead.jpg/960px-Chott_el_Djerid_-_Lars_homestead.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chott_el_Djerid_-_Lars_homestead.jpg",
+    "credit": "Stefan Krasowski · Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The domed Lars homestead stands on the flat expanse of Chott el Djerid.",
+    "note": "Use the low horizon and open salt flat as a guide. The dome is outside the film frame."
   },
   "imdb": "tt0121766",
   "filesOnly": true

@@ -37,12 +37,12 @@
     "source": "https://moviemaps.org/images/1ce7"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/bvd.657tds.940.jpg",
-    "credit": "Jeff Hitchcock · Hatley Castle",
-    "alt": "Hatley Castle in Victoria.",
-    "source": "https://www.flickr.com/photos/arbron/19796275222/",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Hatley_Castle.jpg/960px-Hatley_Castle.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hatley_Castle.jpg",
+    "credit": "Smably at English Wikipedia · Wikimedia Commons",
+    "alt": "Hatley Castle’s tower centered between the stone balustrades of the garden steps.",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
   "imdb": "tt5463162"
 }

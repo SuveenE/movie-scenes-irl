@@ -21,7 +21,8 @@
     "credit": "LittleGun",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:956_Running_the_stairs_of_Philadelphia_museum_of_fine_art.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:956_Running_the_stairs_of_Philadelphia_museum_of_fine_art.jpg",
+    "note": "The skyline is farther away in this wider view. Line up the monument just to the right of the runner and leave less paving in the foreground."
   },
   "roma-2018": {
     "file": "roma-2018.webp",
@@ -65,11 +66,11 @@
   },
   "spider-man-2002": {
     "file": "spider-man-2002.webp",
-    "alt": "The narrow end of the Flatiron Building seen from above in Manhattan",
-    "credit": "Imelenchon",
-    "license": "Public domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Edificio_Fuller_(Flatiron)_en_2010_desde_el_Empire_State_crop_boxin.jpg"
+    "alt": "The narrow end of the Flatiron Building splits Broadway and Fifth Avenue at street level.",
+    "credit": "Dawid Glawdzin",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:New_York_2015_-_panoramio_(5).jpg"
   },
   "star-wars-1977": {
     "file": "star-wars-1977.webp",
@@ -89,11 +90,12 @@
   },
   "taxi-driver-1976": {
     "file": "taxi-driver-1976.webp",
-    "alt": "Illuminated billboards around the intersection at Times Square",
-    "credit": "Terabass",
+    "alt": "Neon signs and a bright theater marquee above 42nd Street at night.",
+    "credit": "Robert Parma",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:42nd_Street_in_New_York.jpg",
+    "note": "The signs have changed since filming. This view gives a sense of the lighting along the street."
   },
   "tenet-2020": {
     "file": "tenet-2020.webp",
@@ -129,11 +131,12 @@
   },
   "the-dark-knight-rises-2012": {
     "file": "the-dark-knight-rises-2012.webp",
-    "alt": "Mehrangarh Fort rising above the buildings of Jodhpur",
-    "credit": "Sanhitasinha",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Mehrangarh_Fort_sanhita.jpg"
+    "alt": "Mehrangarh Fort rises over a rocky slope, its walls stepping down toward the right.",
+    "credit": "Kroisenbrunner",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Jodhpur_mehrangarh_fort_(enhanced).jpg",
+    "note": "Frame the walls from slightly lower down to leave space for the figure against the sky."
   },
   "the-devil-wears-prada-2006": {
     "file": "the-devil-wears-prada-2006.webp",
@@ -169,11 +172,12 @@
   },
   "the-hangover-2009": {
     "file": "the-hangover-2009.webp",
-    "alt": "The hotel towers of Caesars Palace above the Las Vegas Strip",
-    "credit": "Cygnusloop99",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Caesars_Palace_-_South_East_-_2010-12-12.jpg"
+    "alt": "Cars pull up under the illuminated curved canopy at Caesars Palace at night.",
+    "credit": "Curimedia",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Caesars_Palace,_Las_Vegas_(7859848682).jpg",
+    "note": "Look for the illuminated curves above the driveway. Leave the towers out of the shot."
   },
   "the-killer-2023": {
     "file": "the-killer-2023.webp",
@@ -209,19 +213,21 @@
   },
   "the-man-who-knew-too-much-1956": {
     "file": "the-man-who-knew-too-much-1956.webp",
-    "alt": "A view across the illuminated stalls of Jemaa el-Fnaa at dusk",
-    "credit": "Boris Macek",
+    "alt": "Crowds fill Jemaa el-Fnaa beneath the rooftops, with a minaret to the right of center.",
+    "credit": "Luc Viatour (Lviatour), derivative by Massimo Telò",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Djemaa_el_Fna.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Marrakech_banner.jpg",
+    "note": "The film looks down from a lower viewpoint, closer to the stall roofs."
   },
   "the-matrix-1999": {
     "file": "the-matrix-1999.webp",
-    "alt": "The clock tower and façades lining Martin Place in Sydney",
-    "credit": "Owen Allen",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Martin_Place,_Feb_2023.jpg"
+    "alt": "Water runs over the curved edge of the fountain at Martin Place beside the pedestrian mall.",
+    "credit": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:AUS_Sydney,_Central_Business_District,_Martin_Place_002.jpg",
+    "note": "Look along the edge of the fountain so the falling water fills the background on the right."
   },
   "the-raid-2-2014": {
     "file": "the-raid-2-2014.webp",
@@ -346,10 +352,11 @@
   },
   "when-harry-met-sally-1989": {
     "file": "when-harry-met-sally-1989.webp",
-    "alt": "The corner storefront and red signs of Katz’s Delicatessen in New York",
-    "credit": "ajay_suresh",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Katz%27s_Delicatessen_(51623899326).jpg"
+    "alt": "Diners fill the tables at Katz’s Delicatessen with the serving counter along the right wall.",
+    "credit": "Urbankayaker at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Katzs_tables.jpg",
+    "note": "The film faces the counter across one table. This view looks along the room."
   }
 }

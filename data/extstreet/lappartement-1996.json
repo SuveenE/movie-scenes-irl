@@ -26,12 +26,13 @@
     "alt": "Max follows Daniel to a covered shopping passage in Paris."
   },
   "placeView": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Galerie_Vero-Dodat.JPG/960px-Galerie_Vero-Dodat.JPG",
-    "source": "https://commons.wikimedia.org/wiki/File:Galerie_Vero-Dodat.JPG",
-    "license": "Public domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "credit": "Gabrielle Robillard · Wikimedia Commons",
-    "alt": "Galerie Véro-Dodat."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Entr%C3%A9e_galerie_V%C3%A9ro-Dodat.JPG/960px-Entr%C3%A9e_galerie_V%C3%A9ro-Dodat.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_galerie_V%C3%A9ro-Dodat.JPG",
+    "credit": "LPLT · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The arched entrance to Galerie Véro-Dodat below a narrow balcony.",
+    "note": "The film shows more of the shopfronts on each side of the arch."
   },
   "credits": {
     "cinematography": [

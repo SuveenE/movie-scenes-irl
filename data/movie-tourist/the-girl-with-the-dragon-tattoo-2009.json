@@ -39,12 +39,13 @@
     "kind": "frame"
   },
   "placeView": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Stockholm_-_Riddarholmen%2C_Wrangelska_Palatset.jpg/960px-Stockholm_-_Riddarholmen%2C_Wrangelska_Palatset.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Stockholm_-_Riddarholmen,_Wrangelska_Palatset.jpg",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "credit": "Olof Senestam · Wikimedia Commons",
-    "alt": "Wrangel Palace in Stockholm."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Wrangelska_palatset.JPG/960px-Wrangelska_palatset.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Wrangelska_palatset.JPG",
+    "credit": "Allgau · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Twin towers flank the entrance of Wrangel Palace across the square.",
+    "note": "Use the steps between the towers. The film fills the frame with the entrance."
   },
   "caution": "Keep the court entrance clear and respect visitors’ privacy.",
   "imdb": "tt1132620"

@@ -1,27 +1,30 @@
 {
   "crazy-rich-asians": {
     "file": "crazy-rich-asians.webp",
-    "alt": "Tables beneath strings of flags at Newton Food Centre",
-    "credit": "Kbseah",
+    "alt": "Diners at Newton Food Centre sit beneath a row of illuminated stall signs.",
+    "credit": "LN9267",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Newton_Food_Centre_central_courtyard.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Newton_Food_Centre_06-08-2025(17).jpg",
+    "note": "The wider view shows how the tables line up with the signs. The exact table is unconfirmed."
   },
   "equals": {
     "file": "equals.webp",
-    "alt": "The curved timber ribs of Henderson Waves above the trees",
-    "credit": "Schristia",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Henderson_Waves%2C_Singapore.jpg"
+    "alt": "The curved ribs of Henderson Waves sweep down on the left beside the timber deck and right-hand railing.",
+    "credit": "LN9267",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Henderson_Waves_04-12-2024(14).jpg",
+    "note": "The film frames the arch more closely at night."
   },
   "hitman-agent-47": {
     "file": "hitman-agent-47.webp",
-    "alt": "The OCBC Skyway between the Supertrees at Gardens by the Bay",
-    "credit": "Allie Caulfield",
+    "alt": "A person stands between the yellow rails of the OCBC Skyway with a Supertree rising behind them on the right.",
+    "credit": "Alexander Waltner",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:OCBC_Skyway%2C_Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120617.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Gardens_by_the_Bay_in_Singapore_(44102457322).jpg",
+    "note": "Move closer to your subjects to bring the rails up behind their shoulders."
   },
   "indiana-jones-and-the-temple-of-doom": {
     "file": "indiana-jones-and-the-temple-of-doom.webp",
@@ -34,19 +37,21 @@
   },
   "krrish": {
     "file": "krrish.webp",
-    "alt": "A bus passes the rows of blue, green and red shutters at Singapore’s Old Hill Street Police Station.",
-    "credit": "ProjectManhattan",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Old_hill_street_police_station,_Singapore.jpg"
+    "alt": "A cyclist passes the blue, green and red shutters of the former Hill Street Police Station.",
+    "credit": "Rogbeer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:An_elderly_cyclist_cycles_past_a_historic_building.jpg",
+    "note": "Use the bands of colour to line up the shot. The windows are slightly blurred in this photo."
   },
   "the-bridge-on-the-river-kwai": {
     "file": "the-bridge-on-the-river-kwai.webp",
-    "alt": "The pool beside the Mount Lavinia Hotel’s white colonnade",
-    "credit": "dronepicr",
+    "alt": "Mount Lavinia Hotel and palm trees on the left, with surf breaking over rocks to the right.",
+    "credit": "Steve Evans from Citizen of the World",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Mount_Lavinia_Hotel_Sri_Lanka_%2830039549556%29.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_(560056969).jpg",
+    "note": "The hotel is on the same side of the frame. To get the beach in front, move back along the sand and keep the sea on the right."
   },
   "the-hangover-part-ii": {
     "file": "the-hangover-part-ii.webp",
@@ -54,15 +59,17 @@
     "credit": "César García Pont",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Dome_Bangkok.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:The_Dome_Bangkok.jpg",
+    "note": "This photo looks up toward the dome. For the film view, look across the steps toward the skyline, with the handrail climbing to the right."
   },
   "the-second-jungle-book": {
     "file": "the-second-jungle-book.webp",
-    "alt": "Sunlight between the trees at Udawattakele Sanctuary",
-    "credit": "Hasindu2008",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Udawattakele_Kandy.JPG"
+    "alt": "A dark, twisting vine crosses a sunlit opening in the canopy at Udawattakele Sanctuary.",
+    "credit": "Anushka Bandara Tennakoon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Giant_Liana.jpg",
+    "note": "The branches in the film have not been identified. Look for a similar gap in the canopy from the path."
   },
   "water": {
     "file": "water.webp",

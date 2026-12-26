@@ -35,12 +35,13 @@
     "source": "https://moviemaps.org/images/1xgw"
   },
   "placeView": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Alcazaba_de_Almer%C3%ADa.jpg/960px-Alcazaba_de_Almer%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Alcazaba_de_Almer%C3%ADa.jpg",
-    "credit": "ANE",
-    "alt": "Alcazaba de Almería in Spain.",
-    "license": "CC BY 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/BinnentuinAlcazaba.JPG/500px-BinnentuinAlcazaba.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:BinnentuinAlcazaba.JPG",
+    "credit": "Vego · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The garden path and fountain between clipped hedges at the Alcazaba of Almería.",
+    "note": "This view looks straight down the path. In the film, the hedges cut diagonally across the frame."
   },
   "imdb": "tt7126948"
 }

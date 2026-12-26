@@ -1,19 +1,21 @@
 {
   "28-days-later-2002": {
     "file": "28-days-later-2002.webp",
-    "alt": "Westminster Bridge crossing the Thames in front of the Palace of Westminster and the clock tower",
-    "credit": "Martin Dunst",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Westminster_Bridge_and_Palace_of_Westminster.jpg"
+    "alt": "Westminster Bridge’s green railing runs from the lower left toward Parliament and the clock tower.",
+    "credit": "London : Lambeth - Westminster Bridge by Lewis Clarke",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:London_,_Lambeth_-_Westminster_Bridge_-_geograph.org.uk_-_2410520.jpg",
+    "note": "The film is framed tighter. Keep the railing on your left and leave the top of the clock tower out of the shot."
   },
   "a-real-pain-2024": {
     "file": "a-real-pain-2024.webp",
-    "alt": "Aerial view of Krasiński Square with Warsaw’s curved colonnade and tree-lined streets",
-    "credit": "Kapitel",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Warszawa_plac_Krasinskich_(dron).jpg"
+    "alt": "Bronze figures emerge from beneath slabs of concrete at the Warsaw Uprising Monument.",
+    "credit": "Adrian Grycuk",
+    "license": "CC BY-SA 3.0 pl",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/",
+    "source": "https://commons.wikimedia.org/wiki/File:Pomnik_Powstania_Warszawskiego_w_Warszawie_2019a.jpg",
+    "note": "Frame just the figures on the left to match the closer view in the film."
   },
   "amelie-2001": {
     "file": "amelie-2001.webp",
@@ -73,11 +75,12 @@
   },
   "cairo-station-1958": {
     "file": "cairo-station-1958.webp",
-    "alt": "The decorated ceiling and bright central light in the hall of Ramses Station in Cairo",
-    "credit": "Osama Khalil",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Ramses-Station.jpg"
+    "alt": "A locomotive beside the platform under the high iron roof of Ramses Station.",
+    "credit": "Michael Sender",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cairo_Railways2.JPG",
+    "note": "The film looks along the platforms from above. This view faces across the tracks."
   },
   "call-me-by-your-name-2017": {
     "file": "call-me-by-your-name-2017.webp",
@@ -209,11 +212,12 @@
   },
   "good-will-hunting-1997": {
     "file": "good-will-hunting-1997.webp",
-    "alt": "The pedestrian bridge over the lagoon in Boston Public Garden",
-    "credit": "Beyond My Ken",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:2017_Boston_Public_Garden_Lagoon_Bridge_from_south.jpg"
+    "alt": "A bench viewed from behind faces the lagoon and the footbridge in Boston Public Garden.",
+    "credit": "Wagner Tamanaha from Sao Paulo, Brazil",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Boston_(15405613317).jpg",
+    "note": "Use the bench to line up the water and the opposite bank. The bench in this photo may be a different one."
   },
   "happy-together-1997": {
     "file": "happy-together-1997.webp",
@@ -225,11 +229,12 @@
   },
   "harry-potter-and-the-philosopher-s-stone-2001": {
     "file": "harry-potter-and-the-philosopher-s-stone-2001.webp",
-    "alt": "Alnwick Castle’s battlements above a grassy field in Northumberland",
-    "credit": "Benjamin Smith / Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Alnwick_-_Alnwick_Castle_-_30.jpg"
+    "alt": "Stripes of grass lead to the stone towers and crenellated wall inside Alnwick Castle.",
+    "credit": "Trish Steel",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Beautiful_Lawns_at_Alnwick_Castle_-_geograph.org.uk_-_310999.jpg",
+    "note": "The wider view shows the lawn and towers from farther to one side."
   },
   "inception-2010": {
     "file": "inception-2010.webp",
@@ -249,11 +254,12 @@
   },
   "joker-2019": {
     "file": "joker-2019.webp",
-    "alt": "Looking down the steep stairs between Anderson and Shakespeare Avenues in the Bronx",
-    "credit": "Dcastillo4070",
+    "alt": "Visitors climb the Bronx steps between the railings, seen from below.",
+    "credit": "Moviebuff1921",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Anderson_Avenue.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Jokerstairstourists.jpg",
+    "note": "Look up the stairs from below. Line up the rails on either side of the dancer."
   },
   "jurassic-park-1993": {
     "file": "jurassic-park-1993.webp",
@@ -289,11 +295,12 @@
   },
   "lost-in-translation-2003": {
     "file": "lost-in-translation-2003.webp",
-    "alt": "The towers of Shinjuku Park Tower, home to the Park Hyatt Tokyo",
-    "credit": "FLOEP",
-    "license": "CC0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Shinjuku_Park_Tower_2018_from_MetGovBld.jpg"
+    "alt": "Guests and musicians in silhouette against the city lights at the Park Hyatt Tokyo’s New York Bar.",
+    "credit": "Jun Seita from Palo Alto, CA, U.S.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:New_York_Bar_Unplugged,_Park_Hyatt_Tokyo_(8376387540).jpg",
+    "note": "The film frames a much smaller section of the windows behind the two friends."
   },
   "memoria-2021": {
     "file": "memoria-2021.webp",
@@ -321,10 +328,10 @@
   },
   "north-by-northwest-1959": {
     "file": "north-by-northwest-1959.webp",
-    "alt": "Passengers beneath the arched windows and vaulted ceiling of Grand Central Terminal in New York",
-    "credit": "D. Benjamin Miller",
-    "license": "CC0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Main_Concourse,_Grand_Central_Terminal,_August_30,_2024_-_001.jpg"
+    "alt": "A flag hangs to the left of Grand Central Terminal’s tall arched windows above the crowded concourse.",
+    "credit": "Theo Winter",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Christmas_In_The_Grand_Central_Terminal_(200281713).jpeg"
   }
 }
