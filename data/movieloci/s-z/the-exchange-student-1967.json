@@ -1,0 +1,34 @@
+{
+  "id": "the-exchange-student-1967",
+  "film": "The Exchange Student",
+  "year": 1967,
+  "place": "Panorama du Plessis",
+  "city": "Amfreville-sous-les-Monts",
+  "country": "France",
+  "lat": 49.301979,
+  "lon": 1.264493,
+  "scene": "The river from above",
+  "description": "Charles scans the winding river from the hill.",
+  "hint": "Keep the horizon high to show the bend in the Seine.",
+  "source": "https://movieloci.com/4618-The-Exchange-Student#snapshot-131171",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2571-Les-grandes-vacances/144459-Udoli-reky@thumb.webp",
+    "source": "https://movieloci.com/4618-The-Exchange-Student#snapshot-131171",
+    "credit": "The Exchange Student (1967) via Movieloci",
+    "alt": "Charles scans the winding river from the hill.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2571-Les-grandes-vacances/1730929699-20@thumb.webp",
+    "source": "https://movieloci.com/4618-The-Exchange-Student#snapshot-131171",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Panorama du Plessis in Amfreville-sous-les-Monts."
+  },
+  "imdb": "tt0060475",
+  "cue": {
+    "time": "00:35:12",
+    "source": "https://movieloci.com/4618-The-Exchange-Student#snapshot-131171"
+  }
+}

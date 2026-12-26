@@ -1,0 +1,34 @@
+{
+  "id": "scarface-1983",
+  "film": "Scarface",
+  "year": 1983,
+  "place": "Ocean Drive",
+  "city": "Miami Beach",
+  "country": "United States",
+  "lat": 25.777334,
+  "lon": -80.131373,
+  "scene": "Tony at the hotel",
+  "description": "Tony approaches the hotel for a drug deal.",
+  "hint": "Look along the row of white façades from the sidewalk.",
+  "source": "https://movieloci.com/2188-Scarface#snapshot-26009",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1299-Scarface/27038-Tony-and-his-friends-at-Sun-Ray-Apartments-to-make-a-deal@thumb.webp",
+    "source": "https://movieloci.com/2188-Scarface#snapshot-26009",
+    "credit": "Scarface (1983) via Movieloci",
+    "alt": "Tony approaches the hotel for a drug deal.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1299-Scarface/1710103642-2196@thumb.webp",
+    "source": "https://movieloci.com/2188-Scarface#snapshot-26009",
+    "credit": "mirisek911 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Ocean Drive in Miami Beach."
+  },
+  "imdb": "tt0086250",
+  "cue": {
+    "time": "00:18:56",
+    "source": "https://movieloci.com/2188-Scarface#snapshot-26009"
+  }
+}

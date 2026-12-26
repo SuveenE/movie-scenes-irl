@@ -1,0 +1,34 @@
+{
+  "id": "the-omen-2006",
+  "film": "The Omen",
+  "year": 2006,
+  "place": "National Museum",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.079102,
+  "lon": 14.430689,
+  "scene": "A grand reception",
+  "description": "Guests gather in the grand hall for an evening event.",
+  "hint": "From an open gallery, center the landing between the staircases.",
+  "source": "https://movieloci.com/4327-The-Omen#snapshot-62800",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2491-The-Omen/67977-Spolecenska-akce@thumb.webp",
+    "source": "https://movieloci.com/4327-The-Omen#snapshot-62800",
+    "credit": "The Omen (2006) via Movieloci",
+    "alt": "Guests gather in the grand hall for an evening event.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2491-The-Omen/1716719046-4@thumb.webp",
+    "source": "https://movieloci.com/4327-The-Omen#snapshot-62800",
+    "credit": "kacer57 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "National Museum in Prague."
+  },
+  "imdb": "tt0466909",
+  "cue": {
+    "time": "00:40:39",
+    "source": "https://movieloci.com/4327-The-Omen#snapshot-62800"
+  }
+}

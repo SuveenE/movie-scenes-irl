@@ -1,0 +1,34 @@
+{
+  "id": "too-shy-to-try-1978",
+  "film": "Too Shy to Try",
+  "year": 1978,
+  "place": "Hôtel Negresco",
+  "city": "Nice",
+  "country": "France",
+  "lat": 43.694212,
+  "lon": 7.258873,
+  "scene": "Looking for Agnès",
+  "description": "Pierre reaches the hotel where Agnès is staying.",
+  "hint": "Use the curved corner to frame the illuminated arch.",
+  "source": "https://movieloci.com/2469-Too-Shy-to-Try#snapshot-29235",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1508-Je-suis-timide----mais-je-me-soigne/30739-Hotel-Negresco@thumb.webp",
+    "source": "https://movieloci.com/2469-Too-Shy-to-Try#snapshot-29235",
+    "credit": "Too Shy to Try (1978) via Movieloci",
+    "alt": "Pierre reaches the hotel where Agnès is staying.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1508-Je-suis-timide----mais-je-me-soigne/1390753575-1@thumb.webp",
+    "source": "https://movieloci.com/2469-Too-Shy-to-Try#snapshot-29235",
+    "credit": "Redakce · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Hôtel Negresco in Nice."
+  },
+  "imdb": "tt0077768",
+  "cue": {
+    "time": "00:17:14",
+    "source": "https://movieloci.com/2469-Too-Shy-to-Try#snapshot-29235"
+  }
+}

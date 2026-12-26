@@ -1,0 +1,30 @@
+{
+  "id": "wanted-2008",
+  "film": "Wanted",
+  "year": 2008,
+  "place": "Křivoklát Castle",
+  "city": "Křivoklát",
+  "country": "Czechia",
+  "lat": 50.037605,
+  "lon": 13.872645,
+  "scene": "Wesley at the monastery",
+  "description": "Wesley crosses the monastery to see Pekwarsky.",
+  "hint": "Frame a small figure beneath the courtyard arch.",
+  "source": "https://movieloci.com/911-Wanted#snapshot-10383",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/431-Wanted/10383-Monastery-in-the-Moravia@thumb.webp",
+    "source": "https://movieloci.com/911-Wanted#snapshot-10383",
+    "credit": "Wanted (2008) via Movieloci",
+    "alt": "Wesley crosses the monastery to see Pekwarsky.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/431-Wanted/1505902402-4@thumb.webp",
+    "source": "https://movieloci.com/911-Wanted#snapshot-10383",
+    "credit": "kacer57 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Křivoklát Castle in Křivoklát."
+  },
+  "imdb": "tt0493464"
+}

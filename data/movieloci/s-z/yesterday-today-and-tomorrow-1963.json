@@ -1,0 +1,34 @@
+{
+  "id": "yesterday-today-and-tomorrow-1963",
+  "film": "Yesterday, Today and Tomorrow",
+  "year": 1963,
+  "place": "Galleria Umberto I",
+  "city": "Naples",
+  "country": "Italy",
+  "lat": 40.837819,
+  "lon": 14.24944,
+  "scene": "A sailor in the gallery",
+  "description": "A sailor approaches a woman in the gallery.",
+  "hint": "Center the distant arch above the shallow steps.",
+  "source": "https://movieloci.com/4565-Yesterday-Today-and-Tomorrow#snapshot-60533",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2557-Leri-Oggi-Domani/65607-The-sailor@thumb.webp",
+    "source": "https://movieloci.com/4565-Yesterday-Today-and-Tomorrow#snapshot-60533",
+    "credit": "Yesterday, Today and Tomorrow (1963) via Movieloci",
+    "alt": "A sailor approaches a woman in the gallery.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2557-Leri-Oggi-Domani/1695757548-2196@thumb.webp",
+    "source": "https://movieloci.com/4565-Yesterday-Today-and-Tomorrow#snapshot-60533",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Galleria Umberto I in Naples."
+  },
+  "imdb": "tt0057171",
+  "cue": {
+    "time": "00:37:06",
+    "source": "https://movieloci.com/4565-Yesterday-Today-and-Tomorrow#snapshot-60533"
+  }
+}

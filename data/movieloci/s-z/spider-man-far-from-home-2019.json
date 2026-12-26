@@ -1,0 +1,34 @@
+{
+  "id": "spider-man-far-from-home-2019",
+  "film": "Spider-Man: Far From Home",
+  "year": 2019,
+  "place": "Dr. Edvard Beneš Square",
+  "city": "Liberec",
+  "country": "Czechia",
+  "lat": 50.769099,
+  "lon": 15.057829,
+  "scene": "The festival",
+  "description": "A Ferris wheel lights up the night beside the town hall as Liberec stands in for Prague.",
+  "hint": "From the square, put the town hall just left of center with the spire clear of the roofline. The carnival lights belong to the film.",
+  "source": "https://movieloci.com/10975-Spider-Man-Far-from-Home#snapshot-133106",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4634-Spider-Man--Far-from-Home/146840-Namesti@thumb.webp",
+    "source": "https://movieloci.com/10975-Spider-Man-Far-from-Home#snapshot-133106",
+    "credit": "Spider-Man: Far From Home (2019) via Movieloci",
+    "alt": "A Ferris wheel lights up the night beside the town hall as Liberec stands in for Prague.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4634-Spider-Man--Far-from-Home/1680520325-4@thumb.webp",
+    "source": "https://movieloci.com/10975-Spider-Man-Far-from-Home#snapshot-133106",
+    "credit": "kacer57 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Dr. Edvard Beneš Square in Liberec."
+  },
+  "imdb": "tt6320628",
+  "cue": {
+    "time": "00:49:54",
+    "source": "https://movieloci.com/10975-Spider-Man-Far-from-Home#snapshot-133106"
+  }
+}

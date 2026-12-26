@@ -1,0 +1,30 @@
+{
+  "id": "xxx-2002",
+  "film": "xXx",
+  "year": 2002,
+  "place": "Vranov nad Dyjí Chateau",
+  "city": "Vranov nad Dyjí",
+  "country": "Czechia",
+  "lat": 48.893954,
+  "lon": 15.815978,
+  "scene": "A mountain hideout",
+  "description": "The chateau appears against a digitally altered mountain backdrop.",
+  "hint": "Look up from the riverside and isolate the roof against the sky.",
+  "source": "https://movieloci.com/821-XXX#snapshot-9073",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/381-XXX/9551-Zamek@thumb.webp",
+    "source": "https://movieloci.com/821-XXX#snapshot-9073",
+    "credit": "xXx (2002) via Movieloci",
+    "alt": "The chateau appears against a digitally altered mountain backdrop.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/381-XXX/1672046321-12923@thumb.webp",
+    "source": "https://movieloci.com/821-XXX#snapshot-9073",
+    "credit": "hudulinek72 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Vranov nad Dyjí Chateau in Vranov nad Dyjí."
+  },
+  "imdb": "tt0295701"
+}

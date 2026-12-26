@@ -1,0 +1,34 @@
+{
+  "id": "the-living-daylights-1987",
+  "film": "The Living Daylights",
+  "year": 1987,
+  "place": "Signal Station Road",
+  "city": "Gibraltar",
+  "country": "Gibraltar",
+  "lat": 36.138691,
+  "lon": -5.345746,
+  "scene": "Up the Rock",
+  "description": "Bond chases the killer up the Rock.",
+  "hint": "From a safe viewpoint, frame the fork below the hillside.",
+  "source": "https://movieloci.com/3892-Living-Daylights#snapshot-56401",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2294-Living-Daylights/61154-Vojenska-zakladna@thumb.webp",
+    "source": "https://movieloci.com/3892-Living-Daylights#snapshot-56401",
+    "credit": "The Living Daylights (1987) via Movieloci",
+    "alt": "Bond chases the killer up the Rock.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2294-Living-Daylights/1599069728-8980@thumb.webp",
+    "source": "https://movieloci.com/3892-Living-Daylights#snapshot-56401",
+    "credit": "RidleyScott · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Signal Station Road in Gibraltar."
+  },
+  "imdb": "tt0093428",
+  "cue": {
+    "time": "00:04:21",
+    "source": "https://movieloci.com/3892-Living-Daylights#snapshot-56401"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "the-gendarme-and-the-gendarmettes-1982",
+  "film": "The Gendarme and the Gendarmettes",
+  "year": 1982,
+  "place": "Boulevard de Gigaro",
+  "city": "La Croix-Valmer",
+  "country": "France",
+  "lat": 43.184982,
+  "lon": 6.596348,
+  "scene": "Back to Saint-Tropez",
+  "description": "Cruchot and Gerber head back toward Saint-Tropez.",
+  "hint": "From a safe pullout, frame two seated figures against the coast.",
+  "source": "https://movieloci.com/1705-Le-gendarme-et-les-gendarmettes#snapshot-94061",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/944-Le-Gendarme-et-les-gendarmettes/94061-Navrat-na-stanici@thumb.webp",
+    "source": "https://movieloci.com/1705-Le-gendarme-et-les-gendarmettes#snapshot-94061",
+    "credit": "The Gendarme and the Gendarmettes (1982) via Movieloci",
+    "alt": "Cruchot and Gerber head back toward Saint-Tropez.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/944-Le-Gendarme-et-les-gendarmettes/1756588133-9941@thumb.webp",
+    "source": "https://movieloci.com/1705-Le-gendarme-et-les-gendarmettes#snapshot-94061",
+    "credit": "Mário · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Boulevard de Gigaro in La Croix-Valmer."
+  },
+  "imdb": "tt0083996",
+  "cue": {
+    "time": "00:11:23",
+    "source": "https://movieloci.com/1705-Le-gendarme-et-les-gendarmettes#snapshot-94061"
+  }
+}

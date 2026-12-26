@@ -1,0 +1,34 @@
+{
+  "id": "the-intouchables-2011",
+  "film": "The Intouchables",
+  "year": 2011,
+  "place": "Place Henry de Montherlant",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.860717,
+  "lon": 2.325799,
+  "scene": "Paris after dark",
+  "description": "The car passes a floodlit façade at night.",
+  "hint": "Keep the green roof on the left above the line of taillights.",
+  "source": "https://movieloci.com/2271-The-Intouchables#snapshot-28591",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1360-Intouchables/30040-Na-ulici@thumb.webp",
+    "source": "https://movieloci.com/2271-The-Intouchables#snapshot-28591",
+    "credit": "The Intouchables (2011) via Movieloci",
+    "alt": "The car passes a floodlit façade at night.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1360-Intouchables/1395511833-363@thumb.webp",
+    "source": "https://movieloci.com/2271-The-Intouchables#snapshot-28591",
+    "credit": "Kralyk · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place Henry de Montherlant in Paris."
+  },
+  "imdb": "tt1675434",
+  "cue": {
+    "time": "01:18:00",
+    "source": "https://movieloci.com/2271-The-Intouchables#snapshot-28591"
+  }
+}

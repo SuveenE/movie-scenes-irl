@@ -1,0 +1,34 @@
+{
+  "id": "shanghai-knights-2003",
+  "film": "Shanghai Knights",
+  "year": 2003,
+  "place": "Palacký Bridge",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.072883,
+  "lon": 14.412936,
+  "scene": "A plot against the queen",
+  "description": "Union flags line the bridge as the plot against the queen unfolds.",
+  "hint": "Look along the parapet at night to echo the river lights.",
+  "source": "https://movieloci.com/3019-Shanghai-Knights#snapshot-36266",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1868-Shanghai-Knights/38989-Pohled-z-mostu-na-lod-padoucha@thumb.webp",
+    "source": "https://movieloci.com/3019-Shanghai-Knights#snapshot-36266",
+    "credit": "Shanghai Knights (2003) via Movieloci",
+    "alt": "Union flags line the bridge as the plot against the queen unfolds.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1868-Shanghai-Knights/1482011937-5756@thumb.webp",
+    "source": "https://movieloci.com/3019-Shanghai-Knights#snapshot-36266",
+    "credit": "roze · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Palacký Bridge in Prague."
+  },
+  "imdb": "tt0300471",
+  "cue": {
+    "time": "01:26:13",
+    "source": "https://movieloci.com/3019-Shanghai-Knights#snapshot-36266"
+  }
+}

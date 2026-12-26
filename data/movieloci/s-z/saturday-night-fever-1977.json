@@ -1,0 +1,34 @@
+{
+  "id": "saturday-night-fever-1977",
+  "film": "Saturday Night Fever",
+  "year": 1977,
+  "place": "Verrazzano-Narrows Bridge",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.609874,
+  "lon": -74.03642,
+  "scene": "Under the bridge",
+  "description": "Tony and Stephanie sit together under the bridge.",
+  "hint": "Frame two seated figures from behind with the span crossing overhead.",
+  "source": "https://movieloci.com/3612-Saturday-Night-Fever#snapshot-43905",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2179-Saturday-Night-Fever/47332-Verrazano-Narrows-Bridge@thumb.webp",
+    "source": "https://movieloci.com/3612-Saturday-Night-Fever#snapshot-43905",
+    "credit": "Saturday Night Fever (1977) via Movieloci",
+    "alt": "Tony and Stephanie sit together under the bridge.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2179-Saturday-Night-Fever/1453735590-4489@thumb.webp",
+    "source": "https://movieloci.com/3612-Saturday-Night-Fever#snapshot-43905",
+    "credit": "0kozel · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Verrazzano-Narrows Bridge in New York."
+  },
+  "imdb": "tt0076666",
+  "cue": {
+    "time": "01:20:52",
+    "source": "https://movieloci.com/3612-Saturday-Night-Fever#snapshot-43905"
+  }
+}

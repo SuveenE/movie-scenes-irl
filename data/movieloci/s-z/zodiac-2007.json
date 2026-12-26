@@ -1,0 +1,34 @@
+{
+  "id": "zodiac-2007",
+  "film": "Zodiac",
+  "year": 2007,
+  "place": "Chronicle building",
+  "city": "San Francisco",
+  "country": "United States",
+  "lat": 37.782414,
+  "lon": -122.406956,
+  "scene": "Graysmith at work",
+  "description": "Graysmith arrives for work at the newspaper.",
+  "hint": "Angle up past the subject to the lettering above the windows.",
+  "source": "https://movieloci.com/2677-Zodiac#snapshot-31766",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1617-Zodiac/31766-San-Francisco-Chronicle@thumb.webp",
+    "source": "https://movieloci.com/2677-Zodiac#snapshot-31766",
+    "credit": "Zodiac (2007) via Movieloci",
+    "alt": "Graysmith arrives for work at the newspaper.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1617-Zodiac/1408338687-3605@thumb.webp",
+    "source": "https://movieloci.com/2677-Zodiac#snapshot-31766",
+    "credit": "speedees · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Chronicle building in San Francisco."
+  },
+  "imdb": "tt0443706",
+  "cue": {
+    "time": "00:07:22",
+    "source": "https://movieloci.com/2677-Zodiac#snapshot-31766"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "syriana-2005",
+  "film": "Syriana",
+  "year": 2005,
+  "place": "Quai du Général-Guisan",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "lat": 46.204038,
+  "lon": 6.152362,
+  "scene": "Bryan meets Julia",
+  "description": "Bryan meets Julia near the fountain.",
+  "hint": "Keep the water jets in the foreground with the lake beyond.",
+  "source": "https://movieloci.com/4323-Syriana#snapshot-57068",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2487-Syriana/61918-Meeting@thumb.webp",
+    "source": "https://movieloci.com/4323-Syriana#snapshot-57068",
+    "credit": "Syriana (2005) via Movieloci",
+    "alt": "Bryan meets Julia near the fountain.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2487-Syriana/1506167932-2196@thumb.webp",
+    "source": "https://movieloci.com/4323-Syriana#snapshot-57068",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Quai du Général-Guisan in Geneva."
+  },
+  "imdb": "tt0365737",
+  "cue": {
+    "time": "01:20:03",
+    "source": "https://movieloci.com/4323-Syriana#snapshot-57068"
+  }
+}

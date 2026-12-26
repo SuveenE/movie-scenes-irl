@@ -1,0 +1,34 @@
+{
+  "id": "yentl-1983",
+  "film": "Yentl",
+  "year": 1983,
+  "place": "Hošťálkovo náměstí",
+  "city": "Žatec",
+  "country": "Czechia",
+  "lat": 50.331011,
+  "lon": 13.543244,
+  "scene": "Yentl in Bechev",
+  "description": "Yentl takes in the architecture of Bechev.",
+  "hint": "Position the statue against the pointed church windows.",
+  "source": "https://movieloci.com/1327-Yentl#snapshot-14656",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/647-Jentl/15152-Kostel-v-Bechevu@thumb.webp",
+    "source": "https://movieloci.com/1327-Yentl#snapshot-14656",
+    "credit": "Yentl (1983) via Movieloci",
+    "alt": "Yentl takes in the architecture of Bechev.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/647-Jentl/14656-9762-Kostel-Nanebevzeti-Panny-Marie@thumb.webp",
+    "source": "https://movieloci.com/1327-Yentl#snapshot-14656",
+    "credit": "mauer · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Hošťálkovo náměstí in Žatec."
+  },
+  "imdb": "tt0086619",
+  "cue": {
+    "time": "00:31:11",
+    "source": "https://movieloci.com/1327-Yentl#snapshot-14656"
+  }
+}

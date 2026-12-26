@@ -1,0 +1,34 @@
+{
+  "id": "the-french-connection-1971",
+  "film": "The French Connection",
+  "year": 1971,
+  "place": "Château d’If",
+  "city": "Marseille",
+  "country": "France",
+  "lat": 43.28221,
+  "lon": 5.327328,
+  "scene": "Meeting Devereaux",
+  "description": "Charnier heads across the water to meet Devereaux.",
+  "hint": "Place the sea in the lower third beneath the fortified island.",
+  "source": "https://movieloci.com/2520-The-French-Connection#snapshot-29884",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1544-The-French-Connection/31470-Meeting@thumb.webp",
+    "source": "https://movieloci.com/2520-The-French-Connection#snapshot-29884",
+    "credit": "The French Connection (1971) via Movieloci",
+    "alt": "Charnier heads across the water to meet Devereaux.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1544-The-French-Connection/1398959916-3679@thumb.webp",
+    "source": "https://movieloci.com/2520-The-French-Connection#snapshot-29884",
+    "credit": "Tomíno · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Château d’If in Marseille."
+  },
+  "imdb": "tt0067116",
+  "cue": {
+    "time": "00:20:39",
+    "source": "https://movieloci.com/2520-The-French-Connection#snapshot-29884"
+  }
+}

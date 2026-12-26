@@ -1,0 +1,34 @@
+{
+  "id": "the-world-is-not-enough-1999",
+  "film": "The World Is Not Enough",
+  "year": 1999,
+  "place": "La Salve Bridge",
+  "city": "Bilbao",
+  "country": "Spain",
+  "lat": 43.269269,
+  "lon": -2.932051,
+  "scene": "Evading the police",
+  "description": "Bond evades the police on the bridge.",
+  "hint": "Shoot along the footpath with the rail receding beside the walker.",
+  "source": "https://movieloci.com/4232-The-World-Is-Not-Enough#snapshot-55321",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2437-The-World-Is-Not-Enough/55321-Na-moste@thumb.webp",
+    "source": "https://movieloci.com/4232-The-World-Is-Not-Enough#snapshot-55321",
+    "credit": "The World Is Not Enough (1999) via Movieloci",
+    "alt": "Bond evades the police on the bridge.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2437-The-World-Is-Not-Enough/1583320065-20@thumb.webp",
+    "source": "https://movieloci.com/4232-The-World-Is-Not-Enough#snapshot-55321",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "La Salve Bridge in Bilbao."
+  },
+  "imdb": "tt0143145",
+  "cue": {
+    "time": "00:04:18",
+    "source": "https://movieloci.com/4232-The-World-Is-Not-Enough#snapshot-55321"
+  }
+}

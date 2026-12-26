@@ -1,0 +1,34 @@
+{
+  "id": "the-usual-suspects-1995",
+  "film": "The Usual Suspects",
+  "year": 1995,
+  "place": "Flatiron Building",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.741941,
+  "lon": -73.989428,
+  "scene": "On the way to the law office",
+  "description": "A Manhattan street view follows Keaton’s journey to the law office.",
+  "hint": "Center the narrow prow from a pedestrian island.",
+  "source": "https://movieloci.com/3085-The-Usual-Suspects#snapshot-36752",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1892-The-Usual-Suspects/39529-Edie-Finneran-s-Law-Office@thumb.webp",
+    "source": "https://movieloci.com/3085-The-Usual-Suspects#snapshot-36752",
+    "credit": "The Usual Suspects (1995) via Movieloci",
+    "alt": "A Manhattan street view follows Keaton’s journey to the law office.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1892-The-Usual-Suspects/1466005755-2196@thumb.webp",
+    "source": "https://movieloci.com/3085-The-Usual-Suspects#snapshot-36752",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Flatiron Building in New York."
+  },
+  "imdb": "tt0114814",
+  "cue": {
+    "time": "00:36:16",
+    "source": "https://movieloci.com/3085-The-Usual-Suspects#snapshot-36752"
+  }
+}

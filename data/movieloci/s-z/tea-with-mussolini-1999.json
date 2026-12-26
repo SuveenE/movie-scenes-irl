@@ -1,0 +1,34 @@
+{
+  "id": "tea-with-mussolini-1999",
+  "film": "Tea with Mussolini",
+  "year": 1999,
+  "place": "Piazza del Duomo",
+  "city": "Florence",
+  "country": "Italy",
+  "lat": 43.772889,
+  "lon": 11.255859,
+  "scene": "Mary and Luca",
+  "description": "Mary accompanies Luca across the piazza.",
+  "hint": "Place the two figures against the patterned marble wall.",
+  "source": "https://movieloci.com/2722-Tea-with-Mussolini#snapshot-32340",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1655-Tea-with-Mussolini/32340-U-kostela@thumb.webp",
+    "source": "https://movieloci.com/2722-Tea-with-Mussolini#snapshot-32340",
+    "credit": "Tea with Mussolini (1999) via Movieloci",
+    "alt": "Mary accompanies Luca across the piazza.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1655-Tea-with-Mussolini/1779745325-5162@thumb.webp",
+    "source": "https://movieloci.com/2722-Tea-with-Mussolini#snapshot-32340",
+    "credit": "Ladislav2 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Piazza del Duomo in Florence."
+  },
+  "imdb": "tt0120857",
+  "cue": {
+    "time": "00:03:30",
+    "source": "https://movieloci.com/2722-Tea-with-Mussolini#snapshot-32340"
+  }
+}

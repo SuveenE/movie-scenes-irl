@@ -1,0 +1,34 @@
+{
+  "id": "taken-2-2012",
+  "film": "Taken 2",
+  "year": 2012,
+  "place": "Galata Bridge",
+  "city": "Istanbul",
+  "country": "Turkey",
+  "lat": 41.020158,
+  "lon": 28.973329,
+  "scene": "Across the Golden Horn",
+  "description": "A broad view takes in the ferries and mosque above the Golden Horn.",
+  "hint": "Align the minarets over the ferry decks.",
+  "source": "https://movieloci.com/2845-Taken-2#snapshot-34286",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1755-Taken-2/36707-V-Istanbulu@thumb.webp",
+    "source": "https://movieloci.com/2845-Taken-2#snapshot-34286",
+    "credit": "Taken 2 (2012) via Movieloci",
+    "alt": "A broad view takes in the ferries and mosque above the Golden Horn.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1755-Taken-2/1556221680-7555@thumb.webp",
+    "source": "https://movieloci.com/2845-Taken-2#snapshot-34286",
+    "credit": "PetrJust · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Galata Bridge in Istanbul."
+  },
+  "imdb": "tt1397280",
+  "cue": {
+    "time": "00:16:02",
+    "source": "https://movieloci.com/2845-Taken-2#snapshot-34286"
+  }
+}

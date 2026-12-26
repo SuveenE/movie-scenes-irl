@@ -1,0 +1,34 @@
+{
+  "id": "skyfall-2012",
+  "film": "Skyfall",
+  "year": 2012,
+  "place": "Trinity Square",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.510149,
+  "lon": -0.077623,
+  "scene": "M meets Mallory",
+  "description": "M gets out of her car to meet Mallory.",
+  "hint": "Line up the columns along the left edge of the frame.",
+  "source": "https://movieloci.com/4189-Skyfall#snapshot-54368",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2411-Skyfall/58787-M-miri-za-Garethem-Mallorym@thumb.webp",
+    "source": "https://movieloci.com/4189-Skyfall#snapshot-54368",
+    "credit": "Skyfall (2012) via Movieloci",
+    "alt": "M gets out of her car to meet Mallory.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2411-Skyfall/1494708325-2196@thumb.webp",
+    "source": "https://movieloci.com/4189-Skyfall#snapshot-54368",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Trinity Square in London."
+  },
+  "imdb": "tt1074638",
+  "cue": {
+    "time": "00:17:44",
+    "source": "https://movieloci.com/4189-Skyfall#snapshot-54368"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "the-return-of-the-tall-blond-man-1974",
+  "film": "The Return of the Tall Blond Man",
+  "year": 1974,
+  "place": "Église Saint-Valery",
+  "city": "Varengeville-sur-Mer",
+  "country": "France",
+  "lat": 49.916784,
+  "lon": 0.981712,
+  "scene": "A staged funeral",
+  "description": "The minister arrives for a staged funeral.",
+  "hint": "Place the church spire just above the sea horizon.",
+  "source": "https://movieloci.com/4019-The-Return-of-the-Tall-Blond-Man#snapshot-50579",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2333-Le-Retour-du-grand-blond/54556-Pohreb@thumb.webp",
+    "source": "https://movieloci.com/4019-The-Return-of-the-Tall-Blond-Man#snapshot-50579",
+    "credit": "The Return of the Tall Blond Man (1974) via Movieloci",
+    "alt": "The minister arrives for a staged funeral.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2333-Le-Retour-du-grand-blond/1731864296-20@thumb.webp",
+    "source": "https://movieloci.com/4019-The-Return-of-the-Tall-Blond-Man#snapshot-50579",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Église Saint-Valery in Varengeville-sur-Mer."
+  },
+  "imdb": "tt0072080",
+  "cue": {
+    "time": "00:22:02",
+    "source": "https://movieloci.com/4019-The-Return-of-the-Tall-Blond-Man#snapshot-50579"
+  }
+}

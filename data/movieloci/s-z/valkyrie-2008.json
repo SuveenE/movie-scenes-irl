@@ -1,0 +1,34 @@
+{
+  "id": "valkyrie-2008",
+  "film": "Valkyrie",
+  "year": 2008,
+  "place": "Messe Berlin, north entrance",
+  "city": "Berlin",
+  "country": "Germany",
+  "lat": 52.507413,
+  "lon": 13.275958,
+  "scene": "Troops on the move",
+  "description": "The operation is illustrated by troops running in formation.",
+  "hint": "Align the central tower above the figures from the plaza.",
+  "source": "https://movieloci.com/4135-Valkyrie#snapshot-53387",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2386-Valkyrie/57658-Plan-Valkyry@thumb.webp",
+    "source": "https://movieloci.com/4135-Valkyrie#snapshot-53387",
+    "credit": "Valkyrie (2008) via Movieloci",
+    "alt": "The operation is illustrated by troops running in formation.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2386-Valkyrie/1642876941-6693@thumb.webp",
+    "source": "https://movieloci.com/4135-Valkyrie#snapshot-53387",
+    "credit": "LuckyLoser · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Messe Berlin, north entrance in Berlin."
+  },
+  "imdb": "tt0985699",
+  "cue": {
+    "time": "00:44:17",
+    "source": "https://movieloci.com/4135-Valkyrie#snapshot-53387"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "the-sucker-1965",
+  "film": "The Sucker",
+  "year": 1965,
+  "place": "Stazione Marittima",
+  "city": "Naples",
+  "country": "Italy",
+  "lat": 40.838604,
+  "lon": 14.258604,
+  "scene": "Watching the Cadillac",
+  "description": "Maréchal watches the Cadillac at the harbor.",
+  "hint": "Place a figure facing the ship in the lower right.",
+  "source": "https://movieloci.com/1709-The-Sucker#snapshot-27256",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/948-Le-Corniaud/27256-Vykladka@thumb.webp",
+    "source": "https://movieloci.com/1709-The-Sucker#snapshot-27256",
+    "credit": "The Sucker (1965) via Movieloci",
+    "alt": "Maréchal watches the Cadillac at the harbor.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/948-Le-Corniaud/1399153555-3679@thumb.webp",
+    "source": "https://movieloci.com/1709-The-Sucker#snapshot-27256",
+    "credit": "Tomíno · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Stazione Marittima in Naples."
+  },
+  "imdb": "tt0057967",
+  "cue": {
+    "time": "00:13:58",
+    "source": "https://movieloci.com/1709-The-Sucker#snapshot-27256"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "woman-in-gold-2015",
+  "film": "Woman in Gold",
+  "year": 2015,
+  "place": "Judenplatz",
+  "city": "Vienna",
+  "country": "Austria",
+  "lat": 48.211585,
+  "lon": 16.369535,
+  "scene": "Stopping at the memorial",
+  "description": "Maria and Randy pause near the Holocaust memorial in the middle of Judenplatz.",
+  "hint": "Stand to one side of the square. Keep the corner of the memorial in the center and the upper windows along the top edge. Respect visitors paying their respects.",
+  "source": "https://movieloci.com/11835-Woman-in-Gold#snapshot-136287",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4732-Woman-in-Gold/136287-Pamatnik@thumb.webp",
+    "source": "https://movieloci.com/11835-Woman-in-Gold#snapshot-136287",
+    "credit": "Woman in Gold (2015) via Movieloci",
+    "alt": "Maria and Randy pause near the Holocaust memorial in the middle of Judenplatz.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4732-Woman-in-Gold/1707057953-5741@thumb.webp",
+    "source": "https://movieloci.com/11835-Woman-in-Gold#snapshot-136287",
+    "credit": "Lamia83 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Judenplatz in Vienna."
+  },
+  "imdb": "tt2404425",
+  "cue": {
+    "time": "00:59:52",
+    "source": "https://movieloci.com/11835-Woman-in-Gold#snapshot-136287"
+  },
+  "filesOnly": true
+}

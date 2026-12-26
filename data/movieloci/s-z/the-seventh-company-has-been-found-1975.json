@@ -1,0 +1,34 @@
+{
+  "id": "the-seventh-company-has-been-found-1975",
+  "film": "The Seventh Company Has Been Found",
+  "year": 1975,
+  "place": "Château de Vigny",
+  "city": "Vigny",
+  "country": "France",
+  "lat": 49.07695,
+  "lon": 1.926479,
+  "scene": "Soldiers at the château",
+  "description": "Soldiers gather before the turreted château.",
+  "hint": "Frame the towers symmetrically from a public viewpoint.",
+  "source": "https://movieloci.com/2737-The-Seventh-Company-Has-Been-Found#snapshot-32573",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1670-On-a-retrouve-la-7e-compagnie/34662-Zamek@thumb.webp",
+    "source": "https://movieloci.com/2737-The-Seventh-Company-Has-Been-Found#snapshot-32573",
+    "credit": "The Seventh Company Has Been Found (1975) via Movieloci",
+    "alt": "Soldiers gather before the turreted château.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1670-On-a-retrouve-la-7e-compagnie/1474750246-20@thumb.webp",
+    "source": "https://movieloci.com/2737-The-Seventh-Company-Has-Been-Found#snapshot-32573",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Château de Vigny in Vigny."
+  },
+  "imdb": "tt0075007",
+  "cue": {
+    "time": "00:35:02",
+    "source": "https://movieloci.com/2737-The-Seventh-Company-Has-Been-Found#snapshot-32573"
+  }
+}

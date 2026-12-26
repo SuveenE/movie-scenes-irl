@@ -1,0 +1,35 @@
+{
+  "id": "taxing-love-2018",
+  "film": "Taxing Love",
+  "year": 2018,
+  "place": "Basilica of the Assumption",
+  "city": "Kołobrzeg",
+  "country": "Poland",
+  "lat": 54.175995,
+  "lon": 15.573793,
+  "scene": "Late for the christening",
+  "description": "A couple hurry toward the pointed church doorway.",
+  "hint": "Face the brick wall squarely. Keep the door on the left third with the window above it and leave space for two approaching figures.",
+  "source": "https://movieloci.com/6726-Taxing-Love#snapshot-93454",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3387-Podatek-od-mi--o--ci/102026-Kostel@thumb.webp",
+    "source": "https://movieloci.com/6726-Taxing-Love#snapshot-93454",
+    "credit": "Taxing Love (2018) via Movieloci",
+    "alt": "A couple hurry toward the pointed church doorway.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3387-Podatek-od-mi--o--ci/1671974945-6159@thumb.webp",
+    "source": "https://movieloci.com/6726-Taxing-Love#snapshot-93454",
+    "credit": "zmijovkar · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Basilica of the Assumption in Kołobrzeg."
+  },
+  "imdb": "tt7205938",
+  "cue": {
+    "time": "00:45:25",
+    "source": "https://movieloci.com/6726-Taxing-Love#snapshot-93454"
+  },
+  "filesOnly": true
+}

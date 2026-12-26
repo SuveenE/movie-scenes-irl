@@ -1,0 +1,34 @@
+{
+  "id": "the-best-offer-2013",
+  "film": "The Best Offer",
+  "year": 2013,
+  "place": "Palmenhaus",
+  "city": "Vienna",
+  "country": "Austria",
+  "lat": 48.205191,
+  "lon": 16.366502,
+  "scene": "Virgil’s dinner",
+  "description": "Virgil approaches the restaurant for dinner.",
+  "hint": "Follow the glass wall along the terrace past a dark figure.",
+  "source": "https://movieloci.com/2993-The-Best-Offer#snapshot-35669",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1846-The-Best-Offer/38342-Palmen-Haus@thumb.webp",
+    "source": "https://movieloci.com/2993-The-Best-Offer#snapshot-35669",
+    "credit": "The Best Offer (2013) via Movieloci",
+    "alt": "Virgil approaches the restaurant for dinner.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1846-The-Best-Offer/1444069878-2196@thumb.webp",
+    "source": "https://movieloci.com/2993-The-Best-Offer#snapshot-35669",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Palmenhaus in Vienna."
+  },
+  "imdb": "tt1924396",
+  "cue": {
+    "time": "01:01:55",
+    "source": "https://movieloci.com/2993-The-Best-Offer#snapshot-35669"
+  }
+}

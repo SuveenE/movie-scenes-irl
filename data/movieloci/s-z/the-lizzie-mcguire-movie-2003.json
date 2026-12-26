@@ -1,0 +1,34 @@
+{
+  "id": "the-lizzie-mcguire-movie-2003",
+  "film": "The Lizzie McGuire Movie",
+  "year": 2003,
+  "place": "Vittoriano",
+  "city": "Rome",
+  "country": "Italy",
+  "lat": 41.895631,
+  "lon": 12.482676,
+  "scene": "A school trip at night",
+  "description": "Lizzie and her classmates visit the monument at night.",
+  "hint": "Keep the statue in silhouette against the lit colonnade.",
+  "source": "https://movieloci.com/3343-The-Lizzie-McGuire-Movie#snapshot-119878",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2053-The-Lizzie-McGuire-Movie/131357-Pamatnik@thumb.webp",
+    "source": "https://movieloci.com/3343-The-Lizzie-McGuire-Movie#snapshot-119878",
+    "credit": "The Lizzie McGuire Movie (2003) via Movieloci",
+    "alt": "Lizzie and her classmates visit the monument at night.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2053-The-Lizzie-McGuire-Movie/1637268022-20@thumb.webp",
+    "source": "https://movieloci.com/3343-The-Lizzie-McGuire-Movie#snapshot-119878",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Vittoriano in Rome."
+  },
+  "imdb": "tt0306841",
+  "cue": {
+    "time": "00:13:44",
+    "source": "https://movieloci.com/3343-The-Lizzie-McGuire-Movie#snapshot-119878"
+  }
+}

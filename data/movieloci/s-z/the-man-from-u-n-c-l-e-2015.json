@@ -1,0 +1,34 @@
+{
+  "id": "the-man-from-u-n-c-l-e-2015",
+  "film": "The Man from U.N.C.L.E.",
+  "year": 2015,
+  "place": "Grand Hotel Plaza",
+  "city": "Rome",
+  "country": "Italy",
+  "lat": 41.905172,
+  "lon": 12.478653,
+  "scene": "Solo checks in",
+  "description": "Solo arrives at the hotel on Via del Corso.",
+  "hint": "Angle across the street toward the entrance canopy.",
+  "source": "https://movieloci.com/3641-The-Man-from-U-N-C-L-E#snapshot-44341",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2203-The-Man-from-U-N-C-L-E-/47901-Hotel-Plaza@thumb.webp",
+    "source": "https://movieloci.com/3641-The-Man-from-U-N-C-L-E#snapshot-44341",
+    "credit": "The Man from U.N.C.L.E. (2015) via Movieloci",
+    "alt": "Solo arrives at the hotel on Via del Corso.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2203-The-Man-from-U-N-C-L-E-/1602533503-20@thumb.webp",
+    "source": "https://movieloci.com/3641-The-Man-from-U-N-C-L-E#snapshot-44341",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Grand Hotel Plaza in Rome."
+  },
+  "imdb": "tt1638355",
+  "cue": {
+    "time": "00:26:37",
+    "source": "https://movieloci.com/3641-The-Man-from-U-N-C-L-E#snapshot-44341"
+  }
+}

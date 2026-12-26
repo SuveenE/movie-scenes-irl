@@ -1,0 +1,34 @@
+{
+  "id": "the-fugitive-1993",
+  "film": "The Fugitive",
+  "year": 1993,
+  "place": "Hilton Chicago",
+  "city": "Chicago",
+  "country": "United States",
+  "lat": 41.872604,
+  "lon": -87.624119,
+  "scene": "The cardiology conference",
+  "description": "The hotel hosts the cardiology conference.",
+  "hint": "Aim directly at the doors beneath the broad canopy.",
+  "source": "https://movieloci.com/4512-The-Fugitive#snapshot-59528",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2538-The-Fugitive/64583-Chicago-Hilton@thumb.webp",
+    "source": "https://movieloci.com/4512-The-Fugitive#snapshot-59528",
+    "credit": "The Fugitive (1993) via Movieloci",
+    "alt": "The hotel hosts the cardiology conference.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2538-The-Fugitive/1731890737-197@thumb.webp",
+    "source": "https://movieloci.com/4512-The-Fugitive#snapshot-59528",
+    "credit": "georgecuthbert · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Hilton Chicago in Chicago."
+  },
+  "imdb": "tt0106977",
+  "cue": {
+    "time": "01:35:35",
+    "source": "https://movieloci.com/4512-The-Fugitive#snapshot-59528"
+  }
+}

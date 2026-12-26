@@ -1,0 +1,30 @@
+{
+  "id": "the-visitors-bastille-day-2016",
+  "film": "The Visitors: Bastille Day",
+  "year": 2016,
+  "place": "Kačina Chateau",
+  "city": "Svatý Mikuláš",
+  "country": "Czechia",
+  "lat": 49.981667,
+  "lon": 15.346111,
+  "scene": "Past the guards",
+  "description": "Godefroy and Jacquouille pass between the guards.",
+  "hint": "Use the round columns to frame the two walkers.",
+  "source": "https://movieloci.com/3947-The-Visitors-Bastille-Day#snapshot-49680",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2320-Les-Visiteurs--La-Revolution/53575-Soud@thumb.webp",
+    "source": "https://movieloci.com/3947-The-Visitors-Bastille-Day#snapshot-49680",
+    "credit": "The Visitors: Bastille Day (2016) via Movieloci",
+    "alt": "Godefroy and Jacquouille pass between the guards.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2320-Les-Visiteurs--La-Revolution/1671004874-6562@thumb.webp",
+    "source": "https://movieloci.com/3947-The-Visitors-Bastille-Day#snapshot-49680",
+    "credit": "vv · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Kačina Chateau in Svatý Mikuláš."
+  },
+  "imdb": "tt2441982"
+}
