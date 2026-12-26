@@ -1,0 +1,34 @@
+{
+  "id": "dumb-and-dumber-1994",
+  "film": "Dumb and Dumber",
+  "year": 1994,
+  "place": "700 South at 200 West",
+  "city": "Salt Lake City",
+  "country": "United States",
+  "lat": 40.75382,
+  "lon": -111.896611,
+  "scene": "The bus stop",
+  "description": "Lloyd pulls up beside a woman at the bus stop.",
+  "hint": "Shoot over one shoulder toward a parked car.",
+  "source": "https://movieloci.com/1943-Dumb-and-Dumber#snapshot-43710",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1120-Dumb-and-Dumber/47024-Zastavka@thumb.webp",
+    "source": "https://movieloci.com/1943-Dumb-and-Dumber#snapshot-43710",
+    "credit": "Dumb and Dumber (1994) via Movieloci",
+    "alt": "Lloyd pulls up beside a woman at the bus stop.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1120-Dumb-and-Dumber/1705356167-5583@thumb.webp",
+    "source": "https://movieloci.com/1943-Dumb-and-Dumber#snapshot-43710",
+    "credit": "tomikz · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "700 South at 200 West in Salt Lake City."
+  },
+  "imdb": "tt0109686",
+  "cue": {
+    "time": "00:00:41",
+    "source": "https://movieloci.com/1943-Dumb-and-Dumber#snapshot-43710"
+  }
+}

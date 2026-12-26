@@ -1,0 +1,35 @@
+{
+  "id": "escape-from-alcatraz-1979",
+  "film": "Escape from Alcatraz",
+  "year": 1979,
+  "place": "Alcatraz cellhouse",
+  "city": "San Francisco",
+  "country": "United States",
+  "lat": 37.826566,
+  "lon": -122.422864,
+  "scene": "The first night inside",
+  "description": "Frank spends his first night in prison.",
+  "hint": "On the visitor route, center the corridor between the cell blocks.",
+  "source": "https://movieloci.com/2665-Escape-from-Alcatraz#snapshot-31599",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1607-Escape-from-Alcatraz/31599-Prvni-noc-na-Alcatrazu@thumb.webp",
+    "source": "https://movieloci.com/2665-Escape-from-Alcatraz#snapshot-31599",
+    "credit": "Escape from Alcatraz (1979) via Movieloci",
+    "alt": "Frank spends his first night in prison.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1607-Escape-from-Alcatraz/1402285480-3605@thumb.webp",
+    "source": "https://movieloci.com/2665-Escape-from-Alcatraz#snapshot-31599",
+    "credit": "speedees · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Alcatraz cellhouse in San Francisco."
+  },
+  "imdb": "tt0079116",
+  "caution": "Check ferry and visitor availability before planning a trip to the island.",
+  "cue": {
+    "time": "00:07:09",
+    "source": "https://movieloci.com/2665-Escape-from-Alcatraz#snapshot-31599"
+  }
+}

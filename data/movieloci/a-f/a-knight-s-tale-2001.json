@@ -1,0 +1,34 @@
+{
+  "id": "a-knight-s-tale-2001",
+  "film": "A Knight's Tale",
+  "year": 2001,
+  "place": "Lipnice Castle",
+  "city": "Lipnice nad Sázavou",
+  "country": "Czechia",
+  "lat": 49.614167,
+  "lon": 15.412778,
+  "scene": "A tavern argument",
+  "description": "William’s companions argue in a medieval tavern.",
+  "hint": "Frame a group at table height beneath the stone vault.",
+  "source": "https://movieloci.com/2107-A-Knight-s-Tale#snapshot-24613",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1235-A-Knight-s-Tale/25597-Francouzi-v-hospode@thumb.webp",
+    "source": "https://movieloci.com/2107-A-Knight-s-Tale#snapshot-24613",
+    "credit": "A Knight's Tale (2001) via Movieloci",
+    "alt": "William’s companions argue in a medieval tavern.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1235-A-Knight-s-Tale/1535231746-226@thumb.webp",
+    "source": "https://movieloci.com/2107-A-Knight-s-Tale#snapshot-24613",
+    "credit": "Milsn · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Lipnice Castle in Lipnice nad Sázavou."
+  },
+  "imdb": "tt0183790",
+  "cue": {
+    "time": "01:13:09",
+    "source": "https://movieloci.com/2107-A-Knight-s-Tale#snapshot-24613"
+  }
+}

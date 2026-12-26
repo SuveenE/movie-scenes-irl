@@ -1,0 +1,30 @@
+{
+  "id": "convoy-buddies-1975",
+  "film": "Convoy Buddies",
+  "year": 1975,
+  "place": "Avenue Aristide Briand",
+  "city": "Menton",
+  "country": "France",
+  "lat": 43.786101,
+  "lon": 7.529344,
+  "scene": "Across the border",
+  "description": "The truckers cross between Italy and France.",
+  "hint": "From a pedestrian viewpoint, frame the road against the triangular detail on the rock.",
+  "source": "https://movieloci.com/2253-Convoy-Buddies#snapshot-26598",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1342-Simone-e-Matteo-un-gioco-da-ragazzi/26598-Na-hranicich@thumb.webp",
+    "source": "https://movieloci.com/2253-Convoy-Buddies#snapshot-26598",
+    "credit": "Convoy Buddies (1975) via Movieloci",
+    "alt": "The truckers cross between Italy and France.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1342-Simone-e-Matteo-un-gioco-da-ragazzi/1372715593-2196@thumb.webp",
+    "source": "https://movieloci.com/2253-Convoy-Buddies#snapshot-26598",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Avenue Aristide Briand in Menton."
+  },
+  "imdb": "tt0073713"
+}

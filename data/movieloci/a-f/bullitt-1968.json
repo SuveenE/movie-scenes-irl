@@ -1,0 +1,34 @@
+{
+  "id": "bullitt-1968",
+  "film": "Bullitt",
+  "year": 1968,
+  "place": "Grace Cathedral",
+  "city": "San Francisco",
+  "country": "United States",
+  "lat": 37.791766,
+  "lon": -122.412688,
+  "scene": "A warning for Bennett",
+  "description": "Chalmers pressures Bennett near the cathedral.",
+  "hint": "Aim up the steps toward the pointed portal.",
+  "source": "https://movieloci.com/2655-Bullitt#snapshot-31288",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1602-Bullitt/33206-Kostel@thumb.webp",
+    "source": "https://movieloci.com/2655-Bullitt#snapshot-31288",
+    "credit": "Bullitt (1968) via Movieloci",
+    "alt": "Chalmers pressures Bennett near the cathedral.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1602-Bullitt/1615562343-12306@thumb.webp",
+    "source": "https://movieloci.com/2655-Bullitt#snapshot-31288",
+    "credit": "borak009 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Grace Cathedral in San Francisco."
+  },
+  "imdb": "tt0062765",
+  "cue": {
+    "time": "01:00:33",
+    "source": "https://movieloci.com/2655-Bullitt#snapshot-31288"
+  }
+}

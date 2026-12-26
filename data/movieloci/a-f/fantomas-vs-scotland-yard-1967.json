@@ -1,0 +1,34 @@
+{
+  "id": "fantomas-vs-scotland-yard-1967",
+  "film": "Fantômas vs. Scotland Yard",
+  "year": 1967,
+  "place": "Château de Roquetaillade",
+  "city": "Mazères",
+  "country": "France",
+  "lat": 44.492193,
+  "lon": -0.270337,
+  "scene": "Gathering for the hunt",
+  "description": "Riders assemble for the hunt outside the château.",
+  "hint": "Leave lawn below the paired round towers for the riders.",
+  "source": "https://movieloci.com/4177-Fantomas-vs-Scotland-Yard#snapshot-54215",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2407-Fantomas-contre-Scotland-Yard/58584-MacRashleyuv-hrad@thumb.webp",
+    "source": "https://movieloci.com/4177-Fantomas-vs-Scotland-Yard#snapshot-54215",
+    "credit": "Fantômas vs. Scotland Yard (1967) via Movieloci",
+    "alt": "Riders assemble for the hunt outside the château.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2407-Fantomas-contre-Scotland-Yard/1504346598-6149@thumb.webp",
+    "source": "https://movieloci.com/4177-Fantomas-vs-Scotland-Yard#snapshot-54215",
+    "credit": "ZuzanaIvanovna · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Château de Roquetaillade in Mazères."
+  },
+  "imdb": "tt0060400",
+  "cue": {
+    "time": "00:55:03",
+    "source": "https://movieloci.com/4177-Fantomas-vs-Scotland-Yard#snapshot-54215"
+  }
+}

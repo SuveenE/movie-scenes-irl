@@ -1,0 +1,35 @@
+{
+  "id": "babylon-a-d-2008",
+  "film": "Babylon A.D.",
+  "year": 2008,
+  "place": "Velká Amerika quarry",
+  "city": "Mořina",
+  "country": "Czechia",
+  "lat": 49.958889,
+  "lon": 14.1975,
+  "scene": "Collecting Aurora",
+  "description": "Toorop reaches the monastery to collect Aurora.",
+  "hint": "Use the designated overlook to frame water below the rock wall.",
+  "source": "https://movieloci.com/1433-Babylon-A-D#snapshot-15834",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/729-Babylon-A-D-/16330-Klaster-v-lomu@thumb.webp",
+    "source": "https://movieloci.com/1433-Babylon-A-D#snapshot-15834",
+    "credit": "Babylon A.D. (2008) via Movieloci",
+    "alt": "Toorop reaches the monastery to collect Aurora.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/729-Babylon-A-D-/1599861587-226@thumb.webp",
+    "source": "https://movieloci.com/1433-Babylon-A-D#snapshot-15834",
+    "credit": "Milsn · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Velká Amerika quarry in Mořina."
+  },
+  "imdb": "tt0364970",
+  "caution": "Stay behind the barriers at the overlook.",
+  "cue": {
+    "time": "00:17:10",
+    "source": "https://movieloci.com/1433-Babylon-A-D#snapshot-15834"
+  }
+}

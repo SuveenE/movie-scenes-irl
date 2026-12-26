@@ -1,0 +1,30 @@
+{
+  "id": "chasing-liberty-2004",
+  "film": "Chasing Liberty",
+  "year": 2004,
+  "place": "Štampach pond",
+  "city": "Střemy",
+  "country": "Czechia",
+  "lat": 50.395561,
+  "lon": 14.557401,
+  "scene": "A pause at the campsite",
+  "description": "Anna and Ben share a quiet moment at the campsite.",
+  "hint": "Frame a seated pair against the far bank with water visible on the left.",
+  "source": "https://movieloci.com/1224-Chasing-Liberty#snapshot-13420",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/582-Hon-za-svobodou/13898-Taboriste-u-vody@thumb.webp",
+    "source": "https://movieloci.com/1224-Chasing-Liberty#snapshot-13420",
+    "credit": "Chasing Liberty (2004) via Movieloci",
+    "alt": "Anna and Ben share a quiet moment at the campsite.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/snapshots/photos/1792607371094-b8daf0-09-Taboriste-u-vody@thumb.webp",
+    "source": "https://movieloci.com/1224-Chasing-Liberty#snapshot-13420",
+    "credit": "Cholerik · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Štampach pond in Střemy."
+  },
+  "imdb": "tt0360139"
+}

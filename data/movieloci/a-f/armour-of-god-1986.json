@@ -1,0 +1,34 @@
+{
+  "id": "armour-of-god-1986",
+  "film": "Armour of God",
+  "year": 1986,
+  "place": "Predjama Castle",
+  "city": "Predjama",
+  "country": "Slovenia",
+  "lat": 45.815535,
+  "lon": 14.127549,
+  "scene": "The hidden monastery",
+  "description": "Asian Hawk reaches the monastery hidden below the cliff.",
+  "hint": "Frame the white walls inside the dark cave opening.",
+  "source": "https://movieloci.com/3330-Armour-of-God#snapshot-40079",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2045-Long-xiong-hu-di/40079-The-Monastery@thumb.webp",
+    "source": "https://movieloci.com/3330-Armour-of-God#snapshot-40079",
+    "credit": "Armour of God (1986) via Movieloci",
+    "alt": "Asian Hawk reaches the monastery hidden below the cliff.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2045-Long-xiong-hu-di/1440444730-3605@thumb.webp",
+    "source": "https://movieloci.com/3330-Armour-of-God#snapshot-40079",
+    "credit": "speedees · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Predjama Castle in Predjama."
+  },
+  "imdb": "tt0091431",
+  "cue": {
+    "time": "00:41:11",
+    "source": "https://movieloci.com/3330-Armour-of-God#snapshot-40079"
+  }
+}

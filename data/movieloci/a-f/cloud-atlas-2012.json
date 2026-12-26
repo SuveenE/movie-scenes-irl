@@ -1,0 +1,34 @@
+{
+  "id": "cloud-atlas-2012",
+  "film": "Cloud Atlas",
+  "year": 2012,
+  "place": "Scott Monument",
+  "city": "Edinburgh",
+  "country": "United Kingdom",
+  "lat": 55.952926,
+  "lon": -3.193602,
+  "scene": "At the Gothic monument",
+  "description": "A man in a hat approaches the Gothic monument.",
+  "hint": "Look over the walker’s right shoulder toward the spire.",
+  "source": "https://movieloci.com/4188-Cloud-Atlas#snapshot-63571",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2410-Cloud-Atlas/68809-Mesto@thumb.webp",
+    "source": "https://movieloci.com/4188-Cloud-Atlas#snapshot-63571",
+    "credit": "Cloud Atlas (2012) via Movieloci",
+    "alt": "A man in a hat approaches the Gothic monument.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2410-Cloud-Atlas/1670369610-13257@thumb.webp",
+    "source": "https://movieloci.com/4188-Cloud-Atlas#snapshot-63571",
+    "credit": "Suter · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Scott Monument in Edinburgh."
+  },
+  "imdb": "tt1371111",
+  "cue": {
+    "time": "02:30:11",
+    "source": "https://movieloci.com/4188-Cloud-Atlas#snapshot-63571"
+  }
+}

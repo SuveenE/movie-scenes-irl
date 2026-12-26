@@ -1,0 +1,34 @@
+{
+  "id": "avanti-1972",
+  "film": "Avanti!",
+  "year": 1972,
+  "place": "Grand Hotel Excelsior Vittoria",
+  "city": "Sorrento",
+  "country": "Italy",
+  "lat": 40.627897,
+  "lon": 14.375589,
+  "scene": "A van at the hotel",
+  "description": "A red van draws up at the hotel.",
+  "hint": "Center the main doors between striped awnings.",
+  "source": "https://movieloci.com/1862-Avanti#snapshot-21386",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1080-Avanti-/22266-Hotel@thumb.webp",
+    "source": "https://movieloci.com/1862-Avanti#snapshot-21386",
+    "credit": "Avanti! (1972) via Movieloci",
+    "alt": "A red van draws up at the hotel.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1080-Avanti-/1667581058-13205@thumb.webp",
+    "source": "https://movieloci.com/1862-Avanti#snapshot-21386",
+    "credit": "Ežwa29 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Grand Hotel Excelsior Vittoria in Sorrento."
+  },
+  "imdb": "tt0068240",
+  "cue": {
+    "time": "00:17:00",
+    "source": "https://movieloci.com/1862-Avanti#snapshot-21386"
+  }
+}

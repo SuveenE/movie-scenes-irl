@@ -1,0 +1,34 @@
+{
+  "id": "eyes-wide-shut-1999",
+  "film": "Eyes Wide Shut",
+  "year": 1999,
+  "place": "Washington Square Hotel",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.732317,
+  "lon": -73.998881,
+  "scene": "Looking for Nick",
+  "description": "Bill searches for his friend Nick.",
+  "hint": "Put two walkers under the iron entrance canopy.",
+  "source": "https://movieloci.com/3387-Eyes-Wide-Shut#snapshot-40912",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2079-Eyes-Wide-Shut/44058-Hotel@thumb.webp",
+    "source": "https://movieloci.com/3387-Eyes-Wide-Shut#snapshot-40912",
+    "credit": "Eyes Wide Shut (1999) via Movieloci",
+    "alt": "Bill searches for his friend Nick.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2079-Eyes-Wide-Shut/1464294170-2196@thumb.webp",
+    "source": "https://movieloci.com/3387-Eyes-Wide-Shut#snapshot-40912",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Washington Square Hotel in New York."
+  },
+  "imdb": "tt0120663",
+  "cue": {
+    "time": "01:41:30",
+    "source": "https://movieloci.com/3387-Eyes-Wide-Shut#snapshot-40912"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "birdman-2014",
+  "film": "Birdman",
+  "year": 2014,
+  "place": "Times Square",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.758581,
+  "lon": -73.985316,
+  "scene": "Caught on Broadway",
+  "description": "Riggan finds himself in the middle of a Broadway crowd.",
+  "hint": "Set a walking figure against the lit billboards.",
+  "source": "https://movieloci.com/3164-Birdman#snapshot-37674",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1929-Birdman/40553-Riggan-in-Broadway-in-his-underwear-@thumb.webp",
+    "source": "https://movieloci.com/3164-Birdman#snapshot-37674",
+    "credit": "Birdman (2014) via Movieloci",
+    "alt": "Riggan finds himself in the middle of a Broadway crowd.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1929-Birdman/1460993579-2196@thumb.webp",
+    "source": "https://movieloci.com/3164-Birdman#snapshot-37674",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Times Square in New York."
+  },
+  "imdb": "tt2562232",
+  "cue": {
+    "time": "01:14:30",
+    "source": "https://movieloci.com/3164-Birdman#snapshot-37674"
+  }
+}

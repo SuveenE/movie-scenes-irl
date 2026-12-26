@@ -1,0 +1,34 @@
+{
+  "id": "angelique-2013",
+  "film": "Angélique",
+  "year": 2013,
+  "place": "Chateau garden",
+  "city": "Telč",
+  "country": "Czechia",
+  "lat": 49.185392,
+  "lon": 15.451809,
+  "scene": "Torches in the garden",
+  "description": "Soldiers carry torches through the garden.",
+  "hint": "Use the curve of the garden path to lead toward the arcade.",
+  "source": "https://movieloci.com/3547-Angelique#snapshot-42506",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2136-Angelique/45757-Vojaci-prochazeji-opatstvim@thumb.webp",
+    "source": "https://movieloci.com/3547-Angelique#snapshot-42506",
+    "credit": "Angélique (2013) via Movieloci",
+    "alt": "Soldiers carry torches through the garden.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2136-Angelique/1734450154-226@thumb.webp",
+    "source": "https://movieloci.com/3547-Angelique#snapshot-42506",
+    "credit": "Milsn · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Chateau garden in Telč."
+  },
+  "imdb": "tt2776074",
+  "cue": {
+    "time": "00:19:44",
+    "source": "https://movieloci.com/3547-Angelique#snapshot-42506"
+  }
+}

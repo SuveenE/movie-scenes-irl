@@ -1,0 +1,34 @@
+{
+  "id": "corsage-2022",
+  "film": "Corsage",
+  "year": 2022,
+  "place": "Schönbrunn Palace",
+  "city": "Vienna",
+  "country": "Austria",
+  "lat": 48.183801,
+  "lon": 16.311674,
+  "scene": "A ride in the palace grounds",
+  "description": "The long façade stretches across the background as Elisabeth rides with Valerie.",
+  "hint": "Look across the gardens at dusk. Keep the roofline level in the top third and leave space for a figure in the foreground.",
+  "source": "https://movieloci.com/10419-Corsage#snapshot-129847",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4518-Corsage/143024-Vyjizdka@thumb.webp",
+    "source": "https://movieloci.com/10419-Corsage#snapshot-129847",
+    "credit": "Corsage (2022) via Movieloci",
+    "alt": "The long façade stretches across the background as Elisabeth rides with Valerie.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/4518-Corsage/1676141793-10837@thumb.webp",
+    "source": "https://movieloci.com/10419-Corsage#snapshot-129847",
+    "credit": "Tomáš Slach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Schönbrunn Palace in Vienna."
+  },
+  "imdb": "tt11992694",
+  "cue": {
+    "time": "00:17:32",
+    "source": "https://movieloci.com/10419-Corsage#snapshot-129847"
+  }
+}

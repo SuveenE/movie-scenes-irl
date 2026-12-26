@@ -1,0 +1,34 @@
+{
+  "id": "fugitives-1986",
+  "film": "Fugitives",
+  "year": 1986,
+  "place": "Place Meynard",
+  "city": "Bordeaux",
+  "country": "France",
+  "lat": 44.834434,
+  "lon": -0.566536,
+  "scene": "On the way to the bank",
+  "description": "Lucas crosses toward the bank before his plans go awry.",
+  "hint": "Keep the corner storefront behind the pedestrian crossing the square.",
+  "source": "https://movieloci.com/2203-Fugitives#snapshot-26115",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1314-Les-fugitifs/27181-Bank-robbery@thumb.webp",
+    "source": "https://movieloci.com/2203-Fugitives#snapshot-26115",
+    "credit": "Fugitives (1986) via Movieloci",
+    "alt": "Lucas crosses toward the bank before his plans go awry.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1314-Les-fugitifs/1583960538-20@thumb.webp",
+    "source": "https://movieloci.com/2203-Fugitives#snapshot-26115",
+    "credit": "Steev · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Place Meynard in Bordeaux."
+  },
+  "imdb": "tt0091093",
+  "cue": {
+    "time": "00:05:46",
+    "source": "https://movieloci.com/2203-Fugitives#snapshot-26115"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "commando-1985",
+  "film": "Commando",
+  "year": 1985,
+  "place": "Long Beach Airport",
+  "city": "Long Beach",
+  "country": "United States",
+  "lat": 33.818182,
+  "lon": -118.144481,
+  "scene": "Matrix’s flight",
+  "description": "The terminal establishes the destination of Matrix’s flight.",
+  "hint": "Where permitted, take an angled exterior view along the canopy.",
+  "source": "https://movieloci.com/4300-Commando#snapshot-56709",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2468-Commando/61507-Letiste-Val-Verde@thumb.webp",
+    "source": "https://movieloci.com/4300-Commando#snapshot-56709",
+    "credit": "Commando (1985) via Movieloci",
+    "alt": "The terminal establishes the destination of Matrix’s flight.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2468-Commando/1519761443-2483@thumb.webp",
+    "source": "https://movieloci.com/4300-Commando#snapshot-56709",
+    "credit": "marcel.bartos.3 · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Long Beach Airport in Long Beach."
+  },
+  "imdb": "tt0088944",
+  "caution": "Check airport photography rules and keep entrances clear.",
+  "cue": {
+    "time": "01:03:47",
+    "source": "https://movieloci.com/4300-Commando#snapshot-56709"
+  }
+}

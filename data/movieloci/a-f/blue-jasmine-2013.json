@@ -1,0 +1,34 @@
+{
+  "id": "blue-jasmine-2013",
+  "film": "Blue Jasmine",
+  "year": 2013,
+  "place": "South Park",
+  "city": "San Francisco",
+  "country": "United States",
+  "lat": 37.781528,
+  "lon": -122.394224,
+  "scene": "Jasmine and a stranger",
+  "description": "Jasmine sits beside a stranger on a green bench.",
+  "hint": "Frame the bench straight on with the street behind it.",
+  "source": "https://movieloci.com/2625-Blue-Jasmine#snapshot-31133",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1595-Blue-Jasmine/31133-V-parku@thumb.webp",
+    "source": "https://movieloci.com/2625-Blue-Jasmine#snapshot-31133",
+    "credit": "Blue Jasmine (2013) via Movieloci",
+    "alt": "Jasmine sits beside a stranger on a green bench.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1595-Blue-Jasmine/1408338400-3605@thumb.webp",
+    "source": "https://movieloci.com/2625-Blue-Jasmine#snapshot-31133",
+    "credit": "speedees · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "South Park in San Francisco."
+  },
+  "imdb": "tt2334873",
+  "cue": {
+    "time": "01:33:35",
+    "source": "https://movieloci.com/2625-Blue-Jasmine#snapshot-31133"
+  }
+}

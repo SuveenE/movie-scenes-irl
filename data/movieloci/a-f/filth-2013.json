@@ -1,0 +1,34 @@
+{
+  "id": "filth-2013",
+  "film": "Filth",
+  "year": 2013,
+  "place": "Edinburgh Castle",
+  "city": "Edinburgh",
+  "country": "United Kingdom",
+  "lat": 55.948626,
+  "lon": -3.198241,
+  "scene": "Bruce on the way to work",
+  "description": "Bruce strides toward the camera on his way to work.",
+  "hint": "Center the walker between the torches at the gate.",
+  "source": "https://movieloci.com/4848-Filth#snapshot-64104",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2657-Filth/64104-Hrad@thumb.webp",
+    "source": "https://movieloci.com/4848-Filth#snapshot-64104",
+    "credit": "Filth (2013) via Movieloci",
+    "alt": "Bruce strides toward the camera on his way to work.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/2657-Filth/1522517028-2196@thumb.webp",
+    "source": "https://movieloci.com/4848-Filth#snapshot-64104",
+    "credit": "Kocourvbotach · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Edinburgh Castle in Edinburgh."
+  },
+  "imdb": "tt1450321",
+  "cue": {
+    "time": "00:03:08",
+    "source": "https://movieloci.com/4848-Filth#snapshot-64104"
+  }
+}

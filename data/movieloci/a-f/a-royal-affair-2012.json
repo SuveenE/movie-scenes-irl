@@ -1,0 +1,34 @@
+{
+  "id": "a-royal-affair-2012",
+  "film": "A Royal Affair",
+  "year": 2012,
+  "place": "Flower Garden",
+  "city": "Kroměříž",
+  "country": "Czechia",
+  "lat": 49.297778,
+  "lon": 17.380278,
+  "scene": "Sparring in the garden",
+  "description": "The king and his doctor spar in the garden.",
+  "hint": "Let the white colonnade recede on the right.",
+  "source": "https://movieloci.com/2100-A-Royal-Affair#snapshot-24486",
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1229-En-kongelig-aff--re/25470-Johann-a-kral@thumb.webp",
+    "source": "https://movieloci.com/2100-A-Royal-Affair#snapshot-24486",
+    "credit": "A Royal Affair (2012) via Movieloci",
+    "alt": "The king and his doctor spar in the garden.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1229-En-kongelig-aff--re/1592063983-6562@thumb.webp",
+    "source": "https://movieloci.com/2100-A-Royal-Affair#snapshot-24486",
+    "credit": "vv · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "alt": "Flower Garden in Kroměříž."
+  },
+  "imdb": "tt1276419",
+  "cue": {
+    "time": "00:31:31",
+    "source": "https://movieloci.com/2100-A-Royal-Affair#snapshot-24486"
+  }
+}
