@@ -9,7 +9,7 @@
   "lon": 15.267037,
   "scene": "The lane at night",
   "description": "A night view follows the lane downhill.",
-  "analysis": "The stone wall gives us something close at hand to follow downhill in the dark. Beyond it the distant spires locate the lane within a town much larger than we can see at night.",
+  "analysis": "The lamps make a loose diagonal from the nearest house to the dark gap at the bend. The walker almost disappears between those patches of light.",
   "credits": {
     "cinematography": [
       "Jörgen Persson"
@@ -21,7 +21,7 @@
       "https://www.wikidata.org/wiki/Q1193096"
     ]
   },
-  "hint": "Use the stone wall on the right to lead toward the distant spires.",
+  "hint": "At dusk, look downhill with the low stone wall on the right. Put a walker near the bottom center, facing away toward the line of lit streetlamps.",
   "source": "https://movieloci.com/2340-Les-Miserables#snapshot-141583",
   "still": {
     "url": "https://storage.filmovamista.cz/filmovamista-images/img/1400-Les-Miserables/156036-Na-lavici@thumb.webp",

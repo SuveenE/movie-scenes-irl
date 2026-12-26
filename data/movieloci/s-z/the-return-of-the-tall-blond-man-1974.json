@@ -9,7 +9,7 @@
   "lon": 0.981712,
   "scene": "A staged funeral",
   "description": "The minister arrives for a staged funeral.",
-  "analysis": "The church spire barely clears the horizon of the sea beyond it. That spare coastal view lends an air of genuine solemnity to the elaborate pretense of a funeral.",
+  "analysis": "The spire rises well above the flat line of the sea. Below it the dark cluster of mourners stands out against the pale walls and open coast.",
   "credits": {
     "cinematography": [
       "René Mathelin"
@@ -21,7 +21,7 @@
       "https://www.wikidata.org/wiki/Q468868"
     ]
   },
-  "hint": "Place the church spire just above the sea horizon.",
+  "hint": "Center the church with the sea horizon running behind its lower roofs. Leave a sliver of sky above the spire and a strip of road with figures along the bottom.",
   "source": "https://movieloci.com/4019-The-Return-of-the-Tall-Blond-Man#snapshot-50579",
   "still": {
     "url": "https://storage.filmovamista.cz/filmovamista-images/img/2333-Le-Retour-du-grand-blond/54556-Pohreb@thumb.webp",

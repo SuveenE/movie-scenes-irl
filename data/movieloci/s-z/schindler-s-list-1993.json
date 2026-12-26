@@ -9,7 +9,7 @@
   "lon": 19.961389,
   "scene": "Through the factory gates",
   "description": "Trucks pass through the gates of Schindler’s factory.",
-  "analysis": "The name of the factory stretches across the gateway just above a truck. Seen square on, the sign is impossible to miss even as the moving vehicle blocks our view inside.",
+  "analysis": "The lettering stays visible above the truck even as its tall canvas cover blocks our view into the yard. The slight angle lets us see the length of the vehicle as it leaves.",
   "credits": {
     "cinematography": [
       "Janusz Kamiński"
@@ -21,7 +21,7 @@
       "https://www.wikidata.org/wiki/Q483941"
     ]
   },
-  "hint": "Face the arch squarely from across Lipowa and include the row of windows.",
+  "hint": "From across Lipowa, angle slightly along the façade. Frame the rectangular gateway with the lettering above it, keeping a row of windows at the top and room for a vehicle on the right.",
   "source": "https://movieloci.com/484-Schindler-s-List#snapshot-5150",
   "still": {
     "url": "https://storage.filmovamista.cz/filmovamista-images/img/245-Schindler-s-List/5628-Tovarna-Oskara-Schindlera@thumb.webp",
