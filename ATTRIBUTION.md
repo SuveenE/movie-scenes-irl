@@ -12,7 +12,7 @@ The bridge is a [location lead](https://www.quollism.com/b/archives/2105). The [
 
 Scene files under [data](data/) can include both a `still` and a `placeView`. Earlier guides use the separate [film image](data-stills.json) and [location view](data-views.json) manifests. All three formats link to the publishers. Each record contains the direct URL for display, the source page for context, a credit and a description. A credit that gives the film title and year identifies the work. The source page may list additional rights holders.
 
-Only the licensed *Tears of Steel* frame is included in the repository. The app loads other film images directly from their publishers when viewed. The MIT and catalog licenses do not cover these images. Check the source terms and obtain required permissions before public use, mirroring or redistribution. Report a [broken link](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=scene.yml) or use the [dedicated copyright form](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=copyright.yml). See the [copyright and takedown policy](COPYRIGHT.md).
+Only the licensed *Tears of Steel* frame is bundled in this version of the app. The app loads other film images directly from their publishers when viewed. The MIT and catalog licenses do not cover these images. Check the source terms and obtain required permissions before public use, mirroring or redistribution. Report a [broken link](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=scene.yml) or use the [dedicated copyright form](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=copyright.yml). See the [copyright and takedown policy](COPYRIGHT.md).
 
 ## Cinematography and production
 
@@ -22,11 +22,20 @@ Each guide lists its credit sources beside the commentary. We used [Wikidata’s
 
 | Source | How it is used |
 | --- | --- |
-| [Movie Tourist](https://movie-tourist.blogspot.com/) and [Tokyo Fox](https://tokyofox.net/) | The individual location reports pair screen captures with the authors’ on-site photographs. Follow each guide’s links for the full report and credit. |
+| [Movie Tourist](https://movie-tourist.blogspot.com/) and [Tokyo Fox](https://tokyofox.net/) | The reports identify the shots. Some guides also show the author’s on-site photograph. Other guides credit a separate photograph from Wikimedia Commons. |
 | [MovieMaps](https://moviemaps.org/) | The location reference links to the film’s map. Separate image pages credit the frame and photographer. Where a photographer is identified with CC BY but no version, we preserve the supplied credit. Some location views link directly to Wikimedia Commons and their individual licenses. |
-| [Movieloci](https://movieloci.com/projekt) | The site lists [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). We selected location records, standardized names and timings, and wrote descriptions and composition advice. Each record credits the contributing photographer and links to the comparison. The source material and adaptations remain subject to attribution, noncommercial use and ShareAlike. |
+| [Movieloci](https://movieloci.com/projekt) and [LieuxTournage](https://www.lieuxtournage.fr/) | Both sites list [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). We selected location records, standardized names and timings, and wrote descriptions and composition advice. Each record credits the contributing photographer and links to the comparison. The source material and adaptations remain subject to attribution, noncommercial use and ShareAlike. |
+| [Ext.Street](https://www.extstreet.com/) | The comparison pages provide the scene images and elapsed times. The separate location photographs carry their own terms. Film editions may differ. |
+| [Hong Kong and Macau Film & TV Locations](https://hkmacaufilmtvlocations.blogspot.com/) | The field reports document screen captures and shooting locations. Location photos come from individually attributed Commons records. |
+| [YouTube](https://www.youtube.com/watch?v=pAkPxkTLSTg&t=97s) | The Second Jungle Book uses the linked preview from a scene excerpt. The preview matches a frame in that clip. It links back to the uploader and stays out of the camera tool and slider. |
 
 A license for a location image or record does not license the movie. Film images remain with their respective rights holders. For a commercial deployment, review each source and obtain permission or replace material that restricts commercial use.
+
+## Remote location photos
+
+The location caption links to the photographer’s record and any recorded terms. Images may be resized or cropped to fit a preview. Follow the linked source for the original title, credit and modification history. The [audit](COPYRIGHT.md#audit-a-release) counts appearances in guides, so a shared view may appear more than once.
+
+Of 39 photographs without linked terms in the 1,000-film catalog, 23 show a CC BY credit on MovieMaps without a license version. For the remaining 16 the catalog has a source and credit but no recorded reuse license. Confirm the grant, replace the photo or withhold it before a public release. Check the scope of the site-wide notice on the 421 Movieloci and LieuxTournage location photos separately from ownership of each film frame.
 
 ## Typography
 
@@ -44,7 +53,7 @@ Coastlines come from [Natural Earth](https://www.naturalearthdata.com/about/term
 
 [DM Sans](public/fonts/dm-sans-OFL.txt) and [Caveat](public/fonts/caveat-OFL.txt) are distributed with their SIL Open Font Licenses.
 
-## Location photography
+## Bundled location photos
 
 The location photos are separate from the movie frames. Each entry in the [Amsterdam](data-credits/guides.json), [Asia](data-credits/asia-photos.json), [world A](data-credits/world-a.json), and [world B](data-credits/world-b.json) manifests credits the photographer, links the original file page with its title, and identifies the applicable license or public-domain status. Follow the source link for the original resolution and full attribution. Each photo remains under its individual terms, including the corresponding ShareAlike terms where applicable.
 

@@ -1,6 +1,6 @@
 # Movie Scenes IRL
 
-Spin the globe, find a filming location and line up your own photo with the shot. The atlas covers **500 films in 65 countries and territories**, from the rooftop in *The Hangover Part II* to the tea hills that stood in for Mayapore in *Indiana Jones and the Temple of Doom*.
+Spin the globe, find a filming location and line up your own photo with the shot. The atlas covers **1,000 films in 70 countries and territories**, from the rooftop in *The Hangover Part II* to the tea hills that stood in for Mayapore in *Indiana Jones and the Temple of Doom*.
 
 ![Tears of Steel beside a present-day photograph of the Amsterdam canal, with two alignment points and framing instructions](docs/screenshots/amsterdam.png)
 
@@ -37,20 +37,28 @@ Spin the globe, find a filming location and line up your own photo with the shot
 
 ## What the catalog contains
 
-Every entry has a location, a description of the moment, an original reading of the shot and a tip on framing it. All 500 include sourced cinematography and production credits. These identify the filmmakers and selected companies. They do not establish current copyright ownership. **Pins are starting points.** Exact camera positions have not been verified in the field. Check access and current photography rules before traveling. Some sets have disappeared.
+Every entry has a location, a description of the moment, an original reading of the shot and a tip on framing it. All 1,000 include sourced cinematography and production credits. These identify the filmmakers and selected companies. They do not establish current copyright ownership. **Pins are starting points.** Exact camera positions have not been verified in the field. Check access and current photography rules before traveling. Some sets have disappeared.
 
 | Reference | Coverage |
 | --- | --- |
-| Film images | All 500 guides identify a **Film frame** through an archive, shot comparison or film excerpt. [See the evidence for four recent matches](docs/frame-research.md). One linked YouTube preview is excluded from alignment. |
-| Location photos | 95 guides use bundled photos and 405 load photos from their publishers. A few films share a view of the same landmark. The three **Area photo** captions identify broader views. Photos may show a different angle, date or part of the site. |
-| Timing | 273 guides have a sourced scene cue or frame time. A cue can refer to a sequence, and release cuts can differ. |
+| Film images | All 1,000 guides identify a **Film frame** through an archive, shot comparison or film excerpt. [See the evidence for four recent matches](docs/frame-research.md). One linked YouTube preview is excluded from alignment. |
+| Location photos | 95 guides use bundled photos and 905 load photos from their publishers. A few films share a view of the same landmark. The three **Area photo** captions identify broader views. Photos may show a different angle, date or part of the site. |
+| Timing | 563 guides have a sourced scene cue or frame time. A cue can refer to a sequence, and release cuts can differ. |
 | More comparisons | Every guide links to the image sources. 77 also include a `shot` link, sometimes to a different moment at the same venue. |
 
-The *Tears of Steel* frame at 00:00:40 is bundled under CC BY 3.0. The other 499 film images load over the network from [credited publishers](ATTRIBUTION.md#references-served-by-other-sites). Third-party URLs can change. If a film image fails, use the source link or choose a reference from your device. A failed location photo falls back to a regional map.
+The *Tears of Steel* frame at 00:00:40 is bundled under CC BY 3.0. The other 999 film images load over the network from [credited publishers](ATTRIBUTION.md#references-served-by-other-sites). Third-party URLs can change. If a film image fails, use the source link or choose a reference from your device. A failed location photo falls back to a regional map.
+
+### Finding films from the IMDb Top 250
+
+The catalog includes **108 of 250** titles from the [December 17, 2026 snapshot](https://movies.rankhistory.fyi/250/history/2026/12/17), up from 70 in the first 500. We matched by IMDb title ID so translations count once and remakes stay separate. The chart changes over time. [Read the selection notes](docs/frame-research.md#choosing-the-next-500).
+
+Try the [steps in Parasite](data/extstreet/parasite-2019.json), [the ferry in Jaws](data/extstreet/jaws-1975.json) or [the hotel in No Country for Old Men](data/extstreet/no-country-for-old-men-2007.json).
 
 ## Copyright and takedowns
 
-Movie Scenes IRL is free and ad-free. The globe, index and saved list show locations. A guide displays one film reference at up to 720 pixels wide. The comparison tool reuses that image. The browser may receive a larger file from its publisher. The app offers no standalone film download.
+Movie Scenes IRL is free and ad-free. The globe, index and saved list show locations. A guide displays one film reference at up to 720 pixels wide. The comparison tool can reuse the image unless it is a linked excerpt preview. The browser may receive a larger file from its publisher. The app offers no standalone film download.
+
+Run `npm run rights` to review the two images in each guide separately. At 1,000 films, one frame has a recorded license and 999 require an individual assessment for the intended use. Of the location photos, 961 have links to terms or public domain designations and 39 need further review. See [how to interpret the report](COPYRIGHT.md#audit-a-release).
 
 [Report a rights concern](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=copyright.yml) or use the link in a guide to include its ID. GitHub requires repository access. The [policy](COPYRIGHT.md) explains removal requests and provides an alternative for viewers without access.
 
@@ -108,9 +116,10 @@ The browser tests use local image fixtures so they can run independently of publ
 
 ```sh
 npm run check:pairs -- --list-stills
+npm run check:pairs -- parasite-2019 jaws-1975
 ```
 
-Chromium visits every guide, checks the image requests, rendered reference dimensions and commentary, and decodes the location photo. It verifies that withheld images stay absent. The report includes every still awaiting confirmation as a frame. Review the linked source and visible landmarks by hand before promoting a still.
+The first command checks every guide. The second checks two scene IDs. Chromium checks image requests, rendered dimensions and commentary, then decodes the location photo. It verifies that withheld images stay absent. The report includes every still awaiting confirmation as a frame. Review the linked source and visible landmarks by hand before promoting a still.
 
 To refresh the five README images, run `npm run preview` after building, then `npm run screenshots` in a second terminal. Update [image credits](docs/screenshots/README.md) if the featured scenes change.
 

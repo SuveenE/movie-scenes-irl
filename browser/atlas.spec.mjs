@@ -213,14 +213,18 @@ test('a linked preview opens its excerpt and stays out of the camera', async ({p
   await expect(page.getByText(/Choose a still you have permission/)).toBeVisible()
 })
 
-test('a published still stays labeled when used for alignment', async ({page}) => {
-  const entry = catalog.find(s => s.still?.kind === 'still' && !s.filesOnly)
-  test.skip(!entry, 'There are no unconfirmed stills for alignment')
-  await page.goto('/#scene/' + entry.id)
-  await expect(page.getByText('Film still', {exact: true})).toBeVisible()
-  await expect(page.getByText(/exact frame in the released film is unconfirmed/)).toBeVisible()
-  await page.getByText('Match the shot').click()
-  await expect(page.locator('.capture-film')).toHaveAccessibleName(/Film still/)
+test('each available reference type keeps its label during alignment', async ({page}) => {
+  const eligible = catalog.filter(s => s.still && !s.filesOnly && !s.still.linkedPreview)
+  const examples = new Map(eligible.map(s => [s.still.kind, s]))
+  expect(examples.size).toBeGreaterThan(0)
+  for (const [kind, entry] of examples) {
+    const label = kind === 'frame' ? 'Film frame' : 'Film still'
+    await page.goto('/#scene/' + entry.id)
+    await expect(page.locator('.pair-film[aria-busy=false] .pair-label')).toHaveText(label)
+    await expect(page.getByText(/exact frame in the released film is unconfirmed/)).toHaveCount(kind === 'still' ? 1 : 0)
+    await page.getByText('Match the shot').click()
+    await expect(page.locator('.capture-film')).toHaveAccessibleName(new RegExp(label))
+  }
 })
 
 test('a failed remote frame offers its source and a private replacement', async ({page}) => {

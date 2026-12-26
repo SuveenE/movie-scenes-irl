@@ -54,6 +54,8 @@ For the film, supply `kind` as well.
 - Use `still` for a published image of the scene when you cannot confirm that exact frame in the film. A studio can photograph the same moment from another angle.
 - Skip posters, unrelated backdrops, fan art, trailer thumbnails, composites and generated images. Check the visible landmarks and the staging against the guide.
 
+For a linked excerpt preview, confirm that the picture actually occurs in the scene, cite the timestamp in the excerpt and set `linkedPreview` to `true` on `still`. The source link should open the clip at that moment. Leave `cue` out unless there is a separately documented timing within the movie. Review the provider’s terms before choosing this format.
+
 Use stable URLs from hosts that allow the intended display. Skip links that require sessions, expiring signatures or modified request headers. If the host blocks embedding, keep the page link in `shot` and look for a different permitted source. Do not work around host restrictions.
 
 After `npm run check`, run `npm run preview`. In a second terminal, run `npx playwright install chromium` once and `npm run check:pairs -- --list-stills`. The live check loads both images for each guide and lists references still awaiting frame-level confirmation. It contacts the publishers and checks availability. Review image identity and reuse terms separately.

@@ -15,3 +15,18 @@ The times here are offsets in linked excerpts. We have no verified feature timin
 2. [Send a correction](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=scene.yml) with the source page, the edition and known time, and two visible details that make the match clear. A link and description are enough. Keep private copies and restricted material off GitHub.
 3. In a PR, update the matching key in [data-stills.json](../data-stills.json), set `kind` to `frame` once supported and keep the source page visible in the guide. If you pick another shot, review the caption, location, hint and cue together. Follow the [media review process](../CONTRIBUTING.md#adding-a-linked-comparison).
 4. Rebuild and check the comparison in a browser. Remove the row and update the README counts when the change lands.
+
+## Choosing the next 500
+
+The first 500 covered 70 of the titles in the [December 17, 2026 chart snapshot](https://movies.rankhistory.fyi/250/history/2026/12/17). The next 500 added 38 distinct matches. The snapshot is a historical third-party record of the IMDb Top 250. We used it to prioritize research. The site has no live ranking feed.
+
+For each candidate we needed a published shot, evidence connecting it to a real location, a separate photograph of the place, and sources for the filmmakers. A film can qualify with an approximate viewpoint if the guide explains the limitation. For example, [Memento](../data/extstreet/memento-2000.json) uses a nearby street photograph, and [Return of the Jedi](../data/moviemaps/star-wars-episode-vi-return-of-the-jedi-1983.json) explains how a forest background was combined with the riders.
+
+To compare an updated shortlist, put one IMDb title ID per line in a local text file you have the right to use. A list of 250 distinct IDs gives a denominator of 250. Keep the file outside version control.
+
+```sh
+npm run catalog
+node tools/coverage.mjs .cache/shortlist.txt
+```
+
+The first line gives the count. The remaining lines list missing IDs. Multiple guides or translated titles for the same film count once. A withheld image or an unconfirmed still does not count as a frame. Check each remaining film against a shot source and inspect the location view before adding it. A city in the story can be thousands of miles from the shooting location.
