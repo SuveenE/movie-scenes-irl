@@ -3,8 +3,9 @@ import { ArrowLeft, ArrowRight, Crosshair, Minus, Plus, X } from 'lucide-react'
 import { search } from '../catalog'
 import { location, region } from './discovery'
 import type { Scene } from '../catalog'
-import { centered, cluster, globeProjection, renderMap } from './map'
-import type { Pin, View } from './map'
+import { centered, cluster, globeProjection, renderMap, zoomAt } from './map'
+import type { Pin } from './map'
+import { useGlobeGestures } from './useGlobeGestures'
 import './globe.css'
 
 interface Props {
@@ -35,10 +36,9 @@ function PinTip({ pin, size }: { pin: Pin; size: number }) {
 
 export default function Globe({ scenes, selected, choose }: Props) {
   const surface = useRef<HTMLCanvasElement>(null)
-  const drag = useRef<{ id: number; x: number; y: number; base: View } | null>(null)
-  const [turned, turn] = useState(false)
   const [size, setSize] = useState(0)
   const [view, update] = useState(() => centered(selected))
+  const { turned, pointers, bindings } = useGlobeGestures(size, view, update)
   const [hover, setHover] = useState<Pin | null>(null)
   const [group, show] = useState<Pin | null>(null)
   const picker = useRef<HTMLDialogElement>(null)
@@ -77,38 +77,16 @@ export default function Globe({ scenes, selected, choose }: Props) {
   }, [tip])
 
   const spin = (angle: number) => update(v => ({ ...v, lon: v.lon + angle / v.zoom }))
-  const zoom = (factor: number) => update(v => ({ ...v, zoom: Math.max(1, Math.min(8, v.zoom * factor)) }))
+  const zoom = (factor: number) => update(v => zoomAt(v, size, factor))
 
   return <div className="atlas-map">
-    <div className="globe"
-      onPointerDown={e => {
-        if (!e.isPrimary || e.button !== 0) return
-        setHover(null)
-        drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY, base: view }
-      }}
-      onPointerMove={e => {
-        if (drag.current?.id !== e.pointerId) return
-        const { x, y, base } = drag.current
-        const dx = e.clientX - x
-        const dy = e.clientY - y
-        // Keep small movements as taps. Capture on the globe once a pin starts moving.
-        if (!e.currentTarget.hasPointerCapture(e.pointerId)) {
-          if (Math.hypot(dx, dy) < 5) return
-          e.currentTarget.setPointerCapture(e.pointerId)
-          turn(true)
-        }
-        const sensitivity = 150 / (size * base.zoom)
-        update({ ...base, lon: base.lon - dx * sensitivity, lat: Math.max(-89, Math.min(89, base.lat + dy * sensitivity)) })
-      }}
-      onPointerUp={e => { if (drag.current?.id === e.pointerId) drag.current = null }}
-      onPointerCancel={() => { drag.current = null }}
-      onPointerLeave={e => { if (!e.currentTarget.hasPointerCapture(e.pointerId)) drag.current = null }}>
+    <div className="globe" {...bindings} onPointerDownCapture={() => setHover(null)}>
       {!turned && <div aria-hidden="true" className="turn-note">Drag to spin
         <svg width="64" height="40" viewBox="0 0 64 40" fill="none" stroke="currentColor" strokeWidth="1.45" strokeLinecap="round">
           <path d="M5 36Q12 10 49 10 M43 4 Q49 9 55 10 L46 16" />
         </svg>
       </div>}
-      <canvas ref={surface} aria-label="World map. Drag to turn or use the controls below." />
+      <canvas ref={surface} aria-label="World map. Drag to turn, pinch to zoom or use the controls below." />
       {pins.map(pin => {
         const scene = pin.items[0]
         const active = scene.id === selected.id
@@ -116,9 +94,9 @@ export default function Globe({ scenes, selected, choose }: Props) {
         const { title, detail } = describePin(pin.items)
         return <button key={scene.id} className={`map-pin${active ? ' selected' : ''}`}
           aria-label={title + ', ' + detail} style={{ left: pin.x, top: pin.y }}
-          onPointerEnter={e => { if (e.pointerType !== 'touch' && !drag.current) setHover(pin) }}
+          onPointerEnter={e => { if (e.pointerType !== 'touch' && !pointers.current.size) setHover(pin) }}
           onPointerLeave={() => setHover(null)}
-          onFocus={() => { if (!drag.current) setHover(pin) }}
+          onFocus={() => { if (!pointers.current.size) setHover(pin) }}
           onBlur={() => setHover(null)}
           onClick={() => count > 1 ? show(pin) : choose(scene)}>
           <span className={count > 1 ? 'pin-count' : 'pin-dot'}>{count > 1 ? count : null}</span>
