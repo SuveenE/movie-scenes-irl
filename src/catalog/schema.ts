@@ -2,6 +2,7 @@ import { z } from 'zod'
 
 const text = z.string().trim().min(1)
 const url = z.url({ protocol: /^https$/ })
+const ease = z.number().int().min(1).max(5)
 const unit = z.number().min(0).max(1)
 const frame = z.strictObject({
   file: z.string().regex(/^[a-z0-9-]+\.webp$/),
@@ -45,6 +46,7 @@ export const sceneSchema = z.strictObject({
   filesOnly: z.boolean().optional(),
   imdb: z.string().regex(/^tt\d+$/).optional(),
   metatake: text.optional(),
+  ease: ease.optional(),
   recreation: z.strictObject({
     title: text,
     source: url,
@@ -86,6 +88,7 @@ export const catalogEntrySchema = sceneSchema.extend({
   still: filmImage.optional(),
   placeView: remotePhoto.optional(),
 })
+export const easeRatings = z.record(sceneSchema.shape.id, ease)
 export type Scene = z.infer<typeof catalogEntrySchema> & {
   photo?: z.infer<typeof photoSchema>
   withheld?: ('film' | 'location')[]

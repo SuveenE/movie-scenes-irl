@@ -12,8 +12,21 @@ For a ready-to-review file, select **Add a scene** in the site footer. Enter the
 
 1. Save the downloaded file under `data/community/`. You can also copy [an existing scene](data/asia/crazy-rich-asians.json) and edit it. Remove values that do not apply to the new scene.
 2. Give the scene a unique lowercase ID and matching filename, such as `film-year-place.json`. Use one file per shot. A second shot in the same movie can have a different ID.
-3. Run `npm ci` with Node 22.18 or newer and `npm run check`. Run `npm start` to inspect the local build. Restart after changing the JSON so the catalog regenerates.
-4. Open the index and search for the scene. Check its link, coordinates, map position, directions and sources on a narrow screen. Only commit the scene, any approved assets and their credits. The generated index stays out of Git.
+3. Include an `ease` integer from 1 through 5 in the JSON. The form fills it in for you. For existing guides rated in [data-ease.json](data-ease.json), edit their entry there and avoid duplicating the score. Estimate how easily a visitor with a phone can reproduce this shot on location. Use the scale below.
+4. Run `npm ci` with Node 22.18 or newer and `npm run check`. Run `npm start` to inspect the local build. Restart after changing the JSON so the catalog regenerates.
+5. Open the index and search for the scene. Check its link, coordinates, map position, directions and sources on a narrow screen. Commit the scene, its rating, any approved assets and their credits. The generated index stays out of Git.
+
+## Rate the shot
+
+| Ease | What the visitor needs |
+| --- | --- |
+| 5 | A phone and a simple pose or view in a public place. |
+| 4 | Straightforward framing with a friend or a short wait for a clear view. |
+| 3 | A ticket, specific timing, permission, props or several people. |
+| 2 | A difficult angle, remote site, limited access or substantial adaptation. |
+| 1 | The original on-site setup is unavailable or unsafe. Explain a safe alternative. |
+
+For a documented fan recreation, add a `recreation` object with a short `title` and an HTTPS `source` describing the visitor example. Put the pose and camera steps in `hint` and restrictions in `caution`. Add an optional `rules` link for the venue. To point to a specific pose in an excerpt, supply both `clip` and its `offset` in m:ss. A film timestamp belongs in a separate `cue`. See the [Bangkok example](data/asia/the-hangover-part-ii.json). Link to fan work and leave personal photos out of the repository.
 
 ## What to record
 

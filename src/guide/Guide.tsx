@@ -1,6 +1,7 @@
 import { useCallback, useState } from 'react'
-import { ArrowLeft, ArrowUpRight, Camera, Check, Copy, MapPin } from 'lucide-react'
+import { ArrowLeft, ArrowUpRight, Camera, Check, CircleCheck, Copy, MapPin } from 'lucide-react'
 import { globeLink, newScene, region } from '../atlas/discovery'
+import { Ease } from '../atlas/Ease'
 import { BookmarkButton } from '../atlas/Explore'
 import type { Selection } from '../atlas/Explore'
 import { coordinates, filmLabel } from '../atlas/Media'
@@ -48,9 +49,9 @@ function Sources({ scene }: {scene: Scene}) {
   </div>
 }
 
-export function Guide(props: Selection) {
+export function Guide(props: Selection & { completed: boolean; toggleDone: () => void }) {
   const { scene } = props
-  const { frame } = scene
+  const { frame, recreation } = scene
   const [failed, fail] = useState(false)
   const [reference, setReference] = useState<HTMLCanvasElement>()
   const onFail = useCallback(() => fail(true), [])
@@ -65,8 +66,24 @@ export function Guide(props: Selection) {
       <CopyLink />
       <BookmarkButton {...props} />
     </div>
-    <h1>{scene.film} <span className="year">{scene.year}</span></h1>
-    <p className="address"><MapPin /> {scene.place} · {region(scene)}</p>
+    <div className="guide-heading">
+      <div>
+        <h1>{scene.film} <span className="year">{scene.year}</span></h1>
+        <p className="address"><MapPin /> {scene.place} · {region(scene)}</p>
+      </div>
+      <div className="guide-actions">
+        <a className="action" href={mapLink} target="_blank" rel="noreferrer">Open in Google Maps <ArrowUpRight /></a>
+        <button aria-pressed={props.completed} onClick={props.toggleDone}>
+          <CircleCheck /> {props.completed ? 'Recreated' : 'Mark as recreated'}
+        </button>
+      </div>
+    </div>
+    <div className="shot-meta">
+      <Ease scene={scene} />
+      {recreation?.clip
+        ? <a href={recreation.clip} target="_blank" rel="noreferrer">Watch the pose at {recreation.offset} in the clip <ArrowUpRight /></a>
+        : recreation && <a href="#index?popular=1">Popular reshoots <ArrowUpRight /></a>}
+    </div>
     <Pair scene={scene} focused={focused} focus={focus} failed={failed} onFail={onFail} reference={reference} onReady={setReference} />
     <div className="spread">
       <section className="direction">
@@ -82,9 +99,14 @@ export function Guide(props: Selection) {
         </a>}
         {scene.credits && <FilmCredits credits={scene.credits} />}
       </section>
-      <section className="direction">
-        <h3>How to frame it</h3>
+      <section className="direction pose">
+        <h3>{recreation?.title ?? 'How to frame it'}</h3>
         <p>{scene.hint ?? 'Choose a frame from the film. Start with a fixed point in the background and line up the horizon before placing your subject.'}</p>
+        {recreation && <div className="pose-sources">
+          <a href={recreation.source} target="_blank" rel="noreferrer">Why fans visit <ArrowUpRight /></a>
+          {recreation.rules && <a href={recreation.rules} target="_blank" rel="noreferrer">Venue rules <ArrowUpRight /></a>}
+        </div>}
+        {scene.caution && <p className="access-note">{scene.caution}</p>}
         {frame && <div className="instructions">
           {frame.anchors.map((a, i) => <button key={i} aria-pressed={focused === i} onClick={() => focus(i)}>
             <span>{i + 1}</span>
@@ -101,11 +123,9 @@ export function Guide(props: Selection) {
       <div>
         <h3>Finding the spot</h3>
         <p>Use the pin as a starting point. The exact camera position is unverified.</p>
-        {scene.caution && <p>{scene.caution}</p>}
       </div>
       <div>
         <span>{coordinates(scene)}</span>
-        <a href={mapLink} target="_blank" rel="noreferrer">Open in Google Maps <ArrowUpRight /></a>
       </div>
     </section>
     <Sources scene={scene} />

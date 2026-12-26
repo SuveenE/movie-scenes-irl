@@ -26,6 +26,6 @@
   .atlas-map { max-width: min(75vw, 33svh, 400px); }
   .map-controls { margin-top: 0; }
   .turn-note { display: none; }
-  .callout { font-size: 19px; max-width: 123px; white-space: normal; overflow-wrap: anywhere; }
+  .callout { font-size: 19px; width: max-content; max-width: min(123px, 35vw); white-space: normal; overflow-wrap: break-word; }
   .pin-count { width: 22px; height: 22px; font-size: 12px; }
 }

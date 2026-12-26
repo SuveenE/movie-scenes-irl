@@ -1,7 +1,7 @@
 import { checkCommentary } from './editorial.mjs'
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { catalogEntrySchema, photoSchema, sceneSchema, withRemoteImages } from '../src/catalog/schema.ts'
+import { easeRatings, catalogEntrySchema, photoSchema, sceneSchema, withRemoteImages } from '../src/catalog/schema.ts'
 
 const sample = {
   id: 'example', film: 'Test film', year: 2000, place: 'Bridge', city: 'Town', country: 'Example',
@@ -112,4 +112,12 @@ test('film references need distinct analysis, credit sources and separate browsi
   for (const change of [{ production: [] }, { sources: [] }, { cinematography: [' '] }, { sources: ['http://example.com'] }]) {
     assert.throws(() => catalogEntrySchema.parse({ ...good, credits: { ...good.credits, ...change } }))
   }
+})
+
+test('recreation scores have five levels and clips carry excerpt offsets', () => {
+  for (const value of [0, 6, 2.5, '4']) assert.equal(easeRatings.safeParse({ example: value }).success, false)
+  assert.equal(easeRatings.safeParse({ example: 5 }).success, true)
+  const recreation = { source: sample.source, title: 'By the rail', clip: sample.source }
+  assert.equal(sceneSchema.safeParse({ ...sample, recreation }).success, false)
+  assert.equal(sceneSchema.safeParse({ ...sample, recreation: { ...recreation, offset: '0:12' } }).success, true)
 })

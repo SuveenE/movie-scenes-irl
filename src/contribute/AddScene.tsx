@@ -4,6 +4,7 @@ import { ArrowUpRight, Download, Pencil } from 'lucide-react'
 import { scenes } from '../catalog'
 import type { Scene } from '../catalog'
 import { sceneSchema } from '../catalog/schema'
+import { Ease } from '../atlas/Ease'
 import { github, newScene, location } from '../atlas/discovery'
 import './form.css'
 
@@ -22,6 +23,7 @@ export function AddScene() {
     const result = sceneSchema.safeParse({
       id, film: read('film'), year: Number(read('year')), place: read('place'),
       city: read('city'), country: read('country'), lat: Number(read('lat')), lon: Number(read('lon')),
+      ease: Number(read('ease')),
       scene: read('scene'), description: read('description'), source: read('source'),
       hint: read('hint') || undefined, caution: read('caution') || undefined, shot: read('shot') || undefined,
     })
@@ -50,6 +52,16 @@ export function AddScene() {
         <label>Latitude<input name="lat" type="number" min={-90} max={90} step="any" required /></label>
         <label>Longitude<input name="lon" type="number" min={-180} max={180} step="any" required /></label>
         <label className="wide">Scene title<input name="scene" required /></label>
+        <label className="wide">Ease of recreation
+          <select name="ease" required defaultValue="">
+            <option value="" disabled>Choose a score</option>
+            <option value="5">5 — Very easy with a phone</option>
+            <option value="4">4 — A friend or a short wait</option>
+            <option value="3">3 — Plan timing, tickets or props</option>
+            <option value="2">2 — Difficult or approximate</option>
+            <option value="1">1 — Unavailable on site</option>
+          </select>
+        </label>
         <label className="wide">What happens here?<textarea name="description" rows={3} required /></label>
         <label className="wide">Location source<input name="source" type="url" placeholder="https://" required /></label>
         <label className="wide">Scene comparison link (optional)<input name="shot" type="url" placeholder="https://" /></label>
@@ -63,6 +75,7 @@ export function AddScene() {
       <button onClick={() => setDraft(undefined)}><Pencil /> Edit details</button>
       <h2>{draft.film} <span className="year">{draft.year}</span></h2>
       <p>{location(draft)}</p>
+      <Ease scene={draft} />
       <h3>{draft.scene}</h3>
       <p>{draft.description}</p>
       {draft.hint && <p>{draft.hint}</p>}

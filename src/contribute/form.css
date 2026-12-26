@@ -4,7 +4,7 @@
 .fields { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; padding-block: 18px 28px; }
 .fields label { display: grid; gap: 6px; font-size: 14px; font-weight: 550; }
 .fields .wide { grid-column: 1/-1; }
-.fields input, .fields textarea { display: block; width: 100%; min-width: 0; font: 400 16px/1.5 var(--sans); color: var(--ink); background: #fff; border: 1px solid #c4c6c6; padding: 10px 12px; border-radius: 4px; }
+.fields input, .fields textarea, .fields select { display: block; width: 100%; min-width: 0; font: 400 16px/1.5 var(--sans); color: var(--ink); background: #fff; border: 1px solid #c4c6c6; padding: 10px 12px; border-radius: 4px; }
 .fields textarea { resize: vertical; }
 .contribute [role=alert] { color: var(--accent); margin-bottom: 14px; }
 .draft { display: grid; gap: 14px; padding: 24px 0; border-top: 1px solid var(--rule); overflow-wrap: anywhere; }

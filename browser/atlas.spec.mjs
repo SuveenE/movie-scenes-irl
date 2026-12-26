@@ -165,7 +165,9 @@ test('the contributor form downloads a valid scene and preserves edits', async (
     source: 'https://example.org/location',
   }
   for (const [name, value] of Object.entries(values)) await page.locator(`[name="${name}"]`).fill(value)
+  await page.getByLabel('Ease of recreation').selectOption('4')
   await page.getByText('Preview scene').click()
+  await expect(page.locator('.draft .ease')).toContainText('Ease 4/5')
   await page.getByText('Edit details').click()
   await expect(page.getByLabel('Filming location')).toHaveValue(values.place)
   await page.getByText('Preview scene').click()
@@ -174,7 +176,7 @@ test('the contributor form downloads a valid scene and preserves edits', async (
   const file = await pending
   expect(file.suggestedFilename()).toBe('test-film-2009-public-square.json')
   const draft = JSON.parse(readFileSync(await file.path(), 'utf8'))
-  expect(draft).toMatchObject({...values, year:2009, lat:1.23, lon:103.8, id:'test-film-2009-public-square'})
+  expect(draft).toMatchObject({...values, ease:4, year:2009, lat:1.23, lon:103.8, id:'test-film-2009-public-square'})
 })
 
 test('frame-only search filters out stills and preserves the selection in the URL', async ({page}) => {
@@ -299,4 +301,39 @@ test('rights reports carry the scene and no private URL or image', async ({page}
   await page.getByRole('link', {name:'Copyright & takedowns'}).click()
   await expect(link).toHaveAttribute('href', /new\?template=copyright.yml$/)
   await expect(page.getByRole('link', {name:'Scene index'})).toBeVisible()
+})
+
+test('a visitor can find a popular pose and keep a local record independently of bookmarks', async ({ page }) => {
+  await page.setViewportSize({width: 390, height: 850})
+  await page.goto('/')
+  const label = page.locator('.map-pin.selected .callout')
+  await expect(label).toHaveText('Philadelphia')
+  expect((await label.boundingBox()).height).toBeLessThan(60)
+  await page.getByRole('link', {name:'Popular reshoots'}).click()
+  await expect(page.getByRole('listitem')).toHaveCount(catalog.filter(s => s.recreation).length)
+  await page.getByRole('textbox').fill('phone call')
+  await expect(page.getByRole('listitem')).toHaveCount(1)
+  await page.getByRole('link', {name:/The Hangover Part II/}).click()
+  await expect(page.getByRole('link', {name:'Open in Google Maps'})).toBeInViewport()
+  await expect(page.getByText('Watch the pose at 0:12 in the clip')).toHaveAttribute('href', /^https:\/\/clip\.cafe\//)
+  await expect(page.locator('.shot-meta')).toContainText('Ease 2/5')
+  await page.getByRole('button', {name:'Mark as recreated'}).click()
+  await page.reload()
+  await expect(page.getByRole('button', {name:'Recreated'})).toHaveAttribute('aria-pressed','true')
+  await page.getByRole('link', {name:/Saved/}).first().click()
+  await expect(page.locator('.scene-cards li')).toHaveCount(1)
+  await expect(page.getByRole('link', {name:'Saved 0'})).toBeVisible()
+  await page.getByText('The Hangover Part II').click()
+  await page.getByRole('button', {name:'Recreated'}).click()
+  await page.goBack()
+  await expect(page.locator('.scene-cards li')).toHaveCount(0)
+})
+
+test('collection storage failures leave the current visit usable', async ({ page }) => {
+  await page.addInitScript(() => { Storage.prototype.setItem = () => { throw new Error('Blocked') } })
+  await page.goto('/#scene/rocky-1976')
+  await page.getByRole('button', {name:'Mark as recreated'}).click()
+  await expect(page.getByText(/Storage unavailable/)).toBeVisible()
+  await page.getByRole('link', {name:/Saved/}).first().click()
+  await expect(page.locator('.scene-cards li')).toContainText('Rocky')
 })
