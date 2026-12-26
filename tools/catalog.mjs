@@ -6,6 +6,7 @@ import { checkCommentary } from './editorial.mjs'
 import { photoSchema, catalogEntrySchema, withRemoteImages } from '../src/catalog/schema.ts'
 
 const seen = new Set()
+const films = new Map()
 const photos = new Map()
 for (const manifest of readdirSync('data-credits').filter(f => f.endsWith('.json'))) {
   const records = JSON.parse(readFileSync(join('data-credits', manifest), 'utf8'))
@@ -30,6 +31,13 @@ const entries = files.map(file => {
     throw new Error(`${file}: the ID must be unique and match the filename`)
   }
   seen.add(entry.id)
+  if (entry.imdb) {
+    const previous = films.get(entry.imdb)
+    if (previous && (previous.film !== entry.film || previous.year !== entry.year)) {
+      throw new Error(`${file}: film title or year disagrees with ${previous.id} for ${entry.imdb}`)
+    }
+    films.set(entry.imdb, entry)
+  }
   if (entry.frame) {
     const bytes = readFileSync(join('public/frames', entry.frame.file))
     const digest = createHash('sha256').update(bytes).digest('hex')
@@ -50,5 +58,7 @@ const joined = withRemoteImages(entries, readManifest('data-stills.json'), readM
 checkCommentary(joined)
 const catalog = applyHolds(joined, JSON.parse(readFileSync('data-holds.json', 'utf8')))
 const distinct = key => new Set(catalog.map(key)).size
+const frames = catalog.filter(s => s.frame || s.still?.kind === 'frame').length
+const stills = catalog.filter(s => s.still?.kind === 'still').length
 writeFileSync('src/catalog/generated.json', JSON.stringify(catalog))
-console.log(`${catalog.length} scenes, ${distinct(s => s.film.toLowerCase() + '|' + s.year)} films, ${distinct(s => s.country)} countries, ${catalog.filter(s => s.analysis && s.credits).length} with commentary and credits, ${catalog.filter(s => s.frame).length} local frames, ${catalog.filter(s => s.still).length} remote stills, ${photos.size} local photos, ${catalog.filter(s => s.placeView).length} remote views, ${catalog.filter(s => s.shot).length} scene links, ${catalog.filter(s => s.frame?.time || s.cue).length} with timings`)
+if (!process.argv.includes('--quiet')) console.log(`${catalog.length} scenes, ${distinct(s => s.film.toLowerCase() + '|' + s.year)} films, ${distinct(s => s.country)} countries, ${catalog.filter(s => s.analysis && s.credits).length} with commentary and credits, ${frames} frames, ${stills} unconfirmed stills, ${photos.size} local photos, ${catalog.filter(s => s.placeView).length} remote views, ${catalog.filter(s => s.shot).length} scene links, ${catalog.filter(s => s.frame?.time || s.cue).length} with timings`)

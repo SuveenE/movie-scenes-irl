@@ -35,7 +35,9 @@
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Point_Dume_Climbing.JPG/960px-Point_Dume_Climbing.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Point_Dume_Climbing.JPG",
     "credit": "OMCV · Public domain",
-    "alt": "Point Dume & Westward Beach in United States."
+    "alt": "Point Dume & Westward Beach in United States.",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
   "imdb": "tt0063442"
 }
