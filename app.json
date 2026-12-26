@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "Movie Scenes IRL",
+    "slug": "movie-scenes-irl",
+    "platforms": ["web"],
+    "web": { "bundler": "metro", "output": "single" }
+  }
+}
