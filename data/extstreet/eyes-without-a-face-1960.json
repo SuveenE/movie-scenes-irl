@@ -1,0 +1,51 @@
+{
+  "id": "eyes-without-a-face-1960",
+  "film": "Eyes Without a Face",
+  "year": 1960,
+  "imdb": "tt0053459",
+  "credits": {
+    "cinematography": [
+      "Eugen Schüfftan"
+    ],
+    "production": [
+      "Champs-Élysées Productions",
+      "Lux Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eyes_Without_a_Face_(film)"
+    ]
+  },
+  "source": "https://www.extstreet.com/Eyes_Without_a_Face.html",
+  "city": "Paris",
+  "country": "France",
+  "place": "Théâtre des Champs-Élysées",
+  "lat": 48.865833,
+  "lon": 2.303056,
+  "scene": "The queue on Avenue Montaigne",
+  "description": "A queue turns towards a recessed entrance beneath a bright rectangular canopy at the theatre.",
+  "analysis": "The edge of the canopy leans towards the doorway. The man in the dark suit on the right faces back against the flow of coats.",
+  "hint": "On Avenue Montaigne, face the entrance from a few steps to one side. Put a friend near the right edge looking back. Keep the overhang in the top third and crop out the upper floors. Try monochrome.",
+  "ease": 4,
+  "angle": "different",
+  "cue": {
+    "time": "00:28:47",
+    "source": "https://www.extstreet.com/Eyes_Without_a_Face.html"
+  },
+  "caution": "Choose a quiet time outside performances and keep clear of arriving patrons.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/1461216366711085465669108908369550936.jpg",
+    "source": "https://www.extstreet.com/Eyes_Without_a_Face.html",
+    "credit": "Eyes Without a Face (1960) · Ext.Street",
+    "kind": "frame",
+    "alt": "A queue turns towards a recessed entrance beneath a bright rectangular canopy at the theatre."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Th%C3%A9%C3%A2tre_des_Champs-%C3%89lys%C3%A9es%2C_21_April_2013.jpg/960px-Th%C3%A9%C3%A2tre_des_Champs-%C3%89lys%C3%A9es%2C_21_April_2013.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_des_Champs-%C3%89lys%C3%A9es,_21_April_2013.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Coldcreation · Wikimedia Commons",
+    "alt": "The theatre’s pale stone façade and reliefs above the entrance.",
+    "note": "The film goes in close to the canopy. The photo shows the whole frontage."
+  }
+}

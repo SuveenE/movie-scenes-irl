@@ -1,0 +1,50 @@
+{
+  "id": "fame-1980",
+  "film": "Fame",
+  "year": 1980,
+  "imdb": "tt0080716",
+  "credits": {
+    "cinematography": [
+      "Michael Seresin"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fame_(1980_film)"
+    ]
+  },
+  "source": "https://www.extstreet.com/Fame.html",
+  "city": "New York City",
+  "country": "United States",
+  "place": "Times Square",
+  "lat": 40.7575,
+  "lon": -73.9858,
+  "scene": "A conversation in Times Square",
+  "description": "Doris and Montgomery walk shoulder to shoulder beneath the signs, their heads turned towards one another.",
+  "analysis": "The advertising crowds the background with small blocks of colour. The narrow gap between the two faces keeps the conversation legible.",
+  "hint": "Choose an open pedestrian plaza. Stand back and zoom slightly to bring the signs closer to your friends. Have them walk side by side, turn to each other and keep their hands near waist level.",
+  "ease": 4,
+  "angle": "context",
+  "cue": {
+    "time": "00:59:04",
+    "source": "https://www.extstreet.com/Fame.html"
+  },
+  "caution": "Stay in the pedestrian area and avoid blocking crossings.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/62470814941550.jpg",
+    "source": "https://www.extstreet.com/Fame.html",
+    "credit": "Fame (1980) · Ext.Street",
+    "kind": "frame",
+    "alt": "Doris and Montgomery walk shoulder to shoulder beneath the signs, their heads turned towards one another."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/New_york_times_square-terabass.jpg/960px-New_york_times_square-terabass.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Terabass · Wikimedia Commons",
+    "alt": "Broadway and Seventh Avenue meet below illuminated signs in Times Square.",
+    "note": "The signs have changed. The photograph takes in a wider stretch of the square."
+  }
+}

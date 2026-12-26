@@ -1,0 +1,51 @@
+{
+  "id": "licence-to-kill-1989",
+  "film": "Licence to Kill",
+  "year": 1989,
+  "imdb": "tt0097742",
+  "credits": {
+    "cinematography": [
+      "Alec Mills"
+    ],
+    "production": [
+      "Eon Productions",
+      "United Artists"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Licence_to_Kill"
+    ]
+  },
+  "source": "https://www.extstreet.com/Licence_to_Kill.html",
+  "city": "Key West",
+  "country": "United States",
+  "place": "Basilica of Saint Mary Star of the Sea",
+  "lat": 24.5531,
+  "lon": -81.795464,
+  "scene": "A rush to the wedding",
+  "description": "A man in a grey suit heads towards the entrance as the wedding party gathers outside the church. A white limousine crosses the lower right corner.",
+  "analysis": "The car hides the guests from the waist down. The dark doorway and the figure in the open space to its left divide the entrance into two areas of action.",
+  "hint": "Stand on the public pavement facing the main doors. Put a friend on the left taking a long step towards the church. Zoom past the twin spires until the arched entrance and a little road fill the view.",
+  "ease": 4,
+  "angle": "similar",
+  "cue": {
+    "time": "00:03:20",
+    "source": "https://www.extstreet.com/Licence_to_Kill.html"
+  },
+  "caution": "Visit outside services. Give worshippers and wedding parties privacy.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/55570308023363669906810839559.jpg",
+    "source": "https://www.extstreet.com/Licence_to_Kill.html",
+    "credit": "Licence to Kill (1989) · Ext.Street",
+    "kind": "frame",
+    "alt": "A man in a grey suit heads towards the entrance as the wedding party gathers outside the church. A white limousine crosses the lower right corner."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Basilica_of_St._Mary_Star_of_The_Sea%2C_Key_West_IMG00348-20120402-1534_02.jpg/960px-Basilica_of_St._Mary_Star_of_The_Sea%2C_Key_West_IMG00348-20120402-1534_02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Basilica_of_St._Mary_Star_of_The_Sea,_Key_West_IMG00348-20120402-1534_02.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Carlos Lumpuy · Wikimedia Commons",
+    "alt": "The basilica’s twin spires and three entrance arches between palm trees.",
+    "note": "The location photograph shows the full height. The frame concentrates on the doors beneath the towers."
+  }
+}

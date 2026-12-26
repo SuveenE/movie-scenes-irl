@@ -51,7 +51,7 @@ Seven more films moved from this list into [guides](../data/chart/). *I Swear* s
 
 Five titles still need a match. The Dilli Haat image from *12th Fail* was a photograph of a laptop screen. We could not verify the exact lake in *Children of Heaven*, the stretch of beach in *Maharaja* or the ferry crossing in the 2015 Hindi *Drishyam*. For *Gangs of Wasseypur*, a published disc review has frames but the venue for an individual shot still needs checking.
 
-The [843 film requests](../research/films.json) include 841 gallery or comparison links and two trailer links. For 554 films we also have a tentative filming location. The location and gallery are independent leads. Neither proves that a particular shot shows that place. We matched publisher records by title and release year, checked IDs against the atlas and screened for animation using film type and genre metadata. Some links were found through publisher indexes. We have not checked every image on those sites.
+The [809 film requests](../research/films.json) include 807 gallery or comparison links and two trailer links. For 544 films we also have a tentative filming location. The location and gallery are independent leads. Neither proves that a particular shot shows that place. We matched publisher records by title and release year, checked IDs against the atlas and screened for animation using film type and genre metadata. Some links were found through publisher indexes. We have not checked every image on those sites.
 
 1. Match the release and cut. Find a frame with recognizable landmarks and record the source and timing if known.
 2. Verify the real filming site independently of the story. Check rooflines, doorways and sightlines against a separately credited location photo.

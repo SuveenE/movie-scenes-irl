@@ -1,0 +1,50 @@
+{
+  "id": "2010-the-year-we-make-contact-1984",
+  "film": "2010: The Year We Make Contact",
+  "year": 1984,
+  "imdb": "tt0086837",
+  "credits": {
+    "cinematography": [
+      "Peter Hyams"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010:_The_Year_We_Make_Contact"
+    ]
+  },
+  "source": "https://www.extstreet.com/2010_The_Year_We_Make_Contact.html",
+  "city": "Socorro",
+  "country": "United States",
+  "place": "Karl G. Jansky Very Large Array",
+  "lat": 34.078749,
+  "lon": -107.617728,
+  "scene": "Floyd among the radio dishes",
+  "description": "Several white radio telescopes rise above the plain, with the nearest dish looming at the right.",
+  "analysis": "The repeating shapes diminish so quickly that the small gaps between them convey the distance across the valley.",
+  "hint": "Use the visitor path if open. Look along a row of antennas, placing the nearest large dish on the right and the smaller ones stepping back to the left. Keep the distant mountains low.",
+  "ease": 3,
+  "angle": "similar",
+  "cue": {
+    "time": "00:04:20",
+    "source": "https://www.extstreet.com/2010_The_Year_We_Make_Contact.html"
+  },
+  "caution": "Check visitor access and the observatory’s radio silence rules. Stay in the visitor area.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/27304393090375381039640560959454580120046839905948.jpg",
+    "source": "https://www.extstreet.com/2010_The_Year_We_Make_Contact.html",
+    "credit": "2010: The Year We Make Contact (1984) · Ext.Street",
+    "kind": "frame",
+    "alt": "Several white radio telescopes rise above the plain, with the nearest dish looming at the right."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/USA.NM.VeryLargeArray.02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:USA.NM.VeryLargeArray.02.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "user:Hajor · Wikimedia Commons",
+    "alt": "A line of white radio dishes recedes to the right across the New Mexico plain.",
+    "note": "The photograph reverses the direction of the line. The antennas can move and rotate."
+  }
+}

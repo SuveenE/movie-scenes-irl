@@ -1,0 +1,50 @@
+{
+  "id": "withnail-i-1987",
+  "film": "Withnail & I",
+  "year": 1987,
+  "imdb": "tt0094336",
+  "credits": {
+    "cinematography": [
+      "Peter Hannan"
+    ],
+    "production": [
+      "HandMade Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1756560",
+      "https://en.wikipedia.org/wiki/Withnail_and_I"
+    ]
+  },
+  "source": "https://www.extstreet.com/Withnail_and_I.html",
+  "city": "London",
+  "country": "United Kingdom",
+  "place": "Regent’s Park",
+  "lat": 51.532222,
+  "lon": -0.156667,
+  "scene": "A pause on the bench",
+  "description": "Two men in dark coats share a park bench. One leans forward, his striped scarf hanging over the path.",
+  "analysis": "The bench slats recede into the centre. The empty stretch of path on the right makes room for the gesture of leaning forward.",
+  "hint": "Find a bench beside a wide path. Stand at one end at seated eye height, looking along the path. Seat two friends near the left edge, one resting back and one bending forward with a bright scarf.",
+  "ease": 5,
+  "angle": "context",
+  "cue": {
+    "time": "00:09:34",
+    "source": "https://www.extstreet.com/Withnail_and_I.html"
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2041043044786654645657163311.jpg",
+    "source": "https://www.extstreet.com/Withnail_and_I.html",
+    "credit": "Withnail & I (1987) · Ext.Street",
+    "kind": "frame",
+    "alt": "Two men in dark coats share a park bench. One leans forward, his striped scarf hanging over the path."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Regent%27s_Park_bandstand.jpg/960px-Regent%27s_Park_bandstand.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Regent%27s_Park_bandstand.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "ed g2s • talk · Wikimedia Commons",
+    "alt": "A bandstand overlooks lawns and trees in Regent’s Park.",
+    "note": "This wider park photograph gives the setting. The original bench has not been identified."
+  }
+}

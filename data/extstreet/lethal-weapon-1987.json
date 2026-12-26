@@ -1,0 +1,50 @@
+{
+  "id": "lethal-weapon-1987",
+  "film": "Lethal Weapon",
+  "year": 1987,
+  "imdb": "tt0093409",
+  "credits": {
+    "cinematography": [
+      "Stephen Goldblatt"
+    ],
+    "production": [
+      "Silver Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lethal_Weapon"
+    ]
+  },
+  "source": "https://www.extstreet.com/Lethal_Weapon.html",
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "Dockweiler State Beach",
+  "lat": 33.922222,
+  "lon": -118.434167,
+  "scene": "Morning at the trailer",
+  "description": "A dog trots across the sand in front of Riggs’s trailer. The ocean is barely visible beyond the row of vehicles.",
+  "analysis": "The diagonal row of awnings leads away from the dog. The flat grey horizon makes the little stretch of beach look like an extension of the campsite.",
+  "hint": "From the public beach, put a beach shelter low on the right. Stand a few steps back and turn along the water until the horizon nearly touches its roof. Let a friend cross the sand on the left.",
+  "ease": 3,
+  "angle": "context",
+  "cue": {
+    "time": "00:06:02",
+    "source": "https://www.extstreet.com/Lethal_Weapon.html"
+  },
+  "caution": "Remain outside occupied camping spaces and keep the runway area clear.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/57744572811285738000955412.jpg",
+    "source": "https://www.extstreet.com/Lethal_Weapon.html",
+    "credit": "Lethal Weapon (1987) · Ext.Street",
+    "kind": "frame",
+    "alt": "A dog trots across the sand in front of Riggs’s trailer. The ocean is barely visible beyond the row of vehicles."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Dockweiler_State_Beach_Sign_%28May_15%2C_2026%29.jpg/960px-Dockweiler_State_Beach_Sign_%28May_15%2C_2026%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dockweiler_State_Beach_Sign_(May_15,_2026).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "S. Dudley · Wikimedia Commons",
+    "alt": "Palms by the Dockweiler State Beach entrance sign.",
+    "note": "The sign identifies the beach. The trailer was part of the scene."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "25th-hour-2002",
+  "film": "25th Hour",
+  "year": 2002,
+  "imdb": "tt0307901",
+  "credits": {
+    "cinematography": [
+      "Rodrigo Prieto"
+    ],
+    "production": [
+      "Touchstone Pictures",
+      "25th Hour Productions",
+      "40 Acres and a Mule Filmworks",
+      "Gamut Films",
+      "Industry Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/25th_Hour"
+    ]
+  },
+  "source": "https://www.extstreet.com/25th_Hour.html",
+  "city": "New York City",
+  "country": "United States",
+  "place": "Carl Schurz Park",
+  "lat": 40.775457,
+  "lon": -73.943313,
+  "scene": "Light at the end of the arch",
+  "description": "The dark rim of a stone arch encloses a sunny path, two benches and a tree in Carl Schurz Park.",
+  "analysis": "Both sides of the arch fall almost to black. The much lighter curve of the path carries the eye through the stone into the trees.",
+  "hint": "Look for a path passing under the stone bridge. Stand just inside the shade, square to the arch. Place the opening in the centre and tap the bright paving to turn the masonry into a dark border.",
+  "ease": 4,
+  "angle": "similar",
+  "cue": {
+    "time": "01:47:20",
+    "source": "https://www.extstreet.com/25th_Hour.html"
+  },
+  "caution": "Stand to the side if others are using the passage.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/1265656977712029282860.jpg",
+    "source": "https://www.extstreet.com/25th_Hour.html",
+    "credit": "25th Hour (2002) · Ext.Street",
+    "kind": "frame",
+    "alt": "The dark rim of a stone arch encloses a sunny path, two benches and a tree in Carl Schurz Park."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Carl_Schurz_Park_Apr_2026_14.jpg/960px-Carl_Schurz_Park_Apr_2026_14.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Carl_Schurz_Park_Apr_2026_14.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Epicgenius · Wikimedia Commons",
+    "alt": "A paved path passes beneath a low stone arch towards a circular planter in Carl Schurz Park.",
+    "note": "The same planter is visible through the arch. Walk closer until the shaded opening fills the frame."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "f1-2025",
+  "film": "F1",
+  "year": 2025,
+  "imdb": "tt16311594",
+  "credits": {
+    "cinematography": [
+      "Claudio Miranda"
+    ],
+    "production": [
+      "Apple Studios",
+      "Jerry Bruckheimer Films",
+      "Plan B Entertainment",
+      "Monolith Pictures",
+      "Dawn Apollo Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/F1_(film)"
+    ]
+  },
+  "source": "https://www.extstreet.com/F1.html",
+  "city": "Las Vegas",
+  "country": "United States",
+  "place": "Sphere",
+  "lat": 36.121111,
+  "lon": -115.161944,
+  "scene": "A race logo in the night skyline",
+  "description": "The red racing logo glows on Sphere amid the lights of the Las Vegas Grand Prix.",
+  "analysis": "The bright curve is the only large round shape in a grid of streets and hotel windows. The distant camera makes the logo look suspended above the track.",
+  "hint": "Find an unobstructed public view of Sphere after dark. Keep the globe just right of centre and include a strip of hotels behind it. Tap the lit surface to preserve the pattern on the display.",
+  "ease": 3,
+  "angle": "different",
+  "cue": {
+    "time": "01:42:51",
+    "source": "https://www.extstreet.com/F1.html"
+  },
+  "caution": "The race view and graphic are event-specific. Use designated pedestrian areas and avoid traffic.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/63617478121.jpg",
+    "source": "https://www.extstreet.com/F1.html",
+    "credit": "F1 (2025) · Ext.Street",
+    "kind": "frame",
+    "alt": "The red racing logo glows on Sphere amid the lights of the Las Vegas Grand Prix."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Sphere-exosphere-on-Jan-26-2024.jpg/960px-Sphere-exosphere-on-Jan-26-2024.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sphere-exosphere-on-Jan-26-2024.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Y2kcrazyjoker4 · Wikimedia Commons",
+    "alt": "The blue screen of Sphere between illuminated buildings at night.",
+    "note": "The street view is lower than the racing shot. The display changes throughout the evening."
+  }
+}

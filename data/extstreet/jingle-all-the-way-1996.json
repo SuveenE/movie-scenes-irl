@@ -1,0 +1,51 @@
+{
+  "id": "jingle-all-the-way-1996",
+  "film": "Jingle All the Way",
+  "year": 1996,
+  "imdb": "tt0116705",
+  "credits": {
+    "cinematography": [
+      "Victor J. Kemper"
+    ],
+    "production": [
+      "1492 Pictures",
+      "Fox Family Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jingle_All_the_Way"
+    ]
+  },
+  "source": "https://www.extstreet.com/Jingle_All_The_Way.html",
+  "city": "Minneapolis",
+  "country": "United States",
+  "place": "State Theatre, 805 Hennepin Avenue",
+  "lat": 44.977086,
+  "lon": -93.276168,
+  "scene": "Turbo Man on the marquee",
+  "description": "A car passes in front of the State Theatre. The marquee advertises a Turbo Man movie beneath a fan of lights.",
+  "analysis": "The marquee runs straight across the frame. The dark car at the bottom picks up the curve of the coloured ornament above it.",
+  "hint": "Stand on the sidewalk opposite the theatre, square to the marquee. Centre the fan and zoom until the outer loops almost reach both edges. Wait for a car to cross the lower third.",
+  "ease": 5,
+  "angle": "aligned",
+  "cue": {
+    "time": "00:23:01",
+    "source": "https://www.extstreet.com/Jingle_All_The_Way.html"
+  },
+  "caution": "Keep the picture on the sidewalk and leave the crossings clear.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/50036596674365036714725606735417512.jpg",
+    "source": "https://www.extstreet.com/Jingle_All_The_Way.html",
+    "credit": "Jingle All the Way (1996) · Ext.Street",
+    "kind": "frame",
+    "alt": "A car passes in front of the State Theatre. The marquee advertises a Turbo Man movie beneath a fan of lights."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/State_Theatre_Minneapolis.jpg/500px-State_Theatre_Minneapolis.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:State_Theatre_Minneapolis.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Mulad · Wikimedia Commons",
+    "alt": "The fan, coloured scrolls and white letter boards above the State Theatre doors on Hennepin Avenue.",
+    "note": "This view shows the full upper storey. Crop above the ornament to get the tighter movie composition."
+  }
+}

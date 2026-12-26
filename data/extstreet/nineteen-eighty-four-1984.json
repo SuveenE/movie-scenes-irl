@@ -1,0 +1,51 @@
+{
+  "id": "nineteen-eighty-four-1984",
+  "film": "Nineteen Eighty-Four",
+  "year": 1984,
+  "imdb": "tt0087803",
+  "credits": {
+    "cinematography": [
+      "Roger Deakins"
+    ],
+    "production": [
+      "Virgin Films",
+      "Umbrella-Rosenblum Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four_(1984_film)"
+    ]
+  },
+  "source": "https://www.extstreet.com/1984.html",
+  "city": "London",
+  "country": "United Kingdom",
+  "place": "Senate House, University of London",
+  "lat": 51.521,
+  "lon": -0.1287,
+  "scene": "The Ministry of Truth",
+  "description": "A dark portrait hangs down the front of a stepped tower. Its central block fills the sky above two lower wings.",
+  "analysis": "The nearly symmetrical walls push the gaze up to the portrait. The camera sits low enough that the roof seems to narrow as it rises.",
+  "hint": "Centre the tall block from the public approach to Senate House. Lower the camera until the two wings enter at the bottom corners. Tilt up and underexpose slightly to keep the windows dark against the sky.",
+  "ease": 4,
+  "angle": "similar",
+  "cue": {
+    "time": "01:01:14",
+    "source": "https://www.extstreet.com/1984.html"
+  },
+  "caution": "Observe campus signs and use public approaches only.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/43411158068411.jpg",
+    "source": "https://www.extstreet.com/1984.html",
+    "credit": "Nineteen Eighty-Four (1984) · Ext.Street",
+    "kind": "frame",
+    "alt": "A dark portrait hangs down the front of a stepped tower. Its central block fills the sky above two lower wings."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Senate_House%2C_University_of_London.jpg/960px-Senate_House%2C_University_of_London.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Senate_House,_University_of_London.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "stevecadman · Wikimedia Commons",
+    "alt": "The stepped central block of Senate House above its lower wings.",
+    "note": "The viewpoint is close to the central axis. The portrait was added for the film."
+  }
+}

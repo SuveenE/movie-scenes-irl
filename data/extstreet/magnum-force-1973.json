@@ -1,0 +1,50 @@
+{
+  "id": "magnum-force-1973",
+  "film": "Magnum Force",
+  "year": 1973,
+  "imdb": "tt0070355",
+  "credits": {
+    "cinematography": [
+      "Frank Stanley"
+    ],
+    "production": [
+      "The Malpaso Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Magnum_Force"
+    ]
+  },
+  "source": "https://www.extstreet.com/Magnum_Force.html",
+  "city": "San Francisco",
+  "country": "United States",
+  "place": "San Francisco City Hall",
+  "lat": 37.77919,
+  "lon": -122.41914,
+  "scene": "Leaving court",
+  "description": "A group presses in around a man at an open car door. The columns of City Hall rise at an angle above him.",
+  "analysis": "The low viewpoint makes a dark diagonal from the car door. The stone columns lean the other way, enclosing the man in a wedge of sky.",
+  "hint": "From the public plaza, stand to one side of the central flight of steps. Put a friend in profile against the columns, low in the right half. Shoot from waist height, tilting just enough to keep the dome out.",
+  "ease": 4,
+  "angle": "different",
+  "cue": {
+    "time": "00:04:18",
+    "source": "https://www.extstreet.com/Magnum_Force.html"
+  },
+  "caution": "Work on the plaza away from the road, entrances and events.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/1882853448303520087600244.jpg",
+    "source": "https://www.extstreet.com/Magnum_Force.html",
+    "credit": "Magnum Force (1973) · Ext.Street",
+    "kind": "frame",
+    "alt": "A group presses in around a man at an open car door. The columns of City Hall rise at an angle above him."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/San_Francisco_City_Hall_2.JPG/960px-San_Francisco_City_Hall_2.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall_2.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Sanfranman59 · Wikimedia Commons",
+    "alt": "San Francisco City Hall seen square on, with its central dome above the portico.",
+    "note": "The camera in the film is at a low oblique angle close to the entrance."
+  }
+}

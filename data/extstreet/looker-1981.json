@@ -1,0 +1,50 @@
+{
+  "id": "looker-1981",
+  "film": "Looker",
+  "year": 1981,
+  "imdb": "tt0082677",
+  "credits": {
+    "cinematography": [
+      "Paul Lohmann"
+    ],
+    "production": [
+      "The Ladd Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Looker"
+    ]
+  },
+  "source": "https://www.extstreet.com/Looker.html",
+  "city": "Malibu",
+  "country": "United States",
+  "place": "Westward Beach at Point Dume",
+  "lat": 34.000872,
+  "lon": -118.806839,
+  "scene": "A film crew on the sand",
+  "description": "A group gathers around equipment on the beach. Bright surf forms a white stripe behind the crew.",
+  "analysis": "The backs of the nearest people take up the bottom of the frame. The uninterrupted line of sea above them separates the small crowd from everything inland.",
+  "hint": "From the dry sand look out to sea, with the headland outside the picture. Make a loose semicircle of friends facing away. Raise the camera a little above shoulder level and leave the horizon just below the top edge.",
+  "ease": 4,
+  "angle": "different",
+  "cue": {
+    "time": "00:28:35",
+    "source": "https://www.extstreet.com/Looker.html"
+  },
+  "caution": "Check tides and stay clear of cliffs, wildlife and surf.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/65324255616084861.jpg",
+    "source": "https://www.extstreet.com/Looker.html",
+    "credit": "Looker (1981) · Ext.Street",
+    "kind": "frame",
+    "alt": "A group gathers around equipment on the beach. Bright surf forms a white stripe behind the crew."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Point_Dume_Climbing.JPG/960px-Point_Dume_Climbing.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Point_Dume_Climbing.JPG",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "OMCV · Wikimedia Commons",
+    "alt": "The cliff at Point Dume above the sand at Westward Beach.",
+    "note": "The photograph looks along the beach towards the headland. Turn towards open water for the film view."
+  }
+}

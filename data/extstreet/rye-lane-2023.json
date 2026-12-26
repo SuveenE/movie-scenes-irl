@@ -1,0 +1,53 @@
+{
+  "id": "rye-lane-2023",
+  "film": "Rye Lane",
+  "year": 2023,
+  "imdb": "tt15893750",
+  "credits": {
+    "cinematography": [
+      "Olan Collardy"
+    ],
+    "production": [
+      "DJ Films",
+      "Turnover Films",
+      "BBC Film",
+      "BFI"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rye_Lane"
+    ]
+  },
+  "source": "https://www.extstreet.com/Rye_Lane.html",
+  "city": "London",
+  "country": "United Kingdom",
+  "place": "Millennium Bridge",
+  "lat": 51.510173,
+  "lon": -0.098438,
+  "scene": "Dom crosses the Thames",
+  "description": "Dom walks away along the footbridge in a blue jacket. St Paul’s Cathedral rises beyond him between the handrails.",
+  "analysis": "Both rails seem to end at his shoulders. The dome just to his left keeps the skyline visible beside the back of his head.",
+  "hint": "Start at the south end by Tate Modern and face north. Place a friend in blue just right of the centre line, walking away. Hold the camera level at chest height and keep the dome to the left of their head.",
+  "ease": 5,
+  "angle": "different",
+  "cue": {
+    "time": "01:14:18",
+    "source": "https://www.extstreet.com/Rye_Lane.html"
+  },
+  "caution": "Walk with the flow and keep the route clear.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/67746470089068966068.jpg",
+    "source": "https://www.extstreet.com/Rye_Lane.html",
+    "credit": "Rye Lane (2023) · Ext.Street",
+    "kind": "frame",
+    "alt": "Dom walks away along the footbridge in a blue jacket. St Paul’s Cathedral rises beyond him between the handrails."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Millenium_bridge_2015.jpg/960px-Millenium_bridge_2015.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Millenium_bridge_2015.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Ibex73 · Wikimedia Commons",
+    "alt": "An overhead view down the bridge deck between its silver railings.",
+    "note": "The photograph maps the walkway from above. The camera follows Dom at pedestrian height."
+  }
+}

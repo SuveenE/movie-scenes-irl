@@ -1,0 +1,53 @@
+{
+  "id": "high-fidelity-2000",
+  "film": "High Fidelity",
+  "year": 2000,
+  "imdb": "tt0146882",
+  "credits": {
+    "cinematography": [
+      "Seamus McGarvey"
+    ],
+    "production": [
+      "Touchstone Pictures",
+      "Working Title Films",
+      "Dogstar Films",
+      "New Crime Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/High_Fidelity_(film)"
+    ]
+  },
+  "source": "https://www.extstreet.com/High_Fidelity.html",
+  "city": "Chicago",
+  "country": "United States",
+  "place": "Wilson station",
+  "lat": 41.965285,
+  "lon": -87.657965,
+  "scene": "Rob waits on the platform",
+  "description": "Rob looks off to one side on the elevated platform at Wilson. An open stretch of the city fills the left half of the shot.",
+  "analysis": "His face is close enough to hide part of the roof. The gap at the left gives him somewhere to look while he talks.",
+  "hint": "If permitted, stand well back from the platform edge beneath the canopy. Frame a friend from the shoulders up on the right, facing left. Leave space on the left for the buildings beyond the station.",
+  "ease": 3,
+  "angle": "context",
+  "cue": {
+    "time": "00:04:47",
+    "source": "https://www.extstreet.com/High_Fidelity.html"
+  },
+  "caution": "Use a valid fare and follow CTA rules. Keep clear of the platform edge, boarding passengers and stairs.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/54918848997680313635299318.jpg",
+    "source": "https://www.extstreet.com/High_Fidelity.html",
+    "credit": "High Fidelity (2000) · Ext.Street",
+    "kind": "frame",
+    "alt": "Rob looks off to one side on the elevated platform at Wilson. An open stretch of the city fills the left half of the shot."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Center_tracks_and_southbound_platform_at_Wilson.jpg/960px-Center_tracks_and_southbound_platform_at_Wilson.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Center_tracks_and_southbound_platform_at_Wilson.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Jacob G. from Chicago, Ilinois, United States · Wikimedia Commons",
+    "alt": "Glass canopies shelter the rebuilt Wilson platforms above Uptown.",
+    "note": "The station has been rebuilt. The open sides give an idea of the height above the street."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "smoke-1995",
+  "film": "Smoke",
+  "year": 1995,
+  "imdb": "tt0114478",
+  "credits": {
+    "cinematography": [
+      "Adam Holender"
+    ],
+    "production": [
+      "NDF International",
+      "Euro Space",
+      "Smoke Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Smoke_(film)"
+    ]
+  },
+  "source": "https://www.extstreet.com/Smoke.html",
+  "city": "New York City",
+  "country": "United States",
+  "place": "Brooklyn Heights Promenade",
+  "lat": 40.6975,
+  "lon": -73.9973,
+  "scene": "Auggie and Ruby on the promenade",
+  "description": "Ruby stands beside Auggie as he looks down at his hands. The railing disappears towards the bridge behind her.",
+  "analysis": "The diagonal line of the fence opens a narrow view of the river. The two bowed heads create a much smaller triangle at the centre of the shot.",
+  "hint": "Look north along the promenade with the river on the left. Put two friends close together near the middle. Frame them from the waist up, with the friend on the right looking down at their hands.",
+  "ease": 5,
+  "angle": "similar",
+  "cue": {
+    "time": "01:20:16",
+    "source": "https://www.extstreet.com/Smoke.html"
+  },
+  "caution": "Keep the path open for other walkers.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/2290605606360217.jpg",
+    "source": "https://www.extstreet.com/Smoke.html",
+    "credit": "Smoke (1995) · Ext.Street",
+    "kind": "frame",
+    "alt": "Ruby stands beside Auggie as he looks down at his hands. The railing disappears towards the bridge behind her."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Brooklyn_Heights_Promenade_%2855268460453%29.jpg/960px-Brooklyn_Heights_Promenade_%2855268460453%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Heights_Promenade_(55268460453).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "ajay_suresh · Wikimedia Commons",
+    "alt": "The promenade railing leads towards the skyline with trees to the right.",
+    "note": "The river and path are on the same sides. Move close to the pair to leave only a little skyline."
+  }
+}

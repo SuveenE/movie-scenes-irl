@@ -1,0 +1,51 @@
+{
+  "id": "so-i-married-an-axe-murderer-1993",
+  "film": "So I Married an Axe Murderer",
+  "year": 1993,
+  "imdb": "tt0108174",
+  "credits": {
+    "cinematography": [
+      "Julio Macat"
+    ],
+    "production": [
+      "TriStar Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1753552",
+      "https://en.wikipedia.org/wiki/So_I_Married_an_Axe_Murderer"
+    ]
+  },
+  "source": "https://www.extstreet.com/So_I_Married_an_Axe_Murderer.html",
+  "city": "San Francisco",
+  "country": "United States",
+  "place": "Palace of Fine Arts",
+  "lat": 37.802778,
+  "lon": -122.448333,
+  "scene": "A night by the rotunda",
+  "description": "Dark figures stand at the edge of the water. The illuminated rotunda is visible across the lagoon behind them.",
+  "analysis": "The light reflected below the arch doubles its height. The dark strip of people at the front interrupts the reflection without hiding the dome.",
+  "hint": "Walk around the public lagoon path until you can see the whole rotunda between the trees. Put a small group at the lower left and the dome on the right. Tap the lit stonework at dusk to turn the people into silhouettes.",
+  "ease": 4,
+  "angle": "similar",
+  "cue": {
+    "time": "00:22:27",
+    "source": "https://www.extstreet.com/So_I_Married_an_Axe_Murderer.html"
+  },
+  "caution": "Stay on the path and away from the water’s edge.",
+  "still": {
+    "url": "https://www.extstreet.com/stills/45832599595437471466189917355190967287043676661618.jpg",
+    "source": "https://www.extstreet.com/So_I_Married_an_Axe_Murderer.html",
+    "credit": "So I Married an Axe Murderer (1993) · Ext.Street",
+    "kind": "frame",
+    "alt": "Dark figures stand at the edge of the water. The illuminated rotunda is visible across the lagoon behind them."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Palace_of_Fine_Arts_%2816794p%29.jpg/960px-Palace_of_Fine_Arts_%2816794p%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Palace_of_Fine_Arts_(16794p).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Rhododendrites · Wikimedia Commons",
+    "alt": "The Palace of Fine Arts reflected in the lagoon between two stretches of colonnade.",
+    "note": "Shift the dome right from the centre of the photograph and allow for a much darker foreground."
+  }
+}
