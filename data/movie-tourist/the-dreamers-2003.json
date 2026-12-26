@@ -1,0 +1,44 @@
+{
+  "id": "the-dreamers-2003",
+  "film": "The Dreamers",
+  "year": 2003,
+  "place": "Passerelle Debilly",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.86265556,
+  "lon": 2.29685556,
+  "source": "https://movie-tourist.blogspot.com/2014/04/the-dreamers-2003.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7fct68JQQfjagLlXdbGMhlW5FndMz8ooOesSWKXPegayB_6y4agtB0chQK6ix6_VFoNKAHI-kdXp9bhjYZgplDj0l83vYxkBRiuE4SUvdKq5_PlhpOdtgvAMkIX-ml4cWV3Vrev9MStCm/s1600/PasserelleDebilly1.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2014/04/the-dreamers-2003.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Three friends gather near a streetlamp on the footbridge."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Passerelle_Debilly%2C_Paris_5_November_2019.jpg/960px-Passerelle_Debilly%2C_Paris_5_November_2019.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Passerelle_Debilly,_Paris_5_November_2019.jpg",
+    "credit": "Ali Sabbagh · Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Passerelle Debilly seen from the riverbank."
+  },
+  "scene": "Isabelle’s story",
+  "description": "Isabelle recalls seeing Breathless as the three friends linger on the footbridge.",
+  "hint": "At dusk, keep the trees dark and group three friends beside the right railing under a glowing lamp.",
+  "analysis": "The lamp picks out a tiny gathering at the edge of a broad, empty walkway. The darkness around the three friends keeps our attention on their conversation.",
+  "imdb": "tt0309987",
+  "credits": {
+    "cinematography": [
+      "Fabio Cianchetti"
+    ],
+    "production": [
+      "Recorded Picture Company",
+      "Fiction Cinematografica",
+      "Peninsula Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Dreamers_(2003_film)"
+    ]
+  }
+}

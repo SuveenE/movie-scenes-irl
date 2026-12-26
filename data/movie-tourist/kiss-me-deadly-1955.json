@@ -1,0 +1,42 @@
+{
+  "id": "kiss-me-deadly-1955",
+  "film": "Kiss Me Deadly",
+  "year": 1955,
+  "place": "Hollywood Athletic Club",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.098157,
+  "lon": -118.331961,
+  "source": "https://movie-tourist.blogspot.com/2012/09/kiss-me-deadly-1955.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgyj7d5qUI3FLurs2dYM-qEnDUYWtChzzXPPBDGhbXPDNV8K5hrGdhS4JZwpTBKbLooKw8zi4_fYAHSN5BGJHNGhmmO8LBNEOceqIdFFKD3tDTNrnsUchEpmLc6siIVxMeY8TNuj8RuDWs/s1600/HollywoodAthleticClub_KissMeDeadly.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/09/kiss-me-deadly-1955.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A car cuts across a dark club entrance between pale walls."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/HollywoodAthleticClub_Dec2006.jpg/960px-HollywoodAthleticClub_Dec2006.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:HollywoodAthleticClub_Dec2006.jpg",
+    "credit": "Gary Minnaert · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "The tower of the Hollywood Athletic Club."
+  },
+  "scene": "The locker",
+  "description": "Hammer arrives at the club where he finds the mysterious object in a locker.",
+  "hint": "Centre the recessed entrance and let the roofline of a parked car overlap the bottom of the steps.",
+  "analysis": "The dark doorway sits between bright walls like a small black box. The parked car cuts off an easy view of the way in.",
+  "imdb": "tt0048261",
+  "credits": {
+    "cinematography": [
+      "Ernest Laszlo"
+    ],
+    "production": [
+      "Parklane Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kiss_Me_Deadly"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "stolen-kisses-1968",
+  "film": "Stolen Kisses",
+  "year": 1968,
+  "place": "Place de Clichy",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.88352,
+  "lon": 2.32739,
+  "source": "https://movie-tourist.blogspot.com/2014/05/stolen-kisses-1968.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEJoByxF69yAjxE48y0vBdNd2YYg2vg1qbT8g82kMYw-2yr4kesqTKfW0RQf3Ukzh0dfAgFpoMdVHVhvom2Z4gzlHuHUZv7ifV7ARGgt3OItsuSjHWWbjWuB08b0I2Ak_VY6x_ctdpD4b3/s1600/PlaceClichy_BaisersVoles.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2014/05/stolen-kisses-1968.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Traffic turns around a statue in Place de Clichy."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Place_de_Clichy.jpg/960px-Place_de_Clichy.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Place_de_Clichy.jpg",
+    "credit": "Masseman · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "The monument silhouetted at dusk."
+  },
+  "scene": "Back from the army",
+  "description": "Antoine steps off the bus at Place de Clichy after leaving the army.",
+  "hint": "From a safe corner, place the monument on the left and include the sweep of traffic around its base.",
+  "analysis": "The dark pedestal stands still as cars stream past it. The city seems to be in a hurry even as Antoine takes stock of his new freedom.",
+  "imdb": "tt0062695",
+  "credits": {
+    "cinematography": [
+      "Denys Clerval"
+    ],
+    "production": [
+      "Les Films du Carrosse",
+      "Les Productions Artistes Associés"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stolen_Kisses"
+    ]
+  }
+}

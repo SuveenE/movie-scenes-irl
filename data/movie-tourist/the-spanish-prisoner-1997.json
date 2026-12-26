@@ -1,0 +1,45 @@
+{
+  "id": "the-spanish-prisoner-1997",
+  "film": "The Spanish Prisoner",
+  "year": 1997,
+  "place": "Bethesda Terrace and Fountain",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.774123,
+  "lon": -73.971135,
+  "source": "https://movie-tourist.blogspot.com/2012/09/the-spanish-prisoner-1997.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPQDaYCQZizJF-OQRigfb-0o7EhZQgyfa9ynLR6M8TEXON-5rXcA6KwcHIkwieL4Qx60Clqw151OIWsg5-n8Mf9cQQ1OFmrfVhDEf1bvLhtnSE6Axl3OQ7uUDGEfCkRbYcxDdJ41eIZm0/s1600/BethesdaFountain_SpanishPrisoner.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/09/the-spanish-prisoner-1997.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Ross approaches the fountain from the terrace stairs."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bethesda_Terrace_and_Fountain%2C_Central_Park%2C_2025.jpg/960px-Bethesda_Terrace_and_Fountain%2C_Central_Park%2C_2025.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bethesda_Terrace_and_Fountain,_Central_Park,_2025.jpg",
+    "credit": "Julian Lupyan · Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "The fountain and open plaza in autumn."
+  },
+  "scene": "The rendezvous",
+  "description": "Ross approaches Bethesda Fountain for a meeting with federal agents.",
+  "hint": "From the terrace stairs, place a friend on the right with their back to you. Leave the carved stone railing visible at left.",
+  "analysis": "The figure and the rail frame the open plaza below. Ross can survey the meeting place before anyone there has a clear view of him.",
+  "imdb": "tt0120176",
+  "credits": {
+    "cinematography": [
+      "Gabriel Beristain"
+    ],
+    "production": [
+      "Jasmine Productions Inc.",
+      "Jean Doumanian Productions",
+      "Magnolia Films",
+      "Sweetland Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Spanish_Prisoner"
+    ]
+  }
+}

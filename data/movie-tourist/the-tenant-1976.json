@@ -1,0 +1,43 @@
+{
+  "id": "the-tenant-1976",
+  "film": "The Tenant",
+  "year": 1976,
+  "place": "Porte Saint-Martin",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.86913889,
+  "lon": 2.355625,
+  "source": "https://movie-tourist.blogspot.com/2014/05/the-tenant-1976.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggF3_4diX2ofkQ9YPW4GXKEI7BpTxqagbQTEW8i8qKB3YTNSOWquOjvOC9cXW0y4a4Y8MTcPKf15y9m-6lCZCNWSBRWGdfFmxojuYRpr6s298PXT5plm5ISKdTeY2OX_D5XbxsY8GLkxcG/s1600/PorteStMartin1_TheTenant.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2014/05/the-tenant-1976.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A man walks in front of illuminated shops near a distant arch."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Porte_Saint-Martin%2C_Paris_8_June_2014.jpg/960px-Porte_Saint-Martin%2C_Paris_8_June_2014.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Porte_Saint-Martin,_Paris_8_June_2014.jpg",
+    "credit": "Benutzer · Wikimedia Commons",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+    "alt": "The three openings of the Porte Saint-Martin."
+  },
+  "scene": "Outside the hotel",
+  "description": "Trelkovsky steps off the pavement on rue du Faubourg Saint-Martin.",
+  "hint": "From the sidewalk, look towards the arch with the shopfronts along the right and a friend safely beside them.",
+  "analysis": "The illuminated shop windows pull attention away from the dark road. The arch in the distance keeps the street in view as Trelkovsky turns.",
+  "caution": "Stay on the pavement for the entire recreation.",
+  "imdb": "tt0074811",
+  "credits": {
+    "cinematography": [
+      "Sven Nykvist"
+    ],
+    "production": [
+      "Marianne Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Tenant_(1976_film)"
+    ]
+  }
+}

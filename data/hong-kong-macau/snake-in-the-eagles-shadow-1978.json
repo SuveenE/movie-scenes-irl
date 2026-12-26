@@ -1,0 +1,47 @@
+{
+  "id": "snake-in-the-eagles-shadow-1978",
+  "film": "Snake in the Eagle's Shadow",
+  "year": 1978,
+  "imdb": "tt0078252",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Ho Sheung Heung hillside",
+  "lat": 22.5101845,
+  "lon": 114.1063668,
+  "scene": "Among the trees",
+  "description": "A figure appears between the trunks on the wooded hillside.",
+  "hint": "Look for a gap between two trees and frame a standing companion against the sky from a lower path.",
+  "analysis": "The low angle sets the distant figure high against the pale sky. The heavy foreground trunks make a narrow window onto the action.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2021/11/snake-in-eagle-shadow-jackie-chan-1978_11.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/a/AVvXsEi5P9666RA2neMesyrfzvW7mlst_2bmbdB0DA0ZCBJhyxPlc3ebSIctwlqJYPP_oN0iFlp5mAiT7po4Ilkvv57TV-eU5je90DTfTMXEXOS2DeBjBs-OU42bkrpx2GoUoD7aASfeHNNDjhfrg-x5reNd3EFh5aU3gzMCY7W27eW6pJUzas33PwzIcq9QWA=w400-h220-rw",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2021/11/snake-in-eagle-shadow-jackie-chan-1978_11.html",
+    "credit": "Snake in the Eagle's Shadow (1978) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A figure appears between the trunks on the wooded hillside.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Ho_Sheung_Heung_2017.jpg/960px-Ho_Sheung_Heung_2017.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ho_Sheung_Heung_2017.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Wpcpey · Wikimedia Commons",
+    "alt": "Ho Sheung Heung in Hong Kong.",
+    "note": "An elevated overview of the surrounding village, not the individual trees."
+  },
+  "caution": "The trees and slopes have changed. Use a landscape image and avoid climbing.",
+  "filesOnly": true,
+  "credits": {
+    "cinematography": [
+      "Chang Hui"
+    ],
+    "production": [
+      "Seasonal Film Corporation"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q225175",
+      "https://en.wikipedia.org/wiki/Snake_in_the_Eagle's_Shadow",
+      "https://fr.wikipedia.org/wiki/Le_Chinois_se_d%C3%A9cha%C3%AEne"
+    ]
+  }
+}

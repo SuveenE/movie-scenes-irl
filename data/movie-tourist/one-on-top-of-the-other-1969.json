@@ -1,0 +1,45 @@
+{
+  "id": "one-on-top-of-the-other-1969",
+  "film": "One on Top of the Other",
+  "year": 1969,
+  "place": "Conservatory of Flowers",
+  "city": "San Francisco",
+  "country": "United States",
+  "lat": 37.772,
+  "lon": -122.46,
+  "source": "https://movie-tourist.blogspot.com/2015/08/one-on-top-of-other-1969.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixDSjvnvjZQ1QG37dLQetRgzOsHwJx6zdhmgy7qmVnDAmLCLe4dstVptKZxbO_bbKAsyhQk-lV-MfUWWKmy1-7UAA7X9CXd5MpdWYpDm0W7GPe6OYGAbFh3aioW_-KXAQ4YsqIZYCzMetK/s1600/PhotoShoot2_ConservatoryOfFlowers.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2015/08/one-on-top-of-other-1969.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Larry in a red jacket beside the steps up to a glass dome."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Conservatory_of_Flowers_-_panoramio.jpg/960px-Conservatory_of_Flowers_-_panoramio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Conservatory_of_Flowers_-_panoramio.jpg",
+    "credit": "harley photo · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The white conservatory surrounded by palms."
+  },
+  "scene": "Questions at the conservatory",
+  "description": "Jane asks Larry about a model at the Conservatory of Flowers.",
+  "hint": "Put the dome just left of centre and frame a friend from the chest up on the right, facing across the steps.",
+  "analysis": "The white steps and glass dome stand out against the greenery. A warm jacket shifts attention from the landmark to the interview.",
+  "imdb": "tt0065148",
+  "credits": {
+    "cinematography": [
+      "Alejandro Ulloa Jr."
+    ],
+    "production": [
+      "Empire Films",
+      "Les Productions Jacques Roitfeld",
+      "Trébol Films C.C."
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4004435",
+      "https://en.wikipedia.org/wiki/One_on_Top_of_the_Other"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "the-outside-man-1972",
+  "film": "The Outside Man",
+  "year": 1972,
+  "place": "The Beverly Hilton",
+  "city": "Beverly Hills",
+  "country": "United States",
+  "lat": 34.06638889,
+  "lon": -118.41305556,
+  "source": "https://movie-tourist.blogspot.com/2013/05/the-outside-man-1972.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRAIqENfkEp_pzy7wOzwbbFX5_amMFzf1Km_VPtO8SjBsN23g7wSbM-VAkJZ0OjX9M6N1EUGaBgaguh8-xrvuZ7h_Jj6RJIUmZAVU_DZwy1Aa-y5vJQ0apQL4hQBznzyxuDEX9QgynA6N2/s1600/BeverlyHilton1_OutsideMan.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/05/the-outside-man-1972.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A yellow taxi rounds a bend beneath a canopy."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/BeverlyHilton03.jpg/960px-BeverlyHilton03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:BeverlyHilton03.jpg",
+    "credit": "Minnaert · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "The Beverly Hilton beyond tall palms."
+  },
+  "scene": "Bellon arrives",
+  "description": "A taxi brings Lucien Bellon to the Beverly Hilton.",
+  "hint": "From a permitted pedestrian viewpoint, keep the canopy high in the picture and let the curved drive lead in from the left.",
+  "analysis": "The dark canopy forms a thick border above the white walls. The small yellow taxi is easy to track through the bend.",
+  "imdb": "tt0070083",
+  "credits": {
+    "cinematography": [
+      "Silvano Ippoliti",
+      "Terry K. Meade"
+    ],
+    "production": [
+      "Cité Films",
+      "General Production Company",
+      "Les Productions Artistes Associés",
+      "Mondial Televisione Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Outside_Man"
+    ]
+  }
+}

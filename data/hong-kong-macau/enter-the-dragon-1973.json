@@ -1,0 +1,47 @@
+{
+  "id": "enter-the-dragon-1973",
+  "film": "Enter the Dragon",
+  "year": 1973,
+  "imdb": "tt0070034",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Tsing Shan Monastery",
+  "lat": 22.391633845629556,
+  "lon": 113.95916658721922,
+  "scene": "A lesson on attention",
+  "description": "Lee teaches Lao how to look beyond a pointing finger.",
+  "hint": "Arrange two companions beneath leafy shade, keeping one close to the left edge and the other lower on the right.",
+  "analysis": "A passing robe obscures much of the frame. The small opening beside it concentrates attention on the seated man and the movement of his hand.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2011/09/enter-dragon-bruce-lee-1973-tsing-shan.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuUtyyIAHXSHYuQXK0ZTWQYOUY3nRFnjrSftriAsSbq7HLQKpRA3rUSeuyznrWuhjYLe1UyBJpJhkgh9TUvRKN4BhTJSRNJm8IAxHuaoxi1spUW2SGZoiRHlxDSHW9aCWn7FjGqU74Tlv3/s400-rw/Tsing+Shan+04.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2011/09/enter-dragon-bruce-lee-1973-tsing-shan.html",
+    "credit": "Enter the Dragon (1973) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Lee teaches Lao how to look beyond a pointing finger.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/HK_TsingShanMonastry_FrontGate.JPG/960px-HK_TsingShanMonastry_FrontGate.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:HK_TsingShanMonastry_FrontGate.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Chong Fat · Wikimedia Commons",
+    "alt": "Tsing Shan Monastery in Hong Kong.",
+    "note": "The comparison identifies the monastery gate. The lesson takes place inside the grounds."
+  },
+  "caution": "Use existing images in worship areas and observe posted photography rules.",
+  "filesOnly": true,
+  "credits": {
+    "cinematography": [
+      "Gilbert Hubbs"
+    ],
+    "production": [
+      "Sequoia Pictures",
+      "Concord Production Inc.",
+      "Warner Bros."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enter_the_Dragon"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "mr-arkadin-1955",
+  "film": "Mr. Arkadin",
+  "year": 1955,
+  "place": "Alcázar of Segovia",
+  "city": "Segovia",
+  "country": "Spain",
+  "lat": 40.9525,
+  "lon": -4.1325,
+  "source": "https://movie-tourist.blogspot.com/2015/06/mr-arkadin-1955.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmuIF0Afv6BQPX8m-mcUS8RGu03AbHnc-XC0oYkaUYzEzIt11aB-7t3Npv01G7XThMehs_NkthXgDNEyeGofUiaF-ykXfZ6DzK_qowGMJN7nZi-Uzh_oTgyA2O7jRtIeunZEpJhGAT_as/s1600/AlcazarOnTheRock2.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2015/06/mr-arkadin-1955.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A stone turret rises over two figures in conversation."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Segovia_-_Alc%C3%A1zar_de_Segovia_22_2017-10-24.jpg/960px-Segovia_-_Alc%C3%A1zar_de_Segovia_22_2017-10-24.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Segovia_-_Alc%C3%A1zar_de_Segovia_22_2017-10-24.jpg",
+    "credit": "Rafa Esteve · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The Alcázar along its rocky ridge."
+  },
+  "scene": "Arkadin’s castle",
+  "description": "The turrets of the Alcázar rise behind a pair of visitors to Arkadin’s Spanish stronghold.",
+  "hint": "From a public path below the castle, angle up and place two friends to the right of a visible turret.",
+  "analysis": "The steep angle makes the turret loom over the pair. Even at a distance the castle seems to command their conversation.",
+  "imdb": "tt0048393",
+  "credits": {
+    "cinematography": [
+      "Jean Bourgoin"
+    ],
+    "production": [
+      "Mercury Productions",
+      "Filmorsa",
+      "Cervantes Films",
+      "Sevilla Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mr._Arkadin"
+    ]
+  }
+}

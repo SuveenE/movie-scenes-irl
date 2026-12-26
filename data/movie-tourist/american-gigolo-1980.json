@@ -1,0 +1,42 @@
+{
+  "id": "american-gigolo-1980",
+  "film": "American Gigolo",
+  "year": 1980,
+  "place": "The Beverly Hills Hotel",
+  "city": "Beverly Hills",
+  "country": "United States",
+  "lat": 34.08143611,
+  "lon": -118.41369167,
+  "source": "https://movie-tourist.blogspot.com/2013/05/american-gigolo-1980.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhS4zu9gKJpRIcYsxYQca_lydL-9tmbDQoXgCT7tsdY7GmNXwrJOjIw5pBZqqufZ9r8ev8IbYaLNib1aRQtSnCWktLdqeFIWFANpsOVb6NnWAQIwPv0CTaABAvkiqFdvYKs5y581cjIY0ul/s1600/BeverlyHillsHotel1_AmericanGigolo.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/05/american-gigolo-1980.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Car lights and the glowing hotel sign among palms."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/The_Beverly_Hills_Hotel_%282013%29.jpg/960px-The_Beverly_Hills_Hotel_%282013%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Beverly_Hills_Hotel_(2013).jpg",
+    "credit": "Alan Light · Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The Beverly Hills Hotel driveway and sign."
+  },
+  "scene": "Hotel drop-off",
+  "description": "Julian brings his client to the Beverly Hills Hotel.",
+  "hint": "From the public sidewalk, put the script sign on the left and let the palm-lined drive recede to the right.",
+  "analysis": "The glowing sign and the car’s lights balance each other across the driveway. Dark foliage separates the hotel from the rest of the city.",
+  "imdb": "tt0080365",
+  "credits": {
+    "cinematography": [
+      "John Bailey"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Gigolo"
+    ]
+  }
+}

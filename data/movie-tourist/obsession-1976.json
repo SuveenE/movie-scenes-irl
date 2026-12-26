@@ -1,0 +1,42 @@
+{
+  "id": "obsession-1976",
+  "film": "Obsession",
+  "year": 1976,
+  "place": "San Miniato al Monte",
+  "city": "Florence",
+  "country": "Italy",
+  "lat": 43.759758,
+  "lon": 11.264731,
+  "source": "https://movie-tourist.blogspot.com/2014/06/obsession-1976.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEcjRrSzTjAMv64KBoWlaY-Isn_FptGVbaHmhr0LbK8wB9yFCh4GqRPiX6A524hPDNpKXEUqq6s7L2-x6YRc0dngpbqOdUzSSAweRxiZegFozj2bsi6AcVY_lIlRu8isrznS2TXzcHc1RF/s1600/SanMiniato2_Obsession.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2014/06/obsession-1976.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "The mosaic of San Miniato rises over the camera."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/San_Miniato_al_Monte%2C_exterior%2C_Florencia%2C_Italia%2C_2019_01_cropped.jpg/960px-San_Miniato_al_Monte%2C_exterior%2C_Florencia%2C_Italia%2C_2019_01_cropped.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Miniato_al_Monte,_exterior,_Florencia,_Italia,_2019_01_cropped.jpg",
+    "credit": "Benjamín Núñez González · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The church and its bell tower from farther downhill."
+  },
+  "scene": "A face from the past",
+  "description": "Courtland returns to the church where he met his wife and sees Sandra.",
+  "hint": "Look up from the forecourt and centre the gold mosaic. Crop the lower arches to isolate the top of the church.",
+  "analysis": "The front of the church rises like a triangle against empty sky. Its strict symmetry gives the return a sense of ceremony.",
+  "imdb": "tt0074991",
+  "credits": {
+    "cinematography": [
+      "Vilmos Zsigmond"
+    ],
+    "production": [
+      "Yellowbird Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Obsession_(1976_film)"
+    ]
+  }
+}

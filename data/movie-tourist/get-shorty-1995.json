@@ -1,0 +1,43 @@
+{
+  "id": "get-shorty-1995",
+  "film": "Get Shorty",
+  "year": 1995,
+  "place": "Sunset Tower Hotel",
+  "city": "West Hollywood",
+  "country": "United States",
+  "lat": 34.095,
+  "lon": -118.37138889,
+  "source": "https://movie-tourist.blogspot.com/2013/04/get-shorty-1995.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXCDhROY4SGQeW1zpLKTTLvQOpUBYarhfU0lSJ8EaMSWhxVqBGqzbCAE_uq4gL6LCINnAXTOYLizak1SQ2tnGJftuOf7slGThughVWenmMjtnLY_CMcJXqXyeoRdHtLOpItm3pCBeJY7c/s1600/SunsetTowerTop_GetShorty.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/04/get-shorty-1995.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Vertical strips of windows rise into the night sky."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Highsmithargylehotelsunsetstrip.jpg/960px-Highsmithargylehotelsunsetstrip.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Highsmithargylehotelsunsetstrip.jpg",
+    "credit": "Carol M. Highsmith · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "Sunset Tower above the palms of Sunset Boulevard."
+  },
+  "scene": "Chili’s hotel",
+  "description": "Sunset Tower introduces Chili’s Los Angeles base.",
+  "hint": "From the sidewalk, aim steeply up one corner of the tower with open sky on the right.",
+  "analysis": "The narrow windows stretch into vertical stripes. With the pavement out of view, the hotel seems to go on climbing.",
+  "imdb": "tt0113161",
+  "credits": {
+    "cinematography": [
+      "Donald Peterman"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer Pictures",
+      "Jersey Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Get_Shorty_(film)"
+    ]
+  }
+}

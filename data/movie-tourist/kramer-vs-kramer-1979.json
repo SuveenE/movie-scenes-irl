@@ -1,0 +1,43 @@
+{
+  "id": "kramer-vs-kramer-1979",
+  "film": "Kramer vs. Kramer",
+  "year": 1979,
+  "place": "The Mall, Central Park",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.772764,
+  "lon": -73.971437,
+  "source": "https://movie-tourist.blogspot.com/2016/10/kramer-vs-kramer-1979.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghxN5eWGdroWVHXvtSLvenfwiD_MsMpUwANKLsdZE1tkUKiRzKxG3vWwqmaPCKsyPavvAfJAgNWNnpj5I3xPu_DnTUZvmAvTgrxzfZHRWZm3chOEgh9c5t-xLoxttq6C0dpYWC04ab83g/s1600/BillyBicycle_CentralParkMall.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2016/10/kramer-vs-kramer-1979.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Ted bends over Billy’s bicycle on the tree-lined path."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Central_Park_Mall_and_Literary_Walk_1.jpg/960px-Central_Park_Mall_and_Literary_Walk_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Central_Park_Mall_and_Literary_Walk_1.jpg",
+    "credit": "Rhododendrites · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Rows of trees flanking the Mall in Central Park."
+  },
+  "scene": "Billy’s bicycle lesson",
+  "description": "Ted steadies Billy as he learns to ride along the Mall in Central Park.",
+  "hint": "Stand along the line of benches with two friends close together at the centre. Have one lean down towards the other.",
+  "analysis": "The benches run back to a bright point behind father and son. All that empty path suggests how far Billy might go on his own.",
+  "caution": "Pose on foot and observe local cycling restrictions.",
+  "imdb": "tt0079417",
+  "credits": {
+    "cinematography": [
+      "Néstor Almendros"
+    ],
+    "production": [
+      "Stanley Jaffe Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kramer_vs._Kramer"
+    ]
+  }
+}

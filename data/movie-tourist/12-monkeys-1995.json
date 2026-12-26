@@ -1,0 +1,43 @@
+{
+  "id": "12-monkeys-1995",
+  "film": "12 Monkeys",
+  "year": 1995,
+  "place": "Philadelphia City Hall",
+  "city": "Philadelphia",
+  "country": "United States",
+  "lat": 39.95239444,
+  "lon": -75.16359722,
+  "source": "https://movie-tourist.blogspot.com/2013/07/12-monkeys-1995.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEigw19PDepuFT467PM0DtGG9i7188e-UgSebELHPETADYYOuS2c01ASV_TEcplAFWVxmUWs38vfpIFvAIYCERR9tmH_gxz-hZXoIhn4nLAgjyXtzCTgg5c1o61_jwkYz2QsaKuU0FqDi-/s1600/CityHall1_12Monkeys.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/07/12-monkeys-1995.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "City Hall looms over a blue street scene."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Philadelphia_city_hall.jpg/960px-Philadelphia_city_hall.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Philadelphia_city_hall.jpg",
+    "credit": "Toniklemm · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The tower and roof of Philadelphia City Hall."
+  },
+  "scene": "Cole surfaces",
+  "description": "James Cole finds himself beside Philadelphia City Hall in the 1990s.",
+  "hint": "Face the northeast corner from a pedestrian area. Tilt up to include the ornate roofline with a little of the street below.",
+  "analysis": "The blue cast takes warmth out of the stone. The buildings lean towards one another in the low-angle view, making a familiar city look strange.",
+  "imdb": "tt0114746",
+  "credits": {
+    "cinematography": [
+      "Roger Pratt"
+    ],
+    "production": [
+      "Atlas Entertainment",
+      "Classico Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/12_Monkeys"
+    ]
+  }
+}

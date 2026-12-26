@@ -1,0 +1,43 @@
+{
+  "id": "blow-out-1981",
+  "film": "Blow Out",
+  "year": 1981,
+  "place": "30th Street Station",
+  "city": "Philadelphia",
+  "country": "United States",
+  "lat": 39.95583333,
+  "lon": -75.18194444,
+  "source": "https://movie-tourist.blogspot.com/2013/08/blow-out-1981.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1ntg14jS2uq7FMq6RDG0CvsldPB2uPSc4GLzuzViByDtalTqwqlKDc-HFe5L0ETxGij22lPzQPwJuXazzF-2mg93ke0uYVKoXcTo4Q-ZP4l93nNm48mdCBuZD2icR80SF4YgxdVHsfoHn/s1600/30thStStationInterior1_Blowout.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/08/blow-out-1981.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A figure at left stands beneath the station’s high windows."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/The_west_entrance_of_the_30th_Street_Station_serving_Amtrak%2C_SEPTA%2C_and_NJ_Transit_trains_in_Philadelphia%2C_Pennsylvania%2C_viewed_from_John_F._Kennedy_Boulevard_03.jpg/960px-thumbnail.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_west_entrance_of_the_30th_Street_Station_serving_Amtrak,_SEPTA,_and_NJ_Transit_trains_in_Philadelphia,_Pennsylvania,_viewed_from_John_F._Kennedy_Boulevard_03.jpg",
+    "credit": "Harrison Keely · Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "The long colonnade at the station entrance.",
+    "note": "The location photo shows the station entrance from outside."
+  },
+  "scene": "The station meeting",
+  "description": "Burke poses as a reporter to meet Sally at 30th Street Station.",
+  "hint": "From the edge of the public concourse, put a friend in the lower left with the tall windows in a row behind them.",
+  "analysis": "The windows climb far above the figure in the corner. The scale of the waiting room makes it easy to imagine a stranger going unnoticed.",
+  "imdb": "tt0082085",
+  "credits": {
+    "cinematography": [
+      "Vilmos Zsigmond"
+    ],
+    "production": [
+      "Viscount Associates"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blow_Out"
+    ]
+  }
+}

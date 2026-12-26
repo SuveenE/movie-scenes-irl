@@ -1,0 +1,43 @@
+{
+  "id": "the-fisher-king-1991",
+  "film": "The Fisher King",
+  "year": 1991,
+  "place": "Grand Central Terminal",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.7528,
+  "lon": -73.9772,
+  "source": "https://movie-tourist.blogspot.com/2016/10/the-fisher-king-1991.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBbCmW05kIw7pwkVe5WFxKz3rAoVtwxrDIXxCCCj6P0k93oHqXQvEzLo99FTNqekmsp4tCV4rCfbzWsMnP-73Q_B8dFqfkEpPnJd4rHkd-2aCnbJ-si06_CVnOjsxj9ba7cxe2q5ORcfg/s1600/CentralStation1.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2016/10/the-fisher-king-1991.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A crowd in the concourse stands out against golden window light."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Image-Grand_central_Station_Outside_Night_2.jpg/960px-Image-Grand_central_Station_Outside_Night_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Image-Grand_central_Station_Outside_Night_2.jpg",
+    "credit": "Eric Baetscher (Fcb981) · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Grand Central’s illuminated street facade.",
+    "note": "The location view shows the terminal facade on 42nd Street."
+  },
+  "scene": "Waiting for Lydia",
+  "description": "Jack and Parry wait for Lydia in Grand Central’s main concourse.",
+  "hint": "Face the high windows from the concourse and expose for the daylight so travellers become silhouettes beneath them.",
+  "analysis": "Light from the tall windows breaks the crowd into small groups. A busy station begins to look like a ballroom just before the dance.",
+  "imdb": "tt0101889",
+  "credits": {
+    "cinematography": [
+      "Roger Pratt"
+    ],
+    "production": [
+      "Hill/Obst Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Fisher_King"
+    ]
+  }
+}

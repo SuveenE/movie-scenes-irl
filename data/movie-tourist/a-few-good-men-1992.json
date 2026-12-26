@@ -1,0 +1,42 @@
+{
+  "id": "a-few-good-men-1992",
+  "film": "A Few Good Men",
+  "year": 1992,
+  "place": "Marine Corps War Memorial",
+  "city": "Arlington",
+  "country": "United States",
+  "lat": 38.89044444,
+  "lon": -77.06972222,
+  "source": "https://movie-tourist.blogspot.com/2013/02/a-few-good-men-1992.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikV7j3yqDG2z8-NaiDWX-oFUs1_fbIjqx-RdOB9y17ztgYLkZ25wjspP_GTp3p3RkYYxrz6aEAmfVmM6KoZABfmnahVz2K3rbkfJCPFE8PTBicQv5BxrBrT3eICkk27RGh5Kuo_yRufSg/s1600/IwoJima1_FewGoodMen.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/02/a-few-good-men-1992.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "The flag raisers stand out against the last light of day."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/2018-10-31_15_25_21_The_west_side_of_the_Marine_Corps_War_Memorial_in_Arlington_County%2C_Virginia.jpg/960px-2018-10-31_15_25_21_The_west_side_of_the_Marine_Corps_War_Memorial_in_Arlington_County%2C_Virginia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2018-10-31_15_25_21_The_west_side_of_the_Marine_Corps_War_Memorial_in_Arlington_County,_Virginia.jpg",
+    "credit": "Famartin · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The Marine Corps War Memorial in daylight."
+  },
+  "scene": "The flag raisers",
+  "description": "The Marine Corps War Memorial stands in silhouette against the evening sky.",
+  "hint": "From the memorial grounds, keep the sculpture on the right and expose for the last light above the horizon.",
+  "analysis": "The figures merge into one dark shape beneath the sloping flagpole. A distant line of lights gives the group a city to look out over.",
+  "imdb": "tt0104257",
+  "credits": {
+    "cinematography": [
+      "Robert Richardson"
+    ],
+    "production": [
+      "Castle Rock Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Few_Good_Men"
+    ]
+  }
+}

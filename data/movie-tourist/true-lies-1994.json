@@ -1,0 +1,44 @@
+{
+  "id": "true-lies-1994",
+  "film": "True Lies",
+  "year": 1994,
+  "place": "Ochre Court",
+  "city": "Newport",
+  "country": "United States",
+  "lat": 41.47377222,
+  "lon": -71.29894167,
+  "source": "https://movie-tourist.blogspot.com/2012/07/true-lies-1994.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7fqeQO5h6NbwJNPaFdHTHJN_Dk-JN-v6pzWB-dt-uanOoKrnWSzVtGvBqp1L38kdb8HbK8xzXP75AnayVbQqsx0Vq8KY5K955eCSyZGvzuSZGdr8vmxmdnPLLbi7li06fa2OgC3FYJTM/s1600/OchreCourtTrueLies.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/07/true-lies-1994.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A mansion glows blue behind a gate in the snow."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Ochre_Court%2C_Newport.jpg/960px-Ochre_Court%2C_Newport.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ochre_Court,_Newport.jpg",
+    "credit": "Dennis Heller · Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "Ochre Court viewed across the lawn.",
+    "note": "The film uses a gated approach. The public path offers a different side of the mansion."
+  },
+  "scene": "The Swiss reception",
+  "description": "Ochre Court doubles as the Swiss château where Harry infiltrates a party.",
+  "hint": "From a public viewpoint on the Cliff Walk, frame the gables against the sky with a dark foreground edge below.",
+  "analysis": "The lights set into the stone make the mansion glow against the dark grounds. The bars across the foreground keep us outside with the intruder.",
+  "caution": "Stay on open public paths and respect campus access restrictions.",
+  "imdb": "tt0111503",
+  "credits": {
+    "cinematography": [
+      "Russell Carpenter"
+    ],
+    "production": [
+      "Lightstorm Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/True_Lies"
+    ]
+  }
+}

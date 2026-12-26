@@ -1,0 +1,45 @@
+{
+  "id": "bitter-moon-1992",
+  "film": "Bitter Moon",
+  "year": 1992,
+  "place": "Pont des Arts",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.85833333,
+  "lon": 2.3375,
+  "source": "https://movie-tourist.blogspot.com/2014/05/bitter-moon-1992.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjj61ta21snifo-Blc2xxaIx-ITyC_cXsJq4-baepQQzLMwpu6OM5RxeU0B0T61OJQQ009nYXDmvWWQ-0jqA73GTVBnRcyqX-frBBHNe0etu1ErVofzDd7-pKWJshQ3Gbf5IOpytN786_tn/s1600/PontDesArtsLouvre_BitterMoon.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2014/05/bitter-moon-1992.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Mimi’s red coat stands out behind Oscar on the bridge."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Paris_Pont_des_Arts.jpg/960px-Paris_Pont_des_Arts.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Paris_Pont_des_Arts.jpg",
+    "credit": "Myrabella · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The pedestrian bridge with the Eiffel Tower beyond."
+  },
+  "scene": "Across the Pont des Arts",
+  "description": "Mimi pushes Oscar towards the camera with the Louvre behind them.",
+  "hint": "Face the Louvre end and place one person just behind another, leaving both railings visible.",
+  "analysis": "Two faces stack up against the central arch of the Louvre. Mimi’s bright coat separates the pair from the subdued stonework.",
+  "imdb": "tt0104779",
+  "credits": {
+    "cinematography": [
+      "Tonino Delli Colli"
+    ],
+    "production": [
+      "R.P. Productions",
+      "Timothy Burrill Productions",
+      "Les Films Alain Sarde",
+      "Canal+"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bitter_Moon"
+    ]
+  }
+}

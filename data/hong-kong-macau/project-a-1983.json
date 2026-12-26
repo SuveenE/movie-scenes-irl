@@ -1,0 +1,44 @@
+{
+  "id": "project-a-1983",
+  "film": "Project A",
+  "year": 1983,
+  "imdb": "tt0085127",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Sunny Bay, Lantau",
+  "lat": 22.33086382244581,
+  "lon": 114.02546882629395,
+  "scene": "The missing guns",
+  "description": "The gang heads for a hidden cache by the water on Lantau.",
+  "hint": "Look for a broad gap between the hills and place walkers along the lower edge.",
+  "analysis": "The low camera lets the dark hats cut into the sky. A wide band of pale hillside keeps the group distinct despite their overlapping coats.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2011/05/project-jackie-chan-1983-sunny-bay.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIqGwKTHCsAu3JInMShvGiCqN6qHCxB0RhkaBcK8vwVhnrSPuBpuIj2p0HttmYXg_fSJm5hg8Y3QxZXXUWCXMbIHf808zUyIMmq3nenP8OpND7VyX2upFFgxKG-ENmrhgGn9K1JAGmOOVf/s400-rw/VTS_05_3.VOB_000414918.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2011/05/project-jackie-chan-1983-sunny-bay.html",
+    "credit": "Project A (1983) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The gang heads for a hidden cache by the water on Lantau.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Sunny_Bay_Station_0507.jpg/960px-Sunny_Bay_Station_0507.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunny_Bay_Station_0507.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "credit": "Baycrest · Wikimedia Commons",
+    "alt": "Ta Shui Wan in Hong Kong.",
+    "note": "A station now occupies the former shoreline. The ridge remains visible."
+  },
+  "credits": {
+    "cinematography": [
+      "Cheung Yiu Tsou"
+    ],
+    "production": [
+      "Orange Sky Golden Harvest"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1144590",
+      "https://en.wikipedia.org/wiki/Project_A_(film)"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "hannah-and-her-sisters-1986",
+  "film": "Hannah and Her Sisters",
+  "year": 1986,
+  "place": "Jacqueline Kennedy Onassis Reservoir",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.78508889,
+  "lon": -73.960475,
+  "source": "https://movie-tourist.blogspot.com/2016/10/hannah-and-her-sisters-1986.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg414d7ZtrbmXokuNXMUsTe7CRSN8tLee0ZqDkUwt_-Z_rg-8iWojRIoueDSXEnLixejjtIaK1s2UkDD-fXANf5-aiDZyEqNa_3qM5pxYQ_S7z8tHFlhxRkskUWey4J3UwFSsBfxP0NMGU/s1600/Reservoir_CentralPark.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2016/10/hannah-and-her-sisters-1986.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Mickey walks alone beside the high reservoir fence."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Jacqueline_Kennedy_Onassis_Reservoir.jpg/960px-Jacqueline_Kennedy_Onassis_Reservoir.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jacqueline_Kennedy_Onassis_Reservoir.jpg",
+    "credit": "Carsten Keßler from Münster, Germany · Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The New York skyline across the water."
+  },
+  "scene": "A walk by the reservoir",
+  "description": "Mickey walks beside the reservoir in Central Park.",
+  "hint": "Face along the fence with water on your left and have a friend approach from the far end of the path.",
+  "analysis": "The fence takes up almost half the picture. Its long diagonal presses Mickey into a narrow lane between the water and the trees.",
+  "imdb": "tt0091167",
+  "credits": {
+    "cinematography": [
+      "Carlo Di Palma"
+    ],
+    "production": [
+      "A Jack Rollins and Charles H. Joffe Production"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hannah_and_Her_Sisters"
+    ]
+  }
+}

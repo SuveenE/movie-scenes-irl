@@ -1,0 +1,46 @@
+{
+  "id": "the-girl-with-the-dragon-tattoo-2011",
+  "film": "The Girl with the Dragon Tattoo",
+  "year": 2011,
+  "place": "Stockholm Court House",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "lat": 59.33083333,
+  "lon": 18.04361111,
+  "source": "https://movie-tourist.blogspot.com/2016/08/the-girl-with-dragon-tattoo-2011.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9aH6JFkQQbxD4NVXauoZS9MpK7wPZ6aIkvEw7oSSOs5nYQpFV5mvjDFK0WqmonA4dL57nmZkTwqlibj1EBIow2Dal_afvd8H9Lhsh41LCFDnHT7ehRSIWCqfvqG0cih-xLUo8CUjJYiaIklPGGLm_4Y4G6ioan3VVmnGfVwAGt-uwio1Y95sAMzzcUdA/s972/Court1_Girl2011.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2016/08/the-girl-with-dragon-tattoo-2011.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Umbrellas surround Blomkvist at a dark entrance."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Stockholms_radhus_060409.JPG/960px-Stockholms_radhus_060409.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Stockholms_radhus_060409.JPG",
+    "credit": "Udo Schröter · Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "alt": "Tiled roofs and the tower of Stockholm Court House."
+  },
+  "scene": "The courthouse doors",
+  "description": "Mikael Blomkvist faces the press as he leaves court.",
+  "hint": "From a public pavement, frame a friend in a dark entrance with an umbrella intruding from one side.",
+  "analysis": "The umbrellas close in on the doorway from both sides. The gap left for Blomkvist makes a public entrance feel like a trap.",
+  "caution": "Keep the entrance clear and leave people attending court out of the photo.",
+  "imdb": "tt1568346",
+  "credits": {
+    "cinematography": [
+      "Jeff Cronenweth"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Metro-Goldwyn-Mayer Pictures",
+      "Scott Rudin Productions",
+      "Yellow Bird"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Girl_with_the_Dragon_Tattoo_(2011_film)"
+    ]
+  }
+}

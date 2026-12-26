@@ -1,0 +1,45 @@
+{
+  "id": "ed-wood-1994",
+  "film": "Ed Wood",
+  "year": 1994,
+  "place": "Orpheum Theatre",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.04268,
+  "lon": -118.255341,
+  "source": "https://movie-tourist.blogspot.com/2013/04/ed-wood-1994.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCxjbAb-Lm4L_ejIP1qXhAsMD3EzyQ0zolkmvUxYIa3lhFVzdKgNygbFbdAjNjAy0S9QnA3Iqh5lS4XGmRpnQKtHu4s3vYPQvqlpznJZYo5o2GXfTohaYRzhxAMA7vlxIKgfHFsBMcbLY/s1600/OrpheumTheaterInterior_EdWood.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/04/ed-wood-1994.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Two people face the stage at the rear of a crowded auditorium."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Los_angeles_orpheum_marquee.JPG/960px-Los_angeles_orpheum_marquee.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_angeles_orpheum_marquee.JPG",
+    "credit": "Oleknutlee at en.wikipedia · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "Neon signs above the Orpheum marquee.",
+    "note": "The reference photo shows the Orpheum marquee on Broadway."
+  },
+  "scene": "A seat at the premiere",
+  "description": "Ed enters the auditorium for the screening.",
+  "hint": "Where photography is permitted, face the stage from the back and frame two friends from behind on either side of the aisle.",
+  "analysis": "The ceiling medallions lead the eye towards the distant curtain. Seeing the room over two shoulders makes the screening feel like a shared discovery.",
+  "imdb": "tt0109707",
+  "credits": {
+    "cinematography": [
+      "Stefan Czapsky"
+    ],
+    "production": [
+      "Touchstone Pictures",
+      "Tim Burton Productions",
+      "Di Novi Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ed_Wood_(film)"
+    ]
+  }
+}

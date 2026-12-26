@@ -1,0 +1,43 @@
+{
+  "id": "murder-at-1600-1997",
+  "film": "Murder at 1600",
+  "year": 1997,
+  "place": "Meridian Hill Park",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "lat": 38.921,
+  "lon": -77.0357,
+  "source": "https://movie-tourist.blogspot.com/2012/08/murder-at-1600-1997.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWzZMAySP75_hbyTC_GB8X9kEwsGcEwfBHwCfdOTgwzrgqDPPiApu1DV99CKjW9wXe4Af1-wJL6jzKdooqhik_XYD3Alb_0as4hGANbuVBWOENgnPt1oZCSrSeId1KW4MZUKL1jMFQr1o/s1600/MeridianHillPark_MurderAt1600.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/08/murder-at-1600-1997.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A figure appears high on a stone balustrade among trees."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Cascading_Waterfall%2C_Meridian_Hill_Park_-_3.jpg/960px-Cascading_Waterfall%2C_Meridian_Hill_Park_-_3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cascading_Waterfall,_Meridian_Hill_Park_-_3.jpg",
+    "credit": "Ted Eytan · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The park’s stepped cascade and terraces."
+  },
+  "scene": "A confrontation in the park",
+  "description": "Regis confronts the President’s son at Meridian Hill Park.",
+  "hint": "Look up from the lower terrace and align a small figure above the arch, with the stone rail running across the frame.",
+  "analysis": "The wall hides almost everything at the upper level except the onlooker. That gap in visibility gives the high position an unmistakable advantage.",
+  "imdb": "tt0119731",
+  "credits": {
+    "cinematography": [
+      "Steven Bernstein"
+    ],
+    "production": [
+      "Regency Enterprises",
+      "Kopelson Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Murder_at_1600"
+    ]
+  }
+}

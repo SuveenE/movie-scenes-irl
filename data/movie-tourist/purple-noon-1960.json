@@ -34,10 +34,13 @@
     "kind": "frame"
   },
   "placeView": {
-    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_2Y3-dr57JPLIfZIXGrp2BqKuEHHtkYvMhtIfrMOlXZEY8XqZsWOd94DSh5-xh1vmekBOv_wp6arrs9U9cUjuQyZ_ip3kUW6WLgplyZPaJvFSH5vcXG7hWVtcGYuTVc1XZbXofVpgVIY/s1600/3_Now.jpg",
-    "source": "https://movie-tourist.blogspot.com/2016/11/purple-noon-1960.html",
-    "credit": "Lois via Movie Tourist",
-    "alt": "The stone columns and side doorway of the church on Piazza del Popolo."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Santa_Maria_in_Montesanto_-_esterno.jpg/960px-Santa_Maria_in_Montesanto_-_esterno.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Montesanto_-_esterno.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "DellaGherardesca · Wikimedia Commons",
+    "alt": "Santa Maria in Montesanto, Rome.",
+    "note": "The photograph identifies the church from the outside."
   },
   "imdb": "tt0054189"
 }

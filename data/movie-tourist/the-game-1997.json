@@ -1,0 +1,43 @@
+{
+  "id": "the-game-1997",
+  "film": "The Game",
+  "year": 1997,
+  "place": "Stockton Street Tunnel stairs",
+  "city": "San Francisco",
+  "country": "United States",
+  "lat": 37.7915,
+  "lon": -122.4074,
+  "source": "https://movie-tourist.blogspot.com/2015/08/the-game-1997.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigh_wcBGnmKmzQK9Z4uvsd91BDRri55tfOKM_4zkpvhN5VXGQ3wnNF7PgYszrMpm-vA1pPplQTPViq99_cXDeJYiDaLjIaGYG0i6o-mMWuUeNMZdnfY4r2ve2JIhIlr_dv3Df6kwmYEzIT/s1600/StocktonTunnelSteps.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2015/08/the-game-1997.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A dark figure descends a stairway towards blue light."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Stockton_Street_Tunnel%2C_San_Francisco_%282939103825%29.jpg/960px-Stockton_Street_Tunnel%2C_San_Francisco_%282939103825%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Stockton_Street_Tunnel,_San_Francisco_(2939103825).jpg",
+    "credit": "Ludovic Bertron from New York City, Usa · Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The arch above the entrance to Stockton Street Tunnel."
+  },
+  "scene": "Conrad on the stairs",
+  "description": "Conrad descends the stairs by the Stockton Street Tunnel.",
+  "hint": "Look down the public stairs from the Bush Street end. Expose for the bright landing and keep the rails in both corners.",
+  "analysis": "The handrails seem to close over Conrad’s silhouette. The small patch of light below turns the exit into a target.",
+  "caution": "Keep the stairway clear. Stay out of the road tunnel.",
+  "imdb": "tt0119174",
+  "credits": {
+    "cinematography": [
+      "Harris Savides"
+    ],
+    "production": [
+      "Propaganda Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Game_(1997_film)"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "all-about-eve-1950",
+  "film": "All About Eve",
+  "year": 1950,
+  "place": "John Golden Theatre",
+  "city": "New York City",
+  "country": "United States",
+  "lat": 40.75875,
+  "lon": -73.98794444,
+  "source": "https://movie-tourist.blogspot.com/2016/10/all-about-eve-1950.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgohF8pNL6twNJTs_V_MJE8UcXATqJpMTwzTGUHrTBQfOWGuKDekhTTLoh_rcOcupMUeTAfpPVSurW2xqmD3naUgpVGPcgQCyXxRAtCfNfiLqJQjReb_U7NBTUMJXuSBp_8lQgK6N0d8F8/s1600/GoldenTheater1_252_W45St.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2016/10/all-about-eve-1950.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Margo Channing’s name glows above a busy night street."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/John_Golden_Theatre_-_Operation_Mincemeat_%2855282653092%29.jpg/960px-John_Golden_Theatre_-_Operation_Mincemeat_%2855282653092%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:John_Golden_Theatre_-_Operation_Mincemeat_(55282653092).jpg",
+    "credit": "Ajay Suresh · Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "The yellow Golden Theatre marquee."
+  },
+  "scene": "Margo on the marquee",
+  "description": "Margo Channing’s name lights up the theatre on West 45th Street.",
+  "hint": "Look along the sidewalk at night. Hold the nearest marquee in the top right and leave room for the other signs beyond it.",
+  "analysis": "The bright rectangle of lettering towers over a line of dark figures. Margo has a huge presence here before she even appears.",
+  "imdb": "tt0042192",
+  "credits": {
+    "cinematography": [
+      "Milton R. Krasner"
+    ],
+    "production": [
+      "20th Century-Fox"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/All_About_Eve"
+    ]
+  }
+}

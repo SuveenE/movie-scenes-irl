@@ -1,0 +1,42 @@
+{
+  "id": "broadcast-news-1987",
+  "film": "Broadcast News",
+  "year": 1987,
+  "place": "Jefferson Memorial",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "lat": 38.88138889,
+  "lon": -77.03652778,
+  "source": "https://movie-tourist.blogspot.com/2013/04/broadcast-news-1987.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6mgDIePDyJgSpY__NBcPieQWB4R_YLIiWhLKUGSDnV5yCoVy2B8ifz0gxn0nUE3LSvobxVpmXPuD-O1FbBlQ3b8Lrw-ueCXQr-mBS7nBje4B6Lf42xDK6_yNubK07fU4G7u6aY37k4Wo/s1600/JeffersonMemorial1_BroadcastNews.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/04/broadcast-news-1987.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Dark foliage partially hides the floodlit columns."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/JeffersonMemorialNightFB.jpg/960px-JeffersonMemorialNightFB.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:JeffersonMemorialNightFB.jpg",
+    "credit": "Brian Hamfeldt · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The memorial reflected in the Tidal Basin."
+  },
+  "scene": "An evening together",
+  "description": "Jane and Tom visit the Jefferson Memorial after dark.",
+  "hint": "From the approach, let foliage cover the left side of the dome and keep the lit portico visible on the right.",
+  "analysis": "Leaves screen part of the building and soften the hard lines of the portico. The memorial looks unusually secluded for a date.",
+  "imdb": "tt0092699",
+  "credits": {
+    "cinematography": [
+      "Michael Ballhaus"
+    ],
+    "production": [
+      "Gracie Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Broadcast_News_(film)"
+    ]
+  }
+}

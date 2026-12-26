@@ -1,0 +1,44 @@
+{
+  "id": "the-bucket-list-2007",
+  "film": "The Bucket List",
+  "year": 2007,
+  "imdb": "tt0825232",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Central waterfront across Victoria Harbour",
+  "lat": 22.2860695,
+  "lon": 114.1625605,
+  "scene": "A stop in Hong Kong",
+  "description": "The Hong Kong sequence opens on the lights of Central across Victoria Harbour.",
+  "hint": "From the Kowloon promenade, keep a narrow strip of water beneath the skyline and expose for the lights.",
+  "analysis": "The blue sky outlines the hill while tiny windows pick out individual towers. The narrow strip of reflections anchors the otherwise dark city.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2020/12/the-bucket-list-morgan-freeman-2007.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNIe8O8N3Ux6ju-pRXkA_FeiHA6mq999JqwwwcMjEGvLLd6qhpXiRHDv_OEzyx7wK7yGcPLISDzSN3EXgLitg4e8WnnhwGtKu8azv7DuR4fcNVAeLVXf9xSy9J4bW490O62ZfnECvzckLa/w400-h225-rw/vlcsnap-2020-12-30-11h22m22s336.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2020/12/the-bucket-list-morgan-freeman-2007.html",
+    "credit": "The Bucket List (2007) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The Hong Kong sequence opens on the lights of Central across Victoria Harbour.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Hong_Kong_Island_Skyline_2009.jpg/960px-Hong_Kong_Island_Skyline_2009.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Island_Skyline_2009.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "WiNG · Wikimedia Commons",
+    "alt": "Central, Hong Kong in Hong Kong.",
+    "note": "This photograph shows Central in daylight. The film image establishes the city before an interior sequence."
+  },
+  "credits": {
+    "cinematography": [
+      "John Schwartzman"
+    ],
+    "production": [
+      "Zadan/Meron Productions",
+      "Reiner/Greisman Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Bucket_List"
+    ]
+  }
+}

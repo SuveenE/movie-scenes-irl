@@ -1,0 +1,46 @@
+{
+  "id": "million-dollar-baby-2004",
+  "film": "Million Dollar Baby",
+  "year": 2004,
+  "place": "Grand Olympic Auditorium",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.0341,
+  "lon": -118.268,
+  "source": "https://movie-tourist.blogspot.com/2013/01/million-dollar-baby-2004.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwqXKxkl5yByzBz05qKqHcnCMtIAzfPd1sPQVmglfYI9qcumAeSS9NLN6PIRX1glu2rBI4TIUuoz8yEFW19GnUVLpna7PicX9pV-IWn3eTunDhO1Tok2vaTdA8MHgH04Uo1iC863-nVww/s1600/FightGrandOlympicAuditorium_MillionDollarBaby.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/01/million-dollar-baby-2004.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A brightly lit boxing ring surrounded by spectators."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Exterior_view_of_the_Olympic_Auditorium_in_Los_Angeles%2C_ca.1920-1929_%28CHS-35279%29.jpg/960px-Exterior_view_of_the_Olympic_Auditorium_in_Los_Angeles%2C_ca.1920-1929_%28CHS-35279%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_Olympic_Auditorium_in_Los_Angeles,_ca.1920-1929_(CHS-35279).jpg",
+    "credit": "Unknown photographer · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "An archival view of the Grand Olympic Auditorium.",
+    "note": "The location image is an archival photograph of the building."
+  },
+  "scene": "Willie’s bout",
+  "description": "Willie fights in the ring at the Grand Olympic Auditorium.",
+  "hint": "For a recreation at a permitted boxing venue, shoot down from the stands with all four corners of the ring visible.",
+  "analysis": "The bright square of canvas stands out against the dark audience. From high above, even a small shift in the fighters’ positions is clear.",
+  "caution": "The former arena has changed use. Recreate the ring elsewhere and stay outside the building.",
+  "imdb": "tt0405159",
+  "credits": {
+    "cinematography": [
+      "Tom Stern"
+    ],
+    "production": [
+      "Lakeshore Entertainment",
+      "Malpaso Productions",
+      "Ruddy Morgan Organization"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Million_Dollar_Baby"
+    ]
+  }
+}

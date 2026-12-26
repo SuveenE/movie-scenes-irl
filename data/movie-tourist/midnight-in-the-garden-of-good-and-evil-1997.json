@@ -1,0 +1,43 @@
+{
+  "id": "midnight-in-the-garden-of-good-and-evil-1997",
+  "film": "Midnight in the Garden of Good and Evil",
+  "year": 1997,
+  "place": "Forsyth Park",
+  "city": "Savannah",
+  "country": "United States",
+  "lat": 32.0676,
+  "lon": -81.0963,
+  "source": "https://movie-tourist.blogspot.com/2022/11/midnight-in-garden-of-good-and-evil-1997.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN8ziU7PG8wsw6c5e1ZPlILwdkTXjdtaKh8b4cxk-YFv5ScGTAMc0Fgo09vOSN1BpjGDnwCXaumXrHOoy7jtr_yvRajZ4TlwTUK1DMZPUUcj643OYIZoiQLRYOxcFIKBBUWAcrA3IjEHpGXjS0Oxy1gxRaa3xxkV-OQ_wHxg-GN2pKD4Qukb5ZDi8P/s853/ForsythPark2.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2022/11/midnight-in-garden-of-good-and-evil-1997.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A man holds out an empty leash on the path to the fountain."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Forsyth_fountain_2019.jpeg/960px-Forsyth_fountain_2019.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:Forsyth_fountain_2019.jpeg",
+    "credit": "Seasider53 · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The Forsyth Park fountain in daylight."
+  },
+  "scene": "The invisible dog",
+  "description": "Kelso and Williams spot a man taking an imaginary dog for a walk.",
+  "hint": "Face the fountain from under the trees and have a friend walk away with one hand held out to the side.",
+  "analysis": "A long patch of bare path makes room for a dog that never appears. The walker’s outstretched hand completes the joke.",
+  "imdb": "tt0119668",
+  "credits": {
+    "cinematography": [
+      "Jack N. Green"
+    ],
+    "production": [
+      "Malpaso Productions",
+      "Silver Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Midnight_in_the_Garden_of_Good_and_Evil_(film)"
+    ]
+  }
+}

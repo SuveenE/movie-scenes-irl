@@ -1,0 +1,44 @@
+{
+  "id": "scorpio-1973",
+  "film": "Scorpio",
+  "year": 1973,
+  "place": "Healy Hall",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "lat": 38.90727778,
+  "lon": -77.07272222,
+  "source": "https://movie-tourist.blogspot.com/2015/05/scorpio-1973.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjs5qzzq49S-_4qWdWf1ezBAOUeDZOjcDrLyO-oa_3A_sdV8BaXcXJpiQXCpRsAyAU_D4tdLjPEAnwVahyphenhyphenKrH62VknehVko-VKJOV9pi76FCH5_jY9_9ZnCFc8ccPNRzRyO7u7nHqZXgVGL/s1600/DelonWatchingHunnicuttHealyHall.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2015/05/scorpio-1973.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A car in the foreground partly hides a group near Healy Hall."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Georgetown_University_%2853821005319%29.jpg/960px-Georgetown_University_%2853821005319%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Georgetown_University_(53821005319).jpg",
+    "credit": "ajay_suresh · Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The towers of Healy Hall above the main entrance."
+  },
+  "scene": "Watching Susan",
+  "description": "Laurier watches Susan approach her car outside Healy Hall.",
+  "hint": "From an open campus walk, keep a parked car large at lower left and put a small group near the lit entrance.",
+  "analysis": "The car takes up most of the foreground. The distance to the people beyond it gives the shot the feel of a stakeout.",
+  "imdb": "tt0070653",
+  "credits": {
+    "cinematography": [
+      "Robert Paynter"
+    ],
+    "production": [
+      "The Mirisch Corporation",
+      "Scimitar Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q644749",
+      "https://en.wikipedia.org/wiki/Scorpio_(film)"
+    ]
+  }
+}

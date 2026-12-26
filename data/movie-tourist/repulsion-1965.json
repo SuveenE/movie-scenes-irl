@@ -1,0 +1,44 @@
+{
+  "id": "repulsion-1965",
+  "film": "Repulsion",
+  "year": 1965,
+  "place": "Hammersmith Bridge",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.48833333,
+  "lon": -0.23027778,
+  "source": "https://movie-tourist.blogspot.com/2012/07/repulsion-1965.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6rURWtgoep4zsc6CD4qSvqn0fumP81Xwt6Qhyphenhypheng2tFAXMbGBMw4KV-BNcbRZ-P2Wq2g0XYbcu9uP90yZJ67RCwXhVCijbMZN4gcvyIdN-go3831P-1B3kEkEpd9hHqclXYMs-mS9P7c9-q/s1600/HammersmithBridge_Repulsion.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/07/repulsion-1965.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Carole in close-up beside a patterned bridge railing."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Hammersmith_Bridge_2008_06_19.jpg/960px-Hammersmith_Bridge_2008_06_19.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hammersmith_Bridge_2008_06_19.jpg",
+    "credit": "Alex.muller · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The green suspension towers of Hammersmith Bridge."
+  },
+  "scene": "Carole on the bridge",
+  "description": "Carole wanders onto Hammersmith Bridge.",
+  "hint": "From an open pedestrian area, move close to a friend’s face with the patterned railing trailing away behind one shoulder.",
+  "analysis": "The railing gives the street a clear direction. Carole’s unfocused gaze seems entirely disconnected from it, even in close-up.",
+  "caution": "Check local closures and use the river approach if the bridge is unavailable.",
+  "imdb": "tt0059646",
+  "credits": {
+    "cinematography": [
+      "Gilbert Taylor"
+    ],
+    "production": [
+      "Compton Films",
+      "Tekli British Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Repulsion_(film)"
+    ]
+  }
+}

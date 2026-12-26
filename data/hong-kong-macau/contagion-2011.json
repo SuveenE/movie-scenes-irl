@@ -1,0 +1,45 @@
+{
+  "id": "contagion-2011",
+  "film": "Contagion",
+  "year": 2011,
+  "imdb": "tt1598778",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Tung Choi Street",
+  "lat": 22.317870376089203,
+  "lon": 114.17088086665649,
+  "scene": "The van in Mong Kok",
+  "description": "A black van carries Dr Orantes through a narrow shopping street.",
+  "hint": "Let the buildings converge on a vehicle in the middle distance from a safe pavement viewpoint.",
+  "analysis": "The van sits alone in a long, narrow corridor of façades. A cool green cast and empty shopfronts give the journey a subdued quality.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2014/06/contagion-matt-damon-2011-tung-choi.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi90ubBXz_c7NHN5L5wjoyzWeMkMI0JtqzfdMBZQ6nRN_4Txb4VCIZ2goRsjiWowzefYInI1Dn-TbzTMtaNbIiPRlOqO4NpOwXoU3XXxA1KTeHowIr3r5zg1DqbgSU3fS3qsM3vuXYVf7Ij/s400-rw/vlcsnap-3484-10-12-00h20m05s530.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2014/06/contagion-matt-damon-2011-tung-choi.html",
+    "credit": "Contagion (2011) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A black van carries Dr Orantes through a narrow shopping street.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Tung_Choi_Street_201705.JPG/960px-Tung_Choi_Street_201705.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Tung_Choi_Street_201705.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Wpcpey · Wikimedia Commons",
+    "alt": "Tung Choi Street in Hong Kong.",
+    "note": "The photograph shows market stalls on a busier stretch of the street."
+  },
+  "credits": {
+    "cinematography": [
+      "Peter Andrews"
+    ],
+    "production": [
+      "Participant Media",
+      "Imagenation Abu Dhabi",
+      "Double Feature Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Contagion_(2011_film)"
+    ]
+  }
+}

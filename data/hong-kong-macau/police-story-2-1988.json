@@ -1,0 +1,46 @@
+{
+  "id": "police-story-2-1988",
+  "film": "Police Story 2",
+  "year": 1988,
+  "imdb": "tt0095403",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Chatham Road North at Fat Kwong Street",
+  "lat": 22.30964,
+  "lon": 114.184662,
+  "scene": "Ka Kui breaks away",
+  "description": "Ka Kui follows Chatham Road North after sending the gang ahead.",
+  "hint": "Compare the low bridge arch with the line of traffic. Keep the bright road surface in the lower third.",
+  "analysis": "The flyover cuts a dark arc across a strip of bright sky. Vehicles blur beneath it, leaving the bridge as the only still shape.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2023/02/police-story-2-jackie-chan-1988-chatham.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuZbYcG_c1KbnBEsIC4J0nWY4sBB7Vd-xKkl1ctFxvpJNmSmf_p8cbY1o5PgkiP7wXTSPB1AhAL6bwxQnfHkbiO619lCFa5wdDzPw2WzaqBZA7mD4YGDmjj6WyYWrFoMoHIDeq8QnhS5ry8rBIBwb81D9D-gyWIbSPqKeqCCEcFqwAimRYv30dEdIA/w400-h174-rw/vlcsnap-2023-02-01-19h02m17s188.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2023/02/police-story-2-jackie-chan-1988-chatham.html",
+    "credit": "Police Story 2 (1988) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Ka Kui follows Chatham Road North after sending the gang ahead.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/HK_Chatham_Road_South_2009.jpg/960px-HK_Chatham_Road_South_2009.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:HK_Chatham_Road_South_2009.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "WiNG · Wikimedia Commons",
+    "alt": "Chatham Road in Hong Kong.",
+    "note": "The photograph shows the Chatham Road corridor away from the flyover."
+  },
+  "caution": "The film camera is close to fast traffic. Use an existing image.",
+  "filesOnly": true,
+  "credits": {
+    "cinematography": [
+      "Cheung Yiu Cho",
+      "Danny Lee Yau Tong"
+    ],
+    "production": [
+      "Golden Way Films Ltd."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Police_Story_2"
+    ]
+  }
+}

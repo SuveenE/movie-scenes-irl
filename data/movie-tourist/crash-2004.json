@@ -1,0 +1,48 @@
+{
+  "id": "crash-2004",
+  "film": "Crash",
+  "year": 2004,
+  "place": "Los Angeles City Hall",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.0536,
+  "lon": -118.243,
+  "source": "https://movie-tourist.blogspot.com/2013/04/crash-2004.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3NzaqSnlxrqHF_34BEF3YtZkxPkbqhNzEuk-WAQVDFKG6FSVwS9m-Bcm4gtBud61lmYTU8ysk8DHaANziHumIpuvK7fJpaIslgVixOmoV6iXdK52Q0Bgv8k6YXJFqb8INf2-Eb4jIIMRC/s1600/LACityHallInterior1_Crash.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/04/crash-2004.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Two people carry papers through a vaulted corridor."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Los_Angeles_City_Hall_2013.jpg/960px-Los_Angeles_City_Hall_2013.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_City_Hall_2013.jpg",
+    "credit": "Michael J Fromholtz · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "The white tower of City Hall at night.",
+    "note": "The location image shows City Hall’s exterior."
+  },
+  "scene": "The district attorney’s office",
+  "description": "Two staff members walk the corridors of Los Angeles City Hall.",
+  "hint": "Where visitor photography is allowed, frame two walkers from the waist up with an arch visible over one shoulder.",
+  "analysis": "The bright arch pulls the corridor back into the distance. Papers in hand and little space between them make the conversation feel hurried.",
+  "imdb": "tt0375679",
+  "credits": {
+    "cinematography": [
+      "J. Michael Muro"
+    ],
+    "production": [
+      "Bob Yari Productions",
+      "DEJ Productions",
+      "Bull's Eye Entertainment",
+      "Blackfriars Bridge Productions",
+      "Harris Company",
+      "ApolloProScreen Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crash_(2004_film)"
+    ]
+  }
+}

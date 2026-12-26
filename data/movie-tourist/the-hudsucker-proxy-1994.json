@@ -1,0 +1,44 @@
+{
+  "id": "the-hudsucker-proxy-1994",
+  "film": "The Hudsucker Proxy",
+  "year": 1994,
+  "place": "Merchandise Mart",
+  "city": "Chicago",
+  "country": "United States",
+  "lat": 41.8884,
+  "lon": -87.6355,
+  "source": "https://movie-tourist.blogspot.com/2012/12/the-hudsucker-proxy-1994.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghAZzeWvrB_mtIoQYZ1B7TI6kymbTytdH3b_hxY6LcdkNH7-exj3kmf_cUAhWGbUxgJobkgC2I_VO4WB97LvBH_PX_Xl9wXsDLrb6BsTcMNAQ-lOOh8-J99apvY55lrLP-HvvzIg6RDDY/s1600/MerchandiseMartEntrance_HudsuckerProxy.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/12/the-hudsucker-proxy-1994.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A deeply recessed entrance in a pale stone office block."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Merchandise_Mart_080405.jpg/960px-Merchandise_Mart_080405.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Merchandise_Mart_080405.jpg",
+    "credit": "User:JeremyA · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The Merchandise Mart seen from across the river."
+  },
+  "scene": "Hudsucker headquarters",
+  "description": "The Chicago Merchandise Mart supplies the facade of Hudsucker Industries.",
+  "hint": "Stand back from the public entrance and centre the recessed doors between strips of pale stone.",
+  "analysis": "The deep rectangular opening dwarfs the doors inside it. The office already looks forbidding before we meet the people running it.",
+  "imdb": "tt0110074",
+  "credits": {
+    "cinematography": [
+      "Roger Deakins"
+    ],
+    "production": [
+      "Silver Pictures",
+      "Working Title Films",
+      "PolyGram Filmed Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hudsucker_Proxy"
+    ]
+  }
+}

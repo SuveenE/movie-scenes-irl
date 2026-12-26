@@ -1,0 +1,44 @@
+{
+  "id": "rush-hour-2-2001",
+  "film": "Rush Hour 2",
+  "year": 2001,
+  "imdb": "tt0266915",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Public Square Street",
+  "lat": 22.309882614618378,
+  "lon": 114.16905376322939,
+  "scene": "Carter wanders off",
+  "description": "Traffic crowds the route outside the old Yau Ma Tei station as Carter walks away.",
+  "hint": "Face east along the pavement with the projecting signs high above the traffic.",
+  "analysis": "The dark line of cars fills the lower edge. A single horizontal sign cuts across the pale verticals of the buildings behind it.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2016/07/rush-hour-2-jackie-chan-2001-public.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXR14VGn7Sz0FDAnUxtOBs5Rzj9TI_uAfPdI_G4oHZeEySerIADWXpqq30YcABSP6NBEy9Bz1BYp9eQrF2VIaB_VMT3cjDCecRe1hWqOh75nMzosuBfDK_i5701rZYV9bgXzvRx0olBuIM/s400-rw/vlcsnap-2016-06-08-13h15m47s42.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2016/07/rush-hour-2-jackie-chan-2001-public.html",
+    "credit": "Rush Hour 2 (2001) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Traffic crowds the route outside the old Yau Ma Tei station as Carter walks away.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/HK_Public_Square_Street.jpg/960px-HK_Public_Square_Street.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:HK_Public_Square_Street.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "WiNG · Wikimedia Commons",
+    "alt": "Public Square Street in Hong Kong.",
+    "note": "The comparison shows the same street in quieter traffic."
+  },
+  "credits": {
+    "cinematography": [
+      "Matthew F. Leonetti"
+    ],
+    "production": [
+      "Roger Birnbaum Productions",
+      "Salon Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rush_Hour_2"
+    ]
+  }
+}

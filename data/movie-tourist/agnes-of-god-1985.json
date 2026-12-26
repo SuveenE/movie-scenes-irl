@@ -1,0 +1,45 @@
+{
+  "id": "agnes-of-god-1985",
+  "film": "Agnes of God",
+  "year": 1985,
+  "place": "Saint-Sulpice Library",
+  "city": "Montreal",
+  "country": "Canada",
+  "lat": 45.51527778,
+  "lon": -73.56416667,
+  "source": "https://movie-tourist.blogspot.com/2024/05/agnes-of-god-1985.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWVlKa5DBySYXNC1eMWsmF3aOcwepckZ_sAfnCLuQHrRN0Kd9H_1GEISXazRb9Mmnj5U2TsofDI-bWBQ9xZijZqnE3KphBwL5iPSNpaubqbd4jlNlXrC0_OYKK5fiyLq8LcfupnvAY3aVSRP5yPOFGCX9EAi0bq8yWa3QrpDmrvarny0qX4q1LIGXnKGE/s720/Library1_Agnes.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2024/05/agnes-of-god-1985.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Globe lamps and a library sign flank the stone steps."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bibliotheque_Saint-Sulpice.jpg/960px-Bibliotheque_Saint-Sulpice.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bibliotheque_Saint-Sulpice.jpg",
+    "credit": "Jeangagnon · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The library facade behind leafy trees."
+  },
+  "scene": "A visit to the archives",
+  "description": "Martha climbs the steps of the library on rue Saint-Denis.",
+  "hint": "From the public sidewalk, place the library sign at left and angle across the steps towards the globe lamps.",
+  "analysis": "The sign nearly obscures the person climbing the steps. It tells us what sort of institution awaits her before we see inside.",
+  "imdb": "tt0088683",
+  "credits": {
+    "cinematography": [
+      "Sven Nykvist"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Delphi IV Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q394816",
+      "https://en.wikipedia.org/wiki/Agnes_of_God_(film)",
+      "https://fr.wikipedia.org/wiki/Agn%C3%A8s_de_Dieu"
+    ]
+  }
+}

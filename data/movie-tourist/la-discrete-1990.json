@@ -1,0 +1,44 @@
+{
+  "id": "la-discrete-1990",
+  "film": "La Discrète",
+  "year": 1990,
+  "place": "Fontaine Saint-Sulpice",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.85083333,
+  "lon": 2.33333333,
+  "source": "https://movie-tourist.blogspot.com/2014/05/la-discrete-1990.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSvtfs_FbeRnISIUiEBomkXEtlviplqCY7Qu5SbOE34zcHpGGY4PQ6WTu7JWLC3hvF9mJCM2wurG3ZqE60UHS8HCvlH09e2ymt1V98fByrH0WLovFAWj5hoPmEJelJtgZi4uX-gMk_G_BO/s1600/PlStSulpiceFountain_Discrete.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2014/05/la-discrete-1990.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Pigeons fly up as Antoine passes the stone basin."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Fontaine_Saint-Sulpice_Paris_2008-03-14.jpg/960px-Fontaine_Saint-Sulpice_Paris_2008-03-14.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fontaine_Saint-Sulpice_Paris_2008-03-14.jpg",
+    "credit": "Coyau · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The fountain in Place Saint-Sulpice."
+  },
+  "scene": "Across the square",
+  "description": "Antoine passes the fountain on his way to a favourite café.",
+  "hint": "Frame the foot of the fountain from across the paving and catch a walker on the right moving to the left.",
+  "analysis": "The tiers of stone set up a series of level lines. A sudden flurry of pigeons breaks the pattern around Antoine’s stride.",
+  "imdb": "tt0099436",
+  "credits": {
+    "cinematography": [
+      "Romain Winding"
+    ],
+    "production": [
+      "Lazennec Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3208293",
+      "https://en.wikipedia.org/wiki/La_Discrète",
+      "https://fr.wikipedia.org/wiki/La_Discr%C3%A8te"
+    ]
+  }
+}

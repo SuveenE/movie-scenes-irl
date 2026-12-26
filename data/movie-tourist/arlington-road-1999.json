@@ -1,0 +1,47 @@
+{
+  "id": "arlington-road-1999",
+  "film": "Arlington Road",
+  "year": 1999,
+  "place": "Arlington Memorial Bridge",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "lat": 38.88722222,
+  "lon": -77.05555556,
+  "source": "https://movie-tourist.blogspot.com/2013/01/arlington-road-1999.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0p9_HjZoHPw4ZYW5x_LrjcSIJEUG_YPRT4cd6chXzwhnofLgFu5_EQqAsxu7Bh5D6wjdLvyz3utVeK1T2AS9wOfamaSyE3TsTcdlHS4Isc_00lBBQdPVM3LFf22T8CPj21Vn_FblQFmY/s1600/ArlingtonMemorialBridge_ArlingtonRoad.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/01/arlington-road-1999.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "The roadway crosses the water towards the Lincoln Memorial."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Arlington_Memorial_Bridge_2020c.jpg/960px-Arlington_Memorial_Bridge_2020c.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Arlington_Memorial_Bridge_2020c.jpg",
+    "credit": "Antony-22 · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The stone arches of Arlington Memorial Bridge.",
+    "note": "The original angle is elevated. The riverbank gives a lower view."
+  },
+  "scene": "The warning",
+  "description": "Faraday races across the Potomac to warn the FBI.",
+  "hint": "From a public riverside viewpoint, face the Lincoln Memorial and let the bridge narrow towards it.",
+  "analysis": "The white memorial sits precisely at the end of the crossing. The straight approach gives Faraday’s drive a visible destination.",
+  "imdb": "tt0137363",
+  "credits": {
+    "cinematography": [
+      "Bobby Bukowski"
+    ],
+    "production": [
+      "Screen Gems",
+      "Lakeshore Entertainment",
+      "Tom Gorai Productions",
+      "Marc Samuelson Productions",
+      "Arlington Road Productions Corp."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arlington_Road"
+    ]
+  }
+}

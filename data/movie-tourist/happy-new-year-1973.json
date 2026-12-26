@@ -32,10 +32,12 @@
     "kind": "frame"
   },
   "placeView": {
-    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilN_ebmMKGZTGd_nxH8Q6LgAJljE_SHfbHdOXcZULGNoNvOfNZ_kAI10_3qXNyfV6j1CEyfC222DzAS97Wt8NZ9JPrVGNAovuAI6iXohCUv7ipjF74gWBFx2BTkWe450KPkUhg8Vk46bDcLrgoWZmAH7KGNCWkWoSiZqHxVcKm4Vzr0c0mw2gmKtGXuik/s800/Paris_CinemaRex_Now800.jpg",
-    "source": "https://movie-tourist.blogspot.com/2025/07/happy-new-year-1973.html",
-    "credit": "Lois via Movie Tourist",
-    "alt": "The modern marquee and vertical light strips on the corner of Le Grand Rex."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/GrandRexFacade_90ans.jpg/960px-GrandRexFacade_90ans.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:GrandRexFacade_90ans.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Thomas Laconis · Wikimedia Commons",
+    "alt": "Grand Rex in Paris."
   },
   "imdb": "tt0069815"
 }

@@ -1,0 +1,43 @@
+{
+  "id": "clear-and-present-danger-1994",
+  "film": "Clear and Present Danger",
+  "year": 1994,
+  "place": "Washington Dulles International Airport",
+  "city": "Dulles",
+  "country": "United States",
+  "lat": 38.94444444,
+  "lon": -77.45583333,
+  "source": "https://movie-tourist.blogspot.com/2012/12/clear-and-present-danger-1994.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZZ95CE5KS2WoSZ68qEGgGk2ZTvg4fSL0ivloeM1_D_b3X4XwsW5A32AfSVKkphDO9upKxfgURscypWyGy9oPDbPLM_oQN8UmfOKb1jdRKUB0UWZb1gPv2x4CkBQsa9jcaYc9bP69n_xY/s1600/DullesAirport_ClearAndPresent.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/12/clear-and-present-danger-1994.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "An aerial view of the control tower and terminal against snow."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Washington_Dulles_International_Airport_at_Dusk.jpg/960px-Washington_Dulles_International_Airport_at_Dusk.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Washington_Dulles_International_Airport_at_Dusk.jpg",
+    "credit": "Joe Ravi · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Dulles Airport’s curved roof and control tower at dusk.",
+    "note": "The film uses an aerial viewpoint. The location photo shows the terminal from ground level."
+  },
+  "scene": "Arrival at Dulles",
+  "description": "A high shot introduces the main terminal at Washington Dulles.",
+  "hint": "From a public terminal approach, hold the control tower near the middle and let the long roof sweep across the frame.",
+  "analysis": "The low roof draws a diagonal across a wide field of snow. The tower interrupts it like a marker, giving the airport an instantly legible shape.",
+  "imdb": "tt0109444",
+  "credits": {
+    "cinematography": [
+      "Donald McAlpine"
+    ],
+    "production": [
+      "Mace Neufeld Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clear_and_Present_Danger_(film)"
+    ]
+  }
+}

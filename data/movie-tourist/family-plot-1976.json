@@ -1,0 +1,45 @@
+{
+  "id": "family-plot-1976",
+  "film": "Family Plot",
+  "year": 1976,
+  "place": "Bullocks Wilshire",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.06161,
+  "lon": -118.28827,
+  "source": "https://movie-tourist.blogspot.com/2012/08/family-plot-1976.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjoxUg6XcQoXY9EpipVN3zUnIwHda9Q5pkQkZ-ZseSO8dx_OLdKTPL49mffW4FQh8TntE7me-GYor2ghiVd9_6xvAHpzrd02Rw2hvNl24wKgtJpUryBNQAXMXxxCbRwsYZxlEyY52L6yrs/s1600/DepartmentStore_FamilyPlot.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/08/family-plot-1976.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Two figures beside brightly lit glass display counters."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Bullocks_Wilshire.jpg/960px-Bullocks_Wilshire.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bullocks_Wilshire.jpg",
+    "credit": "Antoine Taveneaux · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The Art Deco tower of Bullocks Wilshire.",
+    "note": "The photo shows the former department store from outside."
+  },
+  "scene": "Looking for the chauffeur’s daughter",
+  "description": "George searches the department store for the chauffeur’s daughter.",
+  "hint": "In a shop that permits photographs, look across a glass counter and position two friends at one end.",
+  "analysis": "Reflections spread the bright displays across the picture. The two people at the right are easy to lose among all that merchandise.",
+  "caution": "The building now houses a law school. Recreate the interior elsewhere.",
+  "imdb": "tt0074512",
+  "credits": {
+    "cinematography": [
+      "Leonard J. South"
+    ],
+    "production": [
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q47296",
+      "https://en.wikipedia.org/wiki/Family_Plot"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "baraka-1992",
+  "film": "Baraka",
+  "year": 1992,
+  "imdb": "tt0103767",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Kowloon City",
+  "lat": 22.330368,
+  "lon": 114.190848,
+  "scene": "The old flight path",
+  "description": "A plane passes above scaffolding as it approaches Kai Tak.",
+  "hint": "Look up from the pavement and set a projecting sign diagonally across the open sky.",
+  "analysis": "A dense web of poles competes with the outline of the aircraft. That visual overlap brings air traffic startlingly close to the street.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2025/08/baraka-ron-fricke-1992-kowloon-city.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4DOugdYiVUwzRnTLfsJMpILhi4MR4sCXSMdEeQHP62i32phT0HPdVBH6suZoZKpXazoyl9ZYI3ulkgULWEW4xL3G8pcOsQ9G3sZs3luz_gXd_4Qr7L1gYNs7SCR4rpGPG7tp_WvNFlCVnM_YxPQgM4kRT47A0VxPXV8Ntyr7_K03EX4_WF5QvdxwHHlU/w400-h160-rw/Screenshot%202025-06-01%20203451.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2025/08/baraka-ron-fricke-1992-kowloon-city.html",
+    "credit": "Baraka (1992) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A plane passes above scaffolding as it approaches Kai Tak.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Kowloon_City_2008.jpg/960px-Kowloon_City_2008.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kowloon_City_2008.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "WiNG · Wikimedia Commons",
+    "alt": "Kowloon City in Hong Kong.",
+    "note": "The district is visible from the hills. The former airport approach is no longer active."
+  },
+  "credits": {
+    "cinematography": [
+      "Ron Fricke"
+    ],
+    "production": [
+      "Magidson Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baraka_(film)"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "frenzy-1972",
+  "film": "Frenzy",
+  "year": 1972,
+  "place": "County Hall",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.50194444,
+  "lon": -0.11888889,
+  "source": "https://movie-tourist.blogspot.com/2012/08/frenzy-1972.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9ohWmBxD5xPuyXcoO17wID2Rike3ve328A6Pps41XPSxViTNmZfWuE7I0uYCD_ZA32E8Gm7nJnaoPwuKLisrJ64kbdfn1Rtwd8kRg7oNh7V85Fq0uTfoEW9Qf9hbjFUHGaQPa0f76MwE/s1600/CountyHall_FrenzyMovie.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/08/frenzy-1972.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A boat passes County Hall in sunlight on the Thames."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/County_Hall%2C_London_%28West_Face_-_01%29.jpg/960px-County_Hall%2C_London_%28West_Face_-_01%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:County_Hall,_London_(West_Face_-_01).jpg",
+    "credit": "Doyle of London · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "County Hall viewed from across the river.",
+    "note": "The original camera is higher than the bridge walkway."
+  },
+  "scene": "A speech on the Thames",
+  "description": "A riverside speech at County Hall is interrupted by a discovery in the water.",
+  "hint": "From the Westminster Bridge walkway, look diagonally towards County Hall and leave room below for a passing boat.",
+  "analysis": "The long stone frontage outlines the far bank. Sunlight on the Thames draws the eye away from the building to the water where the interruption begins.",
+  "imdb": "tt0068611",
+  "credits": {
+    "cinematography": [
+      "Gil Taylor"
+    ],
+    "production": [
+      "Alfred J. Hitchcock Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frenzy"
+    ]
+  }
+}

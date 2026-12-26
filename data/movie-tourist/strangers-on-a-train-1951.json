@@ -1,0 +1,42 @@
+{
+  "id": "strangers-on-a-train-1951",
+  "film": "Strangers on a Train",
+  "year": 1951,
+  "place": "Jefferson Memorial",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "lat": 38.88138889,
+  "lon": -77.03652778,
+  "source": "https://movie-tourist.blogspot.com/2012/06/strangers-on-train-1950.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzQ2mi3y5Ti3lB3iDuDlE3ISCdMDbRpiTBNAGkOG9gxuAax_KM4-BGafmC353igYjGItHtGFsLlL87o1tSdS5Se1A328WrCQrOPVCc5Au0tvJlPjb1P_GTjCU9J_KndpkNbBH6lmlzl0w/s1600/JeffersonMemorial_StrangersOnTrain1.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/06/strangers-on-train-1950.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A lone dark figure stands between the pale columns."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/JeffersonMemorialNightFB.jpg/960px-JeffersonMemorialNightFB.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:JeffersonMemorialNightFB.jpg",
+    "credit": "Brian Hamfeldt · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The Jefferson Memorial and its reflection after dark."
+  },
+  "scene": "Bruno watches",
+  "description": "Guy spots Bruno standing alone on the steps of the Jefferson Memorial.",
+  "hint": "Stand back and shoot across the colonnade. Place one person in dark clothing against the lit stone near the middle.",
+  "analysis": "The columns make a pattern of pale stone and deep shadow. Bruno is a tiny black mark in it, all the more unsettling once we spot him.",
+  "imdb": "tt0044079",
+  "credits": {
+    "cinematography": [
+      "Robert Burks"
+    ],
+    "production": [
+      "Transatlantic Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Strangers_on_a_Train_(film)"
+    ]
+  }
+}

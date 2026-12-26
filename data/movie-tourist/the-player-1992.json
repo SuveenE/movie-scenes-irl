@@ -1,0 +1,46 @@
+{
+  "id": "the-player-1992",
+  "film": "The Player",
+  "year": 1992,
+  "place": "Sunset Tower Hotel",
+  "city": "West Hollywood",
+  "country": "United States",
+  "lat": 34.095,
+  "lon": -118.37138889,
+  "source": "https://movie-tourist.blogspot.com/2013/03/the-player-1992.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsT3BOUG7LL2XMnrihLVcIbyJUX_y3FNqZhYWPPlUZzu90WIgbORg_9ShRi9YXskRYby2QZAX5FlzC9AoI4BGBJIUjI3v0oWaoOqh5kvb-C1WjbbTOMQat28aF4JWz69yY-K_E1q5mfoI/s1600/SunsetTower1_ThePlayer.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2013/03/the-player-1992.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Three men sit at a small table beside a glowing pool."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Highsmithargylehotelsunsetstrip.jpg/960px-Highsmithargylehotelsunsetstrip.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Highsmithargylehotelsunsetstrip.jpg",
+    "credit": "Carol M. Highsmith · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "Sunset Tower viewed from across the boulevard.",
+    "note": "The reference photo shows the hotel exterior. The pool area is restricted."
+  },
+  "scene": "A poolside pitch",
+  "description": "Griffin Mill expects a meeting with Joe Gillis and gets a movie pitch instead.",
+  "hint": "With venue permission, frame three friends at a small table with the pool in a bright strip behind them.",
+  "analysis": "The blue pool lights pick out three dark suits. Seated across a tiny table, the men seem to have brought a business meeting on holiday.",
+  "imdb": "tt0105151",
+  "credits": {
+    "cinematography": [
+      "Jean Lépine"
+    ],
+    "production": [
+      "Avenue Pictures",
+      "Spelling Entertainment",
+      "David Brown Productions",
+      "Addis-Wechsler"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Player_(1992_film)"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "phenomena-1985",
+  "film": "Phenomena",
+  "year": 1985,
+  "place": "Villa Wesendonck, Museum Rietberg",
+  "city": "Zürich",
+  "country": "Switzerland",
+  "lat": 47.3589,
+  "lon": 8.5304,
+  "source": "https://movie-tourist.blogspot.com/2022/07/phenomena-1985.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJhJQuxeudbSgSXFZuX6NewSdVF3MVFlHBqWkdSTWZSE9c5thsXR4_2B38NXlssienFxQmyCTXJxTDXRedizf7VG-sQ4231vcdVcwqWavjY6FYT_FYKximAXnHyHTLbZkPr6qYsQb-QaN-2Wq1twpCeFjl9ZmDdxVLnVAbmOlhaFfb2bpQkHaO9aCY/s960/MuseumRietberg2.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2022/07/phenomena-1985.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "Three illuminated arches glow in the darkened school."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Zuerich_Villa_Wesendonck.jpg/960px-Zuerich_Villa_Wesendonck.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Zuerich_Villa_Wesendonck.jpg",
+    "credit": "Ikiwaner · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Villa Wesendonck across the museum lawn."
+  },
+  "scene": "Jennifer’s boarding school",
+  "description": "Villa Wesendonck at the Rietberg Museum plays Jennifer’s school.",
+  "hint": "Face the three upper arches from the garden during visiting hours. Leave the trees in silhouette at one edge.",
+  "analysis": "The illuminated arches stand out against a dark facade. The school looks occupied even though there is scarcely a figure in sight.",
+  "imdb": "tt0087909",
+  "credits": {
+    "cinematography": [
+      "Romano Albani"
+    ],
+    "production": [
+      "DAC Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phenomena_(film)"
+    ]
+  }
+}

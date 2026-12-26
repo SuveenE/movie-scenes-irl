@@ -36,10 +36,12 @@
     "kind": "frame"
   },
   "placeView": {
-    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOXEkOcU5PxeOCogtVdRZYcKtobXtwBbrX31_PEDeRvAvwhOjUhKEtFZ20-IkFrntkXjerL3A4UklNlarxeTQ4RtJ4b1Qy4EmBP_T-EhvIGIztU0qeqza30NUP1fSc4HCTN-9aCQZMCYd_K2QdD9VMYQT1RTiMHX2tY5CXFPFqGdBD1hAyrAaS46NhxEs/s800/Marseille-Blancarde_Now800.jpg",
-    "source": "https://movie-tourist.blogspot.com/2014/04/le-cercle-rouge-1970.html",
-    "credit": "Yuri G. · Movie Tourist",
-    "alt": "The station clock and name above a row of white doors."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Gare-Blancarde-97.JPG/960px-Gare-Blancarde-97.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Gare-Blancarde-97.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Fr.Latreille · Wikimedia Commons",
+    "alt": "Marseille-Blancarde station."
   },
   "imdb": "tt0065531"
 }

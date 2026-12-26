@@ -1,0 +1,45 @@
+{
+  "id": "city-on-fire-1987",
+  "film": "City on Fire",
+  "year": 1987,
+  "imdb": "tt0093435",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Statue Square at Chater Road",
+  "lat": 22.2810802,
+  "lon": 114.1598129,
+  "scene": "Meeting Tiger",
+  "description": "Traffic passes Statue Square before Ko Chow meets Tiger.",
+  "hint": "Use the square pavement to look down Chater Road. Keep a block of pale stone at the right.",
+  "analysis": "The broad side of the building acts as a bright backdrop for the passing vans. Their colour punctuates the stone and glass.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2022/11/city-on-fire-chow-yun-fat-1987-statue.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhO7m4Qwdi38zi1nrEwkzMVSFKtp4cm7QRJujHLmAGcdra5R9Pul-V8RGzQg_xkzKTtP1GRVA6cY1yDmdJlbqfNR-493X5qAKaxiphaICkJ_OSwWFjTVX0GwlV7UTTx_F7WS9w27VwC185qZ3dOfI1AnP1_bpNQwfze_htL7dkmFJZzTNbE35ppUa1p/w400-h220-rw/vlcsnap-2022-11-07-12h28m23s815.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2022/11/city-on-fire-chow-yun-fat-1987-statue.html",
+    "credit": "City on Fire (1987) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Traffic passes Statue Square before Ko Chow meets Tiger.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/HK_Statue_Square_Plaza_Overview.jpg/960px-HK_Statue_Square_Plaza_Overview.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:HK_Statue_Square_Plaza_Overview.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "WiNG · Wikimedia Commons",
+    "alt": "Statue Square in Hong Kong.",
+    "note": "The comparison faces into the square rather than along the road."
+  },
+  "credits": {
+    "cinematography": [
+      "Andrew Lau"
+    ],
+    "production": [
+      "Cinema City Company Limited"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q867713",
+      "https://en.wikipedia.org/wiki/City_on_Fire_(1987_film)",
+      "https://it.wikipedia.org/wiki/City_on_Fire_%28film_1987%29"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "the-breakfast-club-1985",
+  "film": "The Breakfast Club",
+  "year": 1985,
+  "place": "Former Maine North High School",
+  "city": "Des Plaines",
+  "country": "United States",
+  "lat": 42.06,
+  "lon": -87.863,
+  "source": "https://movie-tourist.blogspot.com/2012/12/the-breakfast-club-1985.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmouDSIBI1XEEoDHxAtY2P8rxWfUwnyW5vDyWvBm3hO4JhbRrfTiFtoTjTVNuDX64c7RtMC-MtTwlaoIlpkiy5Xjg2hZtijcOtjTdak96RW5nv-M4esfbWOFW9tJ5M8hutbFoqlEAWbOs/s1600/MaineNorthHighSchool1_BreakfastClub.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/12/the-breakfast-club-1985.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A red car stops below the school’s front steps."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Maine_North_HS_Building_-_banner_%28restored%29.jpg/960px-Maine_North_HS_Building_-_banner_%28restored%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Maine_North_HS_Building_-_banner_(restored).jpg",
+    "credit": "Brett Clark, APR · Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "The long low facade of the former school."
+  },
+  "scene": "Saturday drop-off",
+  "description": "A red car pulls up at the entrance to Shermer High School.",
+  "hint": "To mimic the shot elsewhere, put a parked car across the lower right and frame a friend approaching stairs beyond the bonnet.",
+  "analysis": "The windscreen and the entrance doors create two separate frames. One person stays enclosed in the car while the other heads towards detention.",
+  "caution": "The former school now houses police offices. Stay off the grounds and use another permitted location to pose.",
+  "imdb": "tt0088847",
+  "credits": {
+    "cinematography": [
+      "Thomas Del Ruth"
+    ],
+    "production": [
+      "Universal Pictures",
+      "A&M Films",
+      "Channel Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Breakfast_Club"
+    ]
+  }
+}

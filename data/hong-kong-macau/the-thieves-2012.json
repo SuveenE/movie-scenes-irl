@@ -1,0 +1,45 @@
+{
+  "id": "the-thieves-2012",
+  "film": "The Thieves",
+  "year": 2012,
+  "imdb": "tt2330866",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Causeway Bay Typhoon Shelter",
+  "lat": 22.2845653,
+  "lon": 114.1851642,
+  "scene": "Hiding among the boats",
+  "description": "The gang takes refuge on a boat in the typhoon shelter.",
+  "hint": "Face the moorings from the waterfront path. Leave a strip of water under the nearest boats.",
+  "analysis": "Warm light singles out the towers while the smaller boats form a band of white beneath them. A single vessel is easy to lose here.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2024/03/the-thieves-kim-yoon-seok-2012-causeway.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfPCp2dRYgTpA8T2vyF1uokc9U9zdvQPuQPymzrav3rt0mw4ll8ev3Vp8PrXdICEVSvHvLGqxv1NLlj32LGwJJX9Q_Yz99hxdpGOAi4tqMogbT1wg_-wob8aCGMbuJA4fPfPgF3mW0egm4M9a8KL7_jrlKA7MyWaLAM0YQYwTKNzfoXrZwGyocDjGK2ow/w400-h173-rw/vlcsnap-2024-02-19-18h03m27s284.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2024/03/the-thieves-kim-yoon-seok-2012-causeway.html",
+    "credit": "The Thieves (2012) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The gang takes refuge on a boat in the typhoon shelter.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/HK_Causeway_Bay_Typhoon_Shelter2006.jpg/960px-HK_Causeway_Bay_Typhoon_Shelter2006.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:HK_Causeway_Bay_Typhoon_Shelter2006.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "WiNG · Wikimedia Commons",
+    "alt": "Causeway Bay Typhoon Shelter in Hong Kong.",
+    "note": "A broader daylight view across the same shelter."
+  },
+  "credits": {
+    "cinematography": [
+      "Choi Young-hwan"
+    ],
+    "production": [
+      "Caper Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q492485",
+      "https://en.wikipedia.org/wiki/The_Thieves",
+      "https://fr.wikipedia.org/wiki/Les_Braqueurs_%28film%29"
+    ]
+  }
+}

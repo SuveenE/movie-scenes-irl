@@ -1,0 +1,43 @@
+{
+  "id": "the-pelican-brief-1993",
+  "film": "The Pelican Brief",
+  "year": 1993,
+  "place": "Washington National Cathedral",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "lat": 38.93055556,
+  "lon": -77.07083333,
+  "source": "https://movie-tourist.blogspot.com/2012/08/the-pelican-brief-1993.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjpoYa7Oa0tF8eU5aXIJSbJhyphenhyphenffDehYeviM7DeLDSKgWfapaK6K7Z6iX2uf-RKR9qDAfCnV8BVirQ19J91rtoiuhogXnxAuBvC1mG9UqWwV70fwINUTX5ZIXlL52GVbv_vMP5hiG_AcSQ/s1600/NationalCathedral_PelicanBrief.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2012/08/the-pelican-brief-1993.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "People gather beneath the cathedral arches alongside dark cars."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/WashNatCathedralx1.jpg/960px-WashNatCathedralx1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:WashNatCathedralx1.jpg",
+    "credit": "Duane Lempke · Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "The west towers of Washington National Cathedral."
+  },
+  "scene": "The justices’ funeral",
+  "description": "The President attends a funeral service at Washington National Cathedral.",
+  "hint": "From a permitted exterior path, fill the image with the three entrance arches and a narrow strip of steps.",
+  "analysis": "The arches repeat above the procession in a stately rhythm. The crowd looks small against the height of even one doorway.",
+  "caution": "Visit outside services and avoid photographing mourners.",
+  "imdb": "tt0107798",
+  "credits": {
+    "cinematography": [
+      "Stephen Goldblatt"
+    ],
+    "production": [
+      "Warner Bros."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Pelican_Brief_(film)"
+    ]
+  }
+}

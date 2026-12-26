@@ -1,0 +1,45 @@
+{
+  "id": "the-longest-yard-1974",
+  "film": "The Longest Yard",
+  "year": 1974,
+  "place": "Forsyth Park",
+  "city": "Savannah",
+  "country": "United States",
+  "lat": 32.0676,
+  "lon": -81.0963,
+  "source": "https://movie-tourist.blogspot.com/2022/10/the-longest-yard-1974.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXPIDJ8ge9s1p-q0xdCOEci61bKWQ0kCnbRGxdsKaoLi0CG6h-9ywO3Lc0cdfOzjZ1AhYcN7BNtbQRWg27-eKoOb0oc_DeFNrU86rqNoM08bLU_64OmFyqenyXTHrmj5z5Zr2ejkh-U3bNlqqgRz31JSpHZ4uSwHfBxYpt8rehxJSMZTl1KQ2k0IbI/s720/ForsythPark_LongestYard1.jpg",
+    "kind": "frame",
+    "source": "https://movie-tourist.blogspot.com/2022/10/the-longest-yard-1974.html",
+    "credit": "Film frame via Yuri G. · Movie Tourist",
+    "alt": "A dark car speeds past the tiers of the fountain."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Forsyth_fountain_2019.jpeg/960px-Forsyth_fountain_2019.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:Forsyth_fountain_2019.jpeg",
+    "credit": "Seasider53 · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "The fountain and its flower beds."
+  },
+  "scene": "Across Forsyth Park",
+  "description": "A car cuts across the park in front of the fountain during the chase.",
+  "hint": "Face the centre of the fountain from a path. Let a walker cross close to the camera below the first basin.",
+  "analysis": "The spray makes a bright and perfectly still landmark behind the blur of the car. Its symmetry makes the interruption funnier.",
+  "caution": "Recreate the crossing on foot. Keep vehicles off park paths.",
+  "imdb": "tt0071771",
+  "credits": {
+    "cinematography": [
+      "Joseph Biroc"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "Albert S. Ruddy Productions",
+      "Long Road Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Longest_Yard_(1974_film)"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "transformers-age-of-extinction-2014",
+  "film": "Transformers: Age of Extinction",
+  "year": 2014,
+  "imdb": "tt2109248",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Stonecutters Bridge",
+  "lat": 22.325623731150902,
+  "lon": 114.11859512329102,
+  "scene": "A golden span",
+  "description": "An aerial view follows the bridge between the port and Tsing Yi.",
+  "hint": "In a harbour photograph, align the nearest pylon on the left with reflected light beneath the roadway.",
+  "analysis": "Low sunlight pours between the parallel decks. Against it the fanned cables make an almost transparent triangle across the water.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2015/11/transformers-age-of-extinction-mark_30.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlG0TJu1-fzYTR3eaGvU0_5-C0XwMxvBzzcRU4QaERZfPHQf4kkNAqT3ZD3rBhC8eXtJWa9tbOlux0hANp4k3BXNv0J66jSaWZTcg2vSkk6WMlq_pch9x-qwAqZkL0heKpqY3YxBRk9mQ/s400-rw/vlcsnap-2015-06-22-14h59m06s164.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2015/11/transformers-age-of-extinction-mark_30.html",
+    "credit": "Transformers: Age of Extinction (2014) via Hong Kong and Macau Film & TV Locations",
+    "alt": "An aerial view follows the bridge between the port and Tsing Yi.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Stonecutters%27_Bridge.jpg/960px-Stonecutters%27_Bridge.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Stonecutters%27_Bridge.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Exploringlife · Wikimedia Commons",
+    "alt": "Stonecutters Bridge in Hong Kong.",
+    "note": "The comparison looks across the span. A similar aerial shot appears in 6 Underground."
+  },
+  "caution": "Use an existing elevated image. Pedestrians cannot use the bridge deck.",
+  "filesOnly": true,
+  "credits": {
+    "cinematography": [
+      "Amir Mokri"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "Hasbro Studios",
+      "di Bonaventura Pictures",
+      "China Movie Channel",
+      "Jiaflix Enterprises"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Transformers:_Age_of_Extinction"
+    ]
+  }
+}

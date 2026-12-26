@@ -1,0 +1,45 @@
+{
+  "id": "isabella-2006",
+  "film": "Isabella",
+  "year": 2006,
+  "imdb": "tt0499141",
+  "city": "Macau",
+  "country": "Macau",
+  "place": "Guia Lighthouse",
+  "lat": 22.1964921,
+  "lon": 113.5496706,
+  "scene": "The lighthouse above Macau",
+  "description": "The camera looks up at the lantern on Guia hillside.",
+  "hint": "From a visitor path, keep the tower right of centre and the chapel roof low on the left.",
+  "analysis": "A cool cast gives the white tower a blue tint. The railings wrap around the lantern in thin, dark bands that describe its shape.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2021/11/isabella-isabella-leong-2006-fortaleza.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/a/AVvXsEj0mc_sllChqvpnZj8D4PNCs4NDkOMEdCWpruZN0sA7EBV_BYwwGj6xzJSTREw0NL4CyKTjHSUgTavJHwVr89rTCM_cPOn067BIFNjXKoHBso98Z5VHj4c1LkA-taLPXVbjztWFtYlMy_x6hxVDakfRhhs1auMhpqxrbvEPcJsk7JFLZ5kqgkphYvPvRA=w400-h169-rw",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2021/11/isabella-isabella-leong-2006-fortaleza.html",
+    "credit": "Isabella (2006) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The camera looks up at the lantern on Guia hillside.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Macau_-_Fortaleza_de_Guia_%28cropped%29.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Macau_-_Fortaleza_de_Guia_(cropped).JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "J. Patrick Fischer · Wikimedia Commons",
+    "alt": "Guia Fortress in Macau.",
+    "note": "The modern view includes more of the chapel."
+  },
+  "credits": {
+    "cinematography": [
+      "Charlie Lam"
+    ],
+    "production": [
+      "Media Asia Films",
+      "China Film Group",
+      "Not Brothers Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Isabella_(2006_film)"
+    ]
+  }
+}
