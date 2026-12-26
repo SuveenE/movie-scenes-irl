@@ -80,7 +80,7 @@ export default function Pair(props: Props) {
       <figcaption>
         {place && view ? <>
           <a href={place.source} target="_blank" rel="noreferrer">{place.credit} <ArrowUpRight /></a>
-          {scene.photo && <> · <a href={scene.photo.licenseUrl}>{scene.photo.license}</a></>}
+          {place.licenseUrl && <> · <a href={place.licenseUrl}>{place.license}</a></>}
           {scene.photo?.area && <p>{place.alt}</p>}
           {scene.placeView?.note && <p>{scene.placeView.note}</p>}
         </> : <>Natural Earth {viewFailed && place && <> · <a href={place.source}>Open location photo source <ArrowUpRight /></a></>}</>}

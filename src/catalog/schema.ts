@@ -54,7 +54,13 @@ export const photoSchema = z.strictObject({
 const remoteImage = z.strictObject({
   url, source: url, credit: text, alt: text, note: text.optional(),
 })
-const imageManifest = z.record(sceneSchema.shape.id, remoteImage)
+const remotePhoto = remoteImage.extend({
+  license: text.optional(),
+  licenseUrl: url.optional(),
+}).refine(photo => Boolean(photo.license) === Boolean(photo.licenseUrl), {
+  message: 'Provide both a license name and a link to its terms',
+})
+const imageManifest = z.record(sceneSchema.shape.id, remotePhoto)
 
 const filmImage = remoteImage.extend({
   kind: z.enum(['frame', 'still']),
@@ -62,11 +68,11 @@ const filmImage = remoteImage.extend({
 const filmManifest = z.record(sceneSchema.shape.id, filmImage)
 
 export type RemoteImage = z.infer<typeof remoteImage>
-export type Scene = z.infer<typeof sceneSchema> & {
-  photo?: z.infer<typeof photoSchema>
-  still?: z.infer<typeof filmImage>
-  placeView?: RemoteImage
-}
+export const catalogEntrySchema = sceneSchema.extend({
+  still: filmImage.optional(),
+  placeView: remotePhoto.optional(),
+})
+export type Scene = z.infer<typeof catalogEntrySchema> & { photo?: z.infer<typeof photoSchema> }
 
 export function withRemoteImages(catalog: Scene[], stills: unknown, views: unknown): Scene[] {
   const byId = new Map(catalog.map(scene => [scene.id, { ...scene }]))
@@ -74,19 +80,27 @@ export function withRemoteImages(catalog: Scene[], stills: unknown, views: unkno
   for (const [id, still] of Object.entries(filmManifest.parse(stills))) {
     const scene = byId.get(id)
     if (!scene) throw new Error(`Unknown scene for still ${id}`)
-    if (scene.frame) throw new Error(`${id} already has a local frame`)
-    const address = new URL(still.url)
-    address.hash = ''
-    const previous = used.get(address.href)
-    if (previous) throw new Error(`Duplicate still URL for ${previous} and ${id}`)
-    used.set(address.href, id)
+    if (scene.still) throw new Error(`Duplicate still record for ${id}`)
     scene.still = still
   }
   for (const [id, view] of Object.entries(imageManifest.parse(views))) {
     const scene = byId.get(id)
     if (!scene) throw new Error(`Unknown scene for place view ${id}`)
-    if (scene.photo) throw new Error(`${id} already has a local photo`)
+    if (scene.placeView) throw new Error(`Duplicate location view for ${id}`)
     scene.placeView = view
+  }
+  for (const {id, frame, still, photo, placeView} of byId.values()) {
+    if (photo && placeView) throw new Error(`${id} already has a local photo`)
+    if (!still) continue
+    if (frame) throw new Error(`${id} already has a local frame`)
+    const address = new URL(still.url)
+    address.hash = ''
+    if (placeView && new URL(placeView.url).href.split('#')[0] === address.href) {
+      throw new Error(`${id} needs a separate location photo`)
+    }
+    const previous = used.get(address.href)
+    if (previous) throw new Error(`Duplicate still URL for ${previous} and ${id}`)
+    used.set(address.href, id)
   }
   return [...byId.values()]
 }

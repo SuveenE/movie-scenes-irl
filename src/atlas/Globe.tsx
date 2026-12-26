@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { ArrowLeft, ArrowRight, Crosshair, Minus, Plus, X } from 'lucide-react'
+import { search } from '../catalog'
 import type { Scene } from '../catalog'
 import { centered, cluster, globeProjection, renderMap } from './map'
 import type { Pin, View } from './map'
@@ -19,6 +20,8 @@ export default function Globe({ scenes, selected, choose }: Props) {
   const [view, update] = useState(() => centered(selected))
   const [group, show] = useState<Pin | null>(null)
   const picker = useRef<HTMLDialogElement>(null)
+  const [filter, setFilter] = useState('')
+  const listed = group ? search(group.items, filter) : []
   const project = useMemo(() => globeProjection(size, view), [view, size])
   const pins = useMemo(() => size ? cluster([selected, ...scenes.filter(s => s.id !== selected.id)], size, view, project) : [], [scenes, size, selected, view, project])
 
@@ -37,7 +40,10 @@ export default function Globe({ scenes, selected, choose }: Props) {
     update(v => centered(selected, v.zoom))
   }, [selected])
   useEffect(() => {
-    if (group) picker.current?.showModal()
+    if (group) {
+      picker.current?.showModal()
+      picker.current?.scrollTo(0, 0)
+    }
   }, [group])
 
   const spin = (angle: number) => update(v => ({ ...v, lon: v.lon + angle / v.zoom }))
@@ -84,13 +90,20 @@ export default function Globe({ scenes, selected, choose }: Props) {
       <button aria-label="Zoom in" disabled={view.zoom === 8} onClick={() => zoom(2)}><Plus /></button>
       <button aria-label="Rotate east" onClick={() => spin(30)}><ArrowRight /></button>
     </div>
-    <dialog className="sheet" ref={picker} onClose={() => show(null)} aria-label="Choose a scene">
-      <div className="sheet-heading"><h2>Scenes in this area</h2><button aria-label="Close" onClick={() => picker.current?.close()}><X /></button></div>
-      {group?.items.map(item => <button className="pick-row" key={item.id} onClick={() => {
+    <dialog className="sheet" ref={picker} onClose={() => { show(null); setFilter('') }} aria-label="Choose a scene">
+      <div className="sheet-tools">
+        <div className="sheet-heading"><h2>Scenes in this area</h2><button aria-label="Close" onClick={() => picker.current?.close()}><X /></button></div>
+        {group && group.items.length > 6 && <div className="finder">
+          <input aria-label="Filter this area" placeholder="Search films or places" value={filter} onChange={e => setFilter(e.target.value)} />
+          <output aria-label="Matching scenes">{listed.length} / {group.items.length}</output>
+        </div>}
+      </div>
+      {group && listed.length === 0 && <p>No matches. <button onClick={() => setFilter('')}>Clear filter</button></p>}
+      {listed.map(item => <button className="pick-row" key={item.id} onClick={() => {
         picker.current?.close()
         choose(item)
       }}>
-        <strong>{item.film}</strong><span>{item.place} · {item.city}</span>
+        <strong>{item.film} <small>{item.year}</small></strong><span>{item.place} · {item.city}</span>
       </button>)}
     </dialog>
   </div>
