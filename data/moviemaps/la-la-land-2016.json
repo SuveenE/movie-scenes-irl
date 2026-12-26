@@ -32,12 +32,12 @@
     "source": "https://moviemaps.org/images/1fws"
   },
   "placeView": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Chateau_Marmont_West_Hollywood_%2851017770156%29.jpg/960px-Chateau_Marmont_West_Hollywood_%2851017770156%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Chateau_Marmont_West_Hollywood_(51017770156).jpg",
-    "credit": "Tony Mariotti from Los Angeles, United States",
-    "alt": "Chateau Marmont in United States.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Los_Angeles_Pride_1988_068.jpg/960px-Los_Angeles_Pride_1988_068.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Pride_1988_068.jpg",
+    "credit": "photo by Alan Light · Wikimedia Commons",
     "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The turreted roof of Chateau Marmont seen from Sunset Boulevard."
   },
   "imdb": "tt3783958"
 }

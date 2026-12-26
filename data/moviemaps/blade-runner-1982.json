@@ -34,12 +34,13 @@
     "source": "https://moviemaps.org/images/1d7c"
   },
   "placeView": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bradbury_building_Los_Angeles_c2005_01383u_crop.jpg/960px-Bradbury_building_Los_Angeles_c2005_01383u_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Bradbury_building_Los_Angeles_c2005_01383u_crop.jpg",
-    "credit": "Carol M. Highsmith · Public domain",
-    "alt": "Bradbury Building in United States.",
-    "license": "Public domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Bradbury_Building%2C_304_S._Broadway_Downtown_Los_Angeles_8.jpg/960px-Bradbury_Building%2C_304_S._Broadway_Downtown_Los_Angeles_8.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bradbury_Building,_304_S._Broadway_Downtown_Los_Angeles_8.jpg",
+    "credit": "MikeJiroch · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The Bradbury Building recedes along the left side of the street toward taller buildings in downtown Los Angeles.",
+    "note": "Use the line of buildings on the left as a guide. The skyline looks different in the night scene."
   },
   "imdb": "tt0083658"
 }

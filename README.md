@@ -44,7 +44,7 @@ The [12 fan favorites](http://localhost:4173/#index?popular=1) link to visitor a
 
 In the index, pick an exact score from 1 to 5 or choose the easy shots rated 4 or 5. Combine it with the film’s release decade, a place or a title. [Browse 1990s films rated 4/5](http://localhost:4173/#index?ease=4&decade=1990). The URL keeps the filters when you share it.
 
-Choose [Matching angle](http://localhost:4173/#index?angle=aligned) for photos where the main landmarks line up with the film. **Similar angle** faces the same way with some differences in framing. **Different angle** shows the subject from another side. **Location only** helps identify the site. These are visual judgments. The ease score measures how hard the shot is to recreate, independent of the photo.
+Choose [Matching angle](http://localhost:4173/#index?angle=aligned) for photos where the main landmarks line up with the film. **Similar angle** faces the same way with some differences in framing. **Different angle** shows the subject from another side. **Location only** helps identify the site. These are visual judgments. For example, [Spider-Man](http://localhost:4173/#scene/spider-man-2002) shows the Flatiron Building from street level. The ease score measures the effort to recreate the shot independently of the photo.
 
 | Shot | Ease | How to start |
 | --- | --- | --- |
@@ -99,7 +99,7 @@ Try the [steps in Parasite](data/extstreet/parasite-2019.json), [the ferry in Ja
 
 Movie Scenes IRL is free and ad-free. The globe shows a single selected film reference at up to 360 pixels wide alongside the location. The guide shows it at up to 720 pixels wide. The index and saved list use location photos only. The live camera can reuse this reference where the guide permits it. The browser may receive a larger file from its publisher. The app offers no standalone film download.
 
-Run `npm run rights` to review the two images in each guide separately. Of 1,093 guides, one frame has a recorded license and 1,092 require an individual assessment for the intended use. Of the location photos, 1,054 have links to terms or public domain designations and 39 need further review. See [how to interpret the report](COPYRIGHT.md#audit-a-release).
+Run `npm run rights` to review the two images in each guide separately. Of 1,093 guides, one frame has a recorded license and 1,092 require an individual assessment for the intended use. Of the location photos, 1,055 have links to terms or public domain designations and 38 need further review. See [how to interpret the report](COPYRIGHT.md#audit-a-release).
 
 [Report a rights concern](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=copyright.yml) or use the link on the globe or in a guide to include the scene ID. GitHub issues are public. Leave out personal information. The [policy](COPYRIGHT.md) explains removal requests and provides an alternative for viewers without access.
 

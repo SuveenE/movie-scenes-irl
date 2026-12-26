@@ -42,7 +42,7 @@ A license for a location image or record does not license the movie. Film images
 
 The location caption links to the photographer’s record and any recorded terms. Images may be resized or cropped to fit a preview. Follow the linked source for the original title, credit and modification history. The [audit](COPYRIGHT.md#audit-a-release) counts appearances in guides, so a shared view may appear more than once.
 
-Of 39 photographs without linked terms in the current catalog, 23 show a CC BY credit on MovieMaps without a license version. For the remaining 16 the catalog has a source and credit but no recorded reuse license. Confirm the grant, replace the photo or withhold it before a public release. Check the scope of the site-wide notice on the 421 Movieloci and LieuxTournage location photos separately from ownership of each film frame.
+Of 38 photographs without linked terms in the current catalog, 22 show a CC BY credit on MovieMaps without a license version. For the remaining 16 the catalog has a source and credit but no recorded reuse license. Confirm the grant, replace the photo or withhold it before a public release. Check the scope of the site-wide notice on the 437 Movieloci and LieuxTournage location photos separately from ownership of each film frame.
 
 ## Typography
 
@@ -64,7 +64,7 @@ Coastlines come from [Natural Earth](https://www.naturalearthdata.com/about/term
 
 The location photos are separate from the movie frames. Each entry in the [Amsterdam](data-credits/guides.json), [Asia](data-credits/asia-photos.json), [world A](data-credits/world-a.json), and [world B](data-credits/world-b.json) manifests credits the photographer, links the original file page with its title, and identifies the applicable license or public-domain status. Follow the source link for the original resolution and full attribution. Each photo remains under its individual terms, including the corresponding ShareAlike terms where applicable.
 
-We resized photos and transcoded them to WebP. The atlas and index crop previews to fit. The guide fits the whole location photo inside the frame. Open the full-size view for more detail. Any documentation screenshots that include a photo use the same attribution by film ID. The three area views cover the Hanthana hills, Bolgoda Lake, and the shops near Modica Market. None establishes an exact camera position.
+We resized photos and transcoded them to WebP. Index thumbnails crop to fit. The globe and guide fit the whole location photo inside the frame. Open the full-size view for more detail. Earlier screenshots may show a different photo. See the [screenshot credits](docs/screenshots/README.md) for each version. The three area views cover the Hanthana hills, Bolgoda Lake, and the shops near Modica Market. None establishes an exact camera position.
 
 ## External scene references
 

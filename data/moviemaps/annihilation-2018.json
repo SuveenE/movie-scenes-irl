@@ -35,12 +35,12 @@
     "source": "https://moviemaps.org/images/29m5"
   },
   "placeView": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Holkham_beach_from_Holkham_Meals_-_geograph.org.uk_-_97299.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Holkham_beach_from_Holkham_Meals_-_geograph.org.uk_-_97299.jpg",
-    "credit": "Trevor Wright",
-    "alt": "Holkham Beach in United Kingdom.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Horses_on_Holkham_beach_-_geograph.org.uk_-_543980.jpg/500px-Horses_on_Holkham_beach_-_geograph.org.uk_-_543980.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Horses_on_Holkham_beach_-_geograph.org.uk_-_543980.jpg",
     "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "credit": "DS Pugh · Wikimedia Commons",
+    "alt": "Horse riders cross the open sand at Holkham Beach with the sea behind them."
   },
   "imdb": "tt2798920"
 }

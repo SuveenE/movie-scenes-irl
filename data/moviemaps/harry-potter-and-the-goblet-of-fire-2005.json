@@ -33,12 +33,13 @@
     "source": "https://moviemaps.org/images/ot1"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/1eur.d7yfzf.940.jpg",
-    "credit": "Jeff Hitchcock · Loch Eilt",
-    "alt": "Loch Eilt (west end) in Lochailort.",
-    "source": "https://www.flickr.com/photos/arbron/32658405147/",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/The_Jacobite_%28now_%22Hogwarts_Express%22_train%2C_Loch_Eilt_-_geograph.org.uk_-_607750.jpg/500px-The_Jacobite_%28now_%22Hogwarts_Express%22_train%2C_Loch_Eilt_-_geograph.org.uk_-_607750.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Jacobite_(now_%22Hogwarts_Express%22_train,_Loch_Eilt_-_geograph.org.uk_-_607750.jpg",
+    "credit": "sylvia duckworth · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "alt": "The Jacobite follows the hillside on the right above Loch Eilt.",
+    "note": "The train is seen side-on from across the loch. The film faces the approaching engine."
   },
   "imdb": "tt0330373",
   "filesOnly": true

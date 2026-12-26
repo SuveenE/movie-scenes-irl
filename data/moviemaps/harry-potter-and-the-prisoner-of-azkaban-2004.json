@@ -34,12 +34,13 @@
     "source": "https://moviemaps.org/images/otg"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/1jdq.d5o65.940.jpg",
-    "credit": "Jeff Hitchcock · Lambeth Bridge",
-    "alt": "Lambeth Bridge in London.",
-    "source": "https://www.flickr.com/photos/arbron/48959311091/",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Lambeth_Bridge_at_night%2C_London%2C_England_%28U.K.%29_%2853338266406%29.jpg/960px-Lambeth_Bridge_at_night%2C_London%2C_England_%28U.K.%29_%2853338266406%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lambeth_Bridge_at_night,_London,_England_(U.K.)_(53338266406).jpg",
+    "credit": "Charles from Port Chester, New York · Wikimedia Commons",
     "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "Lamps trace Lambeth Bridge across the Thames at night.",
+    "note": "This riverside view shows the row of lamps from below the roadway."
   },
   "imdb": "tt0304141"
 }

@@ -33,12 +33,13 @@
     "source": "https://moviemaps.org/images/ojk"
   },
   "placeView": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Freshwater_West_Bay_-_geograph.org.uk_-_776983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Freshwater_West_Bay_-_geograph.org.uk_-_776983.jpg",
-    "credit": "John Firth",
-    "alt": "Freshwater West (Pembrokeshire Coast National Park) in United Kingdom.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Freshwater_West_beach_%2815803850969%29.jpg/960px-Freshwater_West_beach_%2815803850969%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Freshwater_West_beach_(15803850969).jpg",
+    "credit": "Mario Sánchez Prada from Staines, United Kingdom · Wikimedia Commons",
     "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "alt": "A sandy path winds through clumps of long grass at Freshwater West.",
+    "note": "The grass behind Harry’s hands is the detail to look for along the path."
   },
   "imdb": "tt1201607"
 }

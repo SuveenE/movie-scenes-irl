@@ -33,12 +33,12 @@
     "source": "https://moviemaps.org/images/oo6"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/db9.7efkf8.940.jpg",
-    "credit": "Jeff Hitchcock · Millennium Bridge",
-    "alt": "Millennium Bridge in London.",
-    "source": "https://www.flickr.com/photos/arbron/21430516936/",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Along_the_Millenium_Bridge_%28246337183%29.jpg/960px-Along_the_Millenium_Bridge_%28246337183%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Along_the_Millenium_Bridge_(246337183).jpg",
+    "credit": "Peter Burgess from Reading, UK · Wikimedia Commons",
     "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The Millennium Bridge railings converge below St Paul’s Cathedral as pedestrians cross the Thames."
   },
   "imdb": "tt0417741"
 }

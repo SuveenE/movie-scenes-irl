@@ -32,12 +32,13 @@
     "source": "https://moviemaps.org/images/3dz"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/27u8.7cyu12.940.jpg",
-    "credit": "Jeff Hitchcock · Grand Central Terminal",
-    "alt": "Grand Central Terminal in New York.",
-    "source": "https://www.flickr.com/photos/arbron/54314335702/",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Image-Grand_central_Station_Outside_Night_2.jpg/960px-Image-Grand_central_Station_Outside_Night_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Image-Grand_central_Station_Outside_Night_2.jpg",
+    "credit": "Eric Baetscher (Fcb981) · Wikimedia Commons",
+    "alt": "Grand Central Terminal’s illuminated cornice and clock seen from below at night.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "Stark Tower is fictional. Match the rooftop clock and the slope of the cornice."
   },
   "imdb": "tt0848228"
 }

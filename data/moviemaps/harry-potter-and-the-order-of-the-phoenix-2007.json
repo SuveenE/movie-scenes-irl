@@ -33,12 +33,12 @@
     "source": "https://moviemaps.org/images/oqo"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/1j9h.c3msbr.940.jpg",
-    "credit": "Jeff Hitchcock · Westminster Station",
-    "alt": "Westminster Station in London.",
-    "source": "https://www.flickr.com/photos/arbron/48950067018/",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Westminster_Underground_Station_-_geograph.org.uk_-_665983.jpg/500px-Westminster_Underground_Station_-_geograph.org.uk_-_665983.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Westminster_Underground_Station_-_geograph.org.uk_-_665983.jpg",
+    "credit": "Christine Matthews · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "alt": "At Westminster station, silver handrails curve around the foot of the escalators."
   },
   "imdb": "tt0373889",
   "filesOnly": true
