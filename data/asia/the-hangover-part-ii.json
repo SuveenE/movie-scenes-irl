@@ -26,12 +26,19 @@
   "source": "https://lebua.com/lebua-factsheet/",
   "shot": "https://www.sceen-it.com/sceen/1738/The-Hangover-Part-II/Sirocco-restaurant-at-State-Tower",
   "imdb": "tt1411697",
-  "hint": "From an approved spot on the terrace, keep the columns close to the left edge and the skyline open on the right. The movie camera looks down from above.",
+  "hint": "On a staircase where posing is permitted, shoot sideways with the steps rising to the right. Put Phil low on the left, phone to his right ear and left hand on his hip. Sit Stu on the right with his forehead on his crossed arms. Seat Alan higher behind him, elbows on knees. Leave the skyline open between them.",
   "cue": {
     "time": "01:18:13",
     "source": "https://movieloci.com/2860-The-Hangover-Part-II",
     "note": "The aerial view of State Tower."
   },
   "filesOnly": true,
-  "caution": "Check the venue’s photo rules. Leave tripods and external flash behind. The adjoining Sky Bar prohibits video."
+  "caution": "Ask staff where photos are allowed. Keep the stairs clear and use another staircase for the seated pose. No tripods, extension poles or external flash. Sky Bar prohibits video.",
+  "recreation": {
+    "title": "Phil’s phone call on the stairs",
+    "source": "https://www.timeout.com/bangkok/things-to-do/the-set-jetting-guide-to-thailand",
+    "clip": "https://clip.cafe/the-hangover-part-ii-2011/it-happened-again/",
+    "offset": "0:12",
+    "rules": "https://lebua.com/faq/"
+  }
 }

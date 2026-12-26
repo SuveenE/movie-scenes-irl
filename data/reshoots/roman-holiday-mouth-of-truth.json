@@ -1,0 +1,49 @@
+{
+  "id": "roman-holiday-mouth-of-truth",
+  "film": "Roman Holiday",
+  "year": 1953,
+  "imdb": "tt0046250",
+  "place": "Mouth of Truth, Santa Maria in Cosmedin",
+  "city": "Rome",
+  "country": "Italy",
+  "lat": 41.88805556,
+  "lon": 12.48166667,
+  "source": "https://www.bfi.org.uk/features/roman-holiday-rome-locations-audrey-hepburn-gregory-peck",
+  "scene": "The joke at the Mouth of Truth",
+  "description": "Joe has just pretended the stone mouth swallowed his hand. Ann catches his sleeve as they laugh together.",
+  "analysis": "The great stone eye fits in the narrow gap between two smiling profiles. At this distance the face on the wall looks like a third participant in the joke.",
+  "hint": "In the portico, stand facing each other just in front of the mask. Put Ann on the left with a hand on Joe’s sleeve. Have the photographer center one stone eye between your faces, then crop at the hips. Look at each other and laugh.",
+  "caution": "Practice before joining the line. Follow the attendants’ photo rules and leave space around the stone.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/romanholiday036.jpg?bwg=1546900502",
+    "source": "https://film-grab.com/2017/03/01/roman-holiday/",
+    "credit": "Roman Holiday (1953) via FilmGrab",
+    "kind": "frame",
+    "alt": "Ann and Joe hold each other’s arms and smile, with one eye of the marble face visible between them."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Et%C3%A0_imperiale%2C_chiusino_a_forma_di_mascherone_di_divinit%C3%A0_fluviale%2C_detta_bocca_della_verit%C3%A0%2C_collocata_qui_nel_1632.jpg/960px-Et%C3%A0_imperiale%2C_chiusino_a_forma_di_mascherone_di_divinit%C3%A0_fluviale%2C_detta_bocca_della_verit%C3%A0%2C_collocata_qui_nel_1632.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Et%C3%A0_imperiale,_chiusino_a_forma_di_mascherone_di_divinit%C3%A0_fluviale,_detta_bocca_della_verit%C3%A0,_collocata_qui_nel_1632.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Sailko · Wikimedia Commons",
+    "alt": "The round marble mask in the portico of Santa Maria in Cosmedin, photographed straight on.",
+    "note": "The film moves in close enough to lose the outer edge of the disk. Both visitors can stay clear of the marble."
+  },
+  "credits": {
+    "cinematography": [
+      "Franz Planer",
+      "Henri Alekan"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q201293"
+    ]
+  },
+  "recreation": {
+    "title": "The missing hand",
+    "source": "https://daily-norm.com/2014/01/22/natale-italiano-rome-day-2-roman-holiday/"
+  }
+}

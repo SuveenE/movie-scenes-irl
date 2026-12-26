@@ -9,7 +9,7 @@ export function checkCommentary(catalog) {
       throw new Error(`${id}: a film image cannot be a location preview`)
     }
     const filmPage = (still || frame)?.source
-    const pages = [scene.source, scene.reference, scene.shot, scene.cue?.source, filmPage,
+    const pages = [scene.recreation?.source, scene.recreation?.clip, scene.recreation?.rules, scene.source, scene.reference, scene.shot, scene.cue?.source, filmPage,
       placeView?.source, placeView?.licenseUrl, scene.photo?.source, scene.photo?.licenseUrl, frame?.license,
       ...(credits?.sources ?? [])]
     for (const page of pages.filter(Boolean)) {

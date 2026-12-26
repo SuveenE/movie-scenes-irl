@@ -45,6 +45,13 @@ export const sceneSchema = z.strictObject({
   filesOnly: z.boolean().optional(),
   imdb: z.string().regex(/^tt\d+$/).optional(),
   metatake: text.optional(),
+  recreation: z.strictObject({
+    title: text,
+    source: url,
+    clip: url.optional(),
+    offset: z.string().regex(/^\d+:[0-5]\d$/).optional(),
+    rules: url.optional(),
+  }).refine(r => Boolean(r.clip) === Boolean(r.offset), 'Provide both a clip and its offset').optional(),
   hint: text.optional(),
   caution: text.optional(),
   frame: frame.optional(),

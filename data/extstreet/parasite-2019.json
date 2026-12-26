@@ -12,7 +12,7 @@
   "scene": "The descent in the rain",
   "description": "The Kims make their way down the long stair beside Jahamun Tunnel on the way home.",
   "analysis": "The handrail repeats the descending line of the hillside. Lights on the opposite slope make the height of the drop visible even in the dark.",
-  "hint": "From the pedestrian landing, turn across the stair so its dark rail cuts diagonally through the lower half. Keep the rooftops visible beyond it.",
+  "hint": "Use the pedestrian landing. Angle the phone across the staircase so the handrail runs diagonally through the lower half. Have your friends walk down in single file, with the rooftops visible above them.",
   "cue": {
     "time": "01:32:25",
     "source": "https://www.extstreet.com/Parasite.html",
@@ -34,7 +34,7 @@
     "alt": "The steps climb beside the tunnel wall behind a filming-location marker.",
     "note": "The daylight photograph looks back up from near the tunnel entrance."
   },
-  "caution": "Keep the stairway clear and stay on the pedestrian side of the barrier.",
+  "caution": "Stay on the pedestrian side of the barrier. Walk slowly, leave the steps clear and avoid wet conditions.",
   "credits": {
     "cinematography": [
       "Hong Kyung-pyo"
@@ -45,5 +45,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Parasite_(2019_film)"
     ]
+  },
+  "recreation": {
+    "title": "The staircase above the tunnel",
+    "source": "https://www.upi.com/News_Photos/view/upi/3ff2b483ae3288be08ef3840526de441/Parasite-Fans-Take-Selfie-on-Film-Location-Stairs/"
   }
 }
