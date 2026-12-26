@@ -80,6 +80,7 @@ const imageManifest = z.record(sceneSchema.shape.id, remotePhoto)
 const filmImage = remoteImage.extend({
   kind: z.enum(['frame', 'still']),
   linkedPreview: z.literal(true).optional(),
+  screenRatio: z.number().min(1).max(3).optional(),
 })
 const filmManifest = z.record(sceneSchema.shape.id, filmImage)
 

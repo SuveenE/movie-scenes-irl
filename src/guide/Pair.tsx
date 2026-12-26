@@ -46,7 +46,7 @@ export default function Pair(props: Props) {
   const view = viewFailed ? undefined : locationImage(scene)
   const placeLabel = !view ? 'Regional map' : scene.photo?.area ? 'Area photo' : 'Location photo'
   const style = { '--ratio': ratio } as CSSProperties
-  const image = still && film && <FilmReference src={still} alt={film.alt} onReady={onReady} onFail={onFail} />
+  const image = still && film && <FilmReference src={still} alt={film.alt} screenRatio={scene.still?.screenRatio} onReady={onReady} onFail={onFail} />
   return <section aria-label="Film and location" className="pair" style={style}>
     <figure className="pair-film" aria-busy={!!still && !reference}>
       <Label film label={film ? filmLabel(scene) : 'Film reference'} />
@@ -67,6 +67,11 @@ export default function Pair(props: Props) {
         {scene.frame && <> · <a href={scene.frame.license}>License</a> · {scene.frame.time || scene.frame.edition}</>}
         {scene.still?.kind === 'still' && <p>The source shows this scene. The exact frame in the released film is unconfirmed.</p>}
         {scene.still?.note && <p>{scene.still.note}</p>}
+        {scene.recreation?.clip && <p>
+          <a href={scene.recreation.clip} target="_blank" rel="noreferrer">
+            Watch the pose at {scene.recreation.offset} in the clip <ArrowUpRight />
+          </a>
+        </p>}
       </figcaption>
     </figure>
     <figure className="pair-place">

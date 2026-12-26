@@ -67,6 +67,8 @@ For the film, supply `kind` as well.
 - Use `still` for a published image of the scene when you cannot confirm that exact frame in the film. A studio can photograph the same moment from another angle.
 - Skip posters, unrelated backdrops, fan art, trailer thumbnails, composites and generated images. Check the visible landmarks and the staging against the guide.
 
+For a recreation, match the people and their poses as well as the location. If the source shows extra space around the same shot, set `screenRatio` on `still` only after verifying the center crop against the film. The [Bangkok guide](data/asia/the-hangover-part-ii.json) uses `2.4` to match the excerpt. Check the bend in the railing and the space above Alan’s head. Omit this field to display the whole image.
+
 For a linked excerpt preview, confirm that the picture actually occurs in the scene, cite the timestamp in the excerpt and set `linkedPreview` to `true` on `still`. The source link should open the clip at that moment. Leave `cue` out unless there is a separately documented timing within the movie. Review the provider’s terms before choosing this format.
 
 Use stable URLs from hosts that allow the intended display. Skip links that require sessions, expiring signatures or modified request headers. If the host blocks embedding, keep the page link in `shot` and look for a different permitted source. Do not work around host restrictions.

@@ -80,9 +80,7 @@ export function Guide(props: Selection & { completed: boolean; toggleDone: () =>
     </div>
     <div className="shot-meta">
       <Ease scene={scene} />
-      {recreation?.clip
-        ? <a href={recreation.clip} target="_blank" rel="noreferrer">Watch the pose at {recreation.offset} in the clip <ArrowUpRight /></a>
-        : recreation && <a href="#index?popular=1">Popular reshoots <ArrowUpRight /></a>}
+      {recreation && <a href="#index?popular=1">Popular reshoots <ArrowUpRight /></a>}
     </div>
     <Pair scene={scene} focused={focused} focus={focus} failed={failed} onFail={onFail} reference={reference} onReady={setReference} />
     <div className="spread">

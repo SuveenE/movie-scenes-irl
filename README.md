@@ -72,7 +72,7 @@ Bookmark places you want to try. After the shot, select **Mark as recreated**. T
 | Glenfinnan | In *Harry Potter and the Chamber of Secrets*, follow the curve of the viaduct from the hillside viewpoint. The camera in the film looks back from above the train. |
 | Fiji | The island of Monuriki fills the frame after the crash in *Cast Away* at 00:44:48. |
 | Inis Mór | Compare the cliffs of Dún Aonghasa with the view behind Pádraic and Dominic in *The Banshees of Inisherin* at 01:09:45. |
-| Bangkok | [Phil’s phone call](https://clip.cafe/the-hangover-part-ii-2011/it-happened-again/) appears at 0:12 in the excerpt. The frame in the guide shows the separate aerial approach to Sirocco at 01:18:13. |
+| Bangkok | The guide shows Phil on the phone with Stu and Alan on the stairs. The [Living Films image](https://www.livingfilms.com/projects/feature-films/the-hangover-part-ii/) matches the shot at [0:12 in the excerpt](https://clip.cafe/the-hangover-part-ii-2011/it-happened-again/). |
 
 ## What the catalog contains
 
@@ -82,8 +82,8 @@ Every entry has a location, a description of the moment, an original reading of 
 | --- | --- |
 | Film images | All 1,093 guides identify a **Film frame** through an archive, shot comparison or film excerpt. [See the evidence for four recent matches](docs/frame-research.md). One linked YouTube preview is excluded from alignment. |
 | Location photos | 95 guides use bundled photos and 998 load photos from their publishers. A few films share a view of the same landmark. The three **Area photo** captions identify broader views. Photos may show a different angle, date or part of the site. |
-| Timing | 565 guides have a sourced scene cue or frame time. A cue can refer to a sequence, and release cuts can differ. |
-| More comparisons | Every guide links to the image sources. 77 also include a `shot` link, sometimes to a different moment at the same venue. |
+| Timing | 564 guides have a sourced scene cue or frame time. A cue can refer to a sequence, and release cuts can differ. |
+| More comparisons | Every guide links to the image sources. 76 also include a `shot` link, sometimes to a different moment at the same venue. |
 
 The *Tears of Steel* frame at 00:00:40 is bundled under CC BY 3.0. The other 1,092 film images load over the network from [credited publishers](ATTRIBUTION.md#references-served-by-other-sites). Third-party URLs can change. If a film image fails, use the source link. A failed location photo falls back to a regional map.
 
