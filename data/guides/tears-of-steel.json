@@ -13,7 +13,7 @@
   "reference": "https://polyhaven.com/a/tears_of_steel_bridge",
   "imdb": "tt2285752",
   "hint": "Frame the two people on opposite sides of the central post. Leave the canal visible between them.",
-  "caution": "The pin marks a likely bridge near Prinsengracht. The camera position still needs a local check. Keep the crossing clear.",
+  "caution": "Check the railing against the bridge near Prinsengracht and keep the crossing clear.",
   "frame": {
     "file": "tears-of-steel.webp",
     "sha256": "24acb22f4921e0f3d708c1072cb176f9f3be83889b44721e711f65e47c05e41b",

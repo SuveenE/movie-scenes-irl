@@ -7,6 +7,7 @@ import './capture.css'
 type Props = {
   film: string
   frame?: string
+  locationPhoto?: string
   allowCamera?: boolean
   onClose: () => void
 }
@@ -30,7 +31,7 @@ function usePhotoURL(photo?: Blob) {
 
 const accepted = 'image/jpeg,image/png,image/webp,image/avif,image/heic,image/heif'
 
-export default function Capture({ film, frame, allowCamera = true, onClose }: Props) {
+export default function Capture({ film, frame, locationPhoto, allowCamera = true, onClose }: Props) {
   const modal = useRef<HTMLDialogElement>(null)
   const pickFrame = useRef<HTMLInputElement>(null)
   const pickPhoto = useRef<HTMLInputElement>(null)
@@ -40,7 +41,10 @@ export default function Capture({ film, frame, allowCamera = true, onClose }: Pr
   const [take, setTake] = useState<Take>({ kind: 'idle' })
   const [separate, setSeparate] = useState(false)
   const [opacity, setOpacity] = useState(45)
-  const referenceURL = usePhotoURL(reference) ?? frame
+  const personalURL = usePhotoURL(reference)
+  const referenceURL = reference ? personalURL : frame ?? locationPhoto
+  const isLocation = !reference && !!locationPhoto && !frame
+  const referenceLabel = isLocation ? 'Location photo' : 'Film frame'
   const shotURL = usePhotoURL(take.kind === 'review' ? take.photo : undefined)
 
   const reset = useCallback((reason: string) => {
@@ -106,7 +110,7 @@ export default function Capture({ film, frame, allowCamera = true, onClose }: Pr
         <header className="capture-header">
           <div>
             <h2 id="capture-title">Match the shot</h2>
-            <p>{film}</p>
+            <p>{film}{referenceURL ? ' · ' + referenceLabel : ''}</p>
           </div>
           <button className="capture-close" aria-label="Close comparison" onClick={onClose}>
             <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
@@ -133,10 +137,10 @@ export default function Capture({ film, frame, allowCamera = true, onClose }: Pr
         {referenceURL && (
           <div className={'capture-stage' + (split ? ' capture-split' : '')}>
             <div className="capture-layer" style={stageStyle}>
-              {split && <span>Film frame</span>}
+              {split && <span>{referenceLabel}</span>}
               <img
                 className="capture-film"
-                alt={'Reference frame for ' + film}
+                alt={referenceLabel + ' for ' + film}
                 src={referenceURL}
                 style={{ opacity: comparing && !split ? opacity / 100 : 1 }}
                 onLoad={({ currentTarget: image }) => setRatio(image.naturalWidth / image.naturalHeight)}
@@ -175,9 +179,9 @@ export default function Capture({ film, frame, allowCamera = true, onClose }: Pr
             {!separate && (
               <div className="capture-fade">
                 <button onClick={() => setOpacity(0)}>Your view</button>
-                <input type="range" aria-label="Film opacity" min={0} max={100} value={opacity}
+                <input type="range" aria-label="Reference opacity" min={0} max={100} value={opacity}
                   aria-valuetext={opacity + '%'} onChange={e => setOpacity(Number(e.target.value))} />
-                <button onClick={() => setOpacity(100)}>Film <output>{opacity}%</output></button>
+                <button onClick={() => setOpacity(100)}>{isLocation ? 'Photo' : 'Film'} <output>{opacity}%</output></button>
               </div>
             )}
           </div>
@@ -192,11 +196,9 @@ export default function Capture({ film, frame, allowCamera = true, onClose }: Pr
             <>
               {ratio > 0 && allowCamera && <button className="capture-primary" onClick={startCamera}>Use my camera</button>}
               {ratio > 0 && <button className={allowCamera ? '' : 'capture-primary'} onClick={() => pickPhoto.current?.click()}>Choose photo</button>}
-              {(!ratio || reference) && (
-                <button className={ratio ? '' : 'capture-primary'} onClick={() => pickFrame.current?.click()}>
-                  {ratio ? 'Change frame' : 'Choose film frame'}
-                </button>
-              )}
+              <button className={ratio ? '' : 'capture-primary'} onClick={() => pickFrame.current?.click()}>
+                {ratio && !isLocation ? 'Change frame' : 'Choose film frame'}
+              </button>
             </>
           )}
           {take.kind === 'camera' && (

@@ -30,6 +30,8 @@ export const sceneSchema = z.strictObject({
   description: text,
   source: url,
   reference: url.optional(),
+  shot: url.optional(),
+  filesOnly: z.boolean().optional(),
   imdb: z.string().regex(/^tt\d+$/).optional(),
   metatake: text.optional(),
   hint: text.optional(),
