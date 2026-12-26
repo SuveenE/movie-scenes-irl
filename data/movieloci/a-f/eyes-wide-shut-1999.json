@@ -9,6 +9,21 @@
   "lon": -73.998881,
   "scene": "Looking for Nick",
   "description": "Bill searches for his friend Nick.",
+  "analysis": "The iron canopy gathers two passing figures into the small space around the hotel entrance. During Bill’s search this ordinary threshold becomes a useful place to study who might be coming or going.",
+  "credits": {
+    "cinematography": [
+      "Larry Smith"
+    ],
+    "production": [
+      "Stanley Kubrick Productions",
+      "Pole Star",
+      "Hobby Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q209481",
+      "https://en.wikipedia.org/wiki/Eyes_Wide_Shut"
+    ]
+  },
   "hint": "Put two walkers under the iron entrance canopy.",
   "source": "https://movieloci.com/3387-Eyes-Wide-Shut#snapshot-40912",
   "still": {

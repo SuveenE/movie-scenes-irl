@@ -9,6 +9,19 @@
   "lon": 14.405435,
   "scene": "A private concert",
   "description": "The young Mozart performs for the pope.",
+  "analysis": "The doors on either side give the young performer a stage of his own. Against the expanse of painted wall the small figure of Mozart looks especially young for such a formal appearance.",
+  "credits": {
+    "cinematography": [
+      "Miroslav Ondříček"
+    ],
+    "production": [
+      "The Saul Zaentz Company"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q190956",
+      "https://en.wikipedia.org/wiki/Amadeus_(film)"
+    ]
+  },
   "hint": "Face the painted wall and place the performer in the gap between doors.",
   "source": "https://movieloci.com/844-Amadeus#snapshot-9428",
   "still": {

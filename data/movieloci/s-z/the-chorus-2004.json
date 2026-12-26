@@ -9,6 +9,24 @@
   "lon": 3.401448,
   "scene": "A new school",
   "description": "Clément Mathieu arrives at the boarding school.",
+  "analysis": "A visitor faces the gates with us on the outside. Before Mathieu has met anyone at the school, our first impression is of the barrier that separates it from the world.",
+  "credits": {
+    "cinematography": [
+      "Carlo Varini",
+      "Dominique Gentil",
+      "Jean-Jacques Bouhon"
+    ],
+    "production": [
+      "France 2 Cinéma",
+      "Galatée Films",
+      "Novo Arturo Films",
+      "Pathé",
+      "Vega Film"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q721158"
+    ]
+  },
   "hint": "From the public approach, frame a visitor facing the gates.",
   "source": "https://movieloci.com/5714-The-Chorus#snapshot-78670",
   "still": {

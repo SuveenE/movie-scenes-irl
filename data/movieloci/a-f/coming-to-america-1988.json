@@ -9,6 +9,19 @@
   "lon": -73.974048,
   "scene": "The royal entourage",
   "description": "The royal party prepares to leave New York.",
+  "analysis": "The flags mark out the hotel side of Park Avenue while the street extends into the distance. Both the formality of the royal visit and the prospect of departure fit comfortably into one view.",
+  "credits": {
+    "cinematography": [
+      "Woody Omens"
+    ],
+    "production": [
+      "Eddie Murphy Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q493755",
+      "https://en.wikipedia.org/wiki/Coming_to_America"
+    ]
+  },
   "hint": "Face along Park Avenue with flags on the left.",
   "source": "https://movieloci.com/2412-Coming-to-America#snapshot-28588",
   "still": {

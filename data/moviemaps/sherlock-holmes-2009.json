@@ -9,6 +9,19 @@
   "lon": -0.099391,
   "scene": "A church wedding",
   "description": "A bride walks down a shadowed aisle between dark stone pillars.",
+  "analysis": "The bride’s pale clothing catches the eye long before the details of the stonework do. Each dark pillar she passes makes her progress down the aisle easier to measure.",
+  "credits": {
+    "cinematography": [
+      "Philippe Rousselot"
+    ],
+    "production": [
+      "Silver Pictures",
+      "Village Roadshow Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q200396"
+    ]
+  },
   "hint": "With permission outside services, place a figure in light clothing against a dark archway. Frame from waist height.",
   "source": "https://moviemaps.org/movies/2r#b4",
   "still": {

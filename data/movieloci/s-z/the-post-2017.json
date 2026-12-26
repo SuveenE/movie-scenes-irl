@@ -9,6 +9,25 @@
   "lon": -77.014863,
   "scene": "News in Washington",
   "description": "News reaches the capital.",
+  "analysis": "A small illuminated newsstand shares the view with the Capitol dome across the lawn. That unexpected pairing brings the trade of selling newspapers directly into the seat of political power.",
+  "credits": {
+    "cinematography": [
+      "Janusz Kamiński"
+    ],
+    "production": [
+      "20th Century Fox",
+      "DreamWorks Pictures",
+      "Participant Media",
+      "Amblin Partners",
+      "Amblin Entertainment",
+      "Pascal Pictures",
+      "Star Thrower Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q30203425",
+      "https://en.wikipedia.org/wiki/The_Post_(film)"
+    ]
+  },
   "hint": "Center the Capitol dome above the lawn from the public walkway.",
   "source": "https://movieloci.com/5261-The-Post#snapshot-71399",
   "still": {

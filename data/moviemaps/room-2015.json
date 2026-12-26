@@ -9,6 +9,26 @@
   "lon": -79.544188,
   "scene": "A run along the beach",
   "description": "Jack runs ahead of Joy beside a lifeguard chair.",
+  "analysis": "The lifeguard chair stays fixed as Jack puts distance between himself and Joy. All the open space ahead of him makes the simple act of running feel like a discovery.",
+  "credits": {
+    "cinematography": [
+      "Danny Cohen"
+    ],
+    "production": [
+      "FilmNation Entertainment",
+      "Telefilm Canada",
+      "Film4",
+      "Bórd Scannán na hÉireann/Irish Film Board",
+      "Ontario Media Development Corporation",
+      "Element Pictures",
+      "No Trace Camping",
+      "Duperele Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18703032",
+      "https://en.wikipedia.org/wiki/Room_(2015_film)"
+    ]
+  },
   "hint": "Face the lake from inland. Place the chair on the left third and leave open space in the direction of the run.",
   "source": "https://moviemaps.org/movies/1ah#7a3",
   "still": {

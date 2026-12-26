@@ -9,6 +9,18 @@
   "lon": 4.627076,
   "scene": "Selling the case",
   "description": "Gregor tries to arrange a sale of the case.",
+  "analysis": "Branches hang over the café terraces, giving each table a degree of shelter from the square. It’s an apt setting for Gregor’s attempt to conduct private business in public.",
+  "credits": {
+    "cinematography": [
+      "Robert Fraisse"
+    ],
+    "production": [
+      "United Artists"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q751401"
+    ]
+  },
   "hint": "Frame the café terraces under the trees from the square.",
   "source": "https://movieloci.com/2211-Ronin#snapshot-26326",
   "still": {

@@ -9,6 +9,22 @@
   "lon": 14.399159,
   "scene": "Inside the Kremlin",
   "description": "The camera looks down into a palace courtyard standing in for Moscow.",
+  "analysis": "Looking down exposes the whole courtyard at once, including the corner where the palace wings meet. Anyone crossing that open space would be easy to follow from this height.",
+  "credits": {
+    "cinematography": [
+      "Robert Elswit"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "Skydance Productions",
+      "Bad Robot",
+      "TC Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q628154",
+      "https://en.wikipedia.org/wiki/Mission:_Impossible_–_Ghost_Protocol"
+    ]
+  },
   "hint": "From the visitor courtyard, use the corner where the palace wings meet as the vanishing point.",
   "source": "https://moviemaps.org/movies/7e#181",
   "still": {

@@ -9,6 +9,18 @@
   "lon": -78.895228,
   "scene": "A field of planes",
   "description": "A small plane crosses an open field beneath dark clouds.",
+  "analysis": "The level treeline gives the eye a steady reference for the small plane’s movement. Against so much dark cloud, even that broad clearing offers little sense of safety.",
+  "credits": {
+    "cinematography": [
+      "Glen MacPherson"
+    ],
+    "production": [
+      "Constantin Film"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q324557"
+    ]
+  },
   "hint": "From a permitted public viewpoint outside the airport, keep the grass in the lower half and the distant treeline level. Never enter the airfield.",
   "source": "https://moviemaps.org/movies/47l#l1v",
   "still": {

@@ -9,6 +9,18 @@
   "lon": -115.173465,
   "scene": "Byron at work",
   "description": "The sphinx introduces Byron’s workplace in Las Vegas.",
+  "analysis": "The sphinx overlaps one side of the pyramid, fitting two enormous and instantly recognizable shapes into a single view. Their extravagance makes a fine joke of introducing someone’s everyday workplace.",
+  "credits": {
+    "cinematography": [
+      "Peter Suschitzky"
+    ],
+    "production": [
+      "Warner Bros. Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q271690"
+    ]
+  },
   "hint": "Line up the sphinx against the right half of the pyramid.",
   "source": "https://movieloci.com/3322-Mars-Attacks#snapshot-39899",
   "still": {

@@ -9,6 +9,20 @@
   "lon": 1.926479,
   "scene": "Soldiers at the château",
   "description": "Soldiers gather before the turreted château.",
+  "analysis": "The towers balance each other so neatly that the château could be posing for a formal portrait. The gathering of soldiers below takes on a little of that improbable formality.",
+  "credits": {
+    "cinematography": [
+      "Marcel Grignon"
+    ],
+    "production": [
+      "Gaumont International",
+      "Production 2000"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3352182",
+      "https://en.wikipedia.org/wiki/The_Seventh_Company_Has_Been_Found"
+    ]
+  },
   "hint": "Frame the towers symmetrically from a public viewpoint.",
   "source": "https://movieloci.com/2737-The-Seventh-Company-Has-Been-Found#snapshot-32573",
   "still": {

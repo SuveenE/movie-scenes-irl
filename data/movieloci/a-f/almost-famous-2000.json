@@ -9,6 +9,18 @@
   "lon": -73.973265,
   "scene": "William and Penny",
   "description": "William and Penny pass through Central Park.",
+  "analysis": "A little water at the foot of the trees is enough to establish the pond. The towers rising behind the foliage keep the city in sight even on this quiet stretch of William and Penny’s walk.",
+  "credits": {
+    "cinematography": [
+      "John Toll"
+    ],
+    "production": [
+      "Vinyl Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q726294"
+    ]
+  },
   "hint": "Leave a strip of water beneath the trees and towers.",
   "source": "https://movieloci.com/3139-Almost-Famous#snapshot-37266",
   "still": {

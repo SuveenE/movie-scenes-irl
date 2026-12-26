@@ -9,6 +9,19 @@
   "lon": 15.815978,
   "scene": "A mountain hideout",
   "description": "The chateau appears against a digitally altered mountain backdrop.",
+  "analysis": "A small turret rises from the dark foreground against an enormous expanse of snowy mountain. The difference in scale shows just how dramatically the added peaks change the apparent remoteness of the château.",
+  "credits": {
+    "cinematography": [
+      "Dean Semler"
+    ],
+    "production": [
+      "Revolution Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q283799",
+      "https://en.wikipedia.org/wiki/XXX_(2002_film)"
+    ]
+  },
   "hint": "Look up from the riverside and isolate the roof against the sky.",
   "source": "https://movieloci.com/821-XXX#snapshot-9073",
   "still": {

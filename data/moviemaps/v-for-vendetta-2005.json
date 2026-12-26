@@ -9,6 +9,20 @@
   "lon": -0.121932,
   "scene": "The masked crowd",
   "description": "A mass of marchers fills part of Westminster Bridge after dark.",
+  "analysis": "The high view trades individual faces for the shape of the crowd as a whole. The lit edge of Westminster Bridge shows how much of the crossing the marchers already occupy.",
+  "credits": {
+    "cinematography": [
+      "Adrian Biddle"
+    ],
+    "production": [
+      "Silver Pictures",
+      "Vertigo",
+      "Virtual Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5890"
+    ]
+  },
   "hint": "From the riverbank, frame the lit parapet across the lower third. The movie used an overhead view.",
   "source": "https://moviemaps.org/movies/1tk#l12",
   "still": {

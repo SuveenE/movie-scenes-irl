@@ -9,6 +9,19 @@
   "lon": 2.002386,
   "scene": "Looking for charcoal",
   "description": "The men stop in search of charcoal.",
+  "analysis": "The sign occupies a strip of wall neatly enclosed by two rows of windows. We can read the place almost as quickly as the men must size it up as a possible source of charcoal.",
+  "credits": {
+    "cinematography": [
+      "Didier Tarot"
+    ],
+    "production": [
+      "Lira Films"
+    ],
+    "sources": [
+      "https://www.allocine.fr/film/fichefilm-37104/casting/",
+      "https://repertoire.cinema.mcc.gouv.qc.ca/film/le-mille-pattes-fait-des-claquettes-16381/"
+    ]
+  },
   "hint": "Frame the sign between the upper and lower windows.",
   "source": "https://movieloci.com/4850-Le-mille-pattes-fait-des-claquettes#snapshot-64117",
   "still": {

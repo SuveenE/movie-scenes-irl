@@ -9,6 +9,18 @@
   "lon": 2.335642,
   "scene": "Reflections at night",
   "description": "A night view catches the glass pyramid reflected in the water.",
+  "analysis": "The reflected tip of the pyramid reaches as far below the waterline as the real one rises above it. At night the two triangles read almost as a single diamond suspended in darkness.",
+  "credits": {
+    "cinematography": [
+      "Thierry Arbogast"
+    ],
+    "production": [
+      "EuropaCorp"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q15624215"
+    ]
+  },
   "hint": "Lower the camera to include the full reflection beneath the pyramid.",
   "source": "https://movieloci.com/3186-Lucy#snapshot-37999",
   "still": {

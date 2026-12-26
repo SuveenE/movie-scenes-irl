@@ -9,6 +9,18 @@
   "lon": 18.412654,
   "scene": "The president on the lawn",
   "description": "Čapek talks to President Masaryk on the lawn.",
+  "analysis": "Trees on either side make the conversation feel sheltered from view. The triangular pediment still visible behind the pair quietly reminds us of Masaryk’s office even out here on the lawn.",
+  "credits": {
+    "cinematography": [
+      "Jaromír Šofr"
+    ],
+    "production": [
+      "Filmové studio Barrandov"
+    ],
+    "sources": [
+      "https://www.filmovyprehled.cz/cs/film/397644/clovek-proti-zkaze"
+    ]
+  },
   "hint": "Frame the pair between trees with the pediment behind them.",
   "source": "https://movieloci.com/1434-Man-versus-Destruction#snapshot-15843",
   "still": {

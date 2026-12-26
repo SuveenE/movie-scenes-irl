@@ -9,6 +9,18 @@
   "lon": 11.254989,
   "scene": "Florence at last",
   "description": "Frances arrives in Florence.",
+  "analysis": "The cathedral portals fill the view almost down to the paving at our feet. Meeting Florence at such close quarters gives Frances’s arrival the force of a first encounter with the building.",
+  "credits": {
+    "cinematography": [
+      "Geoffrey Simpson"
+    ],
+    "production": [
+      "Touchstone Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q41315"
+    ]
+  },
   "hint": "Face the cathedral portals with a strip of paving below.",
   "source": "https://movieloci.com/2694-Under-the-Tuscan-Sun#snapshot-41393",
   "still": {

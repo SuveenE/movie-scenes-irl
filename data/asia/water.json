@@ -9,6 +9,19 @@
   "lon": 79.910697,
   "scene": "At the river’s edge",
   "description": "Two figures in white sit beneath a pavilion, looking out over the Ganges. The crew built the riverside set on the shore of Bolgoda Lake, south of Colombo.",
+  "analysis": "Two white shapes stand out low against the water, just far enough apart to read as separate figures. Looking past their backs to the distant palms lets us share their quiet view.",
+  "credits": {
+    "cinematography": [
+      "Giles Nuttgens"
+    ],
+    "production": [
+      "David Hamilton Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q617395",
+      "https://en.wikipedia.org/wiki/Water_(2005_film)"
+    ]
+  },
   "source": "https://www.sundaytimes.lk/060611/plus/Walkthroughwater.html",
   "reference": "https://www.sundaytimes.lk/070128/TV/000tv.html",
   "imdb": "tt0240200",

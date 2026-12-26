@@ -9,6 +9,23 @@
   "lon": 5.368681,
   "scene": "Daniel at the Old Port",
   "description": "Daniel speeds along the Old Port.",
+  "analysis": "The white car holds the center of the picture as the stripes of a crossing slip beneath it. That rapid change in the pavement gives us a vivid sense of Daniel’s speed.",
+  "credits": {
+    "cinematography": [
+      "Jean-Pierre Sauvaire"
+    ],
+    "production": [
+      "ARP",
+      "TF1 Films Productions",
+      "Le Studio Canal+",
+      "Cofimage 9",
+      "Studio Image 4"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q726215",
+      "https://en.wikipedia.org/wiki/Taxi_(1998_film)"
+    ]
+  },
   "hint": "From the promenade, look down the quay with the water to the right.",
   "source": "https://movieloci.com/2262-Taxi#snapshot-26684",
   "still": {

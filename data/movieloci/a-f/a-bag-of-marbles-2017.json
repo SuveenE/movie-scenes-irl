@@ -9,6 +9,20 @@
   "lon": 13.770382,
   "scene": "The night train",
   "description": "A night train arrives in a scene set in Dax.",
+  "analysis": "Seen from above, the tracks give a clear direction to the train’s arrival even in the dark. The station to one side gives us a fixed point against which to judge its progress.",
+  "credits": {
+    "cinematography": [
+      "Christophe Graillot"
+    ],
+    "production": [
+      "Quad Productions",
+      "Main Journey"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20723063",
+      "https://en.wikipedia.org/wiki/A_Bag_of_Marbles_(2017_film)"
+    ]
+  },
   "hint": "From a public footbridge, keep the station on the left of the tracks.",
   "source": "https://movieloci.com/4448-A-Bag-of-Marbles#snapshot-60096",
   "still": {

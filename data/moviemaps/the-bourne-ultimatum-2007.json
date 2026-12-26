@@ -9,6 +9,20 @@
   "lon": -0.113254,
   "scene": "At Waterloo",
   "description": "A wide overhead shot reveals the sweep of the station roof amid city blocks.",
+  "analysis": "The station roof cuts a single broad curve through the smaller blocks surrounding it. From overhead, a building that holds thousands of travelers looks surprisingly easy to keep under observation.",
+  "credits": {
+    "cinematography": [
+      "Oliver Wood"
+    ],
+    "production": [
+      "Ludlum Entertainment",
+      "The Kennedy/Marshall Company",
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q107226"
+    ]
+  },
   "hint": "For a ground-level interpretation, photograph the curved roof from a public approach with surrounding offices for scale.",
   "source": "https://moviemaps.org/movies/4o#od",
   "still": {

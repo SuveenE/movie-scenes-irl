@@ -9,6 +9,18 @@
   "lon": -73.952227,
   "scene": "The milk run",
   "description": "Léon returns from buying milk.",
+  "analysis": "A stretch of pavement opens up between Léon and the storefront. Keeping him to one side lets us take in the thoroughly ordinary neighborhood surroundings of a very ordinary errand.",
+  "credits": {
+    "cinematography": [
+      "Thierry Arbogast"
+    ],
+    "production": [
+      "Gaumont"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q484675"
+    ]
+  },
   "hint": "Follow the pavement toward the storefront with a walker at left.",
   "source": "https://movieloci.com/3597-Leon#snapshot-43805",
   "still": {

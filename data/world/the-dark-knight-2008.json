@@ -9,6 +9,21 @@
   "lon": -87.6396,
   "scene": "The opening heist",
   "description": "A former mail facility becomes the Gotham bank targeted by the Joker's masked crew.",
+  "analysis": "The masonry gives the bank a weight that seems quite at odds with the speed of the two men on the steps. Every stair they clear brings them visibly closer to breaching that imposing exterior.",
+  "credits": {
+    "cinematography": [
+      "Wally Pfister"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "Legendary Pictures",
+      "Syncopy"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q163872",
+      "https://en.wikipedia.org/wiki/The_Dark_Knight"
+    ]
+  },
   "source": "https://metatake.net/film/locations/the-dark-knight-2008",
   "imdb": "tt0468569",
   "metatake": "the-dark-knight-2008",

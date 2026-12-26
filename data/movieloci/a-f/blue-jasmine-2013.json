@@ -9,6 +9,20 @@
   "lon": -122.394224,
   "scene": "Jasmine and a stranger",
   "description": "Jasmine sits beside a stranger on a green bench.",
+  "analysis": "The straight view of the green bench gives Jasmine and a stranger equal space in the same public setting. Their physical closeness makes the absence of a familiar companion especially pointed.",
+  "credits": {
+    "cinematography": [
+      "Javier Aguirresarobe"
+    ],
+    "production": [
+      "Gravier Productions",
+      "Perdido Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2907178",
+      "https://en.wikipedia.org/wiki/Blue_Jasmine"
+    ]
+  },
   "hint": "Frame the bench straight on with the street behind it.",
   "source": "https://movieloci.com/2625-Blue-Jasmine#snapshot-31133",
   "still": {

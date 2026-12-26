@@ -9,6 +9,18 @@
   "lon": 14.433611,
   "scene": "Between day and night",
   "description": "The arch frames the city between day and night.",
+  "analysis": "The dark arch cuts a sharp boundary around a street where daylight is still visible. Crossing that short stretch of shadow looks almost like stepping from one time of day into another.",
+  "credits": {
+    "cinematography": [
+      "Gabriel Beristáin"
+    ],
+    "production": [
+      "New Line Cinema"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q159638"
+    ]
+  },
   "hint": "Expose for the street beyond the shadowed arch.",
   "source": "https://movieloci.com/1301-Blade-II#snapshot-14404",
   "still": {

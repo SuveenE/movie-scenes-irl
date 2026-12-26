@@ -9,6 +9,24 @@
   "lon": -81.41794,
   "scene": "The Miami waterfront",
   "description": "A yacht off the Georgia coast establishes the Miami waterfront.",
+  "analysis": "At dusk the pier runs just below the horizon, leaving the yacht easy to pick out offshore. Those few horizontal lines give the supposed Miami waterfront a strikingly quiet introduction.",
+  "credits": {
+    "cinematography": [
+      "John Mathieson"
+    ],
+    "production": [
+      "20th Century Fox",
+      "Marvel Entertainment",
+      "The Donners' Company",
+      "Bad Hat Harry Productions",
+      "Dune Entertainment",
+      "Ingenious Film Partners"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q223596",
+      "https://en.wikipedia.org/wiki/X-Men:_First_Class"
+    ]
+  },
   "hint": "Line up the pier beneath the horizon in the soft light of dusk.",
   "source": "https://movieloci.com/1845-X-Men-First-Class#snapshot-21164",
   "still": {

@@ -9,6 +9,23 @@
   "lon": 12.3402,
   "scene": "A summons in Venice",
   "description": "The Senate sequence looks across the courtyard toward the Giants’ Staircase and the ornate palace walls.",
+  "analysis": "The sloping gallery leads the eye across a succession of ornate openings toward the staircase. The long ceremonial approach gives a sense of the authority assembled here for the Senate.",
+  "credits": {
+    "cinematography": [
+      "Anchise Brizzi",
+      "G. R. Aldo",
+      "George Fanto"
+    ],
+    "production": [
+      "Mercury Productions",
+      "Scalera Film"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2704454",
+      "https://fr.wikipedia.org/wiki/Othello_(film,_1951)",
+      "https://en.wikipedia.org/wiki/Othello_(1951_film)"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2015/03/othello-1952.html",
   "hint": "From a permitted spot in the courtyard, angle toward the staircase. Keep the white stone arch on the left and draw a diagonal with the upper gallery on the right.",
   "still": {

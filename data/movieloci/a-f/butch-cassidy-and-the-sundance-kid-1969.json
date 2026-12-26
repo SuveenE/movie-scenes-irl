@@ -9,6 +9,20 @@
   "lon": -113.081745,
   "scene": "Etta’s bicycle ride",
   "description": "Butch takes Etta for a bicycle ride.",
+  "analysis": "The schoolhouse sits well to one side, leaving open space beneath the ridge for the bicycle ride. That generous stretch of ground gives Butch and Etta’s playfulness room to unfold.",
+  "credits": {
+    "cinematography": [
+      "Conrad L. Hall"
+    ],
+    "production": [
+      "Campanile Productions",
+      "20th Century Fox"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q232000",
+      "https://en.wikipedia.org/wiki/Butch_Cassidy_and_the_Sundance_Kid"
+    ]
+  },
   "hint": "Keep the schoolhouse on the left beneath the ridge.",
   "source": "https://movieloci.com/4060-Butch-Cassidy-and-the-Sundance-Kid#snapshot-51528",
   "still": {

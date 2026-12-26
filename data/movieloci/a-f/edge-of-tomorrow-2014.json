@@ -9,6 +9,24 @@
   "lon": -0.116976,
   "scene": "Cage on the Thames",
   "description": "Cage looks across the Thames during the invasion.",
+  "analysis": "Cage stands to one side, leaving most of the view to the skyline across the Thames. We have room to scan the city alongside him for signs of what is happening.",
+  "credits": {
+    "cinematography": [
+      "Dion Beebe"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "Village Roadshow Pictures",
+      "RatPac Entertainment",
+      "3 Arts Entertainment",
+      "Viz Productions",
+      "Translux"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1187607",
+      "https://en.wikipedia.org/wiki/Edge_of_Tomorrow"
+    ]
+  },
   "hint": "Place the figure to the right facing the distant skyline.",
   "source": "https://movieloci.com/2863-Edge-of-Tomorrow#snapshot-34386",
   "still": {

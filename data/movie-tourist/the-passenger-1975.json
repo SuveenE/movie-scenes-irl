@@ -9,6 +9,18 @@
   "lon": 11.5768,
   "scene": "Men on the trail",
   "description": "Two men get out beside a car in a narrow street opening onto Munich’s Odeonsplatz.",
+  "analysis": "The stone wall takes up a surprising share of the view. Its edge singles out the bright square beyond the men and the car, making the short distance to open ground feel significant.",
+  "credits": {
+    "cinematography": [
+      "Luciano Tovoli"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q828725"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2012/06/passenger-1975.html",
   "hint": "Stand on the pedestrian side of the street facing the square. Let the nearest stone wall fill the left edge and frame a walking figure against the bright opening.",
   "still": {

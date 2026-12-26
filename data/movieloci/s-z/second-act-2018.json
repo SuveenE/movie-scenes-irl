@@ -9,6 +9,22 @@
   "lon": -73.970808,
   "scene": "An afternoon in Central Park",
   "description": "The camera looks out over Bethesda Fountain from the terrace during a visit to the park.",
+  "analysis": "A piece of carved stone at the edge puts us up on the terrace. Looking down from there, we can pick out the fountain in the shelter of the surrounding trees.",
+  "credits": {
+    "cinematography": [
+      "Ueli Steiger"
+    ],
+    "production": [
+      "STXfilms",
+      "H. Brothers",
+      "TMP",
+      "Nuyorican Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q48672735",
+      "https://en.wikipedia.org/wiki/Second_Act_(film)"
+    ]
+  },
   "hint": "From the upper terrace, keep a stone finial at the left edge. Place the fountain in the lower center and the trees across the top.",
   "source": "https://movieloci.com/6102-Second-Act#snapshot-85612",
   "still": {

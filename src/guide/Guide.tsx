@@ -22,6 +22,19 @@ function CopyLink() {
     <button onClick={copy}>{state === 'copied' ? <><Check /> Copied</> : <><Copy /> Copy link</>}</button>
 }
 
+function FilmCredits({ credits }: {credits: NonNullable<Scene['credits']>}) {
+  return <dl className="film-credits">
+    <dt>Cinematography</dt><dd>{credits.cinematography.join(', ')}</dd>
+    <dt>Production</dt><dd>{credits.production.join(', ')}</dd>
+    <dt>Credit sources</dt>
+    <dd>{credits.sources.map(source =>
+      <a key={source} href={source} target="_blank" rel="noreferrer">
+        {new URL(source).hostname.replace(/^www\./, '')} <ArrowUpRight />
+      </a>
+    )}</dd>
+  </dl>
+}
+
 function Sources({ scene }: {scene: Scene}) {
   return <div className="sources">
     {scene.shot && scene.shot !== scene.still?.source && <a href={scene.shot} target="_blank" rel="noreferrer">Scene comparison <ArrowUpRight /></a>}
@@ -58,10 +71,15 @@ export function Guide(props: Selection) {
       <section className="direction">
         <h2>{scene.scene}</h2>
         <p>{scene.description}</p>
+        {scene.analysis && <div className="reading">
+          <h3>{scene.still?.kind === 'still' ? 'Reading the still' : 'Reading the shot'}</h3>
+          <p>{scene.analysis}</p>
+        </div>}
         {scene.cue && <a className="cue" href={scene.cue.source} target="_blank" rel="noreferrer">
           <strong>≈ {scene.cue.time}{scene.cue.time.length === 5 ? ' (h:mm)' : ''}</strong>
           <span>{scene.cue.note} Timing may vary by cut.</span><ArrowUpRight />
         </a>}
+        {scene.credits && <FilmCredits credits={scene.credits} />}
       </section>
       <section className="direction">
         <h3>How to frame it</h3>

@@ -9,6 +9,21 @@
   "lon": 12.4614,
   "scene": "The choir on the Janiculum",
   "description": "The fountain’s arches fill the screen during the choral opening on the Janiculum hill.",
+  "analysis": "The central arch sets the scale for the smaller openings on either side. With so little space above the stonework, each change in the height of an arch becomes conspicuous, a visual rhythm to accompany the choir.",
+  "credits": {
+    "cinematography": [
+      "Luca Bigazzi"
+    ],
+    "production": [
+      "France 2",
+      "Indigo Film",
+      "Medusa Film",
+      "Pathé"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6379279"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2014/07/the-great-beauty-2013.html",
   "hint": "Face the fountain from the overlook. Put the central arch in the middle, level the line of the pool and crop close above the smaller arches.",
   "still": {

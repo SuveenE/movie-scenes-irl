@@ -9,6 +9,24 @@
   "lon": 2.336858,
   "scene": "A solitary crossing",
   "description": "Stephen crosses the pedestrian bridge above the Seine.",
+  "analysis": "From the quay, Stephen is a small moving figure above the broad curve of an arch. Seen side on, the distance he has to cover is much more apparent than his expression.",
+  "credits": {
+    "cinematography": [
+      "Peter Biziou"
+    ],
+    "production": [
+      "Skreba Films",
+      "Nouvelles Éditions de Films",
+      "Le Studio Canal+",
+      "Channel Four Films",
+      "The European Co-Production Fund",
+      "Canal+"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1542915",
+      "https://en.wikipedia.org/wiki/Damage_(1992_film)"
+    ]
+  },
   "hint": "From the public quay, put the bridge deck across the middle of the frame. Wait for a walker to pass over the center of an arch.",
   "source": "https://movieloci.com/6068-Damage#snapshot-83431",
   "still": {

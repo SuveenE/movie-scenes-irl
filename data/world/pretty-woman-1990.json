@@ -9,6 +9,19 @@
   "lon": -118.4009,
   "scene": "Vivian arrives at the hotel",
   "description": "Vivian enters Edward's world at the hotel across from Rodeo Drive. Its exterior anchors the Beverly Hills scenes.",
+  "analysis": "The stripes on the canopies catch the eye at street level before the rows of lit windows draw it upward. The hotel’s sheer scale becomes apparent even before we see what a single room looks like.",
+  "credits": {
+    "cinematography": [
+      "Charles Minsky"
+    ],
+    "production": [
+      "Silver Screen Partners IV",
+      "Touchstone Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q207954"
+    ]
+  },
   "source": "https://metatake.net/film/locations/pretty-woman-1990",
   "imdb": "tt0100405",
   "metatake": "pretty-woman-1990",

@@ -9,6 +9,19 @@
   "lon": 14.314139,
   "scene": "The road to Prague",
   "description": "The paratroopers head toward Prague.",
+  "analysis": "The steel trusses appear to narrow as the bridge stretches ahead of the paratroopers. Each successive opening marks another stretch of exposed ground on the way to Prague.",
+  "credits": {
+    "cinematography": [
+      "Sean Ellis"
+    ],
+    "production": [
+      "LD Entertainment",
+      "Lucky Man Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20814438"
+    ]
+  },
   "hint": "From the permitted footpath, let the steel trusses converge.",
   "source": "https://movieloci.com/4055-Anthropoid#snapshot-51604",
   "still": {

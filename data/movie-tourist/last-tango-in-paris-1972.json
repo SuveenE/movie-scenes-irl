@@ -9,6 +9,18 @@
   "lon": 2.28778,
   "scene": "A passing Métro",
   "description": "A train crosses the steel viaduct above the river around the time Paul and Jeanne meet.",
+  "analysis": "The rising line of the viaduct carries the train across the picture well above the river. That separation gives the city its own rhythm of arrivals and departures around the couple’s meeting.",
+  "credits": {
+    "cinematography": [
+      "Vittorio Storaro"
+    ],
+    "production": [
+      "Produzioni Europee Associati"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q570567"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2014/04/last-tango-in-paris-1972.html",
   "hint": "From the riverbank, aim across the lower arch so the viaduct climbs toward the upper right. Wait until a train reaches the middle of the span.",
   "still": {

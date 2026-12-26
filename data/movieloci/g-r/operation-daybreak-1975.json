@@ -9,6 +9,18 @@
   "lon": 14.420751,
   "scene": "Arrival in Prague",
   "description": "Period vehicles enter the square as the paratroopers reach Prague.",
+  "analysis": "The gabled roofs draw the eye along one side of the square. A stretch of bare cobbles at the bottom gives the arriving vehicles room to turn into view.",
+  "credits": {
+    "cinematography": [
+      "Henri Decaë"
+    ],
+    "production": [
+      "Barrandov Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q904826"
+    ]
+  },
   "hint": "Look diagonally across the cobbles. Put the row of narrow gables on the right and leave a clear strip of paving at the bottom.",
   "source": "https://movieloci.com/6273-Operation-Daybreak#snapshot-87047",
   "still": {

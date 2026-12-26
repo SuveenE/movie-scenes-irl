@@ -9,6 +9,24 @@
   "lon": -123.106458,
   "scene": "A presidential handshake",
   "description": "Dr Manhattan shakes hands with the president on a lawn staged in Vancouver.",
+  "analysis": "Onlookers flank the central handshake in a familiar arrangement for a presidential photograph. Seeing Dr Manhattan treated like an ordinary guest of honor is part of what makes the scene so strange.",
+  "credits": {
+    "cinematography": [
+      "Larry Fong"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "Paramount Pictures",
+      "Legendary Pictures",
+      "DC Comics",
+      "Lawrence Gordon/Lloyd Levin Productions",
+      "Cruel and Unusual Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q162182",
+      "https://en.wikipedia.org/wiki/Watchmen_(2009_film)"
+    ]
+  },
   "hint": "On an accessible lawn, shoot at eye level with the handshake centered between two groups of onlookers.",
   "source": "https://moviemaps.org/movies/22#8d",
   "still": {

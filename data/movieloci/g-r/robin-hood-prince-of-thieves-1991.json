@@ -9,6 +9,19 @@
   "lon": 2.363797,
   "scene": "Across the castle grounds",
   "description": "Robin and Azeem run across the castle grounds.",
+  "analysis": "Robin and Azeem barely rise above the base of the round towers. The space those towers occupy makes the two men look exposed all the way across the grounds.",
+  "credits": {
+    "cinematography": [
+      "Douglas Milsome"
+    ],
+    "production": [
+      "Morgan Creek Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q486822",
+      "https://en.wikipedia.org/wiki/Robin_Hood:_Prince_of_Thieves"
+    ]
+  },
   "hint": "Place two figures low against the circular towers.",
   "source": "https://movieloci.com/2287-Robin-Hood-Prince-of-Thieves#snapshot-27077",
   "still": {

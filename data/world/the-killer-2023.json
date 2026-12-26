@@ -9,6 +9,22 @@
   "lon": -69.8842119,
   "scene": "Tracking the taxi",
   "description": "The killer's search for the driver brings him to the park in the colonial district.",
+  "analysis": "Benches give us a line along which to track the man in the sun hat. His light jacket stands out against the dark vehicle behind him, making someone dressed for an inconspicuous stroll surprisingly easy to follow.",
+  "credits": {
+    "cinematography": [
+      "Erik Messerschmidt"
+    ],
+    "production": [
+      "Netflix Studios",
+      "Plan B Entertainment",
+      "Boom! Studios",
+      "Panic Pictures (II)"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q111008873",
+      "https://en.wikipedia.org/wiki/The_Killer_(2023_film)"
+    ]
+  },
   "source": "https://metatake.net/film/locations/the-killer-2023",
   "imdb": "tt1136617",
   "metatake": "the-killer-2023",

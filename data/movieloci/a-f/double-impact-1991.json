@@ -9,6 +9,20 @@
   "lon": 114.128969,
   "scene": "Through Kennedy Town",
   "description": "Chad is taken away through Kennedy Town.",
+  "analysis": "A sign stretches across the gap between the storefronts, closing off the top of the view. The little space left around Chad makes his passage through Kennedy Town feel especially confined.",
+  "credits": {
+    "cinematography": [
+      "Richard H. Kline"
+    ],
+    "production": [
+      "Stone Group Pictures",
+      "Vision International"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q847545",
+      "https://en.wikipedia.org/wiki/Double_Impact"
+    ]
+  },
   "hint": "Look between the storefronts below an overhead sign.",
   "source": "https://movieloci.com/4234-Double-Impact#snapshot-56445",
   "still": {

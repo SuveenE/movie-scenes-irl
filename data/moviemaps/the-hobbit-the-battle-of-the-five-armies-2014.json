@@ -9,6 +9,20 @@
   "lon": 170.195784,
   "scene": "After the attack",
   "description": "Survivors struggle ashore among the scattered boats of Lake-town.",
+  "analysis": "With the horizon pushed up high, the rocks and scattered boats occupy most of the view. Even after reaching land, the survivors have to pick their way through the remains of their town.",
+  "credits": {
+    "cinematography": [
+      "Andrew Lesnie"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer",
+      "New Line Cinema",
+      "WingNut Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q919649"
+    ]
+  },
   "hint": "From the public lakeshore, keep the horizon high and let the rocky shore fill the foreground.",
   "source": "https://moviemaps.org/movies/mq#2ul",
   "still": {

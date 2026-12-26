@@ -9,6 +9,22 @@
   "lon": -73.97449,
   "scene": "After the outbreak",
   "description": "An empty Fifth Avenue appears after the outbreak.",
+  "analysis": "The church casts one side of the view into deep shadow, directing attention toward the bright avenue. There is ample light to see down Fifth Avenue, which makes the absence of people particularly unsettling.",
+  "credits": {
+    "cinematography": [
+      "Andrew Lesnie"
+    ],
+    "production": [
+      "Village Roadshow Pictures",
+      "Weed Road Pictures",
+      "Overbrook Entertainment",
+      "Rose City Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q212689",
+      "https://en.wikipedia.org/wiki/I_Am_Legend_(film)"
+    ]
+  },
   "hint": "Frame the church in shadow against the bright avenue from the sidewalk.",
   "source": "https://movieloci.com/3668-I-Am-Legend#snapshot-45288",
   "still": {

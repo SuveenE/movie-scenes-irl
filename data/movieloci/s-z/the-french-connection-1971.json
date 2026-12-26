@@ -9,6 +9,20 @@
   "lon": 5.327328,
   "scene": "Meeting Devereaux",
   "description": "Charnier heads across the water to meet Devereaux.",
+  "analysis": "The fortifications fill the skyline of the little island, with a strip of sea left visible below. Keeping that water in view emphasizes how far from casual company Charnier’s meeting takes place.",
+  "credits": {
+    "cinematography": [
+      "Owen Roizman"
+    ],
+    "production": [
+      "Philip D'Antoni Productions",
+      "Schine-Moore Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q220735",
+      "https://en.wikipedia.org/wiki/The_French_Connection_(film)"
+    ]
+  },
   "hint": "Place the sea in the lower third beneath the fortified island.",
   "source": "https://movieloci.com/2520-The-French-Connection#snapshot-29884",
   "still": {

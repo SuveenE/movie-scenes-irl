@@ -9,6 +9,21 @@
   "lon": 14.451695,
   "scene": "The paranormal bureau",
   "description": "The memorial becomes the paranormal bureau in Newark.",
+  "analysis": "The fountain sits squarely in front of the building, drawing the eye up through successive levels of stone. That emphatic symmetry gives an extraordinary government department a thoroughly official address.",
+  "credits": {
+    "cinematography": [
+      "Guillermo Navarro"
+    ],
+    "production": [
+      "Revolution Studios",
+      "Lawrence Gordon/Lloyd Levin Productions",
+      "Dark Horse Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q461540",
+      "https://en.wikipedia.org/wiki/Hellboy_(2004_film)"
+    ]
+  },
   "hint": "Center the stepped façade behind the fountain.",
   "source": "https://movieloci.com/1911-Hellboy#snapshot-43721",
   "still": {

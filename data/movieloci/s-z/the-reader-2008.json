@@ -9,6 +9,21 @@
   "lon": 14.287663,
   "scene": "A country inn",
   "description": "Michael and Hanna arrive at the country inn.",
+  "analysis": "Tables line the passage between the buildings and leave a narrow path down the middle. Michael and Hanna have an audience of diners even on this apparently private excursion.",
+  "credits": {
+    "cinematography": [
+      "Chris Menges",
+      "Roger Deakins"
+    ],
+    "production": [
+      "Mirage Enterprises",
+      "Neunte Babelsberg Film GmbH"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q159063",
+      "https://en.wikipedia.org/wiki/The_Reader_(2008_film)"
+    ]
+  },
   "hint": "Use the gap between the buildings to frame the entrance.",
   "source": "https://movieloci.com/1619-The-Reader#snapshot-44825",
   "still": {

@@ -9,6 +9,21 @@
   "lon": 113.904984,
   "scene": "A confrontation at the monument",
   "description": "Marcus and Tommy confront the threat at the monument.",
+  "analysis": "The two profiles make a small, animated part of a view dominated by the seated Buddha. Looking up from the terrace gives the confrontation a curious stillness despite the danger facing Marcus and Tommy.",
+  "credits": {
+    "cinematography": [
+      "Arthur Wong"
+    ],
+    "production": [
+      "TriStar Pictures",
+      "MDP Worldwide",
+      "Film Workshop"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q768609",
+      "https://en.wikipedia.org/wiki/Knock_Off_(film)"
+    ]
+  },
   "hint": "Aim upward from the terrace with two profiles below the statue.",
   "source": "https://movieloci.com/4287-Knock-Off#snapshot-56419",
   "still": {

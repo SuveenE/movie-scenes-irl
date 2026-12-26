@@ -9,6 +9,22 @@
   "lon": -2.471754,
   "scene": "The emir’s palace",
   "description": "Two men walk beside clipped hedges below the fortress walls.",
+  "analysis": "The clipped hedges echo the regular pattern of the battlements above them. Even on a quiet walk through the garden, the two men seem to be moving through a carefully controlled space.",
+  "credits": {
+    "cinematography": [
+      "Matthew Jensen"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "DC Films",
+      "Atlas Entertainment",
+      "The Stone Quarry"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q33408623",
+      "https://en.wikipedia.org/wiki/Wonder_Woman_1984"
+    ]
+  },
   "hint": "Follow the garden path from behind the walkers. Keep them low on the left and the crenellated wall across the top.",
   "source": "https://moviemaps.org/movies/4be#m3b",
   "still": {

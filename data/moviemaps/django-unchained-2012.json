@@ -9,6 +9,20 @@
   "lon": -118.120189,
   "scene": "On the trail",
   "description": "Riders pass between sunlit boulders in a landscape doubling for Texas.",
+  "analysis": "An isolated boulder rises clear of the others into the sky beside the riders’ path. As they pass it we get a startling measure of the size of the surrounding rocks.",
+  "credits": {
+    "cinematography": [
+      "Robert Richardson"
+    ],
+    "production": [
+      "A Band Apart",
+      "Columbia Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q571032",
+      "https://en.wikipedia.org/wiki/Django_Unchained"
+    ]
+  },
   "hint": "Follow a marked path until a tall rock stands alone against the sky. Keep the riders’ route left of it.",
   "source": "https://moviemaps.org/movies/hf#2yz",
   "still": {

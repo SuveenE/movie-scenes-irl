@@ -9,6 +9,21 @@
   "lon": -122.918741,
   "scene": "Above the service lane",
   "description": "A dark figure plunges toward a lane marked with bright arrows.",
+  "analysis": "Looking straight down turns the lane markings into bright graphic shapes around a dark body. The arrows point along the road, making the figure’s plunge toward the pavement look all the more abrupt.",
+  "credits": {
+    "cinematography": [
+      "Scott Kevan"
+    ],
+    "production": [
+      "Screen Gems",
+      "Lakeshore Entertainment",
+      "Sketch Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q680989",
+      "https://en.wikipedia.org/wiki/Underworld:_Awakening"
+    ]
+  },
   "hint": "From a public elevated walkway, point the lens straight down at the pavement. Leave the stunt out of the recreation.",
   "source": "https://moviemaps.org/movies/al#1gq",
   "still": {

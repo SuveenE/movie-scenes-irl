@@ -9,6 +9,21 @@
   "lon": 12.47329,
   "scene": "Freddie joins the party",
   "description": "Freddie and Dickie walk past the café tables during Tom’s visit to Rome.",
+  "analysis": "The parasols form a steady horizontal line above Freddie and Dickie. Beneath it, their walking pace stands out against the rows of café tables, lending the encounter the casual air of a promenade.",
+  "credits": {
+    "cinematography": [
+      "John Seale"
+    ],
+    "production": [
+      "Miramax Films",
+      "Mirage Enterprises",
+      "Timnick Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q390052",
+      "https://en.wikipedia.org/wiki/The_Talented_Mr._Ripley_(film)"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2016/11/the-talented-mr-ripley-1999.html",
   "hint": "Near the café terraces, position two people in the right half of the shot. Let the row of parasols run level across the upper third.",
   "still": {

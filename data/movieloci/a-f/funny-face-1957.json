@@ -9,6 +9,18 @@
   "lon": 2.333533,
   "scene": "The balloon photograph",
   "description": "A cluster of bright balloons breaks the symmetry of the arch behind Jo.",
+  "analysis": "The horses and the centerd arch establish a precise left-right balance. A bunch of balloons pulls our attention off to one side, bringing a welcome touch of mischief to Jo’s formal Parisian setting.",
+  "credits": {
+    "cinematography": [
+      "Ray June"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q147068"
+    ]
+  },
   "hint": "Face the middle opening head-on. Keep the horses clear of the upper edge and place the balloons on the left.",
   "source": "https://movieloci.com/7334-Funny-Face#snapshot-100991",
   "still": {

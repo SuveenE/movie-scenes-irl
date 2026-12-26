@@ -9,6 +9,21 @@
   "lon": 2.3431,
   "scene": "Montmartre before dawn",
   "description": "The domes of Sacré-Cœur rise above the street lamps as the film introduces Montmartre.",
+  "analysis": "Street lamps in the foreground bring the domes of Sacré-Cœur into the everyday life of Montmartre. Looking up past them gives the hill a steepness a distant skyline view would lose.",
+  "credits": {
+    "cinematography": [
+      "Henri Decaë"
+    ],
+    "production": [
+      "Organisation Générale Cinématographique",
+      "La Cyme",
+      "Play Art"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1257189",
+      "https://en.wikipedia.org/wiki/Bob_le_flambeur"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2015/03/bob-le-flambeur-1956.html",
   "hint": "Face the basilica from below and align the central dome with the middle arch. Try a dark exposure at dusk so the lamps glow against the stone.",
   "still": {

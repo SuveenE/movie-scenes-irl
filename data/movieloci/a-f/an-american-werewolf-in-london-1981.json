@@ -9,6 +9,21 @@
   "lon": -0.189444,
   "scene": "David and Alex on foot",
   "description": "David and Alex cross in front of the church.",
+  "analysis": "Parked cars cut across the view of David and Alex as they pass the church. The red paint catches the eye first, making the pair surprisingly easy to overlook in an ordinary London street.",
+  "credits": {
+    "cinematography": [
+      "Robert Paynter"
+    ],
+    "production": [
+      "PolyGram Pictures",
+      "Lycanthrope Films, Ltd.",
+      "American Werewolf Inc."
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q467290",
+      "https://en.wikipedia.org/wiki/An_American_Werewolf_in_London"
+    ]
+  },
   "hint": "Shoot from the pavement opposite, with the gable just left of center.",
   "source": "https://movieloci.com/1-American-Wherewolf-in-London#snapshot-3",
   "still": {

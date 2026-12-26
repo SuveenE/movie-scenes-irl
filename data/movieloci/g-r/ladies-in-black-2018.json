@@ -9,6 +9,21 @@
   "lon": 151.224636,
   "scene": "The boat to Magda’s",
   "description": "The boat journey to Magda’s takes in a harbour fort.",
+  "analysis": "The tower rises at one end of the island, giving the fort a recognizable outline even from a passing boat. There is time to take in a whole landmark on the way to Magda’s.",
+  "credits": {
+    "cinematography": [
+      "Peter James"
+    ],
+    "production": [
+      "Lumila Films Pty Ltd",
+      "The Ruskin Company",
+      "Ladies in Black SPV Pty Ltd"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q58814676",
+      "https://en.wikipedia.org/wiki/Ladies_in_Black_(film)"
+    ]
+  },
   "hint": "Photograph the island from a public ferry with the tower to the right.",
   "source": "https://movieloci.com/5566-Ladies-in-Black#snapshot-76850",
   "still": {

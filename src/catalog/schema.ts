@@ -28,6 +28,12 @@ export const sceneSchema = z.strictObject({
   lon: z.number().min(-180).max(180),
   scene: text,
   description: text,
+  analysis: text.optional(),
+  credits: z.strictObject({
+    cinematography: z.array(text).min(1),
+    production: z.array(text).min(1),
+    sources: z.array(url).min(1),
+  }).optional(),
   source: url,
   reference: url.optional(),
   shot: url.optional(),

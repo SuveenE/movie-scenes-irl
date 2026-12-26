@@ -9,6 +9,20 @@
   "lon": 13.390462,
   "scene": "Into East Berlin",
   "description": "Bond passes through the checkpoint into East Berlin.",
+  "analysis": "Viewed across the street, the guard post breaks the line of Bond’s route. A small structure takes on considerable authority when the only way forward runs right past it.",
+  "credits": {
+    "cinematography": [
+      "Alan Hume"
+    ],
+    "production": [
+      "Eon Productions",
+      "United Artists"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q204398",
+      "https://en.wikipedia.org/wiki/Octopussy"
+    ]
+  },
   "hint": "Frame the guard post from the opposite sidewalk.",
   "source": "https://movieloci.com/4211-Octopussy#snapshot-56095",
   "still": {

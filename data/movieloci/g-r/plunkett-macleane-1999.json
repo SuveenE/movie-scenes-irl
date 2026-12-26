@@ -9,6 +9,20 @@
   "lon": 14.157233,
   "scene": "Before the fight",
   "description": "A horse and rider wait in the shadows before the fight.",
+  "analysis": "A low branch encloses a view of the distant building, leaving the horse and rider in shadow. The contrast gives us the uneasy advantage of looking out from cover.",
+  "credits": {
+    "cinematography": [
+      "John Mathieson"
+    ],
+    "production": [
+      "The Arts Council of England",
+      "Working Title Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q137130",
+      "https://en.wikipedia.org/wiki/Plunkett_&_Macleane"
+    ]
+  },
   "hint": "Frame the distant building beneath an overhanging branch.",
   "source": "https://movieloci.com/791-Plunkett-and-Macleane#snapshot-8392",
   "still": {

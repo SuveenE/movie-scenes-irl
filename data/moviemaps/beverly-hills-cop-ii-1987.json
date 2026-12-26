@@ -9,6 +9,20 @@
   "lon": -118.400427,
   "scene": "At police headquarters",
   "description": "Palms frame the arched entrance to police headquarters.",
+  "analysis": "Palm trees bracket the arched door so neatly that police headquarters could pass for a resort. The emphasis on the entrance gives official business in Beverly Hills a touch of glamour.",
+  "credits": {
+    "cinematography": [
+      "Jeffrey L. Kimball"
+    ],
+    "production": [
+      "Don Simpson/Jerry Bruckheimer Films",
+      "Eddie Murphy Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q525860",
+      "https://en.wikipedia.org/wiki/Beverly_Hills_Cop_II"
+    ]
+  },
   "hint": "Center the arch between palms from the public plaza. Crop the tower out above the windows.",
   "source": "https://moviemaps.org/movies/1gn#hzx",
   "still": {

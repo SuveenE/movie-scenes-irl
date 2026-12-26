@@ -9,6 +9,19 @@
   "lon": -0.118252,
   "scene": "Tony and Avi at the pub",
   "description": "Tony and Avi arrive at the pub.",
+  "analysis": "From below, the columns on either side of the corner door give the pub a surprisingly grand entrance. That extra ceremony sets a wry tone for Tony and Avi’s visit.",
+  "credits": {
+    "cinematography": [
+      "Tim Maurice-Jones"
+    ],
+    "production": [
+      "SKA Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q335160",
+      "https://en.wikipedia.org/wiki/Snatch_(film)"
+    ]
+  },
   "hint": "Aim upward between the columns framing the corner entrance.",
   "source": "https://movieloci.com/1973-Snatch#snapshot-22490",
   "still": {

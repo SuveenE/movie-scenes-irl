@@ -9,6 +9,20 @@
   "lon": 101.71165,
   "scene": "The towers from below",
   "description": "The camera looks almost straight up between the ribbed silver towers of the Kuala Lumpur heist.",
+  "analysis": "The silver ribs seem to close in from both sides as they rise. Fitting a second tower into the narrowing gap makes the distance above the plaza almost dizzying.",
+  "credits": {
+    "cinematography": [
+      "Phil Méheux"
+    ],
+    "production": [
+      "Fox 2000 Pictures",
+      "New Regency"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q578873",
+      "https://en.wikipedia.org/wiki/Entrapment_(film)"
+    ]
+  },
   "source": "https://tokyofox.net/2014/01/03/se-asia-201213-pt-ii-entrapment-filming-locations-malaysia/",
   "hint": "Stand in the open plaza near the base. Tilt a wide lens upward until the nearer ribs enter from both lower corners and the far tower sits in the gap.",
   "still": {

@@ -9,6 +9,18 @@
   "lon": 15.267037,
   "scene": "The lane at night",
   "description": "A night view follows the lane downhill.",
+  "analysis": "The stone wall gives us something close at hand to follow downhill in the dark. Beyond it the distant spires locate the lane within a town much larger than we can see at night.",
+  "credits": {
+    "cinematography": [
+      "Jörgen Persson"
+    ],
+    "production": [
+      "Mandalay Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1193096"
+    ]
+  },
   "hint": "Use the stone wall on the right to lead toward the distant spires.",
   "source": "https://movieloci.com/2340-Les-Miserables#snapshot-141583",
   "still": {

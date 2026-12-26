@@ -9,6 +9,19 @@
   "lon": 14.4114,
   "scene": "A mission goes wrong",
   "description": "The team scatters after the embassy operation. Jim Phelps appears on the bridge over the Vltava.",
+  "analysis": "Lights on the far bank establish how much open water lies beyond Phelps. The bridge itself stays dark enough that his turn prompts us to search the shadows for whatever might have caught his attention.",
+  "credits": {
+    "cinematography": [
+      "Stephen H. Burum"
+    ],
+    "production": [
+      "Cruise/Wagner Productions",
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1741232"
+    ]
+  },
   "source": "https://metatake.net/film/locations/mission-impossible-1996",
   "imdb": "tt0117060",
   "metatake": "mission-impossible-1996",

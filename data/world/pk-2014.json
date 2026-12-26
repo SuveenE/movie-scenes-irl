@@ -9,6 +9,18 @@
   "lon": 3.2307134,
   "scene": "Love in Bruges",
   "description": "Jaggu stops with her bicycle on a bridge in Bruges, the canal railing cutting across the sky.",
+  "analysis": "Two uprights bracket Jaggu while the bicycle extends to one side of her little section of railing. That uneven distribution makes her pause on the bridge feel temporary, as though the ride might resume at any moment.",
+  "credits": {
+    "cinematography": [
+      "C. K. Muraleedharan"
+    ],
+    "production": [
+      "Vinod Chopra Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7117022"
+    ]
+  },
   "source": "https://filmoffice.visitbruges.be/en/filmed/productions/pk",
   "imdb": "tt2338151",
   "hint": "From a public canal-side path, frame the top rail against the sky and place the person between two upright posts, with the bicycle to the left.",

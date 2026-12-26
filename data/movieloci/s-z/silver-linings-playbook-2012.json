@@ -9,6 +9,19 @@
   "lon": -75.154988,
   "scene": "The dance competition",
   "description": "Pat and Tiffany arrive at the dance competition.",
+  "analysis": "Matching competition banners flank the hotel doors like curtains to either side of a stage. With spectators already gathering outside, Pat and Tiffany’s arrival has the theatricality of a first entrance.",
+  "credits": {
+    "cinematography": [
+      "Masanobu Takayanagi"
+    ],
+    "production": [
+      "Mirage Enterprises",
+      "The Weinstein Company"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q116845"
+    ]
+  },
   "hint": "Frame the entrance beneath the glowing central arch.",
   "source": "https://movieloci.com/2375-Silver-Linings-Playbook#snapshot-28065",
   "still": {

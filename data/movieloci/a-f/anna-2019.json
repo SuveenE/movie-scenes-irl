@@ -9,6 +9,25 @@
   "lon": 37.619247,
   "scene": "On the edge of Red Square",
   "description": "Two men cross the square in front of the museum’s red brick façade.",
+  "analysis": "The red arches set up a regular pattern across the square. Against them the small gap between the two men becomes telling, with one man clearly setting the pace for the other.",
+  "credits": {
+    "cinematography": [
+      "Thierry Arbogast"
+    ],
+    "production": [
+      "Summit Entertainment",
+      "EuropaCorp",
+      "TF1 Films Production",
+      "Canal+",
+      "TF1",
+      "OCS",
+      "TMC"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q43184957",
+      "https://en.wikipedia.org/wiki/Anna_(2019_feature_film)"
+    ]
+  },
   "hint": "Use the red arches as a backdrop. Keep the nearer person in profile on the left, with the second a pace behind.",
   "source": "https://movieloci.com/6975-Anna#snapshot-94311",
   "still": {

@@ -9,6 +9,20 @@
   "lon": 4.880105,
   "scene": "Arriving at the concert hall",
   "description": "A figure looks up at the Concertgebouw across the square.",
+  "analysis": "The small figure looking up from the corner directs our gaze to the lyre above the pediment. That vertical distance makes a career in music seem a very lofty ambition indeed.",
+  "credits": {
+    "cinematography": [
+      "Rolf Dekens"
+    ],
+    "production": [
+      "Shooting Star Filmcompany",
+      "Menuetto Film"
+    ],
+    "sources": [
+      "https://see-nl.com/artikel/20210225-The-Conductor",
+      "https://menuettofilm.be/project/the-conductor"
+    ]
+  },
   "hint": "Shoot from the opposite pedestrian area with a person in the lower left. Center the pediment and keep the lyre inside the top edge.",
   "source": "https://movieloci.com/7200-The-Conductor#snapshot-97807",
   "still": {

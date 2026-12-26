@@ -9,6 +9,19 @@
   "lon": 14.414489,
   "scene": "A concert in Prague",
   "description": "Jocelyn arranges a surprise at a concert hall overlooking Jan Palach Square.",
+  "analysis": "We see the concert hall at an angle that reveals how far it extends along the square. Finding the entrance in that long dusk view gives the surprise a moment of anticipation.",
+  "credits": {
+    "cinematography": [
+      "Ludovic Colbeau-Justin"
+    ],
+    "production": [
+      "Gaumont"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q48748578",
+      "https://en.wikipedia.org/wiki/Rolling_to_You"
+    ]
+  },
   "hint": "Look across the square at dusk. Align the entrance just right of center and leave the long side wall visible on the left.",
   "source": "https://movieloci.com/5996-Rolling-to-You#snapshot-82163",
   "still": {

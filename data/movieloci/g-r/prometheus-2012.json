@@ -9,6 +9,22 @@
   "lon": -16.384282,
   "scene": "Alone beside the falls",
   "description": "The opening sequence places a lone figure by the waterfall.",
+  "analysis": "A huge dark shape hangs above the cloaked figure beside the falls. Against the pale band of sky between them, the curve overhead makes the solitary observer look extraordinarily small.",
+  "credits": {
+    "cinematography": [
+      "Dariusz Wolski"
+    ],
+    "production": [
+      "20th Century Fox",
+      "Scott Free Productions",
+      "Brandywine Productions",
+      "Dune Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q192686",
+      "https://en.wikipedia.org/wiki/Prometheus_(2012_film)"
+    ]
+  },
   "hint": "Stay on the marked lookout and silhouette a figure against the spray.",
   "source": "https://movieloci.com/2892-Prometheus#snapshot-34783",
   "still": {

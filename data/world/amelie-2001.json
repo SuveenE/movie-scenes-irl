@@ -9,6 +9,27 @@
   "lon": 2.3336242,
   "scene": "Amélie at work",
   "description": "Amélie waits tables and watches the regulars at this corner café in Montmartre.",
+  "analysis": "The red neon is easy to read against the night sky. Its position just above the corner entrance gives the café the welcoming glow of a place you could find your way back to.",
+  "credits": {
+    "cinematography": [
+      "Bruno Delbonnel"
+    ],
+    "production": [
+      "Claudie Ossard Productions",
+      "UGC",
+      "Victoires Productions",
+      "Tapioca Films",
+      "France 3 Cinéma",
+      "MMC Independent",
+      "Sofica Sofinergie 5",
+      "Film- und Medienstiftung NRW",
+      "Canal+"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q484048",
+      "https://en.wikipedia.org/wiki/Amélie"
+    ]
+  },
   "source": "https://metatake.net/film/locations/am-lie-2001",
   "imdb": "tt0211915",
   "metatake": "am-lie-2001",

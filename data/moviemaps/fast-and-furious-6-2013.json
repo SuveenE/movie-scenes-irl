@@ -9,6 +9,19 @@
   "lon": -0.134713,
   "scene": "Across Piccadilly Circus",
   "description": "A red bus crosses the illuminated London junction in a night view from above.",
+  "analysis": "From above, a red bus is easy to track across the junction below the illuminated façades. Its movement gives us a sense of the pace of London even at night.",
+  "credits": {
+    "cinematography": [
+      "Stephen F. Windon"
+    ],
+    "production": [
+      "One Race Films",
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5516100"
+    ]
+  },
   "hint": "From the pavement near the tube entrance, keep the lit façades high in the image and wait for a bus to cross.",
   "source": "https://moviemaps.org/movies/1on#le8",
   "still": {

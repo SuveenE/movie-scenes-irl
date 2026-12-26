@@ -9,6 +9,21 @@
   "lon": 11.331919,
   "scene": "Through the archway",
   "description": "Bond chases a double agent through a stone archway.",
+  "analysis": "Even the stone doorway leans as Bond gives chase. With the most solid object in the picture tilted off balance, it becomes difficult to judge where the pursuit will turn next.",
+  "credits": {
+    "cinematography": [
+      "Roberto Schaefer"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer",
+      "Columbia Pictures",
+      "Eon Productions Limited"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q181540",
+      "https://en.wikipedia.org/wiki/Quantum_of_Solace"
+    ]
+  },
   "hint": "Tilt the frame so the doorway leans left.",
   "source": "https://movieloci.com/2727-Quantum-of-Solace#snapshot-32374",
   "still": {

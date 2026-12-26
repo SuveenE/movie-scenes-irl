@@ -9,6 +9,20 @@
   "lon": 4.34867,
   "scene": "The port district",
   "description": "A street view establishes the port district.",
+  "analysis": "The row of buildings along one side of the quay gives the eye a direction to follow. We get a useful sense of how closely the streets of the port run alongside the water.",
+  "credits": {
+    "cinematography": [
+      "Jean Penzer"
+    ],
+    "production": [
+      "Cerito Films",
+      "Simar Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1194007",
+      "https://en.wikipedia.org/wiki/The_Hunter_Will_Get_You"
+    ]
+  },
   "hint": "Frame the line of buildings on the left of the quay.",
   "source": "https://movieloci.com/3931-Hunter-Will-Get-You#snapshot-146039",
   "still": {

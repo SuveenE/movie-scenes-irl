@@ -9,6 +9,18 @@
   "lon": 2.340155,
   "scene": "The captain’s orders",
   "description": "The captain receives his orders in the makeshift headquarters.",
+  "analysis": "The arches repeat at regular intervals behind the captain, giving the room a formal rhythm. The tables between us and the windows show just how much space the soldiers have had to improvise with.",
+  "credits": {
+    "cinematography": [
+      "Marcel Grignon"
+    ],
+    "production": [
+      "Gaumont"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q663019"
+    ]
+  },
   "hint": "With permission, face the row of arched windows across the tables.",
   "source": "https://movieloci.com/3638-Now-Where-Did-the-Seventh-Company-Get-to#snapshot-44194",
   "still": {

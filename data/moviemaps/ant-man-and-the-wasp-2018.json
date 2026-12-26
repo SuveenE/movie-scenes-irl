@@ -9,6 +9,18 @@
   "lon": -84.388474,
   "scene": "Waiting in the garage",
   "description": "A dark van waits inside the library’s concrete parking entrance.",
+  "analysis": "A dark van sits inside an opening cut into a much larger expanse of concrete. The shadows make it easy to overlook a vehicle waiting there in plain sight of the street.",
+  "credits": {
+    "cinematography": [
+      "Dante Spinotti"
+    ],
+    "production": [
+      "Marvel Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q22957393"
+    ]
+  },
   "hint": "Use the opposite sidewalk. Place the garage opening to the right and keep the upper concrete wall in view.",
   "source": "https://moviemaps.org/movies/3ji#j19",
   "still": {

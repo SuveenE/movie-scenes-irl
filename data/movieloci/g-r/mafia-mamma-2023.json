@@ -9,6 +9,22 @@
   "lon": 12.466425,
   "scene": "A date on the bridge",
   "description": "Kristin strolls past the statues on the way to Castel Sant’Angelo.",
+  "analysis": "The statues mark out a route all the way to the round tower. The couple walk slightly to one side of this grand procession, giving their stroll an appealing informality.",
+  "credits": {
+    "cinematography": [
+      "Patrick Murguía"
+    ],
+    "production": [
+      "Ingenious Media",
+      "Idea(L)",
+      "Vocab Films",
+      "New Sparta Production"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q116947362",
+      "https://en.wikipedia.org/wiki/Mafia_Mamma"
+    ]
+  },
   "hint": "Face the castle from the pedestrian bridge. Set the couple on the left third and let the statues lead toward the round tower.",
   "source": "https://movieloci.com/11837-Mafia-Mamma#snapshot-136353",
   "still": {

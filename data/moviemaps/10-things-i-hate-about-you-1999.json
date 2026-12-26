@@ -9,6 +9,18 @@
   "lon": -122.439605,
   "scene": "Outside the record shop",
   "description": "Patrick waits beside a car outside the music shop.",
+  "analysis": "The shop windows run straight across the picture with the door just behind Patrick’s shoulder. We can watch him waiting and keep an eye on the entrance at the same time.",
+  "credits": {
+    "cinematography": [
+      "Mark Irwin"
+    ],
+    "production": [
+      "Touchstone Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q169082"
+    ]
+  },
   "hint": "Shoot parallel to the shop windows, with a person slightly right of center and the doorway behind their left shoulder.",
   "source": "https://moviemaps.org/movies/7#vf",
   "still": {

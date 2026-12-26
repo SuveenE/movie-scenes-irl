@@ -9,6 +9,20 @@
   "lon": -73.9855,
   "scene": "Travis drives through the night",
   "description": "Travis passes the cinemas and neon signs of 1970s Times Square on his night shifts.",
+  "analysis": "The cinema lights put Betsy and Travis on conspicuous display while they face each other. There’s an uncomfortable intimacy in seeing a private exchange so clearly on a street devoted to public entertainment.",
+  "credits": {
+    "cinematography": [
+      "Michael Chapman"
+    ],
+    "production": [
+      "Bill/Phillips Productions",
+      "Italo-Judeo Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q47221",
+      "https://en.wikipedia.org/wiki/Taxi_Driver"
+    ]
+  },
   "source": "https://metatake.net/film/locations/taxi-driver-1976",
   "imdb": "tt0075314",
   "metatake": "taxi-driver-1976",

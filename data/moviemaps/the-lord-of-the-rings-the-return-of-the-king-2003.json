@@ -9,6 +9,19 @@
   "lon": 170.892242,
   "scene": "Returning to Edoras",
   "description": "Riders approach the hilltop capital of Rohan beneath snow-covered peaks.",
+  "analysis": "The isolated hill gives the riders a clear destination before we can distinguish any buildings. The snowy ridge rising behind it puts even Rohan’s capital in the shadow of the mountains.",
+  "credits": {
+    "cinematography": [
+      "Andrew Lesnie"
+    ],
+    "production": [
+      "New Line Cinema",
+      "WingNut Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q131074"
+    ]
+  },
   "hint": "From the marked trail, keep the isolated hill in the middle distance with the snowy ridge across the top. The city set is gone.",
   "source": "https://moviemaps.org/movies/a3#19j",
   "still": {

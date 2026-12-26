@@ -9,6 +9,23 @@
   "lon": 103.8395,
   "scene": "Rachel’s first supper in Singapore",
   "description": "Straight from the airport, Nick and Rachel join Colin and Araminta at the hawker centre for a feast of satay and seafood.",
+  "analysis": "The bright signs stretch across the background, but the glasses meeting just off center gather all four friends into one gesture. The low view leaves a seat at the table for us.",
+  "credits": {
+    "cinematography": [
+      "Vanja Cernjul"
+    ],
+    "production": [
+      "SK Global",
+      "Starlight Culture",
+      "Color Force",
+      "Ivanhoe Pictures",
+      "Electric Somewhere"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q29588623",
+      "https://en.wikipedia.org/wiki/Crazy_Rich_Asians"
+    ]
+  },
   "source": "https://www.cntraveler.com/gallery/where-was-crazy-rich-asians-filmed",
   "shot": "https://www.sceen-it.com/sceen/2922/Crazy-Rich-Asians/Newton-Food-Centre",
   "imdb": "tt3104988",

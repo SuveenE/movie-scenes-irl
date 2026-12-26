@@ -9,6 +9,21 @@
   "lon": -0.0187,
   "scene": "The express train",
   "description": "Agent M descends an escalator on the way to the secret train.",
+  "analysis": "The paired edges of the escalator narrow around Agent M as she descends. That unusually orderly view makes an everyday transit route look like a passage designed for her alone.",
+  "credits": {
+    "cinematography": [
+      "Stuart Dryburgh"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Amblin Entertainment",
+      "The Hideaway Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q55439830",
+      "https://en.wikipedia.org/wiki/Men_in_Black:_International"
+    ]
+  },
   "hint": "Where permitted, frame the escalator symmetrically from a safe distance beyond the landing. Keep exits clear.",
   "source": "https://moviemaps.org/movies/44g#kc0",
   "still": {

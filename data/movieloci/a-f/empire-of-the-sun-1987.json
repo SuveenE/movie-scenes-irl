@@ -9,6 +9,18 @@
   "lon": 121.49528,
   "scene": "Across the Huangpu",
   "description": "The Bund appears across the Huangpu River early in the film.",
+  "analysis": "From across the river we can take in the buildings along the Bund as a continuous row. The unbroken band of water below them makes the waterfront seem orderly and remarkably still.",
+  "credits": {
+    "cinematography": [
+      "Allen Daviau"
+    ],
+    "production": [
+      "Amblin Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q271281"
+    ]
+  },
   "hint": "Hold the skyline level with the river filling the bottom quarter.",
   "source": "https://movieloci.com/1762-Empire-of-the-Sun#snapshot-20648",
   "still": {

@@ -9,6 +9,18 @@
   "lon": 4.531153,
   "scene": "Outside the chocolate shop",
   "description": "Children play in the square near Vianne’s chocolate shop.",
+  "analysis": "The lane climbs away behind the children, keeping a good deal of village life within sight of the square. Their game feels public here, with a clear view from further up the hill.",
+  "credits": {
+    "cinematography": [
+      "Roger Pratt"
+    ],
+    "production": [
+      "Miramax"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q220423"
+    ]
+  },
   "hint": "Include the uphill lane behind the players.",
   "source": "https://movieloci.com/2263-Chocolat#snapshot-26692",
   "still": {

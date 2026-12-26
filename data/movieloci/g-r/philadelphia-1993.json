@@ -9,6 +9,19 @@
   "lon": -75.164444,
   "scene": "The clock tower",
   "description": "The clock tower appears in a city establishing shot.",
+  "analysis": "The regular windows of the office blocks draw attention to the clock tower’s elaborate outline. A clear patch of sky around the spire makes the old City Hall easy to recognize.",
+  "credits": {
+    "cinematography": [
+      "Tak Fujimoto"
+    ],
+    "production": [
+      "Clinica Estetico Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q204057",
+      "https://en.wikipedia.org/wiki/Philadelphia_(film)"
+    ]
+  },
   "hint": "Center the spire between the office blocks from a public sidewalk.",
   "source": "https://movieloci.com/60-Philadelphia#snapshot-257",
   "still": {

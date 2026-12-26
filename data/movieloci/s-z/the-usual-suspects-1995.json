@@ -9,6 +9,18 @@
   "lon": -73.989428,
   "scene": "On the way to the law office",
   "description": "A Manhattan street view follows Keaton’s journey to the law office.",
+  "analysis": "Seen head on, the Flatiron narrows to a sliver in the middle of the street view. That unmistakable shape places Keaton in Manhattan in the brief interval between scenes.",
+  "credits": {
+    "cinematography": [
+      "Newton Thomas Sigel"
+    ],
+    "production": [
+      "PolyGram Filmed Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q132351"
+    ]
+  },
   "hint": "Center the narrow prow from a pedestrian island.",
   "source": "https://movieloci.com/3085-The-Usual-Suspects#snapshot-36752",
   "still": {

@@ -9,6 +9,20 @@
   "lon": 15.482303,
   "scene": "Behind the boulder",
   "description": "Winnetou and Old Shatterhand shelter behind a boulder.",
+  "analysis": "The boulder conceals much of the two men while leaving their eyes and weapons visible. One glance tells us how they can watch for danger and still have cover.",
+  "credits": {
+    "cinematography": [
+      "Ernst Wilhelm Kalinke"
+    ],
+    "production": [
+      "Rialto Film",
+      "Jadran Film"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1651203",
+      "https://en.wikipedia.org/wiki/Treasure_of_Silver_Lake"
+    ]
+  },
   "hint": "Keep the rock low across the foreground with two faces above it.",
   "source": "https://movieloci.com/2493-Treasure-of-Silver-Lake#snapshot-29630",
   "still": {

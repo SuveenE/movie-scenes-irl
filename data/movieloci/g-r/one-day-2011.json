@@ -9,6 +9,21 @@
   "lon": -2.0397,
   "scene": "A trip to Brittany",
   "description": "Dexter and Emma visit Brittany.",
+  "analysis": "The bridge gives the eye a straight route across the uneven green valley. Being able to follow the whole span at a glance lets us appreciate the distance on this outing.",
+  "credits": {
+    "cinematography": [
+      "Benoît Delhomme"
+    ],
+    "production": [
+      "Random House Films",
+      "Film4",
+      "Color Force"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q232161",
+      "https://en.wikipedia.org/wiki/One_Day_(2011_film)"
+    ]
+  },
   "hint": "From the public walk, frame the bridge above the green valley.",
   "source": "https://movieloci.com/4930-One-Day#snapshot-65497",
   "still": {

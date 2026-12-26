@@ -9,6 +9,21 @@
   "lon": -118.31588,
   "scene": "Vulcan in danger",
   "description": "Jagged formations rise through smoke on the surface of Vulcan.",
+  "analysis": "The sharp tilt of the rock formations is visible even through the smoke. Those broken outlines give Vulcan an air of instability before we can make out the extent of the damage.",
+  "credits": {
+    "cinematography": [
+      "Dan Mindel"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "Spyglass Entertainment",
+      "Bad Robot Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q213081",
+      "https://en.wikipedia.org/wiki/Star_Trek_(2009_film)"
+    ]
+  },
   "hint": "From the trail, use a low angle to silhouette an outcrop against the sky. The destruction was added digitally.",
   "source": "https://moviemaps.org/movies/2t#ba",
   "still": {

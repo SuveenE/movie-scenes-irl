@@ -9,6 +9,18 @@
   "lon": -157.8497,
   "scene": "The stampede",
   "description": "A herd of Gallimimus races across the green valley as Dr. Grant and the children run for cover.",
+  "analysis": "The fallen trunk conceals most of the three bodies while leaving their faces exposed. Against the distant ridge it looks like very little protection, and we have to judge the danger from the way they peer over it.",
+  "credits": {
+    "cinematography": [
+      "Dean Cundey"
+    ],
+    "production": [
+      "Amblin Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q167726"
+    ]
+  },
   "source": "https://metatake.net/film/locations/jurassic-park-1993",
   "imdb": "tt0107290",
   "metatake": "jurassic-park-1993",

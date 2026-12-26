@@ -9,6 +9,22 @@
   "lon": 177.040988,
   "scene": "After the crash",
   "description": "The island comes into view after Chuck’s plane crashes.",
+  "analysis": "A low rock close by gives us a first measure of the much larger peak across the water. Between the two lies a very visible stretch of sea, making land seem tantalizingly distant.",
+  "credits": {
+    "cinematography": [
+      "Don Burgess"
+    ],
+    "production": [
+      "20th Century Fox",
+      "DreamWorks Pictures",
+      "ImageMovers",
+      "Playtone"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q213411",
+      "https://en.wikipedia.org/wiki/Cast_Away"
+    ]
+  },
   "hint": "Face the peak across the water with a low rock in the foreground.",
   "source": "https://movieloci.com/4293-Cast-Away#snapshot-56529",
   "still": {

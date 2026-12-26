@@ -9,6 +9,19 @@
   "lon": 139.5359,
   "scene": "The travelers reach Japan",
   "description": "Visitors in bright clothes pass the seated Great Buddha as Fogg’s journey reaches Japan.",
+  "analysis": "The bright clothing of the passing visitors catches the eye at the foot of the statue. Their movement across the paving makes the seated Buddha’s stillness especially striking.",
+  "credits": {
+    "cinematography": [
+      "Lionel Lindon"
+    ],
+    "production": [
+      "Michael Todd Company"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q696057",
+      "https://en.wikipedia.org/wiki/Around_the_World_in_80_Days_(1956_film)"
+    ]
+  },
   "source": "https://tokyofox.net/2022/07/21/kyoto-filming-locations-around-the-world-in-80-days-1956/",
   "hint": "Face the statue from the far side of the forecourt. Keep the head just below the top edge and leave a strip of paving beneath the pedestal.",
   "still": {

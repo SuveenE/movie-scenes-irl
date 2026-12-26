@@ -9,6 +9,18 @@
   "lon": -118.596748,
   "scene": "Walley World",
   "description": "An open gate leads into the park that plays Walley World.",
+  "analysis": "The gateposts make a second frame around the distant visitors. With so much open space between them, the entrance looks almost too easy to walk through after the long trip.",
+  "credits": {
+    "cinematography": [
+      "Victor J. Kemper"
+    ],
+    "production": [
+      "Warner Bros. Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1219310"
+    ]
+  },
   "hint": "From the guest walkway, use the posts on either side to frame a distant pair of visitors.",
   "source": "https://moviemaps.org/movies/7w#w8",
   "still": {

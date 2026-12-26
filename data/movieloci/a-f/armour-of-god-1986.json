@@ -9,6 +9,21 @@
   "lon": 14.127549,
   "scene": "The hidden monastery",
   "description": "Asian Hawk reaches the monastery hidden below the cliff.",
+  "analysis": "The white walls stand out sharply inside the dark recess in the cliff. It takes a moment to register how much rock hangs above the building, which makes its sheltered position feel precarious.",
+  "credits": {
+    "cinematography": [
+      "Arthur Wong",
+      "Bob Thompson",
+      "Peter Ngor",
+      "Yiu-Tsou Cheung"
+    ],
+    "production": [
+      "Orange Sky Golden Harvest"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1199513"
+    ]
+  },
   "hint": "Frame the white walls inside the dark cave opening.",
   "source": "https://movieloci.com/3330-Armour-of-God#snapshot-40079",
   "still": {

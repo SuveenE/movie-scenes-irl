@@ -9,6 +9,19 @@
   "lon": 12.457222,
   "scene": "A royal visit",
   "description": "A broadcast introduces the princess’s visit to Rome.",
+  "analysis": "Horse carriages cross the paving beneath the dome and colonnade. Seeing them dwarfed by the basilica gives the broadcast an appropriately grand introduction to the princess’s Roman visit.",
+  "credits": {
+    "cinematography": [
+      "Franz Planer",
+      "Henri Alekan"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q201293"
+    ]
+  },
   "hint": "Leave space across the paving under the dome and colonnade.",
   "source": "https://movieloci.com/1225-Roman-Holiday#snapshot-13424",
   "still": {

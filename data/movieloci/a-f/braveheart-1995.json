@@ -9,6 +9,19 @@
   "lon": -5.052664,
   "scene": "A family farewell",
   "description": "William watches his father and brother leave.",
+  "analysis": "The slopes on either side bring the eye down to two tiny figures. We can still pick out William’s father and brother, yet the distance already makes them seem beyond his reach.",
+  "credits": {
+    "cinematography": [
+      "John Toll"
+    ],
+    "production": [
+      "Icon Productions",
+      "The Ladd Company"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q162729"
+    ]
+  },
   "hint": "Frame the distant figures between the mountain slopes.",
   "source": "https://movieloci.com/2490-Braveheart#snapshot-29614",
   "still": {

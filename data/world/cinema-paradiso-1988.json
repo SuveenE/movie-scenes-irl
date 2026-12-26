@@ -9,6 +9,18 @@
   "lon": 13.3767,
   "scene": "The village cinema",
   "description": "The filmmakers built the Paradiso on this Sicilian square. Its fountain remains a reference point for the vanished cinema.",
+  "analysis": "From above, the fountain takes center stage and the cinema occupies just one edge of the square. Seeing the space they share makes a night at the pictures feel like part of the town’s daily routine.",
+  "credits": {
+    "cinematography": [
+      "Blasco Giurato"
+    ],
+    "production": [
+      "Les Films Ariane"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q464032"
+    ]
+  },
   "source": "https://metatake.net/film/locations/cinema-paradiso-1988",
   "imdb": "tt0095765",
   "metatake": "cinema-paradiso-1988",

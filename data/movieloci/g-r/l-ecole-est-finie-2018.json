@@ -9,6 +9,22 @@
   "lon": 4.342507,
   "scene": "The school outing",
   "description": "A row of children with matching bags faces the silver spheres of the Atomium.",
+  "analysis": "Matching bags make a pattern along the bottom of the picture, echoed on a colossal scale by the silver spheres above. Seeing the Atomium over the children’s heads gives us a share in their astonishment.",
+  "credits": {
+    "cinematography": [
+      "Lucas Leconte"
+    ],
+    "production": [
+      "Nac Films",
+      "Umedia",
+      "SND",
+      "M6 Films"
+    ],
+    "sources": [
+      "https://www.crew-united.com/fr/L-ecole-est-finie__284590.html",
+      "https://www.academie-cinema.org/wp-content/uploads/2019/11/guide-producteurs-cesar-2019-1.pdf#page=70"
+    ]
+  },
   "hint": "Stand back on the pedestrian plaza and aim straight along the central stairway. Let the group fill the bottom third.",
   "source": "https://movieloci.com/5984-L-Ecole-est-finie#snapshot-81612",
   "still": {

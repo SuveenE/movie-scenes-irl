@@ -9,6 +9,19 @@
   "lon": -121.894712,
   "scene": "Number Five on the run",
   "description": "Number Five races under a low bridge.",
+  "analysis": "The vehicle fills most of the opening under the bridge, with almost no space between its roof and the beam. We can judge the narrow margin of escape in a glance.",
+  "credits": {
+    "cinematography": [
+      "Nick McLean"
+    ],
+    "production": [
+      "Producers Sales Organization",
+      "Turman-Foster Company"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q540125"
+    ]
+  },
   "hint": "Frame the rectangular opening between the shaded trees from the side path.",
   "source": "https://movieloci.com/4158-Short-Circuit#snapshot-53840",
   "still": {

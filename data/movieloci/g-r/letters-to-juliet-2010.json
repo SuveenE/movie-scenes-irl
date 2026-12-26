@@ -9,6 +9,19 @@
   "lon": 10.997719,
   "scene": "Arrival in Verona",
   "description": "Sophie and Victor reach Verona.",
+  "analysis": "The palace rises above a layer of market umbrellas that hides much of the way across the square. Sophie and Victor’s first Verona comes with a sense of bustle at street level.",
+  "credits": {
+    "cinematography": [
+      "Marco Pontecorvo"
+    ],
+    "production": [
+      "Applehead Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q402818",
+      "https://en.wikipedia.org/wiki/Letters_to_Juliet"
+    ]
+  },
   "hint": "Look toward the far palace above the market umbrellas.",
   "source": "https://movieloci.com/2726-Letters-to-Juliet#snapshot-32817",
   "still": {

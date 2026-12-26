@@ -9,6 +9,22 @@
   "lon": 2.151735,
   "scene": "A chase through the fountains",
   "description": "The fountains cascade down the hill below the Palau Nacional as Chloe makes her escape.",
+  "analysis": "The palace dome and the center of the pool line up across successive falls of water. The eye wants to travel straight uphill against the flow even as Chloe slips away.",
+  "credits": {
+    "cinematography": [
+      "Chung-hoon Chung"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Arad Productions",
+      "Atlas Entertainment",
+      "PlayStation Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q67171881",
+      "https://en.wikipedia.org/wiki/Uncharted_(film)"
+    ]
+  },
   "hint": "From the lower promenade, align the center of the pool with the palace dome. Leave a strip of sky above the towers.",
   "source": "https://movieloci.com/9759-Uncharted#snapshot-126012",
   "still": {

@@ -9,6 +9,21 @@
   "lon": -5.9972,
   "scene": "The opening square",
   "description": "Palms rise in front of the square’s arched windows in the opening credits of Buñuel’s final film.",
+  "analysis": "The orderly arches set up a rhythm across the opening image. Palm trunks interrupt it at uneven intervals, giving a sense of the depth of the square before anyone enters.",
+  "credits": {
+    "cinematography": [
+      "Edmond Richard"
+    ],
+    "production": [
+      "Greenwich Film Productions",
+      "Les Films Galaxie",
+      "InCine"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1138798",
+      "https://en.wikipedia.org/wiki/That_Obscure_Object_of_Desire"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2016/06/that-obscure-object-of-desire-1977.html",
   "hint": "From the opposite side of the plaza, center the row of arches above the shopfronts. Use the surrounding trees to frame the building.",
   "still": {

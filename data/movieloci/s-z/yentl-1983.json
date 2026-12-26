@@ -9,6 +9,19 @@
   "lon": 13.543244,
   "scene": "Yentl in Bechev",
   "description": "Yentl takes in the architecture of Bechev.",
+  "analysis": "An outstretched arm of the statue cuts across the pointed church windows behind it. Looking up this closely with Yentl gives stone figures the immediate presence of people in the square.",
+  "credits": {
+    "cinematography": [
+      "David Watkin"
+    ],
+    "production": [
+      "Barwood Films",
+      "United Artists"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q780469"
+    ]
+  },
   "hint": "Position the statue against the pointed church windows.",
   "source": "https://movieloci.com/1327-Yentl#snapshot-14656",
   "still": {

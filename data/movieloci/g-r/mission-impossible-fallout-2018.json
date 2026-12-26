@@ -9,6 +9,21 @@
   "lon": 2.28813,
   "scene": "A conversation at dawn",
   "description": "Walker and his supervisor appear in silhouette opposite the Eiffel Tower.",
+  "analysis": "From paving level the two silhouettes rise opposite the Eiffel Tower with surprising visual weight. The separation between them and the landmark lets even a distant conversation command our attention.",
+  "credits": {
+    "cinematography": [
+      "Rob Hardy"
+    ],
+    "production": [
+      "Bad Robot Productions",
+      "Paramount Pictures",
+      "Skydance Media",
+      "TC Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q29261993"
+    ]
+  },
   "hint": "Lower the camera to the level of the paving. Put the tower on the right third and both people on the left. Wet stone will catch their reflections.",
   "source": "https://movieloci.com/6301-Mission-Impossible-Fallout#snapshot-130952",
   "still": {

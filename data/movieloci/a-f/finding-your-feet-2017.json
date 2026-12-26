@@ -9,6 +9,26 @@
   "lon": -0.07491,
   "scene": "Crossing the Thames",
   "description": "Traffic passes through the stone arch on Sandra’s journey to see her sister.",
+  "analysis": "The second arch is visible through the first, so each vehicle seems to be heading through a succession of gates. The sweeping cable above makes the distance between them easy to judge.",
+  "credits": {
+    "cinematography": [
+      "John Pardue"
+    ],
+    "production": [
+      "Eclipse Films",
+      "Powder Keg Pictures",
+      "Catalyst Global Media",
+      "Fred Films",
+      "Bob & Co.",
+      "Twickenham Studios",
+      "Ultimate Pictures",
+      "Protagonist Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q27963222",
+      "https://en.wikipedia.org/wiki/Finding_Your_Feet"
+    ]
+  },
   "hint": "From the pedestrian walkway, align the nearer arch with the one beyond it. Keep the curving suspension cable in the upper left.",
   "source": "https://movieloci.com/6427-Finding-Your-Feet#snapshot-89235",
   "still": {

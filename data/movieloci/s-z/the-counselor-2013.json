@@ -9,6 +9,23 @@
   "lon": 4.888918,
   "scene": "The Counselor arrives",
   "description": "A canal view introduces the Counselor’s arrival.",
+  "analysis": "Three dark arches repeat along the water beneath a canopy of trees. The rhythm of those rounded openings gives the Counselor’s arrival in Amsterdam a deceptively peaceful setting.",
+  "credits": {
+    "cinematography": [
+      "Dariusz Wolski"
+    ],
+    "production": [
+      "Fox 2000 Pictures",
+      "Scott Free Productions",
+      "Nick Wechsler Productions",
+      "Chockstone Pictures",
+      "Ingenious Media"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3061599",
+      "https://en.wikipedia.org/wiki/The_Counselor"
+    ]
+  },
   "hint": "Center the arched bridge between the trees.",
   "source": "https://movieloci.com/2847-The-Counselor#snapshot-34226",
   "still": {

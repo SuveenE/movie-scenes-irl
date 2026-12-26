@@ -9,6 +9,18 @@
   "lon": -77.003539,
   "scene": "Billy’s trial",
   "description": "The courthouse introduces Billy’s trial.",
+  "analysis": "From one side of the courthouse the triangular pediment appears to climb as it stretches away. Looking up at all that stone gives the court considerable authority before we even enter Billy’s trial.",
+  "credits": {
+    "cinematography": [
+      "Ben Seresin"
+    ],
+    "production": [
+      "Regency Enterprises"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1757570"
+    ]
+  },
   "hint": "Aim up toward the triangular pediment from one side.",
   "source": "https://movieloci.com/2522-Broken-City#snapshot-29894",
   "still": {

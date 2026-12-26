@@ -9,6 +9,24 @@
   "lon": -6.1289,
   "scene": "The band films on the pier",
   "description": "Conor and the band shoot a music video beside the water in Dún Laoghaire.",
+  "analysis": "We can see the band putting on a show and the crew trying to capture it. Keeping the moored boats in view lets us appreciate how little separates their improvised set from an ordinary afternoon on the pier.",
+  "credits": {
+    "cinematography": [
+      "Yaron Orbach"
+    ],
+    "production": [
+      "Likely Story",
+      "FilmWave",
+      "Distressed Films",
+      "Cosmo Films",
+      "Merced Media",
+      "PalmStar Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q21819857",
+      "https://en.wikipedia.org/wiki/Sing_Street"
+    ]
+  },
   "source": "https://metatake.net/film/locations/sing-street-2016",
   "imdb": "tt3544112",
   "metatake": "sing-street-2016",

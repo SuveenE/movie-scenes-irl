@@ -9,6 +9,19 @@
   "lon": -3.698202,
   "scene": "Arturo’s hotel",
   "description": "Balconies run along the pale exterior of Arturo’s hotel.",
+  "analysis": "Rows of similar balconies fill the view, offering few clues about what happens inside. The oblique angle makes the windows overlap just enough to complicate the search for any particular room.",
+  "credits": {
+    "cinematography": [
+      "José Luis Alcaine"
+    ],
+    "production": [
+      "El Deseo",
+      "Remotamente Films AIE"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parallel_Mothers"
+    ]
+  },
   "hint": "From the pavement, aim up at an angle and zoom in until three rows of windows fill the shot.",
   "source": "https://moviemaps.org/movies/4o0#o0p",
   "still": {

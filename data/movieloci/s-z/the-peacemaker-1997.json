@@ -9,6 +9,18 @@
   "lon": 17.109644,
   "scene": "A street in Vienna",
   "description": "The square stands in for a street in Vienna.",
+  "analysis": "A stretch of paving separates us from the row of small gables. Their distinctive outlines are easy to read from here, giving the film a quick way to suggest a Viennese neighborhood.",
+  "credits": {
+    "cinematography": [
+      "Dietrich Lohmann"
+    ],
+    "production": [
+      "DreamWorks"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1141706"
+    ]
+  },
   "hint": "Aim toward the small gables across the paving.",
   "source": "https://movieloci.com/1725-Peacemaker#snapshot-19903",
   "still": {

@@ -9,6 +9,19 @@
   "lon": 19.935292,
   "scene": "Below the castle",
   "description": "Cuma arrives by car beneath the castle.",
+  "analysis": "The sidewalk stretches toward a tower still some way off. Keeping that glimpse of the castle in sight during Cuma’s arrival connects an everyday drive with the old city overhead.",
+  "credits": {
+    "cinematography": [
+      "Edward Kłosiński"
+    ],
+    "production": [
+      "Studio Filmowe Zebra"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q279678",
+      "https://en.wikipedia.org/wiki/Vinci_(film)"
+    ]
+  },
   "hint": "Look along the sidewalk toward the distant tower.",
   "source": "https://movieloci.com/4275-Vinci#snapshot-56128",
   "still": {

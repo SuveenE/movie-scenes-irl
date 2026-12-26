@@ -9,6 +9,18 @@
   "lon": 1.264493,
   "scene": "The river from above",
   "description": "Charles scans the winding river from the hill.",
+  "analysis": "With the horizon so high, the bend of the Seine occupies much of the view. Our eyes have to double back along the river in much the way Charles scans it.",
+  "credits": {
+    "cinematography": [
+      "Marcel Grignon"
+    ],
+    "production": [
+      "Fida Cinematografica"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q644376"
+    ]
+  },
   "hint": "Keep the horizon high to show the bend in the Seine.",
   "source": "https://movieloci.com/4618-The-Exchange-Student#snapshot-131171",
   "still": {

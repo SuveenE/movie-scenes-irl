@@ -9,6 +9,18 @@
   "lon": -3.71285,
   "scene": "In line at the cinema",
   "description": "A crowd gathers beneath the cinema signs.",
+  "analysis": "The nearest shoulder takes up space that might otherwise show the entrance. Looking past people toward the signs gives the viewer the same partial view as someone waiting in line.",
+  "credits": {
+    "cinematography": [
+      "Jean-Claude Larrieu"
+    ],
+    "production": [
+      "El Deseo"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20026867"
+    ]
+  },
   "hint": "From the public pavement, look along the queue at shoulder height with the nearest person at the right edge.",
   "source": "https://moviemaps.org/movies/2oc#nay",
   "still": {

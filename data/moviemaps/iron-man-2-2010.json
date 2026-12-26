@@ -9,6 +9,18 @@
   "lon": -118.111937,
   "scene": "The awards ceremony",
   "description": "Tony and Rhodey stand in a row beside a speaker at the awards ceremony.",
+  "analysis": "The angled lineup lets us read several faces while the speaker still holds one end of the frame. At a formal ceremony, even a small difference in how Tony and Rhodey stand becomes conspicuous.",
+  "credits": {
+    "cinematography": [
+      "Matthew Libatique"
+    ],
+    "production": [
+      "Marvel Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q205028"
+    ]
+  },
   "hint": "Face along a line of people at a shallow angle with the closest person on the left and the speaker on the right.",
   "source": "https://moviemaps.org/movies/jn#2l5",
   "still": {

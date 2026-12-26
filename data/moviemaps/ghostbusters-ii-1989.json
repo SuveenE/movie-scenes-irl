@@ -9,6 +9,18 @@
   "lon": -73.997468,
   "scene": "Panic in the park",
   "description": "A crowd rushes past a yellow taxi near Washington Square Park.",
+  "analysis": "A yellow taxi remains easy to spot behind the rush of bodies. Watching people stream across that patch of bright color gives a sudden impression of just how fast the crowd is moving.",
+  "credits": {
+    "cinematography": [
+      "Michael Chapman"
+    ],
+    "production": [
+      "Columbia Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q492214"
+    ]
+  },
   "hint": "From the park edge, shoot across a row of people with a bright car behind them. Use a slower shutter to blur the movement.",
   "source": "https://moviemaps.org/movies/oo#bog",
   "still": {

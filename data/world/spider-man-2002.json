@@ -9,6 +9,21 @@
   "lon": -73.9896986,
   "scene": "The Daily Bugle",
   "description": "The triangular tower becomes the newspaper office where Peter Parker sells his Spider-Man photographs.",
+  "analysis": "The red lettering runs down the thinnest edge of the tower, right where the two streets part. Even a sliver of frontage gives the newspaper a commanding presence from either direction.",
+  "credits": {
+    "cinematography": [
+      "Don Burgess"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Marvel Enterprises",
+      "Laura Ziskin Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q484442",
+      "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)"
+    ]
+  },
   "source": "https://metatake.net/film/locations/spider-man-2002",
   "imdb": "tt0145487",
   "metatake": "spider-man-2002",

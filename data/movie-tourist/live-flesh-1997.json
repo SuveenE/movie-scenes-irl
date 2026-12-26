@@ -9,6 +9,20 @@
   "lon": -3.69732,
   "scene": "The winged figure above Madrid",
   "description": "As a bus travels through Madrid, the camera catches the winged figure atop the Metrópolis dome against a black sky.",
+  "analysis": "Against black sky, the wings remain easy to read from a moving bus. The small curve of dome below gives the figure a perch while leaving it poised for flight.",
+  "credits": {
+    "cinematography": [
+      "Affonso Beato"
+    ],
+    "production": [
+      "Ciby 2000",
+      "El Deseo",
+      "France 3 Cinéma"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1424099"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2016/05/live-flesh-1997.html",
   "hint": "From an open stretch of pavement at the junction, zoom in on the statue. Let the curve of the dome enter the bottom of the shot and leave sky around both wings.",
   "still": {

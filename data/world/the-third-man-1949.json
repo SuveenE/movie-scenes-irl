@@ -9,6 +9,18 @@
   "lon": 16.3729869,
   "scene": "Watching for Harry Lime",
   "description": "Officers watching for Harry take cover among the statues of the fountain in Hoher Markt.",
+  "analysis": "The edge of the café awning gives us a strip of darkness to look out from under. We can study the fountain across the square while enjoying much the same concealment as the officers watching it.",
+  "credits": {
+    "cinematography": [
+      "Robert Krasker"
+    ],
+    "production": [
+      "London Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q271830"
+    ]
+  },
   "source": "https://metatake.net/film/locations/the-third-man-1949",
   "imdb": "tt0041959",
   "metatake": "the-third-man-1949",

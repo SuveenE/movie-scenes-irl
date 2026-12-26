@@ -9,6 +9,18 @@
   "lon": 11.255859,
   "scene": "Mary and Luca",
   "description": "Mary accompanies Luca across the piazza.",
+  "analysis": "Mary lifts her face toward the cathedral while Luca looks toward her. The patterned marble rising behind the pair lets us follow a child’s curiosity about what has caught an adult’s attention.",
+  "credits": {
+    "cinematography": [
+      "David Watkin"
+    ],
+    "production": [
+      "Medusa Film"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1703467"
+    ]
+  },
   "hint": "Place the two figures against the patterned marble wall.",
   "source": "https://movieloci.com/2722-Tea-with-Mussolini#snapshot-32340",
   "still": {

@@ -9,6 +9,22 @@
   "lon": -73.965556,
   "scene": "The Brooklyn skyline",
   "description": "The bridge tower rises between the blocks of Brooklyn.",
+  "analysis": "The tall blocks at either edge leave just enough sky for the steel tower. Its small, pale outline extends the street deep into Brooklyn without drawing attention away from life on the pavement.",
+  "credits": {
+    "cinematography": [
+      "Tonino Delli Colli"
+    ],
+    "production": [
+      "The Ladd Company",
+      "PSO International",
+      "Embassy International Pictures",
+      "Rafran Cinematografica"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q206388",
+      "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_America"
+    ]
+  },
   "hint": "From the sidewalk, leave a gap between the rooftops for the steel tower.",
   "source": "https://movieloci.com/29-Once-Upon-a-Time-in-America#snapshot-103",
   "still": {

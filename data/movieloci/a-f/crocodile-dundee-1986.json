@@ -9,6 +9,19 @@
   "lon": -73.97382,
   "scene": "Dundee in Manhattan",
   "description": "The Plaza introduces Dundee’s stay in Manhattan.",
+  "analysis": "The flags recede one after another along the hotel frontage. Even in the fading light, their sheer number gives Dundee’s first Manhattan address an air of ceremony.",
+  "credits": {
+    "cinematography": [
+      "Russell Boyd"
+    ],
+    "production": [
+      "Rimfire Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q615254",
+      "https://en.wikipedia.org/wiki/Crocodile_Dundee"
+    ]
+  },
   "hint": "Aim along the row of flags at dusk.",
   "source": "https://movieloci.com/4301-Crocodile-Dundee#snapshot-56757",
   "still": {

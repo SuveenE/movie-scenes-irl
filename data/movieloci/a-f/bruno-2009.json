@@ -9,6 +9,21 @@
   "lon": 9.190053,
   "scene": "The fashion capital",
   "description": "Brüno arrives in the fashion capital.",
+  "analysis": "Seen from the waist up against the cathedral portals, Brüno gets the prominence usually reserved for a fashion portrait. Even this elaborate part of Milan has to compete for attention behind him.",
+  "credits": {
+    "cinematography": [
+      "Anthony Hardwick",
+      "Wolfgang Held"
+    ],
+    "production": [
+      "Media Rights Capital",
+      "Four by Two Films",
+      "Everyman Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brüno"
+    ]
+  },
   "hint": "Frame a waist-up figure against the cathedral portals.",
   "source": "https://movieloci.com/3430-Bruno#snapshot-41587",
   "still": {

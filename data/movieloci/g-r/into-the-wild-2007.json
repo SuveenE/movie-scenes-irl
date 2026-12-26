@@ -9,6 +9,18 @@
   "lon": -114.73524,
   "scene": "Heading west",
   "description": "Chris passes the dam on his journey west.",
+  "analysis": "Repeated intake towers give the eye a series of fixed points across the water. The sheer extent of this engineered landscape puts the distance one traveler can cover into perspective.",
+  "credits": {
+    "cinematography": [
+      "Éric Gautier"
+    ],
+    "production": [
+      "Paramount Vantage"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q269912"
+    ]
+  },
   "hint": "Use an approved lookout to align the intake towers against the water.",
   "source": "https://movieloci.com/2858-Into-the-Wild#snapshot-34339",
   "still": {

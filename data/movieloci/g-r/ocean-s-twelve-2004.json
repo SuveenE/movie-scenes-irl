@@ -9,6 +9,21 @@
   "lon": 4.890528,
   "scene": "The meeting with Matsui",
   "description": "Danny, Rusty and Linus head to their meeting with Matsui.",
+  "analysis": "The parked bicycles crowd one side of the narrow shopping street. Against that busy edge, the three men walking in the same direction are easy to pick out as a group.",
+  "credits": {
+    "cinematography": [
+      "Steven Soderbergh"
+    ],
+    "production": [
+      "Village Roadshow Pictures",
+      "Jerry Weintraub Productions",
+      "Section Eight Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q504053",
+      "https://en.wikipedia.org/wiki/Ocean's_Twelve"
+    ]
+  },
   "hint": "Shoot along the shopping street with bicycles on the left.",
   "source": "https://movieloci.com/5737-Ocean-s-Twelve#snapshot-79017",
   "still": {

@@ -9,6 +9,18 @@
   "lon": -118.400427,
   "scene": "Outside police headquarters",
   "description": "Patrol cars line the curb beside the building used as police headquarters.",
+  "analysis": "The curb cuts diagonally across the picture with patrol cars lined up along it. Their repetition identifies the police headquarters at street level even before we get a good look at the building.",
+  "credits": {
+    "cinematography": [
+      "Bruce Surtees"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q722267"
+    ]
+  },
   "hint": "From the public sidewalk, use the curb as a diagonal and leave room for the trees above parked vehicles.",
   "source": "https://moviemaps.org/movies/nx#hzt",
   "still": {

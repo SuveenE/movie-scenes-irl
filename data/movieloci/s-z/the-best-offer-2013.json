@@ -9,6 +9,18 @@
   "lon": 16.366502,
   "scene": "Virgil’s dinner",
   "description": "Virgil approaches the restaurant for dinner.",
+  "analysis": "A dark figure stands out along the glass wall of the restaurant. The length of the terrace gives us time to watch Virgil approach while the glass promises a view inside.",
+  "credits": {
+    "cinematography": [
+      "Fabio Zamarion"
+    ],
+    "production": [
+      "Warner Bros. Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q324011"
+    ]
+  },
   "hint": "Follow the glass wall along the terrace past a dark figure.",
   "source": "https://movieloci.com/2993-The-Best-Offer#snapshot-35669",
   "still": {

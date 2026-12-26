@@ -9,6 +9,20 @@
   "lon": 14.19535,
   "scene": "An aerial pursuit",
   "description": "The squadron pursues a German pilot over the castle.",
+  "analysis": "The keep rises well above the trees into a patch of open sky. Against that fixed point we can judge just how quickly the pursuit moves over the hillside.",
+  "credits": {
+    "cinematography": [
+      "John Aronson"
+    ],
+    "production": [
+      "Lucasfilm"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1506057",
+      "https://en.wikipedia.org/wiki/Red_Tails",
+      "https://www.festival-cannes.com/en/f/red-tails/"
+    ]
+  },
   "hint": "Frame the keep above the wooded slope with clear sky overhead.",
   "source": "https://movieloci.com/5422-Red-Tails#snapshot-105620",
   "still": {

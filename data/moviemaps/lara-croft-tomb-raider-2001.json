@@ -9,6 +9,19 @@
   "lon": 103.889398,
   "scene": "Entering the temple",
   "description": "A vehicle pulls up beside the root-covered stone walls of the temple.",
+  "analysis": "The tree roots spread across the joints in the temple wall, breaking up its regular pattern. The arriving vehicle gives a quick measure of how much stone the tree has overtaken.",
+  "credits": {
+    "cinematography": [
+      "Peter Menzies Jr."
+    ],
+    "production": [
+      "Mutual Film Corporation"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q464014",
+      "https://en.wikipedia.org/wiki/Lara_Croft:_Tomb_Raider"
+    ]
+  },
   "hint": "From a marked walkway, place a large tree trunk along the right edge and the carved doorway just left of center.",
   "source": "https://moviemaps.org/movies/md#l8c",
   "still": {

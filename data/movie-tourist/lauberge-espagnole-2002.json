@@ -9,6 +9,18 @@
   "lon": 2.15278,
   "scene": "A bench above the city",
   "description": "Xavier and Anne-Sophie sit together on the curving mosaic bench with Barcelona below them.",
+  "analysis": "The bench dips around Xavier and Anne-Sophie, carving out a private seat on a public terrace. The thin strip of sea above them hints at how much city lies below.",
+  "credits": {
+    "cinematography": [
+      "Dominique Colin"
+    ],
+    "production": [
+      "StudioCanal"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1365797"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2013/01/lauberge-espagnole-2002.html",
   "hint": "On the terrace, angle a wide lens along the tiled backrest. Put the pair at the dip in the curve and leave a narrow strip of sea above their heads.",
   "still": {

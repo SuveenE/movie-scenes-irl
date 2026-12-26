@@ -9,6 +9,22 @@
   "lon": 14.412936,
   "scene": "A plot against the queen",
   "description": "Union flags line the bridge as the plot against the queen unfolds.",
+  "analysis": "Small Union flags rise from the crowd, their red and white bright against the dark bridge. A few splashes of color in the foreground do much of the work of suggesting London.",
+  "credits": {
+    "cinematography": [
+      "Adrian Biddle"
+    ],
+    "production": [
+      "Touchstone Pictures",
+      "Spyglass Entertainment",
+      "Birnbaum / Barber Productions",
+      "Jackie Chan Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q595595",
+      "https://en.wikipedia.org/wiki/Shanghai_Knights"
+    ]
+  },
   "hint": "Look along the parapet at night to echo the river lights.",
   "source": "https://movieloci.com/3019-Shanghai-Knights#snapshot-36266",
   "still": {

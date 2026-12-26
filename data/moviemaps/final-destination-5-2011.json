@@ -9,6 +9,21 @@
   "lon": -123.138873,
   "scene": "On the suspension bridge",
   "description": "The roadway rises between dense trees before the bridge disaster.",
+  "analysis": "Dense trees press in on both sides of a road rising directly ahead of us. The crest promises a clear view in a moment while keeping the danger on the bridge just out of sight.",
+  "credits": {
+    "cinematography": [
+      "Brian Pearson"
+    ],
+    "production": [
+      "New Line Cinema",
+      "Practical Pictures",
+      "Zide/Perry Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q661847",
+      "https://en.wikipedia.org/wiki/Final_Destination_5"
+    ]
+  },
   "hint": "From a pedestrian viewpoint, align the distant rise with the middle of the frame. Keep off the road and avoid filming while driving.",
   "source": "https://moviemaps.org/movies/e2#1tv",
   "still": {

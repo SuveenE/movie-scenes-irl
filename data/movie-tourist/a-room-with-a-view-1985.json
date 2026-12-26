@@ -9,6 +9,21 @@
   "lon": 11.26272,
   "scene": "Lucy explores Florence",
   "description": "The camera looks steeply up past the patterned marble and rose window as Lucy reaches Santa Croce.",
+  "analysis": "The steep angle carries the eye from the patterns in the marble up to the rose window. Approaching from the side adds a second upward pull as the spire comes into view.",
+  "credits": {
+    "cinematography": [
+      "Tony Pierce-Roberts"
+    ],
+    "production": [
+      "Merchant Ivory Productions",
+      "Goldcrest Films",
+      "FilmFour International"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q203574",
+      "https://en.wikipedia.org/wiki/A_Room_with_a_View_(1985_film)"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2013/01/a-room-with-view-1985.html",
   "hint": "Stand near the left side of the square and aim diagonally upward. Fill the upper half with the triangular pediment and leave room for the spire on the right.",
   "still": {

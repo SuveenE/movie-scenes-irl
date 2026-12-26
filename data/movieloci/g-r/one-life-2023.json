@@ -9,6 +9,20 @@
   "lon": 14.435244,
   "scene": "Children at the station",
   "description": "Trevor Chadwick leads a group of children through the historic railway station.",
+  "analysis": "The children look especially small against the great height of the station windows. Each repeated arch gives us a way to measure the group’s progress through the hall.",
+  "credits": {
+    "cinematography": [
+      "Zac Nicholson"
+    ],
+    "production": [
+      "BBC Film",
+      "FilmNation Entertainment",
+      "See-Saw Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q114344937"
+    ]
+  },
   "hint": "From the edge of the public hall, use the tall arched windows as a backdrop. Keep the children’s route clear and use your own group as subjects.",
   "source": "https://movieloci.com/11967-One-Life#snapshot-151227",
   "still": {

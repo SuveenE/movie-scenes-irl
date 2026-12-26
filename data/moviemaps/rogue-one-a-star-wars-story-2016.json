@@ -9,6 +9,18 @@
   "lon": -0.0187,
   "scene": "Inside the Citadel",
   "description": "The disguised rebels enter the station on Scarif beneath a maze of grey beams.",
+  "analysis": "Grey beams cross the escalator at competing angles, making it difficult to pick out a single route. The rebels can disappear among all those intersecting lines, even in plain sight.",
+  "credits": {
+    "cinematography": [
+      "Greig Fraser"
+    ],
+    "production": [
+      "Lucasfilm"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q19590955"
+    ]
+  },
   "hint": "From an upper concourse, put a concrete pier just left of center and let the escalator run diagonally behind it.",
   "source": "https://moviemaps.org/movies/30h#d4k",
   "still": {

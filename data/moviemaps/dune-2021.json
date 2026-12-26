@@ -9,6 +9,18 @@
   "lon": 35.4097,
   "scene": "In the dust of Arrakis",
   "description": "Figures huddle against sandstone in a haze of blowing sand.",
+  "analysis": "Blowing sand fills what little space remains between the huddled figures and the sandstone. Without a glimpse of sky, even this vast desert feels too close for comfort.",
+  "credits": {
+    "cinematography": [
+      "Greig Fraser"
+    ],
+    "production": [
+      "Legendary Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q60834962"
+    ]
+  },
   "hint": "With a local guide, find a low section of rock and compose tightly enough to keep the sky out of view.",
   "source": "https://moviemaps.org/movies/4d5#mgv",
   "still": {

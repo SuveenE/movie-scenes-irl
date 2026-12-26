@@ -9,6 +9,18 @@
   "lon": -74.436863,
   "scene": "Brothers reunited",
   "description": "The brothers meet again after years apart.",
+  "analysis": "The lights of the hotel tower draw the eye up and away from the lower hall. All that public spectacle looms over what is, for the brothers, a deeply private reunion.",
+  "credits": {
+    "cinematography": [
+      "Masanobu Takayanagi"
+    ],
+    "production": [
+      "Starz Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1415964"
+    ]
+  },
   "hint": "Keep the hall low against the illuminated hotel tower.",
   "source": "https://movieloci.com/2815-Warrior#snapshot-33761",
   "still": {

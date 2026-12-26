@@ -9,6 +9,19 @@
   "lon": -73.982255,
   "scene": "Outside the library",
   "description": "Holly and Paul appear among pedestrians and taxis outside the library.",
+  "analysis": "A vivid red coat draws the eye toward Holly among the pedestrians outside the library. Even with taxis crossing behind her, it takes only a moment to pick her out in the crowd.",
+  "credits": {
+    "cinematography": [
+      "Franz F. Planer"
+    ],
+    "production": [
+      "Jurow-Shepherd",
+      "Spinel Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Breakfast_at_Tiffany's_(film)"
+    ]
+  },
   "hint": "From the opposite sidewalk, zoom in until the entrance fills the background. Wait for a taxi to cross the frame.",
   "source": "https://moviemaps.org/movies/7r#2yb",
   "still": {

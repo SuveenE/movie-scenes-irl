@@ -9,6 +9,18 @@
   "lon": 23.155338,
   "scene": "Waiting for the boat",
   "description": "A jetty reaches into the sea from a low row of waterfront shops.",
+  "analysis": "From the water, the jetty projects toward us from a low strip of shops along the shore. It’s easy to pick out the one point where the arriving guests will have to meet.",
+  "credits": {
+    "cinematography": [
+      "Steve Yedlin"
+    ],
+    "production": [
+      "T-Street Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q84712797"
+    ]
+  },
   "hint": "Look back from the passenger ferry, keeping the harbor in the upper half with the jetty just right of center.",
   "source": "https://moviemaps.org/movies/4t5#okw",
   "still": {

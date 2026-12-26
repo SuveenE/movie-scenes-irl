@@ -9,6 +9,22 @@
   "lon": -123.4727111,
   "scene": "A school for mutants",
   "description": "A castle on Vancouver Island provides the exterior of the school where Wade seeks help from the X-Men.",
+  "analysis": "The aerial view shows how much carefully tended ground separates the castle from the trees. The contrast between formal gardens and surrounding woods gives the school both an air of privilege and a degree of privacy.",
+  "credits": {
+    "cinematography": [
+      "Ken Seng"
+    ],
+    "production": [
+      "20th Century Fox",
+      "Marvel Entertainment",
+      "Kinberg Genre",
+      "The Donners' Company"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q19347291",
+      "https://en.wikipedia.org/wiki/Deadpool_(film)"
+    ]
+  },
   "source": "https://metatake.net/film/locations/deadpool-2016",
   "imdb": "tt1431045",
   "metatake": "deadpool-2016",

@@ -7,12 +7,26 @@
   "country": "United States",
   "lat": 41.8796,
   "lon": -87.6237,
-  "scene": "Cameron looks closer",
-  "description": "Ferris and his friends take a break in the galleries. Cameron studies a girl in a painting by Georges Seurat.",
+  "scene": "A run up the museum steps",
+  "description": "Ferris, Sloane and Cameron dash up the steps of the Art Institute on their day off in Chicago.",
+  "analysis": "Three students bound up the steps while the bronze lion stays planted above them. The difference between their speed and the animal’s stately pose gives their entrance to the museum a mischievous air.",
+  "credits": {
+    "cinematography": [
+      "Tak Fujimoto"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q498906",
+      "https://catalog.afi.com/Catalog/MovieDetails/57318",
+      "https://fr.wikipedia.org/wiki/La_Folle_Journ%C3%A9e_de_Ferris_Bueller"
+    ]
+  },
   "source": "https://metatake.net/film/locations/ferris-bueller-s-day-off-1986",
   "imdb": "tt0091042",
   "metatake": "ferris-bueller-s-day-off-1986",
-  "hint": "Look for the frontal view of the canvas that alternates with Cameron's face.",
+  "hint": "From the sidewalk, look up along the steps and keep the bronze lion above the group. Leave a few clear steps in front of the first person and keep the entrance clear.",
   "shot": "https://www.sceen-it.com/sceen/1860/Ferris-Bueller-s-Day-Off/Art-Institute-of-Chicago",
   "cue": {
     "time": "00:56:08",

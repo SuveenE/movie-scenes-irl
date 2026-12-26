@@ -9,6 +9,19 @@
   "lon": 37.621157,
   "scene": "Isabelle and Jean-Yves",
   "description": "Isabelle and Jean-Yves walk across the square.",
+  "analysis": "The colorful domes occupy the narrow space between two profiles. We can take in an unmistakable view of Moscow without looking away from the faces of the people sharing the walk.",
+  "credits": {
+    "cinematography": [
+      "Glynn Speeckaert"
+    ],
+    "production": [
+      "Quad Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1653341",
+      "https://en.wikipedia.org/wiki/A_Perfect_Plan"
+    ]
+  },
   "hint": "Place the colorful domes between the two profiles.",
   "source": "https://movieloci.com/3620-Fly-Me-to-the-Moon#snapshot-43999",
   "still": {

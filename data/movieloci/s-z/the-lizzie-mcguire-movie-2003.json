@@ -9,6 +9,19 @@
   "lon": 12.482676,
   "scene": "A school trip at night",
   "description": "Lizzie and her classmates visit the monument at night.",
+  "analysis": "The lit colonnade makes a sharp outline of the statue in front of it. At night that simple contrast lets us recognize the monument as quickly as the visiting classmates might.",
+  "credits": {
+    "cinematography": [
+      "Jerzy Zieliński"
+    ],
+    "production": [
+      "Stan Rogow Productions",
+      "Walt Disney Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q743190"
+    ]
+  },
   "hint": "Keep the statue in silhouette against the lit colonnade.",
   "source": "https://movieloci.com/3343-The-Lizzie-McGuire-Movie#snapshot-119878",
   "still": {

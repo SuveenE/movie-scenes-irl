@@ -9,6 +9,18 @@
   "lon": 10.005616,
   "scene": "Bond’s getaway",
   "description": "Bond’s remote-controlled BMW makes its escape.",
+  "analysis": "The road sweeps around a bend with the station roof steady in the middle distance. That fixed landmark helps us follow the BMW’s changing direction through an unusually complicated getaway.",
+  "credits": {
+    "cinematography": [
+      "Robert Elswit"
+    ],
+    "production": [
+      "Eon Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q207916"
+    ]
+  },
   "hint": "Center the station roof beyond the curved junction from a sidewalk.",
   "source": "https://movieloci.com/1944-Tomorrow-Never-Dies#snapshot-59787",
   "still": {

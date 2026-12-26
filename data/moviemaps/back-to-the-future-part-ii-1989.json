@@ -9,6 +9,18 @@
   "lon": -118.300981,
   "scene": "The tunnel chase",
   "description": "The chase after Biff heads into the trees near the tunnel.",
+  "analysis": "We look over the driver’s shoulders through a windscreen almost as dark as the branches overhead. Small pools of light on the road give us little warning of what’s ahead in the chase.",
+  "credits": {
+    "cinematography": [
+      "Dean Cundey"
+    ],
+    "production": [
+      "Amblin Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q109331"
+    ]
+  },
   "hint": "Stay on a park path away from traffic. Use dark branches to frame a bright stretch of road ahead.",
   "source": "https://moviemaps.org/movies/aq#1h4",
   "still": {

@@ -9,6 +9,20 @@
   "lon": -79.3793958,
   "scene": "The Orpheum downstairs",
   "description": "The ornate Toronto theater becomes the cinema beneath Elisa's apartment in Baltimore.",
+  "analysis": "The musical fills the screen, yet row after row of seats remains empty beneath it. Seeing the performance and its missing audience together lends a touch of melancholy to the spectacle.",
+  "credits": {
+    "cinematography": [
+      "Dan Laustsen"
+    ],
+    "production": [
+      "Fox Searchlight Pictures",
+      "Double Dare You Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q26698156",
+      "https://en.wikipedia.org/wiki/The_Shape_of_Water"
+    ]
+  },
   "source": "https://metatake.net/film/locations/the-shape-of-water-2017",
   "imdb": "tt5580390",
   "metatake": "the-shape-of-water-2017",

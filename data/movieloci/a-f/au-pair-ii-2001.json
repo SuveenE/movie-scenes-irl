@@ -9,6 +9,19 @@
   "lon": 14.179343,
   "scene": "A garden party",
   "description": "Oliver asks about the children at the garden party.",
+  "analysis": "The garden’s long central line remains visible above a crowd of guests. Knowing just how far the party extends makes Oliver’s question about the children seem rather more pressing.",
+  "credits": {
+    "cinematography": [
+      "Thomas L. Callaway"
+    ],
+    "production": [
+      "Saban Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2468895",
+      "https://en.wikipedia.org/wiki/Au_Pair_II"
+    ]
+  },
   "hint": "Fill the lower half with guests and keep the garden axis visible.",
   "source": "https://movieloci.com/1483-Au-Pair-II#snapshot-16600",
   "still": {

@@ -9,6 +9,19 @@
   "lon": 2.325799,
   "scene": "Paris after dark",
   "description": "The car passes a floodlit façade at night.",
+  "analysis": "The line of taillights runs below a floodlit building with a distinctive green roof. Our attention can shift between the moving traffic and a lingering view of Paris after dark.",
+  "credits": {
+    "cinematography": [
+      "Mathieu Vadepied"
+    ],
+    "production": [
+      "Gaumont",
+      "TF1"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q595"
+    ]
+  },
   "hint": "Keep the green roof on the left above the line of taillights.",
   "source": "https://movieloci.com/2271-The-Intouchables#snapshot-28591",
   "still": {

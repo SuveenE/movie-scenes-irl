@@ -9,6 +9,20 @@
   "lon": 139.74838,
   "scene": "A funeral at the temple",
   "description": "Umbrellas crowd the foreground below the wide eaves of the temple during the Yashida funeral.",
+  "analysis": "Each umbrella repeats a small part of the curve of the great roof above. The closely packed shapes make the size of the funeral gathering apparent even with so many faces hidden.",
+  "credits": {
+    "cinematography": [
+      "Ross Emery"
+    ],
+    "production": [
+      "Marvel Entertainment",
+      "Donners' Company"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q197491",
+      "https://en.wikipedia.org/wiki/The_Wolverine_(film)"
+    ]
+  },
   "source": "https://tokyofox.net/2017/02/22/the-wolverine-filming-locations/",
   "hint": "Face the main hall straight on. Center the stairs below the ridge and crop just above the lower roof, leaving the bottom third for the gathering.",
   "still": {

@@ -9,6 +9,20 @@
   "lon": 2.2876,
   "scene": "A lesson in dream architecture",
   "description": "Cobb and Ariadne walk under the railway on this bridge as she experiments with mirrors inside the dream.",
+  "analysis": "Each steel arch repeats the shape of the one before it on a smaller scale. Ariadne’s walk gives that long perspective a human measure, making it easier to spot the moment the dream begins to bend the rules.",
+  "credits": {
+    "cinematography": [
+      "Wally Pfister"
+    ],
+    "production": [
+      "Legendary Pictures",
+      "Syncopy"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q25188",
+      "https://en.wikipedia.org/wiki/Inception"
+    ]
+  },
   "source": "https://metatake.net/film/locations/inception-2010",
   "imdb": "tt1375666",
   "metatake": "inception-2010",

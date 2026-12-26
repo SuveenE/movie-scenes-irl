@@ -9,6 +9,19 @@
   "lon": -81.0935,
   "scene": "A box of chocolates",
   "description": "Forrest tells his story to strangers waiting for the bus on the edge of the square. The bench was a film prop.",
+  "analysis": "There’s room for someone else beside Forrest on the bench. With the monument and garden already filling out the view behind him, that small patch of empty seat is where we expect something to happen.",
+  "credits": {
+    "cinematography": [
+      "Don Burgess"
+    ],
+    "production": [
+      "The Tisch Company"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q134773",
+      "https://en.wikipedia.org/wiki/Forrest_Gump"
+    ]
+  },
   "source": "https://metatake.net/film/locations/forrest-gump-1994",
   "imdb": "tt0109830",
   "metatake": "forrest-gump-1994",

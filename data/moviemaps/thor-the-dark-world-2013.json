@@ -9,6 +9,18 @@
   "lon": -0.005582,
   "scene": "The battle in Greenwich",
   "description": "The college courts form a grid beneath the camera during the battle.",
+  "analysis": "From overhead, the matching courts and colonnades form a grid that makes quick changes of direction easy to follow. Every crossing of the open grass stands out during the battle.",
+  "credits": {
+    "cinematography": [
+      "Kramer Morgenthau"
+    ],
+    "production": [
+      "Marvel Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1201853"
+    ]
+  },
   "hint": "For a ground-level version, align the grass quadrangle between the matching colonnades.",
   "source": "https://moviemaps.org/movies/wi#4xb",
   "still": {

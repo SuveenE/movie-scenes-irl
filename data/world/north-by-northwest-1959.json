@@ -9,6 +9,18 @@
   "lon": -73.9768041,
   "scene": "A train out of New York",
   "description": "Roger Thornhill makes his escape through the terminal on his way to board a train for Chicago.",
+  "analysis": "Three great windows make the upper half of the concourse easy to take in at a glance. Trying to pick out one traveler among the people below is another matter, a useful complication in a pursuit.",
+  "credits": {
+    "cinematography": [
+      "Robert Burks"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q223139"
+    ]
+  },
   "source": "https://metatake.net/film/locations/north-by-northwest-1959",
   "imdb": "tt0053125",
   "metatake": "north-by-northwest-1959",

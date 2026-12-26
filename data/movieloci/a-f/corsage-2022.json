@@ -9,6 +9,22 @@
   "lon": 16.311674,
   "scene": "A ride in the palace grounds",
   "description": "The long façade stretches across the background as Elisabeth rides with Valerie.",
+  "analysis": "The palace roof runs almost uninterrupted across the evening sky. Against so much rigid horizontal detail, the movement of Elisabeth and Valerie across the open foreground seems particularly free.",
+  "credits": {
+    "cinematography": [
+      "Judith Kaufmann"
+    ],
+    "production": [
+      "Film AG",
+      "Samsa Film",
+      "Komplizen Film",
+      "Kazak Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q110158599",
+      "https://en.wikipedia.org/wiki/Corsage_(film)"
+    ]
+  },
   "hint": "Look across the gardens at dusk. Keep the roofline level in the top third and leave space for a figure in the foreground.",
   "source": "https://movieloci.com/10419-Corsage#snapshot-129847",
   "still": {

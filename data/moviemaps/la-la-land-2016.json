@@ -9,6 +9,19 @@
   "lon": -118.368453,
   "scene": "Mia’s new address",
   "description": "A billboard and a palm flank the hotel that plays Mia’s home years later.",
+  "analysis": "The billboard and palm leave a narrow opening for the hotel above the street. Even the glimpse of Mia’s new home comes with two familiar signs of the Hollywood dream.",
+  "credits": {
+    "cinematography": [
+      "Linus Sandgren"
+    ],
+    "production": [
+      "Starz Entertainment",
+      "Summit Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20856802"
+    ]
+  },
   "hint": "From a public sidewalk across Sunset Boulevard, look up at the hotel and leave a slice of street along the bottom.",
   "source": "https://moviemaps.org/movies/314#d61",
   "still": {

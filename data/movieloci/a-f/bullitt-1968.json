@@ -9,6 +9,18 @@
   "lon": -122.412688,
   "scene": "A warning for Bennett",
   "description": "Chalmers pressures Bennett near the cathedral.",
+  "analysis": "The steps rise steeply toward a pointed doorway that draws the eye still higher. That upward pressure gives an imposing setting to Chalmers’s attempts to exert his influence over Bennett.",
+  "credits": {
+    "cinematography": [
+      "William A. Fraker"
+    ],
+    "production": [
+      "Solar Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q261209"
+    ]
+  },
   "hint": "Aim up the steps toward the pointed portal.",
   "source": "https://movieloci.com/2655-Bullitt#snapshot-31288",
   "still": {

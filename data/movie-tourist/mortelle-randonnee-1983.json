@@ -9,6 +9,20 @@
   "lon": 7.32847,
   "scene": "A night at the villa",
   "description": "Guests gather under the pink villa’s central loggia in a night scene on the Riviera.",
+  "analysis": "The matching windows either side of the loggia make the middle arch an obvious place to look. At night the guests gathered there seem to occupy a stage in the pink façade.",
+  "credits": {
+    "cinematography": [
+      "Pierre Lhomme"
+    ],
+    "production": [
+      "Téléma",
+      "TF1 Films Production"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q657607",
+      "https://www.cinematheque.fr/film/mortelle-randonnee-50171"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2025/12/mortelle-randonnee-1983.html",
   "hint": "Stand on the garden axis facing the villa. Align the middle arch with the centerline and use the windows on each side to check symmetry.",
   "still": {

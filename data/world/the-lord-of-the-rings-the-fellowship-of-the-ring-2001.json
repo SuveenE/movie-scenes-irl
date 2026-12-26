@@ -9,6 +9,19 @@
   "lon": 175.6829096,
   "scene": "A party in the Shire",
   "description": "The green hills of a Waikato farm became the village where Bilbo celebrates his birthday.",
+  "analysis": "A cart crossing the slopes gives the rolling landscape of Hobbiton a leisurely rhythm. We get to measure the distance between hills in the time it might take to run an everyday errand.",
+  "credits": {
+    "cinematography": [
+      "Andrew Lesnie"
+    ],
+    "production": [
+      "New Line Cinema",
+      "WingNut Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q127367"
+    ]
+  },
   "source": "https://metatake.net/film/locations/the-lord-of-the-rings-the-fellowship-of-the-ring-2001",
   "imdb": "tt0120737",
   "metatake": "the-lord-of-the-rings-the-fellowship-of-the-ring-2001",

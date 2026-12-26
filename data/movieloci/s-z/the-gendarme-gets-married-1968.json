@@ -9,6 +9,19 @@
   "lon": 6.643864,
   "scene": "The party at Byblos",
   "description": "Nicole joins her friends at the Byblos party.",
+  "analysis": "The Byblos sign glows above a gathering of guests beside a convertible. With the party already spilling out toward the cars, the moment Nicole arrives doubles as her social entrance.",
+  "credits": {
+    "cinematography": [
+      "Marcel Grignon"
+    ],
+    "production": [
+      "Medusa Film",
+      "Société Nouvelle de Cinématographie"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q140602"
+    ]
+  },
   "hint": "Frame the entrance under the sign at twilight.",
   "source": "https://movieloci.com/359-The-Gendarme-Gets-Married#snapshot-19774",
   "still": {

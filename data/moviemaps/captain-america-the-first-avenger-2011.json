@@ -9,6 +9,19 @@
   "lon": -118.112978,
   "scene": "An absent honoree",
   "description": "A speaker stands between flags and uniformed guards at Steve’s award ceremony.",
+  "analysis": "Columns, flags and uniformed guards balance one another on either side of the speaker. The rigid symmetry makes even the position of a single person seem a matter of military protocol.",
+  "credits": {
+    "cinematography": [
+      "Shelly Johnson"
+    ],
+    "production": [
+      "Marvel Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q275120",
+      "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
+    ]
+  },
   "hint": "From the garden path, line up the columns symmetrically and place the speaker directly between them.",
   "source": "https://moviemaps.org/movies/ke#2l8",
   "still": {

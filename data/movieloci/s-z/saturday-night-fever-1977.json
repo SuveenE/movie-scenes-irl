@@ -9,6 +9,19 @@
   "lon": -74.03642,
   "scene": "Under the bridge",
   "description": "Tony and Stephanie sit together under the bridge.",
+  "analysis": "Seen from behind, Tony and Stephanie share a view that stretches the length of the bridge. The immense span overhead makes the small distance between their seated figures feel intimate.",
+  "credits": {
+    "cinematography": [
+      "Ralf D. Bode"
+    ],
+    "production": [
+      "Robert Stigwood Organization"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q47654",
+      "https://en.wikipedia.org/wiki/Saturday_Night_Fever"
+    ]
+  },
   "hint": "Frame two seated figures from behind with the span crossing overhead.",
   "source": "https://movieloci.com/3612-Saturday-Night-Fever#snapshot-43905",
   "still": {

@@ -9,6 +9,23 @@
   "lon": 5.40658,
   "scene": "The night train",
   "description": "A car stops outside the station where Mattei boards a train with Vogel.",
+  "analysis": "The clock sits directly over the entrance, tying the arrival of the car to the station timetable. With everything so neatly aligned, even a brief stop looks precisely scheduled.",
+  "credits": {
+    "cinematography": [
+      "Henri Decaë"
+    ],
+    "production": [
+      "Les Films Corona",
+      "Comacico",
+      "Euro International Films",
+      "Fono Roma",
+      "Selenia Cinematografica"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1416440",
+      "https://en.wikipedia.org/wiki/Le_Cercle_Rouge"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2014/04/le-cercle-rouge-1970.html",
   "hint": "Face the station from the public square. Align the clock with the entrance directly below and leave enough space under the sign for a passing car.",
   "still": {

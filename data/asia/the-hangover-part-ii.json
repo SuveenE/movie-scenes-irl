@@ -9,6 +9,20 @@
   "lon": 100.517,
   "scene": "Meeting Kingsley above Bangkok",
   "description": "Phil, Stu and Alan meet Kingsley on Sirocco’s open-air terrace, with Bangkok stretching out behind them.",
+  "analysis": "From above, the dome takes up almost as much attention as the whole skyline. Its bright curve gives us a point of reference for judging just how far the city drops away from the terrace.",
+  "credits": {
+    "cinematography": [
+      "Lawrence Sher"
+    ],
+    "production": [
+      "Legendary Pictures",
+      "Green Hat Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q274748",
+      "https://en.wikipedia.org/wiki/The_Hangover_Part_II"
+    ]
+  },
   "source": "https://lebua.com/lebua-factsheet/",
   "shot": "https://www.sceen-it.com/sceen/1738/The-Hangover-Part-II/Sirocco-restaurant-at-State-Tower",
   "imdb": "tt1411697",

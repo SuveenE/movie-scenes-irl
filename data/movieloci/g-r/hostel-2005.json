@@ -9,6 +9,18 @@
   "lon": 14.313126,
   "scene": "Across the mill stream",
   "description": "The scene looks across the river toward the old mill buildings.",
+  "analysis": "The river gives us a clear view of the peaks of the mill roofs. For all the detail visible from here, the water keeps us at a distance from whatever goes on inside.",
+  "credits": {
+    "cinematography": [
+      "Milan Chadima"
+    ],
+    "production": [
+      "Raw Nerve"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q842720"
+    ]
+  },
   "hint": "Center the roof peaks above the riverbank.",
   "source": "https://movieloci.com/1556-Hostel#snapshot-17845",
   "still": {

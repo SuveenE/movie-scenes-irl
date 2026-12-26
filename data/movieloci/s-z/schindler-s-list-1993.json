@@ -9,6 +9,18 @@
   "lon": 19.961389,
   "scene": "Through the factory gates",
   "description": "Trucks pass through the gates of Schindler’s factory.",
+  "analysis": "The name of the factory stretches across the gateway just above a truck. Seen square on, the sign is impossible to miss even as the moving vehicle blocks our view inside.",
+  "credits": {
+    "cinematography": [
+      "Janusz Kamiński"
+    ],
+    "production": [
+      "Amblin Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q483941"
+    ]
+  },
   "hint": "Face the arch squarely from across Lipowa and include the row of windows.",
   "source": "https://movieloci.com/484-Schindler-s-List#snapshot-5150",
   "still": {

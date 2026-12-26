@@ -9,6 +9,18 @@
   "lon": -5.9869,
   "scene": "A walk on Naboo",
   "description": "Anakin and Padmé walk past a curved balustrade as the plaza becomes part of Naboo’s palace complex.",
+  "analysis": "The railing curves away from the pair, leading into a long succession of arches. That sweep gives Anakin and Padmé room for a private exchange even in a palace of enormous proportions.",
+  "credits": {
+    "cinematography": [
+      "David Tattersall"
+    ],
+    "production": [
+      "Lucasfilm"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q181069"
+    ]
+  },
   "source": "https://tokyofox.net/2010/01/26/star-wars-filming-locations-naboo-a-k-a-seville-in-spain/",
   "hint": "Stand beside a tiled bridge and face along its railing. Place your pair left of center with the arcades running away to the right.",
   "still": {

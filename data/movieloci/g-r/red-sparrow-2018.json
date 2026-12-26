@@ -9,6 +9,19 @@
   "lon": 19.077921,
   "scene": "Before the performance",
   "description": "Dominika crosses the square on her way to perform.",
+  "analysis": "Dominika stands apart from a group of passersby in the dim square. The low viewpoint sets her dark silhouette against a strip of pale sky, singling her out before she reaches the stage.",
+  "credits": {
+    "cinematography": [
+      "Jo Willems"
+    ],
+    "production": [
+      "Chernin Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28173075",
+      "https://en.wikipedia.org/wiki/Red_Sparrow"
+    ]
+  },
   "hint": "Use a low angle with a lone walker in front of the columns.",
   "source": "https://movieloci.com/4898-Red-Sparrow#snapshot-65018",
   "still": {

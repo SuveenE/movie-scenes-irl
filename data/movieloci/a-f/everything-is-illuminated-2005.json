@@ -9,6 +9,18 @@
   "lon": 14.429926,
   "scene": "The red tracksuit",
   "description": "Alex strides along the pavement in a red tracksuit.",
+  "analysis": "The red tracksuit catches our attention at the edge of the composition. Even with a long street opening up beside him, Alex in full stride is the first thing we notice.",
+  "credits": {
+    "cinematography": [
+      "Matthew Libatique"
+    ],
+    "production": [
+      "Big Beach"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q313659"
+    ]
+  },
   "hint": "Put the walker on the left with the street receding on the right.",
   "source": "https://movieloci.com/1088-Everything-Is-Illuminated#snapshot-12053",
   "still": {

@@ -9,6 +9,22 @@
   "lon": -3.7059,
   "scene": "Madrid empties out",
   "description": "César stands alone as Gran Vía stretches away without cars or pedestrians.",
+  "analysis": "The buildings draw the eye far down Gran Vía, giving us ample opportunity to search for traffic. Finding only César makes the deserted street feel stranger the longer we look.",
+  "credits": {
+    "cinematography": [
+      "Hans Burmann"
+    ],
+    "production": [
+      "Las Producciones del Escorpión",
+      "Sogetel",
+      "Les Films Alain Sarde",
+      "Lucky Red"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1136400",
+      "https://en.wikipedia.org/wiki/Open_Your_Eyes_(1997_film)"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2016/05/open-your-eyes-1997.html",
   "hint": "Look west toward Plaza de España from the Callao pavement. Use the building edges to find the vanishing point, then place a lone figure below it on the pedestrian plaza.",
   "still": {

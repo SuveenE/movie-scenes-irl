@@ -9,6 +9,19 @@
   "lon": -0.1211,
   "scene": "An empty London",
   "description": "Jim walks across Westminster Bridge after waking up to a deserted city.",
+  "analysis": "Parliament makes the view instantly familiar, which makes the absence of traffic especially unsettling. The railing leads the eye the length of the bridge without finding another person to join Jim.",
+  "credits": {
+    "cinematography": [
+      "Anthony Dod Mantle"
+    ],
+    "production": [
+      "DNA Films",
+      "UK Film Council"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q221075"
+    ]
+  },
   "source": "https://metatake.net/film/locations/28-days-later-2002",
   "imdb": "tt0289043",
   "metatake": "28-days-later-2002",

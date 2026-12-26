@@ -9,6 +9,21 @@
   "lon": 151.209,
   "scene": "The woman in red",
   "description": "Neo walks through a crowd with Morpheus during a training simulation. A woman in a red dress catches his attention.",
+  "analysis": "The red dress would stand out among dark suits even if everyone were walking the same way. Moving against the crowd makes the woman doubly conspicuous, letting us experience the very distraction Neo is meant to resist.",
+  "credits": {
+    "cinematography": [
+      "Bill Pope"
+    ],
+    "production": [
+      "Village Roadshow Pictures",
+      "Groucho II Film Partnership",
+      "Silver Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q83495",
+      "https://en.wikipedia.org/wiki/The_Matrix"
+    ]
+  },
   "source": "https://metatake.net/film/locations/the-matrix-1999",
   "imdb": "tt0133093",
   "metatake": "the-matrix-1999",

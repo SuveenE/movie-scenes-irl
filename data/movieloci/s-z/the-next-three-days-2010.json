@@ -9,6 +9,21 @@
   "lon": -80.018817,
   "scene": "Above the rivers",
   "description": "The city rises beyond the point where the rivers meet, with the incline in the foreground.",
+  "analysis": "The incline drops away in front of us toward the bridge and the converging rivers. From here it’s easy to see how much of the city’s traffic depends on a few crossings.",
+  "credits": {
+    "cinematography": [
+      "Stéphane Fontaine"
+    ],
+    "production": [
+      "Lionsgate",
+      "Highway 61 Films",
+      "Fidélité Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q263930",
+      "https://en.wikipedia.org/wiki/The_Next_Three_Days"
+    ]
+  },
   "hint": "From the public overlook, run the bridge across the lower third. Keep the downtown towers to the right and the river bend on the left.",
   "source": "https://movieloci.com/7283-The-Next-Three-Days#snapshot-98976",
   "still": {

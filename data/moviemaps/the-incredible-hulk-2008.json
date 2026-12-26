@@ -9,6 +9,20 @@
   "lon": -79.349078,
   "scene": "In the rain",
   "description": "Headlights catch a lone figure crossing the bridge on foot.",
+  "analysis": "Headlights reveal the walker by darkening the outline of the body against their glare. For someone crossing alone, the same light that shows the way also makes hiding impossible.",
+  "credits": {
+    "cinematography": [
+      "Peter Menzies Jr."
+    ],
+    "production": [
+      "Marvel Studios",
+      "Valhalla Motion Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q466611",
+      "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)"
+    ]
+  },
   "hint": "From the pedestrian path at dusk, expose for the lights and put a friend in silhouette on the left.",
   "source": "https://moviemaps.org/movies/39n#equ",
   "still": {

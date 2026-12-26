@@ -9,6 +9,18 @@
   "lon": 7.427804,
   "scene": "An evening at the opera",
   "description": "Alex emerges from the opera.",
+  "analysis": "The illuminated doorway concentrates attention on the crowd at the top of the steps. The open stairs below give anyone emerging from the opera a ready-made stage for an entrance.",
+  "credits": {
+    "cinematography": [
+      "Thierry Arbogast"
+    ],
+    "production": [
+      "Focus Features"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1192319"
+    ]
+  },
   "hint": "Face the lit entrance with the steps below the crowd.",
   "source": "https://movieloci.com/2254-Heartbreaker#snapshot-26613",
   "still": {

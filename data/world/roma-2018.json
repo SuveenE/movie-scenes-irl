@@ -9,6 +9,22 @@
   "lon": -99.146788,
   "scene": "At the movies",
   "description": "The production brought the theater back to its 1970s appearance for the cinema sequence.",
+  "analysis": "The upright sign announces the cinema well above the street, while the marquee marks the point where people enter. Showing both lets us see how a single destination can dominate the life of a whole block.",
+  "credits": {
+    "cinematography": [
+      "Alfonso Cuarón"
+    ],
+    "production": [
+      "Espectáculos Fílmicos El Coyúl",
+      "Pimienta Films",
+      "Participant Media",
+      "Esperanto-Filmoj"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q27959455",
+      "https://en.wikipedia.org/wiki/Roma_(2018_film)"
+    ]
+  },
   "source": "https://metatake.net/film/locations/roma-2018",
   "imdb": "tt6155172",
   "metatake": "roma-2018",

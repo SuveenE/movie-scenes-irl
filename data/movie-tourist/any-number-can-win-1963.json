@@ -9,6 +9,21 @@
   "lon": 2.35614,
   "scene": "Charles heads for the train",
   "description": "A taxi drops Charles outside the long stone frontage of the Gare du Nord after his release.",
+  "analysis": "The long diagonal of station windows gives a sense of the distance Charles can travel now. His taxi occupies only a sliver of street beneath this great expanse of stone.",
+  "credits": {
+    "cinematography": [
+      "Louis Page"
+    ],
+    "production": [
+      "Cité Films",
+      "Cipra Films",
+      "Compagnia Cinematografica Mondiale"
+    ],
+    "sources": [
+      "https://www.legrandaction.com/films/melodie-en-sous-sol/",
+      "https://www.festival-cannes.com/f/melodie-en-sous-sol-2/"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2025/07/any-number-can-win-1963.html",
   "hint": "From the public forecourt, look diagonally along the station. Let the high windows climb toward the right edge and leave a narrow band of street below.",
   "still": {

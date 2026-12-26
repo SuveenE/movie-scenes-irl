@@ -9,6 +9,18 @@
   "lon": -121.7110064,
   "scene": "The Overlook Hotel",
   "description": "The film introduces the isolated Overlook with views of a real mountain lodge in Oregon.",
+  "analysis": "The lodge spreads a considerable distance across the slope before the eye travels up to the snow above. Even a building wide enough to fill much of the view looks vulnerable beside that mountain.",
+  "credits": {
+    "cinematography": [
+      "John Alcott"
+    ],
+    "production": [
+      "Hawk Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q186341"
+    ]
+  },
   "source": "https://metatake.net/film/locations/the-shining-1980",
   "imdb": "tt0081505",
   "metatake": "the-shining-1980",

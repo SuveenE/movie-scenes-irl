@@ -9,6 +9,18 @@
   "lon": 19.702038,
   "scene": "The overturned Citroën",
   "description": "Bond’s yellow Citroën tips over in the village.",
+  "analysis": "The stone wall describes a smooth bend that the eye expects the car to follow. The sudden tilt of that bright yellow body against the masonry is all the funnier for breaking the pattern.",
+  "credits": {
+    "cinematography": [
+      "Alan Hume"
+    ],
+    "production": [
+      "Eon Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q332330"
+    ]
+  },
   "hint": "Follow the stone wall along the bend from a safe pedestrian area.",
   "source": "https://movieloci.com/4213-For-Your-Eyes-Only#snapshot-54998",
   "still": {

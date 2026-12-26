@@ -9,6 +9,21 @@
   "lon": -0.106848,
   "scene": "Leaving the café",
   "description": "Theo emerges from a coffee shop into the busy street.",
+  "analysis": "The rounded corner gives way to a long view along the pavement. As Theo emerges, we can already see how easily a single customer might disappear into the ordinary business of the street.",
+  "credits": {
+    "cinematography": [
+      "Emmanuel Lubezki"
+    ],
+    "production": [
+      "Strike Entertainment",
+      "Hit and Run Productions",
+      "Toho-Towa"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q221090",
+      "https://en.wikipedia.org/wiki/Children_of_Men"
+    ]
+  },
   "hint": "Align the curved corner with the left third and look east along the pavement.",
   "source": "https://movieloci.com/5-Children-of-Men#snapshot-12",
   "still": {

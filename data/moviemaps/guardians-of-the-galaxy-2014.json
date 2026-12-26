@@ -9,6 +9,18 @@
   "lon": -0.098543,
   "scene": "Attack on Xandar",
   "description": "The footbridge cuts diagonally across the sky as the city comes under attack.",
+  "analysis": "Seen from below, the bridge cuts steeply across a stretch of open sky. That tilted route through the picture gives even the solid deck a sense of instability during the attack.",
+  "credits": {
+    "cinematography": [
+      "Ben Davis"
+    ],
+    "production": [
+      "Marvel Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5887360"
+    ]
+  },
   "hint": "From the riverside path, aim upward so the bridge deck climbs from the lower left to the upper right.",
   "source": "https://moviemaps.org/movies/182#5y4",
   "still": {

@@ -9,6 +9,21 @@
   "lon": 14.433333,
   "scene": "The embassy escape",
   "description": "Bourne escapes from the embassy along the outer wall.",
+  "analysis": "The building’s corner slashes diagonally across the picture as we look almost straight up. Losing any level ground to orient ourselves gives Bourne’s escape along the wall a sickening height.",
+  "credits": {
+    "cinematography": [
+      "Oliver Wood"
+    ],
+    "production": [
+      "Universal Pictures",
+      "The Kennedy/Marshall Company",
+      "Hypnotic Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q105624",
+      "https://en.wikipedia.org/wiki/The_Bourne_Identity_(2002_film)"
+    ]
+  },
   "hint": "Aim sharply upward so the corner runs diagonally through the frame.",
   "source": "https://movieloci.com/998-The-Bourne-Identity#snapshot-11198",
   "still": {

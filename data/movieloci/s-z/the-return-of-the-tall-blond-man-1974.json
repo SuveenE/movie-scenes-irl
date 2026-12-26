@@ -9,6 +9,18 @@
   "lon": 0.981712,
   "scene": "A staged funeral",
   "description": "The minister arrives for a staged funeral.",
+  "analysis": "The church spire barely clears the horizon of the sea beyond it. That spare coastal view lends an air of genuine solemnity to the elaborate pretense of a funeral.",
+  "credits": {
+    "cinematography": [
+      "René Mathelin"
+    ],
+    "production": [
+      "Gaumont"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q468868"
+    ]
+  },
   "hint": "Place the church spire just above the sea horizon.",
   "source": "https://movieloci.com/4019-The-Return-of-the-Tall-Blond-Man#snapshot-50579",
   "still": {

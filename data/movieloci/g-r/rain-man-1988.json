@@ -9,6 +9,21 @@
   "lon": -84.379964,
   "scene": "Leaving the retreat",
   "description": "Charlie heads away from the retreat with Raymond.",
+  "analysis": "The rows of trees close in toward a single point behind the walkers. Sharing that narrow strip of path puts Charlie and Raymond together long before they feel like companions.",
+  "credits": {
+    "cinematography": [
+      "John Seale"
+    ],
+    "production": [
+      "United Artists",
+      "Guber-Peters Company",
+      "Star Partners II, Ltd."
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q188845",
+      "https://en.wikipedia.org/wiki/Rain_Man"
+    ]
+  },
   "hint": "Center two walkers between the rows of trees from a permitted path.",
   "source": "https://movieloci.com/1226-Rain-Man#snapshot-86086",
   "still": {

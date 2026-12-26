@@ -9,6 +9,20 @@
   "lon": 13.546471,
   "scene": "Jojo runs through town",
   "description": "Jojo races past a line of people in a sloping square.",
+  "analysis": "The dropping rooflines let us see far down the square past the line of people. Jojo’s run on the opposite side looks especially headlong against that long, orderly queue.",
+  "credits": {
+    "cinematography": [
+      "Mihai Mălaimare Jr."
+    ],
+    "production": [
+      "Defender Films",
+      "Piki Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q54862508",
+      "https://en.wikipedia.org/wiki/Jojo_Rabbit"
+    ]
+  },
   "hint": "Look down the slope along the left façade. Place a runner on the right third and keep the far rooftops visible.",
   "source": "https://movieloci.com/7082-Jojo-Rabbit#snapshot-98553",
   "still": {

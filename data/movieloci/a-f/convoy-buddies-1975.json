@@ -9,6 +9,21 @@
   "lon": 7.529344,
   "scene": "Across the border",
   "description": "The truckers cross between Italy and France.",
+  "analysis": "The triangle on the rock makes an unusually precise landmark alongside the road. As the truckers pass it, a border crossing that might be hard to locate in the landscape becomes easy to follow.",
+  "credits": {
+    "cinematography": [
+      "Vicente Minaya"
+    ],
+    "production": [
+      "Produzioni Atlas Consorziate (P.A.C.)",
+      "Producciones Cinematográficas D.I.A."
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10400547",
+      "https://it.wikipedia.org/wiki/Simone_e_Matteo_-_Un_gioco_da_ragazzi",
+      "https://en.wikipedia.org/wiki/Convoy_Buddies"
+    ]
+  },
   "hint": "From a pedestrian viewpoint, frame the road against the triangular detail on the rock.",
   "source": "https://movieloci.com/2253-Convoy-Buddies#snapshot-26598",
   "still": {

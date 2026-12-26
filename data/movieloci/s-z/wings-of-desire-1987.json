@@ -9,6 +9,19 @@
   "lon": 13.360833,
   "scene": "Listening to the passengers",
   "description": "The train approaches as Damiel listens to its passengers.",
+  "analysis": "From the bridge, the approaching train seems to grow out of the point where the tracks meet. The distance from which we watch it makes Damiel’s closeness to the passengers’ thoughts especially striking.",
+  "credits": {
+    "cinematography": [
+      "Henri Alekan"
+    ],
+    "production": [
+      "Argos Films",
+      "Westdeutscher Rundfunk"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q156911"
+    ]
+  },
   "hint": "Look down the tracks from the pedestrian side of the bridge.",
   "source": "https://movieloci.com/1240-Wings-of-Desire#snapshot-13643",
   "still": {

@@ -9,6 +9,22 @@
   "lon": 14.375589,
   "scene": "A van at the hotel",
   "description": "A red van draws up at the hotel.",
+  "analysis": "The striped awnings balance each other across the hotel doors. Into this carefully ordered entrance comes a block of bright red, giving a routine arrival the timing of a visual joke.",
+  "credits": {
+    "cinematography": [
+      "Luigi Kuveiller"
+    ],
+    "production": [
+      "Phalanx Productions",
+      "Jalem Productions",
+      "The Mirisch Corporation",
+      "Produzioni Europee Associati"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q790207",
+      "https://en.wikipedia.org/wiki/Avanti!"
+    ]
+  },
   "hint": "Center the main doors between striped awnings.",
   "source": "https://movieloci.com/1862-Avanti#snapshot-21386",
   "still": {

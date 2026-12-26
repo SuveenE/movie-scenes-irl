@@ -9,6 +9,19 @@
   "lon": 114.159191,
   "scene": "A tram ride",
   "description": "Frank Dux rides the tram after Jackson’s defeat.",
+  "analysis": "The window takes up one side of the composition and leaves Frank with little company in the frame. A seat alongside him gives us time to study his reaction after the fight.",
+  "credits": {
+    "cinematography": [
+      "David Worth"
+    ],
+    "production": [
+      "Cannon Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q724960",
+      "https://en.wikipedia.org/wiki/Bloodsport_(film)"
+    ]
+  },
   "hint": "From a seat, frame the passenger beside the left window.",
   "source": "https://movieloci.com/4286-Blood-Sport#snapshot-56439",
   "still": {

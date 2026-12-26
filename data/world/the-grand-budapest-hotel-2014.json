@@ -9,6 +9,22 @@
   "lon": 14.988,
   "scene": "Welcome to the Grand Budapest",
   "description": "A department store supplied the hotel lobby where Gustave puts Zero to work. The crew built the reception desk inside the atrium.",
+  "analysis": "From the balcony we see how each gallery opens onto the same tiled floor. The wide staircase is easy to pick out from above, so we can work out how someone might hurry between floors in this enormous hotel.",
+  "credits": {
+    "cinematography": [
+      "Robert Yeoman"
+    ],
+    "production": [
+      "Fox Searchlight Pictures",
+      "Indian Paintbrush",
+      "Studio Babelsberg",
+      "American Empirical Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3521099",
+      "https://en.wikipedia.org/wiki/The_Grand_Budapest_Hotel"
+    ]
+  },
   "source": "https://metatake.net/film/locations/the-grand-budapest-hotel-2014",
   "imdb": "tt2278388",
   "metatake": "the-grand-budapest-hotel-2014",

@@ -9,6 +9,18 @@
   "lon": 15.346111,
   "scene": "Past the guards",
   "description": "Godefroy and Jacquouille pass between the guards.",
+  "analysis": "The round columns make a formal border for the two men passing between the guards. The architecture gives their passage a ceremonial dignity that sits rather oddly on this particular pair.",
+  "credits": {
+    "cinematography": [
+      "Stéphane Le Parc"
+    ],
+    "production": [
+      "Gaumont"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q19826654"
+    ]
+  },
   "hint": "Use the round columns to frame the two walkers.",
   "source": "https://movieloci.com/3947-The-Visitors-Bastille-Day#snapshot-49680",
   "still": {

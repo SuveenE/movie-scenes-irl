@@ -9,6 +9,24 @@
   "lon": 13.872645,
   "scene": "Wesley at the monastery",
   "description": "Wesley crosses the monastery to see Pekwarsky.",
+  "analysis": "The courtyard arch encloses Wesley with room to spare on every side. His small size inside that opening makes entering the monastery feel like submitting to someone else’s authority.",
+  "credits": {
+    "cinematography": [
+      "Mitchell Amundsen"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Spyglass Entertainment",
+      "Relativity Media",
+      "Marc Platt Productions",
+      "Kickstart Entertainment",
+      "Top Cow Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4444",
+      "https://en.wikipedia.org/wiki/Wanted_(2008_film)"
+    ]
+  },
   "hint": "Frame a small figure beneath the courtyard arch.",
   "source": "https://movieloci.com/911-Wanted#snapshot-10383",
   "still": {

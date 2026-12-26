@@ -9,6 +9,19 @@
   "lon": 17.380278,
   "scene": "Sparring in the garden",
   "description": "The king and his doctor spar in the garden.",
+  "analysis": "The white columns repeat at regular intervals behind the two men. Each shift in their positions during the bout is easy to measure against that orderly garden backdrop.",
+  "credits": {
+    "cinematography": [
+      "Rasmus Videbæk"
+    ],
+    "production": [
+      "Zentropa Entertainments"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q589953",
+      "https://en.wikipedia.org/wiki/A_Royal_Affair"
+    ]
+  },
   "hint": "Let the white colonnade recede on the right.",
   "source": "https://movieloci.com/2100-A-Royal-Affair#snapshot-24486",
   "still": {

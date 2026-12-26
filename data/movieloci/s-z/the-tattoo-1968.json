@@ -9,6 +9,18 @@
   "lon": 1.214573,
   "scene": "The estimate",
   "description": "Mézeray seeks an estimate from Pellot.",
+  "analysis": "Mézeray stands off to one side, leaving the old stone arches in full view. Their size gives us a useful visual measure of just how expensive his estimate might be.",
+  "credits": {
+    "cinematography": [
+      "Sacha Vierny"
+    ],
+    "production": [
+      "Les Films Copernic"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q339101"
+    ]
+  },
   "hint": "Place a figure at right against the old stone arches.",
   "source": "https://movieloci.com/2730-The-Tattoo#snapshot-106445",
   "still": {

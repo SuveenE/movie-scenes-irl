@@ -9,6 +9,18 @@
   "lon": -122.419141,
   "scene": "A meeting about the Ark",
   "description": "Indy leaves the meeting about the Ark.",
+  "analysis": "The curves of the lower steps fan out toward us beneath the group leaving the meeting. As the figures descend, the formality of the landing gives way to a walk we could almost join.",
+  "credits": {
+    "cinematography": [
+      "Douglas Slocombe"
+    ],
+    "production": [
+      "Lucasfilm"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q174284"
+    ]
+  },
   "hint": "Center the staircase and place the walkers just below the landing.",
   "source": "https://movieloci.com/2369-Raiders-of-the-Lost-Ark#snapshot-28002",
   "still": {

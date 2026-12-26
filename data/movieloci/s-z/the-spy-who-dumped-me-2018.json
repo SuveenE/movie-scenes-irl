@@ -9,6 +9,20 @@
   "lon": 16.366524,
   "scene": "A European arrival",
   "description": "The friends arrive in Europe.",
+  "analysis": "Two visitors face the palace with the dome neatly centered between them. We get to stand just behind the friends and share the picture of Europe they’ve come to see.",
+  "credits": {
+    "cinematography": [
+      "Barry Peterson"
+    ],
+    "production": [
+      "Imagine Entertainment",
+      "Bron Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q33256094",
+      "https://en.wikipedia.org/wiki/The_Spy_Who_Dumped_Me"
+    ]
+  },
   "hint": "Center the palace dome between two visitors facing the entrance.",
   "source": "https://movieloci.com/5456-The-Spy-Who-Dumped-Me#snapshot-75475",
   "still": {

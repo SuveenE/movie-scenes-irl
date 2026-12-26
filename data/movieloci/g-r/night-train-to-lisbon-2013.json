@@ -9,6 +9,23 @@
   "lon": -9.14747,
   "scene": "Looking for Prado",
   "description": "Raimund looks for Amadeu Prado.",
+  "analysis": "The palace railings extend beside Raimund, leaving him at the edge of the view. The eye searches along the bars for a way in, sharing some of his uncertainty about where to look next.",
+  "credits": {
+    "cinematography": [
+      "Filip Zumbrunn"
+    ],
+    "production": [
+      "Studio Hamburg FilmProduktion",
+      "C-Films AG",
+      "Cinemate",
+      "K5 International",
+      "TMG"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5177219",
+      "https://en.wikipedia.org/wiki/Night_Train_to_Lisbon_(film)"
+    ]
+  },
   "hint": "Frame the walker on the right of the palace railings.",
   "source": "https://movieloci.com/4106-Night-Train-to-Lisbon#snapshot-52718",
   "still": {

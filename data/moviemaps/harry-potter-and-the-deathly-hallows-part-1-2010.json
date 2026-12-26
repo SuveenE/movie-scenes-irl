@@ -9,6 +9,20 @@
   "lon": -5.072464,
   "scene": "A lakeside campsite",
   "description": "The long waters of the loch wind between dark mountains.",
+  "analysis": "A tongue of land interrupts the near shore, forcing the eye to wind around it and follow the loch. The dark mountains on either side make the journey ahead look exceptionally lonely.",
+  "credits": {
+    "cinematography": [
+      "Eduardo Serra"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "Heyday Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q161678",
+      "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Deathly_Hallows_–_Part_1"
+    ]
+  },
   "hint": "From a marked viewpoint, aim along the loch with the nearest spit of land entering from the right.",
   "source": "https://moviemaps.org/movies/9k#8nz",
   "still": {

@@ -9,6 +9,19 @@
   "lon": -118.254602,
   "scene": "Mills in the rain",
   "description": "Mills heads toward his car in the rain.",
+  "analysis": "A small dark figure reaches out an arm against a bright sheet of rain. The gesture is all we need to find Mills in a street whose far end has all but disappeared.",
+  "credits": {
+    "cinematography": [
+      "Darius Khondji"
+    ],
+    "production": [
+      "Arnold Kopelson Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q190908",
+      "https://en.wikipedia.org/wiki/Seven_(1995_film)"
+    ]
+  },
   "hint": "Frame the figure against the sloping driveway from across the street.",
   "source": "https://movieloci.com/2807-Seven#snapshot-33612",
   "still": {

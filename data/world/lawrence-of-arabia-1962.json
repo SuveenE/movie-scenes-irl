@@ -9,6 +9,18 @@
   "lon": -5.9872061,
   "scene": "Prince Faisal by the courtyard",
   "description": "Prince Faisal stands in the tiled gallery. The palace in Seville stands in for the Middle East.",
+  "analysis": "The marble bust and Faisal’s head appear close together against the elaborate carving. That proximity invites a comparison between a fixed expression in stone and the slightest change in the prince’s face.",
+  "credits": {
+    "cinematography": [
+      "Freddie Young"
+    ],
+    "production": [
+      "Horizon Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q228186"
+    ]
+  },
   "source": "https://metatake.net/film/locations/lawrence-of-arabia-1962",
   "imdb": "tt0056172",
   "metatake": "lawrence-of-arabia-1962",

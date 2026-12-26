@@ -9,6 +9,19 @@
   "lon": -7.1315,
   "scene": "Agamemnon's kingdom",
   "description": "The film sends Kevin to ancient Greece by way of this fortified village in Morocco.",
+  "analysis": "The trees at the foot of the hill give us a rough measure of the height of the first walls. Each succeeding tier adds to the impression of a formidable climb for anyone trying to reach the top.",
+  "credits": {
+    "cinematography": [
+      "Peter Biziou"
+    ],
+    "production": [
+      "HandMade Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1426318",
+      "https://en.wikipedia.org/wiki/Time_Bandits"
+    ]
+  },
   "source": "https://metatake.net/film/locations/time-bandits-1981",
   "imdb": "tt0081633",
   "metatake": "time-bandits-1981",

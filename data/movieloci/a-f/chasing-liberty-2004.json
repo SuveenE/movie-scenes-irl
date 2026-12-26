@@ -9,6 +9,18 @@
   "lon": 14.557401,
   "scene": "A pause at the campsite",
   "description": "Anna and Ben share a quiet moment at the campsite.",
+  "analysis": "The far bank closes off the view behind the seated couple, while a patch of water keeps the space beside them open. It feels like a private corner of a much larger landscape.",
+  "credits": {
+    "cinematography": [
+      "Ashley Rowe"
+    ],
+    "production": [
+      "Alcon Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q466485"
+    ]
+  },
   "hint": "Frame a seated pair against the far bank with water visible on the left.",
   "source": "https://movieloci.com/1224-Chasing-Liberty#snapshot-13420",
   "still": {

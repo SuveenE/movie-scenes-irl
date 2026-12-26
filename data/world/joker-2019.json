@@ -9,6 +9,23 @@
   "lon": -73.9266,
   "scene": "Arthur's dance",
   "description": "Arthur dances down the long staircase between Shakespeare and Anderson Avenues in the Bronx.",
+  "analysis": "The handrails run straight downhill, establishing a predictable route for anyone descending the steps. Against those strict diagonals, every sideways movement in Arthur’s dance looks like a deliberate departure from the ordinary way down.",
+  "credits": {
+    "cinematography": [
+      "Lawrence Sher"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "DC Films",
+      "Village Roadshow Pictures",
+      "Bron Creative",
+      "Joint Effort"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q42759035",
+      "https://en.wikipedia.org/wiki/Joker_(2019_film)"
+    ]
+  },
   "source": "https://metatake.net/film/locations/joker-2019",
   "imdb": "tt7286456",
   "metatake": "joker-2019",

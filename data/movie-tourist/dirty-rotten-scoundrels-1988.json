@@ -9,6 +9,18 @@
   "lon": 7.2626,
   "scene": "A French station plays Zürich",
   "description": "Lawrence climbs toward a Zürich platform sign beneath the glass and iron roof of Nice’s main station.",
+  "analysis": "The handrails narrow toward the platform sign, so we read the destination as we follow Lawrence upstairs. A single word can relocate this entire glass and iron station to Switzerland.",
+  "credits": {
+    "cinematography": [
+      "Michael Ballhaus"
+    ],
+    "production": [
+      "Orion Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q185248"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2026/02/dirty-rotten-scoundrels-1988.html",
   "hint": "If access permits, frame the rails from a stationary spot near the foot of the stairs. Let them converge beneath the roof with a traveler on the left.",
   "still": {

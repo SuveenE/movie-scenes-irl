@@ -9,6 +9,18 @@
   "lon": 10.4916428,
   "scene": "Anakin says goodbye",
   "description": "The vaulted granaries of Medenine appear outside Anakin's home as he leaves his mother on Tatooine.",
+  "analysis": "The round entrances recur at regular intervals across the courtyard. As Anakin walks beside the much taller Qui-Gon, each new doorway gives us another chance to register how young the departing child looks.",
+  "credits": {
+    "cinematography": [
+      "David Tattersall"
+    ],
+    "production": [
+      "Lucasfilm"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q165713"
+    ]
+  },
   "source": "https://metatake.net/film/locations/star-wars-episode-i-the-phantom-menace-1999",
   "imdb": "tt0120915",
   "metatake": "star-wars-episode-i-the-phantom-menace-1999",

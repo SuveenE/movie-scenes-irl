@@ -9,6 +9,18 @@
   "lon": -77.1500952,
   "scene": "Honey Ryder comes ashore",
   "description": "Bond spots Honey Ryder emerging from the sea on this stretch of the Jamaican coast.",
+  "analysis": "The falls draw the eye down to the strip of beach where Bond and Honey face each other. The water keeps moving behind them, making the pause as they take each other in especially noticeable.",
+  "credits": {
+    "cinematography": [
+      "Ted Moore"
+    ],
+    "production": [
+      "Eon Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q102754"
+    ]
+  },
   "source": "https://metatake.net/film/locations/dr-no-1962",
   "imdb": "tt0055928",
   "metatake": "dr-no-1962",

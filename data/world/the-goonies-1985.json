@@ -9,6 +9,18 @@
   "lon": -123.8305,
   "scene": "The Fratellis break out",
   "description": "Mama Fratelli and Francis spring Jake from jail at the start of the film. The former jail now houses the Oregon Film Museum.",
+  "analysis": "The barred windows identify the jail almost immediately, leaving us free to follow the bright red can passing outside. Its color gives a small, portable object an unusual prominence beside a building designed to keep people inside.",
+  "credits": {
+    "cinematography": [
+      "Nick McLean"
+    ],
+    "production": [
+      "Amblin Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q636043"
+    ]
+  },
   "source": "https://metatake.net/film/locations/the-goonies-1985",
   "imdb": "tt0089218",
   "metatake": "the-goonies-1985",

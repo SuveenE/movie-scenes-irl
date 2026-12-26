@@ -9,6 +9,19 @@
   "lon": -123.116459,
   "scene": "The airport attack",
   "description": "Flames light up the glass wall of a Honolulu terminal recreated in Vancouver.",
+  "analysis": "Vertical supports divide the glass terminal wall into sections lit by the flames. The reflections repeat the fire across the building, making it difficult to judge where the danger ends.",
+  "credits": {
+    "cinematography": [
+      "Seamus McGarvey"
+    ],
+    "production": [
+      "Legendary Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7731172",
+      "https://en.wikipedia.org/wiki/Godzilla_(2014_film)"
+    ]
+  },
   "hint": "From the public promenade, keep the glass wall level and frame the reflections between its vertical supports.",
   "source": "https://moviemaps.org/movies/pc#388",
   "still": {

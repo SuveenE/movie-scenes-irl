@@ -9,6 +9,18 @@
   "lon": -0.097747,
   "scene": "On the way to the park",
   "description": "A couple in coats walk abreast along a London pavement.",
+  "analysis": "The curve of the pavement brings the two walkers toward us side by side. From just ahead of them we can study both faces without having to choose whose company to keep.",
+  "credits": {
+    "cinematography": [
+      "Stephen Goldblatt"
+    ],
+    "production": [
+      "Columbia Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q212098"
+    ]
+  },
   "hint": "Walk ahead, stop clear of foot traffic and turn to frame two friends against the curve of the street.",
   "source": "https://moviemaps.org/movies/2yu#lo0",
   "still": {

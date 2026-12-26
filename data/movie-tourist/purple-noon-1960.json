@@ -9,6 +9,21 @@
   "lon": 12.47667,
   "scene": "Philippe buys a cane",
   "description": "Philippe tries out a cane at the church entrance on Piazza del Popolo, his sunglasses catching the light.",
+  "analysis": "A glint on Philippe’s sunglasses catches the eye in the shade of the porch. The upright column behind him gives his experiments with the cane the air of a studied pose.",
+  "credits": {
+    "cinematography": [
+      "Henri Decaë"
+    ],
+    "production": [
+      "Paris Film",
+      "Paritalia",
+      "Titanus"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q919444",
+      "https://en.wikipedia.org/wiki/Purple_Noon"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2016/11/purple-noon-1960.html",
   "hint": "Face the shaded porch and put a person in dark glasses just right of center. Keep one column in the background as a vertical line.",
   "still": {

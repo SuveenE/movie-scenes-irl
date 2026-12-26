@@ -9,6 +9,20 @@
   "lon": 5.494492,
   "scene": "Along the church wall",
   "description": "The widow and Jean pass the church wall.",
+  "analysis": "Large lettering on the church wall takes up far more space than the widow and Jean together. We have time to take in the public message before noticing the private pair beside it.",
+  "credits": {
+    "cinematography": [
+      "Walter Wottitz"
+    ],
+    "production": [
+      "Lira Films (Paris)",
+      "Pegaso Films (Rome)"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1228717",
+      "https://en.wikipedia.org/wiki/The_Widow_Couderc"
+    ]
+  },
   "hint": "Leave the figures at the right edge of a wide stone wall.",
   "source": "https://movieloci.com/3655-The-Widow-Couderc#snapshot-98612",
   "still": {

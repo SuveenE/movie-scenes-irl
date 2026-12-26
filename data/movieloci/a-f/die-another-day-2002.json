@@ -9,6 +9,18 @@
   "lon": -0.119812,
   "scene": "A secret meeting with M",
   "description": "Bond heads to a clandestine meeting with M.",
+  "analysis": "The clock tower is conspicuous high above the steps, while Bond occupies a much less prominent part of the view. The setting for a secret meeting could hardly be more recognizable.",
+  "credits": {
+    "cinematography": [
+      "David Tattersall"
+    ],
+    "production": [
+      "Eon Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q30931"
+    ]
+  },
   "hint": "Keep the clock tower high to the right of the walker.",
   "source": "https://movieloci.com/3016-Die-Another-Day#snapshot-36197",
   "still": {

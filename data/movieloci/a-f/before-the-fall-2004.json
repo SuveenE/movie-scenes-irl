@@ -9,6 +9,19 @@
   "lon": 14.396839,
   "scene": "Leaving the estate",
   "description": "Albrecht and Friedrich leave the family estate.",
+  "analysis": "Branches cross the view of the pale house as the boys leave. Seen from this distance through the trees, the estate already looks like somewhere they have put behind them.",
+  "credits": {
+    "cinematography": [
+      "Torsten Breuer"
+    ],
+    "production": [
+      "Seven Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q819084",
+      "https://en.wikipedia.org/wiki/Before_the_Fall_(2004_film)"
+    ]
+  },
   "hint": "Look through the branches toward the pale façade.",
   "source": "https://movieloci.com/2393-Before-the-Fall#snapshot-28311",
   "still": {

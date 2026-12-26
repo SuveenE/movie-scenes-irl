@@ -9,6 +9,20 @@
   "lon": -74.0066219,
   "scene": "Ghostbusters headquarters",
   "description": "A working firehouse in Tribeca supplied the exterior of the team's headquarters.",
+  "analysis": "The expanse of red picks out a single doorway on a busy street corner. Its size immediately suggests a vehicle coming through, a useful bit of anticipation for a film about a team that answers emergency calls.",
+  "credits": {
+    "cinematography": [
+      "László Kovács"
+    ],
+    "production": [
+      "Columbia-Delphi Productions",
+      "Black Rhino"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q108745",
+      "https://en.wikipedia.org/wiki/Ghostbusters"
+    ]
+  },
   "source": "https://metatake.net/film/locations/ghostbusters-1984",
   "imdb": "tt0087332",
   "metatake": "ghostbusters-1984",

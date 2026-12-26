@@ -9,6 +9,19 @@
   "lon": 35.4444,
   "scene": "The temple of the Grail",
   "description": "The rose-colored façade of Al-Khazneh appears as the entrance to the temple guarding the Holy Grail.",
+  "analysis": "The riders give the carved columns a scale that a view of the façade alone would lack. As the canyon closes around them, the change from a broad frontage to a narrow passage is especially abrupt.",
+  "credits": {
+    "cinematography": [
+      "Douglas Slocombe"
+    ],
+    "production": [
+      "Lucasfilm Ltd."
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q185658",
+      "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Last_Crusade"
+    ]
+  },
   "source": "https://metatake.net/film/locations/indiana-jones-and-the-last-crusade-1989",
   "imdb": "tt0097576",
   "metatake": "indiana-jones-and-the-last-crusade-1989",

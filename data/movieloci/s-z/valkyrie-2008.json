@@ -9,6 +9,21 @@
   "lon": 13.275958,
   "scene": "Troops on the move",
   "description": "The operation is illustrated by troops running in formation.",
+  "analysis": "The tower stands precisely above the moving ranks below it. Keeping a fixed center in view makes the coordination of so many running figures particularly easy to appreciate.",
+  "credits": {
+    "cinematography": [
+      "Newton Thomas Sigel"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer Pictures",
+      "United Artists",
+      "Bad Hat Harry Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q159054",
+      "https://en.wikipedia.org/wiki/Valkyrie_(film)"
+    ]
+  },
   "hint": "Align the central tower above the figures from the plaza.",
   "source": "https://movieloci.com/4135-Valkyrie#snapshot-53387",
   "still": {

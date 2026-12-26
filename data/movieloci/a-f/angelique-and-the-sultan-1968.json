@@ -9,6 +9,23 @@
   "lon": 10.348611,
   "scene": "A glimpse of Algiers",
   "description": "The white tower introduces the film’s Algiers.",
+  "analysis": "A sliver of blue sky widens between the sloping roofline and the white tower. That opening draws the gaze up from street level and gives the first glimpse of Algiers a sense of height.",
+  "credits": {
+    "cinematography": [
+      "Henri Persin"
+    ],
+    "production": [
+      "Compagnie Industrielle et Commerciale Cinématographique Films Borderie",
+      "Francos Films",
+      "Cinéphonic",
+      "Gloria Film",
+      "Fono Roma"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q544940",
+      "https://en.wikipedia.org/wiki/Angelique_and_the_Sultan"
+    ]
+  },
   "hint": "Aim up with the tower on the right and the roofline on the left.",
   "source": "https://movieloci.com/275-Angelique-and-the-Sultan#snapshot-2668",
   "still": {

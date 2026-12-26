@@ -9,6 +9,19 @@
   "lon": 2.332736,
   "scene": "Étienne’s bank",
   "description": "The opera house doubles for Étienne’s bank.",
+  "analysis": "Several boulevards converge on a single flight of steps. Even before the building passes for a bank, the way all that traffic points toward one entrance gives it extraordinary importance.",
+  "credits": {
+    "cinematography": [
+      "Larry Fong",
+      "Mitchell Amundsen"
+    ],
+    "production": [
+      "Summit Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q499851"
+    ]
+  },
   "hint": "Center the steps with the surrounding boulevards fanning out.",
   "source": "https://movieloci.com/3001-Now-You-See-Me#snapshot-35852",
   "still": {

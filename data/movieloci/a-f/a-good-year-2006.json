@@ -9,6 +9,23 @@
   "lon": 5.200194,
   "scene": "Leaving the notary",
   "description": "Max leaves the notary in the hill village.",
+  "analysis": "The sandstone storefronts leave a narrow strip of open street around Max. Such a close view gives the simple act of leaving the office the intimacy of passing someone in a doorway.",
+  "credits": {
+    "cinematography": [
+      "Philippe Le Sourd"
+    ],
+    "production": [
+      "Fox 2000 Pictures",
+      "Scott Free Productions",
+      "Dune Entertainment",
+      "Ingenious Film Partners",
+      "Major Studio Partners"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q912877",
+      "https://en.wikipedia.org/wiki/A_Good_Year"
+    ]
+  },
   "hint": "Keep the sandstone lane narrow between the storefronts.",
   "source": "https://movieloci.com/2313-A-Good-Year#snapshot-27361",
   "still": {

@@ -9,6 +9,19 @@
   "lon": -80.536944,
   "scene": "A summer at Kellerman’s",
   "description": "The opening credits look down the lawn toward the family cottages.",
+  "analysis": "A path close to us draws the eye down the lawn to a white cottage. Looking downhill lets us survey the grounds with the curiosity of a family newly arrived for the summer.",
+  "credits": {
+    "cinematography": [
+      "Jeffrey Jur"
+    ],
+    "production": [
+      "Great American Films Limited Partnership"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q253978",
+      "https://en.wikipedia.org/wiki/Dirty_Dancing"
+    ]
+  },
   "hint": "From the upper lawn, include the white cottage and foreground path.",
   "source": "https://movieloci.com/80-Dirty-Dancing#snapshot-442",
   "still": {

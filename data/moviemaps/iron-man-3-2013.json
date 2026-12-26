@@ -9,6 +9,19 @@
   "lon": -118.340926,
   "scene": "A blast in Hollywood",
   "description": "Cars pass the illuminated entrance of the Chinese Theatre.",
+  "analysis": "The columns hold the bright entrance in place while cars cut across its base. Those fleeting obstructions give the theater a place in the ordinary traffic of Hollywood Boulevard.",
+  "credits": {
+    "cinematography": [
+      "John Toll"
+    ],
+    "production": [
+      "Marvel Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q209538",
+      "https://en.wikipedia.org/wiki/Iron_Man_3"
+    ]
+  },
   "hint": "Face the entrance from across Hollywood Boulevard. Frame the central doorway between the columns with traffic in the lower quarter.",
   "source": "https://moviemaps.org/movies/l8#30a",
   "still": {

@@ -9,6 +9,20 @@
   "lon": 4.881193,
   "scene": "The family checks in",
   "description": "The family arrives at the hotel.",
+  "analysis": "Parked bicycles crowd the pavement around the trees outside the hotel. Our eyes have to work past them to find the entrance, giving the family’s first glimpse of Amsterdam a distinctly local character.",
+  "credits": {
+    "cinematography": [
+      "Ben Richardson"
+    ],
+    "production": [
+      "Fox 2000 Pictures",
+      "Temple Hill Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q14704171",
+      "https://en.wikipedia.org/wiki/The_Fault_in_Our_Stars_(film)"
+    ]
+  },
   "hint": "Keep the entrance to the left of the pavement trees.",
   "source": "https://movieloci.com/4973-The-Fault-in-Our-Stars#snapshot-66787",
   "still": {

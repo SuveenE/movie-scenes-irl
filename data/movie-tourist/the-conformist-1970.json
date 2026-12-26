@@ -9,6 +9,21 @@
   "lon": 2.28778,
   "scene": "The elevated railway",
   "description": "Headlights emerge from the gloom beside a repeating line of steel columns on the bridge.",
+  "analysis": "The columns are evenly spaced, yet they seem to crowd together in the distance. Against that orderly pattern the headlights register as a disturbance long before the approaching car becomes clear.",
+  "credits": {
+    "cinematography": [
+      "Vittorio Storaro"
+    ],
+    "production": [
+      "Mars Film Produzione",
+      "Marianne Productions",
+      "Maran Film"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1198812",
+      "https://en.wikipedia.org/wiki/The_Conformist_(1970_film)"
+    ]
+  },
   "source": "https://movie-tourist.blogspot.com/2014/09/the-conformist-1970.html",
   "hint": "Look down the length of the bridge from the pavement. Keep the railway on the right and aim at the point where the columns meet the skyline.",
   "still": {

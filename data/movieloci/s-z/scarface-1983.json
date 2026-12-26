@@ -9,6 +9,18 @@
   "lon": -80.131373,
   "scene": "Tony at the hotel",
   "description": "Tony approaches the hotel for a drug deal.",
+  "analysis": "One white façade follows another along the sidewalk, with little to single out the hotel. The daylight ordinariness of Tony’s approach gives almost no warning of the danger inside.",
+  "credits": {
+    "cinematography": [
+      "John A. Alonzo"
+    ],
+    "production": [
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q47075"
+    ]
+  },
   "hint": "Look along the row of white façades from the sidewalk.",
   "source": "https://movieloci.com/2188-Scarface#snapshot-26009",
   "still": {
