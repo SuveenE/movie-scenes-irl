@@ -8,10 +8,14 @@
   "lat": 48.8660276,
   "lon": 2.3215066,
   "scene": "Andy lets go",
-  "description": "Andy steps away from Miranda's car and throws her phone into a fountain on Place de la Concorde.",
+  "description": "Andy walks away from Miranda’s car toward the fountain where she will toss her phone.",
   "source": "https://metatake.net/film/locations/the-devil-wears-prada-2006",
   "imdb": "tt0458352",
   "metatake": "the-devil-wears-prada-2006",
-  "hint": "Look for the sculpted figures under the broad upper basin.",
-  "shot": "https://www.sceen-it.com/sceen/6414/The-Devil-Wears-Prada/Place-de-la-Concorde-Fontaine-des-Fleuves"
+  "hint": "From the pedestrian side of the fountain, keep the obelisk near the left edge and the upper basin just inside the top. Leave space on the right for Andy.",
+  "shot": "https://www.sceen-it.com/sceen/6414/The-Devil-Wears-Prada/Place-de-la-Concorde-Fontaine-des-Fleuves",
+  "cue": {
+    "time": "01:39:18",
+    "source": "https://movieloci.com/2936-The-Devil-Wears-Prada#snapshot-35232"
+  }
 }

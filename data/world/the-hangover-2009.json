@@ -7,11 +7,12 @@
   "country": "United States",
   "lat": 36.1162,
   "lon": -115.1745,
-  "scene": "A surprise at the valet stand",
-  "description": "The friends ask the valet at Caesars Palace for their car and discover what they drove back the night before.",
+  "scene": "A night at Caesars Palace",
+  "description": "A limousine passes under the illuminated canopy of the Las Vegas hotel where the friends stay.",
   "source": "https://metatake.net/film/locations/the-hangover-2009",
   "imdb": "tt1119646",
   "metatake": "the-hangover-2009",
-  "hint": "Keep the entrance columns behind the group and leave space at the edge of the frame for the car.",
-  "shot": "https://www.sceen-it.com/sceen/1806/The-Hangover/Caesar-s-Palace"
+  "hint": "Stay on the pedestrian side of the entrance. Keep the lit canopy across the upper left and the headlights low on the right. Expose for the lights.",
+  "shot": "https://www.sceen-it.com/sceen/1806/The-Hangover/Caesar-s-Palace",
+  "caution": "Stay out of the valet lanes and check with the hotel before photographing the entrance."
 }
