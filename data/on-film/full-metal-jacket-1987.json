@@ -1,0 +1,46 @@
+{
+  "id": "full-metal-jacket-1987",
+  "film": "Full Metal Jacket",
+  "year": 1987,
+  "imdb": "tt0093058",
+  "place": "Bassingbourn Barracks",
+  "city": "Bassingbourn",
+  "country": "United Kingdom",
+  "lat": 52.09416667,
+  "lon": -0.05,
+  "source": "https://www.movie-locations.com/movies/f/Full-Metal-Jacket.php",
+  "scene": "A lesson on the training field",
+  "description": "A Marine instructor addresses the recruits on the English training ground that stood in for Parris Island.",
+  "analysis": "The line of helmets rises to meet the flag at right. A strip of grass sets the instructor apart from everyone listening.",
+  "hint": "On a public playing field, put one standing friend on the left with their back to you. Arrange the others in a group to the right and lower the camera to show the sky.",
+  "caution": "Do not approach or photograph military facilities. Recreate the arrangement elsewhere.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/15%20(407).jpg?bwg=1547217731",
+    "source": "https://film-grab.com/2010/07/10/full-metal-jacket/",
+    "kind": "frame",
+    "credit": "Full Metal Jacket (1987) via FilmGrab",
+    "alt": "A lone figure faces rows of seated recruits under dark clouds."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/On_Parade_-_geograph.org.uk_-_87877.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:On_Parade_-_geograph.org.uk_-_87877.jpg",
+    "credit": "Lynne Kirton · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "A small military formation outdoors on the parade ground at Bassingbourn Barracks.",
+    "note": "The photo shows the base from a different part of the training grounds."
+  },
+  "credits": {
+    "cinematography": [
+      "Douglas Milsome"
+    ],
+    "production": [
+      "Natant",
+      "Harrier Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Full_Metal_Jacket"
+    ]
+  }
+}

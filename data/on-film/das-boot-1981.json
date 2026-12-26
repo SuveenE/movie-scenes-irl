@@ -1,0 +1,48 @@
+{
+  "id": "das-boot-1981",
+  "film": "Das Boot",
+  "year": 1981,
+  "imdb": "tt0082096",
+  "place": "Bavaria Filmstadt",
+  "city": "Grünwald",
+  "country": "Germany",
+  "lat": 48.066709,
+  "lon": 11.550981,
+  "source": "https://www.filmbayern.de/en/public/locations/u-boot",
+  "scene": "A view through the hatch",
+  "description": "The crew crowd the passage of U-96. A full-size interior built at Bavaria Film gives the submarine its cramped proportions.",
+  "analysis": "The rim of the hatch takes a bite out of every corner. The men nearest the camera have to stoop to fit inside that circle.",
+  "hint": "Where photography is allowed, use a circular doorway and hold the lens level with the middle of the opening. Put two faces low at the edges and a third farther back.",
+  "caution": "Follow tour and photography rules. Leave the passage clear.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/Das_Boot_024.jpg?bwg=1598861784",
+    "source": "https://film-grab.com/2021/08/11/das-boot/",
+    "kind": "frame",
+    "credit": "Das Boot (1981) via FilmGrab",
+    "alt": "Sailors lean into view through a round hatch in the submarine."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Bavaria_Filmstudio_Das_Boot_1.jpg/960px-Bavaria_Filmstudio_Das_Boot_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bavaria_Filmstudio_Das_Boot_1.jpg",
+    "credit": "Aconcagua · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A narrow passage between rows of machinery aboard the submarine set at Bavaria Film.",
+    "note": "A view inside the original submarine set, looking along another stretch of the passage."
+  },
+  "credits": {
+    "cinematography": [
+      "Jost Vacano"
+    ],
+    "production": [
+      "Bavaria Film",
+      "Radiant Film",
+      "Westdeutscher Rundfunk",
+      "SWR Fernsehen"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Das_Boot"
+    ]
+  }
+}

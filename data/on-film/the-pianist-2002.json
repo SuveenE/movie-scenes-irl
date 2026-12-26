@@ -1,0 +1,46 @@
+{
+  "id": "the-pianist-2002",
+  "film": "The Pianist",
+  "year": 2002,
+  "imdb": "tt0253474",
+  "place": "Stalowa Street",
+  "city": "Warsaw",
+  "country": "Poland",
+  "lat": 52.260667,
+  "lon": 21.042278,
+  "source": "https://war-documentary.info/where-was-the-pianist-filmed/",
+  "scene": "Two routes through Warsaw",
+  "description": "The production rebuilt the footbridge over Chłodna Street on Stalowa Street near Konopacka in Warsaw’s Praga district. A tram passes beneath the crowd.",
+  "analysis": "A strong horizontal line divides the pedestrians from the tram below. Two streams of people cross paths without being able to meet.",
+  "hint": "From a public pavement near Konopacka, follow the rails toward their vanishing point. Wait for a tram to sit between the façades and leave the upper third open where the bridge once crossed.",
+  "caution": "Stay on the pavement and clear of tram tracks. Approach this historical scene as an architectural study.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/The_Pianist_020.jpg?bwg=1569842732",
+    "source": "https://film-grab.com/2021/08/15/the-pianist/",
+    "kind": "frame",
+    "credit": "The Pianist (2002) via FilmGrab",
+    "alt": "A tram approaches beneath a timber bridge crowded with people between high walls."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ulica_Stalowa_w_Warszawie_01.JPG/960px-Ulica_Stalowa_w_Warszawie_01.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Ulica_Stalowa_w_Warszawie_01.JPG",
+    "credit": "Adrian Grycuk · Wikimedia Commons",
+    "license": "CC BY-SA 3.0 pl",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+    "alt": "A view down Stalowa Street near Inżynierska in Warsaw.",
+    "note": "The temporary bridge and walls are gone. The photograph looks along the same street from a nearby intersection."
+  },
+  "credits": {
+    "cinematography": [
+      "Paweł Edelman"
+    ],
+    "production": [
+      "Canal+",
+      "Studio Babelsberg",
+      "StudioCanal"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Pianist_(2002_film)"
+    ]
+  }
+}

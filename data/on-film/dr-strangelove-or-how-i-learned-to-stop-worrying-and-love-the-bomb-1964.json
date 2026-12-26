@@ -1,0 +1,47 @@
+{
+  "id": "dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb-1964",
+  "film": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+  "year": 1964,
+  "imdb": "tt0057012",
+  "place": "Shepperton Studios",
+  "city": "Shepperton",
+  "country": "United Kingdom",
+  "lat": 51.40688889,
+  "lon": -0.46518056,
+  "source": "https://theasc.com/article/wrap-shot-strangelove/",
+  "scene": "The War Room",
+  "description": "The president and his advisers gather at the round table on a set built at Shepperton.",
+  "analysis": "The ring of light above the table looks like a second tabletop. Between those two circles the men seem miniature against the map.",
+  "hint": "Use a round table in a dim room. Raise the camera just above seated head height, center the far chair and let a map fill the wall behind it.",
+  "caution": "This is a working studio. Recreate the setup elsewhere.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/21%20(334).jpg?bwg=1547211639",
+    "source": "https://film-grab.com/2014/08/01/dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb/",
+    "kind": "frame",
+    "credit": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964) via FilmGrab",
+    "alt": "A bright ring surrounds the seated officials beneath a wall of maps."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Shepperton_Studios.jpg/960px-Shepperton_Studios.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shepperton_Studios.jpg",
+    "credit": "alexander williams · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "The studio name on a large building at Shepperton.",
+    "note": "Studio exterior only. The War Room was a purpose-built set."
+  },
+  "credits": {
+    "cinematography": [
+      "Gilbert Taylor"
+    ],
+    "production": [
+      "Columbia Pictures Corporation",
+      "Hawk Films",
+      "Polaris Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dr._Strangelove"
+    ]
+  }
+}

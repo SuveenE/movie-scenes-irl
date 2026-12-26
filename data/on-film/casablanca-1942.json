@@ -1,0 +1,45 @@
+{
+  "id": "casablanca-1942",
+  "film": "Casablanca",
+  "year": 1942,
+  "imdb": "tt0034583",
+  "place": "Warner Bros. Studios, Burbank",
+  "city": "Burbank",
+  "country": "United States",
+  "lat": 34.14888889,
+  "lon": -118.3375,
+  "source": "https://sbiff.org/casablanca/",
+  "scene": "Ilsa at Rick’s Café",
+  "description": "Ilsa sits beneath patterned shadows in Rick’s Café Américain. The café stood on Stage 7 at Warner Bros. in Burbank.",
+  "analysis": "A lamp cuts into the left foreground while soft light catches Ilsa’s face. The angled stripes on the wall lead the eye back to her smile.",
+  "hint": "Seat a companion a little to the right of center, with a shaded lamp close to the lens on the left. Shoot from across the table and angle blinds to cast stripes on the wall behind them.",
+  "caution": "Use your own room for the portrait. Access to the studio requires authorization.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/15%20(225).jpg?bwg=1547203711",
+    "source": "https://film-grab.com/2015/05/29/casablanca/",
+    "kind": "frame",
+    "credit": "Casablanca (1942) via FilmGrab",
+    "alt": "Ilsa looks up from her table beside a lamp and a wall patterned with shadows."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Gate_4_Warner_Bros._Studios.jpg/960px-Gate_4_Warner_Bros._Studios.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gate_4_Warner_Bros._Studios.jpg",
+    "credit": "Coolcaesar · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The studio entrance and water tower at Warner Bros. in Burbank.",
+    "note": "The pin identifies the lot. The café interior was a purpose-built set."
+  },
+  "credits": {
+    "cinematography": [
+      "Arthur Edeson"
+    ],
+    "production": [
+      "Warner Bros. Pictures, Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Casablanca_(film)"
+    ]
+  }
+}

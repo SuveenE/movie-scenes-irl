@@ -1,0 +1,46 @@
+{
+  "id": "come-and-see-1985",
+  "film": "Come and See",
+  "year": 1985,
+  "imdb": "tt0091251",
+  "place": "Kamienka and surrounding countryside",
+  "city": "Smaliavičy District",
+  "country": "Belarus",
+  "lat": 54.09278,
+  "lon": 28.07889,
+  "source": "https://fishki.net/4140760-u-tebja-v-rukah-vintovka-a-na-plechah-golova-kak-snimali-kulytovyj-filym-idi-i-smotri.html",
+  "scene": "The village burns",
+  "description": "The villagers are trapped inside a building set alight by the occupiers. Residents of Kamienka and nearby villages took part in the sequence.",
+  "analysis": "The dark gable holds the left side of the image. The flame pushes across almost all the open sky to the right, giving the violence a direction.",
+  "hint": "Study the composition with a paper silhouette against a bright sky. Place the roof low on the left and leave the right half open for light.",
+  "caution": "Do not use fire or stage reenactments of the atrocity. Respect residents and any memorials.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/Come_and_See_045.jpg?bwg=1621850571",
+    "source": "https://film-grab.com/2021/07/07/come-and-see/",
+    "kind": "frame",
+    "credit": "Come and See (1985) via FilmGrab",
+    "alt": "A dark timber building burns beneath a bright cloud of flame."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Kamienka%2C_Smaliavi%C4%8Dy_District_%281%29.jpg/960px-Kamienka%2C_Smaliavi%C4%8Dy_District_%281%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kamienka,_Smaliavi%C4%8Dy_District_(1).jpg",
+    "credit": "Zelyoniy.anton · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A road bordered by trees at Kamienka in the Smaliavičy district.",
+    "note": "The pin and road photograph identify Kamienka, near the outdoor filming site. The exact clearing is unconfirmed."
+  },
+  "credits": {
+    "cinematography": [
+      "Aleksei Rodionov"
+    ],
+    "production": [
+      "Belarusfilm",
+      "Mosfilm"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Come_and_See"
+    ]
+  }
+}

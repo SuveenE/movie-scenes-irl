@@ -1,0 +1,47 @@
+{
+  "id": "once-upon-a-time-in-the-west-1968",
+  "film": "Once Upon a Time in the West",
+  "year": 1968,
+  "imdb": "tt0064116",
+  "place": "Monument Valley",
+  "city": "Oljato-Monument Valley",
+  "country": "United States",
+  "lat": 36.98333333,
+  "lon": -110.1,
+  "source": "https://www.sceen-it.com/sceen/2174/Once-Upon-a-Time-in-the-West/Monument-Valley",
+  "scene": "The coach crosses Monument Valley",
+  "description": "A horse-drawn coach travels across Monument Valley during Jill’s journey west.",
+  "analysis": "Two great masses of stone bookend the horizon. The coach fits into the space between them with so much room to spare that the journey feels endless.",
+  "hint": "From a designated viewpoint line up two widely separated buttes. Set the horizon just below the middle and wait for a small vehicle to cross the open ground between them.",
+  "caution": "Observe Navajo Nation park and photography rules. Stay on designated routes.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/17%20(787).jpg?bwg=1547240866",
+    "source": "https://film-grab.com/2013/05/06/once-upon-a-time-in-the-west/",
+    "kind": "frame",
+    "credit": "Once Upon a Time in the West (1968) via FilmGrab",
+    "alt": "A coach and horses cross the red plain between two buttes under billowing clouds."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Monument_Valley%2C_Utah%2C_USA_%2823611451292%29.jpg/960px-Monument_Valley%2C_Utah%2C_USA_%2823611451292%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Monument_Valley,_Utah,_USA_(23611451292).jpg",
+    "credit": "Domenico Convertini · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "Sandstone buttes and open desert in Monument Valley.",
+    "note": "The pin covers the valley. The photograph shows the wider landscape from a different viewpoint."
+  },
+  "credits": {
+    "cinematography": [
+      "Tonino Delli Colli"
+    ],
+    "production": [
+      "Euro International Films",
+      "Paramount Pictures",
+      "Rafran Cinematografica",
+      "Finanzia San Marco"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_the_West"
+    ]
+  }
+}

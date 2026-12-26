@@ -1,0 +1,46 @@
+{
+  "id": "rear-window-1954",
+  "film": "Rear Window",
+  "year": 1954,
+  "imdb": "tt0047396",
+  "place": "Paramount Pictures Studios",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.085333,
+  "lon": -118.318944,
+  "source": "https://www.tcm.com/articles/71575/behind-the-camera-rear-window-1954",
+  "scene": "Jeff’s view across the courtyard",
+  "description": "From Jeff’s apartment the opening looks across a Greenwich Village courtyard built on Paramount’s Stage 18 in Hollywood.",
+  "analysis": "Each window offers a smaller frame to search for movement. Leaving the sill at the bottom keeps us in Jeff’s room even as our attention moves outside.",
+  "hint": "Build a grid of empty windows with a model or a painted backdrop. Shoot straight through an open frame and leave a strip of sill beneath the opposite wall.",
+  "caution": "Use a controlled set and respect neighbors’ privacy.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/01%20(843).jpg?bwg=1547380184",
+    "source": "https://film-grab.com/2012/12/08/rear-window/",
+    "kind": "frame",
+    "credit": "Rear Window (1954) via FilmGrab",
+    "alt": "A window frames brick façades, fire escapes and a patch of distant sky."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Paramount_Pictures_Melrose_Gate_entrance.jpg/960px-Paramount_Pictures_Melrose_Gate_entrance.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Paramount_Pictures_Melrose_Gate_entrance.jpg",
+    "credit": "Laura Alier · Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "The Melrose Gate at Paramount Pictures Studios in Los Angeles.",
+    "note": "The photograph and pin identify Paramount. The production lowered the courtyard set into the floor of Stage 18."
+  },
+  "credits": {
+    "cinematography": [
+      "Robert Burks"
+    ],
+    "production": [
+      "Patron Inc.",
+      "Avernus  Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rear_Window"
+    ]
+  }
+}

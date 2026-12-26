@@ -1,0 +1,47 @@
+{
+  "id": "gladiator-2000",
+  "film": "Gladiator",
+  "year": 2000,
+  "imdb": "tt0172495",
+  "place": "Bourne Wood",
+  "city": "Farnham",
+  "country": "United Kingdom",
+  "lat": 51.191,
+  "lon": -0.778,
+  "source": "https://www.movie-locations.com/movies/g/Gladiator.php",
+  "scene": "The legions wait in the woods",
+  "description": "A Surrey woodland stands in for Germania as the Roman troops prepare for battle.",
+  "analysis": "Repeated trunks divide the line of soldiers into narrow sections. The blue haze softens each successive row and makes the army seem to carry on through the woods.",
+  "hint": "From a permitted path look across several rows of trees at shoulder height. Place companions in the first gap, then move sideways until the next trunks fall between them.",
+  "caution": "Follow posted access signs and respect filming closures.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/gladiator003.jpg?bwg=1546965620",
+    "source": "https://film-grab.com/2017/09/13/gladiator/",
+    "kind": "frame",
+    "credit": "Gladiator (2000) via FilmGrab",
+    "alt": "Roman soldiers gather among the trees in the blue light of the forest."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Bourne_Wood_hill_A.jpg/960px-Bourne_Wood_hill_A.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bourne_Wood_hill_A.jpg",
+    "credit": "BabelStone · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "Trees line a sunlit slope at Bourne Wood near Farnham.",
+    "note": "The pin marks the woodland. The production cleared ground for the battle and the tree line has changed."
+  },
+  "credits": {
+    "cinematography": [
+      "John Mathieson"
+    ],
+    "production": [
+      "DreamWorks Pictures",
+      "Universal Pictures",
+      "Scott Free Productions",
+      "Red Wagon Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gladiator_(2000_film)"
+    ]
+  }
+}

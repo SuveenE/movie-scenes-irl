@@ -1,0 +1,46 @@
+{
+  "id": "fight-club-1999",
+  "film": "Fight Club",
+  "year": 1999,
+  "imdb": "tt0137523",
+  "place": "California Plaza",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.0517,
+  "lon": -118.2513,
+  "source": "https://movie-locations.com/movies/f/Fight-Club.php",
+  "scene": "The sphere hits the steps",
+  "description": "Project Mayhem sends a metal sphere crashing down the stepped fountain at California Plaza in downtown Los Angeles.",
+  "analysis": "The bright sphere hangs just above the horizontal bands of water. A sheet of spray below it gives the still image a sense of impact.",
+  "hint": "Find a public view across the terraced plaza at dusk. Keep the step edges horizontal and position one bright round light or a stationary prop just above the center of the stairs.",
+  "caution": "Stay out of water features and use only stationary props.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/47%20(368).jpg?bwg=1547216722",
+    "source": "https://film-grab.com/2010/11/14/fight-club/",
+    "kind": "frame",
+    "credit": "Fight Club (1999) via FilmGrab",
+    "alt": "A large metal sphere bounces down a cascade at night."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/California_Plaza_2022.jpg/960px-California_Plaza_2022.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:California_Plaza_2022.jpg",
+    "credit": "Downtowngal · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Planting and a lawn occupy the plaza between the downtown office buildings.",
+    "note": "The pin marks California Plaza. Its Watercourt has since been remodeled."
+  },
+  "credits": {
+    "cinematography": [
+      "Jeff Cronenweth"
+    ],
+    "production": [
+      "Fox 2000 Pictures",
+      "Regency Enterprises",
+      "Linson Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fight_Club"
+    ]
+  }
+}

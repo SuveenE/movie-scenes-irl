@@ -1,0 +1,45 @@
+{
+  "id": "a-clockwork-orange-1971",
+  "film": "A Clockwork Orange",
+  "year": 1971,
+  "imdb": "tt0066921",
+  "place": "Brunel University Lecture Centre",
+  "city": "Uxbridge",
+  "country": "United Kingdom",
+  "lat": 51.5329,
+  "lon": -0.4729,
+  "source": "https://www.brunel.ac.uk/film-studies-and-film-production/news-and-events/news/A-unique-horror-comedy-movie-comes-to-campus",
+  "scene": "The Ludovico facility",
+  "description": "The concrete lecture block at Brunel becomes the exterior of the institution where Alex receives treatment.",
+  "analysis": "The roof projects beyond the piers, almost over the figures below. An empty band of pavement makes the walk out from under it seem longer.",
+  "hint": "From an approved spot on the plaza, move off the front axis until the side face of the concrete box is visible. Keep the corner high above two small figures near the lower right.",
+  "caution": "Follow campus visitor rules and avoid photographing students without consent.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/32%20(16).jpg?bwg=1547139790",
+    "source": "https://film-grab.com/2010/07/07/a-clockwork-orange/",
+    "kind": "frame",
+    "credit": "A Clockwork Orange (1971) via FilmGrab",
+    "alt": "Two figures cross the plaza below a concrete lecture block on massive supports."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Brunel_University_lecture_theatre_2024-04-12_%28cropped%29.png/960px-Brunel_University_lecture_theatre_2024-04-12_%28cropped%29.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Brunel_University_lecture_theatre_2024-04-12_(cropped).png",
+    "credit": "Suntooooth · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A frontal view of the Lecture Centre at Brunel University.",
+    "note": "The reference faces the block squarely. The film looks across the plaza at an angle."
+  },
+  "credits": {
+    "cinematography": [
+      "John Alcott"
+    ],
+    "production": [
+      "Polaris Productions",
+      "Hawk Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Clockwork_Orange_(film)"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "paths-of-glory-1957",
+  "film": "Paths of Glory",
+  "year": 1957,
+  "imdb": "tt0050825",
+  "place": "New Palace, Schleißheim",
+  "city": "Oberschleißheim",
+  "country": "Germany",
+  "lat": 48.24861111,
+  "lon": 11.56833333,
+  "source": "https://www.movie-locations.com/movies/p/Paths-Of-Glory.php",
+  "scene": "The ranks outside the château",
+  "description": "Soldiers line the approach to the French headquarters played by the New Palace at Schleißheim in Bavaria.",
+  "analysis": "The two files of men converge on the center of the palace. Their precise spacing gives the architecture an echo on the ground, making the proceedings feel terribly orderly.",
+  "hint": "Where permitted, stand on the center line of the broad approach facing the palace. Align the central entrance above the gap between the paths and keep a long wedge of gravel in front.",
+  "caution": "Observe palace access and photography rules.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/50%20(773).jpg?bwg=1547295440",
+    "source": "https://film-grab.com/2015/02/06/paths-of-glory/",
+    "kind": "frame",
+    "credit": "Paths of Glory (1957) via FilmGrab",
+    "alt": "Two lines of soldiers flank a broad approach to a long symmetrical palace."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Aerial_image_of_the_Schleissheim_Palace.jpg/960px-Aerial_image_of_the_Schleissheim_Palace.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Schleissheim_Palace.jpg",
+    "credit": "Carsten Steger · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Aerial view of the Schleißheim palace complex and its formal grounds.",
+    "note": "The aerial view places the New Palace in its grounds. The film camera faces the façade from below."
+  },
+  "credits": {
+    "cinematography": [
+      "Georg Krause"
+    ],
+    "production": [
+      "Bryna Productions",
+      "Harris-Kubrick Pictures Corporation"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paths_of_Glory"
+    ]
+  }
+}

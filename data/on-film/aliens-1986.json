@@ -1,0 +1,46 @@
+{
+  "id": "aliens-1986",
+  "film": "Aliens",
+  "year": 1986,
+  "imdb": "tt0090605",
+  "place": "Pinewood Studios",
+  "city": "Iver Heath",
+  "country": "United Kingdom",
+  "lat": 51.548611,
+  "lon": -0.535,
+  "source": "https://www.imdb.com/title/tt0090605/locations/",
+  "scene": "Ripley steps into the light",
+  "description": "Ripley confronts the Queen in a power loader aboard the Sulaco. The production built the spacecraft sets at Pinewood Studios.",
+  "analysis": "The raised arms of the loader spread across the full width of the shot. A sliver of light around the metal outline lets us find Ripley’s face in the dark.",
+  "hint": "In a room you control, place a light behind a seated companion and frame them from below. Let two lightweight cardboard shapes extend toward the edges and add a soft light on the face.",
+  "caution": "Use lightweight props and a controlled space. The active studio is private.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/62%20(40).jpg?bwg=1547143013",
+    "source": "https://film-grab.com/2014/09/08/aliens/",
+    "kind": "frame",
+    "credit": "Aliens (1986) via FilmGrab",
+    "alt": "Ripley faces forward in a power loader, its mechanical arms extended on either side."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Pinewood_Studios_gateway.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pinewood_Studios_gateway.jpg",
+    "credit": "Unknown photographer · Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "alt": "The gateway to Pinewood Studios in Iver Heath.",
+    "note": "The pin and photo show the studio complex. The spacecraft was a production set."
+  },
+  "credits": {
+    "cinematography": [
+      "Adrian Biddle"
+    ],
+    "production": [
+      "20th Century Fox",
+      "Brandywine Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aliens_(film)"
+    ]
+  }
+}

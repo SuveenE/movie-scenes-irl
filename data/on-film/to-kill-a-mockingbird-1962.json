@@ -1,0 +1,45 @@
+{
+  "id": "to-kill-a-mockingbird-1962",
+  "film": "To Kill a Mockingbird",
+  "year": 1962,
+  "imdb": "tt0056592",
+  "place": "Universal Studios backlot",
+  "city": "Universal City",
+  "country": "United States",
+  "lat": 34.136518,
+  "lon": -118.356051,
+  "source": "https://www.thestudiotour.com/ush/backlot/elm_street.php",
+  "scene": "Scout’s street in Maycomb",
+  "description": "Tree shade falls across the fictional Alabama neighborhood assembled on the Universal lot in California.",
+  "analysis": "The trees touch overhead to make a tunnel. A lone figure in the light at the far end shows just how much road lies between the houses.",
+  "hint": "Find a public tree-lined walk. Frame the nearest trunk at the side, lower the camera to a child’s eye level and wait for someone to reach the patch of sunlight ahead.",
+  "caution": "Stay on approved visitor routes.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/04%20(1230).jpg?bwg=1547477068",
+    "source": "https://film-grab.com/2015/03/05/to-kill-a-mockingbird/",
+    "kind": "frame",
+    "credit": "To Kill a Mockingbird (1962) via FilmGrab",
+    "alt": "A figure moves along a shaded street between porches and tall trees."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Universal_archway_2019.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Universal_archway_2019.jpg",
+    "credit": "CrispyCream27 · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The arch at Universal Studios Hollywood framed by palm trees.",
+    "note": "The photo marks the studio complex. Maycomb was a backlot set built with relocated houses."
+  },
+  "credits": {
+    "cinematography": [
+      "Russell Harlan, A.S.C."
+    ],
+    "production": [
+      "Brentwood Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird_(film)"
+    ]
+  }
+}

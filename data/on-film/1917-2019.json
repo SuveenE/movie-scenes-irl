@@ -1,0 +1,50 @@
+{
+  "id": "1917-2019",
+  "film": "1917",
+  "year": 2019,
+  "imdb": "tt8579674",
+  "place": "Salisbury Plain",
+  "city": "Wiltshire",
+  "country": "United Kingdom",
+  "lat": 51.269,
+  "lon": -1.71,
+  "source": "https://www.cntraveller.com/gallery/where-was-1917-filmed",
+  "scene": "A pause beneath the tree",
+  "description": "Schofield rests against a tree before the mission begins. The filmmakers chose the open Wiltshire grassland for this quiet view of the Western Front.",
+  "analysis": "His helmet sits low on the left while the trunk supports his head at the right edge. The gap above his knees lets the meadow stretch to the horizon.",
+  "hint": "Choose a tree on a public path beside open grass. Crouch beside a seated friend with the trunk on the right edge and the horizon just below their shoulder.",
+  "caution": "Stay on open public rights of way and obey all military range closures.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/1917_002.jpg?bwg=1598511562",
+    "source": "https://film-grab.com/2020/09/01/1917/",
+    "kind": "frame",
+    "credit": "1917 (2019) via FilmGrab",
+    "alt": "A soldier leans against a tree with his helmet on his knee above a field of yellow flowers."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Salisbury_Plain_grassland_-_geograph.org.uk_-_208571.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Salisbury_Plain_grassland_-_geograph.org.uk_-_208571.jpg",
+    "credit": "Hugh Venables · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "Open grassland and a cluster of trees on Salisbury Plain.",
+    "note": "The pin and photo identify the wider landscape. The exact tree has not been located."
+  },
+  "credits": {
+    "cinematography": [
+      "Roger Deakins"
+    ],
+    "production": [
+      "DreamWorks Pictures",
+      "Reliance Entertainment",
+      "New Republic Pictures",
+      "Mogambo",
+      "Neal Street Productions",
+      "Amblin Partners"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/1917_(2019_film)"
+    ]
+  }
+}

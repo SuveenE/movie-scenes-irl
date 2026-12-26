@@ -1,0 +1,47 @@
+{
+  "id": "the-lives-of-others-2006",
+  "film": "The Lives of Others",
+  "year": 2006,
+  "imdb": "tt0405094",
+  "place": "Karl-Marx-Buchhandlung",
+  "city": "Berlin",
+  "country": "Germany",
+  "lat": 52.5171,
+  "lon": 13.4379,
+  "source": "https://www.movie-locations.com/movies/l/Leben-Der-Anderen.php",
+  "scene": "Wiesler finds Dreyman’s book",
+  "description": "Years after his surveillance assignment, Wiesler comes across Dreyman’s novel at the Karl-Marx-Buchhandlung in Berlin.",
+  "analysis": "The camera faces the shop squarely from across the boulevard. The long line of lettering makes the solitary passerby look tiny before the intensely personal discovery inside.",
+  "hint": "From the opposite public pavement, line up the middle doorway with the center of your frame. Fit both trees at the edges and keep the shop sign level.",
+  "caution": "Work from the pavement and keep the cycle lane clear.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/64%20(842).jpg?bwg=1547468053",
+    "source": "https://film-grab.com/2018/08/29/the-lives-of-others/",
+    "kind": "frame",
+    "credit": "The Lives of Others (2006) via FilmGrab",
+    "alt": "A wide street separates the camera from the glass frontage of the Karl-Marx-Buchhandlung."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Berlin_Karl-Marx-Allee_Karl-Marx-Buchhandlung.jpg/960px-Berlin_Karl-Marx-Allee_Karl-Marx-Buchhandlung.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Berlin_Karl-Marx-Allee_Karl-Marx-Buchhandlung.jpg",
+    "credit": "Andreas Praefcke · Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "alt": "The tall windows and continuous lettering of the Karl-Marx-Buchhandlung on Karl-Marx-Allee.",
+    "note": "The photo shows the façade from a closer angle. The historic shop sign survives."
+  },
+  "credits": {
+    "cinematography": [
+      "Hagen Bogdanski"
+    ],
+    "production": [
+      "Wiedemann & Berg",
+      "Bayerischer Rundfunk",
+      "Arte",
+      "Creado Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Lives_of_Others"
+    ]
+  }
+}

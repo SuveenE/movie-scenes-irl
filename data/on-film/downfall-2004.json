@@ -1,0 +1,45 @@
+{
+  "id": "downfall-2004",
+  "film": "Downfall",
+  "year": 2004,
+  "imdb": "tt0363163",
+  "place": "Bavaria Studios",
+  "city": "Grünwald",
+  "country": "Germany",
+  "lat": 48.066926,
+  "lon": 11.548907,
+  "source": "https://www.aboutfilm.com/features/downfall/feature.htm",
+  "scene": "Inside the bunker corridor",
+  "description": "A waiting area deep in the Berlin bunker was reconstructed on the Bavaria studio lot near Munich.",
+  "analysis": "The pattern in the red carpet shrinks toward a door at the back. Figures pressed against the walls leave a conspicuously empty path down the middle.",
+  "hint": "In a narrow room, point the lens down the middle of a patterned rug. Seat two friends along one wall and light the far doorway more strongly than the foreground.",
+  "caution": "Enter only on an authorized visit. Recreate the lighting in another room.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/Downfall_41.jpg?bwg=1718960104",
+    "source": "https://film-grab.com/2025/11/17/downfall/",
+    "kind": "frame",
+    "credit": "Downfall (2004) via FilmGrab",
+    "alt": "A patterned red carpet runs between people waiting in a dim green corridor."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Bavariafilmplatz_7_%28Gr%C3%BCnwald%29.jpg/960px-Bavariafilmplatz_7_%28Gr%C3%BCnwald%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bavariafilmplatz_7_(Gr%C3%BCnwald).jpg",
+    "credit": "Wikitarisch · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The entrance and directory at Bavariafilmplatz in Grünwald.",
+    "note": "The pin identifies the studio entrance. The bunker interior was a set built for the film."
+  },
+  "credits": {
+    "cinematography": [
+      "Rainer Klausmann"
+    ],
+    "production": [
+      "Constantin Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Downfall_(2004_film)"
+    ]
+  }
+}

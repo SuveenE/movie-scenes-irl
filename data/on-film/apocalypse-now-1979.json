@@ -1,0 +1,44 @@
+{
+  "id": "apocalypse-now-1979",
+  "film": "Apocalypse Now",
+  "year": 1979,
+  "imdb": "tt0078788",
+  "place": "Sabang Beach",
+  "city": "Baler",
+  "country": "Philippines",
+  "lat": 15.7604,
+  "lon": 121.5706,
+  "source": "https://www.sceen-it.com/sceen/3146/Apocalypse-Now/Charlie-s-Point-Sabang-Beach",
+  "scene": "Kilgore on the beach",
+  "description": "Kilgore stands among soldiers on a stretch of coast filmed at Charlie’s Point near Baler’s Sabang Beach.",
+  "analysis": "The camera looks across the sand from below the standing men. Kilgore’s hat breaks the pale sky, setting him apart from the figures crouched around him.",
+  "hint": "On dry sand, crouch with the waterline low on the left. Put a friend in a broad hat just right of center and stagger the other figures at different heights.",
+  "caution": "Use ordinary beachwear and keep to dry sand.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/19%20(92).jpg?bwg=1547146676",
+    "source": "https://film-grab.com/2012/11/10/apocalypse-now/",
+    "kind": "frame",
+    "credit": "Apocalypse Now (1979) via FilmGrab",
+    "alt": "A man in a cavalry hat stands right of center among soldiers on a smoky beach."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Sabangabjf.JPG/960px-Sabangabjf.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Sabangabjf.JPG",
+    "credit": "Ramon FVelasquez · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "The shoreline of Sabang Beach at Baler with wooded hills beyond.",
+    "note": "The pin marks the Sabang beachfront. Charlie’s Point is farther along this shore."
+  },
+  "credits": {
+    "cinematography": [
+      "Vittorio Storaro"
+    ],
+    "production": [
+      "Omni Zoetrope"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Apocalypse_Now"
+    ]
+  }
+}

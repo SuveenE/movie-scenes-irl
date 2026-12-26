@@ -1,0 +1,45 @@
+{
+  "id": "citizen-kane-1941",
+  "film": "Citizen Kane",
+  "year": 1941,
+  "imdb": "tt0033467",
+  "place": "Point Mugu",
+  "city": "Ventura County",
+  "country": "United States",
+  "lat": 34.08555556,
+  "lon": -119.06,
+  "source": "https://catalog.afi.com/Catalog/moviedetails/27624",
+  "scene": "Off to the picnic",
+  "description": "A line of cars heads for Kane’s Florida picnic along a stretch of the California coast.",
+  "analysis": "The procession follows the diagonal of the surf. In a wide expanse of pale sand the cars look almost like marks on a map, shrinking one by one into the distance.",
+  "hint": "Stay on an open beach path and look along the shore with water on the left. Put a line of friends in the lower half, walking diagonally away toward the right.",
+  "caution": "Use a permitted beach path away from surf and traffic. Keep vehicles off the beach.",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/53%20(232).jpg?bwg=1547204847",
+    "source": "https://film-grab.com/2013/02/07/citizen-kane/",
+    "kind": "frame",
+    "credit": "Citizen Kane (1941) via FilmGrab",
+    "alt": "A procession of cars runs along the sand beside the breaking waves."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Point_Mugu_September_2013_013.jpg/960px-Point_Mugu_September_2013_013.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Point_Mugu_September_2013_013.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "King of Hearts · Wikimedia Commons",
+    "alt": "The rocky coast at Point Mugu with a headland at the left and sea on the right.",
+    "note": "The AFI production record identifies Point Mugu. The photo shows the rocky shoreline nearby, looking in the opposite direction."
+  },
+  "credits": {
+    "cinematography": [
+      "Gregg Toland"
+    ],
+    "production": [
+      "RKO Radio Pictures",
+      "Mercury Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Citizen_Kane"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "shutter-island-2010",
+  "film": "Shutter Island",
+  "year": 2010,
+  "imdb": "tt1130884",
+  "place": "Medfield State Hospital",
+  "city": "Medfield",
+  "country": "United States",
+  "lat": 42.21333333,
+  "lon": -71.33611111,
+  "source": "https://movie-locations.com/movies/s/Shutter-Island.php",
+  "scene": "On the steps of Ashecliffe",
+  "description": "Teddy sits alone on the steps of the hospital on Shutter Island. The film crew changed the entrance of the former hospital chapel in Medfield.",
+  "analysis": "The dark double door and the broad flight of steps promise a symmetrical view. Teddy breaks it by sitting just to the right of the center line.",
+  "hint": "At an accessible public staircase, stand far enough back to include the entire doorway. Seat a companion one place right of center and keep the camera level with their shoulders.",
+  "caution": "Respect closures and stay out of vacant buildings.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/62%20(755).jpg?bwg=1547384614",
+    "source": "https://film-grab.com/2012/07/07/shutter-island/",
+    "kind": "frame",
+    "credit": "Shutter Island (2010) via FilmGrab",
+    "alt": "A man in blue sits on the steps to the right of a dark arched doorway."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Medfield_State_Hospital.jpg/960px-Medfield_State_Hospital.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Medfield_State_Hospital.jpg",
+    "credit": "Ghostfacesouthshore · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A gabled brick building on the former Medfield State Hospital campus.",
+    "note": "The campus photo shows the original architecture. The film entrance was added for production."
+  },
+  "credits": {
+    "cinematography": [
+      "Robert Richardson"
+    ],
+    "production": [
+      "Phoenix Pictures",
+      "Sikelia Productions",
+      "Appian Way Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shutter_Island_(film)"
+    ]
+  }
+}
