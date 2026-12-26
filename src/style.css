@@ -104,7 +104,7 @@ footer { gap: 26px; padding: 18px 0; min-height: 72px; border-top: 1px solid var
 footer a { gap: 5px; min-height: 36px; }
 footer > span { margin-right: auto; }
 footer span a { display: inline; text-decoration: underline; text-underline-offset: 3px; }
-footer > a:nth-last-child(-n+2) { color: var(--ink); font-weight: 600; }
+footer > a { color: var(--ink); font-weight: 600; }
 footer a:hover, .suggest button:hover, .suggest button[aria-pressed=true], .results a:hover strong { color: var(--accent); }
 .directory { width: min(100%, 940px); margin: 0 auto; padding: 60px 0; }
 .directory > * + * { margin-top: 20px; }
@@ -175,7 +175,6 @@ footer a:hover, .suggest button:hover, .suggest button[aria-pressed=true], .resu
   .peek p { font-size: 16px; margin-bottom: 22px; }
   footer { flex-wrap: wrap; gap: 8px 20px; }
   footer > span { order: 3; width: 100%; }
-  footer > a:first-child { margin-right: auto; }
   .directory { padding: 36px 0; }
 }
 @media (max-width: 680px) {
@@ -197,7 +196,6 @@ footer a:hover, .suggest button:hover, .suggest button[aria-pressed=true], .resu
   .suggest { gap: 0 16px; align-items: center; }
   .suggest button { min-height: 36px; }
   .paging { font-size: 12px; }
-  footer > a:first-child { width: 100%; }
   .action { font-size: 14px; }
 }
 @media (max-width: 410px) {

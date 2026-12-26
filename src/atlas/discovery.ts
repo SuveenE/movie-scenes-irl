@@ -47,7 +47,6 @@ const featured = ['rocky-1976', 'the-hangover-part-ii', 'la-la-land-cathys-corne
 const byId = new Map(scenes.map(s => [s.id, s]))
 export const sequence = Array.from(new Set([...featured.flatMap(id => byId.get(id) ?? []), ...scenes]))
 export const alphabetical = [...scenes].sort((a, b) => a.film.localeCompare(b.film, 'en'))
-export const countries = new Set(scenes.map(s => s.country))
 export const region = (scene: Scene) => [...new Set([scene.city, scene.country])].join(', ')
 export function cityLink(scene: Scene) {
   const q = destination(scene.city) ? scene.city : region(scene)

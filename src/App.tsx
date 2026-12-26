@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { ArrowLeft, BookOpen, Globe2, Bookmark, Search, Plus, Github } from 'lucide-react'
-import { destination, scenes } from './catalog'
-import { countries, filterParams, github, globeLink, region, route, type Filters } from './atlas/discovery'
+import { destination } from './catalog'
+import { filterParams, github, globeLink, region, route, type Filters } from './atlas/discovery'
 import { Explore } from './atlas/Explore'
 import { Index } from './atlas/Index'
 import { Copyright } from './guide/Copyright'
@@ -68,7 +68,6 @@ export default function App() {
       <Index saved={saved.items} toggleSaved={saved.toggle} completed={completed.items} popular={popular} done={done}
         onlySaved={view === 'saved'} filters={filters} change={change} />}
     <footer>
-      <a href="#index">{scenes.length} scenes · {countries.size} countries &amp; territories</a>
       <span><a href="https://metatake.net/">Metatake</a> · <a href="https://moviemaps.org/">MovieMaps</a> · <a href="https://movieloci.com/">Movieloci</a> · <a href={github + '/blob/main/ATTRIBUTION.md'}>All credits</a> · <a href={view === 'scene' || view === 'globe' ? '#copyright/' + scene.id : '#copyright'}>Copyright &amp; takedowns</a></span>
       <a href="#add"><Plus /> Add a scene</a>
       <a href={github} aria-label="GitHub"><Github /></a>
