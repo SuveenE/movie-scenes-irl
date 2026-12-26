@@ -1,7 +1,8 @@
 import { ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, MapPin, Shuffle } from 'lucide-react'
+import { useEffect } from 'react'
 import { scenes } from '../catalog'
 import type { Scene } from '../catalog'
-import { globeLink, region, sceneLink, sequence } from './discovery'
+import { globeLink, region, route, sceneLink, sequence } from './discovery'
 import Globe from './Globe'
 import { Ease } from './Ease'
 import { Preview } from './Media'
@@ -19,12 +20,30 @@ export function BookmarkButton({ saved, toggle, scene }: Selection) {
   </button>
 }
 
+function step(delta: number) {
+  const { scene, view } = route(window.location.hash)
+  if (view !== 'globe') return
+  const position = sequence.indexOf(scene)
+  window.location.hash = globeLink(sequence[(position + delta + sequence.length) % sequence.length])
+}
+
 export function Explore(props: Selection) {
   const { scene } = props
   const position = sequence.indexOf(scene)
-  const step = (delta: number) => {
-    window.location.hash = globeLink(sequence[(position + delta + sequence.length) % sequence.length])
-  }
+  const titleSize = scene.film.length > 43 ? 'long' : scene.film.length > 18 ? 'medium' : 'short'
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return
+      if (e.defaultPrevented || e.isComposing || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return
+      if (document.querySelector('dialog[open]')) return
+      if (e.target instanceof HTMLElement && (e.target.isContentEditable || e.target.matches('input, textarea, select'))) return
+      e.preventDefault()
+      step(e.key === 'ArrowLeft' ? -1 : 1)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [])
+
   return <main className="explore">
     <Globe scenes={scenes} selected={scene} choose={s => { window.location.hash = sceneLink(s) }} />
     <section className="peek" aria-label="Selected scene">
@@ -34,7 +53,7 @@ export function Explore(props: Selection) {
       </div>
       <Preview key={scene.id} scene={scene} />
       <div aria-live="polite">
-        <h1>{scene.film} <span className="year">{scene.year}</span></h1>
+        <h1 data-size={titleSize} title={scene.film}>{scene.film} <span className="year">{scene.year}</span></h1>
         <Ease scene={scene} />
         <p>{scene.description}</p>
       </div>
@@ -42,9 +61,9 @@ export function Explore(props: Selection) {
         <a className="action" href={sceneLink(scene)}>View scene <ArrowUpRight /></a>
         <div className="paging">
           <button className="round" title="Random scene" aria-label="Random scene" onClick={() => step(1 + Math.floor(Math.random() * (sequence.length - 1)))}><Shuffle /></button>
-          <button className="round" aria-label="Previous scene" onClick={() => step(-1)}><ArrowLeft /></button>
+          <button className="round" aria-label="Previous scene" aria-keyshortcuts="ArrowLeft" onClick={() => step(-1)}><ArrowLeft /></button>
           <span>{String(position + 1).padStart(2, '0')} / {sequence.length}</span>
-          <button className="round" aria-label="Next scene" onClick={() => step(1)}><ArrowRight /></button>
+          <button className="round" aria-label="Next scene" aria-keyshortcuts="ArrowRight" onClick={() => step(1)}><ArrowRight /></button>
         </div>
       </div>
     </section>

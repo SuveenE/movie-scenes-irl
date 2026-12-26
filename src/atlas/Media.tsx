@@ -45,23 +45,23 @@ export function locationImage(scene: Scene) {
 
 export function Preview({ scene }: {scene: Scene}) {
   const [viewFailed, loseView] = useState(false)
-  const [frame, setFrame] = useState<HTMLCanvasElement | null>()
-  const onFail = useCallback(() => setFrame(null), [])
+  const [frame, setFrame] = useState<'loading' | 'ready' | 'failed'>('loading')
+  const onReady = useCallback(() => setFrame('ready'), [])
+  const onFail = useCallback(() => setFrame('failed'), [])
   const film = scene.frame || scene.still
   const still = filmImage(scene)
   const photo = scene.photo || scene.placeView
   const url = viewFailed ? undefined : locationImage(scene)
   const link = sceneLink(scene)
-  const ratio = frame ? Math.max(1.4, Math.min(2.5, frame.width / frame.height)) : 1.85
   return <div className="preview-pair">
     <figure>
-      <a className="mat" style={{ aspectRatio: ratio }} href={scene.still?.linkedPreview ? scene.still.source : link}
+      <a className="mat" href={scene.still?.linkedPreview ? scene.still.source : link}
         target={scene.still?.linkedPreview ? '_blank' : undefined} rel="noreferrer"
         aria-label={(scene.still?.linkedPreview ? 'Watch excerpt from ' : 'Explore ') + scene.film}>
-        {still && film && frame !== null ? <>
+        {still && film && frame !== 'failed' ? <>
           <FilmReference src={still} alt={film.alt} screenRatio={scene.still?.screenRatio}
-            maxWidth={360} onReady={setFrame} onFail={onFail} />
-          {!frame && <span>Loading frame…</span>}
+            maxWidth={360} onReady={onReady} onFail={onFail} />
+          {frame === 'loading' && <span>Loading frame…</span>}
         </> : <span>{scene.withheld?.includes('film') ? 'Frame withheld' : 'Frame unavailable'}</span>}
       </a>
       <figcaption>
@@ -72,7 +72,7 @@ export function Preview({ scene }: {scene: Scene}) {
       </figcaption>
     </figure>
     <figure>
-      <a className="mat" style={{ aspectRatio: ratio }} href={link} aria-label={'View ' + scene.place}>
+      <a className="mat" href={link} aria-label={'View ' + scene.place}>
         {photo && url ? <img className="location-photo" alt={photo.alt} src={url} onError={() => loseView(true)} />
           : <Locator scene={scene} />}
       </a>
