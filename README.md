@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  Explore <b>1,000 films in 70 countries and territories</b> on a hand-drawn globe. Compare a frame with the real place, see where to stand and line up your camera.
+  Explore <b>1,093 scenes from 1,089 films in 74 countries and territories</b> on a hand-drawn globe. See the film frame, find the spot on Google Maps and line up your camera.
 </p>
 
 <p align="center">
@@ -32,11 +32,24 @@ Start with [*Rocky* (1976)](data/world/rocky-1976.json). On the [Philadelphia Mu
 
 *Steps photo by [LittleGun](https://commons.wikimedia.org/wiki/File:956_Running_the_stairs_of_Philadelphia_museum_of_fine_art.jpg), cropped, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
 
-1. Spin the globe and pick a pin. When a pin covers several locations, open it to see the list. Large lists have their own search box. Preview the real place on the globe. Press `/` to search by place, movie or year. Choose **Easy shots** for a short list of outdoor scenes you can frame from a public path or square. Check **Film frames only** to limit the results to sourced screen captures.
+1. Spin the globe and pick a pin. When a pin covers several locations, open it to see the list. Large lists have their own search box. Preview the real place on the globe. Press `/` to search by place, movie or year. Choose **Easy shots** for scenes rated 4 or 5 for ease of recreation. Check **Film frames only** to limit the results to sourced screen captures.
 2. Open a guide. Compare the film image with the real location. Read how the composition works and see the cinematography and production credits. Each caption links to its source. You can expand the location photo.
 3. In *Tears of Steel*, tap a numbered point to highlight the matching instruction. Center the railing post between the actors, then check where the next post lands against the right edge.
 4. Where filming is allowed, choose **Match the shot** to line up the camera with a translucent guide.
 5. Save your cropped JPEG. Your photos stay on your device. The film image and guide marks stay out of the download.
+
+### Popular reshoots
+
+The [12 fan favorites](http://localhost:4173/#index?popular=1) link to visitor accounts, photographs or reporting on real recreations. Explore them from the globe or index. **Ease** estimates the effort needed to recreate the shot safely at the original location. A 5 takes little more than a phone. A 3 calls for planning, and a 1 means the original setup is unavailable or unsafe. [Full scale](CONTRIBUTING.md#rate-the-shot).
+
+| Shot | Ease | How to start |
+| --- | --- | --- |
+| [Rocky](data/world/rocky-1976.json) | 5/5 | Face the skyline with both fists up. |
+| [The Sound of Music](data/reshoots/the-sound-of-music-mirabell-steps.json) | 4/5 | Frame Maria between the garden gates in Salzburg. |
+| [La La Land](data/reshoots/la-la-land-cathys-corner.json) | 3/5 | Bring a partner and catch the last light at Cathy’s Corner. |
+| [The Hangover Part II](data/asia/the-hangover-part-ii.json) | 2/5 | Put Phil on the left and seat Stu and Alan at different heights on the right. Ask staff about photography and use other steps for the seated pose. |
+
+Bookmark places you want to try. After the shot, select **Mark as recreated**. The **Saved** page keeps separate lists of bookmarks and completed shots in this browser. It stores scene IDs only. Clearing site data removes the lists.
 
 ![A hand-hatched globe centered on Southeast Asia with the Bangkok rooftop guide for The Hangover Part II](docs/screenshots/bangkok.png)
 
@@ -59,32 +72,32 @@ Start with [*Rocky* (1976)](data/world/rocky-1976.json). On the [Philadelphia Mu
 | Glenfinnan | In *Harry Potter and the Chamber of Secrets*, follow the curve of the viaduct from the hillside viewpoint. The camera in the film looks back from above the train. |
 | Fiji | The island of Monuriki fills the frame after the crash in *Cast Away* at 00:44:48. |
 | Inis Mór | Compare the cliffs of Dún Aonghasa with the view behind Pádraic and Dominic in *The Banshees of Inisherin* at 01:09:45. |
-| Bangkok | The Sirocco terrace in *The Hangover Part II*. See the aerial shot at 01:18:13 next to the rooftop today. The camera stays off at this venue. |
+| Bangkok | [Phil’s phone call](https://clip.cafe/the-hangover-part-ii-2011/it-happened-again/) appears at 0:12 in the excerpt. The frame in the guide shows the separate aerial approach to Sirocco at 01:18:13. |
 
 ## What the catalog contains
 
-Every entry has a location, a description of the moment, an original reading of the shot and a tip on framing it. All 1,000 include sourced cinematography and production credits. These identify the filmmakers and selected companies. They do not establish current copyright ownership. **Pins are starting points.** Exact camera positions have not been verified in the field. Check access and current photography rules before traveling. Some sets have disappeared.
+Every entry has a location, a description of the moment, an original reading of the shot and a tip on framing it. All 1,093 include sourced cinematography and production credits. These identify the filmmakers and selected companies. They do not establish current copyright ownership. **Pins are starting points.** Exact camera positions have not been verified in the field. Check access and current photography rules before traveling. Some sets have disappeared.
 
 | Reference | Coverage |
 | --- | --- |
-| Film images | All 1,000 guides identify a **Film frame** through an archive, shot comparison or film excerpt. [See the evidence for four recent matches](docs/frame-research.md). One linked YouTube preview is excluded from alignment. |
-| Location photos | 95 guides use bundled photos and 905 load photos from their publishers. A few films share a view of the same landmark. The three **Area photo** captions identify broader views. Photos may show a different angle, date or part of the site. |
-| Timing | 563 guides have a sourced scene cue or frame time. A cue can refer to a sequence, and release cuts can differ. |
+| Film images | All 1,093 guides identify a **Film frame** through an archive, shot comparison or film excerpt. [See the evidence for four recent matches](docs/frame-research.md). One linked YouTube preview is excluded from alignment. |
+| Location photos | 95 guides use bundled photos and 998 load photos from their publishers. A few films share a view of the same landmark. The three **Area photo** captions identify broader views. Photos may show a different angle, date or part of the site. |
+| Timing | 565 guides have a sourced scene cue or frame time. A cue can refer to a sequence, and release cuts can differ. |
 | More comparisons | Every guide links to the image sources. 77 also include a `shot` link, sometimes to a different moment at the same venue. |
 
-The *Tears of Steel* frame at 00:00:40 is bundled under CC BY 3.0. The other 999 film images load over the network from [credited publishers](ATTRIBUTION.md#references-served-by-other-sites). Third-party URLs can change. If a film image fails, use the source link. A failed location photo falls back to a regional map.
+The *Tears of Steel* frame at 00:00:40 is bundled under CC BY 3.0. The other 1,092 film images load over the network from [credited publishers](ATTRIBUTION.md#references-served-by-other-sites). Third-party URLs can change. If a film image fails, use the source link. A failed location photo falls back to a regional map.
 
 ### Finding films from the IMDb Top 250
 
-The catalog includes **108 of 250** titles from the [December 17, 2026 snapshot](https://movies.rankhistory.fyi/250/history/2026/12/17), up from 70 in the first 500. We matched by IMDb title ID so translations count once and remakes stay separate. The chart changes over time. [Read the selection notes](docs/frame-research.md#choosing-the-next-500).
+The catalog includes **197 of 250** titles from the [December 17, 2026 snapshot](https://movies.rankhistory.fyi/250/history/2026/12/17), up from 108 at 1,000 films. We matched by IMDb title ID so translations count once and remakes stay separate. The chart changes over time. [Read the selection notes](docs/frame-research.md#reviewing-the-remaining-142).
 
 Try the [steps in Parasite](data/extstreet/parasite-2019.json), [the ferry in Jaws](data/extstreet/jaws-1975.json) or [the hotel in No Country for Old Men](data/extstreet/no-country-for-old-men-2007.json).
 
 ## Copyright and takedowns
 
-Movie Scenes IRL is free and ad-free. The globe, index and saved list show locations. A guide displays one film reference at up to 720 pixels wide. The comparison tool can reuse the image unless it is a linked excerpt preview. The browser may receive a larger file from its publisher. The app offers no standalone film download.
+Movie Scenes IRL is free and ad-free. The globe, index and saved list show locations. A guide displays one film reference at up to 720 pixels wide. The live camera can reuse this reference where the guide permits it. The browser may receive a larger file from its publisher. The app offers no standalone film download.
 
-Run `npm run rights` to review the two images in each guide separately. At 1,000 films, one frame has a recorded license and 999 require an individual assessment for the intended use. Of the location photos, 961 have links to terms or public domain designations and 39 need further review. See [how to interpret the report](COPYRIGHT.md#audit-a-release).
+Run `npm run rights` to review the two images in each guide separately. Of 1,093 guides, one frame has a recorded license and 1,092 require an individual assessment for the intended use. Of the location photos, 1,054 have links to terms or public domain designations and 39 need further review. See [how to interpret the report](COPYRIGHT.md#audit-a-release).
 
 [Report a rights concern](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=copyright.yml) or use the link in a guide to include its ID. GitHub issues are public. Leave out personal information. The [policy](COPYRIGHT.md) explains removal requests and provides an alternative for viewers without access.
 
@@ -108,13 +121,13 @@ npm run check
 npm run preview
 ```
 
-Open [the globe](http://localhost:4173/), [Bangkok](http://localhost:4173/#scene/the-hangover-part-ii), [Rocky](http://localhost:4173/#scene/rocky-1976), [easy shots](http://localhost:4173/#index?easy=1), [film frames](http://localhost:4173/#index?frames=1), [Sri Lanka](http://localhost:4173/#index?q=Sri+Lanka), [Singapore](http://localhost:4173/#index?q=Singapore), [the Glenfinnan Viaduct](http://localhost:4173/#scene/harry-potter-and-the-chamber-of-secrets-2002), [Monuriki](http://localhost:4173/#scene/cast-away-2000), [Dún Aonghasa](http://localhost:4173/#scene/the-banshees-of-inisherin-2022) or [the annotated shot](http://localhost:4173/#scene/tears-of-steel). The `dist/` directory is a static web export. Serve it at the root of an HTTPS site. Scene links use URL fragments so they work on a static host.
+Open [the globe](http://localhost:4173/), [popular reshoots](http://localhost:4173/#index?popular=1), [Bangkok](http://localhost:4173/#scene/the-hangover-part-ii), [Rocky](http://localhost:4173/#scene/rocky-1976), [easy shots](http://localhost:4173/#index?easy=1), [film frames](http://localhost:4173/#index?frames=1), [Sri Lanka](http://localhost:4173/#index?q=Sri+Lanka), [Singapore](http://localhost:4173/#index?q=Singapore), [the Glenfinnan Viaduct](http://localhost:4173/#scene/harry-potter-and-the-chamber-of-secrets-2002), [Monuriki](http://localhost:4173/#scene/cast-away-2000), [Dún Aonghasa](http://localhost:4173/#scene/the-banshees-of-inisherin-2022) or [the annotated shot](http://localhost:4173/#scene/tears-of-steel). The `dist/` directory is a static web export. Serve it at the root of an HTTPS site. Scene links use URL fragments so they work on a static host.
 
 ## Add a scene
 
 **No setup needed.** [Suggest a scene on GitHub](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=scene.yml) with a film, venue and source. If you know where to stand, describe how two fixed landmarks line up.
 
-For a pull request, choose **Add a scene** in the app footer. Preview the details, download the validated JSON and add the file under `data/community/`. The form never submits your work automatically. Add `analysis`, `credits`, `still` and `placeView` to the same file for a complete comparison. [This Kamakura example](data/tokyo-fox/around-the-world-in-80-days-1956.json) shows the fields for each image. Run `npm run check` and follow [the contribution guide](CONTRIBUTING.md) for media, permissions and review.
+For a pull request, choose **Add a scene** in the app footer. Preview the details, download the validated JSON and add the file under `data/community/`. The form never submits your work automatically. The form includes an ease score. Add `analysis`, `credits`, `still` and `placeView` to the same file for a complete comparison. [This Kamakura example](data/tokyo-fox/around-the-world-in-80-days-1956.json) shows the fields for each image. Run `npm run check` and follow [the contribution guide](CONTRIBUTING.md) for media, permissions and review.
 
 ## How it works
 
@@ -147,7 +160,7 @@ npm run check:pairs -- parasite-2019 jaws-1975
 
 The first command checks every guide. The second checks two scene IDs. Chromium checks image requests, rendered dimensions and commentary, then decodes the location photo. It verifies that withheld images stay absent. The report includes every still awaiting confirmation as a frame. Review the linked source and visible landmarks by hand before promoting a still.
 
-To refresh the five README images, run `npm run preview` after building, then `npm run screenshots` in a second terminal. Update [image credits](docs/screenshots/README.md) if the featured scenes change.
+To refresh the six README screenshots, run `npm run preview` after building, then `npm run screenshots` in a second terminal. Update [image credits](docs/screenshots/README.md) if the featured scenes change.
 
 ## Credits and licenses
 

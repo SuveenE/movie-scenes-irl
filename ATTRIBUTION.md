@@ -31,7 +31,9 @@ Each guide lists its credit sources beside the commentary. We used [Wikidata’s
 | [Movieloci](https://movieloci.com/projekt) and [LieuxTournage](https://www.lieuxtournage.fr/) | Both sites list [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). We selected location records, standardized names and timings, and wrote descriptions and composition advice. Each record credits the contributing photographer and links to the comparison. The source material and adaptations remain subject to attribution, noncommercial use and ShareAlike. |
 | [Ext.Street](https://www.extstreet.com/) | The comparison pages provide the scene images and elapsed times. The separate location photographs carry their own terms. Film editions may differ. |
 | [Hong Kong and Macau Film & TV Locations](https://hkmacaufilmtvlocations.blogspot.com/) | The field reports document screen captures and shooting locations. Location photos come from individually attributed Commons records. |
-| [YouTube](https://www.youtube.com/watch?v=pAkPxkTLSTg&t=97s) | The Second Jungle Book uses the linked preview from a scene excerpt. The preview matches a frame in that clip. It links back to the uploader and stays out of the camera tool and slider. |
+| [YouTube](https://www.youtube.com/watch?v=pAkPxkTLSTg&t=97s) | The Second Jungle Book uses the linked preview from a scene excerpt. The preview matches a frame in that clip. It links back to the uploader and stays out of the camera tool. |
+
+The [additional chart guides](data/on-film/) link to film-specific archives and reviews, including [FilmGrab](https://film-grab.com/), [DoBlu](https://www.doblu.com/) and [Film Quarterly](https://filmquarterly.org/). Each guide credits the page supplying the excerpt separately from the location image. The [additional fan favorites](data/reshoots/) and existing guides with a `recreation` field link to accounts of real visitor poses. The app stores these links and its own directions. Visitors’ recreation photos stay with their publishers.
 
 A license for a location image or record does not license the movie. Film images remain with their respective rights holders. For a commercial deployment, review each source and obtain permission or replace material that restricts commercial use.
 
@@ -39,7 +41,7 @@ A license for a location image or record does not license the movie. Film images
 
 The location caption links to the photographer’s record and any recorded terms. Images may be resized or cropped to fit a preview. Follow the linked source for the original title, credit and modification history. The [audit](COPYRIGHT.md#audit-a-release) counts appearances in guides, so a shared view may appear more than once.
 
-Of 39 photographs without linked terms in the 1,000-film catalog, 23 show a CC BY credit on MovieMaps without a license version. For the remaining 16 the catalog has a source and credit but no recorded reuse license. Confirm the grant, replace the photo or withhold it before a public release. Check the scope of the site-wide notice on the 421 Movieloci and LieuxTournage location photos separately from ownership of each film frame.
+Of 39 photographs without linked terms in the current catalog, 23 show a CC BY credit on MovieMaps without a license version. For the remaining 16 the catalog has a source and credit but no recorded reuse license. Confirm the grant, replace the photo or withhold it before a public release. Check the scope of the site-wide notice on the 421 Movieloci and LieuxTournage location photos separately from ownership of each film frame.
 
 ## Typography
 
@@ -61,7 +63,7 @@ Coastlines come from [Natural Earth](https://www.naturalearthdata.com/about/term
 
 The location photos are separate from the movie frames. Each entry in the [Amsterdam](data-credits/guides.json), [Asia](data-credits/asia-photos.json), [world A](data-credits/world-a.json), and [world B](data-credits/world-b.json) manifests credits the photographer, links the original file page with its title, and identifies the applicable license or public-domain status. Follow the source link for the original resolution and full attribution. Each photo remains under its individual terms, including the corresponding ShareAlike terms where applicable.
 
-We resized photos and transcoded them to WebP. The atlas and index crop previews to fit. In the guide the location photo fills the same shape as the film image. Open the full-size view to see the uncropped photo. Any documentation screenshots that include a photo use the same attribution by film ID. The three area views cover the Hanthana hills, Bolgoda Lake, and the shops near Modica Market. None establishes an exact camera position.
+We resized photos and transcoded them to WebP. The atlas and index crop previews to fit. The guide fits the whole location photo inside the frame. Open the full-size view for more detail. Any documentation screenshots that include a photo use the same attribution by film ID. The three area views cover the Hanthana hills, Bolgoda Lake, and the shops near Modica Market. None establishes an exact camera position.
 
 ## External scene references
 
