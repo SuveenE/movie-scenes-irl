@@ -5,6 +5,7 @@ import { z } from 'zod'
 import { chartLimits } from '../src/catalog/filters.ts'
 import { createAtlas } from './atlas.mjs'
 import info from './package.json' with { type: 'json' }
+import requests from '../research/films.json' with { type: 'json' }
 import holds from '../data-holds.json' with { type: 'json' }
 
 const catalogFile = new URL('../src/catalog/generated.json', import.meta.url)
@@ -15,7 +16,7 @@ try {
   console.error('Could not read the catalog. Run npm run catalog in the repository root, then restart the server.')
   process.exit(1)
 }
-const { searchScenes, getScene } = createAtlas(catalog, holds)
+const { searchScenes, getScene, searchFrameRequests } = createAtlas(catalog, holds, requests)
 const annotations = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false }
 const searchInput = z.strictObject({
   query: z.string().trim().max(200).optional().describe('City, film, location, year or franchise. Try Batman Chicago.'),
@@ -27,6 +28,10 @@ const searchInput = z.strictObject({
   framesOnly: z.boolean().optional().describe('Require a confirmed film frame.'),
   offset: z.int().nonnegative().optional().describe('Start at 0 or pass nextOffset from the previous page.'),
   limit: z.int().min(1).max(25).optional().describe('Results per page. Defaults to 10.'),
+})
+
+const requestInput = searchInput.pick({ imdbTop: true, decades: true, limit: true, offset: true }).extend({
+  query: z.string().trim().max(200).optional().describe('Film, year, IMDb title ID or candidate location.'),
 })
 
 function result(data) {
@@ -52,5 +57,10 @@ serveStdio(() => {
       content: [{ type: 'text', text: 'Scene unavailable. Use an ID returned by search_scenes.' }],
     }
   })
+  server.registerTool('search_frame_requests', {
+    title: 'Find films missing a verified comparison',
+    description: 'Find research leads for films without guides. Returns gallery or trailer links and possible locations. Use search_scenes for trip planning.',
+    annotations, inputSchema: requestInput,
+  }, args => result(searchFrameRequests(args)))
   return server
 })
