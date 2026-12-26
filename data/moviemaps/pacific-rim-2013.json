@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/13ra.5c17dn.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Bluffer's Park Beach",
     "alt": "Bluffer's Park Beach in Toronto.",
-    "source": "https://moviemaps.org/images/13ra"
+    "source": "https://www.flickr.com/photos/arbron/38456973242/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt1663662"
 }

@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/2b2a.dn6nck.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Park Drive Bridge",
     "alt": "Park Drive Bridge in Atlanta.",
-    "source": "https://moviemaps.org/images/2b2a"
+    "source": "https://www.flickr.com/photos/arbron/54704980704/",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
   "imdb": "tt2250912"
 }

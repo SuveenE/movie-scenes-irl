@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/285l.56vitq.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Franklin Street Bridge",
     "alt": "Franklin Street Bridge in Chicago.",
-    "source": "https://moviemaps.org/images/285l"
+    "source": "https://www.flickr.com/photos/arbron/54441298402/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0372784"
 }

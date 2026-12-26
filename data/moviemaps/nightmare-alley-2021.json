@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/117c.y0pog.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Parkwood Estate & Gardens",
     "alt": "Parkwood Estate & Gardens in Oshawa.",
-    "source": "https://moviemaps.org/images/117c"
+    "source": "https://www.flickr.com/photos/arbron/37177662370/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt7740496"
 }

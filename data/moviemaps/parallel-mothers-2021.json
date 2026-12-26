@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/27gr.eycodw.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · URSO Hotel & Spa",
     "alt": "URSO Hotel & Spa in Madrid.",
-    "source": "https://moviemaps.org/images/27gr"
+    "source": "https://www.flickr.com/photos/arbron/52930808506/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt12618926"
 }

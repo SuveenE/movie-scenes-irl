@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/wsd.fzhjkg.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · 1117 Broadway",
     "alt": "The Heritage Building in Tacoma.",
-    "source": "https://moviemaps.org/images/wsd"
+    "source": "https://www.flickr.com/photos/arbron/34107810565/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0147800"
 }

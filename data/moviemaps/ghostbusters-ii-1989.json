@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/b8b.5rvp07.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Washington Square Park",
     "alt": "Washington Square Park in New York.",
-    "source": "https://moviemaps.org/images/b8b"
+    "source": "https://www.flickr.com/photos/arbron/18196480953/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0097428"
 }

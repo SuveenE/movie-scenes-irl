@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/bvd.657tds.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Hatley Castle",
     "alt": "Hatley Castle in Victoria.",
-    "source": "https://moviemaps.org/images/bvd"
+    "source": "https://www.flickr.com/photos/arbron/19796275222/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt5463162"
 }

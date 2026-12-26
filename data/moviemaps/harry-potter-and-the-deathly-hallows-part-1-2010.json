@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/1hfb.6e59q5.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Loch Etive",
     "alt": "Loch Etive (north shore) in Glen Etive.",
-    "source": "https://moviemaps.org/images/1hfb"
+    "source": "https://www.flickr.com/photos/arbron/48608098612/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0926084"
 }

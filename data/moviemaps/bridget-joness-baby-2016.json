@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/1gqw.fsbjos.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Borough Market",
     "alt": "Borough Market in London.",
-    "source": "https://moviemaps.org/images/1gqw"
+    "source": "https://www.flickr.com/photos/arbron/48353441512/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt1473832"
 }

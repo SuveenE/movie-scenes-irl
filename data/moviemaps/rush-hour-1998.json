@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/5pg.f84blz.940.jpg",
-    "credit": "(CC BY) AndrewGorden",
+    "credit": "AndrewGorden · Los Angeles Convention Center",
     "alt": "Los Angeles Convention Center in Los Angeles.",
-    "source": "https://moviemaps.org/images/5pg"
+    "source": "https://www.flickr.com/photos/27767734@N04/3077059478/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0120812"
 }

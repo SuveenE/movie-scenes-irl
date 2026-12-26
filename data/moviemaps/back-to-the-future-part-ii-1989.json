@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/25z3.16gil8.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Mt. Hollywood Tunnel",
     "alt": "Mt. Hollywood Tunnel in Los Angeles.",
-    "source": "https://moviemaps.org/images/25z3"
+    "source": "https://www.flickr.com/photos/arbron/52628203845/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0096874",
   "filesOnly": true

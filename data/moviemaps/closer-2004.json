@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/1jel.czcho5.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Postman's Park",
     "alt": "Postman's Park in London.",
-    "source": "https://moviemaps.org/images/1jel"
+    "source": "https://www.flickr.com/photos/arbron/48960060757/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0376541"
 }

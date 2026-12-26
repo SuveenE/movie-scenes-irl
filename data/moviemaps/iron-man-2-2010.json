@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/25y5.9uoe0a.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Munger Research Center",
     "alt": "Munger Research Center in San Marino.",
-    "source": "https://moviemaps.org/images/25y5"
+    "source": "https://www.flickr.com/photos/arbron/52624322649/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt1228705"
 }

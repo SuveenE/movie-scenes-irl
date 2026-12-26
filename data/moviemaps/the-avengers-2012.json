@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/27u8.7cyu12.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Grand Central Terminal",
     "alt": "Grand Central Terminal in New York.",
-    "source": "https://moviemaps.org/images/27u8"
+    "source": "https://www.flickr.com/photos/arbron/54314335702/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0848228"
 }

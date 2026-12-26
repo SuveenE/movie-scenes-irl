@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/1j9h.c3msbr.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Westminster Station",
     "alt": "Westminster Station in London.",
-    "source": "https://moviemaps.org/images/1j9h"
+    "source": "https://www.flickr.com/photos/arbron/48950067018/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0373889",
   "filesOnly": true

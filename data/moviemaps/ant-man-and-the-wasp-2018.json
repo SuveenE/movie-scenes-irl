@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/2bn8.dqwoj4.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Atlanta Central Library",
     "alt": "Atlanta Central Library in Atlanta.",
-    "source": "https://moviemaps.org/images/2bn8"
+    "source": "https://www.flickr.com/photos/arbron/55581125409/",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
   "imdb": "tt5095030"
 }

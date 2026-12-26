@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/hoj.3sya83.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Royal Bank Plaza",
     "alt": "Royal Bank Plaza in Toronto.",
-    "source": "https://moviemaps.org/images/hoj"
+    "source": "https://www.flickr.com/photos/arbron/24255604006/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt1250777"
 }

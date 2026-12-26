@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/27em.7tk0lt.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Cines Princesa",
     "alt": "Cines Princesa in Madrid.",
-    "source": "https://moviemaps.org/images/27em"
+    "source": "https://www.flickr.com/photos/arbron/52918073636/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt4326444"
 }

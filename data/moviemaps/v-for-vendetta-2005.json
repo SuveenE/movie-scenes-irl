@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/1bmf.c617kr.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Westminster Bridge",
     "alt": "Westminster Bridge in London.",
-    "source": "https://moviemaps.org/images/1bmf"
+    "source": "https://www.flickr.com/photos/arbron/44126835760/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0434409"
 }

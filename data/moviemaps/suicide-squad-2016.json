@@ -20,9 +20,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/hj3.87vxnq.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Jeff Hitchcock · Yonge-Dundas Square",
     "alt": "Yonge-Dundas Square in Toronto.",
-    "source": "https://moviemaps.org/images/hj3"
+    "source": "https://www.flickr.com/photos/arbron/22915760433/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt1386697"
 }
