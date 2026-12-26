@@ -48,7 +48,8 @@ export function Preview({ scene }: {scene: Scene}) {
   const film = lostFilm ? undefined : filmImage(scene)
   const place = lostPhoto ? undefined : locationImage(scene)
   const onScreen = film && !(location && place)
-  const media = onScreen ? scene.frame || scene.still : scene.photo || scene.placeView
+  const photo = scene.photo || scene.placeView
+  const media = onScreen ? scene.frame || scene.still : photo
   const url = onScreen ? film : place
   const caption = onScreen ? filmLabel(scene) : place ? (scene.photo?.area ? 'Area photo' : 'Location photo') : 'Regional map'
   return <>
@@ -64,7 +65,7 @@ export function Preview({ scene }: {scene: Scene}) {
       {media && url ? <span>
         <a href={media.source} target="_blank" rel="noreferrer">{media.credit}</a>
         {onScreen && scene.frame && <> · <a href={scene.frame.license}>License</a></>}
-        {!onScreen && scene.photo && <> · <a href={scene.photo.licenseUrl}>{scene.photo.license}</a></>}
+        {!onScreen && photo?.licenseUrl && <> · <a href={photo.licenseUrl}>{photo.license}</a></>}
       </span> : <span>Natural Earth</span>}
     </div>
   </>

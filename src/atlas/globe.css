@@ -9,6 +9,7 @@
 .pin-dot, .pin-count { display: grid; place-items: center; border-radius: 50%; border: 1.5px solid var(--ink); background: var(--paper); }
 .pin-dot { width: 10px; height: 10px; background: var(--ink); box-shadow: 0 0 0 2px #fff; }
 .pin-count { width: 25px; height: 25px; font: 600 13px var(--sans); }
+.pin-count { min-width: max-content; padding-inline: 4px; }
 .map-pin:hover, .map-pin:focus-visible { z-index: 3; }
 .map-pin:hover span:first-child, .map-pin:focus-visible span:first-child, .map-pin.selected span:first-child { background: var(--accent); border-color: #9f361b; color: white; box-shadow: 0 0 0 2px white; }
 .map-pin.selected { z-index: 1; }

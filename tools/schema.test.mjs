@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { photoSchema, sceneSchema, withRemoteImages } from '../src/catalog/schema.ts'
+import { catalogEntrySchema, photoSchema, sceneSchema, withRemoteImages } from '../src/catalog/schema.ts'
 
 const sample = JSON.parse(readFileSync('data/guides/tears-of-steel.json', 'utf8'))
 
@@ -69,4 +69,17 @@ test('remote manifests reject orphan IDs, local media conflicts and repeated fil
   const second = { ...lead, id: 'second' }
   const repeated = { ...refs, second: { ...remote, kind: 'frame', url: remote.url + '#frame' } }
   assert.throws(() => withRemoteImages([lead, second], repeated, {}), /Duplicate still URL/)
+})
+
+test('a paired scene travels in one file and cannot override another credit', () => {
+  const still = { ...remote, kind: 'frame' }
+  const placeView = { ...remote, url: 'https://example.org/site.webp' }
+  const entry = catalogEntrySchema.parse({ ...lead, still, placeView })
+  assert.deepEqual(withRemoteImages([entry], {}, {}), [entry])
+  assert.throws(() => withRemoteImages([entry], { [entry.id]: still }, {}), /Duplicate still record/)
+  assert.throws(() => withRemoteImages([entry], {}, { [entry.id]: placeView }), /Duplicate location view/)
+  assert.throws(() => withRemoteImages([{ ...entry, placeView: remote }], {}, {}), /separate location photo/)
+  assert.throws(() => withRemoteImages([entry, { ...entry, id: 'second' }], {}, {}), /Duplicate still URL/)
+  assert.throws(() => catalogEntrySchema.parse({ ...entry, still: remote }))
+  assert.throws(() => catalogEntrySchema.parse({ ...entry, placeView: { ...placeView, license: 'CC0' } }))
 })

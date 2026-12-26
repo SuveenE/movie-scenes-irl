@@ -100,7 +100,14 @@ footer a:hover, .suggest button:hover, .suggest button[aria-pressed=true], .resu
 .empty p { margin-bottom: 20px; overflow-wrap: anywhere; }
 .sheet { background: var(--paper); color: var(--ink); width: min(94vw, 480px); max-height: 76dvh; padding: 0 26px 20px; border: 0; border-radius: 10px; }
 .sheet::backdrop { background: rgba(15,27,38,.42); }
-.sheet-heading { position: sticky; top: 0; padding: 18px 0; background: var(--paper); }
+.sheet-tools { position: sticky; top: 0; background: var(--paper); }
+.sheet-heading { padding: 18px 0; }
+.sheet-tools .finder { padding-bottom: 8px; border: 0; }
+.sheet-tools input { font-size: 16px; border-bottom: 1px solid var(--rule); }
+.sheet-tools output { color: var(--muted); font-size: 14px; white-space: nowrap; }
+.sheet > p { padding: 20px 0; }
+.sheet > p button { text-decoration: underline; }
+.pick-row small { font: 14px var(--sans); color: var(--muted); letter-spacing: 0; }
 .sheet-heading h2 { font-size: 24px; }
 .sheet-heading button { width: 44px; height: 44px; }
 .pick-row { display: grid; justify-content: stretch; width: 100%; text-align: left; gap: 6px; padding: 16px 0; border-top: 1px solid var(--rule); }
