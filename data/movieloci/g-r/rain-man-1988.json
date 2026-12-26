@@ -15,11 +15,13 @@
       "John Seale"
     ],
     "production": [
-      "Barris Industries",
-      "United Artists"
+      "United Artists",
+      "Guber-Peters Company",
+      "Star Partners II, Ltd."
     ],
     "sources": [
-      "https://www.wikidata.org/wiki/Q188845"
+      "https://www.wikidata.org/wiki/Q188845",
+      "https://en.wikipedia.org/wiki/Rain_Man"
     ]
   },
   "hint": "Center two walkers between the rows of trees from a permitted path.",

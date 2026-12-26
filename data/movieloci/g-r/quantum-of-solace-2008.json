@@ -15,14 +15,13 @@
       "Roberto Schaefer"
     ],
     "production": [
-      "Columbia Pictures",
-      "Eon Productions",
       "Metro-Goldwyn-Mayer",
-      "Sony Pictures",
-      "United Artists"
+      "Columbia Pictures",
+      "Eon Productions Limited"
     ],
     "sources": [
-      "https://www.wikidata.org/wiki/Q181540"
+      "https://www.wikidata.org/wiki/Q181540",
+      "https://en.wikipedia.org/wiki/Quantum_of_Solace"
     ]
   },
   "hint": "Tilt the frame so the doorway leans left.",

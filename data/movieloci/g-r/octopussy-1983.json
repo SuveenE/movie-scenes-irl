@@ -16,10 +16,11 @@
     ],
     "production": [
       "Eon Productions",
-      "Metro-Goldwyn-Mayer"
+      "United Artists"
     ],
     "sources": [
-      "https://www.wikidata.org/wiki/Q204398"
+      "https://www.wikidata.org/wiki/Q204398",
+      "https://en.wikipedia.org/wiki/Octopussy"
     ]
   },
   "hint": "Frame the guard post from the opposite sidewalk.",

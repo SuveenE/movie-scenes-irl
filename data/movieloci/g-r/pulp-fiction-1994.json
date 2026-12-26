@@ -16,11 +16,11 @@
     ],
     "production": [
       "A Band Apart",
-      "Jersey Films",
-      "Miramax"
+      "Jersey Films"
     ],
     "sources": [
-      "https://www.wikidata.org/wiki/Q104123"
+      "https://www.wikidata.org/wiki/Q104123",
+      "https://en.wikipedia.org/wiki/Pulp_Fiction"
     ]
   },
   "hint": "From the sidewalk, keep the crosswalk horizontal below the figure.",

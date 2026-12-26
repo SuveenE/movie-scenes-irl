@@ -15,13 +15,14 @@
       "Robert Elswit"
     ],
     "production": [
-      "Bad Robot Productions",
-      "Cruise/Wagner Productions",
       "Paramount Pictures",
-      "Skydance Media"
+      "Skydance Productions",
+      "Bad Robot",
+      "TC Productions"
     ],
     "sources": [
-      "https://www.wikidata.org/wiki/Q628154"
+      "https://www.wikidata.org/wiki/Q628154",
+      "https://en.wikipedia.org/wiki/Mission:_Impossible_–_Ghost_Protocol"
     ]
   },
   "hint": "From the visitor courtyard, use the corner where the palace wings meet as the vanishing point.",

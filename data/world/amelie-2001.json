@@ -15,15 +15,19 @@
       "Bruno Delbonnel"
     ],
     "production": [
-      "Canal+",
-      "France 3 Cinéma",
-      "MMC Movies",
-      "Miramax",
+      "Claudie Ossard Productions",
+      "UGC",
+      "Victoires Productions",
       "Tapioca Films",
-      "UGC Images"
+      "France 3 Cinéma",
+      "MMC Independent",
+      "Sofica Sofinergie 5",
+      "Film- und Medienstiftung NRW",
+      "Canal+"
     ],
     "sources": [
-      "https://www.wikidata.org/wiki/Q484048"
+      "https://www.wikidata.org/wiki/Q484048",
+      "https://en.wikipedia.org/wiki/Amélie"
     ]
   },
   "source": "https://metatake.net/film/locations/am-lie-2001",

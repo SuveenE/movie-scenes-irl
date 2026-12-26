@@ -16,10 +16,12 @@
     ],
     "production": [
       "Columbia Pictures",
-      "Marvel Entertainment"
+      "Marvel Enterprises",
+      "Laura Ziskin Productions"
     ],
     "sources": [
-      "https://www.wikidata.org/wiki/Q484442"
+      "https://www.wikidata.org/wiki/Q484442",
+      "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)"
     ]
   },
   "source": "https://metatake.net/film/locations/spider-man-2002",

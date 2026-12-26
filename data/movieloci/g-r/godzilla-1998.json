@@ -16,10 +16,12 @@
     ],
     "production": [
       "Centropolis Entertainment",
-      "TriStar Pictures"
+      "Fried Films",
+      "Independent Pictures"
     ],
     "sources": [
-      "https://www.wikidata.org/wiki/Q24075"
+      "https://www.wikidata.org/wiki/Q24075",
+      "https://en.wikipedia.org/wiki/Godzilla_(1998_film)"
     ]
   },
   "hint": "Aim up from the foot of the steps and keep the pediment above the crowd.",

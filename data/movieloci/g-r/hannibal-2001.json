@@ -16,12 +16,13 @@
     ],
     "production": [
       "Metro-Goldwyn-Mayer",
-      "Scott Free Productions",
-      "United Artists",
-      "Universal Pictures"
+      "Universal Pictures",
+      "Dino De Laurentiis Company",
+      "Scott Free Productions"
     ],
     "sources": [
-      "https://www.wikidata.org/wiki/Q722682"
+      "https://www.wikidata.org/wiki/Q722682",
+      "https://en.wikipedia.org/wiki/Hannibal_(2001_film)"
     ]
   },
   "hint": "Place the caller at right with the arcade receding behind.",

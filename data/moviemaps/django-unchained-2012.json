@@ -16,11 +16,11 @@
     ],
     "production": [
       "A Band Apart",
-      "Columbia Pictures",
-      "The Weinstein Company"
+      "Columbia Pictures"
     ],
     "sources": [
-      "https://www.wikidata.org/wiki/Q571032"
+      "https://www.wikidata.org/wiki/Q571032",
+      "https://en.wikipedia.org/wiki/Django_Unchained"
     ]
   },
   "hint": "Follow a marked path until a tall rock stands alone against the sky. Keep the riders’ route left of it.",

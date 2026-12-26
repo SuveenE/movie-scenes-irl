@@ -16,11 +16,11 @@
     ],
     "production": [
       "Mediapro",
-      "The Weinstein Company",
       "Wild Bunch"
     ],
     "sources": [
-      "https://www.wikidata.org/wiki/Q212123"
+      "https://www.wikidata.org/wiki/Q212123",
+      "https://en.wikipedia.org/wiki/Vicky_Cristina_Barcelona"
     ]
   },
   "source": "https://movie-tourist.blogspot.com/2016/09/vicky-cristina-barcelona-2008.html",

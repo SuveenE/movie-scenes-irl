@@ -15,10 +15,15 @@
       "Ben Davis"
     ],
     "production": [
-      "Metro-Goldwyn-Mayer"
+      "Dino De Laurentiis Cinematografica",
+      "Dino De Laurentiis Company",
+      "Carthago Films",
+      "Zephyr Films",
+      "Etic Films"
     ],
     "sources": [
-      "https://www.wikidata.org/wiki/Q3114616"
+      "https://www.wikidata.org/wiki/Q3114616",
+      "https://en.wikipedia.org/wiki/Hannibal_Rising_(film)"
     ]
   },
   "hint": "Place the jetty on the left and the tower above its reflection.",

@@ -15,10 +15,13 @@
       "Larry Smith"
     ],
     "production": [
-      "Warner Bros. Entertainment"
+      "Stanley Kubrick Productions",
+      "Pole Star",
+      "Hobby Films"
     ],
     "sources": [
-      "https://www.wikidata.org/wiki/Q209481"
+      "https://www.wikidata.org/wiki/Q209481",
+      "https://en.wikipedia.org/wiki/Eyes_Wide_Shut"
     ]
   },
   "hint": "Put two walkers under the iron entrance canopy.",

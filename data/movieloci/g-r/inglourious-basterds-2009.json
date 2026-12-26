@@ -15,13 +15,14 @@
       "Robert Richardson"
     ],
     "production": [
-      "A Band Apart",
-      "Babelsberg Studio",
       "The Weinstein Company",
-      "Universal Pictures"
+      "Universal Pictures",
+      "A Band Apart",
+      "Zehnte Babelsberg Film GmbH"
     ],
     "sources": [
-      "https://www.wikidata.org/wiki/Q153723"
+      "https://www.wikidata.org/wiki/Q153723",
+      "https://en.wikipedia.org/wiki/Inglourious_Basterds"
     ]
   },
   "hint": "Leave the horizon just above center and the lone tree on the right.",
