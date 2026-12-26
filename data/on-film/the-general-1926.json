@@ -1,0 +1,47 @@
+{
+  "id": "the-general-1926",
+  "film": "The General",
+  "year": 1926,
+  "imdb": "tt0017925",
+  "place": "Row River",
+  "city": "Dorena",
+  "country": "United States",
+  "lat": 43.704783,
+  "lon": -122.8492,
+  "source": "https://www.oregonencyclopedia.org/articles/the_general_film/",
+  "scene": "The locomotive hits the trestle",
+  "description": "The pursuing train reaches a burning bridge. Keaton’s crew built a trestle over the Row River and sent a real locomotive across it.",
+  "analysis": "The camera stays far enough back to keep both banks in view. A bright strip of water opens under the engine just as the track starts to sag.",
+  "hint": "From a safe public riverside viewpoint, hold the camera level across the water. Let the wooded hill fill the upper half and line a bridge up just below it.",
+  "caution": "Stay on public trails and off rail lines. Never enter the river to look for debris.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://nofilmschool.com/media-library/image.jpg?coordinates=0%2C33%2C0%2C34&height=600&id=65263226&width=1200",
+    "source": "https://nofilmschool.com/the-general-silent-movie-train-stunt-analysis",
+    "kind": "frame",
+    "credit": "The General (1926) via No Film School",
+    "alt": "Smoke rises from a locomotive as the trestle buckles over the river."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Row_River_at_Wicks_Road.jpg/960px-Row_River_at_Wicks_Road.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Row_River_at_Wicks_Road.jpg",
+    "credit": "Visitor7 · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "The wooded banks of the Row River at Wicks Road.",
+    "note": "The pin marks the Oregon Film Trail marker near the crash site. The photograph shows another stretch of the river. The trestle collapsed during filming."
+  },
+  "credits": {
+    "cinematography": [
+      "Devereaux Jennings",
+      "Bert Haines"
+    ],
+    "production": [
+      "Buster Keaton Productions",
+      "Joseph M. Schenck Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_General_(1926_film)"
+    ]
+  }
+}

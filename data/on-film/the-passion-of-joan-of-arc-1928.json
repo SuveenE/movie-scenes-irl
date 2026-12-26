@@ -1,0 +1,45 @@
+{
+  "id": "the-passion-of-joan-of-arc-1928",
+  "film": "The Passion of Joan of Arc",
+  "year": 1928,
+  "imdb": "tt0019254",
+  "place": "Former Billancourt Studios",
+  "city": "Boulogne-Billancourt",
+  "country": "France",
+  "lat": 48.832917,
+  "lon": 2.256686,
+  "source": "https://www.carlthdreyer.dk/sites/default/files/docs/2017-12/Dreyer-The-Obtuse-Space-de-Cleene.pdf#page=12",
+  "scene": "Joan between her guards",
+  "description": "Joan looks up between two guards in a spare room built for Dreyer’s film in Boulogne-Billancourt.",
+  "analysis": "We can see the guards’ hands and spears but neither face. The expanse of blank wall over Joan makes her look small even with her chin lifted.",
+  "hint": "Against a plain wall, put your subject low and just right of center. Use two upright doorposts near the edges and leave the upper half almost empty.",
+  "caution": "Use public streets only. The composition can be recreated indoors elsewhere.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/03%20(1131).jpg?bwg=1547469146",
+    "source": "https://film-grab.com/2015/07/14/the-passion-of-joan-of-arc/",
+    "kind": "frame",
+    "credit": "The Passion of Joan of Arc (1928) via FilmGrab",
+    "alt": "Joan looks up between two spear shafts beneath a small window with diamond panes."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Rue_Enfants_Paradis_-_Boulogne-Billancourt_%28FR92%29_-_2023-09-01_-_1.jpg/960px-Rue_Enfants_Paradis_-_Boulogne-Billancourt_%28FR92%29_-_2023-09-01_-_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rue_Enfants_Paradis_-_Boulogne-Billancourt_(FR92)_-_2023-09-01_-_1.jpg",
+    "credit": "Chabe01 · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Rue Les Enfants du Paradis in the former studio district of Boulogne-Billancourt.",
+    "note": "The street photograph marks the redeveloped studio area. The trial rooms were sets and the original studios have been demolished."
+  },
+  "credits": {
+    "cinematography": [
+      "Rudolph Maté"
+    ],
+    "production": [
+      "Société Générale de Films"
+    ],
+    "sources": [
+      "https://www.cinematheque.fr/film/la-passion-de-jeanne-d-arc-48248"
+    ]
+  }
+}
