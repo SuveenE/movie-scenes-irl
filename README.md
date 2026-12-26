@@ -1,6 +1,6 @@
 # Movie Scenes IRL
 
-Spin the globe, find a filming location and line up your own photo with the shot. The atlas covers **100 films in 53 countries and territories**, from the rooftop in *The Hangover Part II* to the tea hills that stood in for Mayapore in *Indiana Jones and the Temple of Doom*.
+Spin the globe, find a filming location and line up your own photo with the shot. The atlas covers **500 films in 65 countries and territories**, from the rooftop in *The Hangover Part II* to the tea hills that stood in for Mayapore in *Indiana Jones and the Temple of Doom*.
 
 ![Tears of Steel beside a present-day photograph of the Amsterdam canal, with two alignment points and framing instructions](docs/screenshots/amsterdam.png)
 
@@ -10,7 +10,7 @@ Spin the globe, find a filming location and line up your own photo with the shot
 
 ## Try a shot
 
-1. Spin the globe and pick a pin. Select **Film** or **Location** to switch the preview. Press `/` to search by place, movie or year. Check **Film frames only** to limit the results to sourced screen captures.
+1. Spin the globe and pick a pin. When a pin covers several locations, open it to see the list. Large lists have their own search box. Select **Film** or **Location** to switch the preview. Press `/` to search by place, movie or year. Check **Film frames only** to limit the results to sourced screen captures.
 2. Open a guide. Compare the film image with the real location, or choose **Slide to compare** and drag across the shot. Each caption links to its source. The expand icons open the original views.
 3. In *Tears of Steel*, tap a numbered point to highlight the matching instruction. Center the railing post between the actors, then check where the next post lands against the right edge.
 4. Choose **Match the shot** to align your camera or your own photo with the film image. Change the reference if you have a better frame. Venues with restrictions can use file comparison only.
@@ -30,6 +30,9 @@ Spin the globe, find a filming location and line up your own photo with the shot
 | --- | --- |
 | Sri Lanka | Hanthana Tea Estate in *Indiana Jones and the Temple of Doom*, Mount Lavinia Hotel in *The Bridge on the River Kwai*, Bolgoda Lake in *Water*, Udawattakele Sanctuary in *The Second Jungle Book* |
 | Singapore | Newton Food Centre in *Crazy Rich Asians*, Henderson Waves in *Equals*, Gardens by the Bay in *Hitman: Agent 47*, Old Hill Street Police Station in *Krrish* |
+| Glenfinnan | In *Harry Potter and the Chamber of Secrets*, follow the curve of the viaduct from the hillside viewpoint. The camera in the film looks back from above the train. |
+| Fiji | The island of Monuriki fills the frame after the crash in *Cast Away* at 00:44:48. |
+| Inis Mór | Compare the cliffs of Dún Aonghasa with the view behind Pádraic and Dominic in *The Banshees of Inisherin* at 01:09:45. |
 | Bangkok | The Sirocco terrace in *The Hangover Part II*. See the aerial shot at 01:18:13 next to the rooftop today. The guide offers file comparison because of venue restrictions. |
 
 ## What the catalog contains
@@ -38,12 +41,12 @@ Every entry has a location, a source, a description of the moment and a tip on f
 
 | Reference | Coverage |
 | --- | --- |
-| Film images | 88 guides identify a **Film frame** through a film archive, screenshot comparison or published shot reference. [12 guides](docs/frame-research.md) show a **Film still** where the exact frame in the release remains uncertain. |
-| Location photos | 96 photos are bundled and four load from their publishers. The three **Area photo** captions identify broader views. Photos may show a different angle, date or part of the site. |
-| Timing | 32 guides have a sourced scene cue or frame time. A cue can refer to a sequence, and release cuts can differ. |
-| More comparisons | 74 records include links to comparison pages. Some show another moment at the same venue. |
+| Film images | 496 guides identify a **Film frame** through a film archive, screenshot comparison or published shot reference. [4 guides](docs/frame-research.md) show a **Film still** where the exact frame in the release remains uncertain. |
+| Location photos | 96 guides use bundled photos and 404 load photos from their publishers. A few films share a view of the same landmark. The three **Area photo** captions identify broader views. Photos may show a different angle, date or part of the site. |
+| Timing | 273 guides have a sourced scene cue or frame time. A cue can refer to a sequence, and release cuts can differ. |
+| More comparisons | Every guide links to the image sources. 75 also include a `shot` link, sometimes to a different moment at the same venue. |
 
-The *Tears of Steel* frame at 00:00:40 is bundled under CC BY 3.0. The other 99 film images load over the network from [credited publishers](data-stills.json). Third-party URLs can change. If a film image fails, use the source link or choose a reference from your device. A failed location photo falls back to a regional map.
+The *Tears of Steel* frame at 00:00:40 is bundled under CC BY 3.0. The other 499 film images load over the network from [credited publishers](ATTRIBUTION.md#references-served-by-other-sites). Third-party URLs can change. If a film image fails, use the source link or choose a reference from your device. A failed location photo falls back to a regional map.
 
 ## Run locally
 
@@ -63,13 +66,13 @@ npm run check
 npm run preview
 ```
 
-Open [the globe](http://localhost:4173/), [Bangkok](http://localhost:4173/#scene/the-hangover-part-ii), [Rocky](http://localhost:4173/#scene/rocky-1976), [film frames](http://localhost:4173/#index?frames=1), [Sri Lanka](http://localhost:4173/#index?q=Sri+Lanka), [Singapore](http://localhost:4173/#index?q=Singapore) or [the annotated shot](http://localhost:4173/#scene/tears-of-steel). The `dist/` directory is a static web export. Serve it at the root of an HTTPS site. Scene links use URL fragments so they work on a static host.
+Open [the globe](http://localhost:4173/), [Bangkok](http://localhost:4173/#scene/the-hangover-part-ii), [Rocky](http://localhost:4173/#scene/rocky-1976), [film frames](http://localhost:4173/#index?frames=1), [Sri Lanka](http://localhost:4173/#index?q=Sri+Lanka), [Singapore](http://localhost:4173/#index?q=Singapore), [the Glenfinnan Viaduct](http://localhost:4173/#scene/harry-potter-and-the-chamber-of-secrets-2002), [Monuriki](http://localhost:4173/#scene/cast-away-2000), [Dún Aonghasa](http://localhost:4173/#scene/the-banshees-of-inisherin-2022) or [the annotated shot](http://localhost:4173/#scene/tears-of-steel). The `dist/` directory is a static web export. Serve it at the root of an HTTPS site. Scene links use URL fragments so they work on a static host.
 
 ## Add a scene
 
 **No setup needed.** [Suggest a scene on GitHub](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=scene.yml) with a film, venue and source. If you know where to stand, describe how two fixed landmarks line up.
 
-For a pull request, choose **Add a scene** in the app footer. Preview the details, download the validated JSON and add the file under `data/community/`. The form never submits your work automatically. Run `npm run check` and follow [the contribution guide](CONTRIBUTING.md) for media, permissions and review.
+For a pull request, choose **Add a scene** in the app footer. Preview the details, download the validated JSON and add the file under `data/community/`. The form never submits your work automatically. Add `still` and `placeView` to the same file for a complete comparison. [This Kamakura example](data/tokyo-fox/around-the-world-in-80-days-1956.json) shows the fields for each image. Run `npm run check` and follow [the contribution guide](CONTRIBUTING.md) for media, permissions and review.
 
 ## How it works
 
@@ -105,4 +108,4 @@ To refresh the five README images, run `npm run preview` after building, then `n
 
 ## Credits and licenses
 
-Application code uses the [MIT license](LICENSE). Original catalog text is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Eighty-seven records draw on [Wonwoo Yoon’s Metatake location dataset](https://zenodo.org/records/21336968). Film frames, photographs, fonts and map data retain their individual terms. See [credits and reuse](ATTRIBUTION.md) before redistributing assets.
+Application code uses the [MIT license](LICENSE). Original catalog text is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Eighty-seven records draw on [Wonwoo Yoon’s Metatake location dataset](https://zenodo.org/records/21336968). The [Movieloci records](data/movieloci/) use source material under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/), which restricts commercial reuse. Film frames, photographs, fonts and map data retain their individual terms. See [credits and reuse](ATTRIBUTION.md) before redistributing assets.
