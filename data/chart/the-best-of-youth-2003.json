@@ -1,0 +1,48 @@
+{
+  "id": "the-best-of-youth-2003",
+  "imdb": "tt0346336",
+  "film": "The Best of Youth",
+  "year": 2003,
+  "credits": {
+    "cinematography": [
+      "Roberto Forza"
+    ],
+    "production": [
+      "Rai Fiction"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Best_of_Youth",
+      "https://www.wikidata.org/wiki/Q1217941"
+    ]
+  },
+  "place": "Piazzale degli Uffizi",
+  "city": "Florence",
+  "country": "Italy",
+  "lat": 43.768472,
+  "lon": 11.255493,
+  "scene": "The brothers meet after the flood",
+  "description": "Nicola and Matteo find one another in Florence during the cleanup after the 1966 flood. They stop between the two wings of the Uffizi.",
+  "analysis": "The converging walls lead to a narrow patch of daylight between the brothers’ faces. Their hands close that gap at the bottom of the shot, making their reunion feel private in a courtyard full of people.",
+  "hint": "Face Palazzo Vecchio with the river behind you. Walk toward Piazza della Signoria until you see the corner of the palace just beyond the columns on the right. Ask two friends to face each other and hold hands. Frame them from the waist up with a strip of sky between their foreheads.",
+  "caution": "Keep the gallery entrances and ticket lines clear. Step aside if the courtyard gets busy.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.italyformovies.it/film-serie-tv-games/detail/6888/the-best-of-youth",
+  "shot": "https://www.sceen-it.com/sceen/6583/The-Best-of-Youth/Piazzale-degli-Uffizi",
+  "still": {
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/87294.jpg/h/200/crop/false/scalebyheight/true/jpg/true/nos/6583_la%20meglio%20gioventu_piazzale%20degli%20uffizi_3.png",
+    "source": "https://www.sceen-it.com/sceen/6583/The-Best-of-Youth/Piazzale-degli-Uffizi",
+    "kind": "frame",
+    "credit": "BiBi Film, Rai Fiction, Film Commission Torino Piemonte and Rai Trade via SCEEN IT",
+    "alt": "Matteo in camouflage and Nicola in red plaid face each other between two long wings of the Uffizi."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Firenze_-_Piazzale_degli_Uffizi_1560-81_-_View_NNE_through_Il_cortile_degli_Uffizi_towards_Palazzo_Vecchio_%26_Torre_di_Arnolfo.jpg/960px-Firenze_-_Piazzale_degli_Uffizi_1560-81_-_View_NNE_through_Il_cortile_degli_Uffizi_towards_Palazzo_Vecchio_%26_Torre_di_Arnolfo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Firenze_-_Piazzale_degli_Uffizi_1560-81_-_View_NNE_through_Il_cortile_degli_Uffizi_towards_Palazzo_Vecchio_%26_Torre_di_Arnolfo.jpg",
+    "credit": "Txllxt TxllxT · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The two wings of the Uffizi converge on the tower of Palazzo Vecchio in Florence.",
+    "note": "This view looks the same way from closer to the river. Move toward the tower and frame lower to bring the columns behind the pair."
+  }
+}

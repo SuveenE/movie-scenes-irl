@@ -1,0 +1,47 @@
+{
+  "id": "through-black-spruce-2018",
+  "film": "Through Black Spruce",
+  "year": 2018,
+  "imdb": "tt7400118",
+  "city": "Toronto",
+  "country": "Canada",
+  "credits": {
+    "cinematography": [
+      "Douglas Koch"
+    ],
+    "production": [
+      "Serendipity Point Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Through_Black_Spruce_(film)"
+    ]
+  },
+  "place": "Sankofa Square (formerly Yonge-Dundas Square)",
+  "lat": 43.656083,
+  "lon": -79.38023,
+  "reference": "https://www.toronto.ca/city-government/accountability-operations-customer-service/city-administration/city-managers-office/agencies-corporations/agencies/yonge-dundas-square/",
+  "scene": "Looking up at the screens",
+  "description": "A woman in profile looks up to the right, surrounded by lit signs and passing cars in Toronto.",
+  "analysis": "The brightest screen sits behind the shadowed side of her head. It outlines her hair while leaving the top right open for us to follow her gaze.",
+  "hint": "After dark, stand well inside the square and face the lit storefronts. Put a friend in the lower left third, turned to the right and looking slightly up. Move sideways until a bright rectangle outlines their hair, then lower exposure to preserve the lights.",
+  "caution": "Stay in pedestrian space away from the crossing.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://moviemaps.org/movies/445#k0r",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1w1a.g2ng2a.940.jpg",
+    "source": "https://moviemaps.org/images/1w1a",
+    "credit": "© SPF (TBS) Productions Inc.",
+    "kind": "frame",
+    "alt": "A woman in profile looks up to the right, surrounded by lit signs and passing cars in Toronto."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/hj3.87vxnq.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/22915760433/",
+    "credit": "Jeff Hitchcock · Yonge-Dundas Square",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "Billboards surround a daylight view of the paved square at Yonge and Dundas.",
+    "note": "The film angles up toward the shops at night. The square was called Yonge-Dundas Square when the film was made."
+  }
+}

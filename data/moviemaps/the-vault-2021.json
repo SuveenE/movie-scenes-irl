@@ -1,0 +1,48 @@
+{
+  "id": "the-vault-2021",
+  "film": "The Vault",
+  "year": 2021,
+  "imdb": "tt9742794",
+  "city": "Madrid",
+  "country": "Spain",
+  "credits": {
+    "cinematography": [
+      "Daniel Aranyó"
+    ],
+    "production": [
+      "TF1 Studio",
+      "ESCine Español",
+      "Mediterraneo"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Vault_(2021_film)"
+    ]
+  },
+  "place": "Plaza de Cibeles",
+  "lat": 40.419372,
+  "lon": -3.693051,
+  "scene": "The fountain at the heart of Madrid",
+  "description": "An overhead view puts the circular Cibeles fountain at the intersection of several dark avenues.",
+  "analysis": "The streets radiate from the bright circle like spokes. Seen straight down, the centre of the square gives the viewer a way to read several city blocks at once.",
+  "hint": "For a street-level version, stand on the pavement opposite the palace and centre the fountain between the two busiest stretches of road. Hold the phone level and leave a corner of a building on each side.",
+  "caution": "The film uses an aerial viewpoint. Stay on pedestrian space outside the roundabout.",
+  "ease": 2,
+  "angle": "different",
+  "source": "https://moviemaps.org/movies/4sh#oes",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/23qe.fy3ncy.940.jpg",
+    "source": "https://moviemaps.org/images/23qe",
+    "credit": "© Telecinco Cinema SAU, Think Studio SLU, Ciudadano Ciskul SL, El Tesoro de Drake AIE",
+    "kind": "frame",
+    "alt": "An overhead view puts the circular Cibeles fountain at the intersection of several dark avenues."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/27fw.7el0sp.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/52930185507/",
+    "credit": "Jeff Hitchcock · Plaza de Cibeles",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The white palace borders Plaza de Cibeles with the fountain across the roadway.",
+    "note": "At ground level the fountain sits low against the buildings. The film looks directly down on it."
+  }
+}

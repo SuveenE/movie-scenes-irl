@@ -1,0 +1,52 @@
+{
+  "id": "spooks-the-greater-good-mi-5-2015",
+  "film": "Spooks: The Greater Good (MI-5)",
+  "year": 2015,
+  "imdb": "tt3321300",
+  "city": "London",
+  "country": "United Kingdom",
+  "credits": {
+    "cinematography": [
+      "Hubert Taczanowski"
+    ],
+    "production": [
+      "Pinewood Pictures",
+      "Isle of Man Film",
+      "Kudos Film and Television",
+      "Shine Pictures",
+      "Altitude Film Entertainment",
+      "BBC Films",
+      "Creative England"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spooks:_The_Greater_Good"
+    ]
+  },
+  "place": "Lambeth Bridge",
+  "lat": 51.494542,
+  "lon": -0.123135,
+  "scene": "A crossing in the glare",
+  "description": "Lambeth Bridge cuts across a bright patch of the Thames toward the buildings on the opposite bank.",
+  "analysis": "Sun on the water nearly erases one section of river. The bridge stays dark and unbroken, so it is the easiest line to follow from one side of the city to the other.",
+  "hint": "For a ground-level echo, stand on the public riverside walk a short distance from an end of the bridge. Start the parapet in a lower corner and aim across the water. Shift along the path until the nearest arch breaks free of the bank.",
+  "caution": "The original is an aerial view. Stay on the paved river walk.",
+  "ease": 2,
+  "angle": "different",
+  "source": "https://moviemaps.org/movies/462#kju",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1r37.4q5huf.940.jpg",
+    "source": "https://moviemaps.org/images/1r37",
+    "credit": "© Spooks Greater Good Limited",
+    "kind": "frame",
+    "alt": "Lambeth Bridge cuts across a bright patch of the Thames toward the buildings on the opposite bank."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1jdq.d5o65.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/48959311091/",
+    "credit": "Jeff Hitchcock · Lambeth Bridge",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The red and pale arches of Lambeth Bridge seen close to the riverbank.",
+    "note": "From the bank the arches appear below the roadway. From above, the crossing reads as a single diagonal."
+  }
+}

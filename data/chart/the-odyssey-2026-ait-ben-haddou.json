@@ -1,0 +1,49 @@
+{
+  "id": "the-odyssey-2026-ait-ben-haddou",
+  "imdb": "tt33764258",
+  "film": "The Odyssey",
+  "year": 2026,
+  "credits": {
+    "cinematography": [
+      "Hoyte van Hoytema"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Syncopy"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Odyssey_(2026_film)",
+      "https://www.wikidata.org/wiki/Q131547207"
+    ]
+  },
+  "place": "Ksar of Aït Ben Haddou",
+  "city": "Aït Ben Haddou",
+  "country": "Morocco",
+  "lat": 31.045893,
+  "lon": -7.129934,
+  "scene": "Hauling the horse to Troy",
+  "description": "The wooden horse lies on its side as a crowd pulls it toward Troy. The crew built a temporary set against the hillside village of Aït Ben Haddou.",
+  "analysis": "The nearest hoof looms over the city gate. From this low position the line of people narrows to a point at the foot of the hill, making the heavy load feel even larger.",
+  "hint": "Stay on the public bank opposite the ksar. Hold the phone horizontally and line up the small building on the summit about a quarter of the way in from the left. Try a toy horse close to the lens on the lower right, with its feet pointing up. Tap the hillside to keep the village sharp.",
+  "caution": "The pin marks the view across the Ounila. Stay out of the riverbed and use the pedestrian bridge for crossings. Respect the homes inside the ksar.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.artofvfx.com/the-odyssey-andrew-jackson-dneg-giacomo-mineo-andy-lockley/",
+  "shot": "https://www.sceen-it.com/sceen/8350/The-Odyssey/A-t-Ben-Haddou",
+  "still": {
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/112136.jpg/h/200/crop/false/scalebyheight/true/jpg/true/nos/The%20Odyssey%20copyright%20Universal%20Pictures.jpg",
+    "source": "https://www.sceen-it.com/sceen/8350/The-Odyssey/A-t-Ben-Haddou",
+    "kind": "frame",
+    "credit": "Universal Pictures and Syncopy via SCEEN IT",
+    "alt": "An overturned wooden horse fills the lower right as people pull it toward the gates below a terraced hill."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/MA2013_2373.jpg/960px-MA2013_2373.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:MA2013_2373.jpg",
+    "credit": "Kris.buelens · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A small square building tops the hill above the earthen towers of Aït Ben Haddou.",
+    "note": "The same hill rises above the riverbank. The production added Troy’s walls and gate in front of the existing village."
+  }
+}

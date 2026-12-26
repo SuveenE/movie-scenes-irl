@@ -1,0 +1,46 @@
+{
+  "id": "talk-to-her-2002",
+  "film": "Talk to Her",
+  "year": 2002,
+  "imdb": "tt0287467",
+  "city": "Madrid",
+  "country": "Spain",
+  "credits": {
+    "cinematography": [
+      "Javier Aguirresarobe"
+    ],
+    "production": [
+      "El Deseo S.A."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Talk_to_Her"
+    ]
+  },
+  "place": "Teatro Lope de Vega",
+  "lat": 40.421625,
+  "lon": -3.708829,
+  "scene": "Two faces in the audience",
+  "description": "Two men look toward the stage, separated by a gap that reveals another spectator in the row behind.",
+  "analysis": "We watch the performance through the audience’s expressions. A sliver of red upholstery between the two faces holds them apart even in the tight crop.",
+  "hint": "With permission in an empty auditorium, seat two friends side by side. From the row ahead, hold the phone at eye level between them. Crop at their shoulders and have both look just above the lens.",
+  "caution": "Never photograph a performance or other patrons. If the theatre cannot accommodate the setup, use two chairs against a dark red backdrop elsewhere.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://moviemaps.org/movies/4fd#n3o",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1yop.59egju.940.jpg",
+    "source": "https://moviemaps.org/images/1yop",
+    "credit": "© El Deseo, S.A.",
+    "kind": "frame",
+    "alt": "Two men look toward the stage, separated by a gap that reveals another spectator in the row behind."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/27hk.dk73q1.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/52938032467/",
+    "credit": "Jeff Hitchcock · Teatro Lope de Vega",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "A crowd gathers beneath the street marquee at Teatro Lope de Vega on Gran Vía.",
+    "note": "The marquee identifies the theatre. The camera in the film faces the seats inside."
+  }
+}

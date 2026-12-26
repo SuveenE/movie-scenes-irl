@@ -1,0 +1,48 @@
+{
+  "id": "power-rangers-2017",
+  "film": "Power Rangers",
+  "year": 2017,
+  "imdb": "tt3717490",
+  "city": "Burnaby",
+  "country": "Canada",
+  "credits": {
+    "cinematography": [
+      "Matthew J. Lloyd"
+    ],
+    "production": [
+      "Lionsgate Films",
+      "Temple Hill Entertainment",
+      "SCG Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Power_Rangers_(film)"
+    ]
+  },
+  "place": "Swangard Stadium",
+  "lat": 49.230833,
+  "lon": -123.021445,
+  "scene": "Jason watches practice",
+  "description": "White helmets crowd the bottom of the frame while Jason watches from a doorway in the stands.",
+  "analysis": "The dark opening among the seats makes a spectator in white as easy to pick out as the much larger players. Their blurred movement keeps pulling the eye back to his still figure.",
+  "hint": "From a permitted viewing area opposite the stands, zoom in until the entrance breaks the rows of seats just left of centre. Have a friend in a pale cap lean into the lower right, close enough to soften when you focus across the field.",
+  "caution": "Check stadium access in advance. Keep off the track and pitch and use consenting friends for the foreground.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/36y#e2s",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/zjo.23dail.940.jpg",
+    "source": "https://moviemaps.org/images/zjo",
+    "credit": "© Lions Gate Film Inc.",
+    "kind": "frame",
+    "alt": "White helmets crowd the bottom of the frame while Jason watches from a doorway in the stands."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/q64.9n6o3c.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/31018698753/",
+    "credit": "Jeff Hitchcock · Swangard Stadium",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "At Swangard Stadium, a red track curves around the playing field opposite the covered stands.",
+    "note": "The wide view includes the track and skyline. The film crops down to one section of seating."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "the-odyssey-2026-essaouira",
+  "imdb": "tt33764258",
+  "film": "The Odyssey",
+  "year": 2026,
+  "credits": {
+    "cinematography": [
+      "Hoyte van Hoytema"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Syncopy"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Odyssey_(2026_film)",
+      "https://www.wikidata.org/wiki/Q131547207"
+    ]
+  },
+  "place": "Essaouira Beach",
+  "city": "Essaouira",
+  "country": "Morocco",
+  "lat": 31.500369,
+  "lon": -9.765403,
+  "scene": "A rider watches the Trojan Horse",
+  "description": "At the edge of the surf, a rider looks toward the enormous wooden horse rising out of the water. Essaouira’s Atlantic beach doubles for the shore outside Troy.",
+  "analysis": "The live horse and the wooden one face the same direction at opposite ends of the frame. The long file of people between them gives the viewer a way to measure the scale of the trick.",
+  "hint": "At low tide, look down the beach with the dunes on your left and the sea to your right. Have a friend stand in profile at the left quarter of the shot. Place a second person far to the right and lower the phone until the wet sand catches both reflections.",
+  "caution": "Stay on firm sand clear of the waves, animals and kite lines. Use friends on foot for the two silhouettes.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://in70mm.com/presents/1970_imax/2026_the_odyssey/odyssey/index.htm",
+  "shot": "https://www.sceen-it.com/sceen/8417/The-Odyssey/Plage-de-Essaouira",
+  "still": {
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/112927.jpg/h/200/crop/false/scalebyheight/true/jpg/true/nos/8417_the%20odyssey_beach%20of%20essaouira_0.jpg",
+    "source": "https://www.sceen-it.com/sceen/8417/The-Odyssey/Plage-de-Essaouira",
+    "kind": "frame",
+    "credit": "Universal Pictures and Syncopy via SCEEN IT",
+    "alt": "A rider at the left watches a long line of people hauling a wooden horse out of the surf at the right."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Essaouira_Beach%2C_Morocco.jpg/960px-Essaouira_Beach%2C_Morocco.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Essaouira_Beach,_Morocco.jpg",
+    "credit": "Patrick Nouhailler · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "A rider passes two people on reflective sand in front of the waves at Essaouira Beach.",
+    "note": "The photograph looks out to sea. Turn along the shore toward the dunes for the film’s angle. The pin marks a starting point on the beach."
+  }
+}

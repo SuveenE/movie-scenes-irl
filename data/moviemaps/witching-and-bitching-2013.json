@@ -1,0 +1,47 @@
+{
+  "id": "witching-and-bitching-2013",
+  "film": "Witching and Bitching",
+  "year": 2013,
+  "imdb": "tt2404738",
+  "city": "Madrid",
+  "country": "Spain",
+  "credits": {
+    "cinematography": [
+      "Kiko de la Rica"
+    ],
+    "production": [
+      "Enrique Cerezo Producciones Cinematográficas S.A.",
+      "La Ferme! Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Witching_&_Bitching"
+    ]
+  },
+  "place": "Puerta del Sol",
+  "lat": 40.416911,
+  "lon": -3.703478,
+  "scene": "A voice in the square",
+  "description": "A woman dressed in beige stands beside a man speaking through a megaphone as onlookers close in from either side.",
+  "analysis": "Her light clothes blend into the stone behind her. The dark jackets at the edges push the speaker and the pale circle of the megaphone toward the middle.",
+  "hint": "Find a light stone backdrop in the square. Place a friend in pale clothes a little left of centre and another in dark clothes to the right. Have the second friend cup a hand near their mouth and leave a narrow gap between the pair.",
+  "caution": "Use a quiet corner away from crowds. Keep the pose silent and include only willing friends.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://moviemaps.org/movies/4p2#o8d",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/23ec.7sfcoj.940.jpg",
+    "source": "https://moviemaps.org/images/23ec",
+    "credit": "© Enrique Cerezo P.C., S.A. - La Ferme! Productions - Arte France Cinema",
+    "kind": "frame",
+    "alt": "A woman dressed in beige stands beside a man speaking through a megaphone as onlookers close in from either side."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/27ho.8w6vc6.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/52948584783/",
+    "credit": "Jeff Hitchcock · Puerta del Sol",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "A wide view across Puerta del Sol toward the rooftop Tío Pepe sign.",
+    "note": "The photograph orients you in the square. The film fills the frame with the small gathering and stone behind it."
+  }
+}

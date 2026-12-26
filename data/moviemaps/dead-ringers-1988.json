@@ -1,0 +1,49 @@
+{
+  "id": "dead-ringers-1988",
+  "film": "Dead Ringers",
+  "year": 1988,
+  "imdb": "tt0094964",
+  "city": "Toronto",
+  "country": "Canada",
+  "credits": {
+    "cinematography": [
+      "Peter Suschitzky"
+    ],
+    "production": [
+      "Morgan Creek Productions",
+      "Telefilm Canada",
+      "Mantle Clinic II"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dead_Ringers_(film)"
+    ]
+  },
+  "place": "Casa Loma",
+  "lat": 43.678282,
+  "lon": -79.409498,
+  "reference": "https://casaloma.ca/film-photoshoots/",
+  "scene": "A figure in white at the doorway",
+  "description": "A woman in white steps from a dark doorway toward a man in black at the left of a grand hall.",
+  "analysis": "The dark suit stands out against the pale arches while the light skirt suit separates from a nearly black doorway. The two planters hold open a gap between the figures.",
+  "hint": "With permission, stand back from an arched doorway and angle across the threshold. Put one friend in dark clothes very close on the left and a second in white farther back on the right, one foot just through the door.",
+  "caution": "Check Casa Loma’s arrangements for posed photos before visiting. Never block a doorway.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://moviemaps.org/movies/170#m58",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1udy.ezy535.940.jpg",
+    "source": "https://moviemaps.org/images/1udy",
+    "credit": "© The Mantle Clinic II, Ltd.",
+    "kind": "frame",
+    "alt": "A woman in white steps from a dark doorway toward a man in black at the left of a grand hall."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/doy.eu61hd.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/21785050270/",
+    "credit": "Jeff Hitchcock · Casa Loma",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "Stone towers and a fountain outside Casa Loma in Toronto.",
+    "note": "The castle exterior helps identify the venue. The scene uses an interior doorway."
+  }
+}

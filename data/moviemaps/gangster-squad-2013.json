@@ -1,0 +1,48 @@
+{
+  "id": "gangster-squad-2013",
+  "film": "Gangster Squad",
+  "year": 2013,
+  "imdb": "tt1321870",
+  "city": "Los Angeles",
+  "country": "United States",
+  "credits": {
+    "cinematography": [
+      "Dion Beebe"
+    ],
+    "production": [
+      "Village Roadshow Pictures",
+      "Lin Pictures",
+      "Kevin McCormick Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gangster_Squad_(film)"
+    ]
+  },
+  "place": "Los Angeles City Hall",
+  "lat": 34.053695,
+  "lon": -118.242741,
+  "scene": "The squad steps out under City Hall",
+  "description": "Five men in hats advance beneath the illuminated tower of Los Angeles City Hall, one well ahead of the rest.",
+  "analysis": "A strip of black sky separates the nearest hat from the edge of the tower. Behind it, the remaining men make a rising line that leads the eye up the lit corner of the building.",
+  "hint": "From a public plaza or sidewalk with a view of two faces of the tower, hold your phone just above knee height and tilt up. Put one friend close on the right and stagger the others back to the left. Try it at dusk with the tower lights on.",
+  "caution": "Leave the steps and public entrances open. Recreate the silhouettes with hats and coats only.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://moviemaps.org/movies/l2#2ol",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/31q.5n2ywg.940.jpg",
+    "source": "https://moviemaps.org/images/31q",
+    "credit": "© Warner Bros.",
+    "kind": "frame",
+    "alt": "Five men in hats advance beneath the illuminated tower of Los Angeles City Hall, one well ahead of the rest."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/26h8.czn02s.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/52665983476/",
+    "credit": "Jeff Hitchcock · Los Angeles City Hall",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "City Hall viewed straight up the central steps between two flagpoles in daylight.",
+    "note": "The night shot looks up at a corner of the tower. Move off the central axis of the steps to find that profile."
+  }
+}

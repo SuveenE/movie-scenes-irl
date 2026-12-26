@@ -1,0 +1,50 @@
+{
+  "id": "happy-go-lucky-2008",
+  "film": "Happy-Go-Lucky",
+  "year": 2008,
+  "imdb": "tt1045670",
+  "city": "London",
+  "country": "United Kingdom",
+  "credits": {
+    "cinematography": [
+      "Dick Pope"
+    ],
+    "production": [
+      "Summit Entertainment",
+      "Ingenious Film Partners",
+      "Film4",
+      "UK Film Council",
+      "Thin Man Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Happy-Go-Lucky_(2008_film)"
+    ]
+  },
+  "place": "Blackfriars Bridge",
+  "lat": 51.509683,
+  "lon": -0.104403,
+  "scene": "Poppy cycles past St Paul’s",
+  "description": "Poppy rides across Blackfriars Bridge with a train stretching behind her and the cathedral dome above her shoulder.",
+  "analysis": "The rider leans across two long bands of red railing and blue train windows. The dome interrupts those bands just high enough to keep her face clear.",
+  "hint": "From the pedestrian side of the bridge, look toward the railway crossing and St Paul’s. Have a friend stand beside a stationary bicycle on a wide stretch of pavement and lean over the handlebars. Put the dome just to their right and wait for a train.",
+  "caution": "Keep clear of cycle lanes and the road. If the walkway is busy, take the skyline alone.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://moviemaps.org/movies/1u7#96b",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1r6i.bt90tl.940.jpg",
+    "source": "https://moviemaps.org/images/1r6i",
+    "credit": "© Untitled '06 Distribution Limited, Channel 4 Television Corporation and UK Film Council",
+    "kind": "frame",
+    "alt": "Poppy rides across Blackfriars Bridge with a train stretching behind her and the cathedral dome above her shoulder."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1je4.anls4l.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/48959367851/",
+    "credit": "Jeff Hitchcock · Blackfriars Bridge",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "The red and white ironwork of Blackfriars Bridge seen from the bank of the Thames.",
+    "note": "The film looks across the railing toward the railway from the bridge deck."
+  }
+}

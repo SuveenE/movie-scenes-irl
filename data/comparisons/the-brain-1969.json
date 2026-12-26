@@ -1,0 +1,50 @@
+{
+  "id": "the-brain-1969",
+  "film": "The Brain",
+  "year": 1969,
+  "imdb": "tt0064146",
+  "credits": {
+    "cinematography": [
+      "Wladimir Ivanov"
+    ],
+    "production": [
+      "Gaumont"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Brain_(1969_film)"
+    ]
+  },
+  "place": "Westminster Bridge",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.500817,
+  "lon": -0.121689,
+  "scene": "Across the Thames",
+  "description": "The clock tower rises just to the right of the road across Westminster Bridge. A red bus recedes towards Parliament.",
+  "analysis": "The straight kerb lines point up the bridge. The clock face sits just above that line and draws the eye past the traffic.",
+  "hint": "Walk west on the south footway from the London Eye end. Face Parliament, frame the clock tower just right of centre and wait for a red bus heading away from you.",
+  "caution": "Stay on the footway and leave space for pedestrians.",
+  "ease": 5,
+  "angle": "similar",
+  "source": "https://movieloci.com/2528-The-Brain#snapshot-29963",
+  "cue": {
+    "time": "00:06:29",
+    "source": "https://movieloci.com/2528-The-Brain#snapshot-29963"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1552-Le-cerveau/31566-In-London@thumb.webp",
+    "source": "https://movieloci.com/2528-The-Brain#snapshot-29963",
+    "credit": "The Brain (1969) via Movieloci",
+    "kind": "frame",
+    "alt": "The clock tower rises just to the right of the road across Westminster Bridge. A red bus recedes towards Parliament."
+  },
+  "placeView": {
+    "source": "https://movieloci.com/2528-The-Brain#snapshot-29963",
+    "credit": "jureff · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1552-Le-cerveau/1438542773-28@thumb.webp",
+    "alt": "The Palace of Westminster and the clock tower across the river from the bridge.",
+    "note": "The photo looks farther left over the Thames. Turn right towards the line of traffic for the film view."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "stan-ollie-2018",
+  "film": "Stan & Ollie",
+  "year": 2018,
+  "imdb": "tt3385524",
+  "city": "London",
+  "country": "United Kingdom",
+  "credits": {
+    "cinematography": [
+      "Laurie Rose"
+    ],
+    "production": [
+      "Entertainment One",
+      "BBC Films",
+      "Fable Pictures",
+      "Sonesta Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stan_&_Ollie"
+    ]
+  },
+  "place": "Aldwych Tube Station",
+  "lat": 51.51203,
+  "lon": -0.11565,
+  "scene": "A bouquet beside the papers",
+  "description": "A man in a dark coat and beret stands by a news seller in a flat cap, a small bunch of red flowers between them.",
+  "analysis": "The stack of papers hides both men below the waist. That blank foreground makes the red flowers above it the point where the two dark coats meet.",
+  "hint": "Outside the former station, find the deep red tiles. Place a friend in a cap on the left, turned toward a second friend standing a little higher on the right. Hold folded papers near the lower edge of the lens and keep the flowers between their chests.",
+  "caution": "Work from the public pavement with handheld props. Leave the station entrances clear.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/48z#lfp",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1r6v.fnwnbm.940.jpg",
+    "source": "https://moviemaps.org/images/1r6v",
+    "credit": "© Larry Harmon Pictures Corporation",
+    "kind": "frame",
+    "alt": "A man in a dark coat and beret stands by a news seller in a flat cap, a small bunch of red flowers between them."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1jtb.2byglq.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/48964801132/",
+    "credit": "Jeff Hitchcock · Aldwych Tube Station",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "Red tiles frame the entrances to the former Aldwych station on a London street.",
+    "note": "The photograph includes the upper storeys. The film comes close to the doors and adds a news stand."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "hotel-rwanda-2004-springkell",
+  "film": "Hotel Rwanda",
+  "year": 2004,
+  "imdb": "tt0395169",
+  "credits": {
+    "cinematography": [
+      "Robert Fraisse"
+    ],
+    "production": [
+      "United Artists",
+      "Lions Gate Films",
+      "Miracle Pictures",
+      "Seamus",
+      "The Industrial Development Corporation",
+      "Inside Track",
+      "Endgame Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q223884",
+      "https://en.wikipedia.org/wiki/Hotel_Rwanda"
+    ]
+  },
+  "city": "Modderfontein",
+  "country": "South Africa",
+  "place": "Former Springkell Sanatorium",
+  "lat": -26.1,
+  "lon": 28.15,
+  "scene": "Paul addresses the staff",
+  "description": "Paul speaks to a room full of staff at the Hôtel des Mille Collines. The crew turned a vacant sanatorium near Johannesburg into the Kigali hotel for filming.",
+  "analysis": "A gap in the crowd leaves Paul’s dark suit and red tie unobstructed. The backs of the nearest chairs cut into the bottom of the picture, placing the camera among the staff.",
+  "hint": "For a composition study elsewhere, frame a speaker in a dark jacket at the far side of a room. Shoot horizontally from a seated position, keeping two chair backs low in the foreground and the speaker just left of center.",
+  "caution": "The set is gone and the property is now a private retirement estate. The pin marks the general area of Modderfontein. Do not enter or photograph residents.",
+  "ease": 1,
+  "filesOnly": true,
+  "angle": "context",
+  "source": "https://heritage-estate.co.za/heritage-estate-heritage-house/",
+  "reference": "https://www.discoverafricancinema.com/beautiful-filming-locations-in-south-africa/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_i3se6jqzuawc/i/2456_yklhfi_650.jpg",
+    "source": "https://genery.io/title/hotel-rwanda-2004",
+    "credit": "Hotel Rwanda (2004) · Genery",
+    "kind": "frame",
+    "alt": "Paul stands in a dark suit and red tie, holding a sheet of paper as the hotel staff face him."
+  },
+  "placeView": {
+    "url": "https://heritage-estate.co.za/wp-content/uploads/hotel-rawanda.jpg",
+    "source": "https://heritage-estate.co.za/heritage-estate-heritage-house/",
+    "credit": "Heritage Estate · Heritage House",
+    "alt": "A long two-storey hospital building with a columned entrance and open balconies.",
+    "note": "The archival photograph shows the exterior of the former Springkell Sanatorium. The film frame shows the hotel interior created there."
+  }
+}

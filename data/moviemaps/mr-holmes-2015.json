@@ -1,0 +1,50 @@
+{
+  "id": "mr-holmes-2015",
+  "film": "Mr. Holmes",
+  "year": 2015,
+  "imdb": "tt3168230",
+  "city": "London",
+  "country": "United Kingdom",
+  "credits": {
+    "cinematography": [
+      "Tobias A. Schliessler"
+    ],
+    "production": [
+      "AI Film",
+      "BBC Films",
+      "FilmNation Entertainment",
+      "Archer Gray Productions",
+      "See-Saw Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mr._Holmes"
+    ]
+  },
+  "place": "Conway Hall",
+  "lat": 51.519841,
+  "lon": -0.118228,
+  "scene": "Holmes leaves the cinema",
+  "description": "A man in a dark overcoat and low hat looks down as a younger couple crosses in front of him beneath a Sherlock Holmes poster.",
+  "analysis": "The closest pair nearly fills the foreground. The poster above their heads names the detective while the brim of his own hat conceals his face in the second row.",
+  "hint": "On the public pavement beside Conway Hall, angle across the brick entrance. Put a friend in a dark hat one pace behind two others on the right. Have the pair pass close across the left half and catch the moment the hat appears between shoulders.",
+  "caution": "Leave space for pedestrians and visitors at the hall doors.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://moviemaps.org/movies/48e#loe",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1qkt.btezmf.940.jpg",
+    "source": "https://moviemaps.org/images/1qkt",
+    "credit": "© AI Film Production Limited/British Broadcasting Corporation",
+    "kind": "frame",
+    "alt": "A man in a dark overcoat and low hat looks down as a younger couple crosses in front of him beneath a Sherlock Holmes poster."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Conway_hall_2019.JPG/960px-Conway_hall_2019.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Conway_hall_2019.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Geni · Wikimedia Commons",
+    "alt": "The arched entrance and brick facade of Conway Hall seen from the square.",
+    "note": "The building played a cinema. The film frames a small section of brickwork behind the crowd and adds period posters."
+  }
+}

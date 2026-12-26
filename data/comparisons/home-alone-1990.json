@@ -1,0 +1,52 @@
+{
+  "id": "home-alone-1990",
+  "film": "Home Alone",
+  "year": 1990,
+  "imdb": "tt0099785",
+  "credits": {
+    "cinematography": [
+      "Julio Macat"
+    ],
+    "production": [
+      "20th Century Fox",
+      "Hughes Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Home_Alone"
+    ]
+  },
+  "place": "The Grand Food Center",
+  "city": "Winnetka",
+  "country": "United States",
+  "lat": 42.107914,
+  "lon": -87.735782,
+  "scene": "Kevin at the checkout",
+  "description": "Kevin peers over the checkout from the left in a patterned hat while the cashier reaches across from the right.",
+  "analysis": "The counter cuts across the bottom of the picture. Kevin’s eyes sit barely above it, making a routine errand look like a tall order.",
+  "hint": "Ask the store first. With two willing friends, shoot across the counter from the side. Have the person on the left crouch just enough to see over the edge. Keep a small grocery item between them.",
+  "caution": "Ask staff before taking a photo. Keep customers and payment screens out of the frame and never interrupt a working checkout.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://movieloci.com/1825-Home-Alone#snapshot-138605",
+  "reference": "https://www.grandfoodcenter.com/",
+  "cue": {
+    "time": "00:52:47",
+    "source": "https://movieloci.com/1825-Home-Alone#snapshot-138605"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1055-Home-Alone/152993-V-obchode@thumb.webp",
+    "source": "https://movieloci.com/1825-Home-Alone#snapshot-138605",
+    "credit": "Home Alone (1990) via Movieloci",
+    "kind": "frame",
+    "alt": "Kevin peers over the checkout from the left in a patterned hat while the cashier reaches across from the right."
+  },
+  "placeView": {
+    "source": "https://movieloci.com/1825-Home-Alone#snapshot-138605",
+    "credit": "georgecuthbert · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1055-Home-Alone/1731892234-197@thumb.webp",
+    "alt": "The shop floor and displays at the front of the Winnetka grocery store.",
+    "note": "The layout has changed. The photo shows the store interior without identifying Kevin’s exact register."
+  }
+}

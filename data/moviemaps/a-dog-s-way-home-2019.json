@@ -1,0 +1,48 @@
+{
+  "id": "a-dog-s-way-home-2019",
+  "film": "A Dog's Way Home",
+  "year": 2019,
+  "imdb": "tt7616798",
+  "city": "Maple Ridge",
+  "country": "Canada",
+  "credits": {
+    "cinematography": [
+      "Peter Menzies Jr."
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Bona Film Group"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Dog's_Way_Home"
+    ]
+  },
+  "place": "North Beach, Golden Ears Park",
+  "lat": 49.326905,
+  "lon": -122.445534,
+  "reference": "https://bcparks.ca/golden-ears-park/",
+  "scene": "Bella at the water’s edge",
+  "description": "Bella lowers her head on a spit of pebbles below a steep wooded slope beside Alouette Lake.",
+  "analysis": "The slope drops toward the point where the little spit ends. That diagonal draws attention to the dog even though the rippling lake occupies most of the picture.",
+  "hint": "Crouch on dry pebbles at North Beach and point along the lake with the nearest mountain on the left. Leave just a wedge of beach in the lower left corner. A small backpack at its tip can stand in for Bella.",
+  "caution": "Check BC Parks for trail closures and access rules. Stay on dry ground.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/43o#jvr",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1h8l.eidu1t.940.jpg",
+    "source": "https://moviemaps.org/images/1h8l",
+    "credit": "© Columbia Pictures Industries, Inc. and Bona Film Investment Company",
+    "kind": "frame",
+    "alt": "Bella lowers her head on a spit of pebbles below a steep wooded slope beside Alouette Lake."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1j4d.1csi2g.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/48926465376/",
+    "credit": "Jeff Hitchcock · North Beach",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "A pale gravel beach projects into Alouette Lake below a forested ridge and low clouds.",
+    "note": "The shore curves in from the opposite side in this wider view. Look for the descending ridge on the left."
+  }
+}

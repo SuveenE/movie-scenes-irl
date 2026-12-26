@@ -1,0 +1,48 @@
+{
+  "id": "capernaum-2018-beirut-luna-park",
+  "film": "Capernaum",
+  "year": 2018,
+  "imdb": "tt8267604",
+  "credits": {
+    "cinematography": [
+      "Christopher Aoun"
+    ],
+    "production": [
+      "Mooz Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q51803319",
+      "https://en.wikipedia.org/wiki/Capernaum_(film)"
+    ]
+  },
+  "city": "Beirut",
+  "country": "Lebanon",
+  "place": "Beirut Luna Park",
+  "lat": 33.895176,
+  "lon": 35.469723,
+  "scene": "The Ferris wheel above the sea",
+  "description": "The wheel at Beirut Luna Park rises against the Mediterranean. This is the fairground where Zain meets Rahil.",
+  "analysis": "The horizon runs across the lower part of the wheel. That leaves a clear patch of pale sky behind each of the colored gondolas along the upper rim.",
+  "hint": "Look toward the sea from the public sidewalk on the inland side of Avenue Général de Gaulle. Move along the pavement until the wheel is nearly circular. Shoot wide, placing its hub low in the center and keeping plenty of sky above the rim.",
+  "caution": "Check local conditions before visiting. The camera in the film looks down from higher up. Stay on the sidewalk and accept a lower horizon rather than trying to reach a rooftop.",
+  "ease": 2,
+  "angle": "different",
+  "source": "https://www.imdb.com/title/tt8267604/locations?item=lc2988992",
+  "reference": "https://www.latlong.net/location/capernaum-locations-330",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_r7yipregh4q1/i/2286_r6z9y5_650.jpg",
+    "source": "https://genery.io/title/capernaum-2018",
+    "credit": "Capernaum (2018) · Genery",
+    "kind": "frame",
+    "alt": "The Ferris wheel rises above low roofs with a band of blue sea behind it."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Beyrouth_%289860998136%29.jpg/960px-Beyrouth_%289860998136%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Beyrouth_(9860998136).jpg",
+    "credit": "Maya-Anaïs Yataghène from Paris, France · Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "Beirut Luna Park’s Ferris wheel rises behind a building and palm trees beside the street.",
+    "note": "The street view catches the wheel at an angle. The elevated film view clears the nearby buildings."
+  }
+}

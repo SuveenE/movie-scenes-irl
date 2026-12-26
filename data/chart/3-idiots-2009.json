@@ -1,0 +1,52 @@
+{
+  "id": "3-idiots-2009",
+  "imdb": "tt1187043",
+  "film": "3 Idiots",
+  "year": 2009,
+  "credits": {
+    "cinematography": [
+      "C. K. Muraleedharan"
+    ],
+    "production": [
+      "Vinod Chopra Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/3_Idiots",
+      "https://www.wikidata.org/wiki/Q229633"
+    ]
+  },
+  "place": "Pangong Tso near Lukung",
+  "city": "Lukung",
+  "country": "India",
+  "lat": 33.967281,
+  "lon": 78.421097,
+  "scene": "The reunion at the lake",
+  "description": "Pia and the others find Rancho at Pangong Tso. One figure stands apart from the group on a strip of sand between two stretches of blue water.",
+  "analysis": "The people are tiny against the bare mountain wall, but the pale strip of shore makes every silhouette legible. The open space between the lone figure and the group tells us where to look for movement.",
+  "hint": "From the visitor shore, hold the phone sideways and place the mountain crest near the upper edge. Look for a dry stretch of beach with water behind it. Keep a friend on the left third and a group on the right. Step back to leave their full height small in the frame.",
+  "caution": "The pin marks a lakeside viewpoint. Shorelines vary with water level. Follow local access rules and stay on open, dry ground. Leave vehicles on designated roads.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://movieloci.com/2965-3-Idiots#snapshot-35445",
+  "reference": "https://www.thequint.com/news/webqoof/times-now-3-idiots-shooting-point-chinese-side-pangong-tso-fact-check",
+  "cue": {
+    "time": "02:40:30",
+    "source": "https://movieloci.com/2965-3-Idiots#snapshot-35445"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/1824-3-Idiots/38096-The-Pangong-Lake@thumb.webp",
+    "source": "https://movieloci.com/2965-3-Idiots#snapshot-35445",
+    "credit": "3 Idiots (2009) via Movieloci · DanielSann",
+    "kind": "frame",
+    "alt": "A solitary figure faces a group on the right across a narrow sandbar, with blue water and a wall of bare rock behind them."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Pangongtso_%2837549170%29.jpeg/960px-Pangongtso_%2837549170%29.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pangongtso_(37549170).jpeg",
+    "credit": "Ravi Kumar · Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "alt": "A sandy beach and blue lake under a dark ridge at Pangong Tso.",
+    "note": "The photo identifies this stretch of the lake. The film looks across a narrower sandbar with a different mountain profile."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "malasana-32-2020",
+  "film": "Malasaña 32",
+  "year": 2020,
+  "imdb": "tt10952782",
+  "city": "Madrid",
+  "country": "Spain",
+  "credits": {
+    "cinematography": [
+      "Daniel Sosa Segura"
+    ],
+    "production": [
+      "Mr. Fields and Friends",
+      "Atresmedia Cine",
+      "Warner Bros. Entertainment España",
+      "Bambú Producciones",
+      "Malasaña Movie AIE",
+      "4 CATS Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/32_Malasana_Street"
+    ]
+  },
+  "place": "Edificio Montano",
+  "lat": 40.424919,
+  "lon": -3.710062,
+  "scene": "Two streets meet at number 32",
+  "description": "A narrow balcony faces the camera at the centre of a stone corner, with rows of windows receding on both sides.",
+  "analysis": "The corner looks almost flat because the camera sits level with the upper windows. The identical rows on either side seem to fold back like wings.",
+  "hint": "From the opposite pavement, centre the stack of balconies on the blunt corner. Tilt up just enough to lose the shopfronts, then crop wide so that each side of the building fills half the picture.",
+  "caution": "This is a residential building. Stay on the public sidewalk and avoid photographing occupants. The elevated film viewpoint is unavailable from the street.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/4p0#o4o",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/244o.lzcqu.940.jpg",
+    "source": "https://moviemaps.org/images/244o",
+    "credit": "© Mr. Fields and Friends, Atresmedia Cine, Warner Bros. Entertainment España S.L.U., Bambu Producciones, S.L., Malasaña Movie A.I.E., and 4 Cats Pictures S.L.",
+    "kind": "frame",
+    "alt": "A narrow balcony faces the camera at the centre of a stone corner, with rows of windows receding on both sides."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/27eo.96wz0i.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/52918536233/",
+    "credit": "Jeff Hitchcock · Edificio Montano",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "A street-level view of the corner balconies of Edificio Montano above two narrow streets.",
+    "note": "The photograph looks up from street level. The film looks straight at the balconies from above the ground floor."
+  }
+}

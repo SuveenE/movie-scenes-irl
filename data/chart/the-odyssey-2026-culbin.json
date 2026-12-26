@@ -1,0 +1,50 @@
+{
+  "id": "the-odyssey-2026-culbin",
+  "imdb": "tt33764258",
+  "film": "The Odyssey",
+  "year": 2026,
+  "credits": {
+    "cinematography": [
+      "Hoyte van Hoytema"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Syncopy"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Odyssey_(2026_film)",
+      "https://www.wikidata.org/wiki/Q131547207"
+    ]
+  },
+  "place": "Culbin Forest, Hill 99 Trail",
+  "city": "Forres",
+  "country": "United Kingdom",
+  "lat": 57.64032,
+  "lon": -3.6989,
+  "scene": "A dash through the pines",
+  "description": "Odysseus and his companions flee through the trees. The crew filmed the forest sequence on the Moray coast of Scotland.",
+  "analysis": "A row of running men cuts across the straight trunks. The tallest plumed helmet catches the eye first, then the softer silhouettes in the mist reveal how many people are still behind him.",
+  "hint": "From Wellhill follow the marked Hill 99 Trail. Look for a wide stretch with straight pines on both sides. Turn the phone sideways at waist height and have friends walk briskly toward you in a staggered line. Leave the top half for the trunks.",
+  "caution": "The pin is the Hill 99 viewpoint, a landmark on a public trail. The exact filming patch is undocumented. Stay on marked paths to protect the forest floor and leave room for other visitors.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.moray.gov.uk/business/moray-film-liaison-service/the-odyssey-in-north-east-scotland/",
+  "reference": "https://forestryandland.gov.scot/media/xpyesmfu/fls-routecard-er-culbinwellhill.pdf#page=1",
+  "shot": "https://www.sceen-it.com/sceen/8418/The-Odyssey/Culbin-Forest",
+  "still": {
+    "url": "https://www.sceen-it.com/Service/sceenit/sceen/thumb/112954.jpg/h/200/crop/false/scalebyheight/true/jpg/true/nos/8418_the%20odyssey_culbin%20forest_0.jpg",
+    "source": "https://www.sceen-it.com/sceen/8418/The-Odyssey/Culbin-Forest",
+    "kind": "frame",
+    "credit": "Universal Pictures and Syncopy via SCEEN IT",
+    "alt": "A group of armored men runs toward the camera through tall, straight pine trunks in a light haze."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Culbin_Forest_-_geograph.org.uk_-_7780301.jpg/960px-Culbin_Forest_-_geograph.org.uk_-_7780301.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Culbin_Forest_-_geograph.org.uk_-_7780301.jpg",
+    "credit": "Ralph Greig · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "A straight forest path cuts between two ranks of tall pines at Culbin.",
+    "note": "This path shows the forest and its canopy. The precise clearing seen in the film has yet to be identified."
+  }
+}

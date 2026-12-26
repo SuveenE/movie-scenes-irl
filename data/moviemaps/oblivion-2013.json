@@ -1,0 +1,51 @@
+{
+  "id": "oblivion-2013",
+  "film": "Oblivion",
+  "year": 2013,
+  "imdb": "tt1483013",
+  "city": "Grímsstaðir",
+  "country": "Iceland",
+  "credits": {
+    "cinematography": [
+      "Claudio Miranda"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Relativity Media",
+      "Chernin Entertainment",
+      "Monolith Pictures",
+      "Radical Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oblivion_(2013_film)"
+    ]
+  },
+  "place": "Hrossaborg Crater",
+  "lat": 65.615604,
+  "lon": -16.26186,
+  "reference": "https://www.sceen-it.com/sceen/6612/Oblivion/Hrossaborg-Crater",
+  "scene": "A football stadium in the crater",
+  "description": "An aerial view reveals a broken ring of stadium seating around the floor of a grey crater.",
+  "analysis": "The curve of the terraces follows the curve of the earth so closely that the first straight lines in the rubble change the way we read the entire landscape.",
+  "hint": "For a land-based version, use a designated viewpoint with a clear view into the bowl. Hold the phone horizontally, put the far rim near the top and leave a little of the near slope in the foreground. Crop until the oval fills the width.",
+  "caution": "Use a local guide for access and conditions. Remain on established routes away from loose edges.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://moviemaps.org/movies/l5#3av",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/48g.busntq.940.jpg",
+    "source": "https://moviemaps.org/images/48g",
+    "credit": "© Universal Pictures",
+    "kind": "frame",
+    "alt": "An aerial view reveals a broken ring of stadium seating around the floor of a grey crater."
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1igv.a5l9va.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/48840166987/",
+    "credit": "Jeff Hitchcock · Hrossaborg Crater",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "A broad volcanic depression at Hrossaborg with patches of blue water on its floor.",
+    "note": "The photo shows the natural crater from a lower position. The stadium is an addition in the film."
+  }
+}

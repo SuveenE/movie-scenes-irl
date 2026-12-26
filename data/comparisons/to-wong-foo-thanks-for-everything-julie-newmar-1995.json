@@ -1,0 +1,51 @@
+{
+  "id": "to-wong-foo-thanks-for-everything-julie-newmar-1995",
+  "film": "To Wong Foo, Thanks for Everything! Julie Newmar",
+  "year": 1995,
+  "imdb": "tt0114682",
+  "credits": {
+    "cinematography": [
+      "Steve Mason"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Amblin Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/To_Wong_Foo,_Thanks_for_Everything!_Julie_Newmar"
+    ]
+  },
+  "place": "Loma town centre by St. Luke’s Church",
+  "city": "Loma",
+  "country": "United States",
+  "lat": 41.127923,
+  "lon": -96.942297,
+  "scene": "The strawberry festival",
+  "description": "The crowd in red raises its arms at the festival. A pointed church steeple rises over a dark low building behind them.",
+  "analysis": "The blue gap above the crowd makes the red costumes especially vivid. The little spire gives the wide shot a centre even as the dancers move.",
+  "hint": "Look along the public street until the spire sits just left of the weathered building. Move sideways to bring it above the roofline, then frame friends in red from the waist up against the sky.",
+  "caution": "Work from a safe public spot off the road. Leave church grounds and private buildings undisturbed.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://movieloci.com/6008-To-Wong-Foo-Thanks-for-Everything-Julie-Newmar#snapshot-81871",
+  "cue": {
+    "time": "01:33:34",
+    "source": "https://movieloci.com/6008-To-Wong-Foo-Thanks-for-Everything-Julie-Newmar#snapshot-81871"
+  },
+  "still": {
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3206-To-Wong-Foo--Thanks-for-Everything--Julie-Newmar/89063-Jahodovy-festival-ve-Snydersvillu@thumb.webp",
+    "source": "https://movieloci.com/6008-To-Wong-Foo-Thanks-for-Everything-Julie-Newmar#snapshot-81871",
+    "credit": "To Wong Foo, Thanks for Everything! Julie Newmar (1995) via Movieloci",
+    "kind": "frame",
+    "alt": "The crowd in red raises its arms at the festival. A pointed church steeple rises over a dark low building behind them."
+  },
+  "placeView": {
+    "source": "https://movieloci.com/6008-To-Wong-Foo-Thanks-for-Everything-Julie-Newmar#snapshot-81871",
+    "credit": "PetrJust · Movieloci",
+    "license": "CC BY-NC-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "url": "https://storage.filmovamista.cz/filmovamista-images/img/3206-To-Wong-Foo--Thanks-for-Everything--Julie-Newmar/1556306617-7555@thumb.webp",
+    "alt": "The pale church spire and the long timber building on the street in Loma.",
+    "note": "The photograph separates the spire from the roof. Shift sideways to overlap them as in the frame."
+  }
+}

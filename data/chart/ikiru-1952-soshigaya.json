@@ -1,0 +1,46 @@
+{
+  "id": "ikiru-1952-soshigaya",
+  "film": "Ikiru",
+  "year": 1952,
+  "imdb": "tt0044741",
+  "credits": {
+    "cinematography": [
+      "Asakazu Nakai"
+    ],
+    "production": [
+      "Toho"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q152105",
+      "https://en.wikipedia.org/wiki/Ikiru"
+    ]
+  },
+  "city": "Tokyo",
+  "country": "Japan",
+  "place": "Soshigaya shopping street",
+  "lat": 35.6431,
+  "lon": 139.6096,
+  "scene": "Window shopping with Toyo",
+  "description": "Watanabe and Toyo look into a shop window on their walk through Soshigaya. Film historian Masahiko Takada traced the shops in this sequence to the streets beside Soshigaya-Ōkura Station.",
+  "analysis": "A vertical strip of wood gives each face a separate pane. Watanabe’s hair disappears into shadow, while light from the display catches Toyo’s cheek and collar.",
+  "hint": "Start at the station pin and look along the shopping street for a window with a vertical divider. Ask permission to shoot from inside. Frame two friends shoulder to shoulder outside, one face in each pane. Have them look down at the same object on the right.",
+  "caution": "Ask the shopkeeper first, leave the entrance clear and keep other shoppers out of frame.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://www.conex-eco.co.jp/series/seijou/86041/2/",
+  "reference": "https://soshigaya.com/en/",
+  "still": {
+    "url": "https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/361.jpg?bwg=1547052663",
+    "source": "https://film-grab.com/2016/07/30/ikiru/",
+    "credit": "Ikiru (1952) · FilmGrab",
+    "kind": "frame",
+    "alt": "Watanabe and Toyo look down through separate panes of a shop window."
+  },
+  "placeView": {
+    "url": "https://conex-eco.co.jp/wp-content/uploads/2022/06/seijyo4.jpg",
+    "source": "https://www.conex-eco.co.jp/series/seijou/86041/2/",
+    "credit": "神田亨 · コモレバWEB",
+    "alt": "Small stores and shop signs line a narrow street in Soshigaya.",
+    "note": "The location researcher photographed the street where the two meet. The exact window remains unconfirmed."
+  }
+}

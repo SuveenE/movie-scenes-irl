@@ -1,0 +1,48 @@
+{
+  "id": "hail-caesar-2016",
+  "film": "Hail, Caesar!",
+  "year": 2016,
+  "imdb": "tt0475290",
+  "city": "Agua Dulce",
+  "country": "United States",
+  "credits": {
+    "cinematography": [
+      "Roger Deakins"
+    ],
+    "production": [
+      "Working Title Films",
+      "Mike Zoss Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hail,_Caesar!"
+    ]
+  },
+  "place": "Vasquez Rocks",
+  "lat": 34.482777,
+  "lon": -118.31588,
+  "reference": "https://parks.lacounty.gov/filming-faqs/",
+  "scene": "A cowboy against the rocks",
+  "description": "A cowboy in a pale hat holds a revolver upright beside his face, framed by sunlit boulders.",
+  "analysis": "The shirt, hat and rock are almost the same colour. The dark scarf and the thin shadow of the brim give the face a sharp outline against that pale field.",
+  "hint": "From a level park trail, line up a low ridge behind a friend in a pale hat. Frame from the belt upward, leaving a sliver of sky at each corner. Have them lift an empty hand to the brim on the right of the picture.",
+  "caution": "Use a hat only. Leave weapons and replicas at home and stay on marked trails.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://moviemaps.org/movies/1wp#9as",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1fuz.3elag7.940.jpg",
+    "source": "https://moviemaps.org/images/1fuz",
+    "credit": "© Universal Studios",
+    "kind": "frame",
+    "alt": "A cowboy in a pale hat holds a revolver upright beside his face, framed by sunlit boulders."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Vasquez_Rocks_County_Park.jpg/960px-Vasquez_Rocks_County_Park.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vasquez_Rocks_County_Park.jpg",
+    "credit": "Thomas from USA · Wikimedia Commons",
+    "alt": "Tilted slabs of sandstone rise from a sandy clearing at Vasquez Rocks.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "note": "This is a wider view of the park’s rock formations. The close shot uses a different cluster of boulders."
+  }
+}
