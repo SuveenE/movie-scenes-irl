@@ -94,7 +94,7 @@ export function Guide(props: Selection) {
         <button className="action" onClick={() => capture(true)}>
           {allowCamera ? <Camera /> : <Scan />} {allowCamera ? 'Match the shot' : 'Compare photos'}
         </button>
-        <p className="privacy">{!failed && filmImage(scene) ? 'Use the film image or choose your own.' : 'Choose a film frame to start.'} Your photos stay on this device.</p>
+        <p className="privacy">{!failed && !scene.still?.linkedPreview && filmImage(scene) ? 'Use the film image or choose your own.' : 'Choose a film frame to start.'} Your photos stay on this device.</p>
       </section>
     </div>
     <section className="directions">
@@ -110,7 +110,7 @@ export function Guide(props: Selection) {
     </section>
     <Sources scene={scene} />
     {capturing && <Capture
-      frame={reference} label={filmLabel(scene)}
+      frame={scene.still?.linkedPreview ? undefined : reference} label={filmLabel(scene)}
       film={scene.film} allowCamera={allowCamera} onClose={() => capture(false)}
     />}
   </main>

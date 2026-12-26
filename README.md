@@ -41,10 +41,10 @@ Every entry has a location, a description of the moment, an original reading of 
 
 | Reference | Coverage |
 | --- | --- |
-| Film images | 496 guides identify a **Film frame** through a film archive, screenshot comparison or published shot reference. [4 guides](docs/frame-research.md) show a **Film still** where the exact frame in the release remains uncertain. |
-| Location photos | 96 guides use bundled photos and 404 load photos from their publishers. A few films share a view of the same landmark. The three **Area photo** captions identify broader views. Photos may show a different angle, date or part of the site. |
+| Film images | All 500 guides identify a **Film frame** through an archive, shot comparison or film excerpt. [See the evidence for four recent matches](docs/frame-research.md). One linked YouTube preview is excluded from alignment. |
+| Location photos | 95 guides use bundled photos and 405 load photos from their publishers. A few films share a view of the same landmark. The three **Area photo** captions identify broader views. Photos may show a different angle, date or part of the site. |
 | Timing | 273 guides have a sourced scene cue or frame time. A cue can refer to a sequence, and release cuts can differ. |
-| More comparisons | Every guide links to the image sources. 75 also include a `shot` link, sometimes to a different moment at the same venue. |
+| More comparisons | Every guide links to the image sources. 77 also include a `shot` link, sometimes to a different moment at the same venue. |
 
 The *Tears of Steel* frame at 00:00:40 is bundled under CC BY 3.0. The other 499 film images load over the network from [credited publishers](ATTRIBUTION.md#references-served-by-other-sites). Third-party URLs can change. If a film image fails, use the source link or choose a reference from your device. A failed location photo falls back to a regional map.
 

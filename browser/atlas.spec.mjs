@@ -132,7 +132,7 @@ test('camera shuts down after a capture', async ({page}) => {
 })
 
 test('every mobile guide fits, loads its media, and has a working map link', async ({page}) => {
-  test.setTimeout(90_000)
+  test.setTimeout(Math.max(90_000, catalog.length * 250))
   await page.setViewportSize({ width: 360, height: 800 })
   const errors = []
   page.on('pageerror', e => errors.push(e.message))
@@ -196,8 +196,21 @@ test('frame-only search filters out stills and preserves the selection in the UR
   else if (!entry.photo) await expect(row.locator('img')).toHaveCount(0)
   else await expect(row.locator('img')).toHaveAttribute('src', '/places/' + entry.photo.file)
   await page.getByRole('textbox').fill('The Second Jungle Book')
-  await page.getByText('Show all scenes').click()
+  const expected = catalog.find(s => s.id === 'the-second-jungle-book')
+  await expect(page.getByRole('listitem')).toHaveCount(expected.still?.kind === 'frame' ? 1 : 0)
+  await page.getByLabel('Film frames only').uncheck()
   await expect(page.getByRole('listitem')).toHaveCount(1)
+})
+
+test('a linked preview opens its excerpt and stays out of the camera', async ({page}) => {
+  const entry = catalog.find(s => s.still?.linkedPreview)
+  test.skip(!entry, 'No active excerpt preview')
+  await page.goto('/#scene/' + entry.id)
+  await expect(page.locator('.pair-film[aria-busy=false] a:has(canvas)')).toHaveAttribute('href', entry.still.source)
+  await expect(page.getByText('Slide to compare')).toHaveCount(0)
+  await page.getByText('Match the shot').click()
+  await expect(page.locator('.capture-film')).toHaveCount(0)
+  await expect(page.getByText(/Choose a still you have permission/)).toBeVisible()
 })
 
 test('a published still stays labeled when used for alignment', async ({page}) => {

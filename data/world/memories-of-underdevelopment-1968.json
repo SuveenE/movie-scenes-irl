@@ -2,14 +2,14 @@
   "id": "memories-of-underdevelopment-1968",
   "film": "Memories of Underdevelopment",
   "year": 1968,
-  "place": "Finca Vigía",
+  "place": "FOCSA Building",
   "city": "Havana",
   "country": "Cuba",
-  "lat": 23.0677517,
-  "lon": -82.2963943,
-  "scene": "A visit to Hemingway's house",
-  "description": "Sergio reflects on Ernest Hemingway during a visit to the writer's estate with Elena.",
-  "analysis": "Sergio has to look up to examine the trophy, and our eyes follow his. The height at which the object is displayed gives the absent owner of the house a curious advantage over his visitor.",
+  "lat": 23.142889,
+  "lon": -82.384083,
+  "scene": "Sergio watches Havana",
+  "description": "Alone in his apartment, Sergio lifts a telescope to watch the city from his balcony in Vedado.",
+  "analysis": "The shutter divides the frame just behind Sergio’s nose. His telescope bridges the dark room and the sunlit city, but only the narrow stripes of a neighboring building reach us.",
   "credits": {
     "cinematography": [
       "Ramón F. Suárez"
@@ -23,8 +23,19 @@
       "https://fr.wikipedia.org/wiki/M%C3%A9moires_du_sous-d%C3%A9veloppement"
     ]
   },
-  "source": "https://metatake.net/film/locations/memories-of-underdevelopment-1968",
+  "source": "https://en.wikipedia.org/wiki/FOCSA_Building#Penthouses",
   "imdb": "tt0063291",
-  "metatake": "memories-of-underdevelopment-1968",
-  "hint": "Compare the veranda and window openings with the museum sequence."
+  "hint": "On the public sidewalk across from FOCSA, put your subject in profile on the left. Use a rolled sheet of paper as a telescope and angle it slightly down across the horizontal window bands on the right.",
+  "caution": "The movie was filmed in a private apartment. Stay on the public sidewalk and keep residents and their windows out of close-up.",
+  "reference": "https://www.ethesis.net/alea/alea_bijlagen.htm",
+  "shot": "https://www.criterion.com/films/29220-memories-of-underdevelopment",
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Cuba%2C_Havana._FOCSA._-_panoramio.jpg/960px-Cuba%2C_Havana._FOCSA._-_panoramio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cuba,_Havana._FOCSA._-_panoramio.jpg",
+    "credit": "Alexander Berezhnoy · Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "alt": "The two wings of Havana’s FOCSA Building rise behind a small tower seen from the sidewalk.",
+    "note": "This street view shows the building where the balcony scene was filmed. The camera in the film looked outward from an apartment."
+  }
 }
