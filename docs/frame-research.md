@@ -7,7 +7,7 @@ The times here are offsets in linked excerpts. We have no verified feature timin
 | [A Real Pain](https://4filming.com/a-real-pain-filming-locations-2024/) | In the [Warsaw excerpt at 1:00](https://www.youtube.com/watch?v=GmL7FbJ1p1w&t=60s), Benji crouches in the gap between the bronze figures. His red shirt and pose match the location article. | Photograph from the square. Keep off the monument. |
 | [Memories of Underdevelopment](https://trailersfromhell.com/cinesavant/memories-of-underdevelopment/) | The Blu-ray review and [Criterion gallery, image 4](https://www.criterion.com/films/29220-memories-of-underdevelopment) show the telescope against the shutter catch and striped building. | We replaced the museum image with the balcony sequence. The location view shows the outside of the [FOCSA Building](https://en.wikipedia.org/wiki/FOCSA_Building#Penthouses). |
 | [PK](https://filmoffice.visitbruges.be/en/filmed/productions/pk) | At [1:30 in Chaar Kadam](https://www.youtube.com/watch?v=WKbwopSXLWU&t=90s), Jaggu stands between two fluted posts. Her blue bicycle is to her left. | The Bruges film office crops the sides of the shot. |
-| [The Second Jungle Book](https://www.youtube.com/watch?v=pAkPxkTLSTg&t=97s) | At 1:37 in the scene excerpt, Karait looks up between two branches. The chain and reflected light at the fork match the preview supplied by YouTube. | The preview links to the excerpt. It is excluded from the slider and camera. The [reserve](https://srilankafoundation.org/newsfeed/on-the-trail-of-sri-lankas-famous-film-locations/) is a regional reference. We have no exact tree location. |
+| [The Second Jungle Book](https://www.youtube.com/watch?v=pAkPxkTLSTg&t=97s) | At 1:37 in the scene excerpt, Karait looks up between two branches. The chain and reflected light at the fork match the preview supplied by YouTube. | The preview links to the excerpt. It is excluded from the camera. The [reserve](https://srilankafoundation.org/newsfeed/on-the-trail-of-sri-lankas-famous-film-locations/) is a regional reference. We have no exact tree location. |
 
 ## How to close a gap
 
@@ -21,6 +21,16 @@ The times here are offsets in linked excerpts. We have no verified feature timin
 The first 500 covered 70 of the titles in the [December 17, 2026 chart snapshot](https://movies.rankhistory.fyi/250/history/2026/12/17). The next 500 added 38 distinct matches. The snapshot is a historical third-party record of the IMDb Top 250. We used it to prioritize research. The site has no live ranking feed.
 
 For each candidate we needed a published shot, evidence connecting it to a real location, a separate photograph of the place, and sources for the filmmakers. A film can qualify with an approximate viewpoint if the guide explains the limitation. For example, [Memento](../data/extstreet/memento-2000.json) uses a nearby street photograph, and [Return of the Jedi](../data/moviemaps/star-wars-episode-vi-return-of-the-jedi-1983.json) explains how a forest background was combined with the riders.
+
+## Reviewing the remaining 142
+
+We reviewed the other 142 titles in the same December 17 snapshot and added 89 distinct films. The resulting 197 of 250 count uses IMDb IDs. Additional poses for [La La Land](../data/reshoots/la-la-land-cathys-corner.json), [Roman Holiday](../data/reshoots/roman-holiday-mouth-of-truth.json), [Breakfast at Tiffany’s](../data/reshoots/breakfast-at-tiffanys-fifth-avenue.json) and [The Sound of Music](../data/reshoots/the-sound-of-music-mirabell-steps.json) each add a scene to an existing film.
+
+Of the 53 unresolved entries, 29 are animated works or compilations without a confirmed photographed site for a particular frame. The other 24 need stronger evidence for the release, the venue or the image pair. In *Memories of Murder*, for example, a photo several kilometers down the railway would miss the shape of the tunnel. In *Hotel Rwanda*, a photo of the actual hotel would misidentify the building used during production.
+
+The guides distinguish between a landmark, a wider district and a former set. [Tokyo Story](../data/on-film/tokyo-story-1953.json) identifies the temple in Onomichi. [The General](../data/on-film/the-general-1926.json) uses a historical marker near a destroyed trestle and a view of the river. [The Wizard of Oz](../data/on-film/the-wizard-of-oz-1939.json) shows the studio entrance and gives a tabletop exercise. A studio pin identifies a production site and grants no access.
+
+For each addition, check the credited page against the released scene, inspect the image and location photo together, verify the source of the location and ensure that the photo carries terms and attribution. A successful image request only verifies delivery.
 
 To compare an updated shortlist, put one IMDb title ID per line in a local text file you have the right to use. A list of 250 distinct IDs gives a denominator of 250. Keep the file outside version control.
 
