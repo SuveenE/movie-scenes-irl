@@ -35,7 +35,9 @@
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Grauman%27s_Chinese_Theatre%2C_by_Carol_Highsmith_fixed_%26_straightened.jpg/960px-Grauman%27s_Chinese_Theatre%2C_by_Carol_Highsmith_fixed_%26_straightened.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Grauman%27s_Chinese_Theatre,_by_Carol_Highsmith_fixed_%26_straightened.jpg",
     "credit": "Carol M. Highsmith · Public domain",
-    "alt": "Grauman's Chinese Theatre in United States."
+    "alt": "Grauman's Chinese Theatre in United States.",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
   "imdb": "tt1300854"
 }

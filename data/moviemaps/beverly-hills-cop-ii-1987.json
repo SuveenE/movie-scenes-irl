@@ -33,12 +33,12 @@
     "source": "https://moviemaps.org/images/1iht"
   },
   "placeView": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Beverly_Hills_City_Hall%2C_LA%2C_CA%2C_jjron_21.03.2012.jpg/960px-Beverly_Hills_City_Hall%2C_LA%2C_CA%2C_jjron_21.03.2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Beverly_Hills_City_Hall,_LA,_CA,_jjron_21.03.2012.jpg",
-    "credit": "jjron · GFDL 1.2",
-    "alt": "Beverly Hills City Hall in United States.",
-    "license": "GFDL 1.2",
-    "licenseUrl": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+    "credit": "Carol M. Highsmith · Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Highsmithbeverlyhillscityhall.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Highsmithbeverlyhillscityhall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Beverly Hills City Hall in California.",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
   "imdb": "tt0092644"
 }

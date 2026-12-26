@@ -35,4 +35,17 @@ We use a single relevant image for criticism, study and comparison. Film images 
 
 Some images carry explicit licenses. For others, our rationale is limited use for commentary and teaching where the applicable law allows it. Whether a particular use qualifies depends on the work, purpose, amount, market effect and jurisdiction. Free access, attribution, a small image and a removal policy do not settle that question. See the [U.S. Copyright Office’s overview of fair use](https://www.copyright.gov/fair-use/more-info.html). Assess each use in its intended jurisdiction before publishing or reusing material.
 
+For a Singapore publication, review the [fair use factors in section 191](https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr191-) and the [acknowledgement requirement for criticism or review in section 192(2)](https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr192-). Check the law where you make the guide available. A permitted use of a film does not resolve the terms for its host or for a separate location photograph.
+
+## Audit a release
+
+Run `npm run rights` for a summary or `npm run --silent rights -- --json` for an inventory with one row per film and location image. The report lists source pages, credits, delivery method and any recorded terms. It omits withheld references and direct image addresses.
+
+- **Terms linked** means the record links to terms or a public domain designation. Check the scope, author, license version, required notices, modifications and restrictions. A site-wide license may cover only some contributions.
+- **Commentary review** identifies a film reference without a recorded image license. Assess the specific analysis and the proposed display, including any alignment tool.
+- **Photo review** includes references without explicit terms and incomplete license notices such as CC BY without a version. Obtain a usable grant, document another applicable basis or replace or withhold the photograph before publication.
+- **Withheld** and **missing** identify blocked references and incomplete comparisons respectively. A missing image makes the report command fail.
+
+A successful report measures coverage. It grants no permission. Check source availability with `npm run check:pairs` separately. While the repository is private, the issue form is limited to people with access. Make the reporting channel reachable to your audience before launching a public site.
+
 Maintainers can follow the [removal procedure](CONTRIBUTING.md#handle-a-rights-report).
