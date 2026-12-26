@@ -1,0 +1,47 @@
+{
+  "id": "dangal-2016",
+  "film": "Dangal",
+  "year": 2016,
+  "imdb": "tt5074352",
+  "credits": {
+    "cinematography": [
+      "Satyajit Pande (Setu)"
+    ],
+    "production": [
+      "Aamir Khan Productions",
+      "Walt Disney Pictures India"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dangal_(2016_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Ludhiana district",
+  "place": "Phogat family courtyard in the film",
+  "lat": 30.900965,
+  "lon": 75.857277,
+  "scene": "A pile of clothes by the stairs",
+  "description": "Mahavir examines a garment as his nephew waits beside the stairs. A house in Punjab stands in for the Phogats’ home in Haryana.",
+  "analysis": "The steps climb behind the standing figure. The cloth stretched out at arm’s length fills the gap between him and the seated Mahavir, keeping both faces in view.",
+  "hint": "Use your own courtyard or a space you have permission to use. Put a low seat on the left and steps on the right. Have one friend hold a shirt up towards another carrying folded clothes. Shoot from the seated person’s eye level.",
+  "caution": "This is a private residence. The pin marks Ludhiana city for regional context. Recreate the scene elsewhere and do not seek out the family home.",
+  "ease": 1,
+  "filesOnly": true,
+  "angle": "context",
+  "source": "https://timesofindia.indiatimes.com/city/chandigarh/Dangal-village-packs-a-punch/articleshow/56443531.cms",
+  "reference": "https://indianexpress.com/article/entertainment/bollywood/ludhiana-gets-ready-for-aamir-khans-dangal/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_chwwt0a6zcw5/i/1348_nc2u1y_650.jpg",
+    "source": "https://genery.io/title/dangal-2016",
+    "credit": "Dangal (2016) · Genery",
+    "kind": "frame",
+    "alt": "Mahavir sits on a woven cot holding up a garment. His nephew stands by the concrete stairs with an armful of clothes."
+  },
+  "placeView": {
+    "url": "https://static.toiimg.com/thumb/msid-56443488%2Cimgsize-432175%2Cwidth-400%2Cheight-225%2Cresizemode-72/56443488.jpg",
+    "source": "https://timesofindia.indiatimes.com/city/chandigarh/Dangal-village-packs-a-punch/articleshow/56443531.cms",
+    "credit": "The Times of India · Dangal village packs a punch",
+    "alt": "The owner and two companions sit on woven cots in the sunlit courtyard of the film house.",
+    "note": "The article identifies the courtyard and describes the stairs and wash area. The photograph faces another wall. The production changed the paint and doors."
+  }
+}

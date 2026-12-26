@@ -1,0 +1,48 @@
+{
+  "id": "a-separation-2011",
+  "film": "A Separation",
+  "year": 2011,
+  "imdb": "tt1832382",
+  "credits": {
+    "cinematography": [
+      "Mahmoud Kalari"
+    ],
+    "production": [
+      "Asghar Farhadi Production"
+    ],
+    "sources": [
+      "https://iffartfilm.com/wp-content/uploads/2016/05/AFF_2011_Katalog.pdf#page=101",
+      "https://www.sonyclassics.com/aseparation/aseparation_presskit.pdf"
+    ]
+  },
+  "city": "Tehran",
+  "country": "Iran",
+  "place": "Shoemakers’ row, Tehran Grand Bazaar",
+  "lat": 35.677233,
+  "lon": 51.4199,
+  "scene": "Simin and Azam in the workshop",
+  "description": "Simin and Azam sit opposite each other in a shoemaker’s workshop. They turn in the same direction as the conversation with Hojjat grows tense.",
+  "analysis": "A row of fluorescent tubes funnels the eye towards the workbench at the back. The women turn away from that vanishing point in unison, directing our attention to someone outside the frame.",
+  "hint": "Use a quiet space with a receding row of lights. Seat two friends on either side of the centre line. Back up until you see the work surface behind them, then ask both to look past your left shoulder.",
+  "caution": "The pin marks the public entrance to the bazaar. The exact workshop is unconfirmed. Stay out of work areas and ask before photographing people or shops.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://assets.scriptslug.com/live/pdf/scripts/a-separation-2011.pdf#page=125",
+  "reference": "https://www.sonyclassics.com/aseparation/aseparation_presskit.pdf#page=3",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_dny5n5tbimga/i/6051_gw99jq_650.jpg",
+    "source": "https://genery.io/title/a-separation-2011",
+    "credit": "A Separation (2011) · Genery",
+    "kind": "frame",
+    "alt": "Two women sit facing one another beneath rows of fluorescent tubes, both looking towards the left."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Bazarbozorg.jpg/960px-Bazarbozorg.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bazarbozorg.jpg",
+    "credit": "Marymhni · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Shoppers pass beneath the blue and gold tilework of the pointed arch on the way into Tehran Grand Bazaar.",
+    "note": "The screenplay places the conversation in the shoemakers’ section of the bazaar. This photo shows the entrance to that section. The exact filming site of the workshop scene remains unconfirmed."
+  }
+}

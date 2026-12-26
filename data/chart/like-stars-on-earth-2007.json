@@ -1,0 +1,47 @@
+{
+  "id": "like-stars-on-earth-2007",
+  "film": "Like Stars on Earth",
+  "year": 2007,
+  "imdb": "tt0986264",
+  "credits": {
+    "cinematography": [
+      "Satyajit Pande"
+    ],
+    "production": [
+      "Aamir Khan Productions",
+      "PVR Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Taare_Zameen_Par"
+    ]
+  },
+  "country": "India",
+  "city": "Panchgani",
+  "place": "New Era High School amphitheatre",
+  "lat": 17.925,
+  "lon": 73.8,
+  "scene": "Facing the crowd at the art competition",
+  "description": "In the final painting competition of Taare Zameen Par, the camera looks over the judges’ table at the rows of pupils facing them.",
+  "analysis": "The three ornate chair backs fill the lower edge. An empty chair on the right points to the man standing in front of it, easy to find against hundreds of small faces.",
+  "hint": "Use a public amphitheatre elsewhere. Arrange three chairs along a table facing the tiers, with two friends seated and one standing beyond the right chair. Shoot horizontally from behind the middle chair. Line its back up with the central aisle.",
+  "caution": "This is an active boarding school. The pin marks Panchgani town only. Recreate the shot off campus with consenting friends and keep pupils out of your photos.",
+  "ease": 1,
+  "filesOnly": true,
+  "angle": "different",
+  "source": "https://www.republicworld.com/entertainment/bollywood/taare-zameen-par-shooting-location-know-where-the-2007-award-winning-film-was-shot",
+  "reference": "https://placesnearpune.com/2013/05/taare-zameen-par-new-era-school-panchgani/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_h0rsb5bdm2a2/i/8781_cndpiu_650.jpg",
+    "source": "https://genery.io/title/like-stars-on-earth-2007",
+    "credit": "Like Stars on Earth (2007) · Genery",
+    "kind": "frame",
+    "alt": "Three wooden chairs in the foreground face a full open-air amphitheatre. A man in a grey jacket stands on the right."
+  },
+  "placeView": {
+    "url": "https://placesnearpune.com/images/new_era_school_panchgani_taare_zameen_par.jpg",
+    "source": "https://placesnearpune.com/2013/05/taare-zameen-par-new-era-school-panchgani/",
+    "credit": "Rajaram Sethuraman · Places near Pune and Mumbai",
+    "alt": "Rows of empty pale steps descend towards the stage of the New Era High School amphitheatre.",
+    "note": "The photograph looks down at the stage. The movie looks back towards the seats from behind the judges."
+  }
+}

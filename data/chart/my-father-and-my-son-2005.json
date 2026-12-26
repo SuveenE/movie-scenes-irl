@@ -1,0 +1,46 @@
+{
+  "id": "my-father-and-my-son-2005",
+  "film": "My Father and My Son",
+  "year": 2005,
+  "imdb": "tt0476735",
+  "credits": {
+    "cinematography": [
+      "Rıdvan Ülgen"
+    ],
+    "production": [
+      "Avşar Film"
+    ],
+    "sources": [
+      "https://kurumsal.avsarfilm.com.tr/yapimlarimiz/babam-ve-oglum",
+      "https://en.wikipedia.org/wiki/My_Father_and_My_Son"
+    ]
+  },
+  "city": "Ayvalık",
+  "country": "Turkey",
+  "place": "Sural Çiftliği, Altınova",
+  "lat": 39.24595,
+  "lon": 26.76136,
+  "scene": "An umbrella in the farm courtyard",
+  "description": "Two people huddle under a dark umbrella on their way across the rain-soaked courtyard of the family farm in Babam ve Oğlum.",
+  "analysis": "The sapling on the left and the umbrella on the right make a pair of dark shapes against the pale walls. Between them, the corner of the stone house points directly at the camera.",
+  "hint": "From the guest area of the courtyard, face a corner of the two-storey stone house. Keep a tree on the left and put your camera near waist height. Have two friends walk away together under one umbrella, just right of centre. Leave room for the ground beneath their feet.",
+  "caution": "This is a working farm with guest accommodation and a breakfast terrace. Arrange a visit first and ask which courtyard areas are open for photography.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://suralciftligi.com/filmler/",
+  "reference": "https://suralciftligi.com/iletisim/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_fev5oi608lvt/i/6476_ihongx_650.jpg",
+    "source": "https://genery.io/title/my-father-and-my-son-2005",
+    "credit": "My Father and My Son (2005) · Genery",
+    "kind": "frame",
+    "alt": "Two figures sharing an umbrella cross wet paving between a small tree and a stone farmhouse."
+  },
+  "placeView": {
+    "url": "https://suralciftligi.com/wp-content/uploads/2026/12/sural-ciftligi-tas-evler-1024x682.webp",
+    "source": "https://suralciftligi.com/galeri/",
+    "credit": "Sural Çiftliği · Farm gallery, Ayvalık",
+    "alt": "An elevated view over the red roofs and terraces of Sural Çiftliği towards its stone house.",
+    "note": "The farm’s photo looks down over the terraces. The film looks up from the courtyard, and the buildings have changed since filming."
+  }
+}
