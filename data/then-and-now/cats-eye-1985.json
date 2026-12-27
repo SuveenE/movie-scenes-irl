@@ -1,0 +1,47 @@
+{
+  "id": "cats-eye-1985",
+  "film": "Cat's Eye",
+  "year": 1985,
+  "imdb": "tt0088889",
+  "city": "Wilmington",
+  "country": "United States",
+  "place": "15 South Water Street",
+  "lat": 34.234702,
+  "lon": -77.949591,
+  "scene": "The truck by the loading door",
+  "description": "A truck stands outside a recessed shop entrance beside a streetlight.",
+  "hint": "Stay on the sidewalk and place the lamppost along the left third with the recess in the center.",
+  "analysis": "The post divides the shadowed entrance from the brighter brick paving.",
+  "source": "https://www.thennowmovielocations.com/2015/07/cats-eye.html",
+  "credits": {
+    "cinematography": [
+      "Jack Cardiff"
+    ],
+    "production": [
+      "De Laurentiis Entertainment Group"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cat's_Eye_(1985_film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaKJkx6MYLCue5gG4_0mTjwdwIqK2Umh6HuNaCirH0zNk7w3Aoxvm7sqA702oAnfFGGdKJXNqArFyy_xQBnhc_1zhSWr_b1-1Uh94nG17gOGjP8JYkjPx0co2wMLjmbCL144k1Ki65khEI/s640/CatsEye8.JPG",
+    "source": "https://www.thennowmovielocations.com/2015/07/cats-eye.html",
+    "screenRatio": 1.96809,
+    "screenPosition": "top",
+    "alt": "A truck stands outside a recessed shop entrance beside a streetlight.",
+    "credit": "Cat's Eye (1985) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaKJkx6MYLCue5gG4_0mTjwdwIqK2Umh6HuNaCirH0zNk7w3Aoxvm7sqA702oAnfFGGdKJXNqArFyy_xQBnhc_1zhSWr_b1-1Uh94nG17gOGjP8JYkjPx0co2wMLjmbCL144k1Ki65khEI/s640/CatsEye8.JPG",
+    "source": "https://www.thennowmovielocations.com/2015/07/cats-eye.html",
+    "screenRatio": 1.96809,
+    "screenPosition": "bottom",
+    "alt": "A lamppost and bench near the recessed frontage on a brick street.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The parked truck is absent and street furniture has changed."
+  }
+}

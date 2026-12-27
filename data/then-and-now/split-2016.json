@@ -1,0 +1,49 @@
+{
+  "id": "split-2016",
+  "film": "Split",
+  "year": 2016,
+  "imdb": "tt4972582",
+  "city": "King of Prussia",
+  "country": "United States",
+  "place": "King of Prussia mall, south parking deck",
+  "lat": 40.085496,
+  "lon": -75.393432,
+  "scene": "Between parked cars",
+  "description": "A girl walks away from the camera between two parked vehicles on the rooftop deck.",
+  "hint": "Face southwest from a pedestrian area and frame a companion from behind with the mall on the right.",
+  "analysis": "Car roofs almost touch the horizon, closing off the open space ahead.",
+  "source": "https://www.thennowmovielocations.com/2020/09/split.html",
+  "credits": {
+    "cinematography": [
+      "Mike Gioulakis"
+    ],
+    "production": [
+      "Blinding Edge Pictures",
+      "Blumhouse Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Split_(2016_American_film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcUl3JiYlrs4O45li9sUTnn9_zWLhJferavycWi5MrULomay48ICrH0w8O0-ZF7AonLdA-3P6Y5gstKLGsEyhvUkKOUHGmaiFC3HKDkhPfwRwuSQqDVfvpDc1jZhLbh3_RAvjxbSwlULQ/s640/Split3.png",
+    "source": "https://www.thennowmovielocations.com/2020/09/split.html",
+    "screenRatio": 2.16949,
+    "screenPosition": "top",
+    "alt": "A girl walks away from the camera between two parked vehicles on the rooftop deck.",
+    "credit": "Split (2016) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcUl3JiYlrs4O45li9sUTnn9_zWLhJferavycWi5MrULomay48ICrH0w8O0-ZF7AonLdA-3P6Y5gstKLGsEyhvUkKOUHGmaiFC3HKDkhPfwRwuSQqDVfvpDc1jZhLbh3_RAvjxbSwlULQ/s640/Split3.png",
+    "source": "https://www.thennowmovielocations.com/2020/09/split.html",
+    "screenRatio": 2.16949,
+    "screenPosition": "bottom",
+    "alt": "The upper deck with the mall along the right edge.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The location view shows the same deck without the line of cars."
+  },
+  "caution": "Stay clear of traffic and follow mall photography rules."
+}

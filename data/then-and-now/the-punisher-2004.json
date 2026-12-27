@@ -1,0 +1,51 @@
+{
+  "id": "the-punisher-2004",
+  "film": "The Punisher",
+  "year": 2004,
+  "imdb": "tt0330793",
+  "city": "Tampa",
+  "country": "United States",
+  "place": "428 West Kennedy Boulevard",
+  "lat": 27.945274,
+  "lon": -82.464473,
+  "scene": "Livia at the theater",
+  "description": "An illuminated theater canopy stands above a line of people seen through a car window.",
+  "hint": "From the sidewalk across the street, place the projecting corner of the marquee slightly right of center.",
+  "analysis": "The dark windshield edge forms a second frame around the lit entrance.",
+  "source": "https://www.thennowmovielocations.com/2015/07/the-punisher-2004.html",
+  "credits": {
+    "cinematography": [
+      "Conrad W. Hall"
+    ],
+    "production": [
+      "Marvel Enterprises",
+      "Valhalla Motion Pictures",
+      "Film & Entertainment VIP Medienfonds 2 GMBH & Co. KG",
+      "Film & Entertainment VIP Medienfonds 3 GMBH & Co. KG",
+      "Artisan Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Punisher_(2004_film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZuhqm2wMVlRbDt3DYJnInRca5BkzImYI76Bf4Qo01UGwO9jgODyiHfawNIPZOKn9x7U8q27O0GV7oVOL4BW3jgM5T3GLI_pFFxwygx-dcMF9t1gVPDFquryNPiRQoK1k0Dafjd0t176pC/s640/Punisher10.JPG",
+    "source": "https://www.thennowmovielocations.com/2015/07/the-punisher-2004.html",
+    "screenRatio": 1.96809,
+    "screenPosition": "top",
+    "alt": "An illuminated theater canopy stands above a line of people seen through a car window.",
+    "credit": "The Punisher (2004) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZuhqm2wMVlRbDt3DYJnInRca5BkzImYI76Bf4Qo01UGwO9jgODyiHfawNIPZOKn9x7U8q27O0GV7oVOL4BW3jgM5T3GLI_pFFxwygx-dcMF9t1gVPDFquryNPiRQoK1k0Dafjd0t176pC/s640/Punisher10.JPG",
+    "source": "https://www.thennowmovielocations.com/2015/07/the-punisher-2004.html",
+    "screenRatio": 1.96809,
+    "screenPosition": "bottom",
+    "alt": "Pale marquee and storefront flanked by brick walls.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The daylight view shows different signage."
+  }
+}

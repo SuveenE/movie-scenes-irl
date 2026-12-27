@@ -1,0 +1,49 @@
+{
+  "id": "the-craft-1996",
+  "film": "The Craft",
+  "year": 1996,
+  "imdb": "tt0115963",
+  "city": "Malibu",
+  "country": "United States",
+  "place": "Sequit Point, Leo Carrillo State Park",
+  "lat": 34.04323,
+  "lon": -118.937,
+  "scene": "The circle on the beach",
+  "description": "Four figures raise their arms against jagged rocks on the beach.",
+  "hint": "From an open stretch of dry sand, frame companions with their arms up and the rock to their right.",
+  "analysis": "Raised arms echo the points of the rocks rising behind the group.",
+  "source": "https://www.thennowmovielocations.com/2022/01/the-craft.html",
+  "credits": {
+    "cinematography": [
+      "Alexander Gruszynski"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Red Wagon Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Craft_(film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/a/AVvXsEi3Yr6GzVMjcvd4No6fzVYBaBy92AzZYsOIULCKMUEMvne_Kmbh7xnyjYM3vw07vyaezAhCPiwUk11Qr_bA78OtTn9qduStqsrVbvj3evbYkoaBvS9ttWbZXNwG3-6cMJ7ji1yIAmn4Fd13Vsm7ECwvBFMRpjQrIb5fzPJNj_ID1gPn2FOHAZWWyZdC=w578-h640",
+    "source": "https://www.thennowmovielocations.com/2022/01/the-craft.html",
+    "screenRatio": 1.80908,
+    "screenPosition": "top",
+    "alt": "Four figures raise their arms against jagged rocks on the beach.",
+    "credit": "The Craft (1996) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/a/AVvXsEi3Yr6GzVMjcvd4No6fzVYBaBy92AzZYsOIULCKMUEMvne_Kmbh7xnyjYM3vw07vyaezAhCPiwUk11Qr_bA78OtTn9qduStqsrVbvj3evbYkoaBvS9ttWbZXNwG3-6cMJ7ji1yIAmn4Fd13Vsm7ECwvBFMRpjQrIb5fzPJNj_ID1gPn2FOHAZWWyZdC=w578-h640",
+    "source": "https://www.thennowmovielocations.com/2022/01/the-craft.html",
+    "screenRatio": 1.80908,
+    "screenPosition": "bottom",
+    "alt": "Water between the point and an offshore rock at higher tide.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The beach is narrower at the tide shown in the comparison."
+  },
+  "caution": "Respect coastal closures and stay well away from surf."
+}

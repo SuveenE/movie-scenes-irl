@@ -1,0 +1,48 @@
+{
+  "id": "white-men-cant-jump-1992",
+  "film": "White Men Can't Jump",
+  "year": 1992,
+  "imdb": "tt0105812",
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "5274 Washington Boulevard",
+  "lat": 34.040806,
+  "lon": -118.356859,
+  "scene": "The motel pediment",
+  "description": "Large red letters sit on the triangular roof above a driveway.",
+  "hint": "Stay on the sidewalk and angle upward so both slopes meet just below the top edge.",
+  "analysis": "The tight crop makes the motel lettering span nearly the entire image.",
+  "source": "https://www.thennowmovielocations.com/2023/04/white-men-cant-jump.html",
+  "credits": {
+    "cinematography": [
+      "Russell Boyd"
+    ],
+    "production": [
+      "20th Century Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q686168",
+      "https://en.wikipedia.org/wiki/White_Men_Can't_Jump"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibpVPAlubrWmDH41Z9h_6YZlJxzFRYAsBdCY2NXSMLBAM2gyP6pFgS8cznQ3vcAX_rcLlbdMP22HbRmlf13hBH7GxbEGkWc2K84jrc_kUhrVCxpEorwx-K430eyPVKjw5bzKWOQtvmkmHrLVtKJc0NMfh-48nmgh6e5uSb-Iuc99rxbF79_FNLtIhP/w592-h640/WhiteMCJump4.png",
+    "source": "https://www.thennowmovielocations.com/2023/04/white-men-cant-jump.html",
+    "screenRatio": 1.8529,
+    "screenPosition": "top",
+    "alt": "Large red letters sit on the triangular roof above a driveway.",
+    "credit": "White Men Can't Jump (1992) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibpVPAlubrWmDH41Z9h_6YZlJxzFRYAsBdCY2NXSMLBAM2gyP6pFgS8cznQ3vcAX_rcLlbdMP22HbRmlf13hBH7GxbEGkWc2K84jrc_kUhrVCxpEorwx-K430eyPVKjw5bzKWOQtvmkmHrLVtKJc0NMfh-48nmgh6e5uSb-Iuc99rxbF79_FNLtIhP/w592-h640/WhiteMCJump4.png",
+    "source": "https://www.thennowmovielocations.com/2023/04/white-men-cant-jump.html",
+    "screenRatio": 1.8529,
+    "screenPosition": "bottom",
+    "alt": "A circular vent near the peak of a pale triangular facade.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The motel name has changed since filming."
+  }
+}

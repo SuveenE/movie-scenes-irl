@@ -1,0 +1,49 @@
+{
+  "id": "the-curse-of-la-llorona-2019",
+  "film": "The Curse of La Llorona",
+  "year": 2019,
+  "imdb": "tt4913966",
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "South Van Ness Avenue by St. Brendan Catholic Church",
+  "lat": 34.068723,
+  "lon": -118.315082,
+  "scene": "A conversation at the curb",
+  "description": "A priest and a woman face the camera beside parked cars and trees.",
+  "hint": "On a public sidewalk, stand two companions shoulder to shoulder with the hedge behind them.",
+  "analysis": "The out-of-focus row of cars keeps the two faces prominent.",
+  "source": "https://www.thennowmovielocations.com/2022/04/the-curse-of-la-llorona.html",
+  "credits": {
+    "cinematography": [
+      "Michael Burgess"
+    ],
+    "production": [
+      "New Line Cinema",
+      "Atomic Monster",
+      "Emile Gladstone Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Curse_of_La_Llorona"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglTLueRsdTSMqwSxxbMlb3PP5poJfGVAihMwnu-rpCeE5SgbGWE431vXeQ-UVYgIDbrJxFbx1ZkMQ4vbrDbdxNpnT32jJ7e2zANv7YGuIrswXD4bhyNw_Wd0_CEsfA9TzqzoqP_R_cuYpSR5jlFFTvtVq7sFe1JteTD7rQf3Z_hYIwk2NjKSqS13Y7/w640-h590/CurseofLaLlorona2.png",
+    "source": "https://www.thennowmovielocations.com/2022/04/the-curse-of-la-llorona.html",
+    "screenRatio": 2.1661,
+    "screenPosition": "top",
+    "alt": "A priest and a woman face the camera beside parked cars and trees.",
+    "credit": "The Curse of La Llorona (2019) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglTLueRsdTSMqwSxxbMlb3PP5poJfGVAihMwnu-rpCeE5SgbGWE431vXeQ-UVYgIDbrJxFbx1ZkMQ4vbrDbdxNpnT32jJ7e2zANv7YGuIrswXD4bhyNw_Wd0_CEsfA9TzqzoqP_R_cuYpSR5jlFFTvtVq7sFe1JteTD7rQf3Z_hYIwk2NjKSqS13Y7/w640-h590/CurseofLaLlorona2.png",
+    "source": "https://www.thennowmovielocations.com/2022/04/the-curse-of-la-llorona.html",
+    "screenRatio": 2.1661,
+    "screenPosition": "bottom",
+    "alt": "The opposite side of the street with trees, a clipped hedge and parked cars.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The camera faces away from the church across the street."
+  }
+}

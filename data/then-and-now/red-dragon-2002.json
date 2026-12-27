@@ -1,0 +1,49 @@
+{
+  "id": "red-dragon-2002",
+  "film": "Red Dragon",
+  "year": 2002,
+  "imdb": "tt0289765",
+  "city": "Pasadena",
+  "country": "United States",
+  "place": "Pasadena Central Library",
+  "lat": 34.149584,
+  "lon": -118.144553,
+  "scene": "The note between the lamps",
+  "description": "A man reads a slip of paper between glowing lamps in a tall reading room.",
+  "hint": "For a substitute, photograph a reader standing between two shaded lamps at the end of a long table.",
+  "analysis": "The nearest lamps light the paper from both sides, separating the reader from the dark shelves.",
+  "source": "https://www.thennowmovielocations.com/2019/10/red-dragon.html",
+  "credits": {
+    "cinematography": [
+      "Dante Spinotti"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer",
+      "Dino De Laurentiis Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Red_Dragon_(2002_film)"
+    ]
+  },
+  "ease": 2,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilDMMONTnPy-_482R2yNNTUJVgAFmnATsXSsJo6VQxAoPmtDMPTu2SVJqmfCQqcTIc45_Ei5PhQFoomMMcpI92amprYrYpnVBm0_xv0CNeBQW4FE_KHfpYa2axp1riBMzeJXmtNVxrXm0/s640/RedDragon7.png",
+    "source": "https://www.thennowmovielocations.com/2019/10/red-dragon.html",
+    "screenRatio": 2.04473,
+    "screenPosition": "top",
+    "alt": "A man reads a slip of paper between glowing lamps in a tall reading room.",
+    "credit": "Red Dragon (2002) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilDMMONTnPy-_482R2yNNTUJVgAFmnATsXSsJo6VQxAoPmtDMPTu2SVJqmfCQqcTIc45_Ei5PhQFoomMMcpI92amprYrYpnVBm0_xv0CNeBQW4FE_KHfpYa2axp1riBMzeJXmtNVxrXm0/s640/RedDragon7.png",
+    "source": "https://www.thennowmovielocations.com/2019/10/red-dragon.html",
+    "screenRatio": 2.04473,
+    "screenPosition": "bottom",
+    "alt": "Amber lamps run down the center of a long wooden table under tall windows.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The photograph documents the reading room before its closure."
+  },
+  "caution": "Check building access before visiting. Recreate the composition elsewhere if closed."
+}

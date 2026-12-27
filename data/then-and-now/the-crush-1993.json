@@ -1,0 +1,47 @@
+{
+  "id": "the-crush-1993",
+  "film": "The Crush",
+  "year": 1993,
+  "imdb": "tt0106627",
+  "city": "Vancouver",
+  "country": "Canada",
+  "place": "Brockton Point Lighthouse, Stanley Park",
+  "lat": 49.3009,
+  "lon": -123.1169,
+  "scene": "By the lighthouse",
+  "description": "A red-striped white lighthouse fills the left side against distant city lights.",
+  "hint": "On the public path, keep the tower on the left and run the far shore behind its red stripe.",
+  "analysis": "The stark white tower gives the eye a starting point before the faint lights across the water.",
+  "source": "https://www.thennowmovielocations.com/2018/07/the-crush.html",
+  "credits": {
+    "cinematography": [
+      "Bruce Surtees"
+    ],
+    "production": [
+      "Morgan Creek Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Crush_(1993_film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY-77YdX7lQu3rl2dH6biKdE7aiCm0SnscVKmGMopg9wFD-4ERtrBZtaIaBoZumHcnXco1f62nFATQZvSj45oCaopZrKH9CftI6VtCjgaubSIDWpW72QyajtGOldlIWgfYR1CHQX7cgzc/s640/Screenshot+%25284704%2529.png",
+    "source": "https://www.thennowmovielocations.com/2018/07/the-crush.html",
+    "screenRatio": 1.98092,
+    "screenPosition": "top",
+    "alt": "A red-striped white lighthouse fills the left side against distant city lights.",
+    "credit": "The Crush (1993) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY-77YdX7lQu3rl2dH6biKdE7aiCm0SnscVKmGMopg9wFD-4ERtrBZtaIaBoZumHcnXco1f62nFATQZvSj45oCaopZrKH9CftI6VtCjgaubSIDWpW72QyajtGOldlIWgfYR1CHQX7cgzc/s640/Screenshot+%25284704%2529.png",
+    "source": "https://www.thennowmovielocations.com/2018/07/the-crush.html",
+    "screenRatio": 1.98092,
+    "screenPosition": "bottom",
+    "alt": "The lighthouse beside blue water with mountains across the inlet.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The daylight photo shows the distant shoreline."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "blue-velvet-1986",
+  "film": "Blue Velvet",
+  "year": 1986,
+  "imdb": "tt0090756",
+  "city": "Wilmington",
+  "country": "United States",
+  "place": "604 South Front Street",
+  "lat": 34.22767,
+  "lon": -77.947886,
+  "scene": "Beaumont’s storefront",
+  "description": "Ladders lean against a low shop with a projecting rectangular sign.",
+  "hint": "Angle slightly across the corner from the sidewalk and keep the smaller shop at far left.",
+  "analysis": "Ladders repeat the vertical lines of the shop windows and break up the long awning.",
+  "source": "https://www.thennowmovielocations.com/2024/07/blue-velvet.html",
+  "credits": {
+    "cinematography": [
+      "Frederick Elmes"
+    ],
+    "production": [
+      "Dino De Laurentiis Company"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q660950",
+      "https://en.wikipedia.org/wiki/Blue_Velvet_(film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1WHntLCIpEyAKbWkTchRMr5z2v5kePVZPeXO6TMlDGDpeZx8FMDKRjoLZ7G8CGcD_CjXmPw-Jrm8-gNwlNm5eFHVpBiMxA_WJtXZcFh4iByBwPF1X-b3z0iViAYUd2qJSzB6b_PW-qjLjSsjfLEMK2ukc7HwilE8-TI-dvPirr7akpLtEWvOrCkLw0Kk/w640-h590/BlueVelvet20.png",
+    "source": "https://www.thennowmovielocations.com/2024/07/blue-velvet.html",
+    "screenRatio": 2.17317,
+    "screenPosition": "top",
+    "alt": "Ladders lean against a low shop with a projecting rectangular sign.",
+    "credit": "Blue Velvet (1986) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1WHntLCIpEyAKbWkTchRMr5z2v5kePVZPeXO6TMlDGDpeZx8FMDKRjoLZ7G8CGcD_CjXmPw-Jrm8-gNwlNm5eFHVpBiMxA_WJtXZcFh4iByBwPF1X-b3z0iViAYUd2qJSzB6b_PW-qjLjSsjfLEMK2ukc7HwilE8-TI-dvPirr7akpLtEWvOrCkLw0Kk/w640-h590/BlueVelvet20.png",
+    "source": "https://www.thennowmovielocations.com/2024/07/blue-velvet.html",
+    "screenRatio": 2.17317,
+    "screenPosition": "bottom",
+    "alt": "A bright blue storefront beside a narrow gabled shop.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The blue paint and a different sign change the appearance of the facade."
+  },
+  "metatake": "blue-velvet-1986"
+}

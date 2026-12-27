@@ -1,0 +1,51 @@
+{
+  "id": "the-devils-rejects-2005",
+  "film": "The Devil's Rejects",
+  "year": 2005,
+  "imdb": "tt0395584",
+  "city": "Santa Clarita",
+  "country": "United States",
+  "place": "Rio Cafe, Soledad Canyon Road",
+  "lat": 34.439706,
+  "lon": -118.297107,
+  "scene": "The pickup at Bucks Grab N Go",
+  "description": "A red pickup fills the lower right in front of the roadside store.",
+  "hint": "From a pedestrian area, set the canopy slightly right of center and leave room for a parked car in front.",
+  "analysis": "The pickup bed makes a second horizontal ledge beneath the shop awning.",
+  "source": "https://www.thennowmovielocations.com/2012/07/the-devils-rejects.html",
+  "credits": {
+    "cinematography": [
+      "Phil Parmet"
+    ],
+    "production": [
+      "Lions Gate Films",
+      "Cinerenta",
+      "Cinelamda",
+      "Devils Rejects Inc.",
+      "Firm Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Devil's_Rejects"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpx4hY8q5GQ3Q83YxG1kqiEA59g1rBW3JmTEZG_7XWKsefUfB7dQgMgmIp06Rhv_cs9M98skjoaHKzWmQnSp3SmB276gMX9ZJ3INRKqONckk_jCQbMGBHLW7o9BxzN2IhS4bWm7J6n-yGF/s640/Devils+Rejects-6.JPG",
+    "source": "https://www.thennowmovielocations.com/2012/07/the-devils-rejects.html",
+    "screenRatio": 1.8617,
+    "screenPosition": "top",
+    "alt": "A red pickup fills the lower right in front of the roadside store.",
+    "credit": "The Devil's Rejects (2005) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpx4hY8q5GQ3Q83YxG1kqiEA59g1rBW3JmTEZG_7XWKsefUfB7dQgMgmIp06Rhv_cs9M98skjoaHKzWmQnSp3SmB276gMX9ZJ3INRKqONckk_jCQbMGBHLW7o9BxzN2IhS4bWm7J6n-yGF/s640/Devils+Rejects-6.JPG",
+    "source": "https://www.thennowmovielocations.com/2012/07/the-devils-rejects.html",
+    "screenRatio": 1.8617,
+    "screenPosition": "bottom",
+    "alt": "A low building with a shallow awning under trees.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The comparison shows the site with different signs."
+  }
+}

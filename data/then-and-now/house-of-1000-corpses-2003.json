@@ -1,0 +1,50 @@
+{
+  "id": "house-of-1000-corpses-2003",
+  "film": "House of 1000 Corpses",
+  "year": 2003,
+  "imdb": "tt0251736",
+  "city": "Palmdale",
+  "country": "United States",
+  "place": "Filming property at 14499 East Avenue Q",
+  "lat": 34.587424,
+  "lon": -117.871525,
+  "scene": "Captain Spaulding’s museum",
+  "description": "Green and red lights trace a row of buildings beneath the night sky.",
+  "hint": "Use a public viewpoint facing the frontage with the canopy to the right and a generous band of sky above.",
+  "analysis": "The glowing roof picks out the roadside stop against otherwise featureless darkness.",
+  "source": "https://www.thennowmovielocations.com/2012/04/house-of-1000-corpses.html",
+  "credits": {
+    "cinematography": [
+      "Alex Poppas",
+      "Tom Richmond"
+    ],
+    "production": [
+      "Spectacle Entertainment",
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/House_of_1000_Corpses"
+    ]
+  },
+  "ease": 3,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXYxgusy1wkDSta-5AbCTWs0qItLaOPPOMyjVcjJVx3dv4p3-zxeVqLTTWLPURqxEqmwQrWFEpW8AJ_t7iPoEcW1ZZp57stwe5o_sTMZ9vgiTDYGi4XgS32ARnOZzOHwrXFlqH-brQ54o/s640/Screenshot+%25284008%2529.png",
+    "source": "https://www.thennowmovielocations.com/2012/04/house-of-1000-corpses.html",
+    "screenRatio": 1.8756,
+    "screenPosition": "top",
+    "alt": "Green and red lights trace a row of buildings beneath the night sky.",
+    "credit": "House of 1000 Corpses (2003) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXYxgusy1wkDSta-5AbCTWs0qItLaOPPOMyjVcjJVx3dv4p3-zxeVqLTTWLPURqxEqmwQrWFEpW8AJ_t7iPoEcW1ZZp57stwe5o_sTMZ9vgiTDYGi4XgS32ARnOZzOHwrXFlqH-brQ54o/s640/Screenshot+%25284008%2529.png",
+    "source": "https://www.thennowmovielocations.com/2012/04/house-of-1000-corpses.html",
+    "screenRatio": 1.8756,
+    "screenPosition": "bottom",
+    "alt": "A daylight view of the roadside frontage with its large canopy.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The colorful signs were part of the movie dressing."
+  },
+  "caution": "Remain outside the private filming property."
+}

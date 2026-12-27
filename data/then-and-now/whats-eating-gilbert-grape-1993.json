@@ -1,0 +1,47 @@
+{
+  "id": "whats-eating-gilbert-grape-1993",
+  "film": "What's Eating Gilbert Grape",
+  "year": 1993,
+  "imdb": "tt0108550",
+  "city": "Manor",
+  "country": "United States",
+  "place": "118 East Parsons Street",
+  "lat": 30.34098,
+  "lon": -97.557478,
+  "scene": "The drugstore entrance",
+  "description": "Two pairs of doors sit beneath a drugstore sign and a striped awning.",
+  "hint": "Stand directly opposite the doors on the sidewalk and align the center post with the middle of the frame.",
+  "analysis": "Two sets of doors and two matching awnings give the small shop an almost symmetrical front.",
+  "source": "https://www.thennowmovielocations.com/2020/06/whats-eating-gilbert-grape.html",
+  "credits": {
+    "cinematography": [
+      "Sven Nykvist"
+    ],
+    "production": [
+      "Matalon Teper Ohlsson"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/What's_Eating_Gilbert_Grape"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUvKR-JggzVc9lHHQTJWrd6_Drp16nylDFnkIp84UL2XYS5ysh30epgmx-98b9g8t3CWjlVNdOvO83WrjdXeAKeXZceVTt4wa9SmJ98_HhFEp69Di29kbspfGw5wa6pGDira1hyphenhyphenYhZ4eM/s640/WEGG7.png",
+    "source": "https://www.thennowmovielocations.com/2020/06/whats-eating-gilbert-grape.html",
+    "screenRatio": 1.80937,
+    "screenPosition": "top",
+    "alt": "Two pairs of doors sit beneath a drugstore sign and a striped awning.",
+    "credit": "What's Eating Gilbert Grape (1993) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUvKR-JggzVc9lHHQTJWrd6_Drp16nylDFnkIp84UL2XYS5ysh30epgmx-98b9g8t3CWjlVNdOvO83WrjdXeAKeXZceVTt4wa9SmJ98_HhFEp69Di29kbspfGw5wa6pGDira1hyphenhyphenYhZ4eM/s640/WEGG7.png",
+    "source": "https://www.thennowmovielocations.com/2020/06/whats-eating-gilbert-grape.html",
+    "screenRatio": 1.80937,
+    "screenPosition": "bottom",
+    "alt": "The same storefront with a bright green awning and red walls.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The storefront changed color and lost the drugstore lettering."
+  }
+}

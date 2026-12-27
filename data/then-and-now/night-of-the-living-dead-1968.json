@@ -1,0 +1,48 @@
+{
+  "id": "night-of-the-living-dead-1968",
+  "film": "Night of the Living Dead",
+  "year": 1968,
+  "imdb": "tt0063350",
+  "city": "Cranberry Township",
+  "country": "United States",
+  "place": "Franklin Road near 7577",
+  "lat": 40.728329,
+  "lon": -80.071225,
+  "scene": "The opening bend",
+  "description": "A pale road winds between fields beneath a line of leafless trees.",
+  "hint": "Use an open pedestrian viewpoint to follow the bend from the lower edge toward the trees.",
+  "analysis": "The fence and the pale strip of pavement converge where the road disappears.",
+  "source": "https://www.thennowmovielocations.com/2017/01/night-of-living-dead-1968.html",
+  "credits": {
+    "cinematography": [
+      "George Romero"
+    ],
+    "production": [
+      "Image Ten"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Night_of_the_Living_Dead"
+    ]
+  },
+  "ease": 2,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDbvIt86_FQz7dk349Ut4lmlUcPif12ogREcJK7xoE2qU8JglB1qalDMpt3gr1AsglxoTeMnHjMsynFRIOK6wHX1yLWOVtYxixvpATykJSFExZNOwueqa1dQSqQXZ5z7u6wVu5fcwwYew/s640/Screenshot+%25284673%2529.png",
+    "source": "https://www.thennowmovielocations.com/2017/01/night-of-living-dead-1968.html",
+    "screenRatio": 1.97774,
+    "screenPosition": "top",
+    "alt": "A pale road winds between fields beneath a line of leafless trees.",
+    "credit": "Night of the Living Dead (1968) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDbvIt86_FQz7dk349Ut4lmlUcPif12ogREcJK7xoE2qU8JglB1qalDMpt3gr1AsglxoTeMnHjMsynFRIOK6wHX1yLWOVtYxixvpATykJSFExZNOwueqa1dQSqQXZ5z7u6wVu5fcwwYew/s640/Screenshot+%25284673%2529.png",
+    "source": "https://www.thennowmovielocations.com/2017/01/night-of-living-dead-1968.html",
+    "screenRatio": 1.97774,
+    "screenPosition": "bottom",
+    "alt": "The same bend in summer, lined with trees and utility poles.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The modern road is more heavily wooded."
+  },
+  "caution": "Keep clear of traffic. Skip this view if there is no pedestrian access."
+}

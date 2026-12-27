@@ -1,0 +1,47 @@
+{
+  "id": "the-outsiders-1983",
+  "film": "The Outsiders",
+  "year": 1983,
+  "imdb": "tt0086066",
+  "city": "Tulsa",
+  "country": "United States",
+  "place": "Crutchfield Park",
+  "lat": 36.165839,
+  "lon": -95.97496,
+  "scene": "Under the goalposts",
+  "description": "Two figures move over a patch of dark grass near the posts.",
+  "hint": "Face the park boundary at dusk and stagger two friends on the grass, one near the center and one to the right.",
+  "analysis": "The open ground gives the two silhouettes room to separate in very little light.",
+  "source": "https://www.thennowmovielocations.com/2020/10/the-outsiders.html",
+  "credits": {
+    "cinematography": [
+      "Stephen H. Burum"
+    ],
+    "production": [
+      "Zoetrope Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Outsiders_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirBofCOjXqNGJp14w3i14giRgsUk6WU91blFP4qBe8LJKgqCGdcDTm6of8oLtjiKQzK98x8b6mfnTraSt949qNFasvZgPPpw2TPmRZKOkAeFren1ty0g4tUG2H6oxx3IFlIBWxsOsek2k/w640-h590/Outsiders13.png",
+    "source": "https://www.thennowmovielocations.com/2020/10/the-outsiders.html",
+    "screenRatio": 2.17317,
+    "screenPosition": "top",
+    "alt": "Two figures move over a patch of dark grass near the posts.",
+    "credit": "The Outsiders (1983) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirBofCOjXqNGJp14w3i14giRgsUk6WU91blFP4qBe8LJKgqCGdcDTm6of8oLtjiKQzK98x8b6mfnTraSt949qNFasvZgPPpw2TPmRZKOkAeFren1ty0g4tUG2H6oxx3IFlIBWxsOsek2k/w640-h590/Outsiders13.png",
+    "source": "https://www.thennowmovielocations.com/2020/10/the-outsiders.html",
+    "screenRatio": 2.17317,
+    "screenPosition": "bottom",
+    "alt": "A lawn and trees across from a row of low buildings.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The goalposts are absent from the later photograph."
+  }
+}

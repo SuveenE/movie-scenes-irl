@@ -1,0 +1,48 @@
+{
+  "id": "the-crazies-2010",
+  "film": "The Crazies",
+  "year": 2010,
+  "imdb": "tt0455407",
+  "city": "Lenox",
+  "country": "United States",
+  "place": "200 North Main Street",
+  "lat": 40.882699,
+  "lon": -94.55893,
+  "scene": "Ogden Marsh sheriff station",
+  "description": "Cars park beside a low corner building with a water tower on the right.",
+  "hint": "Frame across the intersection with the tower inside the right edge and the entrance on the left.",
+  "analysis": "The tall tank breaks the flat roofline and makes the small corner building easy to locate.",
+  "source": "https://www.thennowmovielocations.com/2020/10/the-crazies-2010.html",
+  "credits": {
+    "cinematography": [
+      "Maxime Alexandre"
+    ],
+    "production": [
+      "Overture Films",
+      "Participant Media",
+      "Imagenation Abu Dhabi"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Crazies_(2010_film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ0OD-Voh6D7zslVaS9ICPs1SihmiiS65_hmNjbFVWeo9U6vWFwDJe4cCbLW-CKkFBRjK62Ay_HXuL4P69-b-JKDWoO73tRwa1sjoz0iOrDWvMJAJDzUbsukxm6ANNEyFbQHzRJWoNBmk/w640-h590/Crazies17.png",
+    "source": "https://www.thennowmovielocations.com/2020/10/the-crazies-2010.html",
+    "screenRatio": 2.17317,
+    "screenPosition": "top",
+    "alt": "Cars park beside a low corner building with a water tower on the right.",
+    "credit": "The Crazies (2010) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ0OD-Voh6D7zslVaS9ICPs1SihmiiS65_hmNjbFVWeo9U6vWFwDJe4cCbLW-CKkFBRjK62Ay_HXuL4P69-b-JKDWoO73tRwa1sjoz0iOrDWvMJAJDzUbsukxm6ANNEyFbQHzRJWoNBmk/w640-h590/Crazies17.png",
+    "source": "https://www.thennowmovielocations.com/2020/10/the-crazies-2010.html",
+    "screenRatio": 2.17317,
+    "screenPosition": "bottom",
+    "alt": "The same building and tall white water tower under blue sky.",
+    "credit": "Paul Slattery · Then & Now Movie Locations"
+  }
+}

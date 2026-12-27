@@ -1,0 +1,49 @@
+{
+  "id": "blood-simple-1984",
+  "film": "Blood Simple",
+  "year": 1984,
+  "imdb": "tt0086979",
+  "city": "Austin",
+  "country": "United States",
+  "place": "Covert Park at Mount Bonnell",
+  "lat": 30.323648,
+  "lon": -97.773498,
+  "scene": "Meeting at the overlook",
+  "description": "Two figures lean against a car beside a stone marker high above the river.",
+  "hint": "From the visitor path, keep the stonework on the left and pose two people beside the table.",
+  "analysis": "The car runs parallel to the edge of the bluff and separates the pair from the valley.",
+  "source": "https://www.thennowmovielocations.com/2026/08/blood-simple.html",
+  "credits": {
+    "cinematography": [
+      "Barry Sonnenfeld"
+    ],
+    "production": [
+      "River Road Productions",
+      "Foxton Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blood_Simple"
+    ]
+  },
+  "ease": 3,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOy5thN4rackF8RvN6BCqyVD4oeThnY2sBDpfzhIi154Xc3VzVw_R8pSqouOVDSJNKNYkuiMYB_K0iE946ZFWFa7Tg2u4aUdvzgHDR3E-wLCMDDFQHQkp8D5_HIRBSxoyHJ2b_aGd6zR7EtIEPZE2exFI1MPtXwVH9jQ3f8Ggdmxb4HX6bDxarNlw5-jk/w608-h640/BloodSimple4.png",
+    "source": "https://www.thennowmovielocations.com/2026/08/blood-simple.html",
+    "screenRatio": 1.90297,
+    "screenPosition": "top",
+    "alt": "Two figures lean against a car beside a stone marker high above the river.",
+    "credit": "Blood Simple (1984) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOy5thN4rackF8RvN6BCqyVD4oeThnY2sBDpfzhIi154Xc3VzVw_R8pSqouOVDSJNKNYkuiMYB_K0iE946ZFWFa7Tg2u4aUdvzgHDR3E-wLCMDDFQHQkp8D5_HIRBSxoyHJ2b_aGd6zR7EtIEPZE2exFI1MPtXwVH9jQ3f8Ggdmxb4HX6bDxarNlw5-jk/w608-h640/BloodSimple4.png",
+    "source": "https://www.thennowmovielocations.com/2026/08/blood-simple.html",
+    "screenRatio": 1.90297,
+    "screenPosition": "bottom",
+    "alt": "A picnic table stands by the low stone barrier overlooking the water.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "Visitors approach on foot. The picnic table replaces the car as a posing point."
+  },
+  "caution": "Remain behind the barrier."
+}

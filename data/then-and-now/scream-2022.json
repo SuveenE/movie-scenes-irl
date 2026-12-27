@@ -1,0 +1,50 @@
+{
+  "id": "scream-2022",
+  "film": "Scream",
+  "year": 2022,
+  "imdb": "tt11245972",
+  "city": "Wilmington",
+  "country": "United States",
+  "place": "Exterior staircase at 1305 South Fifth Avenue",
+  "lat": 34.21927,
+  "lon": -77.941246,
+  "scene": "Below the fire stairs",
+  "description": "Two pools of light fall on a wall under a metal staircase at night.",
+  "hint": "From public ground, let the diagonal stairs enter at the upper right and put a figure beside the door.",
+  "analysis": "The pools of light separate a dark silhouette from the brick behind it.",
+  "source": "https://www.thennowmovielocations.com/2024/06/scream-2022.html",
+  "credits": {
+    "cinematography": [
+      "Brett Jutkiewicz"
+    ],
+    "production": [
+      "Spyglass Media Group",
+      "Project X Entertainment",
+      "Radio Silence Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scream_(2022_film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizm3ds8UELSmPwn29pJvYTjpOVFhn6XbTJMWBJz0J-TYNzG3MQJ2ou24nRIX_uLRkZgd5wi0xU51rcZP6_Te4W0RN7jjyYBJuW_QlzVS-wAl8qBFgpCuNxv42elRq5XfrhF_173AtiEYxp5OTTo8hGqmVzUNRLSAUa_fQquzNKQA4vTZiuVCftjxxB9wo/w640-h618/Scream8.png",
+    "source": "https://www.thennowmovielocations.com/2024/06/scream-2022.html",
+    "screenRatio": 2.0712,
+    "screenPosition": "top",
+    "alt": "Two pools of light fall on a wall under a metal staircase at night.",
+    "credit": "Scream (2022) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizm3ds8UELSmPwn29pJvYTjpOVFhn6XbTJMWBJz0J-TYNzG3MQJ2ou24nRIX_uLRkZgd5wi0xU51rcZP6_Te4W0RN7jjyYBJuW_QlzVS-wAl8qBFgpCuNxv42elRq5XfrhF_173AtiEYxp5OTTo8hGqmVzUNRLSAUa_fQquzNKQA4vTZiuVCftjxxB9wo/w640-h618/Scream8.png",
+    "source": "https://www.thennowmovielocations.com/2024/06/scream-2022.html",
+    "screenRatio": 2.0712,
+    "screenPosition": "bottom",
+    "alt": "Two doors and a bench beneath a black metal staircase.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The daylight photograph shows the doors clearly."
+  },
+  "caution": "Use an unobstructed public viewpoint and keep out of service areas."
+}

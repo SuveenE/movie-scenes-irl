@@ -1,0 +1,50 @@
+{
+  "id": "the-butterfly-effect-2004",
+  "film": "The Butterfly Effect",
+  "year": 2004,
+  "imdb": "tt0289879",
+  "city": "Coquitlam",
+  "country": "Canada",
+  "place": "Riverview grounds, Boxwood Drive at Fern Terrace",
+  "lat": 49.246544,
+  "lon": -122.805602,
+  "scene": "Approaching Sunnyvale",
+  "description": "A dark figure stands below the lit columns of a large institutional facade.",
+  "hint": "From a permitted visitor route, center the columns between trees and leave the steps visible.",
+  "analysis": "Lit windows above the portico contrast with the dark foreground figure.",
+  "source": "https://www.thennowmovielocations.com/2016/08/the-butterfly-effect.html",
+  "credits": {
+    "cinematography": [
+      "Matthew F. Leonetti"
+    ],
+    "production": [
+      "FilmEngine",
+      "BenderSpink",
+      "Katalyst"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Butterfly_Effect"
+    ]
+  },
+  "ease": 2,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7TMy0MMilgR93ZaXm3M_Sgkj5z2riPjWgMdRuVbrEenxgNIWqIpyQpdieGBkWa-GeLjIPyazjJvvflT5FQ-v6TGfHdWIC7DHzpRQGLwGu1jfSDU__pLwjRBZYc5zfuFLZZVT6Yzb9vwB1/s640/BE9.png",
+    "source": "https://www.thennowmovielocations.com/2016/08/the-butterfly-effect.html",
+    "screenRatio": 1.92188,
+    "screenPosition": "top",
+    "alt": "A dark figure stands below the lit columns of a large institutional facade.",
+    "credit": "The Butterfly Effect (2004) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7TMy0MMilgR93ZaXm3M_Sgkj5z2riPjWgMdRuVbrEenxgNIWqIpyQpdieGBkWa-GeLjIPyazjJvvflT5FQ-v6TGfHdWIC7DHzpRQGLwGu1jfSDU__pLwjRBZYc5zfuFLZZVT6Yzb9vwB1/s640/BE9.png",
+    "source": "https://www.thennowmovielocations.com/2016/08/the-butterfly-effect.html",
+    "screenRatio": 1.92188,
+    "screenPosition": "bottom",
+    "alt": "Stone steps rising to a columned entrance framed by trees.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The pin marks the grounds. The comparison shows the stairs in daylight."
+  },
+  "caution": "Respect restricted areas and avoid photographing patients or staff."
+}

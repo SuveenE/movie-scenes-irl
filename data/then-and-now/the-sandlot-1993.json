@@ -1,0 +1,48 @@
+{
+  "id": "the-sandlot-1993",
+  "film": "The Sandlot",
+  "year": 1993,
+  "imdb": "tt0108037",
+  "city": "Ogden",
+  "country": "United States",
+  "place": "Lorin Farr Swimming Pool",
+  "lat": 41.236558,
+  "lon": -111.957818,
+  "scene": "A view over the pool",
+  "description": "Swimmers fill a rectangular outdoor pool seen from high above one corner.",
+  "hint": "For an authorized photo of an empty pool, angle across the corner toward the far side.",
+  "analysis": "The high viewpoint turns the blue water into a tilted rectangle surrounded by pale paving.",
+  "source": "https://www.thennowmovielocations.com/2018/01/the-sandlot.html",
+  "credits": {
+    "cinematography": [
+      "Anthony B. Richmond"
+    ],
+    "production": [
+      "Island World"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Sandlot"
+    ]
+  },
+  "ease": 2,
+  "angle": "different",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzCsJjQKRvrjUirgYaRYuepaa_j5Q2Lm38sfBjC6ZnTeEDfcM8d5UVY_7kvPX4LqDAselEvoeQPygza9w8OkDep8V8mUEKkzB6QLdHSi6_3ulgTGWk3l8eNkB2yBXHipJMTveZwr05oFk/s640/Screenshot+%25282907%2529.png",
+    "source": "https://www.thennowmovielocations.com/2018/01/the-sandlot.html",
+    "screenRatio": 1.87859,
+    "screenPosition": "top",
+    "alt": "Swimmers fill a rectangular outdoor pool seen from high above one corner.",
+    "credit": "The Sandlot (1993) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzCsJjQKRvrjUirgYaRYuepaa_j5Q2Lm38sfBjC6ZnTeEDfcM8d5UVY_7kvPX4LqDAselEvoeQPygza9w8OkDep8V8mUEKkzB6QLdHSi6_3ulgTGWk3l8eNkB2yBXHipJMTveZwr05oFk/s640/Screenshot+%25282907%2529.png",
+    "source": "https://www.thennowmovielocations.com/2018/01/the-sandlot.html",
+    "screenRatio": 1.87859,
+    "screenPosition": "bottom",
+    "alt": "The pool from deck level with bare trees behind the changing rooms.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The comparison looks across the water from much lower down."
+  },
+  "caution": "Ask staff before photographing and keep other visitors out of view."
+}

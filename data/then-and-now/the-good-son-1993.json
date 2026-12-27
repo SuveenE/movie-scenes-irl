@@ -1,0 +1,48 @@
+{
+  "id": "the-good-son-1993",
+  "film": "The Good Son",
+  "year": 1993,
+  "imdb": "tt0107034",
+  "city": "Overton",
+  "country": "United States",
+  "place": "Valley of Fire State Park",
+  "lat": 36.47222,
+  "lon": -114.5375,
+  "scene": "Running into the desert",
+  "description": "A car sits low on the right against an expanse of red rock under cloud.",
+  "hint": "From a designated viewpoint, let the ridge cross the center and bring just the edge of a parked car into view.",
+  "analysis": "The small car gives scale to the largely empty sweep of rock and sand.",
+  "source": "https://www.thennowmovielocations.com/2017/05/the-good-son.html",
+  "credits": {
+    "cinematography": [
+      "John Lindley"
+    ],
+    "production": [
+      "20th Century Fox"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Good_Son_(film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgc3w8EBgeBX3ZtlD2tWe9fscvObztqml1Vhw1QLTfUTMIkPk70ayml6eLS4oJDqUjlfD2mp_SXNJ7to9IKFeGphoKnF5Zm9vNmS1Zn0kH4jWhhkd2EftmiNUYofCiwtgJeMJsUcHSlKqDyGhc8Fm-Qqznw9AkMA-lyjRJrxKZ_MBflvXVjJSEjUCf-/w586-h640/GoodSon6.png",
+    "source": "https://www.thennowmovielocations.com/2017/05/the-good-son.html",
+    "screenRatio": 1.83412,
+    "screenPosition": "top",
+    "alt": "A car sits low on the right against an expanse of red rock under cloud.",
+    "credit": "The Good Son (1993) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgc3w8EBgeBX3ZtlD2tWe9fscvObztqml1Vhw1QLTfUTMIkPk70ayml6eLS4oJDqUjlfD2mp_SXNJ7to9IKFeGphoKnF5Zm9vNmS1Zn0kH4jWhhkd2EftmiNUYofCiwtgJeMJsUcHSlKqDyGhc8Fm-Qqznw9AkMA-lyjRJrxKZ_MBflvXVjJSEjUCf-/w586-h640/GoodSon6.png",
+    "source": "https://www.thennowmovielocations.com/2017/05/the-good-son.html",
+    "screenRatio": 1.83412,
+    "screenPosition": "bottom",
+    "alt": "The red ridge across a broad desert floor with a car just inside the right edge.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The pin identifies the park. The exact roadside viewpoint is approximate."
+  },
+  "caution": "Use signed pullouts and marked trails only."
+}

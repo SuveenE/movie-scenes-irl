@@ -1,0 +1,49 @@
+{
+  "id": "starman-1984",
+  "film": "Starman",
+  "year": 1984,
+  "imdb": "tt0088172",
+  "city": "South Pittsburg",
+  "country": "United States",
+  "place": "Martin Springs Road, former bus stop site",
+  "lat": 35.148241,
+  "lon": -85.77557,
+  "scene": "Bowdarks Bus Stop",
+  "description": "A roadside canopy projects into a view of a low building below the mountains.",
+  "hint": "From a safe pedestrian viewpoint, use the ridge as a guide and keep the roadside structures low.",
+  "analysis": "The canopy on the right repeats the slope of the hill behind the road.",
+  "source": "https://www.thennowmovielocations.com/2020/04/starman.html",
+  "credits": {
+    "cinematography": [
+      "Donald M. Morgan"
+    ],
+    "production": [
+      "Industrial Light & Magic",
+      "Delphi II Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Starman_(1984_film)"
+    ]
+  },
+  "ease": 2,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTz2pQus2jBpwS7VK9gTTevaTO0K9CAYIu7SA3MspBu-WykcdknCZHow-7Ri0J3oEkTLdonehT_YQPIBbVtYsxXckCl2ODoheSj42zfzBj0dNPBc_iPAhHEEFOz4rV9SBretUB2lleDEg/s640/Starman11.png",
+    "source": "https://www.thennowmovielocations.com/2020/04/starman.html",
+    "screenRatio": 2.02853,
+    "screenPosition": "top",
+    "alt": "A roadside canopy projects into a view of a low building below the mountains.",
+    "credit": "Starman (1984) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTz2pQus2jBpwS7VK9gTTevaTO0K9CAYIu7SA3MspBu-WykcdknCZHow-7Ri0J3oEkTLdonehT_YQPIBbVtYsxXckCl2ODoheSj42zfzBj0dNPBc_iPAhHEEFOz4rV9SBretUB2lleDEg/s640/Starman11.png",
+    "source": "https://www.thennowmovielocations.com/2020/04/starman.html",
+    "screenRatio": 2.02853,
+    "screenPosition": "bottom",
+    "alt": "A grassy roadside with a distant canopy against the same ridge.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The original bus stop structure has gone. The ridge is the most stable landmark."
+  },
+  "caution": "Never stop in a traffic lane or enter the overgrown lot."
+}

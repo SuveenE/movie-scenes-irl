@@ -1,0 +1,50 @@
+{
+  "id": "hulk-2003",
+  "film": "Hulk",
+  "year": 2003,
+  "imdb": "tt0286716",
+  "city": "Moab",
+  "country": "United States",
+  "place": "Double Arch, Arches National Park",
+  "lat": 38.6916474,
+  "lon": -109.5406741,
+  "scene": "Hulk lands by the arches",
+  "description": "Hulk crouches at the left with two openings in the red rock behind him.",
+  "hint": "From the marked trail, squat for a low angle and put a crouching friend at the left edge.",
+  "analysis": "A sliver of sky inside the smaller opening separates the figure from the sandstone.",
+  "source": "https://www.thennowmovielocations.com/2025/03/hulk-2003.html",
+  "credits": {
+    "cinematography": [
+      "Frederick Elmes"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Marvel Enterprises",
+      "Valhalla Motion Pictures",
+      "Good Machine"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hulk_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibcf7IL-Np1aoGZB0TDIMc2m2npzZwKouwJxVz9YT2yGwDojPeAcBUp1o9eFgDDt5CXF7yGReFC1F00NRMol98gI2825BmuHHcjH6psPBUUOXrQdpa52Qb7gTq3OofZL4w1eYJ4rGEj3Kz3EtSDUt4vBDSRuwUvXRo8KLGq93VDQoosacy6MTPgJm8vsY/w596-h640/Hulk2.png",
+    "source": "https://www.thennowmovielocations.com/2025/03/hulk-2003.html",
+    "screenRatio": 1.8625,
+    "screenPosition": "top",
+    "alt": "Hulk crouches at the left with two openings in the red rock behind him.",
+    "credit": "Hulk (2003) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibcf7IL-Np1aoGZB0TDIMc2m2npzZwKouwJxVz9YT2yGwDojPeAcBUp1o9eFgDDt5CXF7yGReFC1F00NRMol98gI2825BmuHHcjH6psPBUUOXrQdpa52Qb7gTq3OofZL4w1eYJ4rGEj3Kz3EtSDUt4vBDSRuwUvXRo8KLGq93VDQoosacy6MTPgJm8vsY/w596-h640/Hulk2.png",
+    "source": "https://www.thennowmovielocations.com/2025/03/hulk-2003.html",
+    "screenRatio": 1.8625,
+    "screenPosition": "bottom",
+    "alt": "Both openings of Double Arch against blue sky.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "Hulk is digital. The arches provide the physical backdrop."
+  }
+}

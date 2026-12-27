@@ -1,0 +1,49 @@
+{
+  "id": "dazed-and-confused-1993",
+  "film": "Dazed and Confused",
+  "year": 1993,
+  "imdb": "tt0106677",
+  "city": "Seguin",
+  "country": "United States",
+  "place": "Car wash on South Austin Street",
+  "lat": 29.561781,
+  "lon": -97.968144,
+  "scene": "The pickup in the wash bay",
+  "description": "A turquoise pickup faces the camera from inside a dark wash bay.",
+  "hint": "From an authorized viewing spot, align the tracks under the center of the opening.",
+  "analysis": "The dark walls form a rectangle around the light blue truck.",
+  "source": "https://www.thennowmovielocations.com/2018/10/dazed-and-confused.html",
+  "credits": {
+    "cinematography": [
+      "Lee Daniel"
+    ],
+    "production": [
+      "Alphaville",
+      "Detour Filmproduction"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dazed_and_Confused_(film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE_DRl58iD2SOBNUiEyniVslZdOKtzSHgrwfBucsQ25C-ldIqiIJskMNryY2vr8c0t1Gm71IIAQ4PLwSGxtgQOYnu47pm6oVUFBp6BV9WLV0QwQVcbf6thauVguftw-HCAa_wii6tDuPA/s640/D%2526C13.png",
+    "source": "https://www.thennowmovielocations.com/2018/10/dazed-and-confused.html",
+    "screenRatio": 1.98089,
+    "screenPosition": "top",
+    "alt": "A turquoise pickup faces the camera from inside a dark wash bay.",
+    "credit": "Dazed and Confused (1993) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE_DRl58iD2SOBNUiEyniVslZdOKtzSHgrwfBucsQ25C-ldIqiIJskMNryY2vr8c0t1Gm71IIAQ4PLwSGxtgQOYnu47pm6oVUFBp6BV9WLV0QwQVcbf6thauVguftw-HCAa_wii6tDuPA/s640/D%2526C13.png",
+    "source": "https://www.thennowmovielocations.com/2018/10/dazed-and-confused.html",
+    "screenRatio": 1.98089,
+    "screenPosition": "bottom",
+    "alt": "An empty wash tunnel with an orange stripe and tracks in the floor.",
+    "credit": "Paul Slattery · Then & Now Movie Locations"
+  },
+  "caution": "Ask staff first and stay out of the wash lane.",
+  "metatake": "dazed-and-confused-1993"
+}

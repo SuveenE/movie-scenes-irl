@@ -1,0 +1,48 @@
+{
+  "id": "the-lords-of-salem-2012",
+  "film": "The Lords of Salem",
+  "year": 2012,
+  "imdb": "tt1731697",
+  "city": "Salem",
+  "country": "United States",
+  "place": "Pier at 201 Fort Avenue",
+  "lat": 42.535619,
+  "lon": -70.86883,
+  "scene": "Herman’s call",
+  "description": "A lone figure faces the water at the far end of a wooden pier.",
+  "hint": "From the shore end, center the planks and have a companion face the water near the far rail.",
+  "analysis": "The edges of the deck meet at the figure, isolating it against the pale horizon.",
+  "source": "https://www.thennowmovielocations.com/2017/05/the-lords-of-salem.html",
+  "credits": {
+    "cinematography": [
+      "Brandon Trost"
+    ],
+    "production": [
+      "Haunted Movies",
+      "IM Global"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Lords_of_Salem_(film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRPOlxQ6FJgSyvjw3qeSl5eTa080pNLPXiV3kfrlT87_Nk0Xfpv9zg_IqPhs3sQ5iBDnqLGPx0xFG1n4I_gySoqB3Eku-FgJbx2dT1BwqeAgrl686fapUDPDHlzuqDq5-hVikdvKpX22U/s640/Screenshot+%25282078%2529.png",
+    "source": "https://www.thennowmovielocations.com/2017/05/the-lords-of-salem.html",
+    "screenRatio": 1.87281,
+    "screenPosition": "top",
+    "alt": "A lone figure faces the water at the far end of a wooden pier.",
+    "credit": "The Lords of Salem (2012) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRPOlxQ6FJgSyvjw3qeSl5eTa080pNLPXiV3kfrlT87_Nk0Xfpv9zg_IqPhs3sQ5iBDnqLGPx0xFG1n4I_gySoqB3Eku-FgJbx2dT1BwqeAgrl686fapUDPDHlzuqDq5-hVikdvKpX22U/s640/Screenshot+%25282078%2529.png",
+    "source": "https://www.thennowmovielocations.com/2017/05/the-lords-of-salem.html",
+    "screenRatio": 1.87281,
+    "screenPosition": "bottom",
+    "alt": "A wide planked pier narrowing to a rail against open water.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "Check pier access and keep back from the edge."
+  }
+}

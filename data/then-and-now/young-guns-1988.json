@@ -1,0 +1,47 @@
+{
+  "id": "young-guns-1988",
+  "film": "Young Guns",
+  "year": 1988,
+  "imdb": "tt0096487",
+  "city": "Los Cerrillos",
+  "country": "United States",
+  "place": "First Street",
+  "lat": 35.42917,
+  "lon": -106.12667,
+  "scene": "Outside the saloon",
+  "description": "A horse stands beside a wooden porch with two men to the right.",
+  "hint": "Frame the porch from public ground with two companions near a post at the right.",
+  "analysis": "The porch supports divide the standing men and the horse into distinct groups.",
+  "source": "https://www.thennowmovielocations.com/2015/04/young-guns.html",
+  "credits": {
+    "cinematography": [
+      "Dean Semler"
+    ],
+    "production": [
+      "Morgan Creek Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Young_Guns_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-AAnxi7l45u6EGFTXU_3Swf7Mlvs69i6yFgWV3sOveu0rtu70Tni08rxIsrFkWggLNjOOyfY7Yvvu6hAjnEBp1UQNfXR1-eRGWXKMLl7XXV-3jGGAN81eEf2toyfy-kLDz7eenOk-qMSR/s1600/YoungGuns18.JPG",
+    "source": "https://www.thennowmovielocations.com/2015/04/young-guns.html",
+    "screenRatio": 1.7695,
+    "screenPosition": "top",
+    "alt": "A horse stands beside a wooden porch with two men to the right.",
+    "credit": "Young Guns (1988) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-AAnxi7l45u6EGFTXU_3Swf7Mlvs69i6yFgWV3sOveu0rtu70Tni08rxIsrFkWggLNjOOyfY7Yvvu6hAjnEBp1UQNfXR1-eRGWXKMLl7XXV-3jGGAN81eEf2toyfy-kLDz7eenOk-qMSR/s1600/YoungGuns18.JPG",
+    "source": "https://www.thennowmovielocations.com/2015/04/young-guns.html",
+    "screenRatio": 1.7695,
+    "screenPosition": "bottom",
+    "alt": "A row of yellow and red shopfronts with a white balcony.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The village stood in for Lincoln. The comparison shows a wider stretch of the street."
+  }
+}

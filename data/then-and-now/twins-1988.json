@@ -1,0 +1,47 @@
+{
+  "id": "twins-1988",
+  "film": "Twins",
+  "year": 1988,
+  "imdb": "tt0096320",
+  "city": "Santa Fe",
+  "country": "United States",
+  "place": "East San Francisco Street facing the cathedral",
+  "lat": 35.6865,
+  "lon": -105.9363,
+  "scene": "The twins go shopping",
+  "description": "A crowd fills the street between low adobe storefronts and two bell towers.",
+  "hint": "Look east from the sidewalk toward the cathedral and center its rose window between the rooftops.",
+  "analysis": "The paired bell towers stop the two lines of shops from receding any farther.",
+  "source": "https://www.thennowmovielocations.com/2022/11/twins.html",
+  "credits": {
+    "cinematography": [
+      "Andrzej Bartkowiak"
+    ],
+    "production": [
+      "Ivan Reitman Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Twins_(1988_film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBFtqGfBskXk76WtFL4Bu6S7lKHihCzvpF3D5Vac6fz2JMihpqG7D25NadPlFXub3xgRF1a706txxQDQGOtpiQo10u7kytecTgfomIqPrhyoI0Y7sIDjJiJfaVgFJjjDCCwwHZxd3JE2cHwgceghaGIq7Tyi9O49UXPrxuag96OFmw3soh5TkJ_jzs/w578-h640/Twins10.png",
+    "source": "https://www.thennowmovielocations.com/2022/11/twins.html",
+    "screenRatio": 1.80625,
+    "screenPosition": "top",
+    "alt": "A crowd fills the street between low adobe storefronts and two bell towers.",
+    "credit": "Twins (1988) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBFtqGfBskXk76WtFL4Bu6S7lKHihCzvpF3D5Vac6fz2JMihpqG7D25NadPlFXub3xgRF1a706txxQDQGOtpiQo10u7kytecTgfomIqPrhyoI0Y7sIDjJiJfaVgFJjjDCCwwHZxd3JE2cHwgceghaGIq7Tyi9O49UXPrxuag96OFmw3soh5TkJ_jzs/w578-h640/Twins10.png",
+    "source": "https://www.thennowmovielocations.com/2022/11/twins.html",
+    "screenRatio": 1.80625,
+    "screenPosition": "bottom",
+    "alt": "The cathedral towers at the end of a street lined with shops and cars.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The pin marks the cathedral at the end of the view."
+  }
+}

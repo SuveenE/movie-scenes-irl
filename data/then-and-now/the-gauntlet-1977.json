@@ -1,0 +1,47 @@
+{
+  "id": "the-gauntlet-1977",
+  "film": "The Gauntlet",
+  "year": 1977,
+  "imdb": "tt0076070",
+  "city": "Superior",
+  "country": "United States",
+  "place": "Main Street near 371 West Main",
+  "lat": 33.293363,
+  "lon": -111.098823,
+  "scene": "The bus station",
+  "description": "Two figures walk together against the steep hill at the end of the street.",
+  "hint": "Work from the sidewalk and frame two companions walking side by side with the ridge above them.",
+  "analysis": "The broad pavement isolates the pair beneath the rugged skyline.",
+  "source": "https://www.thennowmovielocations.com/2025/02/the-gauntlet.html",
+  "credits": {
+    "cinematography": [
+      "Rexford L. Metz"
+    ],
+    "production": [
+      "The Malpaso Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Gauntlet_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigPt8gDiSAK8AOJgaBLe8Ej3evNfPC5wOEGQ9vtQWiom136BCC0FaEKUkr-JKDETkNFNW0Krqut4dwSZUPPtz25FHzRE9xrCEIHeGkx7V3xtgb7Zl4OXq9NrFah66Lj739gZBmUCOhQpkTBuc6Man_E0U4CzA-Ona03KIcG7S3Ec7jKGDdAEqwxsuA2hg/w640-h596/Gauntlet21.png",
+    "source": "https://www.thennowmovielocations.com/2025/02/the-gauntlet.html",
+    "screenRatio": 2.14765,
+    "screenPosition": "top",
+    "alt": "Two figures walk together against the steep hill at the end of the street.",
+    "credit": "The Gauntlet (1977) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigPt8gDiSAK8AOJgaBLe8Ej3evNfPC5wOEGQ9vtQWiom136BCC0FaEKUkr-JKDETkNFNW0Krqut4dwSZUPPtz25FHzRE9xrCEIHeGkx7V3xtgb7Zl4OXq9NrFah66Lj739gZBmUCOhQpkTBuc6Man_E0U4CzA-Ona03KIcG7S3Ec7jKGDdAEqwxsuA2hg/w640-h596/Gauntlet21.png",
+    "source": "https://www.thennowmovielocations.com/2025/02/the-gauntlet.html",
+    "screenRatio": 2.14765,
+    "screenPosition": "bottom",
+    "alt": "A broad view down Main Street toward a rocky hillside.",
+    "credit": "Paul Slattery · Then & Now Movie Locations"
+  },
+  "caution": "Keep everyone out of the roadway."
+}

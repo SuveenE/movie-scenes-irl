@@ -1,0 +1,49 @@
+{
+  "id": "lost-highway-1997",
+  "film": "Lost Highway",
+  "year": 1997,
+  "imdb": "tt0116922",
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "Former Firestone station, 800 South La Brea Avenue",
+  "lat": 34.06045,
+  "lon": -118.344617,
+  "scene": "Arnie’s garage",
+  "description": "A long service canopy curves toward the corner beneath a raised Firestone sign.",
+  "hint": "Use the opposite corner and keep the tall sign above the curve of the roof.",
+  "analysis": "The thin roof draws a line through the middle of the picture, leaving space for the sign above.",
+  "source": "https://www.thennowmovielocations.com/2022/04/lost-highway.html",
+  "credits": {
+    "cinematography": [
+      "Peter Deming"
+    ],
+    "production": [
+      "Ciby 2000",
+      "Asymmetrical Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lost_Highway_(film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDlA1fJ7t2rEzmEL1xcaPUWabkvsts7SrG2EzZhAH-JVarga_Ww6FX8SI5SqvXmwT5_NeKTY1AsWl02sndH6ARHNX4R5tZW3C3-m9KG5YsTqkuo00Fp89foMetBhQs84F0o7wHtu15EpIJ9hXd-nh2BPToKwPK7mfstj3IdFlTQPyBUsFVtILWdPzo/w640-h590/LostHighway6.png",
+    "source": "https://www.thennowmovielocations.com/2022/04/lost-highway.html",
+    "screenRatio": 2.17317,
+    "screenPosition": "top",
+    "alt": "A long service canopy curves toward the corner beneath a raised Firestone sign.",
+    "credit": "Lost Highway (1997) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDlA1fJ7t2rEzmEL1xcaPUWabkvsts7SrG2EzZhAH-JVarga_Ww6FX8SI5SqvXmwT5_NeKTY1AsWl02sndH6ARHNX4R5tZW3C3-m9KG5YsTqkuo00Fp89foMetBhQs84F0o7wHtu15EpIJ9hXd-nh2BPToKwPK7mfstj3IdFlTQPyBUsFVtILWdPzo/w640-h590/LostHighway6.png",
+    "source": "https://www.thennowmovielocations.com/2022/04/lost-highway.html",
+    "screenRatio": 2.17317,
+    "screenPosition": "bottom",
+    "alt": "The rounded canopy and high Firestone sign seen across traffic.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The garage has changed use."
+  },
+  "metatake": "lost-highway-1997"
+}

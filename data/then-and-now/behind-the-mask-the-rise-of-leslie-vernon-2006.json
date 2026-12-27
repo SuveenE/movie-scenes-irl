@@ -1,0 +1,48 @@
+{
+  "id": "behind-the-mask-the-rise-of-leslie-vernon-2006",
+  "film": "Behind the Mask: The Rise of Leslie Vernon",
+  "year": 2006,
+  "imdb": "tt0437857",
+  "city": "Troutdale",
+  "country": "United States",
+  "place": "Historic Columbia River Highway near 329 East",
+  "lat": 45.540801,
+  "lon": -122.385972,
+  "scene": "Reporting outside the lounge",
+  "description": "A woman holds a microphone in front of shop windows and a red sign.",
+  "hint": "Place a friend slightly right of center and let the shops recede over their left shoulder.",
+  "analysis": "The microphone draws the focus toward the reporter in a deep street perspective.",
+  "source": "https://www.thennowmovielocations.com/2025/01/behind-mask-rise-of-leslie-vernon.html",
+  "credits": {
+    "cinematography": [
+      "Jaron Presant"
+    ],
+    "production": [
+      "GlenEcho Entertainment",
+      "Code Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Behind_the_Mask:_The_Rise_of_Leslie_Vernon"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgw5byTZbL_M3XmhHU55xy8w4gQMLAIMm4-WmGzDAKSYOAhw4sE9Yg-ZHNKJ8PoYatHw1-2WHrI_oBIfwrrTjK9KteQUDh-LZWv64WG72-sn6AzpsdnRol76jX_SQP0pXmmti3ufPUhYiK7W65PrEWnlarD_6ooZKa5ERDzGgdKnQ42nRqgehz2GM0QzrE/w578-h640/BehindTheMask8.png",
+    "source": "https://www.thennowmovielocations.com/2025/01/behind-mask-rise-of-leslie-vernon.html",
+    "screenRatio": 1.80625,
+    "screenPosition": "top",
+    "alt": "A woman holds a microphone in front of shop windows and a red sign.",
+    "credit": "Behind the Mask: The Rise of Leslie Vernon (2006) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgw5byTZbL_M3XmhHU55xy8w4gQMLAIMm4-WmGzDAKSYOAhw4sE9Yg-ZHNKJ8PoYatHw1-2WHrI_oBIfwrrTjK9KteQUDh-LZWv64WG72-sn6AzpsdnRol76jX_SQP0pXmmti3ufPUhYiK7W65PrEWnlarD_6ooZKa5ERDzGgdKnQ42nRqgehz2GM0QzrE/w578-h640/BehindTheMask8.png",
+    "source": "https://www.thennowmovielocations.com/2025/01/behind-mask-rise-of-leslie-vernon.html",
+    "screenRatio": 1.80625,
+    "screenPosition": "bottom",
+    "alt": "Brick storefronts and parked cars flanking a long sidewalk.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The sidewalk signs have changed since the shoot."
+  }
+}

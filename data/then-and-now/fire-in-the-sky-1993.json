@@ -1,0 +1,48 @@
+{
+  "id": "fire-in-the-sky-1993",
+  "film": "Fire in the Sky",
+  "year": 1993,
+  "imdb": "tt0106912",
+  "city": "Idleyld Park",
+  "country": "United States",
+  "place": "North Umpqua Highway at number 24601",
+  "lat": 43.333623,
+  "lon": -123.009658,
+  "scene": "The roadside bar",
+  "description": "A dark truck pulls up outside a glowing entrance beneath the trees.",
+  "hint": "From a safe public viewpoint, angle along the front so the roof descends toward the right.",
+  "analysis": "The red glow near the doorway cuts through the dark mass of truck and trees.",
+  "source": "https://www.thennowmovielocations.com/2017/10/fire-in-sky.html",
+  "credits": {
+    "cinematography": [
+      "Bill Pope"
+    ],
+    "production": [
+      "Wizan/Black Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fire_in_the_Sky"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjw5FF6XJfljZ68vHg40CThav0FRhLkacOgmR1QgJn4gkMy5j0qJb1fJ235qgTgjXIRAM6S2fnnWkKIJ9Qep3_qQzyG9DcbI3vXP6oo1PlLtDo-Ekrm2G6xjwZZt_tikQS6Va1K5bMpBC8/s640/Screenshot+%25282617%2529.png",
+    "source": "https://www.thennowmovielocations.com/2017/10/fire-in-sky.html",
+    "screenRatio": 1.8758,
+    "screenPosition": "top",
+    "alt": "A dark truck pulls up outside a glowing entrance beneath the trees.",
+    "credit": "Fire in the Sky (1993) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjw5FF6XJfljZ68vHg40CThav0FRhLkacOgmR1QgJn4gkMy5j0qJb1fJ235qgTgjXIRAM6S2fnnWkKIJ9Qep3_qQzyG9DcbI3vXP6oo1PlLtDo-Ekrm2G6xjwZZt_tikQS6Va1K5bMpBC8/s640/Screenshot+%25282617%2529.png",
+    "source": "https://www.thennowmovielocations.com/2017/10/fire-in-sky.html",
+    "screenRatio": 1.8758,
+    "screenPosition": "bottom",
+    "alt": "A long roadside building with a pale lower story and forest behind.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The daylight view shows changes to the building and the forecourt."
+  },
+  "caution": "Avoid the highway shoulder and private lots."
+}

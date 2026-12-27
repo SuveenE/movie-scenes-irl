@@ -1,0 +1,49 @@
+{
+  "id": "the-howling-1981",
+  "film": "The Howling",
+  "year": 1981,
+  "imdb": "tt0082533",
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "Vermont Canyon tennis courts",
+  "lat": 34.118029,
+  "lon": -118.293942,
+  "scene": "At the tennis net",
+  "description": "Two players stand on one side of the net with rackets lowered.",
+  "hint": "On a booked court, angle along the net with two friends staggered on the left.",
+  "analysis": "The net narrows into the distance and separates the two players from the empty foreground.",
+  "source": "https://www.thennowmovielocations.com/2015/01/the-howling.html",
+  "credits": {
+    "cinematography": [
+      "John Hora"
+    ],
+    "production": [
+      "International Film Investors",
+      "Wescom Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Howling_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijWo8GAkeyZ0Pa_801ZhJXfjyDFPyKyOVti4VU0ZgPDJ9OP2H7rorNRjkaYeoDuOQW3eHo9w1hs4eBpWIknugqf4_7U2nTtcIqCoP6MNrfV_PpN4if55L7f8fM4dglr9NSeGBOK-Xp-9qk/s640/Screenshot+%2528105%2529.png",
+    "source": "https://www.thennowmovielocations.com/2015/01/the-howling.html",
+    "screenRatio": 1.8505,
+    "screenPosition": "top",
+    "alt": "Two players stand on one side of the net with rackets lowered.",
+    "credit": "The Howling (1981) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijWo8GAkeyZ0Pa_801ZhJXfjyDFPyKyOVti4VU0ZgPDJ9OP2H7rorNRjkaYeoDuOQW3eHo9w1hs4eBpWIknugqf4_7U2nTtcIqCoP6MNrfV_PpN4if55L7f8fM4dglr9NSeGBOK-Xp-9qk/s640/Screenshot+%2528105%2529.png",
+    "source": "https://www.thennowmovielocations.com/2015/01/the-howling.html",
+    "screenRatio": 1.8505,
+    "screenPosition": "bottom",
+    "alt": "An empty green tennis court with net and white boundary lines.",
+    "credit": "Paul Slattery · Then & Now Movie Locations"
+  },
+  "caution": "Follow court reservation rules.",
+  "metatake": "the-howling-1981"
+}

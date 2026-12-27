@@ -1,0 +1,48 @@
+{
+  "id": "silver-bullet-1985",
+  "film": "Silver Bullet",
+  "year": 1985,
+  "imdb": "tt0090021",
+  "city": "Wilmington",
+  "country": "United States",
+  "place": "Greenfield Lake Park",
+  "lat": 34.209809,
+  "lon": -77.941149,
+  "scene": "Cycling past the gazebo",
+  "description": "A rider approaches the camera with a shaded gazebo behind her.",
+  "hint": "On the park path, place a companion beside a bicycle so the roof peeks over one shoulder.",
+  "analysis": "The gazebo roof draws attention back to the rider’s head between two tree trunks.",
+  "source": "https://www.thennowmovielocations.com/2015/07/silver-bullet.html",
+  "credits": {
+    "cinematography": [
+      "Armando Nannuzzi"
+    ],
+    "production": [
+      "Dino De Laurentiis Company",
+      "Famous Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Silver_Bullet_(film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-Zy5ZG8gwpwWGRkei6gHvcrqI8iUXKQhH8XfGu81L8ldzx1IIz1aO13WJfr_a3n4YbeP-TA4hzsGxH3Bf0YvEy0rX2a-efaFilEnfKaWxkuwY65MwBJe8hvt58HhyphenhyphenFA99YSQlzdWzfmfj/s640/SilverBullet18.JPG",
+    "source": "https://www.thennowmovielocations.com/2015/07/silver-bullet.html",
+    "screenRatio": 1.97168,
+    "screenPosition": "top",
+    "alt": "A rider approaches the camera with a shaded gazebo behind her.",
+    "credit": "Silver Bullet (1985) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-Zy5ZG8gwpwWGRkei6gHvcrqI8iUXKQhH8XfGu81L8ldzx1IIz1aO13WJfr_a3n4YbeP-TA4hzsGxH3Bf0YvEy0rX2a-efaFilEnfKaWxkuwY65MwBJe8hvt58HhyphenhyphenFA99YSQlzdWzfmfj/s640/SilverBullet18.JPG",
+    "source": "https://www.thennowmovielocations.com/2015/07/silver-bullet.html",
+    "screenRatio": 1.97168,
+    "screenPosition": "bottom",
+    "alt": "A path curves through trees alongside a red-roofed gazebo.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The path and landscaping have changed."
+  }
+}

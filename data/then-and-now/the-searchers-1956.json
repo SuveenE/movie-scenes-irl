@@ -1,0 +1,49 @@
+{
+  "id": "the-searchers-1956",
+  "film": "The Searchers",
+  "year": 1956,
+  "imdb": "tt0049730",
+  "city": "Oljato-Monument Valley",
+  "country": "United States",
+  "place": "The Thumb, Monument Valley Navajo Tribal Park",
+  "lat": 36.983,
+  "lon": -110.1,
+  "scene": "The search party below the spire",
+  "description": "A slender sandstone tower stands apart from a massive rock face on the right.",
+  "hint": "From an authorized viewpoint along Valley Drive, keep the narrow formation on the left and the cliff against the right edge.",
+  "analysis": "The gap between the formations opens a bright wedge of sky above the desert floor.",
+  "source": "https://www.thennowmovielocations.com/2025/11/the-searchers.html",
+  "credits": {
+    "cinematography": [
+      "Winton C. Hoch"
+    ],
+    "production": [
+      "C.V. Whitney Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Searchers"
+    ]
+  },
+  "ease": 3,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTDch_TXlEgVsb5d-G9Zj0EnhiHsWJxezGsJTwHUjY2xrmKOnVLsHLpiII6n2IskzdguAx4HyADkv5JDD1fLPVTQ5pfZm1NILBgVBeiXmfXkANnSbn7N9zxzPw0ghG6zkQvQBHlHTBUemJq6M1ajNlEasDP81PrAVQqpOQiCTH_-MGi3yM4ZrVC4KEHsk/w578-h640/Searchers4.png",
+    "source": "https://www.thennowmovielocations.com/2025/11/the-searchers.html",
+    "screenRatio": 1.80908,
+    "screenPosition": "top",
+    "alt": "A slender sandstone tower stands apart from a massive rock face on the right.",
+    "credit": "The Searchers (1956) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTDch_TXlEgVsb5d-G9Zj0EnhiHsWJxezGsJTwHUjY2xrmKOnVLsHLpiII6n2IskzdguAx4HyADkv5JDD1fLPVTQ5pfZm1NILBgVBeiXmfXkANnSbn7N9zxzPw0ghG6zkQvQBHlHTBUemJq6M1ajNlEasDP81PrAVQqpOQiCTH_-MGi3yM4ZrVC4KEHsk/w578-h640/Searchers4.png",
+    "source": "https://www.thennowmovielocations.com/2025/11/the-searchers.html",
+    "screenRatio": 1.80908,
+    "screenPosition": "bottom",
+    "alt": "Sunlit red sandstone formations separated by a deep notch.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The pin identifies the park. The Thumb stands near North Window Drive."
+  },
+  "caution": "Follow park directions and use designated pullouts only.",
+  "metatake": "the-searchers-1956"
+}

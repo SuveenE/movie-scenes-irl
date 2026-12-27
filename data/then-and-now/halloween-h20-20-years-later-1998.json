@@ -1,0 +1,48 @@
+{
+  "id": "halloween-h20-20-years-later-1998",
+  "film": "Halloween H20: 20 Years Later",
+  "year": 1998,
+  "imdb": "tt0120694",
+  "city": "La Puente",
+  "country": "United States",
+  "place": "Main Street",
+  "lat": 34.020042,
+  "lon": -117.950174,
+  "scene": "Along the shop windows",
+  "description": "A woman walks toward the camera close to the window displays.",
+  "hint": "Look along Main Street from under an awning and keep the walking subject just right of center.",
+  "analysis": "The row of display windows and parked cars channels the walk toward the camera.",
+  "source": "https://www.thennowmovielocations.com/2012/05/halloween-h20-20-years-later.html",
+  "credits": {
+    "cinematography": [
+      "Daryn Okada"
+    ],
+    "production": [
+      "Nightfall Productions",
+      "Trancas International"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halloween_H20:_20_Years_Later"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHUlWN82PVsjcQolXC4RMTo-aovMOuCz65Ae5gzmOmY1G64gu9s-FtX7UTH3NJ2tFb28DfLl8nAWhCuKZaieAmp_yBG-6C3jPvVxUPdZn1C3v8u5MiMGYdeMZ1cH8_Sp1Hmjo9Q86Tgios/s640/Screenshot+%2528389%2529.png",
+    "source": "https://www.thennowmovielocations.com/2012/05/halloween-h20-20-years-later.html",
+    "screenRatio": 2.0,
+    "screenPosition": "top",
+    "alt": "A woman walks toward the camera close to the window displays.",
+    "credit": "Halloween H20: 20 Years Later (1998) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHUlWN82PVsjcQolXC4RMTo-aovMOuCz65Ae5gzmOmY1G64gu9s-FtX7UTH3NJ2tFb28DfLl8nAWhCuKZaieAmp_yBG-6C3jPvVxUPdZn1C3v8u5MiMGYdeMZ1cH8_Sp1Hmjo9Q86Tgios/s640/Screenshot+%2528389%2529.png",
+    "source": "https://www.thennowmovielocations.com/2012/05/halloween-h20-20-years-later.html",
+    "screenRatio": 2.0,
+    "screenPosition": "bottom",
+    "alt": "Shop windows line the sidewalk next to a green lamppost.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The pin marks the downtown stretch of Main Street."
+  }
+}

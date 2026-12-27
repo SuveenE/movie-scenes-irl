@@ -1,0 +1,48 @@
+{
+  "id": "varsity-blues-1999",
+  "film": "Varsity Blues",
+  "year": 1999,
+  "imdb": "tt0139699",
+  "city": "Georgetown",
+  "country": "United States",
+  "place": "Former Sears site, North Austin Avenue",
+  "lat": 30.648816,
+  "lon": -97.677464,
+  "scene": "Sunset above the shops",
+  "description": "An orange sun sinks behind a dark roof and silhouetted letters.",
+  "hint": "Keep the roof in the bottom third and use soft evening light to outline the tree at the right.",
+  "analysis": "The narrow dark strip of building makes the sky take up nearly the whole shot.",
+  "source": "https://www.thennowmovielocations.com/2014/05/varsity-blues.html",
+  "credits": {
+    "cinematography": [
+      "Chuck Cohen"
+    ],
+    "production": [
+      "MTV Productions",
+      "Tollin/Robbins Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Varsity_Blues_(film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYwthXBgn-5ij9vsGLsEgp_T35HAZks-RawARpj-tsH3dXiY0x71-oSEkGGmW4ZhOylMLD1fwKP0K3BJzxa13UTnwLYItwFt95I4erotc_hk8xS-Ehtf5DjFfK3uR2V2lDnxg-xFDl-xFx/s1600/VarsityBlues12.JPG",
+    "source": "https://www.thennowmovielocations.com/2014/05/varsity-blues.html",
+    "screenRatio": 1.85487,
+    "screenPosition": "top",
+    "alt": "An orange sun sinks behind a dark roof and silhouetted letters.",
+    "credit": "Varsity Blues (1999) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYwthXBgn-5ij9vsGLsEgp_T35HAZks-RawARpj-tsH3dXiY0x71-oSEkGGmW4ZhOylMLD1fwKP0K3BJzxa13UTnwLYItwFt95I4erotc_hk8xS-Ehtf5DjFfK3uR2V2lDnxg-xFDl-xFx/s1600/VarsityBlues12.JPG",
+    "source": "https://www.thennowmovielocations.com/2014/05/varsity-blues.html",
+    "screenRatio": 1.85487,
+    "screenPosition": "bottom",
+    "alt": "A low storefront with Sears letters beneath an overhanging tree.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The photograph records the Sears sign at this address. It may have changed."
+  }
+}

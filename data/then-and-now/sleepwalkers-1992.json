@@ -1,0 +1,48 @@
+{
+  "id": "sleepwalkers-1992",
+  "film": "Sleepwalkers",
+  "year": 1992,
+  "imdb": "tt0105428",
+  "city": "Santa Monica",
+  "country": "United States",
+  "place": "Aero Theatre, Montana Avenue",
+  "lat": 34.031854,
+  "lon": -118.495487,
+  "scene": "At the ticket booth",
+  "description": "A woman stands to the left of a ticket kiosk framed by lit posters.",
+  "hint": "From the sidewalk, frame the entrance under the marquee and place a companion to the left of center.",
+  "analysis": "The row of posters leads toward the central kiosk and the figure beyond it.",
+  "source": "https://www.thennowmovielocations.com/2016/03/sleepwalkers.html",
+  "credits": {
+    "cinematography": [
+      "Rodney Charters"
+    ],
+    "production": [
+      "Ion Pictures",
+      "Victor & Grais Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sleepwalkers_(1992_film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBmhybrlsXxKY2C6sUWNvjwOMVamOO2MobQNAjkGOPyvSX9RNCbmg5wVvEG15yadEzLQctKUx58KOgFJofERAYxvbvl-Vv99dNZ4fakYyW7HQBHF2MbxL2UgLp9UimrSd2C1tNa_l9Gb1c/s640/Sleepwalkers2.png",
+    "source": "https://www.thennowmovielocations.com/2016/03/sleepwalkers.html",
+    "screenRatio": 2.052,
+    "screenPosition": "top",
+    "alt": "A woman stands to the left of a ticket kiosk framed by lit posters.",
+    "credit": "Sleepwalkers (1992) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBmhybrlsXxKY2C6sUWNvjwOMVamOO2MobQNAjkGOPyvSX9RNCbmg5wVvEG15yadEzLQctKUx58KOgFJofERAYxvbvl-Vv99dNZ4fakYyW7HQBHF2MbxL2UgLp9UimrSd2C1tNa_l9Gb1c/s640/Sleepwalkers2.png",
+    "source": "https://www.thennowmovielocations.com/2016/03/sleepwalkers.html",
+    "screenRatio": 2.052,
+    "screenPosition": "bottom",
+    "alt": "The Aero marquee above the recessed entrance and poster cases.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The comparison shows the wider theater facade by day."
+  }
+}

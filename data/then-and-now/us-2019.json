@@ -1,0 +1,49 @@
+{
+  "id": "us-2019",
+  "film": "Us",
+  "year": 2019,
+  "imdb": "tt6857112",
+  "city": "Santa Cruz",
+  "country": "United States",
+  "place": "Santa Cruz Beach Boardwalk",
+  "lat": 36.964444,
+  "lon": -122.016656,
+  "scene": "Among the concession stands",
+  "description": "Two people stand with their backs partly turned beneath the lights of the midway.",
+  "hint": "Frame two companions from behind with the concession lights at shoulder height and the coaster high on the left.",
+  "analysis": "The silhouettes split the bright row of stalls into separate pools of light.",
+  "source": "https://www.thennowmovielocations.com/2019/08/us.html",
+  "credits": {
+    "cinematography": [
+      "Mike Gioulakis"
+    ],
+    "production": [
+      "Blumhouse Productions",
+      "Monkeypaw Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Us_(2019_film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiv1Dk6XBJgmqyR3PNAHxZm6yD3c9mTr_abf-DM_A7wz3p_819m0WNFsYvnxnKX0jU_OwilG6rYUXX4LPEoiFQPj9x0D5R842yCza201m3a7P_PuNKqp9LBTOhICjuzGaREKCwytFDaTzs/s640/Us3.png",
+    "source": "https://www.thennowmovielocations.com/2019/08/us.html",
+    "screenRatio": 1.92188,
+    "screenPosition": "top",
+    "alt": "Two people stand with their backs partly turned beneath the lights of the midway.",
+    "credit": "Us (2019) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiv1Dk6XBJgmqyR3PNAHxZm6yD3c9mTr_abf-DM_A7wz3p_819m0WNFsYvnxnKX0jU_OwilG6rYUXX4LPEoiFQPj9x0D5R842yCza201m3a7P_PuNKqp9LBTOhICjuzGaREKCwytFDaTzs/s640/Us3.png",
+    "source": "https://www.thennowmovielocations.com/2019/08/us.html",
+    "screenRatio": 1.92188,
+    "screenPosition": "bottom",
+    "alt": "The lit coaster rises above a food counter and red umbrellas.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The comparison shows the same midway under its evening lights."
+  },
+  "metatake": "us-2019"
+}

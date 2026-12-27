@@ -1,0 +1,50 @@
+{
+  "id": "army-of-darkness-1992",
+  "film": "Army of Darkness",
+  "year": 1992,
+  "imdb": "tt0106308",
+  "city": "Acton",
+  "country": "United States",
+  "place": "Polsa Rosa Ranch, Soledad Canyon Road",
+  "lat": 34.438467,
+  "lon": -118.247962,
+  "scene": "The castle in the hills",
+  "description": "Riders approach a gray fortress against a rounded hill.",
+  "hint": "From a legal overlook, place small figures low against the skyline and leave the middle for the imagined walls.",
+  "analysis": "The tiny riders establish the height of the towers behind them.",
+  "source": "https://www.thennowmovielocations.com/2016/12/army-of-darkness.html",
+  "credits": {
+    "cinematography": [
+      "Bill Pope"
+    ],
+    "production": [
+      "Dino De Laurentiis Communications",
+      "Renaissance Pictures",
+      "Introvision International, Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Army_of_Darkness"
+    ]
+  },
+  "ease": 1,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzh6mGFraksoGydeAHGGBPN-2oh8SnADETt4K6HEFuUY8zSbgrxkIqicKbS_CdIHATXs3XQNmwtNUv8g4eBZYfPxCknaGRmRo_uDTfATPFbnqxXCTUEP3pL5IJtalm97ngYdjtW6iNjoc/s640/Screenshot+%25281883%2529.png",
+    "source": "https://www.thennowmovielocations.com/2016/12/army-of-darkness.html",
+    "screenRatio": 1.8848,
+    "screenPosition": "top",
+    "alt": "Riders approach a gray fortress against a rounded hill.",
+    "credit": "Army of Darkness (1992) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzh6mGFraksoGydeAHGGBPN-2oh8SnADETt4K6HEFuUY8zSbgrxkIqicKbS_CdIHATXs3XQNmwtNUv8g4eBZYfPxCknaGRmRo_uDTfATPFbnqxXCTUEP3pL5IJtalm97ngYdjtW6iNjoc/s640/Screenshot+%25281883%2529.png",
+    "source": "https://www.thennowmovielocations.com/2016/12/army-of-darkness.html",
+    "screenRatio": 1.8848,
+    "screenPosition": "bottom",
+    "alt": "Open grass and bare hills without the fortress.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The fortress was a film set. Only the landscape remains in the comparison."
+  },
+  "caution": "Private ranch. Recreate the view on accessible ground elsewhere."
+}

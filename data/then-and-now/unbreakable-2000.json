@@ -1,0 +1,51 @@
+{
+  "id": "unbreakable-2000",
+  "film": "Unbreakable",
+  "year": 2000,
+  "imdb": "tt0217869",
+  "city": "Philadelphia",
+  "country": "United States",
+  "place": "Franklin Field, University of Pennsylvania",
+  "lat": 39.951326,
+  "lon": -75.190418,
+  "scene": "Stadium arches",
+  "description": "A steel framework cuts across the curved wall and repeated arches of Franklin Field.",
+  "hint": "On a public path outside the stadium, keep the low steelwork across the bottom third and follow the curve to the right.",
+  "analysis": "The regular arches bend away at the edge, making the stadium feel larger than the frame.",
+  "source": "https://www.thennowmovielocations.com/2020/09/unbreakable.html",
+  "credits": {
+    "cinematography": [
+      "Eduardo Serra"
+    ],
+    "production": [
+      "Touchstone Pictures",
+      "Blinding Edge Pictures",
+      "Barry Mendel Productions",
+      "Limited Edition Productions Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Unbreakable_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiczkDoO21m0LYSlfjM0V5SILQlOihcp6zhR2zZLBULyKV7uL2UNplSPe-8NF_N3BiVG85W1sQC5d0VMtwE53xkhCm2UGebcJK3PNRBpwuwUljlKPJrvVKnEKmACQN-2I1jtasH8iN_Ruc/s640/Unbreakable9.png",
+    "source": "https://www.thennowmovielocations.com/2020/09/unbreakable.html",
+    "screenRatio": 2.17317,
+    "screenPosition": "top",
+    "alt": "A steel framework cuts across the curved wall and repeated arches of Franklin Field.",
+    "credit": "Unbreakable (2000) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiczkDoO21m0LYSlfjM0V5SILQlOihcp6zhR2zZLBULyKV7uL2UNplSPe-8NF_N3BiVG85W1sQC5d0VMtwE53xkhCm2UGebcJK3PNRBpwuwUljlKPJrvVKnEKmACQN-2I1jtasH8iN_Ruc/s640/Unbreakable9.png",
+    "source": "https://www.thennowmovielocations.com/2020/09/unbreakable.html",
+    "screenRatio": 2.17317,
+    "screenPosition": "bottom",
+    "alt": "Two tiers of arches above a steel structure with banners.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "Banners now interrupt the row of arches in the comparison."
+  },
+  "metatake": "unbreakable-2000"
+}

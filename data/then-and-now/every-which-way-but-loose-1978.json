@@ -1,0 +1,47 @@
+{
+  "id": "every-which-way-but-loose-1978",
+  "film": "Every Which Way But Loose",
+  "year": 1978,
+  "imdb": "tt0077523",
+  "city": "Santa Fe",
+  "country": "United States",
+  "place": "Cottonwood Court on Cerrillos Road",
+  "lat": 35.66611,
+  "lon": -105.970677,
+  "scene": "The motel sign",
+  "description": "The Cottonwood Court neon shines beside a dark road at night.",
+  "hint": "From the sidewalk, fill the left half with the sign and leave the street visible on the right.",
+  "analysis": "Bright stacked letters sit beside a row of tiny distant lights.",
+  "source": "https://www.thennowmovielocations.com/2025/09/every-which-way-but-loose.html",
+  "credits": {
+    "cinematography": [
+      "Rexford L. Metz"
+    ],
+    "production": [
+      "The Malpaso Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Every_Which_Way_but_Loose"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBN9IiUTaRmHuzV5LGeO7LdI_O6hFfWqWd8ofzC3OMB9UYvLujqRH-scCjmk5xGbBX70LeHnPrKnUFH5BQzknMEPZXSccr4GGMetJHXJafYt4VqcdGymd3VxZ7uYFJt865mgAUXeZMhsh79EXXXj5pTsd-2xsY2blLAwBvEpIo38dZNgZ812ieXkt6gek/w580-h640/EveryWhichWayBL8.png",
+    "source": "https://www.thennowmovielocations.com/2025/09/every-which-way-but-loose.html",
+    "screenRatio": 1.80937,
+    "screenPosition": "top",
+    "alt": "The Cottonwood Court neon shines beside a dark road at night.",
+    "credit": "Every Which Way But Loose (1978) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBN9IiUTaRmHuzV5LGeO7LdI_O6hFfWqWd8ofzC3OMB9UYvLujqRH-scCjmk5xGbBX70LeHnPrKnUFH5BQzknMEPZXSccr4GGMetJHXJafYt4VqcdGymd3VxZ7uYFJt865mgAUXeZMhsh79EXXXj5pTsd-2xsY2blLAwBvEpIo38dZNgZ812ieXkt6gek/w580-h640/EveryWhichWayBL8.png",
+    "source": "https://www.thennowmovielocations.com/2025/09/every-which-way-but-loose.html",
+    "screenRatio": 1.80937,
+    "screenPosition": "bottom",
+    "alt": "The tall motel sign and utility poles in daylight.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The comparison shows the unlit sign in daylight."
+  }
+}

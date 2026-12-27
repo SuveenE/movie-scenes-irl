@@ -1,0 +1,50 @@
+{
+  "id": "office-space-1999",
+  "film": "Office Space",
+  "year": 1999,
+  "imdb": "tt0151804",
+  "city": "Austin",
+  "country": "United States",
+  "place": "Office building at 4120 Freidrich Lane",
+  "lat": 30.213655,
+  "lon": -97.746211,
+  "scene": "The Initech lawn",
+  "description": "A line of cars separates an office block from a green lawn and a small sign.",
+  "hint": "From the public side of the property, keep the entrance left of center and a tree at the right edge.",
+  "analysis": "A long band of lawn holds the repetitive office facade at a distance.",
+  "source": "https://www.thennowmovielocations.com/2019/04/office-space.html",
+  "credits": {
+    "cinematography": [
+      "Tim Suhrstedt"
+    ],
+    "production": [
+      "Judgmental Films",
+      "3 Arts Entertainment",
+      "Cubicle Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Office_Space"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOhsD2Gz7MLrBsn0IJDJndZ4w3gmpjOrj6K-17PIklNdIiaXJz_0hsMyn_5Qxw1cgl5ICR2svSb4IW2P_q1yth2_ouQkkQ9OzsvvjxltyTT2Q3khQOQ_lNGW2v54Qa_ou2C5WQkPTpuSs/s640/Screenshot+%2528798%2529.png",
+    "source": "https://www.thennowmovielocations.com/2019/04/office-space.html",
+    "screenRatio": 1.80937,
+    "screenPosition": "top",
+    "alt": "A line of cars separates an office block from a green lawn and a small sign.",
+    "credit": "Office Space (1999) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOhsD2Gz7MLrBsn0IJDJndZ4w3gmpjOrj6K-17PIklNdIiaXJz_0hsMyn_5Qxw1cgl5ICR2svSb4IW2P_q1yth2_ouQkkQ9OzsvvjxltyTT2Q3khQOQ_lNGW2v54Qa_ou2C5WQkPTpuSs/s640/Screenshot+%2528798%2529.png",
+    "source": "https://www.thennowmovielocations.com/2019/04/office-space.html",
+    "screenRatio": 1.80937,
+    "screenPosition": "bottom",
+    "alt": "An open stretch of grass in front of a long brick office building.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The foreground sign and the parked cars are absent in the later view."
+  },
+  "metatake": "office-space-1999"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "pet-sematary-1989",
+  "film": "Pet Sematary",
+  "year": 1989,
+  "imdb": "tt0098084",
+  "city": "Ellsworth",
+  "country": "United States",
+  "place": "Ellsworth City Hall",
+  "lat": 44.542204,
+  "lon": -68.424986,
+  "scene": "The hospital steps",
+  "description": "People crowd a narrow staircase against the brick wall of the hospital.",
+  "hint": "From an open landing, follow the handrail down to the left and keep the wall close on the right.",
+  "analysis": "The slanted railing funnels the entire group into a narrow strip beside the wall.",
+  "source": "https://www.thennowmovielocations.com/2017/05/pet-sematary.html",
+  "credits": {
+    "cinematography": [
+      "Peter Stein"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pet_Sematary_(1989_film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJqF_Qj8R0VXobTm1eTpxIA9WYFy4I1CAx38x6JRHm2rC1MnOx7DNvMuKDtinTAdjWqh3G-NpkAVc-g83Zu_x3DrdD43-8GIEMxoCOiWEYrovTcP2RNpMNXOMd32ku0Ts64yQu49fBIeI/s640/Screenshot+%25282044%2529.png",
+    "source": "https://www.thennowmovielocations.com/2017/05/pet-sematary.html",
+    "screenRatio": 1.87859,
+    "screenPosition": "top",
+    "alt": "People crowd a narrow staircase against the brick wall of the hospital.",
+    "credit": "Pet Sematary (1989) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJqF_Qj8R0VXobTm1eTpxIA9WYFy4I1CAx38x6JRHm2rC1MnOx7DNvMuKDtinTAdjWqh3G-NpkAVc-g83Zu_x3DrdD43-8GIEMxoCOiWEYrovTcP2RNpMNXOMd32ku0Ts64yQu49fBIeI/s640/Screenshot+%25282044%2529.png",
+    "source": "https://www.thennowmovielocations.com/2017/05/pet-sematary.html",
+    "screenRatio": 1.87859,
+    "screenPosition": "bottom",
+    "alt": "A lattice railing drops toward the walkway beside city hall.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "City hall doubled for the hospital. Use a public entrance and keep it clear."
+  }
+}

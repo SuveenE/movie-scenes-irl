@@ -1,0 +1,49 @@
+{
+  "id": "the-girl-next-door-2004",
+  "film": "The Girl Next Door",
+  "year": 2004,
+  "imdb": "tt0265208",
+  "city": "Glendale",
+  "country": "United States",
+  "place": "Motel Glen Capri, San Fernando Road",
+  "lat": 34.170287,
+  "lon": -118.294095,
+  "scene": "Neon at the motel",
+  "description": "A vertical motel sign shines over a dark forecourt with a staircase at the back.",
+  "hint": "On the sidewalk keep the sign in the upper right and include the open stairway to the left.",
+  "analysis": "The eye goes from the bright lettering to the small lit windows across the lot.",
+  "source": "https://www.thennowmovielocations.com/2022/10/the-girl-next-door.html",
+  "credits": {
+    "cinematography": [
+      "Jamie Anderson"
+    ],
+    "production": [
+      "Regency Enterprises",
+      "New Regency",
+      "Daybreak"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Girl_Next_Door_(2004_film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnUkApMhVqlmnsVZ3dt6gkebAWsJF2Do7WWEqz37QYjCY3dzNQyGAtKxT746Nyz5JG4dD-nR_l8iwezW2QBecUT-m9D59uafTLkWv0prnUgN3bVEEquFWSap2JXBxfxDJI_nN9aSRcFH9V4q6_nMextrtGPwDgBcjPwqT3ZrIkJpQKsoemXsg6Rth/w602-h640/GirlNextDoor8.png",
+    "source": "https://www.thennowmovielocations.com/2022/10/the-girl-next-door.html",
+    "screenRatio": 1.88419,
+    "screenPosition": "top",
+    "alt": "A vertical motel sign shines over a dark forecourt with a staircase at the back.",
+    "credit": "The Girl Next Door (2004) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnUkApMhVqlmnsVZ3dt6gkebAWsJF2Do7WWEqz37QYjCY3dzNQyGAtKxT746Nyz5JG4dD-nR_l8iwezW2QBecUT-m9D59uafTLkWv0prnUgN3bVEEquFWSap2JXBxfxDJI_nN9aSRcFH9V4q6_nMextrtGPwDgBcjPwqT3ZrIkJpQKsoemXsg6Rth/w602-h640/GirlNextDoor8.png",
+    "source": "https://www.thennowmovielocations.com/2022/10/the-girl-next-door.html",
+    "screenRatio": 1.88419,
+    "screenPosition": "bottom",
+    "alt": "The red and green motel sign beside a driveway in daylight.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The daytime view shows the shape of the stairs behind parked cars."
+  }
+}

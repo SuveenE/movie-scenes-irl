@@ -1,0 +1,49 @@
+{
+  "id": "the-place-beyond-the-pines-2012",
+  "film": "The Place Beyond the Pines",
+  "year": 2012,
+  "imdb": "tt1817273",
+  "city": "Latham",
+  "country": "United States",
+  "place": "Route 7 Diner, Troy Schenectady Road",
+  "lat": 42.76579,
+  "lon": -73.812596,
+  "scene": "Between the booths",
+  "description": "A blond man in a white shirt stands beside the diner booths framed by a metal counter.",
+  "hint": "With permission, hold the camera at counter height and place a companion against the patterned wall beside the diamond window.",
+  "analysis": "The counter cuts across the figure at waist height and the white shirt separates him from the darker booths.",
+  "source": "https://www.thennowmovielocations.com/2017/05/the-place-beyond-pines.html",
+  "credits": {
+    "cinematography": [
+      "Sean Bobbitt"
+    ],
+    "production": [
+      "Sidney Kimmel Entertainment",
+      "Electric City Entertainment",
+      "Verisimilitude"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Place_Beyond_the_Pines"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFdiHplnwvG2dlPTU2wj8sZp4owEJ91J6mS4MTaQkwmU6k7EbjReX72-09Kq_wjzE_qaevXtelPjj-2UdcGaIX45JswLxh1MOaIWlCkTh0haiCi8z6tiVFQ03eMCicc93DL3jPmld4_W4/s640/Screenshot+%25282002%2529.png",
+    "source": "https://www.thennowmovielocations.com/2017/05/the-place-beyond-pines.html",
+    "screenRatio": 1.8758,
+    "screenPosition": "top",
+    "alt": "A blond man in a white shirt stands beside the diner booths framed by a metal counter.",
+    "credit": "The Place Beyond the Pines (2012) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFdiHplnwvG2dlPTU2wj8sZp4owEJ91J6mS4MTaQkwmU6k7EbjReX72-09Kq_wjzE_qaevXtelPjj-2UdcGaIX45JswLxh1MOaIWlCkTh0haiCi8z6tiVFQ03eMCicc93DL3jPmld4_W4/s640/Screenshot+%25282002%2529.png",
+    "source": "https://www.thennowmovielocations.com/2017/05/the-place-beyond-pines.html",
+    "screenRatio": 1.8758,
+    "screenPosition": "bottom",
+    "alt": "A wider view of a diner with red stools, a long counter and diamond windows.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The comparison looks farther down the counter and shows more of the ceiling."
+  }
+}

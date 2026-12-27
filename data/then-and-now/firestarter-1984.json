@@ -1,0 +1,47 @@
+{
+  "id": "firestarter-1984",
+  "film": "Firestarter",
+  "year": 1984,
+  "imdb": "tt0087262",
+  "city": "Chimney Rock",
+  "country": "United States",
+  "place": "Main Street near number 410",
+  "lat": 35.440765,
+  "lon": -82.250693,
+  "scene": "Crossing to the post office",
+  "description": "A lone pedestrian steps across the village street between cars and low buildings.",
+  "hint": "From the sidewalk, angle along the shops with the green hill in the gap at the far end.",
+  "analysis": "The sloping roofs converge on the small pedestrian near the center.",
+  "source": "https://www.thennowmovielocations.com/2015/07/firestarter.html",
+  "credits": {
+    "cinematography": [
+      "Giuseppe Ruzzolini"
+    ],
+    "production": [
+      "Dino De Laurentiis Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Firestarter_(1984_film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgi30rbSsGRUO_pPG07nuKCjvWPu4RxnijNc16Pg19Occjg0IEOE34JnLWBsC0eh6MmLSD72e2ayUBc1bNVyywzeuElR5Ynna1GUDkf7nshbzW12hANm-U1HjGsGf47qxqw92eypXGWWa_Y/s640/Firestarter13.JPG",
+    "source": "https://www.thennowmovielocations.com/2015/07/firestarter.html",
+    "screenRatio": 1.97518,
+    "screenPosition": "top",
+    "alt": "A lone pedestrian steps across the village street between cars and low buildings.",
+    "credit": "Firestarter (1984) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgi30rbSsGRUO_pPG07nuKCjvWPu4RxnijNc16Pg19Occjg0IEOE34JnLWBsC0eh6MmLSD72e2ayUBc1bNVyywzeuElR5Ynna1GUDkf7nshbzW12hANm-U1HjGsGf47qxqw92eypXGWWa_Y/s640/Firestarter13.JPG",
+    "source": "https://www.thennowmovielocations.com/2015/07/firestarter.html",
+    "screenRatio": 1.97518,
+    "screenPosition": "bottom",
+    "alt": "A line of shops receding toward wooded hills.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The comparison predates more recent changes to the village. Check local access."
+  }
+}

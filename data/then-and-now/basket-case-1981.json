@@ -1,0 +1,48 @@
+{
+  "id": "basket-case-1981",
+  "film": "Basket Case",
+  "year": 1981,
+  "imdb": "tt0083624",
+  "city": "New York City",
+  "country": "United States",
+  "place": "80 Franklin Street",
+  "lat": 40.718001,
+  "lon": -74.00458,
+  "scene": "Hotel Broslin entrance",
+  "description": "A group gathers in a dark doorway with a brightly lit lobby behind them.",
+  "hint": "Photograph across the sidewalk with two companions beside the entrance, keeping the doors clear.",
+  "analysis": "The doorway forms a bright inner rectangle separating the lobby from the waiting figures.",
+  "source": "https://www.thennowmovielocations.com/2019/05/basket-case.html",
+  "credits": {
+    "cinematography": [
+      "Bruce Torbet"
+    ],
+    "production": [
+      "Basket Case Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Basket_Case_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEcAPKhGsrwf8Cs173M3mFDEgwwtmQy6xnXKiNDXvwiQ4YJj5pPdo3k0wzqfgRt84S1jM4tBHPEavewTvfOtzoF2yaZJ-MZb_VpXp0mr4aBmTJDna8Z-cywxbcPTOFYIQpRyVVs04Prjs/s640/BasketCase8.png",
+    "source": "https://www.thennowmovielocations.com/2019/05/basket-case.html",
+    "screenRatio": 1.79375,
+    "screenPosition": "top",
+    "alt": "A group gathers in a dark doorway with a brightly lit lobby behind them.",
+    "credit": "Basket Case (1981) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEcAPKhGsrwf8Cs173M3mFDEgwwtmQy6xnXKiNDXvwiQ4YJj5pPdo3k0wzqfgRt84S1jM4tBHPEavewTvfOtzoF2yaZJ-MZb_VpXp0mr4aBmTJDna8Z-cywxbcPTOFYIQpRyVVs04Prjs/s640/BasketCase8.png",
+    "source": "https://www.thennowmovielocations.com/2019/05/basket-case.html",
+    "screenRatio": 1.79375,
+    "screenPosition": "bottom",
+    "alt": "White double doors and decorative panels at the same entrance.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The building front has changed. The hotel interior was dressed for the film."
+  },
+  "caution": "Remain outside."
+}

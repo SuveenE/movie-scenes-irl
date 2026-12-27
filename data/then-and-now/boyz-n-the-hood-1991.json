@@ -1,0 +1,50 @@
+{
+  "id": "boyz-n-the-hood-1991",
+  "film": "Boyz n the Hood",
+  "year": 1991,
+  "imdb": "tt0101507",
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "Crenshaw Boulevard by Angelus Funeral Home",
+  "lat": 34.015231,
+  "lon": -118.335381,
+  "scene": "The nighttime stop",
+  "description": "A blue car sits by a low wall beneath a flat projecting roof at night.",
+  "hint": "Stand on the public sidewalk and angle along the curb with the canopy in the upper left.",
+  "analysis": "The car’s bright reflection marks the near end of a row of receding lights.",
+  "source": "https://www.thennowmovielocations.com/2022/04/boyz-n-hood.html",
+  "credits": {
+    "cinematography": [
+      "Charles Mills"
+    ],
+    "production": [
+      "Columbia Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q896103",
+      "https://en.wikipedia.org/wiki/Boyz_n_the_Hood"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLs7DYEt27B9nJglls1SFI19wv1fSSDSEvdi3xEFqcKVaWm0xNXieUncI2nOoxP9vjGFueLi__Qvvz2ZfhXJhzM0nEdhAN9kqVtTMlx7b-u92m1-m9dLbNBXaTvIQW4TR4nRQ8Dd-ZEaGaEWbSv86islgeqaSA7hcT_LF-Qg9PGDIpBzvNxE9Bf7-6/w578-h640/BoyzntheHood22.png",
+    "source": "https://www.thennowmovielocations.com/2022/04/boyz-n-hood.html",
+    "screenRatio": 1.80625,
+    "screenPosition": "top",
+    "alt": "A blue car sits by a low wall beneath a flat projecting roof at night.",
+    "credit": "Boyz n the Hood (1991) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLs7DYEt27B9nJglls1SFI19wv1fSSDSEvdi3xEFqcKVaWm0xNXieUncI2nOoxP9vjGFueLi__Qvvz2ZfhXJhzM0nEdhAN9kqVtTMlx7b-u92m1-m9dLbNBXaTvIQW4TR4nRQ8Dd-ZEaGaEWbSv86islgeqaSA7hcT_LF-Qg9PGDIpBzvNxE9Bf7-6/w578-h640/BoyzntheHood22.png",
+    "source": "https://www.thennowmovielocations.com/2022/04/boyz-n-hood.html",
+    "screenRatio": 1.80625,
+    "screenPosition": "bottom",
+    "alt": "A low fence and the same canopy beside a parked car in daylight.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The later view reveals the geometric hedge beside the building."
+  },
+  "caution": "Give visitors privacy and avoid services.",
+  "metatake": "boyz-n-the-hood-1991"
+}

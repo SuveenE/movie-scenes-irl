@@ -1,0 +1,48 @@
+{
+  "id": "raising-arizona-1987",
+  "film": "Raising Arizona",
+  "year": 1987,
+  "imdb": "tt0093822",
+  "city": "Phoenix",
+  "country": "United States",
+  "place": "2311 West Deer Valley Road",
+  "lat": 33.683719,
+  "lon": -112.108836,
+  "scene": "Short Stop at night",
+  "description": "Fluorescent stripes cross the storefront above a glowing sign and wet pavement.",
+  "hint": "Keep the front wall parallel to the camera from a pedestrian area and fill the bottom third with pavement.",
+  "analysis": "The reflected lights extend the bright interior down into the dark foreground.",
+  "source": "https://www.thennowmovielocations.com/2020/09/raising-arizona.html",
+  "credits": {
+    "cinematography": [
+      "Barry Sonnenfeld"
+    ],
+    "production": [
+      "Circle Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raising_Arizona"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6TzLgk5RT2vdJ-K9V_ACm48JHh_nlB2bx6c1V8Yw35lQjFb4qM6MRhJJIbh3OwzAQi0KwY2a6ncB7Eve7wMMihXwzIVC72-UbJV_MZkbZe7FJBYzWq3yPA4AwXQdS3MvKhoLub0O8Myg/w594-h640/RaisingArizona3.png",
+    "source": "https://www.thennowmovielocations.com/2020/09/raising-arizona.html",
+    "screenRatio": 1.85625,
+    "screenPosition": "top",
+    "alt": "Fluorescent stripes cross the storefront above a glowing sign and wet pavement.",
+    "credit": "Raising Arizona (1987) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6TzLgk5RT2vdJ-K9V_ACm48JHh_nlB2bx6c1V8Yw35lQjFb4qM6MRhJJIbh3OwzAQi0KwY2a6ncB7Eve7wMMihXwzIVC72-UbJV_MZkbZe7FJBYzWq3yPA4AwXQdS3MvKhoLub0O8Myg/w594-h640/RaisingArizona3.png",
+    "source": "https://www.thennowmovielocations.com/2020/09/raising-arizona.html",
+    "screenRatio": 1.85625,
+    "screenPosition": "bottom",
+    "alt": "A red and white convenience store with a broad paved forecourt.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The store was expanded and remodeled after filming."
+  },
+  "metatake": "raising-arizona-1987"
+}

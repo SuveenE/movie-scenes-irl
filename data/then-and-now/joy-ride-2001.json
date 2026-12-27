@@ -1,0 +1,49 @@
+{
+  "id": "joy-ride-2001",
+  "film": "Joy Ride",
+  "year": 2001,
+  "imdb": "tt0206314",
+  "city": "Venice",
+  "country": "United States",
+  "place": "Lincoln Boulevard near number 1628",
+  "lat": 33.996868,
+  "lon": -118.458441,
+  "scene": "Between used cars",
+  "description": "A man stands between tightly parked cars beneath advertising banners.",
+  "hint": "Shoot from the sidewalk and put a companion between the edges of two parked vehicles.",
+  "analysis": "The banners stretch across the top of the frame as the car hoods close the bottom.",
+  "source": "https://www.thennowmovielocations.com/2015/11/joy-ride.html",
+  "credits": {
+    "cinematography": [
+      "Jeffrey Jur"
+    ],
+    "production": [
+      "Regency Enterprises",
+      "Bad Robot",
+      "LivePlanet"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joy_Ride_(2001_film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpkSY4vzyIPs-3X4lTv8THXGCv_EuLCQJoSn9t2Zqd2xY7hL6RyEzfCznD_A8BPDW36twxJ4stblulQuLOK8ft-EqJ2xKW-Zz5TLHak1bN3INlqfSl1hV833oW4LaepDxVoMRnqJeelGh8/s640/Joyride37.png",
+    "source": "https://www.thennowmovielocations.com/2015/11/joy-ride.html",
+    "screenRatio": 1.90136,
+    "screenPosition": "top",
+    "alt": "A man stands between tightly parked cars beneath advertising banners.",
+    "credit": "Joy Ride (2001) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpkSY4vzyIPs-3X4lTv8THXGCv_EuLCQJoSn9t2Zqd2xY7hL6RyEzfCznD_A8BPDW36twxJ4stblulQuLOK8ft-EqJ2xKW-Zz5TLHak1bN3INlqfSl1hV833oW4LaepDxVoMRnqJeelGh8/s640/Joyride37.png",
+    "source": "https://www.thennowmovielocations.com/2015/11/joy-ride.html",
+    "screenRatio": 1.90136,
+    "screenPosition": "bottom",
+    "alt": "An open car lot seen across the intersection.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The location photograph is taken from farther back across the road."
+  }
+}

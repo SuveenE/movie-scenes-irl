@@ -1,0 +1,51 @@
+{
+  "id": "vampires-1998",
+  "film": "Vampires",
+  "year": 1998,
+  "imdb": "tt0120877",
+  "city": "Las Vegas, New Mexico",
+  "country": "United States",
+  "place": "Historic Plaza Hotel",
+  "lat": 35.593003,
+  "lon": -105.2276,
+  "scene": "The hotel across the plaza",
+  "description": "Amber lights mark two rows of windows above the plaza at night.",
+  "hint": "From the plaza, let the line of upper windows recede to the right toward the tree.",
+  "analysis": "The windows become parallel strings of light against the dark sky.",
+  "source": "https://www.thennowmovielocations.com/2025/11/vampires.html",
+  "credits": {
+    "cinematography": [
+      "Gary B. Kibbe"
+    ],
+    "production": [
+      "Film Office",
+      "JVC Entertainment Networks",
+      "Largo Entertainment",
+      "Spooky Tooth Productions",
+      "Storm King Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vampires_(1998_film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtUt1ZxyKBxOJZl-f5juNd3nL3_unzrt7FrxfMuUBWUjdoxkAdUbALmiwzZCJFhhBiu3G20NFDpRkz1i7tMc0Xyldkze_ozec-a2xU3za_7LuqLkwbpRU1jVX3jyr_ho_JHXcVkVlBSCfTA0ObtrB25wjIW-PkdnSXzUWXRAWixdmSzDM5ucfHal5M3LM/w584-h640/Vampires4.png",
+    "source": "https://www.thennowmovielocations.com/2025/11/vampires.html",
+    "screenRatio": 1.82786,
+    "screenPosition": "top",
+    "alt": "Amber lights mark two rows of windows above the plaza at night.",
+    "credit": "Vampires (1998) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtUt1ZxyKBxOJZl-f5juNd3nL3_unzrt7FrxfMuUBWUjdoxkAdUbALmiwzZCJFhhBiu3G20NFDpRkz1i7tMc0Xyldkze_ozec-a2xU3za_7LuqLkwbpRU1jVX3jyr_ho_JHXcVkVlBSCfTA0ObtrB25wjIW-PkdnSXzUWXRAWixdmSzDM5ucfHal5M3LM/w584-h640/Vampires4.png",
+    "source": "https://www.thennowmovielocations.com/2025/11/vampires.html",
+    "screenRatio": 1.82786,
+    "screenPosition": "bottom",
+    "alt": "Daylight on an orange hotel facade framed by a tree.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The photograph shows the building in daylight."
+  }
+}

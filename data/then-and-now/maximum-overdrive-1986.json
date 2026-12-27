@@ -1,0 +1,49 @@
+{
+  "id": "maximum-overdrive-1986",
+  "film": "Maximum Overdrive",
+  "year": 1986,
+  "imdb": "tt0091499",
+  "city": "Wilmington",
+  "country": "United States",
+  "place": "Isabel Holmes Bridge",
+  "lat": 34.252,
+  "lon": -77.9508,
+  "scene": "The bridge opens",
+  "description": "The raised bridge leaves form a peak over the river.",
+  "hint": "Use an authorized riverside path and center the gap between the piers above a level waterline.",
+  "analysis": "The opposing diagonals turn the bridge into a pointed arch against the sky.",
+  "source": "https://www.thennowmovielocations.com/2015/07/maximum-overdrive.html",
+  "credits": {
+    "cinematography": [
+      "Armando Nannuzzi"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q46637",
+      "https://en.wikipedia.org/wiki/Maximum_Overdrive"
+    ]
+  },
+  "ease": 3,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimAKSvettYjsgRxdcmlGQ0mS8DWyzAiOF1gn7_lkCiftEKSF9Gy85l0pYGXnbD6EqnVUFQA5Dij9BSJJJu1TT5A6hUHLk5duDqecH8nlA-YYOZ1zMvF85W3dhSk1KRsGXh9_8eou1r2UQdU24n7tki4BxxZ0p_I0yrJtlkPkKcAoO9wdpevL3JkYOIWpc/w640-h590/MaximumOD2.png",
+    "source": "https://www.thennowmovielocations.com/2015/07/maximum-overdrive.html",
+    "screenRatio": 2.17317,
+    "screenPosition": "top",
+    "alt": "The raised bridge leaves form a peak over the river.",
+    "credit": "Maximum Overdrive (1986) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimAKSvettYjsgRxdcmlGQ0mS8DWyzAiOF1gn7_lkCiftEKSF9Gy85l0pYGXnbD6EqnVUFQA5Dij9BSJJJu1TT5A6hUHLk5duDqecH8nlA-YYOZ1zMvF85W3dhSk1KRsGXh9_8eou1r2UQdU24n7tki4BxxZ0p_I0yrJtlkPkKcAoO9wdpevL3JkYOIWpc/w640-h590/MaximumOD2.png",
+    "source": "https://www.thennowmovielocations.com/2015/07/maximum-overdrive.html",
+    "screenRatio": 2.17317,
+    "screenPosition": "bottom",
+    "alt": "The closed bridge seen across moored boats.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The comparison shows the span lowered. Opening times vary."
+  },
+  "caution": "Stay on the public riverbank."
+}

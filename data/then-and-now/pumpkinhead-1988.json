@@ -1,0 +1,48 @@
+{
+  "id": "pumpkinhead-1988",
+  "film": "Pumpkinhead",
+  "year": 1988,
+  "imdb": "tt0095925",
+  "city": "Stevenson Ranch",
+  "country": "United States",
+  "place": "Pico Canyon Road, Harley Grocery filming area",
+  "lat": 34.381442,
+  "lon": -118.616646,
+  "scene": "Harley Grocery",
+  "description": "An isolated wooden shop stands in front of sunlit rock formations.",
+  "hint": "At an open public overlook, match the notch in the ridge and leave a shop-sized gap in the foreground.",
+  "analysis": "The rectangle of the porch interrupts the broken line of distant hills.",
+  "source": "https://www.thennowmovielocations.com/2020/07/pumpkinhead.html",
+  "credits": {
+    "cinematography": [
+      "Bojan Bazelli"
+    ],
+    "production": [
+      "De Laurentiis Entertainment Group"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pumpkinhead_(film)"
+    ]
+  },
+  "ease": 1,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKTVMWNmUZFdZULMyt_4_MG0uXHsmcf7TGOPWcJ4gY6qE9VM7EP5lkp2hCCfgSva6qJa8bBSuQnwuynUzpRwYVHpgyMg2jNvvmddKPi8N1jRa2yoAY7NKZ4JFmlJA5fiI2KM-I3-xtfWk/s640/Pumpkinhead3.png",
+    "source": "https://www.thennowmovielocations.com/2020/07/pumpkinhead.html",
+    "screenRatio": 1.85,
+    "screenPosition": "top",
+    "alt": "An isolated wooden shop stands in front of sunlit rock formations.",
+    "credit": "Pumpkinhead (1988) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKTVMWNmUZFdZULMyt_4_MG0uXHsmcf7TGOPWcJ4gY6qE9VM7EP5lkp2hCCfgSva6qJa8bBSuQnwuynUzpRwYVHpgyMg2jNvvmddKPi8N1jRa2yoAY7NKZ4JFmlJA5fiI2KM-I3-xtfWk/s640/Pumpkinhead3.png",
+    "source": "https://www.thennowmovielocations.com/2020/07/pumpkinhead.html",
+    "screenRatio": 1.85,
+    "screenPosition": "bottom",
+    "alt": "Scrub and a pale ridge where the shop once stood.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The shop was a set. The pin marks the access road rather than the former storefront."
+  },
+  "caution": "Do not enter gated property."
+}

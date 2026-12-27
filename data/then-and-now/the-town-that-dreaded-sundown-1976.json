@@ -1,0 +1,48 @@
+{
+  "id": "the-town-that-dreaded-sundown-1976",
+  "film": "The Town That Dreaded Sundown",
+  "year": 1976,
+  "imdb": "tt0075342",
+  "city": "Texarkana",
+  "country": "United States",
+  "place": "Texarkana Union Station",
+  "lat": 33.420259,
+  "lon": -94.042654,
+  "scene": "The arriving train",
+  "description": "A train fills the left side as figures stand on the platform beside the station.",
+  "hint": "From a permitted waiting area, frame the station wall on the right and keep the platform edge receding into the distance.",
+  "analysis": "The carriage and wall form two converging lines around the waiting figures.",
+  "source": "https://www.thennowmovielocations.com/2020/01/the-town-that-dreaded-sundown-1976.html",
+  "credits": {
+    "cinematography": [
+      "Jim Roberson"
+    ],
+    "production": [
+      "Charles B. Pierce Film Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Town_That_Dreaded_Sundown_(1976_film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYyGCD1MxpFNIsYRXH1se_wk6pcV0cfGTxY1cQkEwfpgN5YsJ3aUQ5w0ryEYlW1FesaUK_7D15sDwlbaJFasFrKZU-5sQyQ3rF8cA5no6YvfBdb-63T6qFDbIvI66fUV-9TWAOna0IFfE/s640/TTTDS9.png",
+    "source": "https://www.thennowmovielocations.com/2020/01/the-town-that-dreaded-sundown-1976.html",
+    "screenRatio": 2.17317,
+    "screenPosition": "top",
+    "alt": "A train fills the left side as figures stand on the platform beside the station.",
+    "credit": "The Town That Dreaded Sundown (1976) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYyGCD1MxpFNIsYRXH1se_wk6pcV0cfGTxY1cQkEwfpgN5YsJ3aUQ5w0ryEYlW1FesaUK_7D15sDwlbaJFasFrKZU-5sQyQ3rF8cA5no6YvfBdb-63T6qFDbIvI66fUV-9TWAOna0IFfE/s640/TTTDS9.png",
+    "source": "https://www.thennowmovielocations.com/2020/01/the-town-that-dreaded-sundown-1976.html",
+    "screenRatio": 2.17317,
+    "screenPosition": "bottom",
+    "alt": "An empty stretch of platform beside the station wall.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The modern platform has changed and the train is absent."
+  },
+  "caution": "Use authorized passenger areas only. Stay behind safety lines and off tracks."
+}

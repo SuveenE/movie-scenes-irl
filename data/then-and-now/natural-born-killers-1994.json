@@ -1,0 +1,51 @@
+{
+  "id": "natural-born-killers-1994",
+  "film": "Natural Born Killers",
+  "year": 1994,
+  "imdb": "tt0110632",
+  "city": "Winslow",
+  "country": "United States",
+  "place": "Former Whiting Brothers station, East Second Street",
+  "lat": 35.01839,
+  "lon": -110.684808,
+  "scene": "Neon by the roadside",
+  "description": "A low service station glows red and yellow in an otherwise black night.",
+  "hint": "Look across from a safe pedestrian area, centering the canopy with room for the tall sign on the right.",
+  "analysis": "A thin strip of neon defines the roof while the black sky erases the surrounding buildings.",
+  "source": "https://www.thennowmovielocations.com/2022/07/natural-born-killers.html",
+  "credits": {
+    "cinematography": [
+      "Robert Richardson"
+    ],
+    "production": [
+      "Regency Enterprises",
+      "Alcor Films",
+      "Ixtlan Productions",
+      "New Regency",
+      "JD Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Natural_Born_Killers"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFFE0q6aYSpqYmoP0pkE_HP5Kgj6kvm6TlkFt8b69tVsOJQtJfVIFqLrEUq73apmKO3HFlmwnsfnUWYu4Jye8OGW-_eMiOOONQ6qbTJp8PXHblN0gBUJn7hsSwrkaggLRwn8I2WP2zlozg8ObOWzrB-IeVUT3tM5T6KEdmWipq38wOBAK7-eBGa4yK/w578-h640/NaturalBornKillers19.png",
+    "source": "https://www.thennowmovielocations.com/2022/07/natural-born-killers.html",
+    "screenRatio": 1.80908,
+    "screenPosition": "top",
+    "alt": "A low service station glows red and yellow in an otherwise black night.",
+    "credit": "Natural Born Killers (1994) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFFE0q6aYSpqYmoP0pkE_HP5Kgj6kvm6TlkFt8b69tVsOJQtJfVIFqLrEUq73apmKO3HFlmwnsfnUWYu4Jye8OGW-_eMiOOONQ6qbTJp8PXHblN0gBUJn7hsSwrkaggLRwn8I2WP2zlozg8ObOWzrB-IeVUT3tM5T6KEdmWipq38wOBAK7-eBGa4yK/w578-h640/NaturalBornKillers19.png",
+    "source": "https://www.thennowmovielocations.com/2022/07/natural-born-killers.html",
+    "screenRatio": 1.80908,
+    "screenPosition": "bottom",
+    "alt": "A roadside business with a yellow sign above the same canopy in daylight.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The daytime view shows how the forecourt has changed."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "doctor-sleep-2019",
+  "film": "Doctor Sleep",
+  "year": 2019,
+  "imdb": "tt5606664",
+  "city": "Atlanta",
+  "country": "United States",
+  "place": "Plaza Theatre, Ponce de Leon Avenue",
+  "lat": 33.773774,
+  "lon": -84.353011,
+  "scene": "Beneath the theater marquee",
+  "description": "Two people stand on wet pavement below the glowing marquee.",
+  "hint": "From the sidewalk opposite, center the canopy with a companion below its right corner.",
+  "analysis": "The bright sign makes a shallow triangle over the darker figures.",
+  "source": "https://www.thennowmovielocations.com/2020/04/doctor-sleep.html",
+  "credits": {
+    "cinematography": [
+      "Michael Fimognari"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "Intrepid Pictures",
+      "Vertigo Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Doctor_Sleep_(2019_film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6391VQNFMb7DwgfGSleB8sY6zqU3b6rjXSEGhgkLKWNTsqPwSHIM83pfXrJbb7QdYKk4p0FXTsx53cnMh1C9UFzyBl9neqcKT22nuEgmT3PTxAZnSWcYqE9Sm8j_GJn0Ss-8zk7JN5poh5WsaAI43bgKaUXiAw1ehGzJTJ0n-6PLi1E8hHVCZ4HCTD2g/w588-h640/DoctorSleep15.png",
+    "source": "https://www.thennowmovielocations.com/2020/04/doctor-sleep.html",
+    "screenRatio": 1.84038,
+    "screenPosition": "top",
+    "alt": "Two people stand on wet pavement below the glowing marquee.",
+    "credit": "Doctor Sleep (2019) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6391VQNFMb7DwgfGSleB8sY6zqU3b6rjXSEGhgkLKWNTsqPwSHIM83pfXrJbb7QdYKk4p0FXTsx53cnMh1C9UFzyBl9neqcKT22nuEgmT3PTxAZnSWcYqE9Sm8j_GJn0Ss-8zk7JN5poh5WsaAI43bgKaUXiAw1ehGzJTJ0n-6PLi1E8hHVCZ4HCTD2g/w588-h640/DoctorSleep15.png",
+    "source": "https://www.thennowmovielocations.com/2020/04/doctor-sleep.html",
+    "screenRatio": 1.84038,
+    "screenPosition": "bottom",
+    "alt": "The Plaza marquee above the recessed ticket windows.",
+    "credit": "Paul Slattery · Then & Now Movie Locations"
+  }
+}

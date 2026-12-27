@@ -1,0 +1,48 @@
+{
+  "id": "wild-hogs-2007",
+  "film": "Wild Hogs",
+  "year": 2007,
+  "imdb": "tt0486946",
+  "city": "Madrid",
+  "country": "United States",
+  "place": "Maggie’s Diner, New Mexico State Road 14",
+  "lat": 35.406985,
+  "lon": -106.15209,
+  "scene": "The crowd at Maggie’s",
+  "description": "A crowd fills the dirt in front of the diner’s long porch.",
+  "hint": "Square the camera to the facade with the porch spanning the center and leave space for companions in front.",
+  "analysis": "The gathered spectators make an opening in the center beneath the sign.",
+  "source": "https://www.thennowmovielocations.com/2022/07/wild-hogs.html",
+  "credits": {
+    "cinematography": [
+      "Robbie Greenberg"
+    ],
+    "production": [
+      "Touchstone Pictures",
+      "Tollin/Robbins Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wild_Hogs"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUCcBhIDfhIKrLShWPL2aBCs9PPMceKqLHBw9PohU_3oqK0TWEoX4iWoxPxMmTVNgU-EFhre-1hdjS5EsLfBIKBuGhW99jcaNJZoh0cXwtPhuDzxjzP6hfl6LslUx1opTw6TuiSbCFyktEzp1a2vQIbhsRH2pcXTvK-uaQSj3pQ6RlPQB2sCe1HTT0/w640-h590/WildHogs12.png",
+    "source": "https://www.thennowmovielocations.com/2022/07/wild-hogs.html",
+    "screenRatio": 2.1661,
+    "screenPosition": "top",
+    "alt": "A crowd fills the dirt in front of the diner’s long porch.",
+    "credit": "Wild Hogs (2007) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUCcBhIDfhIKrLShWPL2aBCs9PPMceKqLHBw9PohU_3oqK0TWEoX4iWoxPxMmTVNgU-EFhre-1hdjS5EsLfBIKBuGhW99jcaNJZoh0cXwtPhuDzxjzP6hfl6LslUx1opTw6TuiSbCFyktEzp1a2vQIbhsRH2pcXTvK-uaQSj3pQ6RlPQB2sCe1HTT0/w640-h590/WildHogs12.png",
+    "source": "https://www.thennowmovielocations.com/2022/07/wild-hogs.html",
+    "screenRatio": 2.1661,
+    "screenPosition": "bottom",
+    "alt": "The storefront and porch behind painted banners.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The diner was built as a film set and later used as a gift shop."
+  }
+}
