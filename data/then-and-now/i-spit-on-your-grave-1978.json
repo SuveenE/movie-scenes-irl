@@ -1,0 +1,48 @@
+{
+  "id": "i-spit-on-your-grave-1978",
+  "film": "I Spit on Your Grave",
+  "year": 1978,
+  "imdb": "tt0077713",
+  "city": "Kent",
+  "country": "United States",
+  "place": "Former service station on Kent Road",
+  "lat": 41.700448,
+  "lon": -73.493252,
+  "scene": "Along the wooded highway",
+  "description": "A service station sits among dense trees across the road.",
+  "hint": "Use a legal pedestrian viewpoint and angle across the frontage with the roof framed by trees.",
+  "analysis": "The diagonal road edge leads from the corner of the picture to the small building.",
+  "source": "https://www.thennowmovielocations.com/2018/07/i-spit-on-your-grave-1978.html",
+  "credits": {
+    "cinematography": [
+      "Yuri Haviv"
+    ],
+    "production": [
+      "Cinemagic Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/I_Spit_on_Your_Grave"
+    ]
+  },
+  "ease": 3,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSwxsxjJ_9YtjmPEyROl1AhBN2KLv5PogOX0qrcLPQMrRI3LIl3TtgmKEHsylS8VxsxuPbCRYZ0PbEmDIyWvsRnJA19DSoEXvpUKnawWY80Y6-msjBOu8m5JoczTK1yxZ1K3rTVc97iG0/s640/Screenshot+%25284693%2529.png",
+    "source": "https://www.thennowmovielocations.com/2018/07/i-spit-on-your-grave-1978.html",
+    "screenRatio": 1.97774,
+    "screenPosition": "top",
+    "alt": "A service station sits among dense trees across the road.",
+    "credit": "I Spit on Your Grave (1978) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSwxsxjJ_9YtjmPEyROl1AhBN2KLv5PogOX0qrcLPQMrRI3LIl3TtgmKEHsylS8VxsxuPbCRYZ0PbEmDIyWvsRnJA19DSoEXvpUKnawWY80Y6-msjBOu8m5JoczTK1yxZ1K3rTVc97iG0/s640/Screenshot+%25284693%2529.png",
+    "source": "https://www.thennowmovielocations.com/2018/07/i-spit-on-your-grave-1978.html",
+    "screenRatio": 1.97774,
+    "screenPosition": "bottom",
+    "alt": "A low roadside building with vehicles and a line of tall trees.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The comparison shows a changed forecourt."
+  },
+  "caution": "Skip the shot if there is no safe pedestrian access."
+}

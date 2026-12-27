@@ -1,0 +1,47 @@
+{
+  "id": "i-know-what-you-did-last-summer-1997",
+  "film": "I Know What You Did Last Summer",
+  "year": 1997,
+  "imdb": "tt0119345",
+  "city": "Southport",
+  "country": "United States",
+  "place": "Amuzu Theatre, North Howe Street",
+  "lat": 33.918359,
+  "lon": -78.019428,
+  "scene": "The crowd outside the theater",
+  "description": "A crowd gathers under a blue marquee outlined in warm lights.",
+  "hint": "Face the theater from the opposite sidewalk and keep the taller arch just inside the left edge.",
+  "analysis": "The row of bulbs traces the top of the crowd and directs attention to the doors.",
+  "source": "https://www.thennowmovielocations.com/2016/02/i-know-what-you-did-last-summer.html",
+  "credits": {
+    "cinematography": [
+      "Denis Crossan"
+    ],
+    "production": [
+      "Mandalay Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfVROIUKxNGw4AQt28waUwo4NVph1ULdWrT2vlcwAdteG-shnXBC78jZDwL2JAdEvPwzDjWFeREMwtTHBUV62afdiDIQKuamj8xbKdzuiVDRUefe7R3DZai30_1cHdOfbR4yJ9Gk0OKOgj/s640/IKWYDLS8.jpg",
+    "source": "https://www.thennowmovielocations.com/2016/02/i-know-what-you-did-last-summer.html",
+    "screenRatio": 1.96809,
+    "screenPosition": "top",
+    "alt": "A crowd gathers under a blue marquee outlined in warm lights.",
+    "credit": "I Know What You Did Last Summer (1997) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfVROIUKxNGw4AQt28waUwo4NVph1ULdWrT2vlcwAdteG-shnXBC78jZDwL2JAdEvPwzDjWFeREMwtTHBUV62afdiDIQKuamj8xbKdzuiVDRUefe7R3DZai30_1cHdOfbR4yJ9Gk0OKOgj/s640/IKWYDLS8.jpg",
+    "source": "https://www.thennowmovielocations.com/2016/02/i-know-what-you-did-last-summer.html",
+    "screenRatio": 1.96809,
+    "screenPosition": "bottom",
+    "alt": "The blue theater front and the taller brick arch beside it.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The later photo shows the entrance without the film’s crowd."
+  }
+}

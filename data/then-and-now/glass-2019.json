@@ -1,0 +1,49 @@
+{
+  "id": "glass-2019",
+  "film": "Glass",
+  "year": 2019,
+  "imdb": "tt6823368",
+  "city": "Philadelphia",
+  "country": "United States",
+  "place": "30th Street Station",
+  "lat": 39.954817,
+  "lon": -75.182772,
+  "scene": "The station colonnade",
+  "description": "A wide exterior view places the tall stone colonnade just to the right of center.",
+  "hint": "Stay on the sidewalk, move to one side of the entrance and include the low wing on the left.",
+  "analysis": "The wings run horizontally across the frame while the columns break upward into the sky.",
+  "source": "https://www.thennowmovielocations.com/2020/09/glass.html",
+  "credits": {
+    "cinematography": [
+      "Mike Gioulakis"
+    ],
+    "production": [
+      "Perfect World Pictures",
+      "Blinding Edge Pictures",
+      "Blumhouse Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glass_(2019_film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8W2_l3f1x3hKPRu_gNhU2YxHdrSMKJCJh6bp_YBhlPDEcKMLO1Qn3mA5BDHRJa_yW-R3Jmvu8WtIBsgi5sMedtwYeyU-cf8SLTYSdJ0b3W0gcK7sIKQXEMU9yGWvmLAV3EI9iNvmMQMY/s640/Glass31.png",
+    "source": "https://www.thennowmovielocations.com/2020/09/glass.html",
+    "screenRatio": 2.16582,
+    "screenPosition": "top",
+    "alt": "A wide exterior view places the tall stone colonnade just to the right of center.",
+    "credit": "Glass (2019) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8W2_l3f1x3hKPRu_gNhU2YxHdrSMKJCJh6bp_YBhlPDEcKMLO1Qn3mA5BDHRJa_yW-R3Jmvu8WtIBsgi5sMedtwYeyU-cf8SLTYSdJ0b3W0gcK7sIKQXEMU9yGWvmLAV3EI9iNvmMQMY/s640/Glass31.png",
+    "source": "https://www.thennowmovielocations.com/2020/09/glass.html",
+    "screenRatio": 2.16582,
+    "screenPosition": "bottom",
+    "alt": "The entrance columns of the station viewed from straight across the street.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The location view faces the entrance more directly."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "big-trouble-in-little-china-1986",
+  "film": "Big Trouble in Little China",
+  "year": 1986,
+  "imdb": "tt0090728",
+  "city": "San Francisco",
+  "country": "United States",
+  "place": "Bush Street at Grant Avenue",
+  "lat": 37.790613,
+  "lon": -122.405657,
+  "scene": "The bus turns at Chinatown",
+  "description": "A bus approaches down the steep street beside a red post on the right.",
+  "hint": "Look uphill along Bush from the Grant Avenue sidewalk and leave the right edge for the red post.",
+  "analysis": "The bus points down the slope as rows of windows climb toward the background.",
+  "source": "https://www.thennowmovielocations.com/2025/03/big-trouble-in-little-china.html",
+  "credits": {
+    "cinematography": [
+      "Dean Cundey"
+    ],
+    "production": [
+      "20th Century Fox"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Big_Trouble_in_Little_China"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtc_PU7m9b9IcnIMvH23oei6l1g4XQ8BdH_wIi-Qmicwl7O1ItvaWAyUhsPmScAJJ6SUlM8R8ntc6I5Los-1XDEvhIgMi4soLdsYnL1noFOsgLWQQ92vw8Rf-g8KkP7yiZ-6DQsGEzpP7bVU0dlK3Tzmtaf_yzZVb-S2kmp-bKzlQkCx9B5FF7XmrhyphenhyphendI/w640-h606/BTILC4.png",
+    "source": "https://www.thennowmovielocations.com/2025/03/big-trouble-in-little-china.html",
+    "screenRatio": 2.10891,
+    "screenPosition": "top",
+    "alt": "A bus approaches down the steep street beside a red post on the right.",
+    "credit": "Big Trouble in Little China (1986) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtc_PU7m9b9IcnIMvH23oei6l1g4XQ8BdH_wIi-Qmicwl7O1ItvaWAyUhsPmScAJJ6SUlM8R8ntc6I5Los-1XDEvhIgMi4soLdsYnL1noFOsgLWQQ92vw8Rf-g8KkP7yiZ-6DQsGEzpP7bVU0dlK3Tzmtaf_yzZVb-S2kmp-bKzlQkCx9B5FF7XmrhyphenhyphendI/w640-h606/BTILC4.png",
+    "source": "https://www.thennowmovielocations.com/2025/03/big-trouble-in-little-china.html",
+    "screenRatio": 2.10891,
+    "screenPosition": "bottom",
+    "alt": "A view back up Bush Street with a red post beside the sidewalk.",
+    "credit": "Paul Slattery · Then & Now Movie Locations"
+  }
+}

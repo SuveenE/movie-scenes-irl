@@ -1,0 +1,47 @@
+{
+  "id": "the-hot-spot-1990",
+  "film": "The Hot Spot",
+  "year": 1990,
+  "imdb": "tt0099797",
+  "city": "Taylor",
+  "country": "United States",
+  "place": "210 West Second Street",
+  "lat": 30.568644,
+  "lon": -97.410803,
+  "scene": "Harshaw Motors",
+  "description": "A used car stands high above a roadside message board in a crowded lot.",
+  "hint": "From the sidewalk, put a parked car just above center with a strip of grass in front.",
+  "analysis": "The stacked signs and elevated car compress the row of vehicles into a small patch of frame.",
+  "source": "https://www.thennowmovielocations.com/2026/08/the-hot-spot.html",
+  "credits": {
+    "cinematography": [
+      "Ueli Steiger"
+    ],
+    "production": [
+      "Orion Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hot_Spot"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2aQ7FF4idixP5sECGrFvqDTs0lIIuk-J6cNdx3VwBC5yD5XbBFmr2rgfbVQeOX72CQI4BnrMJx8kioljwDZUIUGMcYrwZKSfnCBVumA1tDWiUMOPkYA_ZAX2zuSynbvsVBcE7nBmRqVSxSWUprYBdZvjBQrg2eJ5tpWJFoC-QIKcZYoxbY5oBTe-Gbcw/w584-h640/TheHotSpot4.png",
+    "source": "https://www.thennowmovielocations.com/2026/08/the-hot-spot.html",
+    "screenRatio": 1.82786,
+    "screenPosition": "top",
+    "alt": "A used car stands high above a roadside message board in a crowded lot.",
+    "credit": "The Hot Spot (1990) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2aQ7FF4idixP5sECGrFvqDTs0lIIuk-J6cNdx3VwBC5yD5XbBFmr2rgfbVQeOX72CQI4BnrMJx8kioljwDZUIUGMcYrwZKSfnCBVumA1tDWiUMOPkYA_ZAX2zuSynbvsVBcE7nBmRqVSxSWUprYBdZvjBQrg2eJ5tpWJFoC-QIKcZYoxbY5oBTe-Gbcw/w584-h640/TheHotSpot4.png",
+    "source": "https://www.thennowmovielocations.com/2026/08/the-hot-spot.html",
+    "screenRatio": 1.82786,
+    "screenPosition": "bottom",
+    "alt": "A broad paved frontage and a red building with a single pole at the edge.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The lot and its signs have changed considerably."
+  }
+}

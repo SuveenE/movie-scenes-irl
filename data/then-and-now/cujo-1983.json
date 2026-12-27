@@ -1,0 +1,48 @@
+{
+  "id": "cujo-1983",
+  "film": "Cujo",
+  "year": 1983,
+  "imdb": "tt0085382",
+  "city": "Petaluma",
+  "country": "United States",
+  "place": "McNear Park tennis courts",
+  "lat": 38.22492,
+  "lon": -122.63804,
+  "scene": "Off the court",
+  "description": "Two men walk past a fence with the tennis court behind them.",
+  "hint": "With the court clear, frame two friends from the waist up against the far fence.",
+  "analysis": "Light coming through the fence outlines the hair of the nearer player.",
+  "source": "https://www.thennowmovielocations.com/2022/02/cujo.html",
+  "credits": {
+    "cinematography": [
+      "Jan de Bont"
+    ],
+    "production": [
+      "Taft Entertainment Company",
+      "Sunn Classic Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cujo_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/a/AVvXsEifHxobrZdnL0MQpZFrESGU3bbq9_Kwb5Yx_9IXsnk7TXCSxAvXvODAJV1NkClbbxAUe9tgRNx_tXG7SI8WedCgGRfTpgvo27LkBbBWrftcvBkZaSOxxV9uZK28p4ia5fWAPjNNQk38BnflP9dcCtQVWieYDJA4TGeGGu2PcMfKwzpd5GBL6UL80s6-=w580-h640",
+    "source": "https://www.thennowmovielocations.com/2022/02/cujo.html",
+    "screenRatio": 1.80937,
+    "screenPosition": "top",
+    "alt": "Two men walk past a fence with the tennis court behind them.",
+    "credit": "Cujo (1983) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/a/AVvXsEifHxobrZdnL0MQpZFrESGU3bbq9_Kwb5Yx_9IXsnk7TXCSxAvXvODAJV1NkClbbxAUe9tgRNx_tXG7SI8WedCgGRfTpgvo27LkBbBWrftcvBkZaSOxxV9uZK28p4ia5fWAPjNNQk38BnflP9dcCtQVWieYDJA4TGeGGu2PcMfKwzpd5GBL6UL80s6-=w580-h640",
+    "source": "https://www.thennowmovielocations.com/2022/02/cujo.html",
+    "screenRatio": 1.80937,
+    "screenPosition": "bottom",
+    "alt": "Painted court lines and a chain-link fence below the trees.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The empty court gives a wider view of the background."
+  }
+}

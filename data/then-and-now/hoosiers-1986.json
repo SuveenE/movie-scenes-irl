@@ -1,0 +1,48 @@
+{
+  "id": "hoosiers-1986",
+  "film": "Hoosiers",
+  "year": 1986,
+  "imdb": "tt0091217",
+  "city": "Lebanon",
+  "country": "United States",
+  "place": "Elizaville Baptist Church",
+  "lat": 40.125863,
+  "lon": -86.376935,
+  "scene": "The town meeting",
+  "description": "A white church stands between branches with glowing windows against a deep blue sky.",
+  "hint": "Use the public approach and put the bell tower on the right with sky above the peak.",
+  "analysis": "The lit windows mark the base of an otherwise dark silhouette.",
+  "source": "https://www.thennowmovielocations.com/2019/04/hoosiers.html",
+  "credits": {
+    "cinematography": [
+      "Fred Murphy"
+    ],
+    "production": [
+      "Hemdale Pictures",
+      "De Haven Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hoosiers_(film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi24O3j7M2UykjMVYSOPogMxcZaNompBC-OKwMsT2OiJZ3an_Yyx4Yhc9GBhnNEmkLcTCbtmTU80ExE91KDXpbYJeqk_NMn8VCB1Y_geYRVtXu9F_SvquRHyKBqPobJmQajtzUsIWL-EsA/s640/Screenshot+%2528843%2529.png",
+    "source": "https://www.thennowmovielocations.com/2019/04/hoosiers.html",
+    "screenRatio": 1.80625,
+    "screenPosition": "top",
+    "alt": "A white church stands between branches with glowing windows against a deep blue sky.",
+    "credit": "Hoosiers (1986) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi24O3j7M2UykjMVYSOPogMxcZaNompBC-OKwMsT2OiJZ3an_Yyx4Yhc9GBhnNEmkLcTCbtmTU80ExE91KDXpbYJeqk_NMn8VCB1Y_geYRVtXu9F_SvquRHyKBqPobJmQajtzUsIWL-EsA/s640/Screenshot+%2528843%2529.png",
+    "source": "https://www.thennowmovielocations.com/2019/04/hoosiers.html",
+    "screenRatio": 1.80625,
+    "screenPosition": "bottom",
+    "alt": "The church and its green-roofed bell tower seen by day.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The daytime image makes the roofline clear."
+  }
+}

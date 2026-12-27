@@ -1,0 +1,48 @@
+{
+  "id": "lord-of-illusions-1995",
+  "film": "Lord of Illusions",
+  "year": 1995,
+  "imdb": "tt0113690",
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "Pantages Theatre, Hollywood Boulevard",
+  "lat": 34.101686,
+  "lon": -118.325591,
+  "scene": "Swann’s show",
+  "description": "A crowd stands beneath the vertical Pantages sign and a brilliant marquee.",
+  "hint": "From across the boulevard, tilt up just enough to fit the sign above the canopy on the left.",
+  "analysis": "The vertical lettering draws a line straight down to the brightly lit audience.",
+  "source": "https://www.thennowmovielocations.com/2012/04/lord-of-illusions.html",
+  "credits": {
+    "cinematography": [
+      "Ronn Schmidt"
+    ],
+    "production": [
+      "United Artists",
+      "Seraphim Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lord_of_Illusions"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPSMbP6N6IeSbC_qwIBmbi9shVfQRFtyxvO6gtbHqKuYdiQpuXwgdH3mOdNzc_fWicV-GL2JgT9-S4qPHpRUXL6os5iEu2b5FIShFZYF9oZzxexrZC12SAVu8xn8FvISoK4wKMKQZoQ1E/s640/zzz.JPG",
+    "source": "https://www.thennowmovielocations.com/2012/04/lord-of-illusions.html",
+    "screenRatio": 1.8617,
+    "screenPosition": "top",
+    "alt": "A crowd stands beneath the vertical Pantages sign and a brilliant marquee.",
+    "credit": "Lord of Illusions (1995) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPSMbP6N6IeSbC_qwIBmbi9shVfQRFtyxvO6gtbHqKuYdiQpuXwgdH3mOdNzc_fWicV-GL2JgT9-S4qPHpRUXL6os5iEu2b5FIShFZYF9oZzxexrZC12SAVu8xn8FvISoK4wKMKQZoQ1E/s640/zzz.JPG",
+    "source": "https://www.thennowmovielocations.com/2012/04/lord-of-illusions.html",
+    "screenRatio": 1.8617,
+    "screenPosition": "bottom",
+    "alt": "The daytime theater entrance below its tall vertical sign.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The entrance banners change with each production."
+  }
+}

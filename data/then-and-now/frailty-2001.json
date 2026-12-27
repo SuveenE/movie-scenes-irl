@@ -1,0 +1,50 @@
+{
+  "id": "frailty-2001",
+  "film": "Frailty",
+  "year": 2001,
+  "imdb": "tt0264616",
+  "city": "Orange",
+  "country": "United States",
+  "place": "Church at 305 West Almond Avenue",
+  "lat": 33.786113,
+  "lon": -117.855372,
+  "scene": "Past the church",
+  "description": "Two figures pass arched windows behind a tree in the foreground.",
+  "hint": "From the opposite sidewalk, frame a companion passing between the tree and entrance.",
+  "analysis": "The foreground trunk interrupts the light facade and emphasizes the gap between the walkers.",
+  "source": "https://www.thennowmovielocations.com/2023/04/frailty.html",
+  "credits": {
+    "cinematography": [
+      "Bill Butler"
+    ],
+    "production": [
+      "David Kirschner Productions",
+      "American Entertainment Co.",
+      "Cinerenta Medienbeteiligungs KG",
+      "Cinedelta"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frailty_(2001_film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiF9QXklQHZGu4o8gV_LhNPkkFGGDAkORTZZ1cQrX_nigiifpc4jbqWA6u1IRVQOdnT83IAVSAkCYxP_e0OuJTIQ4SI7Gyk_8wKgMONUw2DsqQCMJbwxibz6C0nRZGc0pLNQhF3GtBEdmFNEFwQ76172aC7L_bjoVuED9an3jUiWryKcBhQQQnV4dPL/w578-h640/Frailty4.png",
+    "source": "https://www.thennowmovielocations.com/2023/04/frailty.html",
+    "screenRatio": 1.80908,
+    "screenPosition": "top",
+    "alt": "Two figures pass arched windows behind a tree in the foreground.",
+    "credit": "Frailty (2001) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiF9QXklQHZGu4o8gV_LhNPkkFGGDAkORTZZ1cQrX_nigiifpc4jbqWA6u1IRVQOdnT83IAVSAkCYxP_e0OuJTIQ4SI7Gyk_8wKgMONUw2DsqQCMJbwxibz6C0nRZGc0pLNQhF3GtBEdmFNEFwQ76172aC7L_bjoVuED9an3jUiWryKcBhQQQnV4dPL/w578-h640/Frailty4.png",
+    "source": "https://www.thennowmovielocations.com/2023/04/frailty.html",
+    "screenRatio": 1.80908,
+    "screenPosition": "bottom",
+    "alt": "Rounded windows and blue steps on a pale church facade.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The steps and exterior signs have changed."
+  }
+}

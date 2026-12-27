@@ -1,0 +1,49 @@
+{
+  "id": "dead-buried-1981",
+  "film": "Dead & Buried",
+  "year": 1981,
+  "imdb": "tt0082242",
+  "city": "Malibu",
+  "country": "United States",
+  "place": "Sequit Point, Leo Carrillo State Park",
+  "lat": 34.04323,
+  "lon": -118.937,
+  "scene": "Alone at the waterline",
+  "description": "A single figure faces the surf in a sandy gap between dark rocks.",
+  "hint": "From dry sand place a companion between the rock faces with the pointed stone beyond.",
+  "analysis": "The narrow opening makes the small figure stand out against the bright water.",
+  "source": "https://www.thennowmovielocations.com/2015/01/dead-buried.html",
+  "credits": {
+    "production": [
+      "Aspen Productions"
+    ],
+    "cinematography": [
+      "Steven Poster"
+    ],
+    "sources": [
+      "https://catalog.afi.com/Film/56578-DEAD-BURIED",
+      "https://en.wikipedia.org/wiki/Dead_%26_Buried"
+    ]
+  },
+  "ease": 3,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/a/AVvXsEgBqYikWn4aoRPM4YNHZ8WdLzFKqC8inymgdbo9LwIAO2TmPreofXQInRT2GKqxi3mLVCyMJMZb3XsONAa0rJrfnOdY76NIrcpuGsS1vualW_kZfL6Lh_zjjtvsKtEYM2vJjUUtJupnsOf-kI8ZLElBl7YoDlru1Xn-V4P1n40e79dS1YT5Cwtxi_Dj=w590-h640",
+    "source": "https://www.thennowmovielocations.com/2015/01/dead-buried.html",
+    "screenRatio": 1.84664,
+    "screenPosition": "top",
+    "alt": "A single figure faces the surf in a sandy gap between dark rocks.",
+    "credit": "Dead & Buried (1981) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/a/AVvXsEgBqYikWn4aoRPM4YNHZ8WdLzFKqC8inymgdbo9LwIAO2TmPreofXQInRT2GKqxi3mLVCyMJMZb3XsONAa0rJrfnOdY76NIrcpuGsS1vualW_kZfL6Lh_zjjtvsKtEYM2vJjUUtJupnsOf-kI8ZLElBl7YoDlru1Xn-V4P1n40e79dS1YT5Cwtxi_Dj=w590-h640",
+    "source": "https://www.thennowmovielocations.com/2015/01/dead-buried.html",
+    "screenRatio": 1.84664,
+    "screenPosition": "bottom",
+    "alt": "White surf breaks around a pointed stone between two larger formations.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The amount of visible sand changes with the tide."
+  },
+  "caution": "Stay on open beaches away from surf and slippery rocks."
+}

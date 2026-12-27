@@ -1,0 +1,47 @@
+{
+  "id": "new-nightmare-1994",
+  "film": "New Nightmare",
+  "year": 1994,
+  "imdb": "tt0111686",
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "Former New Line Cinema offices, Robertson Boulevard",
+  "lat": 34.075728,
+  "lon": -118.383666,
+  "scene": "Approaching the office",
+  "description": "A woman in profile looks toward a low projecting roof beside greenery.",
+  "hint": "Use the sidewalk and place a companion left of center looking toward the overhang on the right.",
+  "analysis": "The face points into the narrowing space between the plants and the roof.",
+  "source": "https://www.thennowmovielocations.com/2012/06/wes-cravens-new-nightmare.html",
+  "credits": {
+    "cinematography": [
+      "Mark Irwin"
+    ],
+    "production": [
+      "New Line Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wes_Craven's_New_Nightmare"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl73zODTTafpwYRn6TEZixgYLt8zpBamxHV6cNmrSoTiscCAf3LrAuzg_CSRXceSbqkV7QDQhKH5lZXuDxlo6NBPd63a0fTp06FZ8SkY2fav3aIosbK6YKr4nrPcmoB78s9ugirY_b01Aw/s640/New+Nightmare-5.JPG",
+    "source": "https://www.thennowmovielocations.com/2012/06/wes-cravens-new-nightmare.html",
+    "screenRatio": 1.8617,
+    "screenPosition": "top",
+    "alt": "A woman in profile looks toward a low projecting roof beside greenery.",
+    "credit": "New Nightmare (1994) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl73zODTTafpwYRn6TEZixgYLt8zpBamxHV6cNmrSoTiscCAf3LrAuzg_CSRXceSbqkV7QDQhKH5lZXuDxlo6NBPd63a0fTp06FZ8SkY2fav3aIosbK6YKr4nrPcmoB78s9ugirY_b01Aw/s640/New+Nightmare-5.JPG",
+    "source": "https://www.thennowmovielocations.com/2012/06/wes-cravens-new-nightmare.html",
+    "screenRatio": 1.8617,
+    "screenPosition": "bottom",
+    "alt": "The office frontage and a low overhang above a glass case.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The location view is taken from farther down the sidewalk."
+  }
+}

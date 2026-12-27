@@ -1,0 +1,48 @@
+{
+  "id": "easy-rider-1969",
+  "film": "Easy Rider",
+  "year": 1969,
+  "imdb": "tt0064276",
+  "city": "Flagstaff",
+  "country": "United States",
+  "place": "McMillan Building, Route 66",
+  "lat": 35.198559,
+  "lon": -111.652776,
+  "scene": "Past the old hotel",
+  "description": "A low angle catches the hotel sign projecting from a red brick corner.",
+  "hint": "On the opposite corner, tilt up with the roof close to the top and the corner left of center.",
+  "analysis": "The diagonal roof accentuates the height of the hanging hotel sign.",
+  "source": "https://www.thennowmovielocations.com/2025/03/easy-rider.html",
+  "credits": {
+    "cinematography": [
+      "László Kovács"
+    ],
+    "production": [
+      "The Pando Company",
+      "Raybert Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Easy_Rider"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOGEv61Mi_tUA9tkwuHGLkBezVMuqfmqr6Q63FL1dgt3cPQWpLz4uX2HRZrBkzk7ZwfH8Mvu64f9YlN5hwiJg4AsU8H9X5BNYuBYrIhTj4W8yzFbuXfUz-2ELBRgOFIU21J6GzBrqDXCtiCE6pu8MCh2-FLj-UstGMvmOEnTASwokSstsK_7Ef32Rm4j4/w578-h640/EasyRider18.png",
+    "source": "https://www.thennowmovielocations.com/2025/03/easy-rider.html",
+    "screenRatio": 1.80625,
+    "screenPosition": "top",
+    "alt": "A low angle catches the hotel sign projecting from a red brick corner.",
+    "credit": "Easy Rider (1969) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOGEv61Mi_tUA9tkwuHGLkBezVMuqfmqr6Q63FL1dgt3cPQWpLz4uX2HRZrBkzk7ZwfH8Mvu64f9YlN5hwiJg4AsU8H9X5BNYuBYrIhTj4W8yzFbuXfUz-2ELBRgOFIU21J6GzBrqDXCtiCE6pu8MCh2-FLj-UstGMvmOEnTASwokSstsK_7Ef32Rm4j4/w578-h640/EasyRider18.png",
+    "source": "https://www.thennowmovielocations.com/2025/03/easy-rider.html",
+    "screenRatio": 1.80625,
+    "screenPosition": "bottom",
+    "alt": "The two-story corner with rows of windows and new storefront signs.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The projecting hotel sign has changed."
+  }
+}

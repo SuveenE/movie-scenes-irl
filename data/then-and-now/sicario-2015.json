@@ -1,0 +1,49 @@
+{
+  "id": "sicario-2015",
+  "film": "Sicario",
+  "year": 2015,
+  "imdb": "tt3397884",
+  "city": "Albuquerque",
+  "country": "United States",
+  "place": "9620 Candelaria Road NE",
+  "lat": 35.116142,
+  "lon": -106.534204,
+  "scene": "Canyonlands Bank",
+  "description": "A bank sign sits high on a broad corner above cars crossing the foreground.",
+  "hint": "Shoot across the lot from the public sidewalk with the boxy corner just right of center.",
+  "analysis": "The flat roof picks up the distant ridgeline while cars cut across the bottom.",
+  "source": "https://www.thennowmovielocations.com/2020/06/sicario.html",
+  "credits": {
+    "cinematography": [
+      "Roger Deakins"
+    ],
+    "production": [
+      "Black Label Media",
+      "Thunder Road"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sicario_(2015_film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtFkhiiDQXIgZztUseJoYf70E5_05IDztVtNfQgeh2rXkFqXhLFZtR4isL7pWfa2vsSelY8piP0TYnu9cZB_E5LtZI6XOfwrb_NSzkuPqHD2-y80GWO_DubE6t7mz6DLQfkOceKDzarXU/s640/Sicario9.png",
+    "source": "https://www.thennowmovielocations.com/2020/06/sicario.html",
+    "screenRatio": 2.10181,
+    "screenPosition": "top",
+    "alt": "A bank sign sits high on a broad corner above cars crossing the foreground.",
+    "credit": "Sicario (2015) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtFkhiiDQXIgZztUseJoYf70E5_05IDztVtNfQgeh2rXkFqXhLFZtR4isL7pWfa2vsSelY8piP0TYnu9cZB_E5LtZI6XOfwrb_NSzkuPqHD2-y80GWO_DubE6t7mz6DLQfkOceKDzarXU/s640/Sicario9.png",
+    "source": "https://www.thennowmovielocations.com/2020/06/sicario.html",
+    "screenRatio": 2.10181,
+    "screenPosition": "bottom",
+    "alt": "The same corner with new signs and mountain slopes behind it.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "A different tenant occupies the film’s bank facade in the comparison."
+  },
+  "metatake": "sicario-2015"
+}

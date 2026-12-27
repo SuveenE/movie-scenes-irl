@@ -1,0 +1,50 @@
+{
+  "id": "hellraiser-iii-hell-on-earth-1992",
+  "film": "Hellraiser III: Hell on Earth",
+  "year": 1992,
+  "imdb": "tt0104409",
+  "city": "Greensboro",
+  "country": "United States",
+  "place": "First Presbyterian Church on North Elm Street",
+  "lat": 36.08006,
+  "lon": -79.789767,
+  "scene": "Below the arch",
+  "description": "A figure moves across the stairs beneath a wide pointed stone arch.",
+  "hint": "From the bottom of the public approach, aim upward with the center of the arch over a standing companion.",
+  "analysis": "The pale stone border frames the figure against the darkness of the entrance.",
+  "source": "https://www.thennowmovielocations.com/2015/07/hellraiser-iii-hell-on-earth.html",
+  "credits": {
+    "cinematography": [
+      "Gerry Lively"
+    ],
+    "production": [
+      "Dimension Films",
+      "Fifth Avenue Entertainment",
+      "Nostradamus Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hellraiser_III:_Hell_on_Earth"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_4-ThqxlxzogA083riOSTdDKk-Go-Pj0XaebSqeXOvzCNtiRmcO3pxeoBZ6gvxgDAOLkYXaQVTQgUXdYfukpveFTOfqF95H99JN3Rxv0Asp3v3fwyIClOHX5YHm6lYC3IUaI360aKp8pvBMfuNl-7I5YRWwUo13fG5pDyPjpydhNJLtpkAToWWR3TIAE/w578-h640/HellraiserIII34.png",
+    "source": "https://www.thennowmovielocations.com/2015/07/hellraiser-iii-hell-on-earth.html",
+    "screenRatio": 1.80625,
+    "screenPosition": "top",
+    "alt": "A figure moves across the stairs beneath a wide pointed stone arch.",
+    "credit": "Hellraiser III: Hell on Earth (1992) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_4-ThqxlxzogA083riOSTdDKk-Go-Pj0XaebSqeXOvzCNtiRmcO3pxeoBZ6gvxgDAOLkYXaQVTQgUXdYfukpveFTOfqF95H99JN3Rxv0Asp3v3fwyIClOHX5YHm6lYC3IUaI360aKp8pvBMfuNl-7I5YRWwUo13fG5pDyPjpydhNJLtpkAToWWR3TIAE/w578-h640/HellraiserIII34.png",
+    "source": "https://www.thennowmovielocations.com/2015/07/hellraiser-iii-hell-on-earth.html",
+    "screenRatio": 1.80625,
+    "screenPosition": "bottom",
+    "alt": "A view up the steps toward the paired openings in the brick wall.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The modern photo shows the same stairs without the film lighting."
+  },
+  "caution": "Avoid services and keep the steps clear."
+}

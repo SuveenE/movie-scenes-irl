@@ -1,0 +1,49 @@
+{
+  "id": "from-dusk-till-dawn-1996",
+  "film": "From Dusk Till Dawn",
+  "year": 1996,
+  "imdb": "tt0116367",
+  "city": "Mojave",
+  "country": "United States",
+  "place": "Motel at 16698 Sierra Highway",
+  "lat": 35.065904,
+  "lon": -118.177898,
+  "scene": "The motel sign",
+  "description": "A lone figure walks toward the camera in the shadow of the tall Dew Drop Motel sign.",
+  "hint": "Frame from the public sidewalk with the sign on the right and the roof extending toward the left edge.",
+  "analysis": "The sign towers over the figure, a height difference reinforced by the broad patch of bare ground.",
+  "source": "https://www.thennowmovielocations.com/2020/08/from-dusk-till-dawn.html",
+  "credits": {
+    "cinematography": [
+      "Guillermo Navarro"
+    ],
+    "production": [
+      "Dimension Films",
+      "A Band Apart",
+      "Los Hooligans Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/From_Dusk_till_Dawn"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEik-3cQqPjZX5j0_G99P4sWmfFQRSVYFZrwQAg0EjRrrIK2wN42fl-CTq5KPp5AyBFUcn1CNMRwpu5dHM_hH1MnOWLr5YWdInnxx_HbQqvLAbHq3cGi_1paktSXZvNQk4VVCZQWeIZ5WTQ/s640/FDTD13.png",
+    "source": "https://www.thennowmovielocations.com/2020/08/from-dusk-till-dawn.html",
+    "screenRatio": 1.82812,
+    "screenPosition": "top",
+    "alt": "A lone figure walks toward the camera in the shadow of the tall Dew Drop Motel sign.",
+    "credit": "From Dusk Till Dawn (1996) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEik-3cQqPjZX5j0_G99P4sWmfFQRSVYFZrwQAg0EjRrrIK2wN42fl-CTq5KPp5AyBFUcn1CNMRwpu5dHM_hH1MnOWLr5YWdInnxx_HbQqvLAbHq3cGi_1paktSXZvNQk4VVCZQWeIZ5WTQ/s640/FDTD13.png",
+    "source": "https://www.thennowmovielocations.com/2020/08/from-dusk-till-dawn.html",
+    "screenRatio": 1.82812,
+    "screenPosition": "bottom",
+    "alt": "A motel sign above a single-story row of rooms in daylight.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The comparison shows Budget Inn lettering on the sign."
+  }
+}

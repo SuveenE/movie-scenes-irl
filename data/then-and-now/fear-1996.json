@@ -1,0 +1,47 @@
+{
+  "id": "fear-1996",
+  "film": "Fear",
+  "year": 1996,
+  "imdb": "tt0116287",
+  "city": "Seattle",
+  "country": "United States",
+  "place": "Duwamish Head, Harbor Avenue SW",
+  "lat": 47.595,
+  "lon": -122.386,
+  "scene": "The anchor by the water",
+  "description": "A parked car and an anchor are silhouetted against lights across the bay.",
+  "hint": "Frame the anchor against the far skyline from the waterfront path and leave the upper half for sky.",
+  "analysis": "The slant of the anchor cuts across a thin horizontal line of city lights.",
+  "source": "https://www.thennowmovielocations.com/2014/07/fear.html",
+  "credits": {
+    "cinematography": [
+      "Thomas Kloss"
+    ],
+    "production": [
+      "Imagine Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fear_(1996_film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYrW8ct1LHhjQET5ip2aF7lRs90IKrguDc5T3H5LpiOPwxZzp6op6in05G7TNk-6EJZLHR5C4E1r_bSB70DLhzjvtFPbDd6XAE3RBv62udP-a1ORRiT9ZSTDUFKc_ByqapUJFYJGqIkcnM/s640/Fear3.png",
+    "source": "https://www.thennowmovielocations.com/2014/07/fear.html",
+    "screenRatio": 1.91875,
+    "screenPosition": "top",
+    "alt": "A parked car and an anchor are silhouetted against lights across the bay.",
+    "credit": "Fear (1996) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYrW8ct1LHhjQET5ip2aF7lRs90IKrguDc5T3H5LpiOPwxZzp6op6in05G7TNk-6EJZLHR5C4E1r_bSB70DLhzjvtFPbDd6XAE3RBv62udP-a1ORRiT9ZSTDUFKc_ByqapUJFYJGqIkcnM/s640/Fear3.png",
+    "source": "https://www.thennowmovielocations.com/2014/07/fear.html",
+    "screenRatio": 1.91875,
+    "screenPosition": "bottom",
+    "alt": "A tilted anchor beside the water with the Seattle skyline beyond.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The anchor and bay are easier to recognize by day."
+  }
+}

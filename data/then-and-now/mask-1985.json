@@ -1,0 +1,49 @@
+{
+  "id": "mask-1985",
+  "film": "Mask",
+  "year": 1985,
+  "imdb": "tt0089560",
+  "city": "Bell Gardens",
+  "country": "United States",
+  "place": "Eastern Avenue near number 6502",
+  "lat": 33.974196,
+  "lon": -118.163703,
+  "scene": "Outside the motorcycle shop",
+  "description": "Two people stand among chrome handlebars in front of the shop.",
+  "hint": "From a public sidewalk, crop close to two companions with the dark bays behind them.",
+  "analysis": "The curved chrome fills the lower part of the image and sets off the darker clothing.",
+  "source": "https://www.thennowmovielocations.com/2018/05/mask.html",
+  "credits": {
+    "cinematography": [
+      "László Kovács"
+    ],
+    "production": [
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q929647",
+      "https://en.wikipedia.org/wiki/Mask_(1985_film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGdA87KKRUXLlcRLeTlfRK9XtbLctNaEhGumfVOXaV7GuvbO7WiJRuXoHoE4bv5nQlPheECuUITNToFfL0x3T6Eb_gJMhxKMWztcR1n1P7xgqNcAhlSZalh4zZUu6wxQ_e3N8kjBpcgCM/s640/Screenshot+%25284459%2529.png",
+    "source": "https://www.thennowmovielocations.com/2018/05/mask.html",
+    "screenRatio": 1.98408,
+    "screenPosition": "top",
+    "alt": "Two people stand among chrome handlebars in front of the shop.",
+    "credit": "Mask (1985) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGdA87KKRUXLlcRLeTlfRK9XtbLctNaEhGumfVOXaV7GuvbO7WiJRuXoHoE4bv5nQlPheECuUITNToFfL0x3T6Eb_gJMhxKMWztcR1n1P7xgqNcAhlSZalh4zZUu6wxQ_e3N8kjBpcgCM/s640/Screenshot+%25284459%2529.png",
+    "source": "https://www.thennowmovielocations.com/2018/05/mask.html",
+    "screenRatio": 1.98408,
+    "screenPosition": "bottom",
+    "alt": "The broad frontage of an auto service business with open bays.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The storefront and signs have changed since filming."
+  },
+  "caution": "Stay out of service bays."
+}

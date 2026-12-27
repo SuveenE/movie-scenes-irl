@@ -1,0 +1,47 @@
+{
+  "id": "menace-ii-society-1993",
+  "film": "Menace II Society",
+  "year": 1993,
+  "imdb": "tt0107554",
+  "city": "San Fernando",
+  "country": "United States",
+  "place": "107 South Huntington Street",
+  "lat": 34.287996,
+  "lon": -118.446292,
+  "scene": "The late-night chicken counter",
+  "description": "Two figures wait under a bright corner awning at night.",
+  "hint": "Center the angled shopfront from across the street with a pair of friends below the awning.",
+  "analysis": "The tiny bright windows leave the two waiting figures in silhouette.",
+  "source": "https://www.thennowmovielocations.com/2025/09/menace-ii-society.html",
+  "credits": {
+    "cinematography": [
+      "Lisa Rinzler"
+    ],
+    "production": [
+      "New Line Cinema"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Menace_II_Society"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7GEo1iyBYKRSGL1v4PB4-rbgxm8XqZDgm0Wl-LAtUQRjAysvU1bvTpl0U2wybiN9Pu7kxqZ1IIUQ8hRbb78BId3ke3HEhXq8CKF0A0s_QjcJaIcZlNtAnXzpaU8rjEOsk9uFF0Wry4aGIBh89ZF81lMhpi1sGt_8xQZ_Dq2c9se621XvK8W1roulb2Ys/w578-h640/MenaceIISociety8.png",
+    "source": "https://www.thennowmovielocations.com/2025/09/menace-ii-society.html",
+    "screenRatio": 1.80625,
+    "screenPosition": "top",
+    "alt": "Two figures wait under a bright corner awning at night.",
+    "credit": "Menace II Society (1993) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7GEo1iyBYKRSGL1v4PB4-rbgxm8XqZDgm0Wl-LAtUQRjAysvU1bvTpl0U2wybiN9Pu7kxqZ1IIUQ8hRbb78BId3ke3HEhXq8CKF0A0s_QjcJaIcZlNtAnXzpaU8rjEOsk9uFF0Wry4aGIBh89ZF81lMhpi1sGt_8xQZ_Dq2c9se621XvK8W1roulb2Ys/w578-h640/MenaceIISociety8.png",
+    "source": "https://www.thennowmovielocations.com/2025/09/menace-ii-society.html",
+    "screenRatio": 1.80625,
+    "screenPosition": "bottom",
+    "alt": "A red awning below the painted lettering on a corner food stand.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The later sign advertises coffee."
+  }
+}

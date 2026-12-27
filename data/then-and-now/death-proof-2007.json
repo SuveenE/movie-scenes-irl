@@ -1,0 +1,48 @@
+{
+  "id": "death-proof-2007",
+  "film": "Death Proof",
+  "year": 2007,
+  "imdb": "tt1028528",
+  "city": "Austin",
+  "country": "United States",
+  "place": "Güero’s Taco Bar, South Congress Avenue",
+  "lat": 30.249689,
+  "lon": -97.749713,
+  "scene": "Across from the taco bar",
+  "description": "A bright red car and motorcycles sit outside a broad green storefront.",
+  "hint": "From across South Congress, keep the round sign centered and leave a strip of street along the bottom.",
+  "analysis": "The red car stands out against the muted wall, anchoring the whole block to a single point.",
+  "source": "https://www.thennowmovielocations.com/2014/05/death-proof.html",
+  "credits": {
+    "cinematography": [
+      "Quentin Tarantino"
+    ],
+    "production": [
+      "Rodriguez International Pictures",
+      "Troublemaker Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Death_Proof"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiNMhU8BYstlddY2V73b8SdEdvdoLWC0RIp3Fp7SwIaJnQplG4Vw0tGnnEQOabZHz8JuYOn3fVF9oLHzXXIGwr3HCmJbf-NCl1VD8naXVk_c5SoiCcuew7r6VK5zD2OdZOKGmD6bKEtyQ/w640-h588/DeathProof2.png",
+    "source": "https://www.thennowmovielocations.com/2014/05/death-proof.html",
+    "screenRatio": 2.18058,
+    "screenPosition": "top",
+    "alt": "A bright red car and motorcycles sit outside a broad green storefront.",
+    "credit": "Death Proof (2007) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiNMhU8BYstlddY2V73b8SdEdvdoLWC0RIp3Fp7SwIaJnQplG4Vw0tGnnEQOabZHz8JuYOn3fVF9oLHzXXIGwr3HCmJbf-NCl1VD8naXVk_c5SoiCcuew7r6VK5zD2OdZOKGmD6bKEtyQ/w640-h588/DeathProof2.png",
+    "source": "https://www.thennowmovielocations.com/2014/05/death-proof.html",
+    "screenRatio": 2.18058,
+    "screenPosition": "bottom",
+    "alt": "The same green facade behind red awnings and sidewalk tables.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The front patio looks different in the later photograph."
+  }
+}

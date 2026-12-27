@@ -1,0 +1,48 @@
+{
+  "id": "the-outlaw-josey-wales-1976",
+  "film": "The Outlaw Josey Wales",
+  "year": 1976,
+  "imdb": "tt0075029",
+  "city": "Benson",
+  "country": "United States",
+  "place": "Mescal Movie Set",
+  "lat": 32.009204,
+  "lon": -110.437744,
+  "scene": "Outside the hotel",
+  "description": "A lone man stands in the street beneath a wooden balcony.",
+  "hint": "During a visitor tour, frame the building straight on with a companion in the lower right.",
+  "analysis": "The figure fills only a small part of the facade, leaving the painted storefront signs legible.",
+  "source": "https://www.thennowmovielocations.com/2025/07/the-outlaw-josey-wales.html",
+  "credits": {
+    "cinematography": [
+      "Bruce Surtees"
+    ],
+    "production": [
+      "The Malpaso Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Outlaw_Josey_Wales"
+    ]
+  },
+  "ease": 3,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4VyPvwlM5RA4EBjztOfggR_VFXlVfFW6_pOo9wA6ZJedhRfqyMgyBIwcbx4TKIOJGsQosCrOeIS_asVrEsf1rz31RPmc6CYgaLsI-Fcb9lW7x0i4YOnxL745c5swEW83HrFapFa5jTHImEcOpOFcV3t8RPu6rY99waXeO-ENrm9dukHMI2c2ANO8No_w/w640-h590/OutlawJoseyWales2.png",
+    "source": "https://www.thennowmovielocations.com/2025/07/the-outlaw-josey-wales.html",
+    "screenRatio": 2.16949,
+    "screenPosition": "top",
+    "alt": "A lone man stands in the street beneath a wooden balcony.",
+    "credit": "The Outlaw Josey Wales (1976) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4VyPvwlM5RA4EBjztOfggR_VFXlVfFW6_pOo9wA6ZJedhRfqyMgyBIwcbx4TKIOJGsQosCrOeIS_asVrEsf1rz31RPmc6CYgaLsI-Fcb9lW7x0i4YOnxL745c5swEW83HrFapFa5jTHImEcOpOFcV3t8RPu6rY99waXeO-ENrm9dukHMI2c2ANO8No_w/w640-h590/OutlawJoseyWales2.png",
+    "source": "https://www.thennowmovielocations.com/2025/07/the-outlaw-josey-wales.html",
+    "screenRatio": 2.16949,
+    "screenPosition": "bottom",
+    "alt": "Two levels of porch and the open ground outside the hotel set.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The movie hotel has different signage in the later photo."
+  },
+  "caution": "Visit only during public tours."
+}

@@ -1,0 +1,47 @@
+{
+  "id": "flatliners-1990",
+  "film": "Flatliners",
+  "year": 1990,
+  "imdb": "tt0099582",
+  "city": "Chicago",
+  "country": "United States",
+  "place": "Museum of Science and Industry, Jackson Park",
+  "lat": 41.791688,
+  "lon": -87.580284,
+  "scene": "The Taft Building",
+  "description": "Glowing posts flank a plaza before a domed building with tall entrance columns.",
+  "hint": "Approach along the visitor plaza and line up the dome just left of the triangular pediment.",
+  "analysis": "Repeated columns bring order to the scattered figures in the plaza.",
+  "source": "https://www.thennowmovielocations.com/2020/10/flatliners-1990.html",
+  "credits": {
+    "cinematography": [
+      "Jan de Bont"
+    ],
+    "production": [
+      "Stonebridge Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flatliners"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEa0gF5OOowrlT2H1YiXnht017IXKfC8ObTdpvESxVv0Sd3jAgq3dVKTpmYmu2IaonMsugeVsO-QhiwyJYi0XjQJ7-9b5G7zSRm228GLsSeWwV4POGiYqhaZ7R17AuNhqjWCcnypdXnOk/w640-h592/Flatliners7.png",
+    "source": "https://www.thennowmovielocations.com/2020/10/flatliners-1990.html",
+    "screenRatio": 2.15878,
+    "screenPosition": "top",
+    "alt": "Glowing posts flank a plaza before a domed building with tall entrance columns.",
+    "credit": "Flatliners (1990) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEa0gF5OOowrlT2H1YiXnht017IXKfC8ObTdpvESxVv0Sd3jAgq3dVKTpmYmu2IaonMsugeVsO-QhiwyJYi0XjQJ7-9b5G7zSRm228GLsSeWwV4POGiYqhaZ7R17AuNhqjWCcnypdXnOk/w640-h592/Flatliners7.png",
+    "source": "https://www.thennowmovielocations.com/2020/10/flatliners-1990.html",
+    "screenRatio": 2.15878,
+    "screenPosition": "bottom",
+    "alt": "A daylight view across the plaza to the museum’s central portico.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The foreground lamps belong to the film’s version of the plaza."
+  }
+}

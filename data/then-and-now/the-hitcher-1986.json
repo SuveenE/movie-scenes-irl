@@ -1,0 +1,48 @@
+{
+  "id": "the-hitcher-1986",
+  "film": "The Hitcher",
+  "year": 1986,
+  "imdb": "tt0091209",
+  "city": "Newberry Springs",
+  "country": "United States",
+  "place": "39263 Harvard Road",
+  "lat": 34.966351,
+  "lon": -116.644624,
+  "scene": "Jeremy’s Gas",
+  "description": "A figure faces a roadside store with a raised oval sign to the right.",
+  "hint": "From a safe public vantage, place a companion with their back to the camera on the left of the sign.",
+  "analysis": "The empty space between the person and sign makes the dusty forecourt feel vast.",
+  "source": "https://www.thennowmovielocations.com/2012/06/hitcher-1986.html",
+  "credits": {
+    "cinematography": [
+      "John Seale"
+    ],
+    "production": [
+      "HBO Pictures",
+      "Silver Screen Partners"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hitcher_(1986_film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRDs_QHVittF7Ze4szS35pAVpUETJ61UwpUzKikY-x3RDht6sOMmzgL9UK7XuFbs2k3xQPN5jUSO1aFk3e_iz_GGUzrwYIaflig_ZnWDYfCL-e7l5k7EhP4NH0sJb5mH3vPQZhvYi6q3ZX/s640/Hitcher-16.JPG",
+    "source": "https://www.thennowmovielocations.com/2012/06/hitcher-1986.html",
+    "screenRatio": 1.8617,
+    "screenPosition": "top",
+    "alt": "A figure faces a roadside store with a raised oval sign to the right.",
+    "credit": "The Hitcher (1986) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRDs_QHVittF7Ze4szS35pAVpUETJ61UwpUzKikY-x3RDht6sOMmzgL9UK7XuFbs2k3xQPN5jUSO1aFk3e_iz_GGUzrwYIaflig_ZnWDYfCL-e7l5k7EhP4NH0sJb5mH3vPQZhvYi6q3ZX/s640/Hitcher-16.JPG",
+    "source": "https://www.thennowmovielocations.com/2012/06/hitcher-1986.html",
+    "screenRatio": 1.8617,
+    "screenPosition": "bottom",
+    "alt": "An open forecourt with a red building and an oval sign.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The daylight view shows the sign and facade more clearly."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "little-monsters-1989",
+  "film": "Little Monsters",
+  "year": 1989,
+  "imdb": "tt0097758",
+  "city": "Wilmington",
+  "country": "United States",
+  "place": "North 20th Street beside Wilmington National Cemetery",
+  "lat": 34.23833,
+  "lon": -77.92278,
+  "scene": "Along the brick wall",
+  "description": "A child balances on a long brick wall below spreading trees.",
+  "hint": "From the public sidewalk, follow a companion walking beside the wall and keep the coping at the lower right.",
+  "analysis": "The receding brickwork draws the eye past the walker into the haze.",
+  "source": "https://www.thennowmovielocations.com/2020/04/little-monsters.html",
+  "credits": {
+    "cinematography": [
+      "Dick Bush"
+    ],
+    "production": [
+      "Vestron Pictures",
+      "Davis Entertainment Company",
+      "Licht/Mueller Film Corporation"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Little_Monsters_(1989_film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrZ7u17DXDzqezql2KPO51F74SKnW09ixUTkui805DR7mxwL4zRgeY5jjea2YtSwxFaIxzMKjnDBL2z1S2kmGu3LOAqLZBvsGA3JdvlRiuAYDE03z6j7js2wpvoz1GjQmh6NTtPGfz_PE/s640/LittleMonsters5.png",
+    "source": "https://www.thennowmovielocations.com/2020/04/little-monsters.html",
+    "screenRatio": 1.80313,
+    "screenPosition": "top",
+    "alt": "A child balances on a long brick wall below spreading trees.",
+    "credit": "Little Monsters (1989) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrZ7u17DXDzqezql2KPO51F74SKnW09ixUTkui805DR7mxwL4zRgeY5jjea2YtSwxFaIxzMKjnDBL2z1S2kmGu3LOAqLZBvsGA3JdvlRiuAYDE03z6j7js2wpvoz1GjQmh6NTtPGfz_PE/s640/LittleMonsters5.png",
+    "source": "https://www.thennowmovielocations.com/2020/04/little-monsters.html",
+    "screenRatio": 1.80313,
+    "screenPosition": "bottom",
+    "alt": "The wall recedes along the sidewalk with trees beyond it.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The pin marks the cemetery. Use the North 20th Street side."
+  },
+  "caution": "Do not climb the wall. Avoid services and keep visitors out of the image."
+}

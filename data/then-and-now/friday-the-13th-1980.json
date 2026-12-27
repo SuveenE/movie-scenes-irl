@@ -1,0 +1,48 @@
+{
+  "id": "friday-the-13th-1980",
+  "film": "Friday the 13th",
+  "year": 1980,
+  "imdb": "tt0080761",
+  "city": "Blairstown",
+  "country": "United States",
+  "place": "Blairstown Diner, Route 94",
+  "lat": 40.981703,
+  "lon": -74.961297,
+  "scene": "The diner in the rain",
+  "description": "A red DINER sign glows above mist and headlights on the left.",
+  "hint": "From a safe pedestrian spot, hold the roofline level and leave a little room above the entrance.",
+  "analysis": "The floating red letters mark the building before its windows emerge from the dark.",
+  "source": "https://www.thennowmovielocations.com/2013/08/friday-13th-1980.html",
+  "credits": {
+    "cinematography": [
+      "Barry Abrams"
+    ],
+    "production": [
+      "Georgetown Productions Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Friday_the_13th_(1980_film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg973r-O4jElr_GkczPaMI6Eg50nHvb8Ng6S6PogU6SaRtzbNHrGQFNc3r0nIEUasV6s576c3fvLg9Q_JY8oZLNHrga5zKNXWXTHTmp4I3TGQLw4ZEheyhQ21eJ4ayBI-8E2axKF_geYsGL/s640/Fridaythe13th21.JPG",
+    "source": "https://www.thennowmovielocations.com/2013/08/friday-13th-1980.html",
+    "screenRatio": 1.85816,
+    "screenPosition": "top",
+    "alt": "A red DINER sign glows above mist and headlights on the left.",
+    "credit": "Friday the 13th (1980) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg973r-O4jElr_GkczPaMI6Eg50nHvb8Ng6S6PogU6SaRtzbNHrGQFNc3r0nIEUasV6s576c3fvLg9Q_JY8oZLNHrga5zKNXWXTHTmp4I3TGQLw4ZEheyhQ21eJ4ayBI-8E2axKF_geYsGL/s640/Fridaythe13th21.JPG",
+    "source": "https://www.thennowmovielocations.com/2013/08/friday-13th-1980.html",
+    "screenRatio": 1.85816,
+    "screenPosition": "bottom",
+    "alt": "Red trim curves over the windows of a silver roadside diner.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The tall letters above the roof are missing in the later view."
+  },
+  "metatake": "friday-the-13th-1980"
+}

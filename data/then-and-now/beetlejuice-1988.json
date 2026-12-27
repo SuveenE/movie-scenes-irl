@@ -1,0 +1,48 @@
+{
+  "id": "beetlejuice-1988",
+  "film": "Beetlejuice",
+  "year": 1988,
+  "imdb": "tt0094721",
+  "city": "East Corinth",
+  "country": "United States",
+  "place": "657 Village Road",
+  "lat": 44.063229,
+  "lon": -72.222312,
+  "scene": "Maitland Hardware",
+  "description": "A yellow car passes a two-story shop next to a white church.",
+  "hint": "From a safe roadside footpath, line up the steeple on the left and the store balcony on the right.",
+  "analysis": "The two roofs lead toward the bright car, a spot of color in a pale street.",
+  "source": "https://www.thennowmovielocations.com/2017/05/beetlejuice.html",
+  "credits": {
+    "cinematography": [
+      "Thomas E. Ackerman"
+    ],
+    "production": [
+      "The Geffen Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Beetlejuice"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvQwvrLlZfFE-hNuhFffzXNSXeMIFawox3277_oSlf6YF5iC_JacbNmD5WkQxrUoy3sL5JtVIHeP3KspnIDrjFGZIomfeynVW4Xce2x2dqNejTlhZI_Sh861fZ4L_J9RClaLYWraIDeK4/s640/Screenshot+%25282025%2529.png",
+    "source": "https://www.thennowmovielocations.com/2017/05/beetlejuice.html",
+    "screenRatio": 1.86963,
+    "screenPosition": "top",
+    "alt": "A yellow car passes a two-story shop next to a white church.",
+    "credit": "Beetlejuice (1988) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvQwvrLlZfFE-hNuhFffzXNSXeMIFawox3277_oSlf6YF5iC_JacbNmD5WkQxrUoy3sL5JtVIHeP3KspnIDrjFGZIomfeynVW4Xce2x2dqNejTlhZI_Sh861fZ4L_J9RClaLYWraIDeK4/s640/Screenshot+%25282025%2529.png",
+    "source": "https://www.thennowmovielocations.com/2017/05/beetlejuice.html",
+    "screenRatio": 1.86963,
+    "screenPosition": "bottom",
+    "alt": "The gabled store with a deep porch beside the white steeple.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The Maitland sign was set dressing."
+  },
+  "metatake": "beetlejuice-1988"
+}

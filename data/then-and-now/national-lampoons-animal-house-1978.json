@@ -1,0 +1,47 @@
+{
+  "id": "national-lampoons-animal-house-1978",
+  "film": "National Lampoon's Animal House",
+  "year": 1978,
+  "imdb": "tt0077975",
+  "city": "Dexter",
+  "country": "United States",
+  "place": "Dexter Lake Club",
+  "lat": 43.914318,
+  "lon": -122.811861,
+  "scene": "The club after dark",
+  "description": "Pink letters glow over a low roadside club above a row of parked vehicles.",
+  "hint": "From the public side of the lot, include the raised club sign and the gable to its right.",
+  "analysis": "The neon letters float above the dark roof while a second light marks the door.",
+  "source": "https://www.thennowmovielocations.com/2019/12/national-lampoons-animal-house.html",
+  "credits": {
+    "cinematography": [
+      "Charles Correll"
+    ],
+    "production": [
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Animal_House"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiV16vzpkRIkLUar2t59TrVTo28G07kZnu9E4GMhXIFrm1S5R7FRZhyOfH_At07sBzkJke6KTkSItIqynGzr6cdJQB8pLh3yNvVfr-tO6pceGl36bJD8JIE7KOKk1hT7x6k_Y88BlYyvqQ/s640/AnimalHouse29.png",
+    "source": "https://www.thennowmovielocations.com/2019/12/national-lampoons-animal-house.html",
+    "screenRatio": 1.85312,
+    "screenPosition": "top",
+    "alt": "Pink letters glow over a low roadside club above a row of parked vehicles.",
+    "credit": "National Lampoon's Animal House (1978) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiV16vzpkRIkLUar2t59TrVTo28G07kZnu9E4GMhXIFrm1S5R7FRZhyOfH_At07sBzkJke6KTkSItIqynGzr6cdJQB8pLh3yNvVfr-tO6pceGl36bJD8JIE7KOKk1hT7x6k_Y88BlYyvqQ/s640/AnimalHouse29.png",
+    "source": "https://www.thennowmovielocations.com/2019/12/national-lampoons-animal-house.html",
+    "screenRatio": 1.85312,
+    "screenPosition": "bottom",
+    "alt": "The red-fronted club and its steep gable in daylight.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The comparison was photographed by day."
+  }
+}

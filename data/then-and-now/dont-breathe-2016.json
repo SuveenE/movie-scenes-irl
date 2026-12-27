@@ -1,0 +1,50 @@
+{
+  "id": "dont-breathe-2016",
+  "film": "Don't Breathe",
+  "year": 2016,
+  "imdb": "tt4160708",
+  "city": "Detroit",
+  "country": "United States",
+  "place": "Fisher Body Plant 21, Hastings Street",
+  "lat": 42.369136,
+  "lon": -83.060688,
+  "scene": "Over the factory roofs",
+  "description": "A high view looks along the broken windows of an old factory toward the skyline.",
+  "hint": "Stay on an open public sidewalk and let the window rows recede diagonally into the distance.",
+  "analysis": "The dark grid of windows leads from the nearest corner toward the sunlit towers beyond.",
+  "source": "https://www.thennowmovielocations.com/2020/04/dont-breathe.html",
+  "credits": {
+    "cinematography": [
+      "Pedro Luque"
+    ],
+    "production": [
+      "Screen Gems",
+      "Stage 6 Films",
+      "Ghost House Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don't_Breathe"
+    ]
+  },
+  "ease": 2,
+  "angle": "different",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUJEb36z8NxO7Ui6BzsOe-jC-Uw0ufVKpIVarqUNLD_afVUQQF7MEXWNL_KW2ZXFOZN8fKf4qaDuT2dliXIkIJlfb4IMZsLx3gFpDNF8NeWxKOFuclLuQmluxFGVCCMPS71oopJkedMqc/s640/DontBreathe5.png",
+    "source": "https://www.thennowmovielocations.com/2020/04/dont-breathe.html",
+    "screenRatio": 2.17317,
+    "screenPosition": "top",
+    "alt": "A high view looks along the broken windows of an old factory toward the skyline.",
+    "credit": "Don't Breathe (2016) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUJEb36z8NxO7Ui6BzsOe-jC-Uw0ufVKpIVarqUNLD_afVUQQF7MEXWNL_KW2ZXFOZN8fKf4qaDuT2dliXIkIJlfb4IMZsLx3gFpDNF8NeWxKOFuclLuQmluxFGVCCMPS71oopJkedMqc/s640/DontBreathe5.png",
+    "source": "https://www.thennowmovielocations.com/2020/04/dont-breathe.html",
+    "screenRatio": 2.17317,
+    "screenPosition": "bottom",
+    "alt": "Street-level photograph of a corner of the multi-story factory.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The location photograph shows another corner at street level."
+  },
+  "caution": "Keep outside fenced areas. The film’s elevated perspective is unavailable from the street."
+}

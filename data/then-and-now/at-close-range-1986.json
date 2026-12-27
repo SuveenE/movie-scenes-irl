@@ -1,0 +1,48 @@
+{
+  "id": "at-close-range-1986",
+  "film": "At Close Range",
+  "year": 1986,
+  "imdb": "tt0090670",
+  "city": "Franklin",
+  "country": "United States",
+  "place": "Old Williamson County Courthouse, Public Square",
+  "lat": 35.92389,
+  "lon": -86.86917,
+  "scene": "Cars outside the courthouse",
+  "description": "Two men flank a car in a rain-soaked square lined with brick buildings.",
+  "hint": "From the courthouse side of the square, use two companions at opposite edges of the sidewalk to frame a parked car.",
+  "analysis": "The figures at the sides make a corridor through the gathering crowd.",
+  "source": "https://www.thennowmovielocations.com/2021/05/at-close-range.html",
+  "credits": {
+    "cinematography": [
+      "Juan Ruiz Anchía"
+    ],
+    "production": [
+      "Hemdale Film Corporation",
+      "Cinema '85"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/At_Close_Range"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxLTgWGkKVNBVqkzJxsv47AsJfKECgLAsrJHj5-60bCFl6KKmxH4ahXi1UnP_IvwHF6sqrXFh6sOhNZMbhBChKVH5TaLKYoLbKuIsQLLHtI4Uo8CtjtJnJv9VvFo5ElC3H9z80LDpq02s/w640-h592/AtCloseRange28.png",
+    "source": "https://www.thennowmovielocations.com/2021/05/at-close-range.html",
+    "screenRatio": 2.16582,
+    "screenPosition": "top",
+    "alt": "Two men flank a car in a rain-soaked square lined with brick buildings.",
+    "credit": "At Close Range (1986) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxLTgWGkKVNBVqkzJxsv47AsJfKECgLAsrJHj5-60bCFl6KKmxH4ahXi1UnP_IvwHF6sqrXFh6sOhNZMbhBChKVH5TaLKYoLbKuIsQLLHtI4Uo8CtjtJnJv9VvFo5ElC3H9z80LDpq02s/w640-h592/AtCloseRange28.png",
+    "source": "https://www.thennowmovielocations.com/2021/05/at-close-range.html",
+    "screenRatio": 2.16582,
+    "screenPosition": "bottom",
+    "alt": "A daytime view along the square with bollards and parked cars.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The comparison shows the square from closer to the sidewalk."
+  }
+}

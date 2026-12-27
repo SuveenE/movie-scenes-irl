@@ -1,0 +1,49 @@
+{
+  "id": "dawn-of-the-dead-1978",
+  "film": "Dawn of the Dead",
+  "year": 1978,
+  "imdb": "tt0077402",
+  "city": "Monroeville",
+  "country": "United States",
+  "place": "Monroeville Mall",
+  "lat": 40.4297556,
+  "lon": -79.7951667,
+  "scene": "The mall parking lot",
+  "description": "Figures scatter across rows of empty parking spaces seen from above.",
+  "hint": "From an open pedestrian path, include parking lines below the trees and keep people small in the distance.",
+  "analysis": "The parallel rows of paint turn scattered bodies into points on a grid.",
+  "source": "https://www.thennowmovielocations.com/2013/08/dawn-of-dead-1978.html",
+  "credits": {
+    "cinematography": [
+      "Michael Gornick"
+    ],
+    "production": [
+      "Laurel Group"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dawn_of_the_Dead_(1978_film)"
+    ]
+  },
+  "ease": 2,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEishtShkQyA5XEXLHfUxOhz8v8wRUMbi2VV7kjxoUcHFtksMZ2aeFCKrJi1lGCUDFh3KQixyc-MPD7YxTHeNKhE_dN-a9pEF9jWUaBAnG_O59laA9BZy_YRwzs7qsMz-Z1fr65tcF4hPkxq/s640/DOTD14.JPG",
+    "source": "https://www.thennowmovielocations.com/2013/08/dawn-of-dead-1978.html",
+    "screenRatio": 1.8617,
+    "screenPosition": "top",
+    "alt": "Figures scatter across rows of empty parking spaces seen from above.",
+    "credit": "Dawn of the Dead (1978) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEishtShkQyA5XEXLHfUxOhz8v8wRUMbi2VV7kjxoUcHFtksMZ2aeFCKrJi1lGCUDFh3KQixyc-MPD7YxTHeNKhE_dN-a9pEF9jWUaBAnG_O59laA9BZy_YRwzs7qsMz-Z1fr65tcF4hPkxq/s640/DOTD14.JPG",
+    "source": "https://www.thennowmovielocations.com/2013/08/dawn-of-dead-1978.html",
+    "screenRatio": 1.8617,
+    "screenPosition": "bottom",
+    "alt": "A landscaped strip and low buildings below a wooded slope.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "Landscaping has replaced part of the old lot. The pin marks the mall."
+  },
+  "caution": "Stay off vehicle lanes and avoid restricted upper levels.",
+  "metatake": "dawn-of-the-dead-1978"
+}

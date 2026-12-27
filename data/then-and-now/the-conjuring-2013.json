@@ -1,0 +1,48 @@
+{
+  "id": "the-conjuring-2013",
+  "film": "The Conjuring",
+  "year": 2013,
+  "imdb": "tt1457767",
+  "city": "Wilmington",
+  "country": "United States",
+  "place": "Church at 411 Market Street",
+  "lat": 34.235779,
+  "lon": -77.944533,
+  "scene": "Father Gordon’s church",
+  "description": "Two narrow spires rise above a red church framed by branches across the street.",
+  "hint": "From the opposite sidewalk, tilt up until the taller spire clears the branches.",
+  "analysis": "The trees make a dark border that draws the eye to the pointed red gable.",
+  "source": "https://www.thennowmovielocations.com/2015/07/the-conjuring.html",
+  "credits": {
+    "cinematography": [
+      "John R. Leonetti"
+    ],
+    "production": [
+      "New Line Cinema",
+      "The Safran Company",
+      "Evergreen Media Group"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Conjuring"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHtmf3u7BysefLDsNtPRZeZwE6f1EM5Mp8F9cWlM8sISw6RNcj_tPpoyVXX42vHa4ZZofSQqcdVhYWiSm_LwM1kUGVZe7yIkzsx9w71yUPxAqtiQ3euIdl56mg_zrr_GsqbHhg-DEdsA8/s640/TheConjuring17.png",
+    "source": "https://www.thennowmovielocations.com/2015/07/the-conjuring.html",
+    "screenRatio": 2.16582,
+    "screenPosition": "top",
+    "alt": "Two narrow spires rise above a red church framed by branches across the street.",
+    "credit": "The Conjuring (2013) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHtmf3u7BysefLDsNtPRZeZwE6f1EM5Mp8F9cWlM8sISw6RNcj_tPpoyVXX42vHa4ZZofSQqcdVhYWiSm_LwM1kUGVZe7yIkzsx9w71yUPxAqtiQ3euIdl56mg_zrr_GsqbHhg-DEdsA8/s640/TheConjuring17.png",
+    "source": "https://www.thennowmovielocations.com/2015/07/the-conjuring.html",
+    "screenRatio": 2.16582,
+    "screenPosition": "bottom",
+    "alt": "The brick facade and twin spires seen across the intersection.",
+    "credit": "Paul Slattery · Then & Now Movie Locations"
+  }
+}

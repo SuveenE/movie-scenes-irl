@@ -1,0 +1,48 @@
+{
+  "id": "texas-chainsaw-2013",
+  "film": "Texas Chainsaw",
+  "year": 2013,
+  "imdb": "tt1572315",
+  "city": "Minden",
+  "country": "United States",
+  "place": "Gas station at 224 Goodwill Road",
+  "lat": 32.575104,
+  "lon": -93.431601,
+  "scene": "The pump canopy",
+  "description": "A bright canopy towers over a dark vehicle on wet pavement.",
+  "hint": "Aim from a public pedestrian spot with the canopy high on the right and the shop stretching left.",
+  "analysis": "The wet ground catches the light and doubles the height of the canopy.",
+  "source": "https://www.thennowmovielocations.com/2016/10/texas-chainsaw-3d.html",
+  "credits": {
+    "cinematography": [
+      "Anastas N. Michos"
+    ],
+    "production": [
+      "Millennium Films",
+      "Main Line Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Texas_Chainsaw_3D"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8ODkPNAI_A8l57MTovN_GvGv7KWHFJcWTXpkvdQhMoBpEBaV_MBxUUIqCTyEMw8B9mLs21UaVxsjrlAtLVKocaZyoeT-5FvQs92qyaiEbss5UAhmS3mD6yK9swnxGqN4HraoRNhNqvXk/s640/TexasChainsaw9.png",
+    "source": "https://www.thennowmovielocations.com/2016/10/texas-chainsaw-3d.html",
+    "screenRatio": 1.86984,
+    "screenPosition": "top",
+    "alt": "A bright canopy towers over a dark vehicle on wet pavement.",
+    "credit": "Texas Chainsaw (2013) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8ODkPNAI_A8l57MTovN_GvGv7KWHFJcWTXpkvdQhMoBpEBaV_MBxUUIqCTyEMw8B9mLs21UaVxsjrlAtLVKocaZyoeT-5FvQs92qyaiEbss5UAhmS3mD6yK9swnxGqN4HraoRNhNqvXk/s640/TexasChainsaw9.png",
+    "source": "https://www.thennowmovielocations.com/2016/10/texas-chainsaw-3d.html",
+    "screenRatio": 1.86984,
+    "screenPosition": "bottom",
+    "alt": "A Gulf canopy beside the low roadside shop in daylight.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The station branding has changed."
+  }
+}

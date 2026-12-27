@@ -1,0 +1,48 @@
+{
+  "id": "wolf-1994",
+  "film": "Wolf",
+  "year": 1994,
+  "imdb": "tt0111742",
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "Bradbury Building, South Broadway",
+  "lat": 34.050827,
+  "lon": -118.248056,
+  "scene": "Over the atrium",
+  "description": "A man in a blue shirt leans toward a railing above the interior court.",
+  "hint": "From an authorized visitor area, center the staircase between two rails and put a companion in the foreground.",
+  "analysis": "The layered railings turn a shallow foreground into a view through several floors.",
+  "source": "https://www.thennowmovielocations.com/2015/11/wolf.html",
+  "credits": {
+    "cinematography": [
+      "Giuseppe Rotunno"
+    ],
+    "production": [
+      "Red Wagon Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wolf_(1994_film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXYOzULzBRfY_5_LVn2r-MvVjizzIEklU9R5BGlQzQA9YhbtVo52acn5Vqu6ZlaAoDRPvELanMHbLfO5kc2SbVgIzX__B4nsV5YMjXuEWbnGQbIs7powF_IgDO9fYKRoIDdykRtn3xIxsT/s640/Wolf1.png",
+    "source": "https://www.thennowmovielocations.com/2015/11/wolf.html",
+    "screenRatio": 1.79612,
+    "screenPosition": "top",
+    "alt": "A man in a blue shirt leans toward a railing above the interior court.",
+    "credit": "Wolf (1994) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXYOzULzBRfY_5_LVn2r-MvVjizzIEklU9R5BGlQzQA9YhbtVo52acn5Vqu6ZlaAoDRPvELanMHbLfO5kc2SbVgIzX__B4nsV5YMjXuEWbnGQbIs7powF_IgDO9fYKRoIDdykRtn3xIxsT/s640/Wolf1.png",
+    "source": "https://www.thennowmovielocations.com/2015/11/wolf.html",
+    "screenRatio": 1.79612,
+    "screenPosition": "bottom",
+    "alt": "Bronze-colored rails and stairs framing the atrium.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The comparison shows the same stair hall from another landing."
+  },
+  "caution": "Stay on permitted levels and ask about photography. Upper floors may be closed to visitors."
+}

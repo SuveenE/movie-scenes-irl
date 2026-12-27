@@ -1,0 +1,50 @@
+{
+  "id": "cabin-fever-2002",
+  "film": "Cabin Fever",
+  "year": 2002,
+  "imdb": "tt0303816",
+  "city": "Mocksville",
+  "country": "United States",
+  "place": "Court Square",
+  "lat": 35.894139,
+  "lon": -80.562253,
+  "scene": "Through the town square",
+  "description": "A pickup passes a brick storefront beneath a tree.",
+  "hint": "Stand across the square and keep the tree branches in the upper right above the red brick.",
+  "analysis": "The truck’s angled hood cuts across the steady row of second-floor windows.",
+  "source": "https://www.thennowmovielocations.com/2015/07/cabin-fever.html",
+  "credits": {
+    "cinematography": [
+      "Scott Kevan"
+    ],
+    "production": [
+      "Deer Path Films",
+      "Cabin Films",
+      "Down Home Entertainment",
+      "Tonic Films",
+      "Black Sky Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cabin_Fever_(2002_film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi06x5TbyCtkckZCpN3cLc1Q0Q_NHzLAkJ0707oaB3bSXuvDH6P9OQKj39friu5wzqLW_vXWZX8U5y2iSAIA8tlNZjb6hGa9fQuGDZLFSMuuoq1Z0NG97pFc9CwZ68_afbYvEpTCtNbTIsk/s640/CabinFever7.JPG",
+    "source": "https://www.thennowmovielocations.com/2015/07/cabin-fever.html",
+    "screenRatio": 1.97518,
+    "screenPosition": "top",
+    "alt": "A pickup passes a brick storefront beneath a tree.",
+    "credit": "Cabin Fever (2002) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi06x5TbyCtkckZCpN3cLc1Q0Q_NHzLAkJ0707oaB3bSXuvDH6P9OQKj39friu5wzqLW_vXWZX8U5y2iSAIA8tlNZjb6hGa9fQuGDZLFSMuuoq1Z0NG97pFc9CwZ68_afbYvEpTCtNbTIsk/s640/CabinFever7.JPG",
+    "source": "https://www.thennowmovielocations.com/2015/07/cabin-fever.html",
+    "screenRatio": 1.97518,
+    "screenPosition": "bottom",
+    "alt": "Parked cars and a broad tree beside a row of brick shops.",
+    "credit": "Paul Slattery · Then & Now Movie Locations"
+  }
+}

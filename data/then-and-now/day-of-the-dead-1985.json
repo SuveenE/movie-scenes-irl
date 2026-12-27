@@ -1,0 +1,47 @@
+{
+  "id": "day-of-the-dead-1985",
+  "film": "Day of the Dead",
+  "year": 1985,
+  "imdb": "tt0088993",
+  "city": "Fort Myers",
+  "country": "United States",
+  "place": "Edison Theatre, Hendry Street",
+  "lat": 26.643809,
+  "lon": -81.869381,
+  "scene": "Outside the Edison",
+  "description": "A lone figure stands before the curved theater entrance beside a car.",
+  "hint": "Photograph from the opposite sidewalk and place a friend under the curve of the marquee.",
+  "analysis": "The figure’s legs echo the vertical door frames below the rounded canopy.",
+  "source": "https://www.thennowmovielocations.com/2019/08/day-of-dead-1985.html",
+  "credits": {
+    "cinematography": [
+      "Michael Gornick"
+    ],
+    "production": [
+      "Laurel Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Day_of_the_Dead_(1985_film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7WdErNJOl4XxRF2VAZWw7LXD-WZfFk2vtzmnunzrz3u2EwClgvomZE-C6zqdCM6Tmcb6DewnS2-OAS2c1ApcOARP01TjLOCcmWXZZdTiI5AXXIbMf8l4mqxLdlZ7-EV1asa9iGgcVdU4/s640/DOTD7.png",
+    "source": "https://www.thennowmovielocations.com/2019/08/day-of-dead-1985.html",
+    "screenRatio": 1.80625,
+    "screenPosition": "top",
+    "alt": "A lone figure stands before the curved theater entrance beside a car.",
+    "credit": "Day of the Dead (1985) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7WdErNJOl4XxRF2VAZWw7LXD-WZfFk2vtzmnunzrz3u2EwClgvomZE-C6zqdCM6Tmcb6DewnS2-OAS2c1ApcOARP01TjLOCcmWXZZdTiI5AXXIbMf8l4mqxLdlZ7-EV1asa9iGgcVdU4/s640/DOTD7.png",
+    "source": "https://www.thennowmovielocations.com/2019/08/day-of-dead-1985.html",
+    "screenRatio": 1.80625,
+    "screenPosition": "bottom",
+    "alt": "A red car beneath the pink curve of the Edison canopy.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The former cinema retains its curved marquee."
+  }
+}

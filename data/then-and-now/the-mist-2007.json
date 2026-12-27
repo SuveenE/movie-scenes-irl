@@ -1,0 +1,48 @@
+{
+  "id": "the-mist-2007",
+  "film": "The Mist",
+  "year": 2007,
+  "imdb": "tt0884328",
+  "city": "Vivian",
+  "country": "United States",
+  "place": "Shopping center at 212 North Pine Street",
+  "lat": 32.873557,
+  "lon": -93.985948,
+  "scene": "Fog rolls into the lot",
+  "description": "Mist closes in from the left on rows of cars in front of the shops.",
+  "hint": "Use the pedestrian edge of the lot and leave the lower half open below the long roofline.",
+  "analysis": "The cars get smaller toward the storefront, giving the approaching fog a measurable distance to cover.",
+  "source": "https://www.thennowmovielocations.com/2016/10/the-mist.html",
+  "credits": {
+    "cinematography": [
+      "Rohn Schmidt"
+    ],
+    "production": [
+      "Dimension Films",
+      "Darkwoods Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Mist_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0w2tOd1mnXnqudupkl6iVQKh_LOC9lUfCqj5YsSEgN_V65lvvUlugR2v9qGCQBQ1AQPJpvOg0VpsLK9j7xrnYjeINCWImszSqXH3p2DWZIbi9LUgzQcd7gcajG-mNceG6zPDmVksJxwg/s640/TheMist2.png",
+    "source": "https://www.thennowmovielocations.com/2016/10/the-mist.html",
+    "screenRatio": 1.98408,
+    "screenPosition": "top",
+    "alt": "Mist closes in from the left on rows of cars in front of the shops.",
+    "credit": "The Mist (2007) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0w2tOd1mnXnqudupkl6iVQKh_LOC9lUfCqj5YsSEgN_V65lvvUlugR2v9qGCQBQ1AQPJpvOg0VpsLK9j7xrnYjeINCWImszSqXH3p2DWZIbi9LUgzQcd7gcajG-mNceG6zPDmVksJxwg/s640/TheMist2.png",
+    "source": "https://www.thennowmovielocations.com/2016/10/the-mist.html",
+    "screenRatio": 1.98408,
+    "screenPosition": "bottom",
+    "alt": "An almost empty parking lot with the low shopping center on the right.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The building on the left has changed and the comparison shows fewer cars."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "hereditary-2018",
+  "film": "Hereditary",
+  "year": 2018,
+  "imdb": "tt7784604",
+  "city": "Salt Lake City",
+  "country": "United States",
+  "place": "Pioneer Building, Utah State Fairpark",
+  "lat": 40.772713,
+  "lon": -111.919771,
+  "scene": "After dark at the fairpark",
+  "description": "Figures gather on the front steps beneath a tall illuminated window.",
+  "hint": "From an open visitor path, put the red doors left of center and include the steps and broad side wall.",
+  "analysis": "The window light pulls attention toward the people on the steps while the rest of the building falls away.",
+  "source": "https://www.thennowmovielocations.com/2021/09/hereditary.html",
+  "credits": {
+    "cinematography": [
+      "Pawel Pogorzelski"
+    ],
+    "production": [
+      "A24",
+      "PalmStar Media",
+      "Finch Entertainment",
+      "Windy Hill Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereditary_(film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjniU6WwxwNd-MNjnaId-0L_VDQhOs830UBXbtMVxmPfy25O22rrMl-hYljohacwS1n2xHZ7fsE3_noONGzAYlYfdb1W-SOQhXnS8O58H9WTtQPSMxaLa0rlliSWb11Rc6WJhCwRdwYjpk/w634-h640/Hereditary7.png",
+    "source": "https://www.thennowmovielocations.com/2021/09/hereditary.html",
+    "screenRatio": 1.98125,
+    "screenPosition": "top",
+    "alt": "Figures gather on the front steps beneath a tall illuminated window.",
+    "credit": "Hereditary (2018) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjniU6WwxwNd-MNjnaId-0L_VDQhOs830UBXbtMVxmPfy25O22rrMl-hYljohacwS1n2xHZ7fsE3_noONGzAYlYfdb1W-SOQhXnS8O58H9WTtQPSMxaLa0rlliSWb11Rc6WJhCwRdwYjpk/w634-h640/Hereditary7.png",
+    "source": "https://www.thennowmovielocations.com/2021/09/hereditary.html",
+    "screenRatio": 1.98125,
+    "screenPosition": "bottom",
+    "alt": "Daylight on the brick entrance, shallow steps and adjacent tree.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The same doorway is easier to distinguish in daylight."
+  },
+  "caution": "Use visitor hours and respect event closures.",
+  "metatake": "hereditary-2018"
+}

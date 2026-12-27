@@ -1,0 +1,46 @@
+{
+  "id": "the-ringer-2005",
+  "film": "The Ringer",
+  "year": 2005,
+  "imdb": "tt0267891",
+  "city": "Austin",
+  "country": "United States",
+  "place": "Paramount Theatre, Congress Avenue",
+  "lat": 30.269104,
+  "lon": -97.742349,
+  "scene": "Under the Paramount lights",
+  "description": "A glowing theater marquee stretches above small figures on the sidewalk at night.",
+  "hint": "Frame the building from across Congress Avenue with the marquee centered and the ticket windows visible below.",
+  "analysis": "The bright marquee makes a horizontal band above the figures crossing the darker entrance.",
+  "source": "https://www.thennowmovielocations.com/2021/01/the-ringer.html",
+  "credits": {
+    "cinematography": [
+      "Mark Irwin"
+    ],
+    "production": [
+      "Conundrum Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Ringer_(2005_film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwNVcdT_sAlqGR-Xt6hLQEYtKRvHa3UIkMwgZIP6q2feioGl2swL_Q_JzK-Eq6IyZXQmc59LYYH-2xjVUPxeBeAMZpPiBJ2TDoslxCk7_rdTebB8FNbzpJk8MwsACYMz9B3Y-H7x6WDRk/w640-h570/Ringer13.png",
+    "source": "https://www.thennowmovielocations.com/2021/01/the-ringer.html",
+    "screenRatio": 2.24211,
+    "screenPosition": "top",
+    "alt": "A glowing theater marquee stretches above small figures on the sidewalk at night.",
+    "credit": "The Ringer (2005) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwNVcdT_sAlqGR-Xt6hLQEYtKRvHa3UIkMwgZIP6q2feioGl2swL_Q_JzK-Eq6IyZXQmc59LYYH-2xjVUPxeBeAMZpPiBJ2TDoslxCk7_rdTebB8FNbzpJk8MwsACYMz9B3Y-H7x6WDRk/w640-h570/Ringer13.png",
+    "source": "https://www.thennowmovielocations.com/2021/01/the-ringer.html",
+    "screenRatio": 2.24211,
+    "screenPosition": "bottom",
+    "alt": "The marquee and red brick theater front above a parked vehicle.",
+    "credit": "Paul Slattery · Then & Now Movie Locations"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "the-omega-man-1971",
+  "film": "The Omega Man",
+  "year": 1971,
+  "imdb": "tt0067525",
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "Former Olympic Theatre, West Eighth Street",
+  "lat": 34.043931,
+  "lon": -118.254837,
+  "scene": "The Woodstock marquee",
+  "description": "A pale blue car sits below the Woodstock title on the cinema marquee.",
+  "hint": "Square the camera to the storefront from the opposite sidewalk and include one parked car low in the image.",
+  "analysis": "The horizontal car body repeats the line of the marquee above it.",
+  "source": "https://www.thennowmovielocations.com/2025/09/the-omega-man.html",
+  "credits": {
+    "cinematography": [
+      "Russell Metty"
+    ],
+    "production": [
+      "Walter Seltzer Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Omega_Man"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisfvW84CdAzRS0VP1CR56BuaMJyBTMOIom3ok8-AaapIr29GGsEs3MtRZ5HxrmcE86EHTOA3fy0GU_gPIX02yF8fpS18sZGE3cCyd4WH48MPhJr4pLwUMNmKcEsFLvd1jE7UDuCf_EYjbk6cxvKjRIJ25N3T1Yx6OHJ9hD3zTumFeOn6Uqg5vKGl2hR2Y/w640-h590/OmegaMan8.png",
+    "source": "https://www.thennowmovielocations.com/2025/09/the-omega-man.html",
+    "screenRatio": 2.16949,
+    "screenPosition": "top",
+    "alt": "A pale blue car sits below the Woodstock title on the cinema marquee.",
+    "credit": "The Omega Man (1971) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisfvW84CdAzRS0VP1CR56BuaMJyBTMOIom3ok8-AaapIr29GGsEs3MtRZ5HxrmcE86EHTOA3fy0GU_gPIX02yF8fpS18sZGE3cCyd4WH48MPhJr4pLwUMNmKcEsFLvd1jE7UDuCf_EYjbk6cxvKjRIJ25N3T1Yx6OHJ9hD3zTumFeOn6Uqg5vKGl2hR2Y/w640-h590/OmegaMan8.png",
+    "source": "https://www.thennowmovielocations.com/2025/09/the-omega-man.html",
+    "screenRatio": 2.16949,
+    "screenPosition": "bottom",
+    "alt": "The former theater frontage without its marquee.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The original canopy and theater sign have gone."
+  }
+}

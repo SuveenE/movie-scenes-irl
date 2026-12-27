@@ -1,0 +1,48 @@
+{
+  "id": "problem-child-1990",
+  "film": "Problem Child",
+  "year": 1990,
+  "imdb": "tt0100419",
+  "city": "Dallas",
+  "country": "United States",
+  "place": "Fair Park Midway",
+  "lat": 32.78194,
+  "lon": -96.76556,
+  "scene": "Through the Midway arch",
+  "description": "Visitors pass under a large red Midway sign toward the rides.",
+  "hint": "Face the arch straight on, keeping the star above the center and a companion near one post.",
+  "analysis": "The two uprights contain the busy crowd while the arch leaves a patch of open sky.",
+  "source": "https://www.thennowmovielocations.com/2024/07/problem-child.html",
+  "credits": {
+    "cinematography": [
+      "Peter Lyons Collister"
+    ],
+    "production": [
+      "Imagine Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Problem_Child_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqj8qA9pOrxHmpneXorzCfSASygS43vIskW34hhaGP0awsDamWdciK_x_NDauEExB8KKuMDiUTqgtDMOy-nk9nVIXNrgRs1HIhpZ5z_4SqCU6jO102byiWx-GNXtg8IjRuiaEzhuIwi2TOuou1ZlhbcsNMcrp5lq8AkRMQpfrsMIRAV24drML5EDnSGNM/w578-h640/ProblemChild24.png",
+    "source": "https://www.thennowmovielocations.com/2024/07/problem-child.html",
+    "screenRatio": 1.80625,
+    "screenPosition": "top",
+    "alt": "Visitors pass under a large red Midway sign toward the rides.",
+    "credit": "Problem Child (1990) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqj8qA9pOrxHmpneXorzCfSASygS43vIskW34hhaGP0awsDamWdciK_x_NDauEExB8KKuMDiUTqgtDMOy-nk9nVIXNrgRs1HIhpZ5z_4SqCU6jO102byiWx-GNXtg8IjRuiaEzhuIwi2TOuou1ZlhbcsNMcrp5lq8AkRMQpfrsMIRAV24drML5EDnSGNM/w578-h640/ProblemChild24.png",
+    "source": "https://www.thennowmovielocations.com/2024/07/problem-child.html",
+    "screenRatio": 1.80625,
+    "screenPosition": "bottom",
+    "alt": "A star above the Midway arch with blue canopies beyond.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The pin marks Fair Park. Some midway features are seasonal."
+  },
+  "caution": "Check fair dates and admission rules."
+}

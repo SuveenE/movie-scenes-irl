@@ -1,0 +1,49 @@
+{
+  "id": "the-fast-and-the-furious-2001",
+  "film": "The Fast and the Furious",
+  "year": 2001,
+  "imdb": "tt0232500",
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "Market at 1234 Bellevue Avenue",
+  "lat": 34.067907,
+  "lon": -118.251733,
+  "scene": "Outside Toretto’s market",
+  "description": "A pedestrian crosses in front of Toretto’s while a palm rises above the roof on the left.",
+  "hint": "Face the storefront from the opposite sidewalk and keep the palm on the left above the awning.",
+  "analysis": "The roof steps up on the right and balances the offset palm, leaving the open entrance in the middle.",
+  "source": "https://www.thennowmovielocations.com/2021/04/the-fast-and-furious.html",
+  "credits": {
+    "cinematography": [
+      "Ericson Core"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Neal H. Moritz Productions",
+      "Mediastream Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Fast_and_the_Furious_(2001_film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRExjR6ZBUesHviwvIaCgGw4lYPRg9EiPg0EA44fIQ9sQdurFkWMUdFPXf-20N-3WIJbcxQtyhYiWWb-aLONqUIrO9yd70SMtKUgwVpyRwuiBhQeBZIRcZWyFU5AmVOhc1ABGF2kUryv4/w640-h588/Fast%2526Furious3.png",
+    "source": "https://www.thennowmovielocations.com/2021/04/the-fast-and-furious.html",
+    "screenRatio": 2.17687,
+    "screenPosition": "top",
+    "alt": "A pedestrian crosses in front of Toretto’s while a palm rises above the roof on the left.",
+    "credit": "The Fast and the Furious (2001) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRExjR6ZBUesHviwvIaCgGw4lYPRg9EiPg0EA44fIQ9sQdurFkWMUdFPXf-20N-3WIJbcxQtyhYiWWb-aLONqUIrO9yd70SMtKUgwVpyRwuiBhQeBZIRcZWyFU5AmVOhc1ABGF2kUryv4/w640-h588/Fast%2526Furious3.png",
+    "source": "https://www.thennowmovielocations.com/2021/04/the-fast-and-furious.html",
+    "screenRatio": 2.17687,
+    "screenPosition": "bottom",
+    "alt": "The shop entrance and palm below a red market sign.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The market sign has changed since the shoot."
+  }
+}

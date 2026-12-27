@@ -1,0 +1,48 @@
+{
+  "id": "fright-night-1985",
+  "film": "Fright Night",
+  "year": 1985,
+  "imdb": "tt0089175",
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "4401 Sunset Drive",
+  "lat": 34.098226,
+  "lon": -118.285234,
+  "scene": "Charley meets Peter Vincent",
+  "description": "Two men face one another by a car with a brick wall behind them.",
+  "hint": "Pose two companions facing each other from a public sidewalk, cropping to shoulders and the top of a parked car.",
+  "analysis": "Their profiles turn the bright car roof into a line between them.",
+  "source": "https://www.thennowmovielocations.com/2017/04/fright-night-1985.html",
+  "credits": {
+    "cinematography": [
+      "Jan Kiesser"
+    ],
+    "production": [
+      "Vistar Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fright_Night"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUJqcHdOMcU2voZ2RVVc0u0CvyJSES93kCKQ_o7wXAJGy53vAtKZI_Syb_xf_E7buFSU5Nge-26aTr_fEzjTEsV3FcSbamJ2POUDEtZ0DM_qfYeWk1ZPWHvtjBBiQde4ObxX0Ohnv-riI/s640/Screenshot+%25281866%2529.png",
+    "source": "https://www.thennowmovielocations.com/2017/04/fright-night-1985.html",
+    "screenRatio": 1.87241,
+    "screenPosition": "top",
+    "alt": "Two men face one another by a car with a brick wall behind them.",
+    "credit": "Fright Night (1985) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUJqcHdOMcU2voZ2RVVc0u0CvyJSES93kCKQ_o7wXAJGy53vAtKZI_Syb_xf_E7buFSU5Nge-26aTr_fEzjTEsV3FcSbamJ2POUDEtZ0DM_qfYeWk1ZPWHvtjBBiQde4ObxX0Ohnv-riI/s640/Screenshot+%25281866%2529.png",
+    "source": "https://www.thennowmovielocations.com/2017/04/fright-night-1985.html",
+    "screenRatio": 1.87241,
+    "screenPosition": "bottom",
+    "alt": "A longer view along the brick wall toward a studio entrance.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The comparison looks along more of the studio wall."
+  },
+  "caution": "Keep away from vehicle entrances."
+}

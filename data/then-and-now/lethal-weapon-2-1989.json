@@ -1,0 +1,48 @@
+{
+  "id": "lethal-weapon-2-1989",
+  "film": "Lethal Weapon 2",
+  "year": 1989,
+  "imdb": "tt0097733",
+  "city": "Rancho Palos Verdes",
+  "country": "United States",
+  "place": "Terranea coastal trail and cove",
+  "lat": 33.740303,
+  "lon": -118.39644,
+  "scene": "The trailer by the cove",
+  "description": "A man and a dog face the water beside a trailer tucked against a cliff.",
+  "hint": "Use an open coastal trail above the cove and place a companion against the bright water.",
+  "analysis": "A sweep of shoreline leads from the dark figure toward the distant headland.",
+  "source": "https://www.thennowmovielocations.com/2025/09/lethal-weapon-2.html",
+  "credits": {
+    "cinematography": [
+      "Stephen Goldblatt"
+    ],
+    "production": [
+      "Silver Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lethal_Weapon_2"
+    ]
+  },
+  "ease": 3,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpHuKpOgRgIrTmtBqy_pmbuaK-8yqVVS9jsxhnDciTw-NtdWthFgxz8-nw9JO2xcLTqzpnZhxP87YR186KGN2EuobGxIYIxF_fGlo2zw_tMNKJ1AXGJtnbu5A-kImgJBn4h-4Vsg4hUQ3xZZMYR1JsF80lFDo7EzxdpeUbENez1PJjMUrXVbU5h4I9yeo/w640-h596/LethalWeapon22.png",
+    "source": "https://www.thennowmovielocations.com/2025/09/lethal-weapon-2.html",
+    "screenRatio": 2.1443,
+    "screenPosition": "top",
+    "alt": "A man and a dog face the water beside a trailer tucked against a cliff.",
+    "credit": "Lethal Weapon 2 (1989) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpHuKpOgRgIrTmtBqy_pmbuaK-8yqVVS9jsxhnDciTw-NtdWthFgxz8-nw9JO2xcLTqzpnZhxP87YR186KGN2EuobGxIYIxF_fGlo2zw_tMNKJ1AXGJtnbu5A-kImgJBn4h-4Vsg4hUQ3xZZMYR1JsF80lFDo7EzxdpeUbENez1PJjMUrXVbU5h4I9yeo/w640-h596/LethalWeapon22.png",
+    "source": "https://www.thennowmovielocations.com/2025/09/lethal-weapon-2.html",
+    "screenRatio": 2.1443,
+    "screenPosition": "bottom",
+    "alt": "A rocky beach with the cliff to the left and open water to the right.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The trailer is absent from the modern beach photograph."
+  },
+  "caution": "Stay on open paths away from cliff edges."
+}

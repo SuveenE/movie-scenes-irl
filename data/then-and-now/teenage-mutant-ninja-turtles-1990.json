@@ -1,0 +1,48 @@
+{
+  "id": "teenage-mutant-ninja-turtles-1990",
+  "film": "Teenage Mutant Ninja Turtles",
+  "year": 1990,
+  "imdb": "tt0100758",
+  "city": "New York City",
+  "country": "United States",
+  "place": "New York County Courthouse, 60 Centre Street",
+  "lat": 40.715083,
+  "lon": -74.002077,
+  "scene": "Past the courthouse steps",
+  "description": "A figure stops below tall columns with a blurred newspaper in the foreground.",
+  "hint": "Stand on the public plaza and hold a folded paper near the right edge with a companion beyond it.",
+  "analysis": "The blurred headline makes the gap between the paper and the courthouse feel unusually deep.",
+  "source": "https://www.thennowmovielocations.com/2019/06/teenage-mutant-ninja-turtles-1990.html",
+  "credits": {
+    "cinematography": [
+      "John Fenner"
+    ],
+    "production": [
+      "Golden Harvest Entertainment Company",
+      "Limelight Productions",
+      "888 Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(1990_film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguNg4JNHxkWbUeQH5lAVdGLL38EKLfjYE_8casxfU0KehcFwqvNRdXUgkUo_QgbNDvZGqJfBjIXkHpF3mJ-92gXYDQpWJskjRTDrT1t9_TCLL6wLeUEFDcLjx341fREIfBNorvN4QN4RE/s640/Screenshot+%25281318%2529.png",
+    "source": "https://www.thennowmovielocations.com/2019/06/teenage-mutant-ninja-turtles-1990.html",
+    "screenRatio": 1.80313,
+    "screenPosition": "top",
+    "alt": "A figure stops below tall columns with a blurred newspaper in the foreground.",
+    "credit": "Teenage Mutant Ninja Turtles (1990) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguNg4JNHxkWbUeQH5lAVdGLL38EKLfjYE_8casxfU0KehcFwqvNRdXUgkUo_QgbNDvZGqJfBjIXkHpF3mJ-92gXYDQpWJskjRTDrT1t9_TCLL6wLeUEFDcLjx341fREIfBNorvN4QN4RE/s640/Screenshot+%25281318%2529.png",
+    "source": "https://www.thennowmovielocations.com/2019/06/teenage-mutant-ninja-turtles-1990.html",
+    "screenRatio": 1.80313,
+    "screenPosition": "bottom",
+    "alt": "Stone steps and black handrails beneath the courthouse columns.",
+    "credit": "Paul Slattery · Then & Now Movie Locations"
+  }
+}

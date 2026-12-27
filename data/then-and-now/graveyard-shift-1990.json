@@ -1,0 +1,49 @@
+{
+  "id": "graveyard-shift-1990",
+  "film": "Graveyard Shift",
+  "year": 1990,
+  "imdb": "tt0099697",
+  "city": "Harmony",
+  "country": "United States",
+  "place": "Mill on Water Street",
+  "lat": 44.97314,
+  "lon": -69.547091,
+  "scene": "Bachman Mills",
+  "description": "The dark gable of a mill rises through haze above a fence.",
+  "hint": "From public ground, angle toward the gable with the side windows running off to the right.",
+  "analysis": "The pointed roof rises against a lighter patch of sky and draws attention above the foreground clutter.",
+  "source": "https://www.thennowmovielocations.com/2017/05/graveyard-shift-1990.html",
+  "credits": {
+    "cinematography": [
+      "Peter Stein"
+    ],
+    "production": [
+      "Sugar Entertainment, Inc.",
+      "Graveyard, Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Graveyard_Shift_(1990_film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-g21KSt2Tcllome-9AAeZ-INmclQdLyix28n87ZbrxYUEJL0mdwWt8Lnh0tfUNLxxlcXA6hf5PdUGF9LmgAl_B0jz0I9-vzNNyv1C9xDtX9i3z4LETMtkxO6c1UQ2v0L4S_oM6uUdI38/s640/Screenshot+%25282032%2529.png",
+    "source": "https://www.thennowmovielocations.com/2017/05/graveyard-shift-1990.html",
+    "screenRatio": 1.8848,
+    "screenPosition": "top",
+    "alt": "The dark gable of a mill rises through haze above a fence.",
+    "credit": "Graveyard Shift (1990) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-g21KSt2Tcllome-9AAeZ-INmclQdLyix28n87ZbrxYUEJL0mdwWt8Lnh0tfUNLxxlcXA6hf5PdUGF9LmgAl_B0jz0I9-vzNNyv1C9xDtX9i3z4LETMtkxO6c1UQ2v0L4S_oM6uUdI38/s640/Screenshot+%25282032%2529.png",
+    "source": "https://www.thennowmovielocations.com/2017/05/graveyard-shift-1990.html",
+    "screenRatio": 1.8848,
+    "screenPosition": "bottom",
+    "alt": "A blue wooden mill with a projecting stair enclosure below the gable.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The siding appears blue in the daylight comparison."
+  },
+  "caution": "Stay outside the mill property."
+}

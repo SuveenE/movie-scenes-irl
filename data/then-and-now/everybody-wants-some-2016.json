@@ -1,0 +1,49 @@
+{
+  "id": "everybody-wants-some-2016",
+  "film": "Everybody Wants Some!!",
+  "year": 2016,
+  "imdb": "tt2937696",
+  "city": "Weimar",
+  "country": "United States",
+  "place": "Veterans Memorial Park baseball field",
+  "lat": 29.708531,
+  "lon": -96.785119,
+  "scene": "Across the infield",
+  "description": "A player waits on the left beneath a wide blue sky.",
+  "hint": "From the spectator area, put home plate toward the left edge and keep the horizon low.",
+  "analysis": "A broad expanse of empty sky makes the small cluster of players stand out.",
+  "source": "https://www.thennowmovielocations.com/2019/04/everybody-wants-some.html",
+  "credits": {
+    "cinematography": [
+      "Shane F. Kelly"
+    ],
+    "production": [
+      "Annapurna Pictures",
+      "Detour Filmproduction"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Everybody_Wants_Some!!_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdGKCTsZkc1I0DYi1M7yJWF5v4NX-_GfGBkruNJxZI4eoVRTAQ0KaZiBxR9h5Nq-nBu2gTD60VArUj8LuR-fmymC8M6zyLCyXWl9FlWWhyHMaXK6EtI8idZFiuB1tjwoFULnED5uQkbqQ/s640/EWS23.png",
+    "source": "https://www.thennowmovielocations.com/2019/04/everybody-wants-some.html",
+    "screenRatio": 1.79688,
+    "screenPosition": "top",
+    "alt": "A player waits on the left beneath a wide blue sky.",
+    "credit": "Everybody Wants Some!! (2016) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdGKCTsZkc1I0DYi1M7yJWF5v4NX-_GfGBkruNJxZI4eoVRTAQ0KaZiBxR9h5Nq-nBu2gTD60VArUj8LuR-fmymC8M6zyLCyXWl9FlWWhyHMaXK6EtI8idZFiuB1tjwoFULnED5uQkbqQ/s640/EWS23.png",
+    "source": "https://www.thennowmovielocations.com/2019/04/everybody-wants-some.html",
+    "screenRatio": 1.79688,
+    "screenPosition": "bottom",
+    "alt": "Green grass and the pale infield below light masts.",
+    "credit": "Paul Slattery · Then & Now Movie Locations"
+  },
+  "caution": "Use public spectator hours and avoid photographing children.",
+  "metatake": "everybody-wants-some-2016"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "stagecoach-1939",
+  "film": "Stagecoach",
+  "year": 1939,
+  "imdb": "tt0031971",
+  "city": "Oljato-Monument Valley",
+  "country": "United States",
+  "place": "Monument Valley Navajo Tribal Park, near The View Hotel",
+  "lat": 36.98188,
+  "lon": -110.1121,
+  "scene": "Between the buttes",
+  "description": "The stagecoach crosses a wide black-and-white view of two tall buttes.",
+  "hint": "Use the visitor overlook near the hotel and align the smaller butte at left with the larger mass on the right.",
+  "analysis": "The coach is a tiny dark mark beneath two enormous silhouettes, making the route seem particularly long.",
+  "source": "https://www.thennowmovielocations.com/2025/11/stagecoach.html",
+  "credits": {
+    "cinematography": [
+      "Bert Glennon"
+    ],
+    "production": [
+      "Walter Wanger Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stagecoach_(1939_film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjG8BCvaOyoW9shyphenhyphen2Ugbe7FrjBnCBn2s1yyyu4fAvERIG4QaWmTKJVyv3xSkIPZJYL87ObKGgV8SXXc0uEKSy-8O_7kVyeGwM74mJwHz8vyci4icNHzYWhfNorxFEYytw_tAukhuEVDkyCCuSMT9qhPym2sYWaEDrU4jQvRM7n6pKas4koqvAFcQgHfFBw/w580-h640/Stagecoach6.png",
+    "source": "https://www.thennowmovielocations.com/2025/11/stagecoach.html",
+    "screenRatio": 1.80937,
+    "screenPosition": "top",
+    "alt": "The stagecoach crosses a wide black-and-white view of two tall buttes.",
+    "credit": "Stagecoach (1939) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjG8BCvaOyoW9shyphenhyphen2Ugbe7FrjBnCBn2s1yyyu4fAvERIG4QaWmTKJVyv3xSkIPZJYL87ObKGgV8SXXc0uEKSy-8O_7kVyeGwM74mJwHz8vyci4icNHzYWhfNorxFEYytw_tAukhuEVDkyCCuSMT9qhPym2sYWaEDrU4jQvRM7n6pKas4koqvAFcQgHfFBw/w580-h640/Stagecoach6.png",
+    "source": "https://www.thennowmovielocations.com/2025/11/stagecoach.html",
+    "screenRatio": 1.80937,
+    "screenPosition": "bottom",
+    "alt": "The red desert floor and the same two rock formations by day.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The pin marks the hotel beside the overlook."
+  },
+  "caution": "Use designated visitor viewpoints and respect tribal park rules."
+}

@@ -1,0 +1,47 @@
+{
+  "id": "tales-from-the-hood-1995",
+  "film": "Tales from the Hood",
+  "year": 1995,
+  "imdb": "tt0114609",
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "Banning Museum grounds, Wilmington",
+  "lat": 33.79028,
+  "lon": -118.25722,
+  "scene": "Across the grounds",
+  "description": "A pale columned building stands beyond trees and a drive.",
+  "hint": "From a public park path, use the gap between two trunks to frame the pale porch.",
+  "analysis": "The opening in the foliage acts as a small window onto the bright facade.",
+  "source": "https://www.thennowmovielocations.com/2018/09/tales-from-hood.html",
+  "credits": {
+    "cinematography": [
+      "Anthony B. Richmond"
+    ],
+    "production": [
+      "40 Acres and a Mule Filmworks"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tales_from_the_Hood"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWaKjfVn2NOF6BSGKhV1vqkZvi-3WSFRSUSQyJVB_0UkQumNqw3N6uExdurOfNyD4GtJUsvVWU3dGwuUObfNHOcOQcZT0_U7IiyRMwwSyBNUa4t6uSuNCLEHgnGITb10cezhMHYRhA50iYnD_0nrKGKDEp0h04WS1727_QdZoAPE2zEI0fDpf9ymliMHc/w580-h640/TalesFromTH2.png",
+    "source": "https://www.thennowmovielocations.com/2018/09/tales-from-hood.html",
+    "screenRatio": 1.81534,
+    "screenPosition": "top",
+    "alt": "A pale columned building stands beyond trees and a drive.",
+    "credit": "Tales from the Hood (1995) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWaKjfVn2NOF6BSGKhV1vqkZvi-3WSFRSUSQyJVB_0UkQumNqw3N6uExdurOfNyD4GtJUsvVWU3dGwuUObfNHOcOQcZT0_U7IiyRMwwSyBNUa4t6uSuNCLEHgnGITb10cezhMHYRhA50iYnD_0nrKGKDEp0h04WS1727_QdZoAPE2zEI0fDpf9ymliMHc/w580-h640/TalesFromTH2.png",
+    "source": "https://www.thennowmovielocations.com/2018/09/tales-from-hood.html",
+    "screenRatio": 1.81534,
+    "screenPosition": "bottom",
+    "alt": "Trees obscure much of the building behind a lawn and fence.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "Mature trees cover more of the view in the later photograph."
+  }
+}

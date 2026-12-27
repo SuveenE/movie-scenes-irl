@@ -1,0 +1,50 @@
+{
+  "id": "bill-teds-excellent-adventure-1989",
+  "film": "Bill & Ted's Excellent Adventure",
+  "year": 1989,
+  "imdb": "tt0096928",
+  "city": "Tempe",
+  "country": "United States",
+  "place": "Former Circle K, 1010 West Southern Avenue",
+  "lat": 33.392928,
+  "lon": -111.952386,
+  "scene": "Outside the Circle K",
+  "description": "Two friends sit close together below a row of brightly lit shop windows.",
+  "hint": "With permission, frame two friends seated together in front of the windows, well clear of the door.",
+  "analysis": "The friends break the strong horizontal stripe where the pavement meets the glass.",
+  "source": "https://www.thennowmovielocations.com/2024/03/bill-teds-excellent-adventure.html",
+  "credits": {
+    "cinematography": [
+      "Timothy Suhrstedt"
+    ],
+    "production": [
+      "Nelson Entertainment",
+      "Interscope Communications",
+      "Soisson/Murphey Productions",
+      "De Laurentiis Film Partners"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_&_Ted's_Excellent_Adventure"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjs9_sfBv1nyMQCgZZDdKkgDH0lW3JQ4oPGcjrUw2l9Z2E-4pwhP-njUJpPOcP1_uf0evRb7eQKHoK49dx4wDTpDa8Qsh-oBob21i4V_YunsP4WLLd5nG7huROdjIK_-9tM6FCyh7_l8jxZtZcMVYeoZzrlGPzPLMK1fRQltVWvCdm5W_m5sgScfbdeszg/w640-h618/Bill&Ted'sEA21.png",
+    "source": "https://www.thennowmovielocations.com/2024/03/bill-teds-excellent-adventure.html",
+    "screenRatio": 2.07455,
+    "screenPosition": "top",
+    "alt": "Two friends sit close together below a row of brightly lit shop windows.",
+    "credit": "Bill & Ted's Excellent Adventure (1989) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjs9_sfBv1nyMQCgZZDdKkgDH0lW3JQ4oPGcjrUw2l9Z2E-4pwhP-njUJpPOcP1_uf0evRb7eQKHoK49dx4wDTpDa8Qsh-oBob21i4V_YunsP4WLLd5nG7huROdjIK_-9tM6FCyh7_l8jxZtZcMVYeoZzrlGPzPLMK1fRQltVWvCdm5W_m5sgScfbdeszg/w640-h618/Bill&Ted'sEA21.png",
+    "source": "https://www.thennowmovielocations.com/2024/03/bill-teds-excellent-adventure.html",
+    "screenRatio": 2.07455,
+    "screenPosition": "bottom",
+    "alt": "A motorcycle stands outside the same line of storefront windows.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The sign and window graphics have changed."
+  }
+}

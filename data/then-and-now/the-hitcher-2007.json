@@ -1,0 +1,51 @@
+{
+  "id": "the-hitcher-2007",
+  "film": "The Hitcher",
+  "year": 2007,
+  "imdb": "tt0455960",
+  "city": "Austin",
+  "country": "United States",
+  "place": "Former Grandy’s site, Interstate 35 frontage road",
+  "lat": 30.312569,
+  "lon": -97.708284,
+  "scene": "Walking past the blue car",
+  "description": "A man walks left in front of a blue car below a freeway ramp.",
+  "hint": "From pedestrian ground, line up a companion in profile with the ramp sloping behind them.",
+  "analysis": "The man’s stride carries the eye away from the parked car and along the incline.",
+  "source": "https://www.thennowmovielocations.com/2020/04/the-hitcher-2007.html",
+  "credits": {
+    "cinematography": [
+      "James Hawkinson"
+    ],
+    "production": [
+      "Platinum Dunes",
+      "Intrepid Pictures",
+      "Charles R. Meeker Productions",
+      "Alfred Haber Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hitcher_(2007_film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdMckc0sroAKjsdEGutrpSGL6j7iu1YeDLJuamujzlaw1JwlXBqduga32chUE8NDyFZW7X6YE1JWtoWLFAeILi6FsHgO1RKw3sqRDip0Xj3f6NzLBFXlj2k2a2AcgKrPo8T-csqHZYVVRYZs6HvuxEHk6siwS5G9vlG7Vbx0Y_wrTzZMuIOOavmDUyz0Q/w640-h590/Hitcher20072.png",
+    "source": "https://www.thennowmovielocations.com/2020/04/the-hitcher-2007.html",
+    "screenRatio": 2.16949,
+    "screenPosition": "top",
+    "alt": "A man walks left in front of a blue car below a freeway ramp.",
+    "credit": "The Hitcher (2007) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdMckc0sroAKjsdEGutrpSGL6j7iu1YeDLJuamujzlaw1JwlXBqduga32chUE8NDyFZW7X6YE1JWtoWLFAeILi6FsHgO1RKw3sqRDip0Xj3f6NzLBFXlj2k2a2AcgKrPo8T-csqHZYVVRYZs6HvuxEHk6siwS5G9vlG7Vbx0Y_wrTzZMuIOOavmDUyz0Q/w640-h590/Hitcher20072.png",
+    "source": "https://www.thennowmovielocations.com/2020/04/the-hitcher-2007.html",
+    "screenRatio": 2.16949,
+    "screenPosition": "bottom",
+    "alt": "A parking area beside traffic lanes with the rising ramp beyond.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The wider location image shows the ramp and a changed lot."
+  },
+  "caution": "Remain clear of the frontage road and vehicle entrances."
+}

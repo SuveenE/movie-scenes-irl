@@ -1,0 +1,48 @@
+{
+  "id": "the-prowler-1981",
+  "film": "The Prowler",
+  "year": 1981,
+  "imdb": "tt0082951",
+  "city": "Cape May",
+  "country": "United States",
+  "place": "7 Ocean Street",
+  "lat": 38.930617,
+  "lon": -74.919545,
+  "scene": "The graduation dance",
+  "description": "Strings of lights trace the corner balconies of a large hotel at night.",
+  "hint": "On the opposite sidewalk, angle toward the tower and let the balconies stretch to the right.",
+  "analysis": "The lights outline each level of the building against the dark sky.",
+  "source": "https://www.thennowmovielocations.com/2020/09/the-prowler.html",
+  "credits": {
+    "cinematography": [
+      "João R. Fernandes"
+    ],
+    "production": [
+      "Graduation Films"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1755950",
+      "https://en.wikipedia.org/wiki/The_Prowler_(1981_film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiW51jtbcBgZMsUAZcnRngCd9w5v5TB5gENpwIWxm9-Nam22unIRJ_xnWjAA16s7a2hklpgiX6x0Rn0rkSs97WEzJdw4vu0G3Tn7H8ml3nz3fr4IVPEG1_mQY9irTVtGw1e5YAZ9_VJLxw/s640/Prowler3.png",
+    "source": "https://www.thennowmovielocations.com/2020/09/the-prowler.html",
+    "screenRatio": 1.84688,
+    "screenPosition": "top",
+    "alt": "Strings of lights trace the corner balconies of a large hotel at night.",
+    "credit": "The Prowler (1981) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiW51jtbcBgZMsUAZcnRngCd9w5v5TB5gENpwIWxm9-Nam22unIRJ_xnWjAA16s7a2hklpgiX6x0Rn0rkSs97WEzJdw4vu0G3Tn7H8ml3nz3fr4IVPEG1_mQY9irTVtGw1e5YAZ9_VJLxw/s640/Prowler3.png",
+    "source": "https://www.thennowmovielocations.com/2020/09/the-prowler.html",
+    "screenRatio": 1.84688,
+    "screenPosition": "bottom",
+    "alt": "A pale hotel with long balconies and a pointed corner tower.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The daytime photograph shows the same exterior without the decorative lights."
+  }
+}

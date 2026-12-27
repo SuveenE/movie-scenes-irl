@@ -1,0 +1,49 @@
+{
+  "id": "identity-2003",
+  "film": "Identity",
+  "year": 2003,
+  "imdb": "tt0309698",
+  "city": "Palmdale",
+  "country": "United States",
+  "place": "Roadside set at 14499 East Avenue Q",
+  "lat": 34.587424,
+  "lon": -117.871525,
+  "scene": "Lightning over the motel",
+  "description": "Lightning flashes behind a low roadside motel and a cluster of signs.",
+  "hint": "Use only an open public viewpoint and align the roof with the horizon under a broad patch of sky.",
+  "analysis": "Dark scrub in the foreground frames the sudden white flash behind the buildings.",
+  "source": "https://www.thennowmovielocations.com/2012/06/identity.html",
+  "credits": {
+    "cinematography": [
+      "Phedon Papamichael Jr."
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Konrad Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Identity_(2003_film)"
+    ]
+  },
+  "ease": 2,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdrW-Dy_wM2s8yj21Jy9uHMWwhE1v-nOhamLEYRy_-PY6oR37lr4V_RwA1KsbBL21UCINR0NauQx_RS7_2k4_NCQdt8NrKXRGDEC92Oz_aDWuYFrgvUiuZKoFMbwqmaGXL__oDPoFbWwtC/s640/Identity-2.JPG",
+    "source": "https://www.thennowmovielocations.com/2012/06/identity.html",
+    "screenRatio": 1.8617,
+    "screenPosition": "top",
+    "alt": "Lightning flashes behind a low roadside motel and a cluster of signs.",
+    "credit": "Identity (2003) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdrW-Dy_wM2s8yj21Jy9uHMWwhE1v-nOhamLEYRy_-PY6oR37lr4V_RwA1KsbBL21UCINR0NauQx_RS7_2k4_NCQdt8NrKXRGDEC92Oz_aDWuYFrgvUiuZKoFMbwqmaGXL__oDPoFbWwtC/s640/Identity-2.JPG",
+    "source": "https://www.thennowmovielocations.com/2012/06/identity.html",
+    "screenRatio": 1.8617,
+    "screenPosition": "bottom",
+    "alt": "A daylight view of the roadside filming property with vehicles parked outside.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The motel was a screen setting. The daylight photo shows the site with different signs."
+  },
+  "caution": "This is a filming property. Stay outside and never stop on the roadway."
+}

@@ -1,0 +1,48 @@
+{
+  "id": "freddys-dead-the-final-nightmare-1991",
+  "film": "Freddy's Dead: The Final Nightmare",
+  "year": 1991,
+  "imdb": "tt0101917",
+  "city": "Sierra Madre",
+  "country": "United States",
+  "place": "Bailey Canyon Park",
+  "lat": 34.170772,
+  "lon": -118.060484,
+  "scene": "The Springwood fair",
+  "description": "Two figures pass bright carnival booths under tall trees.",
+  "hint": "Frame two walking companions in front of the central gap in the trees.",
+  "analysis": "The striped awnings form a bright band separating faces from foliage.",
+  "source": "https://www.thennowmovielocations.com/2017/07/freddys-dead-final-nightmare.html",
+  "credits": {
+    "cinematography": [
+      "Declan Quinn"
+    ],
+    "production": [
+      "New Line Cinema's House of Horror"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q748614",
+      "https://en.wikipedia.org/wiki/Freddy's_Dead:_The_Final_Nightmare"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3CG_x_NMvpVPaUOiNEwfBNUQmJo16xStZcaUAiKizvHxsjGZ5tZ9gOwAMlAD9MtdiBuDFqUm1UWmkgLCz4qRT-xuOVqizrV7zllGaCM4_UwKukphIlaa4tgEt7sioprTZPbuEbcV6Vts/s640/Screenshot+%25282327%2529.png",
+    "source": "https://www.thennowmovielocations.com/2017/07/freddys-dead-final-nightmare.html",
+    "screenRatio": 1.88179,
+    "screenPosition": "top",
+    "alt": "Two figures pass bright carnival booths under tall trees.",
+    "credit": "Freddy's Dead: The Final Nightmare (1991) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3CG_x_NMvpVPaUOiNEwfBNUQmJo16xStZcaUAiKizvHxsjGZ5tZ9gOwAMlAD9MtdiBuDFqUm1UWmkgLCz4qRT-xuOVqizrV7zllGaCM4_UwKukphIlaa4tgEt7sioprTZPbuEbcV6Vts/s640/Screenshot+%25282327%2529.png",
+    "source": "https://www.thennowmovielocations.com/2017/07/freddys-dead-final-nightmare.html",
+    "screenRatio": 1.88179,
+    "screenPosition": "bottom",
+    "alt": "A clearing at the park shaded by trees on both sides.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The fair was temporary. Use the treeline to match the view."
+  }
+}

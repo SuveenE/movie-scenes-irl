@@ -1,0 +1,48 @@
+{
+  "id": "tourist-trap-1979",
+  "film": "Tourist Trap",
+  "year": 1979,
+  "imdb": "tt0080040",
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "Old Zoo area, Griffith Park",
+  "lat": 34.1337,
+  "lon": -118.2888,
+  "scene": "Jerry’s breakdown",
+  "description": "A stranded vehicle sits in a clearing framed by branches.",
+  "hint": "From the open visitor path, keep branches at the edges and center a friend in the clearing.",
+  "analysis": "The branches form a natural border around the isolated vehicle.",
+  "source": "https://www.thennowmovielocations.com/2021/04/tourist-trap.html",
+  "credits": {
+    "cinematography": [
+      "Nicholas von Sternberg"
+    ],
+    "production": [
+      "Manson International",
+      "Charles Band Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tourist_Trap_(1979_film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkLgk-HmHw3olGec427aGnw-ghXzNcfYaprB7yMg83cVWryzcaiZcZDX1RPY_c-zsNvxE44Q8J74hXh1oeiiLiviI5wMGgOuUi3T8jLA7-4Fi6Z2aD3frtePwCb-28L0ufR_F3V9H8czM/w578-h640/TouristTrap27.png",
+    "source": "https://www.thennowmovielocations.com/2021/04/tourist-trap.html",
+    "screenRatio": 1.80908,
+    "screenPosition": "top",
+    "alt": "A stranded vehicle sits in a clearing framed by branches.",
+    "credit": "Tourist Trap (1979) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkLgk-HmHw3olGec427aGnw-ghXzNcfYaprB7yMg83cVWryzcaiZcZDX1RPY_c-zsNvxE44Q8J74hXh1oeiiLiviI5wMGgOuUi3T8jLA7-4Fi6Z2aD3frtePwCb-28L0ufR_F3V9H8czM/w578-h640/TouristTrap27.png",
+    "source": "https://www.thennowmovielocations.com/2021/04/tourist-trap.html",
+    "screenRatio": 1.80908,
+    "screenPosition": "bottom",
+    "alt": "A pale trail opens into a clearing with trees on both sides.",
+    "credit": "Paul Slattery · Then & Now Movie Locations",
+    "note": "The pin marks the Old Zoo area. The vehicle and props are absent."
+  }
+}

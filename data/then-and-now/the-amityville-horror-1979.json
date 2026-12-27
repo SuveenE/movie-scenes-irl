@@ -1,0 +1,47 @@
+{
+  "id": "the-amityville-horror-1979",
+  "film": "The Amityville Horror",
+  "year": 1979,
+  "imdb": "tt0078767",
+  "city": "Point Pleasant Beach",
+  "country": "United States",
+  "place": "Church on Forman Avenue",
+  "lat": 40.089013,
+  "lon": -74.045909,
+  "scene": "The church on the corner",
+  "description": "A church rises behind a pointed entrance with a round window near the peak.",
+  "hint": "Shoot across the corner with the round window left of center and the tree on the right.",
+  "analysis": "The repeated arches pull the eye up from the steps toward the circular window.",
+  "source": "https://www.thennowmovielocations.com/2019/06/the-amityville-horror-1979.html",
+  "credits": {
+    "cinematography": [
+      "Fred J. Koenekamp"
+    ],
+    "production": [
+      "Cinema 77",
+      "Professional Films, Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Amityville_Horror_(1979_film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "aligned",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9RvxxApuuzyHlLTlUBghHGEeqOIBxrlK1cJ1mcqL5CwflKlQqQ8goVmba6MFjUCT5KK9v-B17uzdBJ_43157YQOtJn1obPoSEL1X7CtHmE_xhcOVnEoEiNR5lMs1Kl5TuXWOjVFb2eyU/s640/Amityville9.png",
+    "source": "https://www.thennowmovielocations.com/2019/06/the-amityville-horror-1979.html",
+    "screenRatio": 1.80313,
+    "screenPosition": "top",
+    "alt": "A church rises behind a pointed entrance with a round window near the peak.",
+    "credit": "The Amityville Horror (1979) · Then & Now Movie Locations",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9RvxxApuuzyHlLTlUBghHGEeqOIBxrlK1cJ1mcqL5CwflKlQqQ8goVmba6MFjUCT5KK9v-B17uzdBJ_43157YQOtJn1obPoSEL1X7CtHmE_xhcOVnEoEiNR5lMs1Kl5TuXWOjVFb2eyU/s640/Amityville9.png",
+    "source": "https://www.thennowmovielocations.com/2019/06/the-amityville-horror-1979.html",
+    "screenRatio": 1.80313,
+    "screenPosition": "bottom",
+    "alt": "Red brick arches alongside a yellow building and leafy tree.",
+    "credit": "Paul Slattery · Then & Now Movie Locations"
+  }
+}
