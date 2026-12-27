@@ -1,9 +1,9 @@
 import type { Scene } from '../catalog/schema'
 
-export function framingSteps(scene: Pick<Scene, 'hint' | 'filesOnly' | 'angle' | 'framing'>) {
+export function framingSteps(scene: Pick<Scene, 'hint' | 'filesOnly' | 'angle' | 'setup'>) {
   const hint = scene.hint ?? 'Choose a fixed point in the background. Line up the horizon before placing your subject.'
   const steps = hint.trim().split(/(?<=[.!?])\s+(?=[A-Z])/)
-  if (scene.framing?.setup) return [scene.framing.setup, ...steps]
+  if (scene.setup) return [scene.setup, ...steps]
   if (steps.length > 1) return steps
   const first = scene.filesOnly
     ? 'Choose a permitted spot with a similar background for your version.'

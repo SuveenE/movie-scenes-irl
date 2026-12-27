@@ -13,6 +13,6 @@ The current README uses the Amsterdam and Sri Lanka examples. The older Philadel
 | [Sri Lanka](sri-lanka.png) | Water | [Bolgoda Lake, Sri Lanka](https://commons.wikimedia.org/wiki/File:Bolgoda_Lake,_Sri_Lanka.jpg) | Kaveen Weerarathna | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [Globe](globe.png), [mobile globe](globe-mobile.png), [guide](amsterdam.png) and [mobile guide](amsterdam-mobile.png) | Tears of Steel | [Reguliersgracht bridge and canal](<https://commons.wikimedia.org/wiki/File%3ACanal_view_in_Amsterdam_downtown_with_old_brick_bridge_over_the_water_of_Reguliersgracht%3B_free_photo_by_Fons_Heijnsbroek%2C_january_2022.jpg>) | Fons Heijnsbroek | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 
-All four Amsterdam screenshots use [frame 961](https://media.xiph.org/tearsofsteel/tearsofsteel-1080-png/graded_edit_final_00961.png) of *Tears of Steel*, (CC) Blender Foundation | [mango.blender.org](https://mango.blender.org/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). We transcoded it to WebP and drew alignment points on the guide views.
+All four Amsterdam screenshots use [frame 961](https://media.xiph.org/tearsofsteel/tearsofsteel-1080-png/graded_edit_final_00961.png) of *Tears of Steel*, (CC) Blender Foundation | [mango.blender.org](https://mango.blender.org/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). We transcoded the frame to WebP.
 
 Location data includes [Metatake](https://metatake.net/). The [full credits](../../ATTRIBUTION.md) also cover the globe and typography.
