@@ -5,7 +5,7 @@ import { chartDate, chartSource, imdbRank } from '../catalog/chart'
 import { filterScenes } from '../catalog/filters'
 import { Collections, Finder, missingLink } from './ExploreControls'
 import { FilterBar } from './FilterBar'
-import { locationImage } from './Media'
+import { locationImage, Locator } from './Media'
 import { Ease } from './Ease'
 import { BookmarkButton } from './Explore'
 import { alphabetical, cityFilms, filterParams, location, sceneLink, sequence, type Filters } from './discovery'
@@ -22,6 +22,7 @@ type Props = {
 }
 
 function Thumbnail({ scene }: {scene: Scene}) {
+  if (scene.placeView?.screenPosition) return <span className="thumb"><Locator scene={scene} compact /></span>
   const url = locationImage(scene)
   return <span className="thumb">
     {url && <img key={url} loading="lazy" alt="" src={url} onError={e => { e.currentTarget.hidden = true }} />}

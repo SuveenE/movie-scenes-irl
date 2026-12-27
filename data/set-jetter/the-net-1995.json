@@ -1,0 +1,46 @@
+{
+  "id": "the-net-1995",
+  "film": "The Net",
+  "year": 1995,
+  "imdb": "tt0113957",
+  "credits": {
+    "cinematography": [
+      "Jack N. Green"
+    ],
+    "production": [
+      "Columbia Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Net_(1995_film)"
+    ]
+  },
+  "place": "Hotel facade, 1301 Ocean Avenue",
+  "city": "Santa Monica",
+  "country": "United States",
+  "lat": 34.015417,
+  "lon": -118.499502,
+  "scene": "A balcony on Ocean Avenue",
+  "description": "The camera looks up at a pale hotel balcony. A small tree rises in front of the railings on the left.",
+  "analysis": "Repeated rails make a grid across the image. A small break in that rhythm is enough to direct attention toward the doorway.",
+  "hint": "From the public sidewalk, face the hotel square on. Zoom until the rails stretch from edge to edge, keeping two floors in view. Avoid photographing guests.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/thenet",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1785256138984-FAEDQ6ZIKUUGCFM098WP/The+Net+%2820%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thenet",
+    "screenRatio": 2.0,
+    "kind": "frame",
+    "alt": "The camera looks up at a pale hotel balcony. A small tree rises in front of the railings on the left.",
+    "credit": "The Net (1995) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1785256138984-FAEDQ6ZIKUUGCFM098WP/The+Net+%2820%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thenet",
+    "screenRatio": 2.0,
+    "alt": "Sunlight on white balcony rails and bands of windows on the hotel facade.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

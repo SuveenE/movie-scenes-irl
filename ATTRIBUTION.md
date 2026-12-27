@@ -32,6 +32,7 @@ Each guide lists its credit sources beside the commentary. We used [Wikidata’s
 | [Ext.Street](https://www.extstreet.com/) | The comparison pages provide the scene images and elapsed times. The separate location photographs carry their own terms. Film editions may differ. |
 | [Hong Kong and Macau Film & TV Locations](https://hkmacaufilmtvlocations.blogspot.com/) | The field reports document screen captures and shooting locations. Location photos come from individually attributed Commons records. |
 | [Living Films](https://www.livingfilms.com/projects/feature-films/the-hangover-part-ii/) | The Bangkok guide displays the staircase image in a 2.4∶1 center crop. Phil’s hand on his hip, Alan’s fingers and the bend in the glass railing match the [phone call at 0:12 in the excerpt](https://clip.cafe/the-hangover-part-ii-2011/it-happened-again/). The time is relative to that clip. |
+| [Set-Jetter](https://www.set-jetter.com/ontheset/sneakers) | A single comparison can contain a film frame and a return visit. The guide displays each half separately. The location credit identifies the photographer. No reuse license is assumed for either half. |
 | [Atlas of Wonders](https://www.atlasofwonders.com/2022/04/where-was-the-batman-filmed.html) | The Adams/Wabash guide displays the top film panel of the published comparison at 2.5∶1. The station photo is separately credited to [Daniel Schwen](https://commons.wikimedia.org/wiki/File:CTA_Night.jpg). |
 | [YouTube](https://www.youtube.com/watch?v=pAkPxkTLSTg&t=97s) | The Second Jungle Book uses the linked preview from a scene excerpt. The preview matches a frame in that clip. It links back to the uploader and stays out of the camera tool. |
 
@@ -45,7 +46,7 @@ A license for a location image or record does not license the movie. Film images
 
 The location caption links to the photographer’s record and any recorded terms. Images may be resized or cropped to fit a preview. Follow the linked source for the original title, credit and modification history. The [audit](COPYRIGHT.md#audit-a-release) counts appearances in guides, so a shared view may appear more than once.
 
-Of 60 photographs without linked terms in the current catalog, 22 show a CC BY credit on MovieMaps without a license version. For the remaining 38 the catalog has a source and credit but no recorded reuse license. Confirm the grant, replace the photo or withhold it before a public release. Check the scope of the site-wide notice on the 455 Movieloci and LieuxTournage location photos separately from ownership of each film frame.
+Of 64 photographs without linked terms in the current catalog, 22 show a CC BY credit on MovieMaps without a license version. For the remaining 42 the catalog has a source and credit but no recorded reuse license. Confirm the grant, replace the photo or withhold it before a public release. Check the scope of the site-wide notice on the 455 Movieloci and LieuxTournage location photos separately from ownership of each film frame.
 
 ## Typography
 

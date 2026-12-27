@@ -1,7 +1,7 @@
 import { geoMercator, geoPath, geoGraticule } from 'd3-geo'
-import { useCallback, useId, useState } from 'react'
+import { memo, useCallback, useId, useState } from 'react'
 import { ArrowUpRight } from 'lucide-react'
-import FilmReference from '../guide/FilmReference'
+import ReferenceImage from '../guide/ReferenceImage'
 import type { Scene } from '../catalog'
 import land from './land.json'
 import { angleLabels, sceneLink } from './discovery'
@@ -10,7 +10,7 @@ export function coordinates(s: Scene) {
   return `${Math.abs(s.lat).toFixed(4)}°${s.lat >= 0 ? 'N' : 'S'}  ${Math.abs(s.lon).toFixed(4)}°${s.lon >= 0 ? 'E' : 'W'}`
 }
 
-export function Locator({ scene }: { scene: Scene }) {
+export const Locator = memo(function Locator({ scene, compact }: { scene: Scene; compact?: boolean }) {
   const hatch = useId()
   const map = geoMercator().rotate([-scene.lon, 0]).center([0, scene.lat]).translate([300, 125])
     .clipExtent([[0, 0], [600, 250]]).scale(600)
@@ -26,10 +26,10 @@ export function Locator({ scene }: { scene: Scene }) {
     <path d="M300 0V250M0 125H600" stroke="#344762" strokeDasharray="4 4" />
     <circle cx="300" cy="125" r="17" fill="#fffef9" stroke="#1a3140" />
     <circle cx="300" cy="125" r="9" fill="var(--accent)" />
-    <rect x="156" y="161" width="288" height="36" fill="var(--paper)" />
-    <text x="300" y="185" fontSize="18" fontFamily="monospace" textAnchor="middle" fill="currentColor">{coordinates(scene)}</text>
+    {!compact && <><rect x="156" y="161" width="288" height="36" fill="var(--paper)" />
+    <text x="300" y="185" fontSize="18" fontFamily="monospace" textAnchor="middle" fill="currentColor">{coordinates(scene)}</text></>}
   </svg>
-}
+})
 
 export function filmLabel(scene: Scene) {
   return scene.frame || scene.still?.kind === 'frame' ? 'Film frame' : 'Film still'
@@ -43,8 +43,21 @@ export function locationImage(scene: Scene) {
   return scene.photo ? '/places/' + scene.photo.file : scene.placeView?.url
 }
 
+export function LocationPhoto({ scene, src, alt, className, onFail }: {
+  scene: Scene; src: string; alt: string; className: 'in-person' | 'location-photo'; onFail: () => void
+}) {
+  const photo = scene.placeView
+  if (photo?.screenPosition) {
+    return <ReferenceImage src={src} half alt={alt} className={className}
+      screenPosition={photo.screenPosition} screenRatio={photo.screenRatio}
+      maxWidth={className === 'in-person' ? 720 : 360} onFail={onFail} />
+  }
+  return <img src={src} alt={alt} className={className} onError={onFail} />
+}
+
 export function Preview({ scene }: {scene: Scene}) {
   const [viewFailed, loseView] = useState(false)
+  const onViewFail = useCallback(() => loseView(true), [])
   const [frame, setFrame] = useState<'loading' | 'ready' | 'failed'>('loading')
   const onReady = useCallback(() => setFrame('ready'), [])
   const onFail = useCallback(() => setFrame('failed'), [])
@@ -61,7 +74,7 @@ export function Preview({ scene }: {scene: Scene}) {
         target={scene.still?.linkedPreview ? '_blank' : undefined} rel="noreferrer"
         aria-label={(scene.still?.linkedPreview ? 'Watch excerpt from ' : 'Explore ') + scene.film}>
         {still && film && frame !== 'failed' ? <>
-          <FilmReference src={still} alt={film.alt} screenRatio={scene.still?.screenRatio} screenPosition={scene.still?.screenPosition}
+          <ReferenceImage src={still} alt={film.alt} half={!!scene.placeView?.screenPosition} screenRatio={scene.still?.screenRatio} screenPosition={scene.still?.screenPosition}
             maxWidth={360} onReady={onReady} onFail={onFail} />
           {frame === 'loading' && <span>Loading frame…</span>}
         </> : <span>{scene.withheld?.includes('film') ? 'Frame withheld' : 'Frame unavailable'}</span>}
@@ -75,7 +88,7 @@ export function Preview({ scene }: {scene: Scene}) {
     </figure>
     <figure>
       <a className="mat" href={link} aria-label={'View ' + scene.place}>
-        {photo && url ? <img className="location-photo" alt={photo.alt} src={url} onError={() => loseView(true)} />
+        {photo && url ? <LocationPhoto scene={scene} className="location-photo" alt={photo.alt} src={url} onFail={onViewFail} />
           : <Locator scene={scene} />}
       </a>
       <figcaption>

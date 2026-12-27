@@ -75,6 +75,7 @@ nav a[aria-current]::after { position: absolute; bottom: 0; content: ''; backgro
 .locator { width: 100%; display: block; aspect-ratio: 12 / 5; object-fit: contain; background: #f5f4ea; }
 
 .thumb { display: block; aspect-ratio: 1.6; background: repeating-linear-gradient(-45deg,#dae2e4,#dae2e4 3px,#9daeb5 4px); }
+.thumb .locator { width: 100%; height: 100%; display: block; background: var(--wash); }
 .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .year { display: inline-block; font: 430 19px/1.2 var(--sans); letter-spacing: -.02em; color: var(--muted); vertical-align: middle; }
 .peek h1 { height: clamp(62px, 14cqi, 88px); align-content: center; font-size: clamp(24px, 8.2cqi, 52px); }

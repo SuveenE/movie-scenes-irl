@@ -1,0 +1,46 @@
+{
+  "id": "cobra-1986",
+  "film": "Cobra",
+  "year": 1986,
+  "imdb": "tt0090859",
+  "credits": {
+    "cinematography": [
+      "Ric Waite"
+    ],
+    "production": [
+      "The Cannon Group"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cobra_(1986_film)"
+    ]
+  },
+  "place": "Shopping center, 2701 Manhattan Beach Boulevard",
+  "city": "Redondo Beach",
+  "country": "United States",
+  "lat": 33.887429,
+  "lon": -118.362664,
+  "scene": "Arrival at the supermarket",
+  "description": "A motorcyclist heads toward the supermarket on the left while a station wagon fills the lower right.",
+  "analysis": "The two vehicles form a diagonal from the near bumper to the distant entrance. The narrow strip of storefront keeps the action on the asphalt.",
+  "hint": "Stay on a pedestrian path. Face the storefront squarely and use a parked car to mask the lower right corner. Leave a lane of empty pavement on the left.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/cobra",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1621822401724-J3XY0VSBTHQ1UFBZL4RE/Cobra+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/cobra",
+    "screenRatio": 1.7645,
+    "kind": "frame",
+    "alt": "A motorcyclist heads toward the supermarket on the left while a station wagon fills the lower right.",
+    "credit": "Cobra (1986) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1621822401724-J3XY0VSBTHQ1UFBZL4RE/Cobra+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/cobra",
+    "screenRatio": 1.7645,
+    "alt": "Parked cars in front of a low, yellow shopping center with a blue sign.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}
