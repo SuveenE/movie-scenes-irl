@@ -2,6 +2,10 @@
 
 The original application code uses the [MIT license](LICENSE). Original scene descriptions, composition analysis and directions are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credited to Movie Scenes IRL contributors. Linked work and third-party assets keep their own terms.
 
+## Scene maps
+
+**Show map** loads the embedded map from OpenStreetMap. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
 ## Cover
 
 The [cover](assets/cover.png) is an AI-generated travel illustration of visitors on the Philadelphia Museum of Art steps. It appears only in the README. The Rocky guide uses a separate film reference and a credited location photograph.

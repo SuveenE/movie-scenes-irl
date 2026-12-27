@@ -4,7 +4,7 @@ import { applyHolds } from './holds.mjs'
 
 const still = { url: 'https://example.com/film.webp' }
 const placeView = { url: 'https://example.com/place.jpg' }
-const scene = { id: 'one', angle: 'aligned', still, placeView, shot: 'https://example.com/comparison' }
+const scene = { id: 'one', angle: 'aligned', framing: { film: {}, location: {} }, still, placeView, shot: 'https://example.com/comparison' }
 
 test('a hold removes the film file and comparison link from the export without changing input', () => {
   const held = applyHolds([scene], { one: ['film'] })

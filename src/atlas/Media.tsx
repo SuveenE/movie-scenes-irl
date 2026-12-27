@@ -43,16 +43,17 @@ export function locationImage(scene: Scene) {
   return scene.photo ? '/places/' + scene.photo.file : scene.placeView?.url
 }
 
-export function LocationPhoto({ scene, src, alt, className, onFail }: {
+export function LocationPhoto({ scene, src, alt, className, onFail, onReady }: {
   scene: Scene; src: string; alt: string; className: 'in-person' | 'location-photo'; onFail: () => void
+  onReady?: (image: HTMLImageElement | HTMLCanvasElement) => void
 }) {
   const photo = scene.placeView
   if (photo?.screenPosition) {
     return <ReferenceImage src={src} half alt={alt} className={className}
       screenPosition={photo.screenPosition} screenRatio={photo.screenRatio}
-      maxWidth={className === 'in-person' ? 720 : 360} onFail={onFail} />
+      maxWidth={className === 'in-person' ? 720 : 360} onFail={onFail} onReady={onReady} />
   }
-  return <img src={src} alt={alt} className={className} onError={onFail} />
+  return <img src={src} alt={alt} className={className} onError={onFail} onLoad={onReady && (event => onReady(event.currentTarget))} />
 }
 
 export function Preview({ scene }: {scene: Scene}) {
