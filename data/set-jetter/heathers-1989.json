@@ -1,0 +1,48 @@
+{
+  "id": "heathers-1989",
+  "film": "Heathers",
+  "year": 1989,
+  "imdb": "tt0097493",
+  "credits": {
+    "cinematography": [
+      "Francis Kenny"
+    ],
+    "production": [
+      "Cinemarque Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heathers"
+    ]
+  },
+  "place": "Convenience store on Laurel Canyon Boulevard, Valley Village",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.16428,
+  "lon": -118.396429,
+  "scene": "The Snappy Snack Shack",
+  "description": "A young woman approaches the shop with a blue neon sign glowing to her right.",
+  "analysis": "The neon sign fills the empty side of the shot and makes the approaching silhouette feel smaller.",
+  "hint": "From a permitted pedestrian spot near the storefront, angle slightly down the row of windows. Put a friend with their back to you just left of the door.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/heathers",
+  "caution": "Ask before posing at the store. Keep the doorway and vehicle access clear.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1475650834220-HS968TVLHXTEO2POX67Z/Heathers+snappy+03.jpg",
+    "source": "https://www.set-jetter.com/ontheset/heathers",
+    "screenRatio": 1.8622,
+    "kind": "frame",
+    "alt": "A young woman approaches the shop with a blue neon sign glowing to her right.",
+    "credit": "Heathers (1989) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1475650834220-HS968TVLHXTEO2POX67Z/Heathers+snappy+03.jpg",
+    "source": "https://www.set-jetter.com/ontheset/heathers",
+    "screenRatio": 1.8622,
+    "alt": "Glass doors and a long window above a low strip of brick.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The film’s neon lettering was added for the scene."
+  }
+}

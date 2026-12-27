@@ -1,0 +1,50 @@
+{
+  "id": "insidious-2010",
+  "film": "Insidious",
+  "year": 2010,
+  "imdb": "tt1591095",
+  "credits": {
+    "cinematography": [
+      "John R. Leonetti",
+      "David M. Brewer"
+    ],
+    "production": [
+      "Alliance Films",
+      "IM Global",
+      "Haunted Movies"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Insidious_(film)"
+    ]
+  },
+  "place": "Herald Examiner Building, South Broadway",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.039478,
+  "lon": -118.259198,
+  "scene": "Ironwork in the red light",
+  "description": "Red light shines through an intricate iron grille beneath an arch.",
+  "analysis": "The sharp black pattern breaks the warm glow into small pieces and makes the entrance look sealed off.",
+  "hint": "If the grille is accessible, center its tallest flourish and let the arch touch both edges of the picture. Keep the camera square to the metalwork.",
+  "angle": "aligned",
+  "ease": 2,
+  "source": "https://www.set-jetter.com/ontheset/insidious",
+  "caution": "The original interior may be closed to visitors. Ask permission or frame the exterior arch from Broadway.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/c74aed14-d120-4671-adae-f2ce714e00d8/06.jpg",
+    "source": "https://www.set-jetter.com/ontheset/insidious",
+    "screenRatio": 2.3792,
+    "kind": "frame",
+    "alt": "Red light shines through an intricate iron grille beneath an arch.",
+    "credit": "Insidious (2010) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/c74aed14-d120-4671-adae-f2ce714e00d8/06.jpg",
+    "source": "https://www.set-jetter.com/ontheset/insidious",
+    "screenRatio": 2.3792,
+    "alt": "The ornate metal grille and carved arch in daylight.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "final-destination-3-2006",
+  "film": "Final Destination 3",
+  "year": 2006,
+  "imdb": "tt0414982",
+  "credits": {
+    "cinematography": [
+      "Robert McLachlan"
+    ],
+    "production": [
+      "Hard Eight Pictures",
+      "Practical Pictures",
+      "Matinee Pictures",
+      "Zide/Perry Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Final_Destination_3"
+    ]
+  },
+  "place": "Playland at the PNE",
+  "city": "Vancouver",
+  "country": "Canada",
+  "lat": 49.2827,
+  "lon": -123.0366,
+  "scene": "Beneath the carnival lights",
+  "description": "The illuminated canopy of a swing ride fills the black sky.",
+  "analysis": "The spokes spread outward overhead, placing the viewer uncomfortably close to the rotating machinery.",
+  "hint": "From outside the ride barrier, tilt up and center the hub low in the frame. Crop the upper rim and keep a curtain of chains on either side.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/finaldestination3",
+  "caution": "Check the current ride lineup, opening times and admission. Keep your phone off moving rides.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1612753137789-YSE39N1UFPCK1GO70I8P/Final+Destination+3+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/finaldestination3",
+    "screenRatio": 1.7778,
+    "kind": "frame",
+    "alt": "The illuminated canopy of a swing ride fills the black sky.",
+    "credit": "Final Destination 3 (2006) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1612753137789-YSE39N1UFPCK1GO70I8P/Final+Destination+3+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/finaldestination3",
+    "screenRatio": 1.7778,
+    "alt": "A broad swing canopy with bright radial lights and hanging chains.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

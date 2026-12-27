@@ -1,0 +1,47 @@
+{
+  "id": "naked-gun-33-1-3-the-final-insult-1994",
+  "film": "Naked Gun 33 1/3: The Final Insult",
+  "year": 1994,
+  "imdb": "tt0110622",
+  "credits": {
+    "cinematography": [
+      "Robert M. Stevens"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q385309"
+    ]
+  },
+  "place": "Former Park Plaza Hotel, South Park View Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.060824,
+  "lon": -118.278837,
+  "scene": "The grand staircase",
+  "description": "The stairs rise toward a bright arched window beneath an ornate chandelier.",
+  "analysis": "The symmetry makes the landing look almost ceremonial, setting up the chaos to follow.",
+  "hint": "During an authorized visit, stand at the foot of the stairs and keep the chandelier directly above the window. Balance the two side arches and tilt up slightly.",
+  "angle": "aligned",
+  "ease": 2,
+  "source": "https://www.set-jetter.com/ontheset/nakedgun3",
+  "caution": "Check interior access at the event venue and arrange permission before visiting.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1787534674648-IIM3G0F5EPNVYA5U2X6P/Naked+Gun+3+%282%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/nakedgun3",
+    "screenRatio": 1.7778,
+    "kind": "frame",
+    "alt": "The stairs rise toward a bright arched window beneath an ornate chandelier.",
+    "credit": "Naked Gun 33 1/3: The Final Insult (1994) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1787534674648-IIM3G0F5EPNVYA5U2X6P/Naked+Gun+3+%282%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/nakedgun3",
+    "screenRatio": 1.7778,
+    "alt": "The chandelier and tall central window viewed up the stairwell.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

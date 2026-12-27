@@ -1,0 +1,47 @@
+{
+  "id": "final-destination-2-2003",
+  "film": "Final Destination 2",
+  "year": 2003,
+  "imdb": "tt0309593",
+  "credits": {
+    "cinematography": [
+      "Gary Capo"
+    ],
+    "production": [
+      "Zide/Perry Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Final_Destination_2"
+    ]
+  },
+  "place": "Plaza of Nations, Pacific Boulevard",
+  "city": "Vancouver",
+  "country": "Canada",
+  "lat": 49.275015,
+  "lon": -123.110175,
+  "scene": "The medical complex",
+  "description": "The number 750 stands above the blue Ellis Medical Complex sign.",
+  "analysis": "The tight upward crop strips away the rest of the plaza so the invented name defines the entire building.",
+  "hint": "From a public approach on Pacific Boulevard, look up along the canopy. Keep the line of lettering descending toward the lower right, with the numbers just above it.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/finaldestination2",
+  "caution": "Check redevelopment and access before visiting. The sign was set dressing.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1612107699347-BE9K8W1ZDIXDR4UL0T4F/Final+Destination+2+%2813%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/finaldestination2",
+    "screenRatio": 1.7778,
+    "kind": "frame",
+    "alt": "The number 750 stands above the blue Ellis Medical Complex sign.",
+    "credit": "Final Destination 2 (2003) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1612107699347-BE9K8W1ZDIXDR4UL0T4F/Final+Destination+2+%2813%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/finaldestination2",
+    "screenRatio": 1.7778,
+    "alt": "The raised numerals above a blue entrance canopy.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

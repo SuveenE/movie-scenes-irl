@@ -1,0 +1,49 @@
+{
+  "id": "carrie-2013",
+  "film": "Carrie",
+  "year": 2013,
+  "imdb": "tt1939659",
+  "credits": {
+    "cinematography": [
+      "Steve Yedlin"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer Pictures",
+      "Screen Gems",
+      "Misher Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carrie_(2013_film)"
+    ]
+  },
+  "place": "Islington Avenue near 215, Etobicoke",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.60357,
+  "lon": -79.50611,
+  "scene": "Carrie at the junction",
+  "description": "Carrie faces the camera with her arms spread low against a line of orange reflections.",
+  "analysis": "The figure stands directly in the path of the receding lights, stopping the eye where the road should continue.",
+  "hint": "From a broad sidewalk, look along the line of shops at dusk. Put a friend in the center with hands held just away from their sides, using the shop lights as a backdrop.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/carrie2013",
+  "caution": "Use the pavement and ordinary lighting only. Keep the entire setup away from cars.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1465758597019-UEER96ZF06AE86S2E860/Carrie+2013+comparison+175.jpg",
+    "source": "https://www.set-jetter.com/ontheset/carrie2013",
+    "screenRatio": 2.362,
+    "kind": "frame",
+    "alt": "Carrie faces the camera with her arms spread low against a line of orange reflections.",
+    "credit": "Carrie (2013) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1465758597019-UEER96ZF06AE86S2E860/Carrie+2013+comparison+175.jpg",
+    "source": "https://www.set-jetter.com/ontheset/carrie2013",
+    "screenRatio": 2.362,
+    "alt": "Low brick shops and a long view along the road near the junction.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

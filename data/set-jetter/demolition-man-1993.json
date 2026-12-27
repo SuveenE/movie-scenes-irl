@@ -1,0 +1,47 @@
+{
+  "id": "demolition-man-1993",
+  "film": "Demolition Man",
+  "year": 1993,
+  "imdb": "tt0106697",
+  "credits": {
+    "cinematography": [
+      "Alex Thomson"
+    ],
+    "production": [
+      "Silver Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Demolition_Man_(film)"
+    ]
+  },
+  "place": "Water Garden, 26th Street",
+  "city": "Santa Monica",
+  "country": "United States",
+  "lat": 34.030389,
+  "lon": -118.47099,
+  "scene": "Past the office blocks",
+  "description": "A sleek car streaks in front of pale square columns and dark windows.",
+  "analysis": "The hard horizontal bands across the facade stay readable through the motion blur, emphasizing speed.",
+  "hint": "From a permitted walkway, pick out one projecting corner and leave space at the bottom for movement. Pan gently with a walking friend to blur the trees.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/demolitionman",
+  "caution": "Check plaza access and stay off the roadway.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1790805778877-QS6868X3QY2YA7JRPMWX/Demolition+Man+%289%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/demolitionman",
+    "screenRatio": 2.4,
+    "kind": "frame",
+    "alt": "A sleek car streaks in front of pale square columns and dark windows.",
+    "credit": "Demolition Man (1993) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1790805778877-QS6868X3QY2YA7JRPMWX/Demolition+Man+%289%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/demolitionman",
+    "screenRatio": 2.4,
+    "alt": "Trees and a reflecting pool beside the low office facade.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

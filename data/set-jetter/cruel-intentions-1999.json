@@ -1,0 +1,49 @@
+{
+  "id": "cruel-intentions-1999",
+  "film": "Cruel Intentions",
+  "year": 1999,
+  "imdb": "tt0139134",
+  "credits": {
+    "cinematography": [
+      "Theo van de Sande"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Original Film",
+      "Newmarket Capital Group"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cruel_Intentions"
+    ]
+  },
+  "place": "All Saints Episcopal Church",
+  "city": "Pasadena",
+  "country": "United States",
+  "lat": 34.147791,
+  "lon": -118.142869,
+  "scene": "The center aisle",
+  "description": "Rows of people look back toward the figure at the far end of the aisle.",
+  "analysis": "The narrowing aisle funnels every glance toward the small figure at the back of the crowded church.",
+  "hint": "If permitted in the empty church, stand just off the aisle near the front. Keep the two ends of the pews framing a distant friend in dark clothing.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/cruelintentions",
+  "caution": "Ask before entering or taking pictures. Avoid services and private events.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1741231594060-4850BYEJ34IOCNNHQSVY/Cruel+Intentions+%2817%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/cruelintentions",
+    "screenRatio": 1.8497,
+    "kind": "frame",
+    "alt": "Rows of people look back toward the figure at the far end of the aisle.",
+    "credit": "Cruel Intentions (1999) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1741231594060-4850BYEJ34IOCNNHQSVY/Cruel+Intentions+%2817%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/cruelintentions",
+    "screenRatio": 1.8497,
+    "alt": "Church pews flanking an empty aisle with stained glass beyond.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

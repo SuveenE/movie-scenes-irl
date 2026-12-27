@@ -1,0 +1,47 @@
+{
+  "id": "halloween-1978",
+  "film": "Halloween",
+  "year": 1978,
+  "imdb": "tt0077651",
+  "credits": {
+    "cinematography": [
+      "Dean Cundey"
+    ],
+    "production": [
+      "Compass International Pictures",
+      "Falcon International Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halloween_(1978_film)"
+    ]
+  },
+  "place": "Meridian Avenue at El Centro Street",
+  "city": "South Pasadena",
+  "country": "United States",
+  "lat": 34.11478,
+  "lon": -118.1571,
+  "scene": "The drive toward Mission Street",
+  "description": "A car travels under broad trees toward the buildings at the end of the block.",
+  "analysis": "The broad canopy turns a bright suburban street into a tunnel around the small car.",
+  "hint": "From the Meridian Avenue sidewalk, look toward Mission Street. Keep a tree trunk near the right edge and wait for a car to recede through the gap.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/halloween",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1447664532540-HRVP2RECSQP1RXH4V7F4/Halloween+comparison+112.jpg",
+    "source": "https://www.set-jetter.com/ontheset/halloween",
+    "screenRatio": 2.3571,
+    "kind": "frame",
+    "alt": "A car travels under broad trees toward the buildings at the end of the block.",
+    "credit": "Halloween (1978) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1447664532540-HRVP2RECSQP1RXH4V7F4/Halloween+comparison+112.jpg",
+    "source": "https://www.set-jetter.com/ontheset/halloween",
+    "screenRatio": 2.3571,
+    "alt": "Parked cars line the shaded street near the junction.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

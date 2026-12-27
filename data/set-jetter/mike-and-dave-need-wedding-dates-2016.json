@@ -1,0 +1,47 @@
+{
+  "id": "mike-and-dave-need-wedding-dates-2016",
+  "film": "Mike and Dave Need Wedding Dates",
+  "year": 2016,
+  "imdb": "tt2823054",
+  "credits": {
+    "cinematography": [
+      "Matthew Clark"
+    ],
+    "production": [
+      "Chernin Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mike_and_Dave_Need_Wedding_Dates"
+    ]
+  },
+  "place": "Kualoa Ranch, Oʻahu",
+  "city": "Kāneʻohe",
+  "country": "United States",
+  "lat": 21.5207,
+  "lon": -157.8373,
+  "scene": "Beneath the green cliffs",
+  "description": "A sheer green cliff fills the right side above a low grassy field.",
+  "analysis": "The vertical folds in the rock make the open grass below look like a very thin strip of land.",
+  "hint": "At a permitted ranch stop, face a bluff with a clear drop to the left. Keep the grass along the bottom and leave a wedge of sky against the cliff edge.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/mikeanddaveneedweddingdates",
+  "caution": "The pin marks the ranch. Confirm tour stops before booking and follow guide instructions.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/feb06aaa-afd2-4f28-b6ae-3f4563e10b9d/MIke+and+Dave+Need+Wedding+Dates+%285%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/mikeanddaveneedweddingdates",
+    "screenRatio": 2.3875,
+    "kind": "frame",
+    "alt": "A sheer green cliff fills the right side above a low grassy field.",
+    "credit": "Mike and Dave Need Wedding Dates (2016) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/feb06aaa-afd2-4f28-b6ae-3f4563e10b9d/MIke+and+Dave+Need+Wedding+Dates+%285%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/mikeanddaveneedweddingdates",
+    "screenRatio": 2.3875,
+    "alt": "A steep flank of the mountain above a strip of sunlit grass.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "horrible-bosses-2011",
+  "film": "Horrible Bosses",
+  "year": 2011,
+  "imdb": "tt1499658",
+  "credits": {
+    "cinematography": [
+      "David Hennings"
+    ],
+    "production": [
+      "New Line Cinema",
+      "Rat Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Horrible_Bosses"
+    ]
+  },
+  "place": "2059 East 7th Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.034637,
+  "lon": -118.230703,
+  "scene": "Headlights on the corner",
+  "description": "A car noses into the night shot below the wall and fire escape.",
+  "analysis": "The pool of yellow light on the wall echoes the headlights and separates the car from the dark street.",
+  "hint": "From the far sidewalk, line up the fire escape in the right half. Wait for passing headlights to enter from the left at dusk.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/horriblebosses",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1593918258215-VKADJLPV78B0DNCFY1KD/007.jpg",
+    "source": "https://www.set-jetter.com/ontheset/horriblebosses",
+    "screenRatio": 2.378,
+    "kind": "frame",
+    "alt": "A car noses into the night shot below the wall and fire escape.",
+    "credit": "Horrible Bosses (2011) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1593918258215-VKADJLPV78B0DNCFY1KD/007.jpg",
+    "source": "https://www.set-jetter.com/ontheset/horriblebosses",
+    "screenRatio": 2.378,
+    "alt": "Painted wall and black metal stairs at the street corner.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "freddy-vs-jason-2003",
+  "film": "Freddy vs. Jason",
+  "year": 2003,
+  "imdb": "tt0329101",
+  "credits": {
+    "cinematography": [
+      "Fred Murphy"
+    ],
+    "production": [
+      "New Line Cinema",
+      "Crystal Lake Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Freddy_vs._Jason"
+    ]
+  },
+  "place": "West Queens Road at Edgemont Boulevard",
+  "city": "North Vancouver",
+  "country": "Canada",
+  "lat": 49.336662,
+  "lon": -123.100792,
+  "scene": "Dusk at the lights",
+  "description": "A tree trunk divides the silhouetted traffic lights and shops at dusk.",
+  "analysis": "The black strip down the middle interrupts the view of the intersection and gives the shot a concealed viewpoint.",
+  "hint": "Stand on the pavement behind a tree, looking toward the shop row. Let the trunk fill the middle strip and expose for the sky at blue hour.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/freddyvsjason",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1448758528768-HZZ5SAIGP9ILF3X5LMYB/Freddy+vs+Jason+comparison+17.jpg",
+    "source": "https://www.set-jetter.com/ontheset/freddyvsjason",
+    "screenRatio": 2.37,
+    "kind": "frame",
+    "alt": "A tree trunk divides the silhouetted traffic lights and shops at dusk.",
+    "credit": "Freddy vs. Jason (2003) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1448758528768-HZZ5SAIGP9ILF3X5LMYB/Freddy+vs+Jason+comparison+17.jpg",
+    "source": "https://www.set-jetter.com/ontheset/freddyvsjason",
+    "screenRatio": 2.37,
+    "alt": "The junction with shops, suspended signals and hills beyond.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

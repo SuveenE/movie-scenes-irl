@@ -1,0 +1,47 @@
+{
+  "id": "the-40-year-old-virgin-2005",
+  "film": "The 40-Year-Old Virgin",
+  "year": 2005,
+  "imdb": "tt0405422",
+  "credits": {
+    "cinematography": [
+      "Jack N. Green"
+    ],
+    "production": [
+      "Apatow Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_40-Year-Old_Virgin"
+    ]
+  },
+  "place": "Ventura Boulevard storefront, Encino",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.16118,
+  "lon": -118.511608,
+  "scene": "The electronics store",
+  "description": "The store sign sits inside a huge arched window behind a row of palms.",
+  "analysis": "Tall palms break up the expanse of glass and make the shop entrance look small by comparison.",
+  "hint": "From the public walkway along Ventura Boulevard, put the arch to the left of center. Leave room on the right for the neighboring storefront.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/40yearoldvirgin",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1597532847583-6778TUMZ7QRWHDRRDV5W/005.jpg",
+    "source": "https://www.set-jetter.com/ontheset/40yearoldvirgin",
+    "screenRatio": 2.0,
+    "kind": "frame",
+    "alt": "The store sign sits inside a huge arched window behind a row of palms.",
+    "credit": "The 40-Year-Old Virgin (2005) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1597532847583-6778TUMZ7QRWHDRRDV5W/005.jpg",
+    "source": "https://www.set-jetter.com/ontheset/40yearoldvirgin",
+    "screenRatio": 2.0,
+    "alt": "A curved glass storefront with red umbrellas outside.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The tenants and outdoor seating have changed."
+  }
+}

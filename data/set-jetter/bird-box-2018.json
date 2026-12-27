@@ -1,0 +1,48 @@
+{
+  "id": "bird-box-2018",
+  "film": "Bird Box",
+  "year": 2018,
+  "imdb": "tt2737304",
+  "credits": {
+    "cinematography": [
+      "Salvatore Totino"
+    ],
+    "production": [
+      "Bluegrass Films",
+      "Chris Morgan Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bird_Box_(film)"
+    ]
+  },
+  "place": "Central Avenue beside City Hall",
+  "city": "La Puente",
+  "country": "United States",
+  "lat": 34.020042,
+  "lon": -117.950174,
+  "scene": "The drive for supplies",
+  "description": "Debris and stranded cars break up the straight road beside City Hall.",
+  "analysis": "The clear vanishing point promises a straight route even as wreckage fills the foreground.",
+  "hint": "Stand on the Central Avenue sidewalk with City Hall on the left. Aim down the road and let the lane markings converge slightly right of center.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/birdbox",
+  "caution": "Use an unobstructed sidewalk view. Leave the street and its traffic alone.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1545615707810-JXE1W09KT955IW45QAGI/Bird+Box+La+Puente20.jpg",
+    "source": "https://www.set-jetter.com/ontheset/birdbox",
+    "screenRatio": 2.4,
+    "kind": "frame",
+    "alt": "Debris and stranded cars break up the straight road beside City Hall.",
+    "credit": "Bird Box (2018) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1545615707810-JXE1W09KT955IW45QAGI/Bird+Box+La+Puente20.jpg",
+    "source": "https://www.set-jetter.com/ontheset/birdbox",
+    "screenRatio": 2.4,
+    "alt": "Central Avenue leading past the civic building and trees.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

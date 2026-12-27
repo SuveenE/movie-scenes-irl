@@ -1,0 +1,47 @@
+{
+  "id": "the-texas-chain-saw-massacre-1974",
+  "film": "The Texas Chain Saw Massacre",
+  "year": 1974,
+  "imdb": "tt0072271",
+  "credits": {
+    "cinematography": [
+      "Daniel Pearl"
+    ],
+    "production": [
+      "Vortex Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Texas_Chain_Saw_Massacre"
+    ]
+  },
+  "place": "The Gas Station, State Highway 304",
+  "city": "Bastrop",
+  "country": "United States",
+  "lat": 30.04854,
+  "lon": -97.3405,
+  "scene": "On the porch",
+  "description": "A man leans forward on a small seat beside a metal bin and a painted door.",
+  "analysis": "The seated figure folds into the small space between the bin and the door, making the quiet porch feel cramped.",
+  "hint": "With permission, frame the doorway on the right and sit just to its left. Lean one elbow onto a knee and rest your chin on your hand.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/texaschainsaw",
+  "caution": "Check opening hours and keep the doorway free.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1508695478159-ARS94W3UEJ1QNQ27Z8MV/Texas+041.jpg",
+    "source": "https://www.set-jetter.com/ontheset/texaschainsaw",
+    "screenRatio": 1.8,
+    "kind": "frame",
+    "alt": "A man leans forward on a small seat beside a metal bin and a painted door.",
+    "credit": "The Texas Chain Saw Massacre (1974) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1508695478159-ARS94W3UEJ1QNQ27Z8MV/Texas+041.jpg",
+    "source": "https://www.set-jetter.com/ontheset/texaschainsaw",
+    "screenRatio": 1.8,
+    "alt": "A stool, a red chair and a bin on the wooden porch.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

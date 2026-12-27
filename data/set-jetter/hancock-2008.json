@@ -1,0 +1,51 @@
+{
+  "id": "hancock-2008",
+  "film": "Hancock",
+  "year": 2008,
+  "imdb": "tt0448157",
+  "credits": {
+    "cinematography": [
+      "Tobias Schliessler"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Relativity Media",
+      "Overbrook Entertainment",
+      "Weed Road Pictures",
+      "Blue Light"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hancock_(film)"
+    ]
+  },
+  "place": "John Ferraro Building, Hope Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.058,
+  "lon": -118.2495,
+  "scene": "The press microphones",
+  "description": "Hancock stands at the microphones under the lettering above the doors.",
+  "analysis": "The formal grid behind Hancock makes his dropped gaze stand out at the podium.",
+  "hint": "From the public approach, face the doors squarely. Zoom in until the name spans the frame and have a friend look down just left of center.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/hancock",
+  "caution": "Keep entrances and security lanes clear.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1593831279239-0CBAGOIJ72YFE0SHGH3S/033.jpg",
+    "source": "https://www.set-jetter.com/ontheset/hancock",
+    "screenRatio": 2.4,
+    "kind": "frame",
+    "alt": "Hancock stands at the microphones under the lettering above the doors.",
+    "credit": "Hancock (2008) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1593831279239-0CBAGOIJ72YFE0SHGH3S/033.jpg",
+    "source": "https://www.set-jetter.com/ontheset/hancock",
+    "screenRatio": 2.4,
+    "alt": "Dark entrance panels and pale letters spelling John Ferraro Building.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

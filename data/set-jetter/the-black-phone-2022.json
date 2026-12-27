@@ -1,0 +1,48 @@
+{
+  "id": "the-black-phone-2022",
+  "film": "The Black Phone",
+  "year": 2022,
+  "imdb": "tt7144666",
+  "credits": {
+    "cinematography": [
+      "Brett Jutkiewicz"
+    ],
+    "production": [
+      "Blumhouse Productions",
+      "Crooked Highway"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Black_Phone"
+    ]
+  },
+  "place": "Cape Fear Optimist Park",
+  "city": "Wilmington",
+  "country": "United States",
+  "lat": 34.289019,
+  "lon": -77.911759,
+  "scene": "The baseball game",
+  "description": "Players dot the infield under floodlight poles and a dark line of trees.",
+  "analysis": "The distance reduces the players to marks against the dirt, giving the unlit towers a surprising weight.",
+  "hint": "From an open spectator area, line up the tallest light pole just right of center. Leave a strip of infield along the bottom and photograph the field between games.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/blackphone",
+  "caution": "Check park access and avoid photographing children or organized games.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/de9f8be9-e2cd-44b8-8164-dc84be82bb14/The+Black+Phone+%281%29.png",
+    "source": "https://www.set-jetter.com/ontheset/blackphone",
+    "screenRatio": 2.0,
+    "kind": "frame",
+    "alt": "Players dot the infield under floodlight poles and a dark line of trees.",
+    "credit": "The Black Phone (2022) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/de9f8be9-e2cd-44b8-8164-dc84be82bb14/The+Black+Phone+%281%29.png",
+    "source": "https://www.set-jetter.com/ontheset/blackphone",
+    "screenRatio": 2.0,
+    "alt": "The infield and light poles under gray clouds.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

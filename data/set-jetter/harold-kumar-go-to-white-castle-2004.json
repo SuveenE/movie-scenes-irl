@@ -1,0 +1,50 @@
+{
+  "id": "harold-kumar-go-to-white-castle-2004",
+  "film": "Harold & Kumar Go to White Castle",
+  "year": 2004,
+  "imdb": "tt0366551",
+  "credits": {
+    "cinematography": [
+      "Bruce Douglas Johnson"
+    ],
+    "production": [
+      "Senator International",
+      "Kingsgate Films",
+      "Endgame Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harold_&_Kumar_Go_to_White_Castle"
+    ]
+  },
+  "place": "Queen Street South near 214, Streetsville",
+  "city": "Mississauga",
+  "country": "Canada",
+  "lat": 43.581067,
+  "lon": -79.712909,
+  "scene": "The Ophelia sign",
+  "description": "A white theater sign fills the gap between dark brick walls above a few heads.",
+  "analysis": "The glowing block of text squeezes the people into a thin strip at the bottom, making the marquee the punch line.",
+  "hint": "From the public sidewalk, frame the passage between the brick walls. Put friends low in frame and leave space for the missing sign above them.",
+  "angle": "similar",
+  "ease": 2,
+  "source": "https://www.set-jetter.com/ontheset/haroldandkumar",
+  "caution": "Stay at the public end of the passage.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1596000635392-3P01QN5MGIPGMCE5MGYE/034.jpg",
+    "source": "https://www.set-jetter.com/ontheset/haroldandkumar",
+    "screenRatio": 1.888,
+    "kind": "frame",
+    "alt": "A white theater sign fills the gap between dark brick walls above a few heads.",
+    "credit": "Harold & Kumar Go to White Castle (2004) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1596000635392-3P01QN5MGIPGMCE5MGYE/034.jpg",
+    "source": "https://www.set-jetter.com/ontheset/haroldandkumar",
+    "screenRatio": 1.888,
+    "alt": "A narrow passage next to a brick storefront and trees beyond.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The theater sign was a prop and no longer spans the alley."
+  }
+}

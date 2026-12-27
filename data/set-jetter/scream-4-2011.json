@@ -1,0 +1,47 @@
+{
+  "id": "scream-4-2011",
+  "film": "Scream 4",
+  "year": 2011,
+  "imdb": "tt1262416",
+  "credits": {
+    "cinematography": [
+      "Peter Deming"
+    ],
+    "production": [
+      "Corvus Corax Productions",
+      "Outerbanks Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scream_4"
+    ]
+  },
+  "place": "Main Street storefront at 141 East Main",
+  "city": "Northville",
+  "country": "United States",
+  "lat": 42.431191,
+  "lon": -83.482312,
+  "scene": "On the way to the bookstore",
+  "description": "Two women walk toward the camera past a line of shop windows.",
+  "analysis": "The bright pavement receding behind the pair makes the small stagger between their shoulders easy to read.",
+  "hint": "Walk along Main Street with the display glass on your left. Frame two friends from the waist up, keeping the one on the right half a step closer.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/scream4",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1476027947948-8170Z2AATDA260XNCV7I/Scream4+comparison+07.jpg",
+    "source": "https://www.set-jetter.com/ontheset/scream4",
+    "screenRatio": 1.864,
+    "kind": "frame",
+    "alt": "Two women walk toward the camera past a line of shop windows.",
+    "credit": "Scream 4 (2011) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1476027947948-8170Z2AATDA260XNCV7I/Scream4+comparison+07.jpg",
+    "source": "https://www.set-jetter.com/ontheset/scream4",
+    "screenRatio": 1.864,
+    "alt": "Windows to the left and trees casting long shadows across the sidewalk.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

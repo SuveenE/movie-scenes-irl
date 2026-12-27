@@ -1,0 +1,50 @@
+{
+  "id": "vacation-2015",
+  "film": "Vacation",
+  "year": 2015,
+  "imdb": "tt1524930",
+  "credits": {
+    "cinematography": [
+      "Barry Peterson"
+    ],
+    "production": [
+      "New Line Cinema",
+      "RatPac-Dune Entertainment",
+      "BenderSpink",
+      "Big Kid Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vacation_(2015_film)"
+    ]
+  },
+  "place": "Marietta Boulevard NW at 1740",
+  "city": "Atlanta",
+  "country": "United States",
+  "lat": 33.802408,
+  "lon": -84.436363,
+  "scene": "Top Notch Fuel and Food",
+  "description": "The family’s vehicle passes a roadside business beneath a cluster of traffic lights.",
+  "analysis": "The wide framing gives the storefront and the traffic equal billing, planting the family firmly in the middle of a road trip.",
+  "hint": "From the opposite sidewalk, aim straight across the junction. Put the tall sign in the middle and wait until a vehicle passes below it.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/vacation2015",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1506134118290-47HYTN8ZMB2DAQHRPLWC/Vacation+035.jpg",
+    "source": "https://www.set-jetter.com/ontheset/vacation2015",
+    "screenRatio": 2.45,
+    "kind": "frame",
+    "alt": "The family’s vehicle passes a roadside business beneath a cluster of traffic lights.",
+    "credit": "Vacation (2015) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1506134118290-47HYTN8ZMB2DAQHRPLWC/Vacation+035.jpg",
+    "source": "https://www.set-jetter.com/ontheset/vacation2015",
+    "screenRatio": 2.45,
+    "alt": "A low commercial building and tall sign across the junction on a rainy day.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The business signs differ from the movie."
+  }
+}

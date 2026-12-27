@@ -1,0 +1,48 @@
+{
+  "id": "footloose-1984",
+  "film": "Footloose",
+  "year": 1984,
+  "imdb": "tt0087277",
+  "credits": {
+    "cinematography": [
+      "Ric Waite"
+    ],
+    "production": [
+      "IndieProd"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Footloose"
+    ]
+  },
+  "place": "West 100 North at North 100 West",
+  "city": "Payson",
+  "country": "United States",
+  "lat": 40.044602,
+  "lon": -111.733872,
+  "scene": "Willard on the motorcycle",
+  "description": "Willard rides past a low commercial building with lettering above the windows.",
+  "analysis": "The broad sign behind the tiny rider makes the town feel still while he moves through it.",
+  "hint": "From the opposite sidewalk, keep the flat storefront high on the left and a strip of road below. Let a passing cyclist or vehicle enter near the center.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/footloose",
+  "caution": "Photograph from the pavement and leave the road clear.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1511065264854-ZTACK27O96FQCLOFZ0M9/Footloose+271.jpg",
+    "source": "https://www.set-jetter.com/ontheset/footloose",
+    "screenRatio": 1.774,
+    "kind": "frame",
+    "alt": "Willard rides past a low commercial building with lettering above the windows.",
+    "credit": "Footloose (1984) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1511065264854-ZTACK27O96FQCLOFZ0M9/Footloose+271.jpg",
+    "source": "https://www.set-jetter.com/ontheset/footloose",
+    "screenRatio": 1.774,
+    "alt": "The low shop facing the intersection and trees beyond it.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The shop and signage have changed."
+  }
+}

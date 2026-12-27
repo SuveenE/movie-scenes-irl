@@ -1,0 +1,47 @@
+{
+  "id": "forgetting-sarah-marshall-2008",
+  "film": "Forgetting Sarah Marshall",
+  "year": 2008,
+  "imdb": "tt0800039",
+  "credits": {
+    "cinematography": [
+      "Russ T. Alsobrook"
+    ],
+    "production": [
+      "Apatow Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Forgetting_Sarah_Marshall"
+    ]
+  },
+  "place": "Lā‘ie Point State Wayside",
+  "city": "Lāʻie",
+  "country": "United States",
+  "lat": 21.64817,
+  "lon": -157.9136,
+  "scene": "A conversation against the mountains",
+  "description": "Two faces in profile meet against a pointed green ridge and gray clouds.",
+  "analysis": "The ridge rises between the two profiles and repeats the difference in their heights.",
+  "hint": "From a safe inland viewpoint, turn toward the mountains. Frame two friends in profile with the peak between them and the taller person on the right.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/forgettingsarahmarshall",
+  "caution": "Use a dry viewpoint well inland from the cliff edge and surf.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1618755075196-CT2VX4EYUW5HV4D7XH6E/Forgetting+Sarah+Marshall+%286%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/forgettingsarahmarshall",
+    "screenRatio": 1.8516,
+    "kind": "frame",
+    "alt": "Two faces in profile meet against a pointed green ridge and gray clouds.",
+    "credit": "Forgetting Sarah Marshall (2008) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1618755075196-CT2VX4EYUW5HV4D7XH6E/Forgetting+Sarah+Marshall+%286%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/forgettingsarahmarshall",
+    "screenRatio": 1.8516,
+    "alt": "A jagged mountain ridge under low cloud.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "dawn-of-the-dead-2004",
+  "film": "Dawn of the Dead",
+  "year": 2004,
+  "imdb": "tt0363547",
+  "credits": {
+    "cinematography": [
+      "Matthew F. Leonetti"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Strike Entertainment",
+      "New Amsterdam Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dawn_of_the_Dead_(2004_film)"
+    ]
+  },
+  "place": "Underpass by Susannah McLaren Park, Thornhill",
+  "city": "Markham",
+  "country": "Canada",
+  "lat": 43.82591,
+  "lon": -79.40194,
+  "scene": "The figure in the tunnel",
+  "description": "A lone figure stands in the light beyond a dark graffiti-covered tunnel.",
+  "analysis": "The overexposed exit strips detail from the landscape, making the small silhouette the first thing we see.",
+  "hint": "Approach the tunnel on the park path from Tamarack Drive. Keep the near wall in the left third and place a friend just beyond the far opening.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/dawnofthedead",
+  "caution": "Keep the path clear for walkers and cyclists. The pin marks the park approach.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1616133282169-0HGE82XZZKORYRA29X3S/Dawn+of+the+Dead+%2864%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/dawnofthedead",
+    "screenRatio": 2.3529,
+    "kind": "frame",
+    "alt": "A lone figure stands in the light beyond a dark graffiti-covered tunnel.",
+    "credit": "Dawn of the Dead (2004) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1616133282169-0HGE82XZZKORYRA29X3S/Dawn+of+the+Dead+%2864%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/dawnofthedead",
+    "screenRatio": 2.3529,
+    "alt": "A paved path emerges from the shaded underpass onto grass.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

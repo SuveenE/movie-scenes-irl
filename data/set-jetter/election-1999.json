@@ -1,0 +1,48 @@
+{
+  "id": "election-1999",
+  "film": "Election",
+  "year": 1999,
+  "imdb": "tt0126886",
+  "credits": {
+    "cinematography": [
+      "James Glennon"
+    ],
+    "production": [
+      "MTV Productions",
+      "Bona Fide Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Election_(1999_film)"
+    ]
+  },
+  "place": "50th Street and Underwood Avenue, Dundee",
+  "city": "Omaha",
+  "country": "United States",
+  "lat": 41.265004,
+  "lon": -95.990354,
+  "scene": "The blue car",
+  "description": "A blue car fills the foreground against a low garage and a narrow lane.",
+  "analysis": "The horizontal band of blue interrupts the view down the lane, shifting attention from the streetscape to the driver.",
+  "hint": "Look across from the opposite pavement with the lane just left of center. Wait for a passing car, framing its side windows in the lower half.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/election",
+  "caution": "Keep the setup on the pavement and clear of driveways.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1620362096761-FQ7VQ90Y548RCXLE6TT6/Election+%2810%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/election",
+    "screenRatio": 2.3587,
+    "kind": "frame",
+    "alt": "A blue car fills the foreground against a low garage and a narrow lane.",
+    "credit": "Election (1999) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1620362096761-FQ7VQ90Y548RCXLE6TT6/Election+%2810%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/election",
+    "screenRatio": 2.3587,
+    "alt": "A lane opening beside a garage at the corner.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

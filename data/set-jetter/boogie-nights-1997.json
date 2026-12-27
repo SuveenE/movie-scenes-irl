@@ -1,0 +1,48 @@
+{
+  "id": "boogie-nights-1997",
+  "film": "Boogie Nights",
+  "year": 1997,
+  "imdb": "tt0118749",
+  "credits": {
+    "cinematography": [
+      "Robert Elswit"
+    ],
+    "production": [
+      "Lawrence Gordon Productions",
+      "Ghoulardi Film Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boogie_Nights"
+    ]
+  },
+  "place": "Doughnut shop, 18231 Sherman Way, Reseda",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.2013,
+  "lon": -118.530163,
+  "scene": "A seat by the window",
+  "description": "A man in a red cap sits alone at a bright yellow booth.",
+  "analysis": "The repeating bands of yellow draw attention to how much empty seating surrounds the lone customer.",
+  "hint": "With the shop’s permission, sit across the aisle and hold the camera at tabletop height. Frame the sitter at the right and keep two empty booths visible behind him.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/boogienights",
+  "caution": "Check the current layout and keep other customers out of frame.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1791655874822-8BNCP1UE4TPVVPRNXAOK/Boogie+Nights+%2818%29.png",
+    "source": "https://www.set-jetter.com/ontheset/boogienights",
+    "screenRatio": 2.4,
+    "kind": "frame",
+    "alt": "A man in a red cap sits alone at a bright yellow booth.",
+    "credit": "Boogie Nights (1997) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1791655874822-8BNCP1UE4TPVVPRNXAOK/Boogie+Nights+%2818%29.png",
+    "source": "https://www.set-jetter.com/ontheset/boogienights",
+    "screenRatio": 2.4,
+    "alt": "Yellow booths along the shop windows.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

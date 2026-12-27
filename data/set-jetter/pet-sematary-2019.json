@@ -1,0 +1,49 @@
+{
+  "id": "pet-sematary-2019",
+  "film": "Pet Sematary",
+  "year": 2019,
+  "imdb": "tt0837563",
+  "credits": {
+    "cinematography": [
+      "Laurie Rose"
+    ],
+    "production": [
+      "Di Bonaventura Pictures",
+      "Room 101, Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pet_Sematary_(2019_film)"
+    ]
+  },
+  "place": "St. James Church, rue Main",
+  "city": "Hudson",
+  "country": "Canada",
+  "lat": 45.467833,
+  "lon": -74.159667,
+  "scene": "The churchyard gathering",
+  "description": "Mourners in black gather beside the stone church with the doorway behind them.",
+  "analysis": "The pale patterned stone sets off the mass of dark clothing, keeping the group readable even from a distance.",
+  "hint": "From an authorized path, frame the doorway on the right with the long stone wall running back to the left. Recreate the composition with the architecture alone.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/petsematary2019",
+  "caution": "Respect the cemetery and church grounds. Avoid services, visitors and readable grave markers.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1617676486182-2EOL950O2XM14MWGABK0/Pet+Sematary+2019+%283%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/petsematary2019",
+    "screenRatio": 2.4714,
+    "kind": "frame",
+    "alt": "Mourners in black gather beside the stone church with the doorway behind them.",
+    "credit": "Pet Sematary (2019) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1617676486182-2EOL950O2XM14MWGABK0/Pet+Sematary+2019+%283%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/petsematary2019",
+    "screenRatio": 2.4714,
+    "alt": "A small stone church and narrow green shrubs alongside its entrance.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The location photograph predates the film."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "halloween-kills-2021",
+  "film": "Halloween Kills",
+  "year": 2021,
+  "imdb": "tt10665338",
+  "credits": {
+    "cinematography": [
+      "Michael Simmonds"
+    ],
+    "production": [
+      "Miramax",
+      "Blumhouse Productions",
+      "Trancas International Films",
+      "Rough House Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halloween_Kills"
+    ]
+  },
+  "place": "Bar at 1310 South 5th Avenue",
+  "city": "Wilmington",
+  "country": "United States",
+  "lat": 34.21918,
+  "lon": -77.941499,
+  "scene": "Outside the bar",
+  "description": "People gather under a bright green sign outside the low bar.",
+  "analysis": "The colored light over the door draws an outline around the approaching figure, leaving the others in shadow.",
+  "hint": "From the public pavement at dusk, aim obliquely along the frontage. Put the doorway just left of center and have a friend walk away from it toward the camera.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/halloweenkills",
+  "caution": "Keep the door clear and exclude other patrons.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1635041791795-C4HOY33KF3Q7DKSIMWFA/Halloween+Kills+filming+locations+%2815%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/halloweenkills",
+    "screenRatio": 2.3828,
+    "kind": "frame",
+    "alt": "People gather under a bright green sign outside the low bar.",
+    "credit": "Halloween Kills (2021) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1635041791795-C4HOY33KF3Q7DKSIMWFA/Halloween+Kills+filming+locations+%2815%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/halloweenkills",
+    "screenRatio": 2.3828,
+    "alt": "A narrow red brick entrance beside a blue wall.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

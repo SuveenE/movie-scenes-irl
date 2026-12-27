@@ -1,0 +1,51 @@
+{
+  "id": "saving-mr-banks-2013",
+  "film": "Saving Mr Banks",
+  "year": 2013,
+  "imdb": "tt2140373",
+  "credits": {
+    "cinematography": [
+      "John Schwartzman"
+    ],
+    "production": [
+      "Walt Disney Pictures",
+      "Ruby Films",
+      "Essential Media and Entertainment",
+      "BBC Films",
+      "Hopscotch Features"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saving_Mr._Banks"
+    ]
+  },
+  "place": "The Langham Huntington, Oak Knoll Avenue",
+  "city": "Pasadena",
+  "country": "United States",
+  "lat": 34.1203,
+  "lon": -118.1333,
+  "scene": "Through the hotel corridor",
+  "description": "A woman walks briskly toward us through successive bright doorways.",
+  "analysis": "The repeated rectangles continue deep behind the striding figure, giving her movement a sense of urgency.",
+  "hint": "With permission, find a long passage lined with lights. Center the far doorway, then have a friend walk toward you with their coat swinging open.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/savingmrbanks",
+  "caution": "Hotel access and photography rules apply.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1640752427924-9UP3Y8R8UK26C1LXMXLI/Saving+Mr+Banks+%2828%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/savingmrbanks",
+    "screenRatio": 2.3358,
+    "kind": "frame",
+    "alt": "A woman walks briskly toward us through successive bright doorways.",
+    "credit": "Saving Mr Banks (2013) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1640752427924-9UP3Y8R8UK26C1LXMXLI/Saving+Mr+Banks+%2828%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/savingmrbanks",
+    "screenRatio": 2.3358,
+    "alt": "A long carpeted corridor with sconces and tall windows.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

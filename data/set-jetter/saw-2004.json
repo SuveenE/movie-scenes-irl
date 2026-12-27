@@ -1,0 +1,46 @@
+{
+  "id": "saw-2004",
+  "film": "Saw",
+  "year": 2004,
+  "imdb": "tt0387564",
+  "credits": {
+    "cinematography": [
+      "David A. Armstrong"
+    ],
+    "production": [
+      "Twisted Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saw_(film)"
+    ]
+  },
+  "place": "Nate Starkman Building, Mateo Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.040395,
+  "lon": -118.232882,
+  "scene": "Under the fire escape",
+  "description": "A tall dark opening cuts into the brick wall below a fire escape.",
+  "analysis": "The fire escape draws a black zigzag down toward the dark doorway, leaving little sense of what lies beyond it.",
+  "hint": "On the opposite sidewalk, hold the corner of the building at the left third. Zoom until the nearest arch and the stairs fill the center.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/saw",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1611100510601-K1JDLQHQGR9KIYGJ9CMN/image-asset.jpeg",
+    "source": "https://www.set-jetter.com/ontheset/saw",
+    "screenRatio": 1.78,
+    "kind": "frame",
+    "alt": "A tall dark opening cuts into the brick wall below a fire escape.",
+    "credit": "Saw (2004) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1611100510601-K1JDLQHQGR9KIYGJ9CMN/image-asset.jpeg",
+    "source": "https://www.set-jetter.com/ontheset/saw",
+    "screenRatio": 1.78,
+    "alt": "Cars outside the brick warehouse with a fire escape and arched openings.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

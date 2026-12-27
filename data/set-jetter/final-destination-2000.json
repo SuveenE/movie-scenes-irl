@@ -1,0 +1,48 @@
+{
+  "id": "final-destination-2000",
+  "film": "Final Destination",
+  "year": 2000,
+  "imdb": "tt0195714",
+  "credits": {
+    "cinematography": [
+      "Robert McLachlan"
+    ],
+    "production": [
+      "Zide/Perry Productions",
+      "Hard Eight Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Final_Destination_(film)"
+    ]
+  },
+  "place": "Vancouver International Airport, terminal exterior",
+  "city": "Richmond",
+  "country": "Canada",
+  "lat": 49.1947,
+  "lon": -123.1792,
+  "scene": "Leaving the terminal",
+  "description": "Travelers walk toward us under the airport canopy with cars on their right.",
+  "analysis": "The long line of canopy supports compresses the busy curb into a narrow corridor around the pair.",
+  "hint": "From a permitted public walkway, face along the canopy with traffic to your right. Ask two friends to walk toward you side by side, one a step ahead.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/finaldestination",
+  "caution": "Use only public landside areas. Avoid security points, traffic and other travelers’ faces.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1585401949949-Q812CRFW24N8F2RFTNNK/FD001.jpg",
+    "source": "https://www.set-jetter.com/ontheset/finaldestination",
+    "screenRatio": 1.786,
+    "kind": "frame",
+    "alt": "Travelers walk toward us under the airport canopy with cars on their right.",
+    "credit": "Final Destination (2000) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1585401949949-Q812CRFW24N8F2RFTNNK/FD001.jpg",
+    "source": "https://www.set-jetter.com/ontheset/finaldestination",
+    "screenRatio": 1.786,
+    "alt": "The terminal sidewalk, glass canopy and pickup lanes.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

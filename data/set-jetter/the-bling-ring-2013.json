@@ -1,0 +1,54 @@
+{
+  "id": "the-bling-ring-2013",
+  "film": "The Bling Ring",
+  "year": 2013,
+  "imdb": "tt2132285",
+  "credits": {
+    "cinematography": [
+      "Harris Savides",
+      "Christopher Blauvelt"
+    ],
+    "production": [
+      "American Zoetrope",
+      "NALA Films",
+      "Pathé",
+      "StudioCanal",
+      "Tobis Film",
+      "Tohokushinsha Film Corporation",
+      "FilmNation Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Bling_Ring"
+    ]
+  },
+  "place": "Hollywood Burbank Airport, terminal frontage",
+  "city": "Burbank",
+  "country": "United States",
+  "lat": 34.196186,
+  "lon": -118.348955,
+  "scene": "At the arrivals curb",
+  "description": "A pale terminal stretches toward a tower with cars at the curb.",
+  "analysis": "The receding roof carries the eye toward the tower and gives the low terminal an unexpectedly long profile.",
+  "hint": "From a permitted landside walkway, look down the canopy with the building on the left. Keep the tower near the far right and the curb diagonal across the bottom.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/blingring2013",
+  "caution": "Check terminal changes and airport rules. Keep security areas and passengers out of the shot.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1718843758078-NIOD6PHMYNHY6629BD5E/Bling+Ring+2013+%2822%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/blingring2013",
+    "screenRatio": 1.8462,
+    "kind": "frame",
+    "alt": "A pale terminal stretches toward a tower with cars at the curb.",
+    "credit": "The Bling Ring (2013) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1718843758078-NIOD6PHMYNHY6629BD5E/Bling+Ring+2013+%2822%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/blingring2013",
+    "screenRatio": 1.8462,
+    "alt": "The covered terminal and tower along the passenger pickup area.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

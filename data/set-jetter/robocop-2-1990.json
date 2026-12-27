@@ -1,0 +1,48 @@
+{
+  "id": "robocop-2-1990",
+  "film": "RoboCop 2",
+  "year": 1990,
+  "imdb": "tt0100502",
+  "credits": {
+    "cinematography": [
+      "Mark Irwin"
+    ],
+    "production": [
+      "Orion Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q834021",
+      "https://en.wikipedia.org/wiki/RoboCop_2"
+    ]
+  },
+  "place": "Main Street at Prairie Street",
+  "city": "Houston",
+  "country": "United States",
+  "lat": 29.760732,
+  "lon": -95.362033,
+  "scene": "The neon-lit corner",
+  "description": "A row of shops faces a wet intersection under glowing streetlamps.",
+  "analysis": "A line of reflected lights stretches the storefront colors across the road, making the empty junction seem unusually deep.",
+  "hint": "Look diagonally from a public corner toward the shop row. Let the street recede into the right half and include a little reflective pavement at dusk.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/robocop2",
+  "caution": "Stay on the sidewalk and clear of the rail line.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1592881080078-65NTFV0J428CT35LHRPU/Robocop2+010.jpg",
+    "source": "https://www.set-jetter.com/ontheset/robocop2",
+    "screenRatio": 1.8467,
+    "kind": "frame",
+    "alt": "A row of shops faces a wet intersection under glowing streetlamps.",
+    "credit": "RoboCop 2 (1990) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1592881080078-65NTFV0J428CT35LHRPU/Robocop2+010.jpg",
+    "source": "https://www.set-jetter.com/ontheset/robocop2",
+    "screenRatio": 1.8467,
+    "alt": "Older commercial buildings and a modern block along the crossing.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

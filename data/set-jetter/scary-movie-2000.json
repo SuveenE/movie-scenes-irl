@@ -1,0 +1,49 @@
+{
+  "id": "scary-movie-2000",
+  "film": "Scary Movie",
+  "year": 2000,
+  "imdb": "tt0175142",
+  "credits": {
+    "cinematography": [
+      "Francis Kenny"
+    ],
+    "production": [
+      "Wayans Bros. Entertainment",
+      "Gold/Miller Productions",
+      "Brad Grey Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scary_Movie"
+    ]
+  },
+  "place": "Gulf of Georgia Cannery, Steveston",
+  "city": "Richmond",
+  "country": "Canada",
+  "lat": 49.1248,
+  "lon": -123.1869,
+  "scene": "Night on the dock",
+  "description": "Headlights light up the edge of the timber wharf below the gabled building.",
+  "analysis": "A single line of reflected light traces the edge of the dock and separates the car from the dark water.",
+  "hint": "From a permitted waterfront viewpoint, run the row of timber posts diagonally up from the bottom edge. Keep the pale end wall on the right.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/scarymovie1-v3Blc",
+  "caution": "Check waterfront access and stay clear of working docks.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1720329168729-HH28G69NSV447OC9YJEK/Scary+01+%282%29.png",
+    "source": "https://www.set-jetter.com/ontheset/scarymovie1-v3Blc",
+    "screenRatio": 2.3611,
+    "kind": "frame",
+    "alt": "Headlights light up the edge of the timber wharf below the gabled building.",
+    "credit": "Scary Movie (2000) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1720329168729-HH28G69NSV447OC9YJEK/Scary+01+%282%29.png",
+    "source": "https://www.set-jetter.com/ontheset/scarymovie1-v3Blc",
+    "screenRatio": 2.3611,
+    "alt": "The wooden wharf, railings and pale cannery siding.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

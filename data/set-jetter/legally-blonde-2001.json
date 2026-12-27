@@ -1,0 +1,48 @@
+{
+  "id": "legally-blonde-2001",
+  "film": "Legally Blonde",
+  "year": 2001,
+  "imdb": "tt0250494",
+  "credits": {
+    "cinematography": [
+      "Anthony B. Richmond"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer",
+      "Marc Platt Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Legally_Blonde"
+    ]
+  },
+  "place": "All Saints Episcopal Church",
+  "city": "Pasadena",
+  "country": "United States",
+  "lat": 34.147791,
+  "lon": -118.142869,
+  "scene": "Two seats under the tree",
+  "description": "Elle sits in front of ornate stonework while a man behind her looks over his shoulder.",
+  "analysis": "The opposing gazes split the composition while the repeating shapes in the stonework hold it together.",
+  "hint": "From a permitted spot near the courtyard, frame the tree trunk at the left edge. Seat one friend on the left and a second farther back on the right, turned toward you.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/legallyblonde",
+  "caution": "Check the grounds are open and avoid services and events.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1720309466624-59T8L7GB0JWAY4AE7OMM/Legally+Blonde+%2820%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/legallyblonde",
+    "screenRatio": 2.346,
+    "kind": "frame",
+    "alt": "Elle sits in front of ornate stonework while a man behind her looks over his shoulder.",
+    "credit": "Legally Blonde (2001) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1720309466624-59T8L7GB0JWAY4AE7OMM/Legally+Blonde+%2820%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/legallyblonde",
+    "screenRatio": 2.346,
+    "alt": "Gothic openings beside a tree and a short railing.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

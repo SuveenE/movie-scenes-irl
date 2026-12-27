@@ -1,0 +1,48 @@
+{
+  "id": "wargames-1983",
+  "film": "WarGames",
+  "year": 1983,
+  "imdb": "tt0086567",
+  "credits": {
+    "cinematography": [
+      "William A. Fraker"
+    ],
+    "production": [
+      "United Artists",
+      "Sherwood Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/WarGames"
+    ]
+  },
+  "place": "Convenience store, 41440 Big Bear Boulevard",
+  "city": "Big Bear Lake",
+  "country": "United States",
+  "lat": 34.243543,
+  "lon": -116.897473,
+  "scene": "Outside the store",
+  "description": "A parked vehicle sits outside a low shop with a wide roof and glass doors.",
+  "analysis": "The dark band beneath the roof draws a line across the shot, enclosing the lone figure by the doors.",
+  "hint": "From a clear pedestrian spot, put the doorway on the right and let the roof span the picture. Include a strip of parking area along the bottom.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/wargames",
+  "caution": "Keep away from moving vehicles and leave the entrance clear.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1622778574089-CIP30RAXBW9MJGA2QI1F/Wargames+%281%29+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/wargames",
+    "screenRatio": 2.0,
+    "kind": "frame",
+    "alt": "A parked vehicle sits outside a low shop with a wide roof and glass doors.",
+    "credit": "WarGames (1983) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1622778574089-CIP30RAXBW9MJGA2QI1F/Wargames+%281%29+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/wargames",
+    "screenRatio": 2.0,
+    "alt": "A steep roof and store sign over a row of large windows.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

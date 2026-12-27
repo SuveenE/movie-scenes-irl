@@ -1,0 +1,50 @@
+{
+  "id": "halloween-2007",
+  "film": "Halloween",
+  "year": 2007,
+  "imdb": "tt0373883",
+  "credits": {
+    "cinematography": [
+      "Phil Parmet"
+    ],
+    "production": [
+      "Dimension Films",
+      "Nightfall Productions",
+      "Spectacle Entertainment Group",
+      "Trancas International Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halloween_(2007_film)"
+    ]
+  },
+  "place": "Los Angeles City College, Vermont Avenue",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.087232,
+  "lon": -118.291792,
+  "scene": "Loomis’s lecture",
+  "description": "A lecture board stands in front of a wide entrance beside a red brick wall.",
+  "analysis": "The large foreground notice takes over the quiet campus view and turns the architecture into a backdrop for the lecture.",
+  "hint": "On a permitted campus visit, place the entrance in the left half and the tree against the brick on the right. Frame a small card close to the lens at lower left.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/halloween2007",
+  "caution": "Check visitor and photography rules. Do not set up signs or include students.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1436851742923-DJZ7417ROY7PUNK0PNY4/Halloween+2007+comparison+27.jpg",
+    "source": "https://www.set-jetter.com/ontheset/halloween2007",
+    "screenRatio": 2.379,
+    "kind": "frame",
+    "alt": "A lecture board stands in front of a wide entrance beside a red brick wall.",
+    "credit": "Halloween (2007) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1436851742923-DJZ7417ROY7PUNK0PNY4/Halloween+2007+comparison+27.jpg",
+    "source": "https://www.set-jetter.com/ontheset/halloween2007",
+    "screenRatio": 2.379,
+    "alt": "Pale entrance columns and red brick behind a row of bicycle racks.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

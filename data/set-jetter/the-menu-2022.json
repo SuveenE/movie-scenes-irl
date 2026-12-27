@@ -1,0 +1,48 @@
+{
+  "id": "the-menu-2022",
+  "film": "The Menu",
+  "year": 2022,
+  "imdb": "tt9764362",
+  "credits": {
+    "cinematography": [
+      "Peter Deming"
+    ],
+    "production": [
+      "Hyperobject Industries",
+      "Gary Sanchez Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Menu"
+    ]
+  },
+  "place": "Fort McAllister State Park, Savage Island",
+  "city": "Richmond Hill",
+  "country": "United States",
+  "lat": 31.89111,
+  "lon": -81.19611,
+  "scene": "The boat at the landing",
+  "description": "A white boat faces the camera against a strip of marsh.",
+  "analysis": "The boat’s bright vertical mast breaks up the long flat bands of water and grass.",
+  "hint": "Ask at the park for the Savage Island landing. From a permitted shore viewpoint, let the dock enter at bottom left and keep the far bank high in the shot.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/themenu",
+  "caution": "The pin marks the park. Check access and stay clear of the working boat ramp.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1676864937676-IJ5DPU72E1ZX22LAWDYB/The+Menu+%2819%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/themenu",
+    "screenRatio": 2.7022,
+    "kind": "frame",
+    "alt": "A white boat faces the camera against a strip of marsh.",
+    "credit": "The Menu (2022) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1676864937676-IJ5DPU72E1ZX22LAWDYB/The+Menu+%2819%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/themenu",
+    "screenRatio": 2.7022,
+    "alt": "The dock rail frames open water and a low bank.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

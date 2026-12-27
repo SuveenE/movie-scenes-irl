@@ -1,0 +1,48 @@
+{
+  "id": "nope-2022",
+  "film": "Nope",
+  "year": 2022,
+  "imdb": "tt10954984",
+  "credits": {
+    "cinematography": [
+      "Hoyte van Hoytema"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Monkeypaw Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nope_(film)"
+    ]
+  },
+  "place": "Restaurant at 7441 Lankershim Boulevard",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.205798,
+  "lon": -118.387849,
+  "scene": "Outside the diner",
+  "description": "Three people stand below the diner canopy, one with their back to us.",
+  "analysis": "The bright uprights separate the figures into distinct spaces, even in the dim parking area.",
+  "hint": "From the sidewalk, align the angled supports behind your group. Put one friend in the middle with their back to you and two farther apart facing them.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/nope",
+  "caution": "Ask before posing on the property and keep the driveway clear.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1689993828345-7FGLGI01LTYDXUWTT5NO/Nope+%2816%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/nope",
+    "screenRatio": 2.1911,
+    "kind": "frame",
+    "alt": "Three people stand below the diner canopy, one with their back to us.",
+    "credit": "Nope (2022) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1689993828345-7FGLGI01LTYDXUWTT5NO/Nope+%2816%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/nope",
+    "screenRatio": 2.1911,
+    "alt": "Turquoise supports beside the diner driveway.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

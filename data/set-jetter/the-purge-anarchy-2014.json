@@ -1,0 +1,49 @@
+{
+  "id": "the-purge-anarchy-2014",
+  "film": "The Purge: Anarchy",
+  "year": 2014,
+  "imdb": "tt2975578",
+  "credits": {
+    "cinematography": [
+      "Jacques Jouffret"
+    ],
+    "production": [
+      "Platinum Dunes",
+      "Blumhouse Productions",
+      "Why Not Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Purge:_Anarchy"
+    ]
+  },
+  "place": "Grocery store at 209 West Arbor Vitae Street",
+  "city": "Inglewood",
+  "country": "United States",
+  "lat": 33.952754,
+  "lon": -118.358491,
+  "scene": "Sunset outside the grocery store",
+  "description": "A dark figure stands beside a van with low sun filtering through the trees.",
+  "analysis": "The backlight drains the face of detail, leaving the outline to carry the threat.",
+  "hint": "From a pedestrian area facing the trees, compose a friend slightly right of center in profile. Put the low sun just behind the trees to create a silhouette.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/purgeanarchy",
+  "caution": "Use an open walkway away from parking lanes. Leave vehicles and props out of the pose.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1595131244542-GSEOQGQHIKN7N95SQNY0/000.jpg",
+    "source": "https://www.set-jetter.com/ontheset/purgeanarchy",
+    "screenRatio": 2.4,
+    "kind": "frame",
+    "alt": "A dark figure stands beside a van with low sun filtering through the trees.",
+    "credit": "The Purge: Anarchy (2014) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1595131244542-GSEOQGQHIKN7N95SQNY0/000.jpg",
+    "source": "https://www.set-jetter.com/ontheset/purgeanarchy",
+    "screenRatio": 2.4,
+    "alt": "The parking area in golden light with trees across the road.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

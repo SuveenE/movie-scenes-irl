@@ -1,0 +1,48 @@
+{
+  "id": "big-mommas-house-2000",
+  "film": "Big Momma's House",
+  "year": 2000,
+  "imdb": "tt0208003",
+  "credits": {
+    "cinematography": [
+      "Michael D. O'Shea"
+    ],
+    "production": [
+      "Regency Enterprises",
+      "Runteldat Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Big_Momma's_House"
+    ]
+  },
+  "place": "Nibley Park basketball court",
+  "city": "Glendale",
+  "country": "United States",
+  "lat": 34.163522,
+  "lon": -118.239249,
+  "scene": "A game in the shade",
+  "description": "Players meet in front of a basketball hoop backed by a low stone wall.",
+  "analysis": "The upright hoop gives the eye a fixed center while the players lean and turn in different directions.",
+  "hint": "From the sideline of an empty court, center the hoop above two friends. Have one crouch slightly with the ball while the other opens their stance to defend.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/bigmommashouse",
+  "caution": "Use an empty court and leave other park visitors out of the picture.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1622597294901-T3KRQAT4OPBO3FURZKYJ/Big+Momma%27s+House+%2820%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/bigmommashouse",
+    "screenRatio": 1.8497,
+    "kind": "frame",
+    "alt": "Players meet in front of a basketball hoop backed by a low stone wall.",
+    "credit": "Big Momma's House (2000) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1622597294901-T3KRQAT4OPBO3FURZKYJ/Big+Momma%27s+House+%2820%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/bigmommashouse",
+    "screenRatio": 1.8497,
+    "alt": "The shaded court with a hoop, wall and chain-link fence.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

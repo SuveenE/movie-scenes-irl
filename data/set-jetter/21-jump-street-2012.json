@@ -1,0 +1,50 @@
+{
+  "id": "21-jump-street-2012",
+  "film": "21 Jump Street",
+  "year": 2012,
+  "imdb": "tt1232829",
+  "credits": {
+    "cinematography": [
+      "Barry Peterson"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Metro-Goldwyn-Mayer Pictures",
+      "Relativity Media",
+      "Original Film",
+      "SJC Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/21_Jump_Street_(film)"
+    ]
+  },
+  "place": "Lafreniere Park lagoon",
+  "city": "Metairie",
+  "country": "United States",
+  "lat": 30.00167,
+  "lon": -90.21306,
+  "scene": "Patrol by the lagoon",
+  "description": "Two uniformed cyclists ride toward us with the pavilion across the water.",
+  "analysis": "The curve pulls the two officers together while their dark uniforms stand out against the pale water.",
+  "hint": "Stand beside the path where it bends around the water. Line up the roof just left of center and have two friends walk toward you on the right.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/21jumpstreet",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1639261866191-HSINPZI7VL94YI41W98H/21+Jump+Street+%282%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/21jumpstreet",
+    "screenRatio": 2.3823,
+    "kind": "frame",
+    "alt": "Two uniformed cyclists ride toward us with the pavilion across the water.",
+    "credit": "21 Jump Street (2012) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1639261866191-HSINPZI7VL94YI41W98H/21+Jump+Street+%282%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/21jumpstreet",
+    "screenRatio": 2.3823,
+    "alt": "A green roof and a bench beside the lagoon.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

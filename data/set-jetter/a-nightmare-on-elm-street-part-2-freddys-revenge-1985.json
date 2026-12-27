@@ -1,0 +1,50 @@
+{
+  "id": "a-nightmare-on-elm-street-part-2-freddys-revenge-1985",
+  "film": "A Nightmare on Elm Street Part 2: Freddy's Revenge",
+  "year": 1985,
+  "imdb": "tt0089686",
+  "credits": {
+    "cinematography": [
+      "Jacques Haitkin",
+      "Christopher Tufty"
+    ],
+    "production": [
+      "New Line Cinema",
+      "Heron Communications",
+      "Smart Egg Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_2:_Freddy's_Revenge"
+    ]
+  },
+  "place": "Hollywood City Inn, North Western Avenue",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.100461,
+  "lon": -118.309322,
+  "scene": "Past the motel",
+  "description": "Neon arrows, lettering and a vertical motel sign punctuate the night sky.",
+  "analysis": "The low angle removes most of the street, leaving the bright signs suspended in the darkness.",
+  "hint": "From the Western Avenue sidewalk, tilt up to isolate the sign against the sky, with a dark hedge on the left. Try twilight to preserve the outline of the pole.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/freddysrevenge",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1447305328688-BPC01A77YMP5LLU9G6BK/NOES+90.jpg",
+    "source": "https://www.set-jetter.com/ontheset/freddysrevenge",
+    "screenRatio": 2.0,
+    "kind": "frame",
+    "alt": "Neon arrows, lettering and a vertical motel sign punctuate the night sky.",
+    "credit": "A Nightmare on Elm Street Part 2: Freddy's Revenge (1985) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1447305328688-BPC01A77YMP5LLU9G6BK/NOES+90.jpg",
+    "source": "https://www.set-jetter.com/ontheset/freddysrevenge",
+    "screenRatio": 2.0,
+    "alt": "A freestanding hotel sign on a tall pole beside a hedge.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The sign has been replaced since filming."
+  }
+}

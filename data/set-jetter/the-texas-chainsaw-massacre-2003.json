@@ -1,0 +1,49 @@
+{
+  "id": "the-texas-chainsaw-massacre-2003",
+  "film": "The Texas Chainsaw Massacre",
+  "year": 2003,
+  "imdb": "tt0324216",
+  "credits": {
+    "cinematography": [
+      "Daniel Pearl"
+    ],
+    "production": [
+      "Radar Pictures",
+      "Platinum Dunes",
+      "Next Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Texas_Chainsaw_Massacre_(2003_film)"
+    ]
+  },
+  "place": "Cameron Road store at 18726",
+  "city": "Manor",
+  "country": "United States",
+  "lat": 30.440412,
+  "lon": -97.523344,
+  "scene": "Under the porch roof",
+  "description": "A woman in a pale cowboy hat stands beside a post under the deep porch.",
+  "analysis": "The white hat catches the light in a patch of shade, drawing the eye straight to the face.",
+  "hint": "With permission, put the near post just to the left of your subject. Frame them waist-up, facing the camera with one hand at their neck and the hat clear of the roofline.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/texaschainsaw2003",
+  "caution": "Check public opening hours and ask to use the porch. Stay off the road.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1508213934123-LJ1N20E7E0BBQKV929KJ/Texas+025.jpg",
+    "source": "https://www.set-jetter.com/ontheset/texaschainsaw2003",
+    "screenRatio": 1.775,
+    "kind": "frame",
+    "alt": "A woman in a pale cowboy hat stands beside a post under the deep porch.",
+    "credit": "The Texas Chainsaw Massacre (2003) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1508213934123-LJ1N20E7E0BBQKV929KJ/Texas+025.jpg",
+    "source": "https://www.set-jetter.com/ontheset/texaschainsaw2003",
+    "screenRatio": 1.775,
+    "alt": "A wooden roof and upright supports beside a pale wall.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

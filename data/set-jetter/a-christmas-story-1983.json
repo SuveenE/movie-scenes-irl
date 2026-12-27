@@ -1,0 +1,47 @@
+{
+  "id": "a-christmas-story-1983",
+  "film": "A Christmas Story",
+  "year": 1983,
+  "imdb": "tt0085334",
+  "credits": {
+    "cinematography": [
+      "Reginald H. Morris"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Christmas_Story"
+    ]
+  },
+  "place": "744 Gerrard Street East",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.666652,
+  "lon": -79.347092,
+  "scene": "Christmas dinner",
+  "description": "A dark car passes the restaurant’s glowing red sign and snowy windows.",
+  "analysis": "The warm lettering above the nearly white sidewalk makes the little restaurant look like a refuge.",
+  "hint": "Face the restaurant straight on from across Gerrard Street. Center the upper sign and keep the narrow gap to the right visible. Wait for a passing car at dusk.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/achristmasstory",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1451068785291-FTA31XZSMISNYEBZ5BO6/Christmas+Story+comparison+81.jpg",
+    "source": "https://www.set-jetter.com/ontheset/achristmasstory",
+    "screenRatio": 1.7841,
+    "kind": "frame",
+    "alt": "A dark car passes the restaurant’s glowing red sign and snowy windows.",
+    "credit": "A Christmas Story (1983) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1451068785291-FTA31XZSMISNYEBZ5BO6/Christmas+Story+comparison+81.jpg",
+    "source": "https://www.set-jetter.com/ontheset/achristmasstory",
+    "screenRatio": 1.7841,
+    "alt": "A narrow restaurant front and blue awning beside a brick wall.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The storefront and restaurant name have changed."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "insidious-chapter-2-2013",
+  "film": "Insidious: Chapter 2",
+  "year": 2013,
+  "imdb": "tt2226417",
+  "credits": {
+    "cinematography": [
+      "John R. Leonetti"
+    ],
+    "production": [
+      "FilmDistrict",
+      "Stage 6 Films",
+      "Entertainment One",
+      "Blumhouse Productions",
+      "Oren Peli"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Insidious:_Chapter_2"
+    ]
+  },
+  "place": "Hollenbeck Park along South St. Louis Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.038871,
+  "lon": -118.217412,
+  "scene": "Across from the hospital",
+  "description": "A car crosses the frame against a row of tall trees and open lawn.",
+  "analysis": "The widely spaced trunks break the horizontal movement into short beats while the lawn stays still.",
+  "hint": "On the public sidewalk facing the park, set the curb low in the picture and match the two tall trunks near center. Wait for a passing car to enter from the right.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/insidious2",
+  "caution": "Use the park frontage only and respect nearby residents.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1640544862862-DEPM6UGS9W3PY7QVO15X/Insidious+Chapter+2+%2815%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/insidious2",
+    "screenRatio": 2.3792,
+    "kind": "frame",
+    "alt": "A car crosses the frame against a row of tall trees and open lawn.",
+    "credit": "Insidious: Chapter 2 (2013) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1640544862862-DEPM6UGS9W3PY7QVO15X/Insidious+Chapter+2+%2815%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/insidious2",
+    "screenRatio": 2.3792,
+    "alt": "Park trees along the curb with a parked vehicle in front.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

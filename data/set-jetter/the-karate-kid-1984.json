@@ -1,0 +1,48 @@
+{
+  "id": "the-karate-kid-1984",
+  "film": "The Karate Kid",
+  "year": 1984,
+  "imdb": "tt0087538",
+  "credits": {
+    "cinematography": [
+      "James Crabe"
+    ],
+    "production": [
+      "Delphi II Productions",
+      "JW Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Karate_Kid"
+    ]
+  },
+  "place": "Hotel entrance, 880 South Westlake Boulevard",
+  "city": "Westlake Village",
+  "country": "United States",
+  "lat": 34.154867,
+  "lon": -118.826855,
+  "scene": "At the country club",
+  "description": "A figure in red stands beside a broad white column with one hand on a hip.",
+  "analysis": "The blank column catches a dark shadow that doubles the bright figure beside it.",
+  "hint": "With permission, put the column in the middle of the shot. Ask a friend in a bright jacket to stand against its right edge and look to the side.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/karatekid",
+  "caution": "Ask the hotel first and keep the entrance clear.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1750359485075-3N7APJRUTZXCTGN82EDG/The+Karate+Kid+%2844%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/karatekid",
+    "screenRatio": 1.8984,
+    "kind": "frame",
+    "alt": "A figure in red stands beside a broad white column with one hand on a hip.",
+    "credit": "The Karate Kid (1984) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1750359485075-3N7APJRUTZXCTGN82EDG/The+Karate+Kid+%2844%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/karatekid",
+    "screenRatio": 1.8984,
+    "alt": "A square column beside the covered hotel entrance.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "rise-of-the-planet-of-the-apes-2011",
+  "film": "Rise of the Planet of the Apes",
+  "year": 2011,
+  "imdb": "tt1318514",
+  "credits": {
+    "cinematography": [
+      "Andrew Lesnie"
+    ],
+    "production": [
+      "20th Century Fox",
+      "Chernin Entertainment",
+      "Dune Entertainment",
+      "Ingenious Media"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rise_of_the_Planet_of_the_Apes"
+    ]
+  },
+  "place": "Former zoo beside Vancouver Aquarium, Stanley Park",
+  "city": "Vancouver",
+  "country": "Canada",
+  "lat": 49.300586,
+  "lon": -123.131053,
+  "scene": "A walk past the enclosure",
+  "description": "Will passes the fence with the old zoo enclosure behind him.",
+  "analysis": "The near fence runs across Will’s shoulders, visually trapping him in the same grid as the animals.",
+  "hint": "From the public park path near the aquarium, keep the railing level and place a friend in profile on the right third.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/riseoftheplanetoftheapes",
+  "caution": "Stay outside all barriers. The pin marks the aquarium beside the former zoo.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1596653990801-TA6LU822503D9Y0NIDS6/Rise+of+the+Planet+of+the+Apes+%2815%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/riseoftheplanetoftheapes",
+    "screenRatio": 2.3447,
+    "kind": "frame",
+    "alt": "Will passes the fence with the old zoo enclosure behind him.",
+    "credit": "Rise of the Planet of the Apes (2011) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1596653990801-TA6LU822503D9Y0NIDS6/Rise+of+the+Planet+of+the+Apes+%2815%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/riseoftheplanetoftheapes",
+    "screenRatio": 2.3447,
+    "alt": "Curved concrete walls behind a chain-link fence.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

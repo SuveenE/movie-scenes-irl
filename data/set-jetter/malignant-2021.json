@@ -1,0 +1,50 @@
+{
+  "id": "malignant-2021",
+  "film": "Malignant",
+  "year": 2021,
+  "imdb": "tt3811906",
+  "credits": {
+    "cinematography": [
+      "Michael Burgess"
+    ],
+    "production": [
+      "New Line Cinema",
+      "Atomic Monster",
+      "Starlight Media Inc.",
+      "My Entertainment Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malignant_(2021_film)"
+    ]
+  },
+  "place": "South Hope Street at 12th Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.040753,
+  "lon": -118.26436,
+  "scene": "The police station exterior",
+  "description": "A corner building with broad windows fills the screen under a bright sky.",
+  "analysis": "Two rows of windows meet at a sharp point, giving the fictional station a pronounced edge against the sky.",
+  "hint": "Use the sidewalk diagonally across the junction. Let the long side recede to the left and hold the closest corner just right of center, with a little sky above the roof.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/malignant",
+  "caution": "Use only public sidewalks and photograph the architecture.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1633397102491-Q0B1KBHTK6Q3741SHTSZ/Malignant+%2816%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/malignant",
+    "screenRatio": 2.4146,
+    "kind": "frame",
+    "alt": "A corner building with broad windows fills the screen under a bright sky.",
+    "credit": "Malignant (2021) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1633397102491-Q0B1KBHTK6Q3741SHTSZ/Malignant+%2816%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/malignant",
+    "screenRatio": 2.4146,
+    "alt": "The building seen at an angle from the opposite corner.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

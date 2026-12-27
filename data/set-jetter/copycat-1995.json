@@ -1,0 +1,47 @@
+{
+  "id": "copycat-1995",
+  "film": "Copycat",
+  "year": 1995,
+  "imdb": "tt0112722",
+  "credits": {
+    "cinematography": [
+      "László Kovács"
+    ],
+    "production": [
+      "Regency Enterprises"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copycat_(1995_film)"
+    ]
+  },
+  "place": "College of San Mateo Library, Building 9",
+  "city": "San Mateo",
+  "country": "United States",
+  "lat": 37.53611,
+  "lon": -122.33611,
+  "scene": "The campus lawn",
+  "description": "People sit on a sloping lawn below the long windows of the library.",
+  "analysis": "The low viewpoint turns the library into a narrow strip of architecture above the relaxed figures on the grass.",
+  "hint": "On a permitted visit, look uphill from a public campus path. Keep the windows in the top third and have friends sit well apart near the bottom of the slope.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/copycat",
+  "caution": "Follow campus visitor rules and avoid photographing other students.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1677347737997-ULLJ94ORCZ8ERLILGXED/Copycat+%282%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/copycat",
+    "screenRatio": 2.4,
+    "kind": "frame",
+    "alt": "People sit on a sloping lawn below the long windows of the library.",
+    "credit": "Copycat (1995) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1677347737997-ULLJ94ORCZ8ERLILGXED/Copycat+%282%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/copycat",
+    "screenRatio": 2.4,
+    "alt": "A grassy bank and low plantings beneath the library facade.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

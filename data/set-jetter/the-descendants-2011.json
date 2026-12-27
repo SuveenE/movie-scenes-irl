@@ -1,0 +1,47 @@
+{
+  "id": "the-descendants-2011",
+  "film": "The Descendants",
+  "year": 2011,
+  "imdb": "tt1033575",
+  "credits": {
+    "cinematography": [
+      "Phedon Papamichael"
+    ],
+    "production": [
+      "Ad Hominem Enterprises"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Descendants"
+    ]
+  },
+  "place": "Līhuʻe Airport, terminal curb",
+  "city": "Līhuʻe",
+  "country": "United States",
+  "lat": 21.97708,
+  "lon": -159.350473,
+  "scene": "Arriving on Kauaʻi",
+  "description": "A group walks away under the terminal roof, the man on the left reaching across a shorter companion’s back.",
+  "analysis": "The converging canopy and curb focus attention on the arm gathering the smaller figures into the group.",
+  "hint": "From the open sidewalk, keep the plants on your left and the curb on your right. Follow friends walking close together under the canopy at shoulder height.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/thedescendants",
+  "caution": "Use public landside areas only and keep passenger access clear.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1639205749430-1H59H0F6KHFMTQ1BQG5L/The+Descendants+%2858%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thedescendants",
+    "screenRatio": 2.398,
+    "kind": "frame",
+    "alt": "A group walks away under the terminal roof, the man on the left reaching across a shorter companion’s back.",
+    "credit": "The Descendants (2011) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1639205749430-1H59H0F6KHFMTQ1BQG5L/The+Descendants+%2858%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thedescendants",
+    "screenRatio": 2.398,
+    "alt": "Tropical planting beside the covered terminal sidewalk.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

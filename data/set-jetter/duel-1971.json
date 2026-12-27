@@ -1,0 +1,49 @@
+{
+  "id": "duel-1971",
+  "film": "Duel",
+  "year": 1971,
+  "imdb": "tt0067023",
+  "credits": {
+    "cinematography": [
+      "Jack A. Marta"
+    ],
+    "production": [
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q583407",
+      "https://en.wikipedia.org/wiki/Duel_(1971_film)"
+    ]
+  },
+  "place": "Le Chêne, 12625 Sierra Highway",
+  "city": "Agua Dulce",
+  "country": "United States",
+  "lat": 34.510791,
+  "lon": -118.355994,
+  "scene": "Walking toward the café",
+  "description": "A lone man faces a long stone building on the far side of the road.",
+  "analysis": "The distance between the solitary figure and the café makes the short approach seem exposed.",
+  "hint": "From a safe authorized setback, frame a friend from behind slightly left of center. Keep the low stone roof level with their shoulders and include the hillside beyond.",
+  "angle": "similar",
+  "ease": 2,
+  "source": "https://www.set-jetter.com/ontheset/duel",
+  "caution": "Only attempt this from an authorized area well away from traffic. Do not walk along or across the highway.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1636783079169-SP55OZX2UGXSBAAONCZN/Duel+%2850%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/duel",
+    "screenRatio": 2.0,
+    "kind": "frame",
+    "alt": "A lone man faces a long stone building on the far side of the road.",
+    "credit": "Duel (1971) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1636783079169-SP55OZX2UGXSBAAONCZN/Duel+%2850%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/duel",
+    "screenRatio": 2.0,
+    "alt": "The low stone facade and blue doors seen across the highway.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The publisher’s comparison has title strips along both sides."
+  }
+}

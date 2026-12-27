@@ -1,0 +1,48 @@
+{
+  "id": "scream-2-1997",
+  "film": "Scream 2",
+  "year": 1997,
+  "imdb": "tt0120082",
+  "credits": {
+    "cinematography": [
+      "Peter Deming"
+    ],
+    "production": [
+      "Konrad Pictures",
+      "Craven-Maddalena Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scream_2"
+    ]
+  },
+  "place": "Rialto Theatre, Fair Oaks Avenue",
+  "city": "South Pasadena",
+  "country": "United States",
+  "lat": 34.114,
+  "lon": -118.1508,
+  "scene": "The opening night marquee",
+  "description": "Red neon spells out Rialto above a bright crowd at the entrance.",
+  "analysis": "The vertical neon leads down to a second line of lettering, concentrating attention on the gathering at street level.",
+  "hint": "From the far sidewalk, tilt just enough to include the sign above the marquee. Keep a strip of the neighboring windows on the left.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/scream2",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1477323892387-CNWFREYO1G192Y3WJC2Y/Scream+2+comparison+02.jpg",
+    "source": "https://www.set-jetter.com/ontheset/scream2",
+    "screenRatio": 1.8815,
+    "kind": "frame",
+    "alt": "Red neon spells out Rialto above a bright crowd at the entrance.",
+    "credit": "Scream 2 (1997) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1477323892387-CNWFREYO1G192Y3WJC2Y/Scream+2+comparison+02.jpg",
+    "source": "https://www.set-jetter.com/ontheset/scream2",
+    "screenRatio": 1.8815,
+    "alt": "The vertical theater sign and canopy against the upper facade.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The sign and lighting have changed since filming."
+  }
+}

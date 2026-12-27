@@ -1,0 +1,47 @@
+{
+  "id": "alpha-dog-2006",
+  "film": "Alpha Dog",
+  "year": 2006,
+  "imdb": "tt0426883",
+  "credits": {
+    "cinematography": [
+      "Robert Fraisse"
+    ],
+    "production": [
+      "Sidney Kimmel Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alpha_Dog"
+    ]
+  },
+  "place": "Glen Capri Motel, San Fernando Road",
+  "city": "Glendale",
+  "country": "United States",
+  "lat": 34.170287,
+  "lon": -118.294095,
+  "scene": "The motel sign",
+  "description": "The painted Glen Capri name rises over a long row of rooms and parked vehicles.",
+  "analysis": "The tall blank signboard makes the low building look even flatter and gives the motel a distinctive silhouette.",
+  "hint": "From the public frontage, line up the word Motel near the top center. Keep the low roof and a few parked cars in the bottom strip.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/alphadog",
+  "caution": "Photograph the sign from the street and avoid guests and room windows.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1610414727881-GIX6OW1RNH0J85NT0UEY/Alpha+Dog+%286%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/alphadog",
+    "screenRatio": 2.4805,
+    "kind": "frame",
+    "alt": "The painted Glen Capri name rises over a long row of rooms and parked vehicles.",
+    "credit": "Alpha Dog (2006) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1610414727881-GIX6OW1RNH0J85NT0UEY/Alpha+Dog+%286%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/alphadog",
+    "screenRatio": 2.4805,
+    "alt": "The tall motel sign between two wings of the building.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

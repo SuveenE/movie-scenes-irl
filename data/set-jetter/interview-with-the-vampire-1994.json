@@ -1,0 +1,46 @@
+{
+  "id": "interview-with-the-vampire-1994",
+  "film": "Interview with the Vampire",
+  "year": 1994,
+  "imdb": "tt0110148",
+  "credits": {
+    "cinematography": [
+      "Philippe Rousselot"
+    ],
+    "production": [
+      "The Geffen Film Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Interview_with_the_Vampire_(film)"
+    ]
+  },
+  "place": "1020 Market Street",
+  "city": "San Francisco",
+  "country": "United States",
+  "lat": 37.782048,
+  "lon": -122.4107,
+  "scene": "The curved bay window",
+  "description": "A neon hotel sign glows beside the rounded window at night.",
+  "analysis": "The round bay projects into the night, isolating a single room from the rest of the city.",
+  "hint": "Look up from the opposite sidewalk toward the rounded corner. Crop tightly around the window, retaining its curved ledge along the bottom.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/interviewwiththevampire",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1731374688968-43UVB21PURXIA588R0UV/Interview+With+The+Vampire+%285%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/interviewwiththevampire",
+    "screenRatio": 1.7778,
+    "kind": "frame",
+    "alt": "A neon hotel sign glows beside the rounded window at night.",
+    "credit": "Interview with the Vampire (1994) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1731374688968-43UVB21PURXIA588R0UV/Interview+With+The+Vampire+%285%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/interviewwiththevampire",
+    "screenRatio": 1.7778,
+    "alt": "The curved corner window and stone trim from below.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

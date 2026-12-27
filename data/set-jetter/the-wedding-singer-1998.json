@@ -1,0 +1,48 @@
+{
+  "id": "the-wedding-singer-1998",
+  "film": "The Wedding Singer",
+  "year": 1998,
+  "imdb": "tt0120888",
+  "credits": {
+    "cinematography": [
+      "Tim Suhrstedt"
+    ],
+    "production": [
+      "Brillstein-Grey Entertainment",
+      "Robert Simonds Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Wedding_Singer"
+    ]
+  },
+  "place": "Black Cow Cafe, Montrose",
+  "city": "Glendale",
+  "country": "United States",
+  "lat": 34.205157,
+  "lon": -118.2257,
+  "scene": "Outside the café",
+  "description": "A group walks past luminous windows on a dark sidewalk.",
+  "analysis": "The blue rectangles pick out the group in silhouette and turn an ordinary storefront into a backdrop for the walk.",
+  "hint": "Face along Honolulu Avenue with the café on your right. Frame two friends approaching beneath the awning, leaving the bright windows in the upper right.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/weddingsinger",
+  "caution": "Stay clear of outdoor dining tables and avoid including customers.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1613225519568-1PZ3PGZ2W62LTQSSEX9O/The+Wedding+Singer+%287%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/weddingsinger",
+    "screenRatio": 1.8605,
+    "kind": "frame",
+    "alt": "A group walks past luminous windows on a dark sidewalk.",
+    "credit": "The Wedding Singer (1998) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1613225519568-1PZ3PGZ2W62LTQSSEX9O/The+Wedding+Singer+%287%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/weddingsinger",
+    "screenRatio": 1.8605,
+    "alt": "The café awning with tables and chairs along the sidewalk.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

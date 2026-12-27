@@ -1,0 +1,49 @@
+{
+  "id": "poltergeist-1982",
+  "film": "Poltergeist",
+  "year": 1982,
+  "imdb": "tt0084516",
+  "credits": {
+    "cinematography": [
+      "Matthew F. Leonetti"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer",
+      "SLM Production Group",
+      "Amblin Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Poltergeist_(1982_film)"
+    ]
+  },
+  "place": "Motel at 1801 East G Street",
+  "city": "Ontario",
+  "country": "United States",
+  "lat": 34.070762,
+  "lon": -117.613572,
+  "scene": "At the motel",
+  "description": "The family gathers in the narrow exterior passage outside the motel rooms.",
+  "analysis": "The converging wall and windows funnel the whole group toward one small patch of light.",
+  "hint": "If granted access, line up the outer wall so it leads from the lower right to the center. Group friends close to the doors while leaving the walkway clear.",
+  "angle": "aligned",
+  "ease": 2,
+  "source": "https://www.set-jetter.com/ontheset/poltergeist",
+  "caution": "Only use a guest walkway with explicit permission. Leave other guests and their rooms out of frame.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1450662117176-S58NVY0OIQY0VMQ7LDY4/Poltergeist+comparison+80.jpg",
+    "source": "https://www.set-jetter.com/ontheset/poltergeist",
+    "screenRatio": 2.4416,
+    "kind": "frame",
+    "alt": "The family gathers in the narrow exterior passage outside the motel rooms.",
+    "credit": "Poltergeist (1982) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1450662117176-S58NVY0OIQY0VMQ7LDY4/Poltergeist+comparison+80.jpg",
+    "source": "https://www.set-jetter.com/ontheset/poltergeist",
+    "screenRatio": 2.4416,
+    "alt": "An outdoor motel walkway with room doors on the left and a low wall on the right.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

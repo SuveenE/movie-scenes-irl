@@ -1,0 +1,47 @@
+{
+  "id": "gremlins-2-the-new-batch-1990",
+  "film": "Gremlins 2: The New Batch",
+  "year": 1990,
+  "imdb": "tt0099700",
+  "credits": {
+    "cinematography": [
+      "John Hora"
+    ],
+    "production": [
+      "Amblin Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+    ]
+  },
+  "place": "Mott Street at Mosco Street, Chinatown",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.714607,
+  "lon": -73.998887,
+  "scene": "The limousine turns",
+  "description": "A long pale limousine passes below brick facades and fire escapes.",
+  "analysis": "The opening between buildings acts like a screen, limiting how long we can see the passing limousine.",
+  "hint": "From the narrow sidewalk on Mosco, look out toward Mott. Keep the close wall on the left and wait for a vehicle to cross beneath the fire escapes.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/gremlins2",
+  "caution": "Stay on the pavement and avoid blocking the narrow sidewalk.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1514353919203-NXRLLRNDMNUJ3OZI6BSV/Gremlins2+014.jpg",
+    "source": "https://www.set-jetter.com/ontheset/gremlins2",
+    "screenRatio": 1.778,
+    "kind": "frame",
+    "alt": "A long pale limousine passes below brick facades and fire escapes.",
+    "credit": "Gremlins 2: The New Batch (1990) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1514353919203-NXRLLRNDMNUJ3OZI6BSV/Gremlins2+014.jpg",
+    "source": "https://www.set-jetter.com/ontheset/gremlins2",
+    "screenRatio": 1.778,
+    "alt": "The intersection framed by two walls with shop signs opposite.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

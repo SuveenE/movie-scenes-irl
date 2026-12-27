@@ -1,0 +1,49 @@
+{
+  "id": "miss-congeniality-2000",
+  "film": "Miss Congeniality",
+  "year": 2000,
+  "imdb": "tt0212346",
+  "credits": {
+    "cinematography": [
+      "László Kovács"
+    ],
+    "production": [
+      "Castle Rock Entertainment",
+      "Village Roadshow Pictures",
+      "Fortis Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Miss_Congeniality_(film)"
+    ]
+  },
+  "place": "Arneson River Theatre",
+  "city": "San Antonio",
+  "country": "United States",
+  "lat": 29.422,
+  "lon": -98.489,
+  "scene": "A microphone by the river",
+  "description": "A man in a red jacket holds a microphone in front of the contestants and the stone wall.",
+  "analysis": "The sharp red jacket brings the speaker forward against the softer line of contestants.",
+  "hint": "From an open River Walk viewpoint across the water, keep the stonework behind the right half. Frame a friend chest-up in profile with a hand raised near their mouth.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/misscongeniality",
+  "caution": "The reference photo was made on a boat. Stay on a public walkway or use an authorized ride.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1524710055098-N3T36NVBNAA0MFKDWJ9E/Miss+Congeniality+131.jpg",
+    "source": "https://www.set-jetter.com/ontheset/misscongeniality",
+    "screenRatio": 1.79,
+    "kind": "frame",
+    "alt": "A man in a red jacket holds a microphone in front of the contestants and the stone wall.",
+    "credit": "Miss Congeniality (2000) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1524710055098-N3T36NVBNAA0MFKDWJ9E/Miss+Congeniality+131.jpg",
+    "source": "https://www.set-jetter.com/ontheset/misscongeniality",
+    "screenRatio": 1.79,
+    "alt": "A stone wall and white balcony seen across the river.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

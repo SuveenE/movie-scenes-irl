@@ -1,0 +1,48 @@
+{
+  "id": "jack-and-jill-2011",
+  "film": "Jack and Jill",
+  "year": 2011,
+  "imdb": "tt0810913",
+  "credits": {
+    "cinematography": [
+      "Dean Cundey"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Happy Madison Productions",
+      "Broken Road Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_and_Jill_(2011_film)"
+    ]
+  },
+  "place": "9250 Beverly Boulevard",
+  "city": "Beverly Hills",
+  "country": "United States",
+  "lat": 34.077115,
+  "lon": -118.393583,
+  "scene": "A truck full of luggage",
+  "description": "A heavily laden pickup passes broad display windows and trees.",
+  "analysis": "The soft streaks across the shop windows give the stack of luggage on the truck a precarious sense of motion.",
+  "hint": "Face the windows from the opposite sidewalk. Keep the curb near the lower edge and pan slowly with a passing vehicle so the trees blur behind it.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/jackandjill",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1605127084896-9UT48V15WARODK97HEYN/Jack+08.jpg",
+    "source": "https://www.set-jetter.com/ontheset/jackandjill",
+    "screenRatio": 2.006,
+    "kind": "frame",
+    "alt": "A heavily laden pickup passes broad display windows and trees.",
+    "credit": "Jack and Jill (2011) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1605127084896-9UT48V15WARODK97HEYN/Jack+08.jpg",
+    "source": "https://www.set-jetter.com/ontheset/jackandjill",
+    "screenRatio": 2.006,
+    "alt": "A sunlit shop facade behind trees beside a junction.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

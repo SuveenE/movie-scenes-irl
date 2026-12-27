@@ -1,0 +1,47 @@
+{
+  "id": "beverly-hills-cop-iii-1994",
+  "film": "Beverly Hills Cop III",
+  "year": 1994,
+  "imdb": "tt0109254",
+  "credits": {
+    "cinematography": [
+      "Mac Ahlberg"
+    ],
+    "production": [
+      "Neufeld/Rehme Productions",
+      "Eddie Murphy Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Beverly_Hills_Cop_III"
+    ]
+  },
+  "place": "280 North Rodeo Drive",
+  "city": "Beverly Hills",
+  "country": "United States",
+  "lat": 34.0684,
+  "lon": -118.402051,
+  "scene": "Axel on Rodeo Drive",
+  "description": "Axel walks toward the camera beside bright shop windows and a dark lamppost.",
+  "analysis": "Repeated highlights from the windows pull the eye down the street while the dark jacket holds Axel in the foreground.",
+  "hint": "Aim along the sidewalk with the windows on the right. Place a friend just right of the nearest lamp walking toward you with hands near their pockets.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/beverlyhillscop3",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1718651190474-XODI8J5GXAJQFAZOLP0V/Beverly+Hills+Cop+III+%2875%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/beverlyhillscop3",
+    "screenRatio": 1.7917,
+    "kind": "frame",
+    "alt": "Axel walks toward the camera beside bright shop windows and a dark lamppost.",
+    "credit": "Beverly Hills Cop III (1994) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1718651190474-XODI8J5GXAJQFAZOLP0V/Beverly+Hills+Cop+III+%2875%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/beverlyhillscop3",
+    "screenRatio": 1.7917,
+    "alt": "A line of storefronts and lamps beside a curving curb.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

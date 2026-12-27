@@ -1,0 +1,48 @@
+{
+  "id": "maxxxine-2024",
+  "film": "MaXXXine",
+  "year": 2024,
+  "imdb": "tt22048412",
+  "credits": {
+    "cinematography": [
+      "Eliot Rockett"
+    ],
+    "production": [
+      "Motel Mojave"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/MaXXXine"
+    ]
+  },
+  "place": "TCL Chinese Theatre, Hollywood Boulevard",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.101597,
+  "lon": -118.341259,
+  "scene": "At the premiere",
+  "description": "Searchlights and bright marquees flank the theater’s pointed roof above the crowd.",
+  "analysis": "Twin pools of light underneath the peak direct the eye toward the opening at the center of the crowd.",
+  "hint": "From across Hollywood Boulevard, line up the peak with the central entrance. Include the wings on both sides and wait for the lights to come on.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/maxxxine",
+  "caution": "Use public sidewalks outside event closures.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1751646502993-5R0J4RXOO5U99K4ANE1O/Maxxxine+-+2025-07-04T011947.737.jpg",
+    "source": "https://www.set-jetter.com/ontheset/maxxxine",
+    "screenRatio": 2.393,
+    "kind": "frame",
+    "alt": "Searchlights and bright marquees flank the theater’s pointed roof above the crowd.",
+    "credit": "MaXXXine (2024) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1751646502993-5R0J4RXOO5U99K4ANE1O/Maxxxine+-+2025-07-04T011947.737.jpg",
+    "source": "https://www.set-jetter.com/ontheset/maxxxine",
+    "screenRatio": 2.393,
+    "alt": "The Chinese Theatre facade and roof photographed in 1985.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The publisher includes a 1985 picture of the theater with black side borders."
+  }
+}

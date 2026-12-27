@@ -1,0 +1,48 @@
+{
+  "id": "e-t-the-extra-terrestrial-1982",
+  "film": "E.T. the Extra-Terrestrial",
+  "year": 1982,
+  "imdb": "tt0083866",
+  "credits": {
+    "cinematography": [
+      "Allen Daviau"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Amblin Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial"
+    ]
+  },
+  "place": "Porter Ridge Park, Porter Ranch",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.29695,
+  "lon": -118.54203,
+  "scene": "Along the winding path",
+  "description": "A lone rider follows the curving pavement through an open hillside park.",
+  "analysis": "The high viewpoint turns the pale path into a line leading from the small figure into the hills.",
+  "hint": "Follow the footpath beside Sesnon Boulevard to its bend. Hold the phone high and put a friend near the lower center where the path narrows.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/et",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1654928190756-ZDO1S4PFVBOU1WKOY5HG/E.T+%2813%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/et",
+    "screenRatio": 1.8477,
+    "kind": "frame",
+    "alt": "A lone rider follows the curving pavement through an open hillside park.",
+    "credit": "E.T. the Extra-Terrestrial (1982) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1654928190756-ZDO1S4PFVBOU1WKOY5HG/E.T+%2813%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/et",
+    "screenRatio": 1.8477,
+    "alt": "A winding path beside a grass verge and mature trees.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The trees now hide much of the distant slope."
+  }
+}

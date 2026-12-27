@@ -1,0 +1,47 @@
+{
+  "id": "american-pie-1999",
+  "film": "American Pie",
+  "year": 1999,
+  "imdb": "tt0163651",
+  "credits": {
+    "cinematography": [
+      "Richard Crudo"
+    ],
+    "production": [
+      "Zide/Perry Productions",
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Pie_(film)"
+    ]
+  },
+  "place": "402 South Myrtle Avenue",
+  "city": "Monrovia",
+  "country": "United States",
+  "lat": 34.147991,
+  "lon": -118.000948,
+  "scene": "Outside Dog Years",
+  "description": "Friends walk out from beneath the awning toward a scooter in the foreground.",
+  "analysis": "The scooter occupies the open side of the frame, balancing the compact group under the awning.",
+  "hint": "Face along Myrtle from the sidewalk. Put the striped awning high on the right and have friends walk from underneath it toward you.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/americanpie",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1593927250597-HA7NRCKAQOFVJQU5LNZ9/Pie+016.jpg",
+    "source": "https://www.set-jetter.com/ontheset/americanpie",
+    "screenRatio": 1.89,
+    "kind": "frame",
+    "alt": "Friends walk out from beneath the awning toward a scooter in the foreground.",
+    "credit": "American Pie (1999) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1593927250597-HA7NRCKAQOFVJQU5LNZ9/Pie+016.jpg",
+    "source": "https://www.set-jetter.com/ontheset/americanpie",
+    "screenRatio": 1.89,
+    "alt": "A striped awning over windows on the corner.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

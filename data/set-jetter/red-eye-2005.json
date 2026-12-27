@@ -1,0 +1,49 @@
+{
+  "id": "red-eye-2005",
+  "film": "Red Eye",
+  "year": 2005,
+  "imdb": "tt0421239",
+  "credits": {
+    "cinematography": [
+      "Robert Yeoman"
+    ],
+    "production": [
+      "DreamWorks Pictures",
+      "BenderSpink",
+      "Craven-Maddalena Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Red_Eye_(2005_American_film)"
+    ]
+  },
+  "place": "Lorraine Boulevard at West 4th Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.067078,
+  "lon": -118.319904,
+  "scene": "Under the tree canopy",
+  "description": "A dark vehicle comes toward us beneath arching branches on a quiet block.",
+  "analysis": "The leaves form a tunnel of dappled light that briefly hides the approaching vehicle.",
+  "hint": "From the public sidewalk, face toward West 4th Street. Frame the arch of branches with an open gap in the middle and wait for a vehicle in the left half.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/redeye",
+  "caution": "Keep the lens down the public street and away from nearby homes.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1627793977595-EXKJ5AUEM28X2CUZXVAG/Red+Eye+%286%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/redeye",
+    "screenRatio": 2.4096,
+    "kind": "frame",
+    "alt": "A dark vehicle comes toward us beneath arching branches on a quiet block.",
+    "credit": "Red Eye (2005) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1627793977595-EXKJ5AUEM28X2CUZXVAG/Red+Eye+%286%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/redeye",
+    "screenRatio": 2.4096,
+    "alt": "Rows of cars and deep shade along the tree-lined street.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

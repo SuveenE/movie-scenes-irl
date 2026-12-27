@@ -1,0 +1,50 @@
+{
+  "id": "predator-2-1990",
+  "film": "Predator 2",
+  "year": 1990,
+  "imdb": "tt0100403",
+  "credits": {
+    "cinematography": [
+      "Peter Levy"
+    ],
+    "production": [
+      "20th Century Fox",
+      "Silver Pictures",
+      "Gordon Company",
+      "Davis Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Predator_2"
+    ]
+  },
+  "place": "424 South San Pedro Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.045183,
+  "lon": -118.243255,
+  "scene": "The helicopter descent",
+  "description": "A helicopter fills the gap between a pale building and a parking structure.",
+  "analysis": "The windows behind the aircraft act as a scale, showing just how little room it has above the street.",
+  "hint": "From the opposite sidewalk, frame the building’s corner on the left and keep the gap open on the right. Crop out most of the sky to match the street-level view.",
+  "angle": "similar",
+  "ease": 2,
+  "source": "https://www.set-jetter.com/ontheset/predator2",
+  "caution": "Recreate the background only from the pavement. Keep people and moving traffic clear.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1605989212063-HVAZT53TBHPSIBRDRQPS/Predator+2+location+%2821%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/predator2",
+    "screenRatio": 1.8501,
+    "kind": "frame",
+    "alt": "A helicopter fills the gap between a pale building and a parking structure.",
+    "credit": "Predator 2 (1990) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1605989212063-HVAZT53TBHPSIBRDRQPS/Predator+2+location+%2821%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/predator2",
+    "screenRatio": 1.8501,
+    "alt": "A square corner facade with rows of windows beside the parking deck.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

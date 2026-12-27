@@ -1,0 +1,47 @@
+{
+  "id": "the-lost-boys-1987",
+  "film": "The Lost Boys",
+  "year": 1987,
+  "imdb": "tt0093437",
+  "credits": {
+    "cinematography": [
+      "Michael Chapman"
+    ],
+    "production": [
+      "Richard Donner Production"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Lost_Boys"
+    ]
+  },
+  "place": "Restaurant at 49 Municipal Wharf",
+  "city": "Santa Cruz",
+  "country": "United States",
+  "lat": 36.96247,
+  "lon": -122.023444,
+  "scene": "Dinner on the wharf",
+  "description": "Three diners sit in shadow against a broad window looking out over scattered lights.",
+  "analysis": "The frame of the window encloses the central diner, while the darker profiles on either side make the table feel private.",
+  "hint": "If you can reserve a window table, aim across it from seated height. Put one friend in the center with two others turned inward at either edge.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/thelostboys",
+  "caution": "Verify that the wharf and venue are open and ask before photographing inside.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1595373787957-U8CGJ7SYY6SXY4DI9MQG/049.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thelostboys",
+    "screenRatio": 2.4,
+    "kind": "frame",
+    "alt": "Three diners sit in shadow against a broad window looking out over scattered lights.",
+    "credit": "The Lost Boys (1987) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1595373787957-U8CGJ7SYY6SXY4DI9MQG/049.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thelostboys",
+    "screenRatio": 2.4,
+    "alt": "Dining-room windows and a curved partition on the wharf.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}
