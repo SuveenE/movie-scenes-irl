@@ -1,8 +1,16 @@
-import data from './generated.json'
-import type { Scene } from './schema'
+import data from './web.generated/index.json'
+import type { Listing, Scene } from './schema'
 import { createSearch } from './search'
 
-export const scenes = data as Scene[]
-export type { Scene }
+export const ambiguousCities = new Set<string>(data.ambiguousCities)
+export const scenes = data.listings as Listing[]
+export const firstGuides = data.initial as Scene[]
+export type { Listing, Scene }
 export { seriesName, normalize } from './search'
-export const { destination, search } = createSearch(scenes)
+
+let engine: ReturnType<typeof createSearch> | undefined
+function searchEngine() {
+  return engine ??= createSearch(scenes)
+}
+export const search = (items: Listing[], text: string) => text.trim() ? searchEngine().search(items, text) : items
+export const destination = (text: string) => text.trim() ? searchEngine().destination(text) : undefined

@@ -133,6 +133,65 @@ test('open Rocky and share easy shots with both filters intact', async ({page}) 
   await expect(page.getByRole('listitem').first()).toContainText('Lost in Translation')
 })
 
+async function expectResultCount(page, expected) {
+  await expect(page.locator('h1 .year')).toHaveText(String(expected))
+  const rows = page.locator('.results li')
+  if (!expected) return expect(rows).toHaveCount(0)
+  await expect(rows.first()).toHaveAttribute('aria-setsize', String(expected))
+}
+
+async function scrollThroughResults(page, expected) {
+  const rows = page.locator('main li')
+  await expect(rows.first()).toBeVisible()
+  let count = await rows.count()
+  while (count < expected) {
+    await rows.last().scrollIntoViewIfNeeded()
+    await page.waitForFunction(n => document.querySelectorAll('main li').length > n, count)
+    count = await rows.count()
+  }
+  await expect(rows).toHaveCount(expected)
+  await expect(page.getByRole('button', {name: 'Show more results'})).toHaveCount(0)
+}
+
+test('Explore loads more rows on scroll and resets after a new search', async ({page}) => {
+  test.setTimeout(90_000)
+  await page.goto('/#index')
+  const rows = page.locator('.results li')
+  await expect(rows.first()).toHaveAttribute('aria-setsize', String(catalog.length))
+  const firstBatch = await rows.count()
+  expect(firstBatch).toBeLessThan(catalog.length)
+  await rows.last().scrollIntoViewIfNeeded()
+  await expect(rows.nth(firstBatch)).toBeAttached()
+  await page.getByRole('textbox').fill('Rocky 1976')
+  await expect(rows).toHaveCount(1)
+  await expect(rows).toContainText('Rocky')
+  await page.getByRole('button', {name: 'Clear search'}).click()
+  await expect(rows).toHaveCount(firstBatch)
+  await expect(page.getByRole('textbox')).toBeFocused()
+  await scrollThroughResults(page, catalog.length)
+  const ids = await page.locator('.results li a').evaluateAll(links => links.map(a => a.hash.slice(7)))
+  expect(ids.sort()).toEqual(catalog.map(s => s.id).sort())
+})
+
+test('keyboard loading works without scroll observers and keeps grouped city stops', async ({page}) => {
+  await page.addInitScript(() => { window.IntersectionObserver = undefined })
+  await page.goto('/#index?q=Los+Angeles')
+  const rows = page.locator('.city-results li')
+  const more = page.getByRole('button', {name: 'Show more results'})
+  await expect(more).toBeVisible()
+  const city = catalog.filter(s => s.city === 'Los Angeles')
+  const films = new Set(city.map(s => s.imdb))
+  await expect(rows.first()).toHaveAttribute('aria-setsize', String(films.size))
+  while (await more.count()) {
+    const count = await rows.count()
+    await more.press('Enter')
+    await expect(rows.nth(count).locator('a').first()).toBeFocused()
+  }
+  await expect(rows).toHaveCount(films.size)
+  const ids = await rows.locator('a').evaluateAll(links => links.map(a => a.hash.slice(7)))
+  expect(ids.sort()).toEqual(city.map(s => s.id).sort())
+})
+
 test('choose multiple scores and decades, then reset without losing search', async ({page}) => {
   await page.setViewportSize({width: 320, height: 680})
   await page.goto('/#index')
@@ -148,7 +207,7 @@ test('choose multiple scores and decades, then reset without losing search', asy
   for (let i = 1; i <= 5; i++) {
     if (i > 1) await clear.click()
     await page.getByRole('checkbox', {name: new RegExp('^' + i + ' / 5')}).check()
-    await expect(rows).toHaveCount(catalog.filter(s => s.ease === i && s.year >= 1990 && s.year < 2000).length)
+    await expectResultCount(page, catalog.filter(s => s.ease === i && s.year >= 1990 && s.year < 2000).length)
   }
   await page.getByRole('checkbox', {name: '3 / 5'}).check()
   await done.click()
@@ -160,7 +219,7 @@ test('choose multiple scores and decades, then reset without losing search', asy
   await page.reload()
   await expect(decade).toHaveText('2 decades')
   await expect(rating).toHaveText('3 or 5')
-  await expect(rows).toHaveCount(catalog.filter(s => [5, 3].includes(s.ease) && s.year >= 1990 && s.year < 2010).length)
+  await expectResultCount(page, catalog.filter(s => [5, 3].includes(s.ease) && s.year >= 1990 && s.year < 2010).length)
   await page.getByRole('textbox').fill('Rocky 1976')
   await expect(rows).toHaveCount(0)
   await page.getByText('Clear filters', {exact:true}).click()
@@ -177,6 +236,7 @@ test('IMDb chart cutoffs sort available guides by rank and combine with other fi
     await page.getByRole('button', {name: 'Top ' + limit, exact: true}).click()
     await expect(chart).toHaveText('Top ' + limit)
     const ranks = catalog.map(s => imdbRank(s.imdb)).filter(rank => rank <= limit).sort((a, b) => a - b)
+    await scrollThroughResults(page, ranks.length)
     const labels = page.getByText(/^IMDb #\d+$/)
     await expect(labels).toHaveText(ranks.map(rank => 'IMDb #' + rank))
     await expect(page.getByRole('status')).toContainText(new Set(ranks).size + ' films')
@@ -199,17 +259,17 @@ test('the matching angle filter uses reviewed pairs and keeps the link shareable
   const filter = page.getByRole('button', {name: /^Location photo/})
   await expect(filter).toHaveText('Matching angle')
   const rows = page.getByRole('listitem')
-  await expect(rows).toHaveCount(catalog.filter(s => s.angle === 'aligned').length)
+  await expectResultCount(page, catalog.filter(s => s.angle === 'aligned').length)
   await filter.press('Enter')
   await page.keyboard.press('Tab')
   await expect(page.getByRole('checkbox', {name: 'Matching angle'})).toBeFocused()
   await page.getByRole('checkbox', {name: 'Similar angle'}).check()
-  await expect(rows).toHaveCount(catalog.filter(s => ['aligned', 'similar'].includes(s.angle)).length)
+  await expectResultCount(page, catalog.filter(s => ['aligned', 'similar'].includes(s.angle)).length)
   await page.getByRole('checkbox', {name: 'Matching angle'}).uncheck()
   await page.getByRole('heading', {level: 1}).click()
   await expect(filter).toHaveAttribute('aria-expanded', 'false')
   await page.reload()
-  await expect(rows).toHaveCount(catalog.filter(s => s.angle === 'similar').length)
+  await expectResultCount(page, catalog.filter(s => s.angle === 'similar').length)
   await rows.first().getByRole('link').click()
   await expect(page.locator('.pair-place .pair-label')).toContainText('Similar angle')
   await page.getByText('Show on globe').click()
@@ -351,7 +411,7 @@ test('the contributor form downloads a valid scene and preserves edits', async (
 test('frame-only search filters out stills and preserves the selection in the URL', async ({page}) => {
   await page.goto('/#index')
   await page.getByLabel('Film frames only').check()
-  await expect(page.getByRole('listitem')).toHaveCount(catalog.filter(s => s.frame || s.still?.kind === 'frame').length)
+  await expectResultCount(page, catalog.filter(s => s.frame || s.still?.kind === 'frame').length)
   await page.getByRole('textbox').fill('Bangkok')
   await page.reload()
   await expect(page.getByLabel('Film frames only')).toBeChecked()
@@ -408,16 +468,18 @@ test('a failed remote frame offers its source and hides the camera', async ({pag
   await page.goto('/#scene/does-not-exist')
   await expect(page.getByRole('heading', {name:'Scene unavailable'})).toBeVisible()
   await page.getByText('Explore scenes').click()
-  await expect(page.getByRole('listitem')).toHaveCount(catalog.length)
+  await expect(page.locator('.results li').first()).toHaveAttribute('aria-setsize', String(catalog.length))
 })
 
 test('globe and menu stay inside a small phone screen for every film', async ({page}) => {
-  test.setTimeout(90_000)
+  test.setTimeout(Math.max(90_000, catalog.length * 100))
+  await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.setViewportSize({width:320, height:640})
   await page.goto('/')
   for (const scene of catalog) {
     await page.evaluate(id => { location.hash = 'globe/' + id }, scene.id)
     await expect(page.locator('h1')).toContainText(scene.film)
+    await expect(page.locator('.loading-pair')).toHaveCount(0)
     await page.evaluate(() => document.fonts.ready)
     expect(await page.evaluate(() => document.documentElement.scrollWidth), scene.id).toBe(320)
   }
@@ -692,6 +754,7 @@ test('the station comparison displays only the upper film panel on the globe and
     await page.goto('/#' + view + '/' + station.id)
     const canvas = page.locator('canvas.on-screen')
     await expect(canvas).toHaveJSProperty('height', view === 'globe' ? 144 : 288)
+    await expect(canvas).toHaveCSS('opacity', '1')
     const image = await canvas.screenshot()
     const center = await page.evaluate(async data => {
       const img = new Image()
@@ -710,6 +773,7 @@ test('a comparison shows licensed panels separately and leaves unverified panels
   async function checkPanel(selector, color, maxWidth) {
     const panel = page.locator(selector + '[data-ready]')
     await expect(panel).toBeVisible()
+    await expect(panel).toHaveCSS('opacity', '1')
     expect(await panel.evaluate(canvas => canvas.width)).toBeLessThanOrEqual(maxWidth)
     // Read a screenshot because cross-origin images taint their destination canvas.
     const sample = await page.evaluate(async png => {

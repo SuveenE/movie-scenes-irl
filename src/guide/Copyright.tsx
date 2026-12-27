@@ -1,9 +1,9 @@
 import { ArrowLeft, ArrowUpRight } from 'lucide-react'
 import { github, sceneLink } from '../atlas/discovery'
-import type { Scene } from '../catalog'
+import type { Listing } from '../catalog'
 import './copyright.css'
 
-export function Copyright({ scene }: { scene?: Scene }) {
+export function Copyright({ scene }: { scene?: Listing }) {
   const guide = scene ? scene.film + ' (' + scene.year + ') · ' + sceneLink(scene) : ''
   const params = new URLSearchParams({ template: 'copyright.yml' })
   if (scene) {

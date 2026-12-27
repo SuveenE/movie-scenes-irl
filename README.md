@@ -165,7 +165,7 @@ For a pull request, choose **Add a scene** in the app footer. Preview the detail
 | [Catalog](tools/catalog.mjs) | Validates individual scene files with [Zod](src/catalog/schema.ts), checks frame hashes and joins [photo credits](data-credits/) at build time. |
 | [Contributions](src/contribute/) | Uses the same scene schema in the browser to generate a file for review. |
 
-The catalog and globe are built locally. The browser requests external images directly from their hosts, which can see normal request information such as the visitor’s IP address. Expanding the map loads an embedded [OpenStreetMap](https://www.openstreetmap.org/copyright) view for the selected scene. Source links and Google Maps open third-party pages when selected.
+The globe starts with a searchable index and 12 featured guides. The [catalog builder](tools/web-catalog.mjs) groups the other guides into small files that load as you browse. Explore shows 32 results at a time and draws maps as you scroll. The browser requests external images directly from their hosts, which can see normal request information such as the visitor’s IP address. Expanding the map loads an embedded [OpenStreetMap](https://www.openstreetmap.org/copyright) view for the selected scene. Source links and Google Maps open third-party pages when selected.
 
 ## Verify a change
 

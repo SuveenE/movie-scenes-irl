@@ -1,11 +1,13 @@
+import { memo, useEffect, useRef, useState } from 'react'
 import { ArrowUpRight, Bookmark, CircleCheck } from 'lucide-react'
 import { destination, normalize, search, seriesName } from '../catalog'
-import type { Scene } from '../catalog'
+import type { Listing } from '../catalog'
 import { chartDate, chartSource, imdbRank } from '../catalog/chart'
+import { warmGuide } from '../catalog/useGuide'
 import { filterScenes } from '../catalog/filters'
 import { Collections, Finder, missingLink } from './ExploreControls'
 import { FilterBar } from './FilterBar'
-import { locationImage, Locator } from './Media'
+import { Locator } from './Media'
 import { Ease } from './Ease'
 import { BookmarkButton } from './Explore'
 import { alphabetical, cityFilms, filterParams, location, sceneLink, sceneTotal, sequence, type Filters } from './discovery'
@@ -21,15 +23,29 @@ type Props = {
   change: (patch: Partial<Filters>) => void
 }
 
-function Thumbnail({ scene }: {scene: Scene}) {
-  if (scene.sourceOnly?.location || scene.placeView?.screenPosition) return <span className="thumb"><Locator scene={scene} compact /></span>
-  const url = locationImage(scene)
+function MapThumbnail({ scene }: {scene: Listing}) {
+  const ref = useRef<HTMLSpanElement>(null)
+  const [visible, show] = useState(typeof IntersectionObserver === 'undefined')
+  useEffect(() => {
+    if (visible) return
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) show(true)
+    }, { rootMargin: '320px 0px' })
+    observer.observe(ref.current!)
+    return () => observer.disconnect()
+  }, [visible])
+  return <span ref={ref} className="thumb">{visible && <Locator scene={scene} compact />}</span>
+}
+
+function Thumbnail({ scene }: {scene: Listing}) {
+  const url = scene.thumbnail
+  if (!url) return <MapThumbnail scene={scene} />
   return <span className="thumb">
-    {url && <img key={url} loading="lazy" alt="" src={url} onError={e => { e.currentTarget.hidden = true }} />}
+    <img key={url} loading="lazy" alt="" src={url} onError={e => { e.currentTarget.hidden = true }} />
   </span>
 }
 
-function FilmTitle({ scene, ranked }: { scene: Scene; ranked: boolean }) {
+function FilmTitle({ scene, ranked }: { scene: Listing; ranked: boolean }) {
   const series = seriesName(scene)
   return <>
     {ranked && <span className="chart-rank">IMDb #{imdbRank(scene.imdb)}</span>}
@@ -37,10 +53,54 @@ function FilmTitle({ scene, ranked }: { scene: Scene; ranked: boolean }) {
   </>
 }
 
-function CityResults({ films, ranked, saved, toggleSaved, completed }: Pick<Props, 'saved' | 'toggleSaved' | 'completed'> & { films: Scene[][]; ranked: boolean }) {
-  function stop(s: Scene, lead = false) {
+type ResultsProps = Pick<Props, 'saved' | 'toggleSaved' | 'completed' | 'popular' | 'onlySaved'> & {
+  ranked: boolean
+  films?: Listing[][]
+  results: Listing[]
+}
+
+const SceneRow = memo(function SceneRow({ scene, ranked, saved, completed, popular, position, total }: {
+  scene: Listing; ranked: boolean; saved: boolean; completed: boolean; popular: boolean; position: number; total: number
+}) {
+  return <li aria-posinset={position} aria-setsize={total}>
+    <a href={sceneLink(scene)} onFocus={() => warmGuide(scene)} onPointerEnter={e => { if (e.pointerType === 'mouse') warmGuide(scene) }}>
+      <Thumbnail scene={scene} />
+      <span><FilmTitle scene={scene} ranked={ranked} /> {saved && <Bookmark size={14} fill="currentColor" aria-label="Saved" />}
+        {completed && <CircleCheck size={16} aria-label="Recreated" />}
+        {popular && <span className="pose-title">{scene.recreation?.title}</span>}
+      </span>
+      <span>{location(scene)}<Ease scene={scene} compact /></span>
+      <ArrowUpRight />
+    </a>
+  </li>
+})
+
+const pageSize = 32
+
+function Results({ films, results, ranked, saved, toggleSaved, completed, popular, onlySaved }: ResultsProps) {
+  const [limit, setLimit] = useState(pageSize)
+  const more = useRef<HTMLButtonElement>(null)
+  const list = useRef<HTMLUListElement>(null)
+  const total = films?.length ?? results.length
+
+  useEffect(() => {
+    const button = more.current
+    if (!button || typeof IntersectionObserver === 'undefined') return
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting && document.activeElement !== button) setLimit(limit + pageSize)
+    }, { rootMargin: '640px 0px' })
+    observer.observe(button)
+    return () => observer.disconnect()
+  }, [limit, total])
+
+  function loadMore() {
+    setLimit(limit + pageSize)
+    requestAnimationFrame(() => list.current?.children[limit]?.querySelector('a')?.focus())
+  }
+
+  function stop(s: Listing, lead = false) {
     return <div className="city-stop" key={s.id}>
-      <a href={sceneLink(s)} aria-label={s.film + ' at ' + s.place}>
+      <a href={sceneLink(s)} onFocus={() => warmGuide(s)} onPointerEnter={e => { if (e.pointerType === 'mouse') warmGuide(s) }} aria-label={s.film + ' at ' + s.place}>
         <Thumbnail scene={s} />
         <span>{lead ? <FilmTitle scene={s} ranked={ranked} /> : <small>{s.scene}</small>}
           {completed.has(s.id) && <CircleCheck size={16} aria-label="Recreated" />}
@@ -51,15 +111,22 @@ function CityResults({ films, ranked, saved, toggleSaved, completed }: Pick<Prop
         label={(saved.has(s.id) ? 'Unsave ' : 'Save ') + s.film + ' at ' + s.place} />
     </div>
   }
-  return <ul className="city-results">
-    {films.map(([first, ...others]) => <li key={first.id}>
-      {stop(first, true)}
-      {others.length > 0 && <details>
-        <summary>{others.length} more {others.length === 1 ? 'location' : 'locations'}</summary>
-        {others.map(s => stop(s))}
-      </details>}
-    </li>)}
-  </ul>
+  return <>
+    {films ? <ul ref={list} className="city-results">
+      {films.slice(0, limit).map(([first, ...others], index) => <li key={first.id} aria-posinset={index + 1} aria-setsize={total}>
+        {stop(first, true)}
+        {others.length > 0 && <details>
+          <summary>{others.length} more {others.length === 1 ? 'location' : 'locations'}</summary>
+          {others.map(s => stop(s))}
+        </details>}
+      </li>)}
+    </ul> :
+    <ul ref={list} className={popular || onlySaved ? 'results scene-cards' : 'results'}>
+      {results.slice(0, limit).map((s, index) => <SceneRow key={s.id} scene={s} ranked={ranked}
+        saved={saved.has(s.id)} completed={completed.has(s.id)} popular={popular} position={index + 1} total={total} />)}
+    </ul>}
+    {limit < total && <button ref={more} className="action" onClick={loadMore}>Show more results</button>}
+  </>
 }
 
 export function Index({ saved, toggleSaved, completed, onlySaved, done, popular, filters, change }: Props) {
@@ -108,20 +175,8 @@ export function Index({ saved, toggleSaved, completed, onlySaved, done, popular,
     </>}
     {popular && <p className="library-note">Each guide links to a fan example or visitor story. A higher score means an easier shot.</p>}
     {ease === 'easy' && results.length > 0 && <p>Rated 4 or 5 for ease. Check each guide for timing and access.</p>}
-    {films ? <CityResults films={films} ranked={ranked} saved={saved} toggleSaved={toggleSaved} completed={completed} /> :
-    <ul className={popular || onlySaved ? 'results scene-cards' : 'results'}>
-      {results.map(s => <li key={s.id}>
-        <a href={sceneLink(s)}>
-          <Thumbnail scene={s} />
-          <span><FilmTitle scene={s} ranked={ranked} /> {saved.has(s.id) && <Bookmark size={14} fill="currentColor" aria-label="Saved" />}
-            {completed.has(s.id) && <CircleCheck size={16} aria-label="Recreated" />}
-            {popular && <span className="pose-title">{s.recreation?.title}</span>}
-          </span>
-          <span>{location(s)}<Ease scene={s} compact /></span>
-          <ArrowUpRight />
-        </a>
-      </li>)}
-    </ul>}
+    <Results key={`${onlySaved}/${done}/${popular}/${remaining}`} films={films} results={results} ranked={ranked}
+      saved={saved} toggleSaved={toggleSaved} completed={completed} popular={popular} onlySaved={onlySaved} />
     {!results.length && <div className="empty">
       {matches.length ? <><p>No scenes match these filters.</p><button className="action" onClick={clearFilters}>Show all scenes</button></> :
         base.length ? <><p>No scenes match “{query}”.</p>{!onlySaved && !popular && <a className="check-requests" href={missingLink(filters)}>Check missing frames</a>}<button className="action" onClick={() => change({query: ''})}>Clear search</button></> :

@@ -1,17 +1,16 @@
 import { geoDistance, geoGraticule, geoOrthographic, geoPath } from 'd3-geo'
 import type { GeoProjection } from 'd3-geo'
-import type { Scene } from '../catalog'
+import type { Listing } from '../catalog'
 import land from './land.json'
 
 export type Point = [number, number]
 export type View = { lon: number; lat: number; zoom: number }
-export type Pin = { x: number; y: number; items: Scene[] }
+export type Pin = { x: number; y: number; items: Listing[] }
 
 const meridians = geoGraticule().step([20, 20])()
 const continents: GeoJSON.MultiPolygon = { type: 'MultiPolygon', coordinates: land.coordinates }
-const sphere = { type: 'Sphere' as const }
 
-export function centered(scene: Scene, zoom = 1): View {
+export function centered(scene: Listing, zoom = 1): View {
   const offset = Math.abs(scene.lat) < 58 ? 15 / zoom : 0
   return { lon: scene.lon + offset * .65, lat: scene.lat - offset * 1.4, zoom }
 }
@@ -50,15 +49,17 @@ export function zoomAt(base: View, size: number, factor: number, from?: Point, t
   return { lon, lat: Math.max(-89, Math.min(89, lat)), zoom }
 }
 
-export function cluster(places: Scene[], size: number, view: View, project: GeoProjection): Pin[] {
+export function cluster(places: Listing[], size: number, view: View, project: GeoProjection): Pin[] {
   const groups: Pin[] = []
+  const center: Point = [view.lon, view.lat]
   for (const scene of places) {
     const coords: Point = [scene.lon, scene.lat]
-    if (geoDistance(coords, [view.lon, view.lat]) >= Math.PI / 2) continue
+    if (geoDistance(coords, center) >= Math.PI / 2) continue
     const p = project(coords)
-    if (!p || p.some(n => n < 8 || n > size - 8)) continue
+    if (!p) continue
     const [x, y] = p
-    const group = groups.find(g => Math.hypot(g.x - x, g.y - y) < 44)
+    if (x < 8 || y < 8 || x > size - 8 || y > size - 8) continue
+    const group = groups.find(g => (g.x - x) ** 2 + (g.y - y) ** 2 < 44 ** 2)
     if (group) group.items.push(scene)
     else groups.push({ x, y, items: [scene] })
   }
@@ -74,20 +75,19 @@ export function renderMap(canvas: HTMLCanvasElement, size: number, project: GeoP
   ctx.setTransform(scale, 0, 0, scale, 0, 0)
   ctx.clearRect(0, 0, size, size)
   const path = geoPath(project, ctx)
-  const stroke = (shape: Parameters<typeof path>[0], color: string, width: number) => {
-    ctx.beginPath()
-    path(shape)
-    ctx.strokeStyle = color
-    ctx.lineWidth = width
-    ctx.stroke()
-  }
+  const radius = project.scale()
+  const center = size / 2
+  const rim = new Path2D()
+  rim.arc(center, center, radius, 0, 2 * Math.PI)
   ctx.save()
-  ctx.beginPath()
-  path(sphere)
   ctx.fillStyle = '#fffef9'
-  ctx.fill()
-  ctx.clip()
-  stroke(meridians, '#b7bfbe', 0.55)
+  ctx.fill(rim)
+  ctx.clip(rim)
+  ctx.beginPath()
+  path(meridians)
+  ctx.strokeStyle = '#b7bfbe'
+  ctx.lineWidth = 0.55
+  ctx.stroke()
   ctx.save()
   ctx.beginPath()
   path(continents)
@@ -96,20 +96,23 @@ export function renderMap(canvas: HTMLCanvasElement, size: number, project: GeoP
   ctx.fillRect(0, 0, size, size)
   ctx.strokeStyle = '#637e90'
   ctx.lineWidth = 0.7
-  ctx.beginPath()
+  // A separate hatch path preserves the projected coastline for the outline.
+  const hatch = new Path2D()
   const step = size < 400 ? 4 : 5
   for (let x = -size; x < size; x += step) {
-    ctx.moveTo(x, size)
-    ctx.lineTo(x + size, 0)
+    hatch.moveTo(x, size)
+    hatch.lineTo(x + size, 0)
   }
+  ctx.stroke(hatch)
+  ctx.restore()
+  ctx.strokeStyle = '#233e54'
+  ctx.lineWidth = 1.1
   ctx.stroke()
   ctx.restore()
-  stroke(continents, '#233e54', 1.1)
-  ctx.restore()
-  stroke(sphere, '#152438', 1.35)
-  if (project.scale() > size / 2) return
-  const radius = project.scale()
-  const center = size / 2
+  ctx.strokeStyle = '#152438'
+  ctx.lineWidth = 1.35
+  ctx.stroke(rim)
+  if (radius > center) return
   ctx.strokeStyle = '#657586'
   ctx.lineWidth = .75
   ctx.beginPath()
