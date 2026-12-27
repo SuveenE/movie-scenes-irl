@@ -1,0 +1,44 @@
+{
+  "id": "ala-vaikunthapurramuloo-2020",
+  "film": "Ala Vaikunthapurramuloo",
+  "year": 2020,
+  "imdb": "tt9537292",
+  "credits": {
+    "cinematography": [
+      "P. S. Vinod"
+    ],
+    "production": [
+      "Geetha Arts",
+      "Haarika & Hassine Creations"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo"
+    ]
+  },
+  "country": "France",
+  "city": "Paris",
+  "place": "Pont de Bir-Hakeim",
+  "lat": 48.855556,
+  "lon": 2.287778,
+  "scene": "Under the arch",
+  "description": "Two dancers share the opening beneath a stone arch with the Eiffel Tower behind them.",
+  "analysis": "The curve nearly touches the tower’s tip and the hanging lamp separates the two dancers.",
+  "hint": "On the public riverside path, find the opening framing the tower. Center the lamp, keep the tower to its right and place friends below on either side.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/ala-vaikunthapurramuloo#samajavaragamana-song-i",
+  "caution": "Use the pedestrian route and respect closures around the river.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Samajavaragamana_Song_-_I-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/ala-vaikunthapurramuloo#samajavaragamana-song-i",
+    "kind": "frame",
+    "credit": "Ala Vaikunthapurramuloo (2020) · Filmapia",
+    "alt": "Two dancers share the opening beneath a stone arch with the Eiffel Tower behind them."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Eiffel_View_from_Pont_de_Bir-Hakeim-e24f6b78ccd9fb790d488003dcf41d6b.jpg",
+    "source": "https://www.filmapia.com/scout/places/eiffel-view-from-pont-de-bir-hakeim",
+    "credit": "Filmapia",
+    "alt": "The Eiffel Tower and the Seine framed by a lamp and stone arch."
+  }
+}

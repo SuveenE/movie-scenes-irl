@@ -1,0 +1,44 @@
+{
+  "id": "dhadak-2018",
+  "film": "Dhadak",
+  "year": 2018,
+  "imdb": "tt7638344",
+  "credits": {
+    "cinematography": [
+      "Vishnu Rao"
+    ],
+    "production": [
+      "Zee Studios",
+      "Dharma Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dhadak"
+    ]
+  },
+  "country": "India",
+  "city": "Abhaneri",
+  "place": "Chand Baori",
+  "lat": 27.0073,
+  "lon": 76.6065,
+  "scene": "A song for Parthavi",
+  "description": "Madhukar turns in profile with the carved gallery of the stepwell behind him.",
+  "analysis": "The profile overlaps one dark arch while the others continue past the face.",
+  "hint": "From the upper visitor area, face the arches across the well. Frame a friend in profile on the left and zoom to bring the gallery up to eye level.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/dhadak#madhukar-singing-for-parthavi",
+  "caution": "Stay on the public side of the barrier.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Madhukar_singing_for_Parthavi-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/dhadak#madhukar-singing-for-parthavi",
+    "kind": "frame",
+    "credit": "Dhadak (2018) · Filmapia",
+    "alt": "Madhukar turns in profile with the carved gallery of the stepwell behind him."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Chand_Baori-74dfe834f85c1705fce1f3f2bf8d0a08.jpg",
+    "source": "https://www.filmapia.com/scout/places/chand-baori",
+    "credit": "Filmapia",
+    "alt": "Hundreds of stone steps surround the well beneath the gallery."
+  }
+}

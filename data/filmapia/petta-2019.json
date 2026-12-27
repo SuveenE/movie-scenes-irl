@@ -1,0 +1,43 @@
+{
+  "id": "petta-2019",
+  "film": "Petta",
+  "year": 2019,
+  "imdb": "tt8959820",
+  "credits": {
+    "cinematography": [
+      "Tirru"
+    ],
+    "production": [
+      "Sun Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Petta_(film)"
+    ]
+  },
+  "country": "India",
+  "city": "Lucknow",
+  "place": "Bara Imambara",
+  "lat": 26.869167,
+  "lon": 80.912778,
+  "scene": "Above the complex",
+  "description": "A wide elevated view takes in the walls, gardens and city beyond.",
+  "analysis": "The long wall runs across the frame at an angle and divides the formal garden from the city blocks.",
+  "hint": "From an authorized upper visitor viewpoint, aim diagonally across the garden. Keep the city in the top third and a line of pale stone in the foreground.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/petta#lucknow-city-1",
+  "caution": "Check access and visitor rules. Stay behind barriers and respect prayer areas.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Lucknow_City_1-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/petta#lucknow-city-1",
+    "kind": "frame",
+    "credit": "Petta (2019) · Filmapia",
+    "alt": "A wide elevated view takes in the walls, gardens and city beyond."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Bara_Imambara-de169e860e1cc3569f2d058ca93de961.jpg",
+    "source": "https://www.filmapia.com/scout/places/bara-imambara",
+    "credit": "Filmapia",
+    "alt": "Two minarets rise over the garden and paved court."
+  }
+}

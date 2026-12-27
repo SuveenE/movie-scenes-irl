@@ -1,0 +1,43 @@
+{
+  "id": "ghajini-2005",
+  "film": "Ghajini",
+  "year": 2005,
+  "imdb": "tt0449951",
+  "credits": {
+    "cinematography": [
+      "R. D. Rajasekhar"
+    ],
+    "production": [
+      "Sri Saravanaa Creations"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghajini_(2005_film)"
+    ]
+  },
+  "country": "Switzerland",
+  "city": "Gruyères",
+  "place": "Gruyères Castle",
+  "lat": 46.584818,
+  "lon": 7.083988,
+  "scene": "On the way to the gate",
+  "description": "A couple in blue and white dances on the approach to the castle.",
+  "analysis": "Both sides of the walkway lead to the gateway in the gap between the dancers.",
+  "hint": "Face the entrance from the approach. Put a friend near each edge and aim slightly up from waist height to keep the gate visible between them.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/ghajini-tamil#suttum-vizhi-song-i",
+  "caution": "Check visitor rules and keep the narrow crossing clear.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Suttum_Vizhi_Song_-_I-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/ghajini-tamil#suttum-vizhi-song-i",
+    "kind": "frame",
+    "credit": "Ghajini (2005) · Filmapia",
+    "alt": "A couple in blue and white dances on the approach to the castle."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/The_Castle_of_Gruyeres-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/the-castle-of-gruyeres",
+    "credit": "Filmapia",
+    "alt": "A path between the village buildings and the wall below the castle."
+  }
+}

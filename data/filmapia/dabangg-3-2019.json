@@ -1,0 +1,45 @@
+{
+  "id": "dabangg-3-2019",
+  "film": "Dabangg 3",
+  "year": 2019,
+  "imdb": "tt7059844",
+  "credits": {
+    "cinematography": [
+      "Mahesh Limaye"
+    ],
+    "production": [
+      "Salman Khan Films",
+      "Arbaaz Khan Production",
+      "Saffron Broadcast & Media Limited"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dabangg_3"
+    ]
+  },
+  "country": "India",
+  "city": "Amer",
+  "place": "Panna Meena ka Kund",
+  "lat": 26.991167,
+  "lon": 75.851222,
+  "scene": "Dancers at the stepwell",
+  "description": "Brightly dressed figures form a line along the edge of the geometric stepwell.",
+  "analysis": "The bright costumes trace a horizontal line across the stairways, interrupting the repeating zigzags.",
+  "hint": "From the upper visitor area, aim diagonally across the well and keep a small pavilion at the left edge. Add a friend in bright pink beside you on the upper level.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/dabangg-3#yu-karke-song-ii",
+  "caution": "Remain behind barriers. Avoid the stairs descending into the well.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Yu_Karke_Song_-_II-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/dabangg-3#yu-karke-song-ii",
+    "kind": "frame",
+    "credit": "Dabangg 3 (2019) · Filmapia",
+    "alt": "Brightly dressed figures form a line along the edge of the geometric stepwell."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Panna_Meena_Ka_Kund-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/panna-meena-ka-kund",
+    "credit": "Filmapia",
+    "alt": "Diagonal stairs meet around a deep rectangular pool."
+  }
+}

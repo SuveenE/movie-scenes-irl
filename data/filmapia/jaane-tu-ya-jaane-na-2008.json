@@ -1,0 +1,44 @@
+{
+  "id": "jaane-tu-ya-jaane-na-2008",
+  "film": "Jaane Tu... Ya Jaane Na",
+  "year": 2008,
+  "imdb": "tt0473367",
+  "credits": {
+    "cinematography": [
+      "Manoj Lobo"
+    ],
+    "production": [
+      "Aamir Khan Productions",
+      "PVR Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jaane_Tu..._Ya_Jaane_Na"
+    ]
+  },
+  "country": "India",
+  "city": "Mumbai",
+  "place": "Bandra Fort",
+  "lat": 19.04177,
+  "lon": 72.81858,
+  "scene": "Friends at the fort",
+  "description": "A girl sits with her knees drawn up while a friend approaches from behind.",
+  "analysis": "A long diagonal wall points to the girl’s face. The second figure is much smaller in the distance.",
+  "hint": "From a level public terrace, seat a friend safely in the right foreground with arms around their knees. Place a second friend farther back on the left, below the wall.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/jaane-tuya-jaane-na#friends-hangout-i",
+  "caution": "Check access and avoid sitting on edges or historic masonry.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Friends_hangout_-_I-ceb50a768738750fa652dd7642c81004.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/jaane-tuya-jaane-na#friends-hangout-i",
+    "kind": "frame",
+    "credit": "Jaane Tu... Ya Jaane Na (2008) · Filmapia",
+    "alt": "A girl sits with her knees drawn up while a friend approaches from behind."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Bandra_Fort-d41d8cd98f00b204e9800998ecf8427e_dWEX18c.jpg",
+    "source": "https://www.filmapia.com/scout/places/bandra-fort",
+    "credit": "Filmapia",
+    "alt": "Sunlight falls on the paved terrace and arched wall at Bandra Fort."
+  }
+}

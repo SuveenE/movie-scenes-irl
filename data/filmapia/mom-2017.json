@@ -1,0 +1,46 @@
+{
+  "id": "mom-2017",
+  "film": "Mom",
+  "year": 2017,
+  "imdb": "tt5690142",
+  "credits": {
+    "cinematography": [
+      "Anay Goswamy"
+    ],
+    "production": [
+      "Zee Studios",
+      "MAD Films",
+      "Third Eye Pictures",
+      "BSK Film Network"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mom_(film)"
+    ]
+  },
+  "country": "Georgia",
+  "city": "Mestia",
+  "place": "Mestia, Upper Svaneti",
+  "lat": 43.045556,
+  "lon": 42.729722,
+  "scene": "A family journey",
+  "description": "Trees and snow peaks frame a quiet reflective pool during O Sona Tere Liye.",
+  "analysis": "The bright summit appears twice in the still water and forms a line down the middle.",
+  "hint": "From a public path in the valley, frame a snow peak between two dark groups of trees. Use a calm stretch of water in the foreground if available.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/mom#o-sona-tere-liye-song",
+  "caution": "The pin marks Mestia. The precise pool is unconfirmed. Stay on signed mountain paths.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/O_Sona_Tere_Liye_song-99c507c18f352fb0f455baf5e1ad62b7.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/mom#o-sona-tere-liye-song",
+    "kind": "frame",
+    "credit": "Mom (2017) · Filmapia",
+    "alt": "Trees and snow peaks frame a quiet reflective pool during O Sona Tere Liye."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Mestia-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/mestia",
+    "credit": "Filmapia",
+    "alt": "Mountain slopes and buildings along the river in Mestia."
+  }
+}

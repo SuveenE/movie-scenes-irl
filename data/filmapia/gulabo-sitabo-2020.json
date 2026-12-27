@@ -1,0 +1,44 @@
+{
+  "id": "gulabo-sitabo-2020",
+  "film": "Gulabo Sitabo",
+  "year": 2020,
+  "imdb": "tt10333912",
+  "credits": {
+    "cinematography": [
+      "Avik Mukhopadhyay"
+    ],
+    "production": [
+      "Rising Sun Films",
+      "Kino Works"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gulabo_Sitabo"
+    ]
+  },
+  "country": "India",
+  "city": "Lucknow",
+  "place": "Rumi Darwaza",
+  "lat": 26.860556,
+  "lon": 80.915833,
+  "scene": "At the gateway",
+  "description": "A seated man in pale clothing fills the left edge beneath the great arch.",
+  "analysis": "Placing the arch behind the smaller figure makes the seated man seem even closer.",
+  "hint": "From a safe pedestrian viewpoint, keep the arch in the center. Position a friend in a light scarf close at the left edge and a second friend several steps behind.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/gulabo-sitabo#the-rift",
+  "caution": "Keep off the road and leave the gate approach open.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Rift-d41d8cd98f00b204e9800998ecf8427e_h1n13QO.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/gulabo-sitabo#the-rift",
+    "kind": "frame",
+    "credit": "Gulabo Sitabo (2020) · Filmapia",
+    "alt": "A seated man in pale clothing fills the left edge beneath the great arch."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Rumi_Darwaza-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/rumi-darwaza",
+    "credit": "Filmapia",
+    "alt": "An elevated view of the central arch of Rumi Darwaza."
+  }
+}

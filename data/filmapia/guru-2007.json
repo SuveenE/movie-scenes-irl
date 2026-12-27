@@ -1,0 +1,43 @@
+{
+  "id": "guru-2007",
+  "film": "Guru",
+  "year": 2007,
+  "imdb": "tt0499375",
+  "credits": {
+    "cinematography": [
+      "Rajiv Menon"
+    ],
+    "production": [
+      "Madras Talkies"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guru_(2007_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Madurai",
+  "place": "Thirumalai Nayakkar Palace",
+  "lat": 9.9148,
+  "lon": 78.1243,
+  "scene": "Tere Bina beneath the arches",
+  "description": "A couple turns towards each other beneath a row of scalloped arches.",
+  "analysis": "The arch above the couple repeats in smaller openings to the side, revealing the depth of the hall.",
+  "hint": "From an open visitor bay, put two friends below the central arch. Tilt slightly up and include the next two columns to one side.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/guru#tere-bina-song",
+  "caution": "Check palace admission and camera rules.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Tere_bina_song-b6f43adf2b98551f66b4d336ec7a8330.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/guru#tere-bina-song",
+    "kind": "frame",
+    "credit": "Guru (2007) · Filmapia",
+    "alt": "A couple turns towards each other beneath a row of scalloped arches."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Thirumalai_Nayak_Palace-1be8ab1615cea2dd1797ea037840ac7d.jpg",
+    "source": "https://www.filmapia.com/scout/places/thirumalai-nayak-palace",
+    "credit": "Filmapia",
+    "alt": "Daylight fills the yellow arcade and tall palace columns."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "guide-1965",
+  "film": "Guide",
+  "year": 1965,
+  "imdb": "tt0059246",
+  "credits": {
+    "cinematography": [
+      "Fali Mistry"
+    ],
+    "production": [
+      "Navketan Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guide_(film)"
+    ]
+  },
+  "country": "India",
+  "city": "Chittorgarh",
+  "place": "Vijaya Stambha",
+  "lat": 24.88787,
+  "lon": 74.645157,
+  "scene": "Aaj Phir Jeene Ki Tamanna Hai",
+  "description": "Rosie looks towards the tower from beside a carved stone building.",
+  "analysis": "The broad wall on the right nearly encloses the slender tower on the left. The figure stands in the gap.",
+  "hint": "From a permitted courtyard path, put the tower left of center and a nearer wall on the right. Have a friend in pale blue turn towards the tower.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/guide#aaj-phir-jeene-ki-tamanna-hai-song-ii",
+  "caution": "Check fort admission and stay clear of fragile stonework.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Aaj_phir_jeene_ki_tamanna_hai_song_-_II-b5116e963b3494b3517aa03890b82515.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/guide#aaj-phir-jeene-ki-tamanna-hai-song-ii",
+    "kind": "frame",
+    "credit": "Guide (1965) · Filmapia",
+    "alt": "Rosie looks towards the tower from beside a carved stone building."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Vijay_Stamb-7bd3c88ade104b1a648de4b571208d60.jpg",
+    "source": "https://www.filmapia.com/scout/places/vijay-stamb",
+    "credit": "Filmapia",
+    "alt": "The tower rises beyond ruins against a blue sky."
+  }
+}

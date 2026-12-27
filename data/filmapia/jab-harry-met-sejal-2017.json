@@ -1,0 +1,43 @@
+{
+  "id": "jab-harry-met-sejal-2017",
+  "film": "Jab Harry Met Sejal",
+  "year": 2017,
+  "imdb": "tt5997666",
+  "credits": {
+    "cinematography": [
+      "K. U. Mohanan"
+    ],
+    "production": [
+      "Red Chillies Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jab_Harry_Met_Sejal"
+    ]
+  },
+  "country": "Italy",
+  "city": "Rome",
+  "place": "Colosseum",
+  "lat": 41.8903,
+  "lon": 12.4922,
+  "scene": "The Colosseum at dusk",
+  "description": "A wide evening view shows lit arches beyond the street.",
+  "analysis": "Blue light above the stone makes the warm points of light under the arches more visible.",
+  "hint": "After sunset, face the long side of the amphitheater from a public footway. Keep the skyline low and frame a strip of the street below the arches.",
+  "ease": 5,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/jab-harry-met-sejal#harry-the-guide-ii",
+  "caution": "Take the picture from the pedestrian side of the barriers.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Harry_the_Guide_-_II-3378d74ce6a4d3a17060fe1537596659.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/jab-harry-met-sejal#harry-the-guide-ii",
+    "kind": "frame",
+    "credit": "Jab Harry Met Sejal (2017) · Filmapia",
+    "alt": "A wide evening view shows lit arches beyond the street."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/The_Colosseum-b1ea83ec7ef7ee297384c4c622b01af0.jpg",
+    "source": "https://www.filmapia.com/scout/places/the-colosseum",
+    "credit": "Filmapia",
+    "alt": "The outer wall curves away into a lower section of exposed arches."
+  }
+}

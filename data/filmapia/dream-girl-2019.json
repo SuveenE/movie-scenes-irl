@@ -1,0 +1,44 @@
+{
+  "id": "dream-girl-2019",
+  "film": "Dream Girl",
+  "year": 2019,
+  "imdb": "tt9248940",
+  "credits": {
+    "cinematography": [
+      "Aseem Mishra"
+    ],
+    "production": [
+      "Balaji Motion Pictures",
+      "ALT Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dream_Girl_(2019_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Govardhan",
+  "place": "Kusum Sarovar",
+  "lat": 27.512183,
+  "lon": 77.477669,
+  "scene": "On the water at Kusum Sarovar",
+  "description": "A couple stands on a bright platform with the domed pavilions reflected behind them.",
+  "analysis": "The red outline around the pair breaks up the nearly perfect reflection of the buildings.",
+  "hint": "Use a dry public landing opposite the pavilions. Place two friends in bright colors on the near bank, centered beneath a dome, and let the water fill the lower half.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/dream-girl-2019#ik-mulaqaat-song-iv",
+  "caution": "Respect worshippers. Use the bank instead of attempting the floating platform.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Ik_Mulaqaat_Song_-_IV-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/dream-girl-2019#ik-mulaqaat-song-iv",
+    "kind": "frame",
+    "credit": "Dream Girl (2019) · Filmapia",
+    "alt": "A couple stands on a bright platform with the domed pavilions reflected behind them."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Kusum_Sarovar-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/kusum-sarovar",
+    "credit": "Filmapia",
+    "alt": "Stone steps and domes across the water at Kusum Sarovar."
+  }
+}

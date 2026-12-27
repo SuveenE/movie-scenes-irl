@@ -1,0 +1,43 @@
+{
+  "id": "hum-dil-de-chuke-sanam-1999",
+  "film": "Hum Dil De Chuke Sanam",
+  "year": 1999,
+  "imdb": "tt0150992",
+  "credits": {
+    "cinematography": [
+      "Anil Mehta"
+    ],
+    "production": [
+      "Bhansali Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hum_Dil_De_Chuke_Sanam"
+    ]
+  },
+  "country": "Hungary",
+  "city": "Budapest",
+  "place": "Széchenyi Chain Bridge",
+  "lat": 47.498889,
+  "lon": 19.043611,
+  "scene": "Two figures by the Danube",
+  "description": "Two people in white stand looking away from each other below the lights of the bridge.",
+  "analysis": "The lights form a long shallow curve above both heads. Their pale clothes remain visible against the black water.",
+  "hint": "At blue hour, use a public riverside promenade facing the bridge. Leave a wide gap between two friends and put the illuminated tower over the right shoulder of the farther one.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/hum-dil-de-chuke-sanam#bridge-in-italy",
+  "caution": "Keep away from traffic and the water’s edge.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Bridge_in_Italy-81c69e8aae8fdfd054e2e8b241306e10.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/hum-dil-de-chuke-sanam#bridge-in-italy",
+    "kind": "frame",
+    "credit": "Hum Dil De Chuke Sanam (1999) · Filmapia",
+    "alt": "Two people in white stand looking away from each other below the lights of the bridge."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Budapest-82c9281cc3dd45437e9c064928da7752.jpg",
+    "source": "https://www.filmapia.com/scout/places/budapest-chain-bridge",
+    "credit": "Filmapia",
+    "alt": "The Chain Bridge and its great stone towers seen from above."
+  }
+}

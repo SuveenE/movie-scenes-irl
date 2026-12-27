@@ -1,0 +1,45 @@
+{
+  "id": "black-friday-2004",
+  "film": "Black Friday",
+  "year": 2004,
+  "imdb": "tt0400234",
+  "credits": {
+    "cinematography": [
+      "Natarajan Subramaniam"
+    ],
+    "production": [
+      "Mid Day Multimedia Limited",
+      "Big Bang Pictures",
+      "Mirror Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Black_Friday_(2004_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Kolkata",
+  "place": "Howrah Bridge",
+  "lat": 22.5851,
+  "lon": 88.3469,
+  "scene": "Beside the Hooghly",
+  "description": "A man in profile turns with the steel bridge running behind his shoulders.",
+  "analysis": "The horizontal truss cuts the pale sky into two bands. The head clears the upper band.",
+  "hint": "From a permitted riverbank view, put your friend just left of center. Hold the phone low so the top of the bridge falls below their chin.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/black-friday#baasha-khan-at-kolkata-i",
+  "caution": "Respect local photography restrictions. Use a public riverbank away from the bridge roadway.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Baasha_Khan_at_Kolkata_-_I-a4a007139816d9dfc2cee35691e1956e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/black-friday#baasha-khan-at-kolkata-i",
+    "kind": "frame",
+    "credit": "Black Friday (2004) · Filmapia",
+    "alt": "A man in profile turns with the steel bridge running behind his shoulders."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Howrah_Bridge-2c78e1285c7d372a362dcdad2a6a305f.jpg",
+    "source": "https://www.filmapia.com/scout/places/howrah-bridge",
+    "credit": "Filmapia",
+    "alt": "The long steel span seen from across the river."
+  }
+}

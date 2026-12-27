@@ -1,0 +1,46 @@
+{
+  "id": "singh-is-kinng-2008",
+  "film": "Singh is Kinng",
+  "year": 2008,
+  "imdb": "tt1146325",
+  "credits": {
+    "cinematography": [
+      "Sanjay F. Gupta",
+      "Ben Nott"
+    ],
+    "production": [
+      "Adlabs Films",
+      "Hari Om Entertainment",
+      "Blockbuster Movie Entertainers"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Singh_Is_Kinng"
+    ]
+  },
+  "country": "Egypt",
+  "city": "Giza",
+  "place": "Great Sphinx of Giza",
+  "lat": 29.97526,
+  "lon": 31.13758,
+  "scene": "Teri Ore before the Sphinx",
+  "description": "Two dancers in front of the Sphinx extend an arm towards a pyramid.",
+  "analysis": "A sweep of pink fabric separates the pair from the warm stone. An outstretched hand almost touches the pyramid’s tip.",
+  "hint": "From a permitted viewpoint, frame two friends between the Sphinx’s profile and a pyramid. Ask one to extend an arm over the sloping edge.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/singh-is-kinng#teri-ore-song-ii",
+  "caution": "Check site admission and remain within the visitor route.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Teri_Ore_song_-_II-fce9375c0b47b54e8ed04e367b5a64d0.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/singh-is-kinng#teri-ore-song-ii",
+    "kind": "frame",
+    "credit": "Singh is Kinng (2008) · Filmapia",
+    "alt": "Two dancers in front of the Sphinx extend an arm towards a pyramid."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/The_Great_Sphinx_of_Giza-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/the-great-sphinx-of-giza",
+    "credit": "Filmapia",
+    "alt": "The Sphinx seen from the front with pyramids beyond."
+  }
+}

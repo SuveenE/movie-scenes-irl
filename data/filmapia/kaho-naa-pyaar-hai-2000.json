@@ -1,0 +1,43 @@
+{
+  "id": "kaho-naa-pyaar-hai-2000",
+  "film": "Kaho Naa... Pyaar Hai",
+  "year": 2000,
+  "imdb": "tt0234000",
+  "credits": {
+    "cinematography": [
+      "Kabir Lal"
+    ],
+    "production": [
+      "Filmkraft Productions Pvt. Ltd."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kaho_Naa..._Pyaar_Hai"
+    ]
+  },
+  "country": "New Zealand",
+  "city": "Queenstown",
+  "place": "Lake Wakatipu",
+  "lat": -45.05,
+  "lon": 168.5,
+  "scene": "Above Queenstown",
+  "description": "Raj drives past a sweeping view of the town and Lake Wakatipu.",
+  "analysis": "The low dark car takes up a slim band at the bottom. The curve of the peninsula echoes its roof.",
+  "hint": "From a designated overlook above town, put the wooded peninsula in the upper middle and leave a narrow foreground strip for a friend in profile.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/kaho-naa-pyaar-hai#raj-driving-to-sonias-house",
+  "caution": "The pin marks the lake. The specific road is uncertain. Use a lookout rather than a vehicle lane.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Raj_driving_to_Sonias_house-a94a5ae4d91b6075d3d2a4b154c4d4e9.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/kaho-naa-pyaar-hai#raj-driving-to-sonias-house",
+    "kind": "frame",
+    "credit": "Kaho Naa... Pyaar Hai (2000) · Filmapia",
+    "alt": "Raj drives past a sweeping view of the town and Lake Wakatipu."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Lake_Wakatipu-24d6fc49cfbbd20bbdee4e113e7461c5.jpg",
+    "source": "https://www.filmapia.com/scout/places/lake-wakatipu",
+    "credit": "Filmapia",
+    "alt": "The lake wraps around the wooded peninsula beyond Queenstown."
+  }
+}

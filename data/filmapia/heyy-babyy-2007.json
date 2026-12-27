@@ -1,0 +1,42 @@
+{
+  "id": "heyy-babyy-2007",
+  "film": "Heyy Babyy",
+  "year": 2007,
+  "imdb": "tt0806088",
+  "credits": {
+    "cinematography": [
+      "Himman Dhamija"
+    ],
+    "production": [
+      "Nadiadwala Grandson Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heyy_Babyy"
+    ]
+  },
+  "country": "Australia",
+  "city": "Sydney",
+  "place": "Sydney Opera House",
+  "lat": -33.85681,
+  "lon": 151.21514,
+  "scene": "A red shirt on the harbor",
+  "description": "A smiling man in red fills the foreground with the Opera House sails over one shoulder.",
+  "analysis": "The bright red shirt contrasts with the cool white curves and uninterrupted sky.",
+  "hint": "From a public waterside path around Circular Quay, put a friend in a red top in the left half of a close portrait. Shift sideways until the sails are clear behind them.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/heyy-babyy#meri-duniya-tuhi-re-song-i",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Meri_Duniya_Tuhi_Re__song_-_I-0eca52f480db7913c3bd89cccf06fb24.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/heyy-babyy#meri-duniya-tuhi-re-song-i",
+    "kind": "frame",
+    "credit": "Heyy Babyy (2007) · Filmapia",
+    "alt": "A smiling man in red fills the foreground with the Opera House sails over one shoulder."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Sydney_Opera_House-5334c2cc5778494d841665e3cc91c645.jpg",
+    "source": "https://www.filmapia.com/scout/places/sydney-opera-house",
+    "credit": "Filmapia",
+    "alt": "The white shells rise above the harbor with buildings behind."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "bhaag-milkha-bhaag-2013",
+  "film": "Bhaag Milkha Bhaag",
+  "year": 2013,
+  "imdb": "tt2356180",
+  "credits": {
+    "cinematography": [
+      "Binod Pradhan"
+    ],
+    "production": [
+      "Rakeysh Omprakash Mehra Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bhaag_Milkha_Bhaag"
+    ]
+  },
+  "country": "Australia",
+  "city": "Melbourne",
+  "place": "Melbourne Cricket Ground",
+  "lat": -37.82,
+  "lon": 144.983333,
+  "scene": "Milkha looks back",
+  "description": "Milkha turns against a bank of packed stadium seats.",
+  "analysis": "The runner’s dark shirt separates him from the multicolored stands. A single bright strip of sky caps the crowd.",
+  "hint": "From an authorized seat, position a friend in a dark top between the phone and the opposite stand. Frame from the waist up as they look over one shoulder.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/bhaag-milkha-bhaag#losing-at-the-olympics",
+  "caution": "Check event tickets and photo rules. Stay in visitor areas.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Losing_at_the_Olympics-b2de491a18d89e8accdb225020460a13.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/bhaag-milkha-bhaag#losing-at-the-olympics",
+    "kind": "frame",
+    "credit": "Bhaag Milkha Bhaag (2013) · Filmapia",
+    "alt": "Milkha turns against a bank of packed stadium seats."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Melbourne_Cricket_Ground_MCG-e89da5890b8a30f3b0c1158260be8c49.jpg",
+    "source": "https://www.filmapia.com/scout/places/melbourne-cricket-ground-mcg",
+    "credit": "Filmapia",
+    "alt": "The seating tiers and bright playing surface of the Melbourne Cricket Ground.",
+    "note": "The photo shows the stadium in its cricket configuration."
+  }
+}

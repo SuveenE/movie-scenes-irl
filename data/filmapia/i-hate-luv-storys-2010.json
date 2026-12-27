@@ -1,0 +1,43 @@
+{
+  "id": "i-hate-luv-storys-2010",
+  "film": "I Hate Luv Storys",
+  "year": 2010,
+  "imdb": "tt1667838",
+  "credits": {
+    "cinematography": [
+      "Ayananka Bose"
+    ],
+    "production": [
+      "UTV Motion Pictures",
+      "Dharma Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/I_Hate_Luv_Storys"
+    ]
+  },
+  "country": "New Zealand",
+  "city": "Queenstown",
+  "place": "Queenstown Waterfront",
+  "lat": -45.031111,
+  "lon": 168.6625,
+  "scene": "Sadka on the lakefront",
+  "description": "A figure stands by the bright water with mountains towering behind.",
+  "analysis": "The horizon lies low enough to let the green hillside fill most of the background.",
+  "hint": "Walk the public lakefront until the town falls to one side. Put a friend in pale clothing near the right third and frame the full height of the hill.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/i-hate-luv-storys#sadka-kiya-song-iii",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Sadka_Kiya_song_-_III-00117ed574f7fab034e8de5895eea97a.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/i-hate-luv-storys#sadka-kiya-song-iii",
+    "kind": "frame",
+    "credit": "I Hate Luv Storys (2010) · Filmapia",
+    "alt": "A figure stands by the bright water with mountains towering behind."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Queenstown_Waterfront-e38ba7941f1aff375e9af6e58e1206f4.jpg",
+    "source": "https://www.filmapia.com/scout/places/queenstown-waterfront",
+    "credit": "Filmapia",
+    "alt": "The wharf and waterfront buildings below wooded slopes."
+  }
+}

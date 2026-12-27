@@ -1,0 +1,43 @@
+{
+  "id": "kabhi-haan-kabhi-naa-1994",
+  "film": "Kabhi Haan Kabhi Naa",
+  "year": 1994,
+  "imdb": "tt0110222",
+  "credits": {
+    "cinematography": [
+      "Virendra Saini"
+    ],
+    "production": [
+      "Vikram Mehrotra"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kabhi_Haan_Kabhi_Naa"
+    ]
+  },
+  "country": "India",
+  "city": "Candolim",
+  "place": "Fort Aguada",
+  "lat": 15.488,
+  "lon": 73.763,
+  "scene": "On the coast at dusk",
+  "description": "A car passes beside the dark silhouette of the headland.",
+  "analysis": "A small bright vehicle interrupts a dark horizontal strip. The headland stands out against the last light.",
+  "hint": "From a permitted shore viewpoint, line up the fort wall against a pale sky. Use a wide frame and keep the profile of the headland low.",
+  "ease": 4,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/kabhi-haan-kabhi-naa#anthony-drives-to-sunil-on-the-beach",
+  "caution": "Check public hours and stay on paths away from roads and drops.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Anthony_drives_to_Sunil_on_the_beach_-1938bc19ed3d39d02d071a0d4d3305fd.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/kabhi-haan-kabhi-naa#anthony-drives-to-sunil-on-the-beach",
+    "kind": "frame",
+    "credit": "Kabhi Haan Kabhi Naa (1994) · Filmapia",
+    "alt": "A car passes beside the dark silhouette of the headland."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Fort_Aguada-6a5a41e61f3b4f4614d45f3cb284b62d.jpg",
+    "source": "https://www.filmapia.com/scout/places/fort-aguada",
+    "credit": "Filmapia",
+    "alt": "The squat white lighthouse behind the fort walls."
+  }
+}

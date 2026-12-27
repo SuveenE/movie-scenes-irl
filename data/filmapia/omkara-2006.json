@@ -1,0 +1,44 @@
+{
+  "id": "omkara-2006",
+  "film": "Omkara",
+  "year": 2006,
+  "imdb": "tt0488414",
+  "credits": {
+    "cinematography": [
+      "Tassaduq Hussain"
+    ],
+    "production": [
+      "Shemaroo Films",
+      "Big Screen Entertainments"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Omkara_(2006_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Wai",
+  "place": "Dhom Dam",
+  "lat": 17.981499,
+  "lon": 73.795445,
+  "scene": "Between the hills and water",
+  "description": "A high, wide view follows the length of a dam beneath reddish slopes.",
+  "analysis": "The long narrow structure divides the brown hillside from a small band of water.",
+  "hint": "Where views are allowed from a public lakeshore path, take a wide landscape with the shore low in the frame. Use the slope behind it as a broad block of color.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/omkara#raju-jumps-from-a-dam",
+  "caution": "Avoid restricted infrastructure and observe any photo bans. Use a public view of the hills if necessary.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Raju_jumps_from_a_dam-7be3bf612a78188d63394872fde26395.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/omkara#raju-jumps-from-a-dam",
+    "kind": "frame",
+    "credit": "Omkara (2006) · Filmapia",
+    "alt": "A high, wide view follows the length of a dam beneath reddish slopes."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Dhom_Dam-46341c58b79fcd1bf19e0b84afb5779d.jpg",
+    "source": "https://www.filmapia.com/scout/places/dhom-dam",
+    "credit": "Filmapia",
+    "alt": "The dam seen across the water with distant hills."
+  }
+}

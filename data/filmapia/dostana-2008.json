@@ -1,0 +1,43 @@
+{
+  "id": "dostana-2008",
+  "film": "Dostana",
+  "year": 2008,
+  "imdb": "tt1185420",
+  "credits": {
+    "cinematography": [
+      "Ayananka Bose"
+    ],
+    "production": [
+      "Dharma Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dostana_(2008_film)"
+    ]
+  },
+  "country": "United States",
+  "city": "Miami",
+  "place": "Vizcaya Museum and Gardens",
+  "lat": 25.743611,
+  "lon": -80.210278,
+  "scene": "Dancing by the villa",
+  "description": "Three men dance below the broad steps of the waterfront villa.",
+  "analysis": "The flanking towers hold the three dancers inside a symmetrical frame.",
+  "hint": "From a permitted garden path, center the stairs and stagger three friends in a wide line. Leave room above their heads for the villa’s roofline.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/dostana#love-story-in-venice",
+  "caution": "Check garden admission and posed photography rules.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Love_story_in_Venice-913752e95efecf7e1cf9686133688a7e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/dostana#love-story-in-venice",
+    "kind": "frame",
+    "credit": "Dostana (2008) · Filmapia",
+    "alt": "Three men dance below the broad steps of the waterfront villa."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Vizcaya_Museum_and_Gardens-cb4f1dd97e28c9a7f1a82857e0c8ca20.jpg",
+    "source": "https://www.filmapia.com/scout/places/vizcaya-museum-and-gardens",
+    "credit": "Filmapia",
+    "alt": "A light-colored façade with square towers overlooking the gardens."
+  }
+}

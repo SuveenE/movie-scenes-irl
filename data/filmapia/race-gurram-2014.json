@@ -1,0 +1,43 @@
+{
+  "id": "race-gurram-2014",
+  "film": "Race Gurram",
+  "year": 2014,
+  "imdb": "tt3142764",
+  "credits": {
+    "cinematography": [
+      "Manoj Paramahamsa"
+    ],
+    "production": [
+      "Sri Lakshmi Narasimha Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Race_Gurram"
+    ]
+  },
+  "country": "Italy",
+  "city": "Milan",
+  "place": "Galleria Vittorio Emanuele II",
+  "lat": 45.465556,
+  "lon": 9.19,
+  "scene": "Sweety on the mosaic",
+  "description": "Two dancers face each other on the round mosaic beneath the glass arcade.",
+  "analysis": "The circular floor pattern and the roof ribs draw attention to the space between the dancers.",
+  "hint": "From the edge of the central crossing, put two friends on the far side of the mosaic. Center the distant arch and include the floor beneath them.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/race-gurram#sweety-song-i",
+  "caution": "Use a quiet moment and give shoppers priority.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Sweety_song_-_I-1c98c33ebe873cc053b825ddbf3187c2.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/race-gurram#sweety-song-i",
+    "kind": "frame",
+    "credit": "Race Gurram (2014) · Filmapia",
+    "alt": "Two dancers face each other on the round mosaic beneath the glass arcade."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Galleria_Vittorio_Emanuele_II-d5ae366a7076326939ca46546f7d45bb.jpg",
+    "source": "https://www.filmapia.com/scout/places/galleria-vittorio-emanuele-ii",
+    "credit": "Filmapia",
+    "alt": "The glazed dome and four vaulted passages seen from below."
+  }
+}

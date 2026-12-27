@@ -1,0 +1,44 @@
+{
+  "id": "chennai-express-2013",
+  "film": "Chennai Express",
+  "year": 2013,
+  "imdb": "tt2112124",
+  "credits": {
+    "cinematography": [
+      "Dudley"
+    ],
+    "production": [
+      "UTV Motion Pictures",
+      "Red Chillies Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chennai_Express"
+    ]
+  },
+  "country": "India",
+  "city": "Vattamalai",
+  "place": "Vattamalai Murugan Temple",
+  "lat": 10.98,
+  "lon": 77.53,
+  "scene": "A moment of prayer",
+  "description": "Meena bows her head beside a carved pillar with her hands together.",
+  "analysis": "The light floor and columns almost merge with the white sari. The gold border pulls attention back towards her hands.",
+  "hint": "Use a permitted area with pale columns. Keep a friend on the right and leave space to show the length of the walkway on the left.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/chennai-express#where-is-the-temple-meenamma-ii",
+  "caution": "Ask before photographing and respect worshippers. Choose a quiet exterior if interior photos are prohibited.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Where_is_the_temple_Meenamma_-_II-e2c126bbf29ca6d0fbb9050773aad851.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/chennai-express#where-is-the-temple-meenamma-ii",
+    "kind": "frame",
+    "credit": "Chennai Express (2013) · Filmapia",
+    "alt": "Meena bows her head beside a carved pillar with her hands together."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Vattamalai_Murugan_Temple-da18cded302f814af0b8e354f545ba7f.jpg",
+    "source": "https://www.filmapia.com/scout/places/vattamalai-murugan-temple",
+    "credit": "Filmapia",
+    "alt": "Steps lead up to the temple’s decorated gateway."
+  }
+}

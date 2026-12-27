@@ -1,0 +1,43 @@
+{
+  "id": "vivegam-2017",
+  "film": "Vivegam",
+  "year": 2017,
+  "imdb": "tt6878378",
+  "credits": {
+    "cinematography": [
+      "Vetri Palanisamy"
+    ],
+    "production": [
+      "Sathya Jyothi Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vivegam"
+    ]
+  },
+  "country": "Bulgaria",
+  "city": "Plovdiv",
+  "place": "Dzhumaya Mosque",
+  "lat": 42.1479,
+  "lon": 24.7483,
+  "scene": "Watching the city",
+  "description": "Two men stand together with a slender minaret rising behind them on the left.",
+  "analysis": "The minaret and the taller man’s face form two narrow vertical shapes against the bright sky.",
+  "hint": "From a permitted public viewpoint, bring two friends close to the right edge. Keep the minaret separate from their heads on the left.",
+  "ease": 2,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/vivegam#tracking-natasha-i",
+  "caution": "The original looks down over the city. Use a public viewpoint and avoid private rooftops.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Tracking_Natasha_-_I-35c13e3a8c467b5565918560ee9a7b09.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/vivegam#tracking-natasha-i",
+    "kind": "frame",
+    "credit": "Vivegam (2017) · Filmapia",
+    "alt": "Two men stand together with a slender minaret rising behind them on the left."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Dzhumaya_Mosque-16f7797c5f50f585081e2da3f8bf9c42.jpg",
+    "source": "https://www.filmapia.com/scout/places/dzhumaya-mosque",
+    "credit": "Filmapia",
+    "alt": "A view of the mosque from the pedestrian square."
+  }
+}

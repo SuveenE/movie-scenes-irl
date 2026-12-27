@@ -1,0 +1,45 @@
+{
+  "id": "stree-2018",
+  "film": "Stree",
+  "year": 2018,
+  "imdb": "tt8108202",
+  "credits": {
+    "cinematography": [
+      "Amalendu Chaudhary"
+    ],
+    "production": [
+      "Jio Studios",
+      "Maddock Films",
+      "D2R Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stree_(2018_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Chanderi",
+  "place": "Dholiya Darwaza",
+  "lat": 24.71343,
+  "lon": 78.13527,
+  "scene": "A market under the arch",
+  "description": "A lone figure heads between shaded market stalls towards the pointed arch.",
+  "analysis": "Two lines of fabric converge just below the arch, turning the open market into a tunnel.",
+  "hint": "Face the gate from the pedestrian side of the market. Keep the opening central, with an awning coming in from each corner, and photograph a friend walking away.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/stree#main-dil-ka-darzi-hoon-song-i",
+  "caution": "Leave the route clear and ask before including stallholders.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Main_dil_ka_darzi_hoon-_Song_I-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/stree#main-dil-ka-darzi-hoon-song-i",
+    "kind": "frame",
+    "credit": "Stree (2018) · Filmapia",
+    "alt": "A lone figure heads between shaded market stalls towards the pointed arch."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Dholiya_Darwaza-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/scout/places/dholiya-darwaza",
+    "credit": "Filmapia",
+    "alt": "A busy market with yellow awnings leading to the same stone gateway."
+  }
+}

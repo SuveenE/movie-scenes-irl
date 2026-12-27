@@ -1,0 +1,43 @@
+{
+  "id": "pulimurugan-2016",
+  "film": "Pulimurugan",
+  "year": 2016,
+  "imdb": "tt5297256",
+  "credits": {
+    "cinematography": [
+      "Shaji Kumar"
+    ],
+    "production": [
+      "Mulakuppadam Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pulimurugan"
+    ]
+  },
+  "country": "India",
+  "city": "Pooyamkutty",
+  "place": "Pooyamkutty River",
+  "lat": 10.161053,
+  "lon": 76.78665,
+  "scene": "A pause by the river",
+  "description": "One figure sits on the wooded bank looking across the shallows towards another.",
+  "analysis": "The seated figure on the left gives the wide river a foreground anchor. The trees close in around the pale water.",
+  "hint": "From a permitted dry bank, seat a friend on the left looking across the river. Use nearby leaves to frame the top and keep a bend in the distance.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/pulimurugan#kaadaniyum-kalchilambe-song-i",
+  "caution": "The exact bend is uncertain. Stay outside restricted forest and away from the current.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Kaadaniyum_Kalchilambe_song_-_I-ad4bb4df9045257673fa87e8c0b38af9.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/pulimurugan#kaadaniyum-kalchilambe-song-i",
+    "kind": "frame",
+    "credit": "Pulimurugan (2016) · Filmapia",
+    "alt": "One figure sits on the wooded bank looking across the shallows towards another."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Pooyamkutty_River-305b1bc55b30d2aa9a23baa3549c533e.jpg",
+    "source": "https://www.filmapia.com/scout/places/pooyamkutty-river",
+    "credit": "Filmapia",
+    "alt": "The forest closes around a quiet stretch of the river."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "paheli-2005",
+  "film": "Paheli",
+  "year": 2005,
+  "imdb": "tt0451850",
+  "credits": {
+    "cinematography": [
+      "Ravi K. Chandran"
+    ],
+    "production": [
+      "Red Chillies Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paheli_(2005_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Abhaneri",
+  "place": "Chand Baori",
+  "lat": 27.0073,
+  "lon": 76.6065,
+  "scene": "Lachchi by the stepwell",
+  "description": "Lachchi in red looks towards rows of zigzagging stone steps across the water.",
+  "analysis": "The bright fabric is the only continuous shape against the alternating dark and light steps.",
+  "hint": "From behind the visitor barrier, place a friend in red in the right third looking across the well. Zoom until the repeating stairs fill the opposite side.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/paheli#lachchi-in-the-stepwell",
+  "caution": "Use the upper viewing area only. The lower steps may be closed.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Lachchi_in_the_stepwell-0efb57c34fa2373451ab38f87131ac14.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/paheli#lachchi-in-the-stepwell",
+    "kind": "frame",
+    "credit": "Paheli (2005) · Filmapia",
+    "alt": "Lachchi in red looks towards rows of zigzagging stone steps across the water."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/user_on_scene_location/Lachchi_in_the_stepwell-f93bf29b020d70916eab55c9e709f027.jpg",
+    "source": "https://www.filmapia.com/scout/places/chand-baori",
+    "credit": "Filmapia",
+    "alt": "A visitor among the interlocking tiers of Chand Baori."
+  }
+}

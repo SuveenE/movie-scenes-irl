@@ -1,0 +1,43 @@
+{
+  "id": "maqbool-2003",
+  "film": "Maqbool",
+  "year": 2003,
+  "imdb": "tt0379370",
+  "credits": {
+    "cinematography": [
+      "Hemant Chaturvedi"
+    ],
+    "production": [
+      "Bobby Bedi"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maqbool"
+    ]
+  },
+  "country": "India",
+  "city": "Mumbai",
+  "place": "Mahim Dargah",
+  "lat": 19.04645,
+  "lon": 72.83663,
+  "scene": "Festival day",
+  "description": "People pass a white dome above the awnings on the approach to the shrine.",
+  "analysis": "The bright curve of the dome rises from a web of shop awnings and overhead lines.",
+  "hint": "From a permissible spot on the public approach, angle slightly up to frame the dome between the shop roofs. Leave people out of the close foreground.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/maqbool#the-festival",
+  "caution": "Give worshippers space and avoid taking photos during services or crowded processions.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Festival-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/maqbool#the-festival",
+    "kind": "frame",
+    "credit": "Maqbool (2003) · Filmapia",
+    "alt": "People pass a white dome above the awnings on the approach to the shrine."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Mahim_Dargah-5f3afbb80ec990d2c44a0f4e2b466108.jpeg",
+    "source": "https://www.filmapia.com/scout/places/mahim-dargah",
+    "credit": "Filmapia",
+    "alt": "The decorated entrance to Mahim Dargah between street buildings."
+  }
+}

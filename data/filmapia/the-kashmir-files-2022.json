@@ -1,0 +1,45 @@
+{
+  "id": "the-kashmir-files-2022",
+  "film": "The Kashmir Files",
+  "year": 2022,
+  "imdb": "tt10811166",
+  "credits": {
+    "cinematography": [
+      "Udaysingh Mohite"
+    ],
+    "production": [
+      "Zee Studios",
+      "Abhishek Agarwal Arts",
+      "I am Buddha Production"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Kashmir_Files"
+    ]
+  },
+  "country": "India",
+  "city": "Srinagar",
+  "place": "New Zaina Kadal Bridge",
+  "lat": 34.09384,
+  "lon": 74.80645,
+  "scene": "Across the old city",
+  "description": "Two bridges connect the snow-covered banks of the Jhelum in a high winter view.",
+  "analysis": "The narrow strip of dark water is the only break in the pale rooftops.",
+  "hint": "From a permitted riverside path, aim along the water towards the bridge. Use the two banks to frame a slimmer version of the view.",
+  "ease": 2,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/the-kashmir-files#the-day",
+  "caution": "The shot is aerial. Remain in public areas and respect local photo restrictions.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Day-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/the-kashmir-files#the-day",
+    "kind": "frame",
+    "credit": "The Kashmir Files (2022) · Filmapia",
+    "alt": "Two bridges connect the snow-covered banks of the Jhelum in a high winter view."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/New_Zaina_Kadal_Bridge-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/new-zaina-kadal-bridge",
+    "credit": "Filmapia",
+    "alt": "Pedestrians cross the bridge between riverside buildings."
+  }
+}

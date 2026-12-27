@@ -1,0 +1,43 @@
+{
+  "id": "thugs-of-hindostan-2018",
+  "film": "Thugs of Hindostan",
+  "year": 2018,
+  "imdb": "tt5970844",
+  "credits": {
+    "cinematography": [
+      "Manush Nandan"
+    ],
+    "production": [
+      "Yash Raj Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thugs_of_Hindostan"
+    ]
+  },
+  "country": "India",
+  "city": "Jodhpur",
+  "place": "Jai Pol, Mehrangarh Fort",
+  "lat": 26.298056,
+  "lon": 73.018889,
+  "scene": "The crowd at the gate",
+  "description": "A dense group moves through the torchlit fort under high arches.",
+  "analysis": "A row of bright lights down the wall narrows towards the middle of the crowd.",
+  "hint": "From a permitted path by the gate, shoot along the wall towards a bend. Use a few friends in dark colors walking away from you for scale.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/thugs-of-hindostan#indians-attack-the-british",
+  "caution": "Visit during public hours and use daylight. Leave flames and weapons out.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Indians_Attack_the_British-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/thugs-of-hindostan#indians-attack-the-british",
+    "kind": "frame",
+    "credit": "Thugs of Hindostan (2018) · Filmapia",
+    "alt": "A dense group moves through the torchlit fort under high arches."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Mehrangarh_Fort_-_Jay_Victory_Pol-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/mehrangarh-fort-jay-victory-pol",
+    "credit": "Filmapia",
+    "alt": "Visitors walk along a stone approach below the fort walls."
+  }
+}

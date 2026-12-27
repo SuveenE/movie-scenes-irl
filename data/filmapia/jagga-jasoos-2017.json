@@ -1,0 +1,44 @@
+{
+  "id": "jagga-jasoos-2017",
+  "film": "Jagga Jasoos",
+  "year": 2017,
+  "imdb": "tt4129428",
+  "credits": {
+    "cinematography": [
+      "Ravi Varman"
+    ],
+    "production": [
+      "Walt Disney Pictures",
+      "Picture Shuru Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jagga_Jasoos"
+    ]
+  },
+  "country": "Morocco",
+  "city": "Marrakesh",
+  "place": "Jemaa el-Fnaa",
+  "lat": 31.625833,
+  "lon": -7.989444,
+  "scene": "Ullu Ka Pattha in the square",
+  "description": "A crowded market spreads below the camera between red walls and rows of colorful stalls.",
+  "analysis": "The open strip through the middle cuts a path through the tight pattern of stalls.",
+  "hint": "With permission, use a café terrace looking over the market. Aim slightly down so the awnings fill both lower corners and the roofs form a thin band above.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/jagga-jasoos#ullu-ka-pattha-song-i",
+  "caution": "Stay inside the terrace rail and ask before photographing identifiable people.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Ullu_ka_Pattha_Song_I-ffc52b8b5e17150d7d73b3cadf721699.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/jagga-jasoos#ullu-ka-pattha-song-i",
+    "kind": "frame",
+    "credit": "Jagga Jasoos (2017) · Filmapia",
+    "alt": "A crowded market spreads below the camera between red walls and rows of colorful stalls."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Jemaa_el-Fnaa-2e6d1c26993f0dbf77292c64ce1391d9.jpg",
+    "source": "https://www.filmapia.com/scout/places/jemaa-el-fnaa",
+    "credit": "Filmapia",
+    "alt": "Market tents and a minaret seen from above the square."
+  }
+}

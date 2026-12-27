@@ -1,0 +1,44 @@
+{
+  "id": "laila-majnu-2018",
+  "film": "Laila Majnu",
+  "year": 2018,
+  "imdb": "tt8011276",
+  "credits": {
+    "cinematography": [
+      "Sayak Bhattacharya"
+    ],
+    "production": [
+      "Balaji Motion Pictures",
+      "PI Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laila_Majnu_(2018_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Srinagar",
+  "place": "Nishat Bagh",
+  "lat": 34.125,
+  "lon": 74.881,
+  "scene": "O Meri Laila in the garden",
+  "description": "The low sun shines through trees above a long water channel.",
+  "analysis": "The central line of water reflects a much lighter sky, separating the two darker lawns.",
+  "hint": "Stand on an open crossing and look straight along the channel. Keep the cascade close to center and let a tree partially cover the sun.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/laila-majnu-2018#o-meri-laila-song-iii",
+  "caution": "Check local opening times and admission. Stay out of water channels.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/O_Meri_Laila-_Song_III-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/laila-majnu-2018#o-meri-laila-song-iii",
+    "kind": "frame",
+    "credit": "Laila Majnu (2018) · Filmapia",
+    "alt": "The low sun shines through trees above a long water channel."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Nishat_Bagh-5a48396f110368771a0b60070279b9cf.jpg",
+    "source": "https://www.filmapia.com/scout/places/nishat-bagh",
+    "credit": "Filmapia",
+    "alt": "The garden channel below a small stone cascade and autumn trees."
+  }
+}

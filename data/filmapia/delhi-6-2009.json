@@ -1,0 +1,43 @@
+{
+  "id": "delhi-6-2009",
+  "film": "Delhi-6",
+  "year": 2009,
+  "imdb": "tt1043451",
+  "credits": {
+    "cinematography": [
+      "Binod Pradhan"
+    ],
+    "production": [
+      "Rakeysh Omprakash Mehra Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Delhi-6"
+    ]
+  },
+  "country": "India",
+  "city": "Old Delhi",
+  "place": "Jama Masjid",
+  "lat": 28.6507,
+  "lon": 77.2334,
+  "scene": "Maula Maula above the rooftops",
+  "description": "A man in red turns to look across the rooftops towards the distant mosque.",
+  "analysis": "A red shoulder nearly fills the left half while the small towers mark the skyline on the right.",
+  "hint": "From a permitted public terrace, look over a friend’s shoulder and zoom towards the domes. Keep both minarets free of the foreground figure.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/delhi-6#maula-maula-song",
+  "caution": "Use an authorized public viewpoint. Respect worshippers, local photo rules and private rooftops.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Maula_maula_song-580cc470778d5686d4e78191e3d20d6f.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/delhi-6#maula-maula-song",
+    "kind": "frame",
+    "credit": "Delhi-6 (2009) · Filmapia",
+    "alt": "A man in red turns to look across the rooftops towards the distant mosque."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Jama_Masjid-05f991ae1b5403dcaf0adfbf43b7962b.jpg",
+    "source": "https://www.filmapia.com/scout/places/jama-masjid",
+    "credit": "Filmapia",
+    "alt": "The domes and minarets seen across the crowded courtyard."
+  }
+}

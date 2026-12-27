@@ -1,0 +1,43 @@
+{
+  "id": "mujhse-shaadi-karogi-2004",
+  "film": "Mujhse Shaadi Karogi",
+  "year": 2004,
+  "imdb": "tt0418362",
+  "credits": {
+    "cinematography": [
+      "Sanjay F. Gupta"
+    ],
+    "production": [
+      "Nadiadwala Grandson Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mujhse_Shaadi_Karogi"
+    ]
+  },
+  "country": "Mauritius",
+  "city": "Le Morne",
+  "place": "Le Morne Brabant",
+  "lat": -20.451944,
+  "lon": 57.328333,
+  "scene": "A flag by the lagoon",
+  "description": "A small jetty and a bright flag stand out against the dark mountain.",
+  "analysis": "The flat line of the jetty makes the steep side of the mountain behind it look taller.",
+  "hint": "From a public beach, leave open water at the left and put the mountain on the right. Include a vertical landmark on shore against the slope.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/mujhse-shaadi-karogi#jeene-ke-hai-song-ii",
+  "caution": "Stay on dry sand and respect private jetty access.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Jeene_ke_hai_song_-_II-201ff915b80b698f34c26b45853a88ff.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/mujhse-shaadi-karogi#jeene-ke-hai-song-ii",
+    "kind": "frame",
+    "credit": "Mujhse Shaadi Karogi (2004) · Filmapia",
+    "alt": "A small jetty and a bright flag stand out against the dark mountain."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Le_Morne_Brabant-eebe2cfcffb234538498a3635cfc7911.jpg",
+    "source": "https://www.filmapia.com/scout/places/le-morne-brabant",
+    "credit": "Filmapia",
+    "alt": "Le Morne Brabant rises over the sandy peninsula and clear shallows."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "vivah-2006",
+  "film": "Vivah",
+  "year": 2006,
+  "imdb": "tt0494290",
+  "credits": {
+    "cinematography": [
+      "Harish Joshi"
+    ],
+    "production": [
+      "Rajshri Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vivah"
+    ]
+  },
+  "country": "India",
+  "city": "Nainital",
+  "place": "Naini Lake",
+  "lat": 29.3875,
+  "lon": 79.4575,
+  "scene": "Poonam and Prem at twilight",
+  "description": "The couple stands beside a terrace wall with hills above the lake behind them.",
+  "analysis": "The two pale silhouettes on the right interrupt the otherwise continuous blue ridge.",
+  "hint": "From a permitted terrace facing the lake, wait until the hills turn blue. Put two friends on the right near a railing and keep the left open.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/vivah#somsarovar-poonams-village",
+  "caution": "The pin identifies the lake. The original rooftop is uncertain. Stay within public viewpoints.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Somsarovar_-_Poonams_village-74b2b10d7cd5689c1d1afb57e040bdea.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/vivah#somsarovar-poonams-village",
+    "kind": "frame",
+    "credit": "Vivah (2006) · Filmapia",
+    "alt": "The couple stands beside a terrace wall with hills above the lake behind them."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Naini_Lake-d7b3638684c1d4a6bf0990401b9f14ca.jpg",
+    "source": "https://www.filmapia.com/scout/places/naini-lake",
+    "credit": "Filmapia",
+    "alt": "The lights around Naini Lake trace an oval below the dark hills."
+  }
+}

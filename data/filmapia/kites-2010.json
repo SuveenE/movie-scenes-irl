@@ -1,0 +1,43 @@
+{
+  "id": "kites-2010",
+  "film": "Kites",
+  "year": 2010,
+  "imdb": "tt1198101",
+  "credits": {
+    "cinematography": [
+      "Ayananka Bose"
+    ],
+    "production": [
+      "Filmkraft Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kites_(film)"
+    ]
+  },
+  "country": "United States",
+  "city": "Las Vegas",
+  "place": "Plaza Hotel & Casino",
+  "lat": 36.17175,
+  "lon": -115.14651,
+  "scene": "Returning to the casino",
+  "description": "Jai stands on the right, looking up at the lit tower at the end of the street.",
+  "analysis": "The vertical rows of blue lights draw a line from the figure’s shoulders towards the top of the hotel.",
+  "hint": "Face the Plaza from the pedestrian side of Fremont Street at night. Put a friend facing away on the right and hold the phone low to fit in the sign.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/kites#jai-returning-to-the-casino",
+  "caution": "Remain on the pedestrian side and avoid traffic.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Jai_returning_to_the_casino-718404ec8098aec9dfa7c023b72cf21b.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/kites#jai-returning-to-the-casino",
+    "kind": "frame",
+    "credit": "Kites (2010) · Filmapia",
+    "alt": "Jai stands on the right, looking up at the lit tower at the end of the street."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/The_Plaza_Hotel_and_Casino-8f72abdb2c5189eb347e26f42aaeb102.jpg",
+    "source": "https://www.filmapia.com/scout/places/the-plaza-hotel-and-casino",
+    "credit": "Filmapia",
+    "alt": "The illuminated Plaza rises between bright signs at night."
+  }
+}

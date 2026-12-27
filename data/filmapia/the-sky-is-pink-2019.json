@@ -1,0 +1,46 @@
+{
+  "id": "the-sky-is-pink-2019",
+  "film": "The Sky Is Pink",
+  "year": 2019,
+  "imdb": "tt8902990",
+  "credits": {
+    "cinematography": [
+      "Kartik Vijay",
+      "Nick Cooke"
+    ],
+    "production": [
+      "Roy Kapur Films",
+      "Purple Pebble Pictures",
+      "Ivanhoe Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Sky_Is_Pink"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "London",
+  "place": "Bankside, River Thames",
+  "lat": 51.5082,
+  "lon": -0.1001,
+  "scene": "An embrace by the Thames",
+  "description": "A couple embraces by the water with St Paul’s dome on the opposite bank.",
+  "analysis": "The two figures on the right balance the dome at the opposite edge. The river joins the two shapes.",
+  "hint": "From the public river walk near Millennium Bridge, face the cathedral. Put friends close together on the right so the dome is visible to the left of them.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/the-sky-is-pink#dil-hi-toh-hai-song-ii",
+  "caution": "Use the promenade and avoid the tidal foreshore.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Dil_Hi_Toh_Hai__Song_-_II-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/the-sky-is-pink#dil-hi-toh-hai-song-ii",
+    "kind": "frame",
+    "credit": "The Sky Is Pink (2019) · Filmapia",
+    "alt": "A couple embraces by the water with St Paul’s dome on the opposite bank."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Bankside_Area-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/bankside-area",
+    "credit": "Filmapia",
+    "alt": "The Bankside waterfront below a mix of low houses and towers."
+  }
+}

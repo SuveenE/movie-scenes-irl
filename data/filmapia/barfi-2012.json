@@ -1,0 +1,43 @@
+{
+  "id": "barfi-2012",
+  "film": "Barfi!",
+  "year": 2012,
+  "imdb": "tt2082197",
+  "credits": {
+    "cinematography": [
+      "Ravi Varman"
+    ],
+    "production": [
+      "UTV Motion Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barfi!"
+    ]
+  },
+  "country": "India",
+  "city": "Ghum",
+  "place": "Ghum railway station",
+  "lat": 27.008643,
+  "lon": 88.254223,
+  "scene": "Barfi on the footbridge",
+  "description": "Three people cross a footbridge framed by the dark edge of a platform roof.",
+  "analysis": "The black canopy makes a jagged border against the pale sky. A single dark post divides the walkers.",
+  "hint": "With permission from the station, use the shelter as a dark top border and photograph friends crossing a permitted walkway in profile.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/barfi#at-the-railway-station",
+  "caution": "Use designated passenger areas and keep well back from the platform edge.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/At_the_railway_station-9bb43166be4a3a7694c303f3601370ec.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/barfi#at-the-railway-station",
+    "kind": "frame",
+    "credit": "Barfi! (2012) · Filmapia",
+    "alt": "Three people cross a footbridge framed by the dark edge of a platform roof."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Ghoom_Railway_Station-eedcc327ee268871f26a4be37e353122.jpg",
+    "source": "https://www.filmapia.com/scout/places/ghoom-railway-station",
+    "credit": "Filmapia",
+    "alt": "Tracks curve between the low roofs of the mountain station."
+  }
+}

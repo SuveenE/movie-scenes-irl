@@ -1,0 +1,43 @@
+{
+  "id": "ayan-2009",
+  "film": "Ayan",
+  "year": 2009,
+  "imdb": "tt1355546",
+  "credits": {
+    "cinematography": [
+      "M. S. Prabhu"
+    ],
+    "production": [
+      "AVM Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayan_(film)"
+    ]
+  },
+  "country": "Malaysia",
+  "city": "Kuala Lumpur",
+  "place": "Petronas Twin Towers",
+  "lat": 3.1578,
+  "lon": 101.7117,
+  "scene": "Pala Pala Pala",
+  "description": "Dancers fill the lower half of an upward view of the twin towers.",
+  "analysis": "The low angle makes the figures taller than the railing and places the two spires behind the lead.",
+  "hint": "On an open pedestrian terrace, hold the phone near knee height. Place a friend between the two towers with others at either side, arms spread.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/ayan#pala-pala-pala-song-ii",
+  "caution": "Keep feet on level ground and the path clear.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Pala_Pala_Pala_song_-_II-ee13ff96d3b725fd56cbb69b3a8187e0.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/ayan#pala-pala-pala-song-ii",
+    "kind": "frame",
+    "credit": "Ayan (2009) · Filmapia",
+    "alt": "Dancers fill the lower half of an upward view of the twin towers."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/user_on_scene_location/Pala_Pala_Pala_song_-_II-b07b5ca5b72a10649cbeb388bf04bec4.jpg",
+    "source": "https://www.filmapia.com/scout/places/petronas-twin-towers",
+    "credit": "Filmapia",
+    "alt": "The Petronas towers seen beyond a park terrace."
+  }
+}

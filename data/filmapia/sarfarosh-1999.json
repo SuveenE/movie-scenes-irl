@@ -1,0 +1,43 @@
+{
+  "id": "sarfarosh-1999",
+  "film": "Sarfarosh",
+  "year": 1999,
+  "imdb": "tt0200087",
+  "credits": {
+    "cinematography": [
+      "Vikas Sivaraman"
+    ],
+    "production": [
+      "Cinematt Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sarfarosh_(1999_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Jaisalmer",
+  "place": "Gadisar Lake",
+  "lat": 26.908,
+  "lon": 70.922,
+  "scene": "A question for the astrologer",
+  "description": "Two men sit facing each other beside the lake under a stone pavilion.",
+  "analysis": "Dark stone edges frame the lighter expanse of water and the two seated figures.",
+  "hint": "At a permitted shaded spot beside the lake, include one column on each side. Place two friends facing each other with pale water and a dome between them.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/sarfarosh#an-astrologer-in-bahid",
+  "caution": "Stay on dry ground and leave the water steps clear.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/An_astrologer_in_Bahid-a17676096dcd5b1f376892862ebfe381.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/sarfarosh#an-astrologer-in-bahid",
+    "kind": "frame",
+    "credit": "Sarfarosh (1999) · Filmapia",
+    "alt": "Two men sit facing each other beside the lake under a stone pavilion."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/user_on_scene_location/User-On-An_astrologer_in_Bahid-270-f951ccac685228d49f46c63fff2dbf61.jpg",
+    "source": "https://www.filmapia.com/scout/places/gadisagar-lake",
+    "credit": "Filmapia",
+    "alt": "A domed pavilion and pier reflected in the lake."
+  }
+}

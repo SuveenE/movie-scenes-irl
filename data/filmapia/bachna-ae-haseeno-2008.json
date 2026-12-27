@@ -1,0 +1,43 @@
+{
+  "id": "bachna-ae-haseeno-2008",
+  "film": "Bachna Ae Haseeno",
+  "year": 2008,
+  "imdb": "tt1182972",
+  "credits": {
+    "cinematography": [
+      "Sunil Patel"
+    ],
+    "production": [
+      "Yash Raj Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bachna_Ae_Haseeno"
+    ]
+  },
+  "country": "Italy",
+  "city": "Alberobello",
+  "place": "Trulli of Alberobello",
+  "lat": 40.784061,
+  "lon": 17.237461,
+  "scene": "Khuda Jaane above the rooftops",
+  "description": "A bright pink figure appears among the white walls and gray conical roofs.",
+  "analysis": "The repeated cones nearly hide a flash of color in the middle.",
+  "hint": "From a public overlook, zoom into the overlapping roofs. Put a friend in pink on a lower public lane if visible from the viewpoint.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/bachna-ae-haseeno#khuda-jaane-song-vi",
+  "caution": "Use public lanes and terraces. Keep away from private roofs.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Khuda_Jaane_song_-_VI-56978566a3e3f4a03f7ae7e1663c9b05.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/bachna-ae-haseeno#khuda-jaane-song-vi",
+    "kind": "frame",
+    "credit": "Bachna Ae Haseeno (2008) · Filmapia",
+    "alt": "A bright pink figure appears among the white walls and gray conical roofs."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Alberobello_Trulli-5a358d7ed9105562686ebae1dc3e0207.jpg",
+    "source": "https://www.filmapia.com/scout/places/alberobello-trulli",
+    "credit": "Filmapia",
+    "alt": "Clusters of trulli descend the hillside."
+  }
+}

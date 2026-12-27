@@ -1,0 +1,43 @@
+{
+  "id": "koyla-1997",
+  "film": "Koyla",
+  "year": 1997,
+  "imdb": "tt0136352",
+  "credits": {
+    "cinematography": [
+      "Sameer Arya"
+    ],
+    "production": [
+      "Filmkraft Productions Pvt. Ltd."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Koyla"
+    ]
+  },
+  "country": "India",
+  "city": "Jang",
+  "place": "Nuranang Falls",
+  "lat": 27.589536,
+  "lon": 91.984062,
+  "scene": "Tanhai Tanhai at the falls",
+  "description": "A woman in yellow opens her arms alongside a white cascade.",
+  "analysis": "The white stripe on the left is nearly parallel to the yellow skirt. The arms link the two halves.",
+  "hint": "From a signed viewpoint, frame the waterfall on the left and a friend in yellow on the right with arms spread. Hold the phone low to include the top of the falls.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/koyla#tanhai-tanhai-song-i",
+  "caution": "Check travel permits and weather. Keep well clear of slippery ground and drops.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Tanhai_tanhai_song_-_I-93d50bf6ad60ed6d2c0b56ba061e225a.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/koyla#tanhai-tanhai-song-i",
+    "kind": "frame",
+    "credit": "Koyla (1997) · Filmapia",
+    "alt": "A woman in yellow opens her arms alongside a white cascade."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Nuranang_Falls-d70a3bdf1ad3bd7e31a26f0d733b1f2f.jpg",
+    "source": "https://www.filmapia.com/scout/places/nuranang-falls",
+    "credit": "Filmapia",
+    "alt": "The waterfall drops into a green valley below forested cliffs."
+  }
+}

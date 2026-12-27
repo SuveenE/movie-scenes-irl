@@ -1,0 +1,45 @@
+{
+  "id": "bharat-2019",
+  "film": "Bharat",
+  "year": 2019,
+  "imdb": "tt7721800",
+  "credits": {
+    "cinematography": [
+      "Marcin Laskawiec"
+    ],
+    "production": [
+      "Reel Life Productions",
+      "Salman Khan Films",
+      "T-Series"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bharat_(film)"
+    ]
+  },
+  "country": "Malta",
+  "city": "Mdina",
+  "place": "St Paul’s Cathedral square",
+  "lat": 35.886389,
+  "lon": 14.403889,
+  "scene": "Tur Peya in Mdina",
+  "description": "A line of dancers crosses the sunlit limestone square.",
+  "analysis": "Pale walls close off three sides of the image while the low view leaves a strip of sky above the dancers.",
+  "hint": "Stand on the cathedral side of the open square and face the opposite façades. Photograph friends walking in a loose line with their feet just above the lower edge.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/bharat#tur-peya-song-i",
+  "caution": "Keep the entrance clear for visitors and services.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Tur_Peya_Song_-_I-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/bharat#tur-peya-song-i",
+    "kind": "frame",
+    "credit": "Bharat (2019) · Filmapia",
+    "alt": "A line of dancers crosses the sunlit limestone square."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/St_Pauls_Cathedral-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/st-pauls-cathedral-mdina",
+    "credit": "Filmapia",
+    "alt": "The cathedral’s twin towers above the square."
+  }
+}

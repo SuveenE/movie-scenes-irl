@@ -1,0 +1,43 @@
+{
+  "id": "jailer-2023",
+  "film": "Jailer",
+  "year": 2023,
+  "imdb": "tt11663228",
+  "credits": {
+    "cinematography": [
+      "Vijay Kartik Kannan"
+    ],
+    "production": [
+      "Sun Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jailer_(2023_Tamil_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Mangaluru",
+  "place": "Pilikula Guthu Mane",
+  "lat": 12.9279,
+  "lon": 74.90468,
+  "scene": "The meeting with Narasimha",
+  "description": "Muthuvel stands beneath a dark wooden ceiling between two bright doorways.",
+  "analysis": "Dark posts and beams enclose the face. Matching doors at either side make the central figure seem still.",
+  "hint": "From an approved visitor area, align two doorways behind a friend. Hold the phone level at chest height and include the dark beam across the top.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/jailer#meeting-narasimha-in-mandya",
+  "caution": "Confirm museum opening times and photography rules.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Meeting_Narasimha_in_Mandya-d41d8cd98f00b204e9800998ecf8427e_1nmdvsz.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/jailer#meeting-narasimha-in-mandya",
+    "kind": "frame",
+    "credit": "Jailer (2023) · Filmapia",
+    "alt": "Muthuvel stands beneath a dark wooden ceiling between two bright doorways."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Pilikula_Guttu_Mane-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/pilikula-guttu-mane",
+    "credit": "Filmapia",
+    "alt": "A long tiled roof shelters the veranda of the heritage house."
+  }
+}

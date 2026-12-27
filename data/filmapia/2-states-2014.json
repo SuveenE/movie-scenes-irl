@@ -1,0 +1,44 @@
+{
+  "id": "2-states-2014",
+  "film": "2 States",
+  "year": 2014,
+  "imdb": "tt2372678",
+  "credits": {
+    "cinematography": [
+      "Binod Pradhan"
+    ],
+    "production": [
+      "Dharma Productions",
+      "Nadiadwala Grandson Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2_States_(2014_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Mamallapuram",
+  "place": "Shore Temple",
+  "lat": 12.616389,
+  "lon": 80.198611,
+  "scene": "A wedding by the sea",
+  "description": "The pointed stone sanctuary rises behind a pale wedding canopy.",
+  "analysis": "The solid stepped tower and the open canopy are almost the same height in the frame.",
+  "hint": "From the public garden path, put the tower on the left third. Use a pair of friends in light colors to balance it on the right, keeping the horizon low.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/2-states#hulla-re-song-marriage-scene",
+  "caution": "Check admission and local photography rules. Stay within the visitor grounds.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Hulla_Re_song_-_Marriage_scene-587e1757db2dd58142002aec7af5fabc.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/2-states#hulla-re-song-marriage-scene",
+    "kind": "frame",
+    "credit": "2 States (2014) · Filmapia",
+    "alt": "The pointed stone sanctuary rises behind a pale wedding canopy."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Shore_Temple-98e9706bb9b9bbf8d573dd431ca9307f.jpg",
+    "source": "https://www.filmapia.com/scout/places/shore-temple",
+    "credit": "Filmapia",
+    "alt": "Waves break beneath the temple’s towers."
+  }
+}

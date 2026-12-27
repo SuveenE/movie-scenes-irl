@@ -1,0 +1,45 @@
+{
+  "id": "shivaay-2016",
+  "film": "Shivaay",
+  "year": 2016,
+  "imdb": "tt3771536",
+  "credits": {
+    "cinematography": [
+      "Aseem Bajaj"
+    ],
+    "production": [
+      "Ajay Devgn Films",
+      "Pen Studios",
+      "NH Studioz"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shivaay"
+    ]
+  },
+  "country": "Bulgaria",
+  "city": "Karlukovo",
+  "place": "Prohodna Cave",
+  "lat": 43.175833,
+  "lon": 24.073056,
+  "scene": "Two windows in the cave roof",
+  "description": "A silhouetted figure stands beneath two openings high in the rock.",
+  "analysis": "Blue daylight through the twin holes leaves the figure almost completely black.",
+  "hint": "From a safe visitor route, point up until both openings are visible. Include a friend at the bottom left and tap the sky to expose for the light.",
+  "ease": 2,
+  "angle": "aligned",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/shivaay#shivaay-in-deep-thought",
+  "caution": "Check local access and use an appropriate guide. Avoid wet or uneven ground.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Shivaay_in_deep_thought-807235bc0489a72e1992a162f50cc829.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/shivaay#shivaay-in-deep-thought",
+    "kind": "frame",
+    "credit": "Shivaay (2016) · Filmapia",
+    "alt": "A silhouetted figure stands beneath two openings high in the rock."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Prohodna_Cave-9768505bb96c7b2c72ee8534b27fb9ff.jpg",
+    "source": "https://www.filmapia.com/scout/places/prohodna-cave",
+    "credit": "Filmapia",
+    "alt": "Twin skylights seen from the floor of the cavern."
+  }
+}

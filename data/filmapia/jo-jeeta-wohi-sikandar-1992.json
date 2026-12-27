@@ -1,0 +1,43 @@
+{
+  "id": "jo-jeeta-wohi-sikandar-1992",
+  "film": "Jo Jeeta Wohi Sikandar",
+  "year": 1992,
+  "imdb": "tt0104561",
+  "credits": {
+    "cinematography": [
+      "Najeeb Khan"
+    ],
+    "production": [
+      "Nasir Hussain Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo_Jeeta_Wohi_Sikandar"
+    ]
+  },
+  "country": "India",
+  "city": "Ooty",
+  "place": "Pine Forest",
+  "lat": 11.44032,
+  "lon": 76.65957,
+  "scene": "Between the pines",
+  "description": "A figure in red and white steps out beside a dark tree trunk.",
+  "analysis": "The dark tree divides the picture and the red fabric draws the eye immediately to the right.",
+  "hint": "On the visitor trail, frame a tall pine just right of center. Let a friend in a bright color peek past it. Keep the phone upright to preserve the long straight trunks.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/jo-jeeta-wohi-sikandar#pehla-nasha-song-ii",
+  "caution": "Check local entry and photography conditions.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Pehla_Nasha_song_-_II-c05a4b1fdbbd579612ac8e57a012e83e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/jo-jeeta-wohi-sikandar#pehla-nasha-song-ii",
+    "kind": "frame",
+    "credit": "Jo Jeeta Wohi Sikandar (1992) · Filmapia",
+    "alt": "A figure in red and white steps out beside a dark tree trunk."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/user_on_scene_location/Pehla_Nasha_song_-_II-81d60dc0c065484cce00a5ab88d7404f.JPG",
+    "source": "https://www.filmapia.com/scout/places/pine-forest",
+    "credit": "Filmapia",
+    "alt": "Visitors stand among rows of straight pine trunks."
+  }
+}

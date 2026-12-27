@@ -1,0 +1,45 @@
+{
+  "id": "wanted-2009",
+  "film": "Wanted",
+  "year": 2009,
+  "imdb": "tt1084972",
+  "credits": {
+    "cinematography": [
+      "Nirav Shah",
+      "Sethu Sriram"
+    ],
+    "production": [
+      "Eros International",
+      "BSK Network & Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wanted_(2009_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Hyderabad",
+  "place": "Golconda Fort",
+  "lat": 17.383056,
+  "lon": 78.401111,
+  "scene": "The courtyard ruins",
+  "description": "A lone figure in red stands among the bare stone walls of the fort.",
+  "analysis": "An isolated splash of red interrupts the repeated brown lines of the ruined courtyard.",
+  "hint": "From the marked visitor route, frame a doorway on the upper left. Place a friend wearing red low on the right and pull back to leave plenty of stone around them.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/wanted#jhanvi-discovers-the-real-radhey",
+  "caution": "Check visiting hours and tickets. Stay off the ruined walls.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Jhanvi_discovers_the_real_Radhey-b27951ac1c33b3575b33444523ee4189.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/wanted#jhanvi-discovers-the-real-radhey",
+    "kind": "frame",
+    "credit": "Wanted (2009) · Filmapia",
+    "alt": "A lone figure in red stands among the bare stone walls of the fort."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Golconda_Fort-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/golconda-fort",
+    "credit": "Filmapia",
+    "alt": "The outer walls step up a green hillside."
+  }
+}

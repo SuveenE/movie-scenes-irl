@@ -1,0 +1,43 @@
+{
+  "id": "gadar-ek-prem-katha-2001",
+  "film": "Gadar: Ek Prem Katha",
+  "year": 2001,
+  "imdb": "tt0284137",
+  "credits": {
+    "cinematography": [
+      "Najeeb Khan"
+    ],
+    "production": [
+      "Zee Telefilms"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gadar:_Ek_Prem_Katha"
+    ]
+  },
+  "country": "India",
+  "city": "Amritsar",
+  "place": "Amritsar Junction",
+  "lat": 31.631512,
+  "lon": 74.858025,
+  "scene": "A train in the crowd",
+  "description": "A dense crowd fills the platform beside a steam engine.",
+  "analysis": "The engine darkens one edge while the pale haze makes the figures farther down the platform disappear.",
+  "hint": "From a permitted station area, photograph a small group of friends facing away down a line of arches. A low-contrast monochrome treatment can suggest the haze.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/gadar-ek-prem-katha#train-from-pakistan-with-dead-bodies",
+  "caution": "Check railway photography restrictions. Avoid crowds, tracks and platform edges.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Train_from_Pakistan_with_dead_bodies-71424332eb2617e074f7bc250fbc01f3.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/gadar-ek-prem-katha#train-from-pakistan-with-dead-bodies",
+    "kind": "frame",
+    "credit": "Gadar: Ek Prem Katha (2001) · Filmapia",
+    "alt": "A dense crowd fills the platform beside a steam engine."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Amritsar_Railway_Station-75546a1ffa700454280437e4bc391797.jpg",
+    "source": "https://www.filmapia.com/scout/places/amritsar-railway-station",
+    "credit": "Filmapia",
+    "alt": "The arched front of Amritsar Junction across its forecourt."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "jawan-2023",
+  "film": "Jawan",
+  "year": 2023,
+  "imdb": "tt15354916",
+  "credits": {
+    "cinematography": [
+      "G. K. Vishnu"
+    ],
+    "production": [
+      "Red Chillies Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jawan_(film)"
+    ]
+  },
+  "country": "India",
+  "city": "Mumbai",
+  "place": "Bandra–Worli Sea Link",
+  "lat": 19.0364,
+  "lon": 72.8172,
+  "scene": "Chaleya at sunset",
+  "description": "A couple stands beside a promenade railing with the bridge curving away behind them.",
+  "analysis": "The line of the bridge slopes towards the figures and the orange sky picks out the pair of pylons.",
+  "hint": "Find a public seafront view from Bandra. Put two friends just left of the distant pylons, showing the curve of the bridge. Expose for the sky just before sunset.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/jawan#chaleya-song-iii",
+  "caution": "The pin identifies the bridge. Use a shore viewpoint and stay off the roadway.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Chaleya_Song_-_III-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/jawan#chaleya-song-iii",
+    "kind": "frame",
+    "credit": "Jawan (2023) · Filmapia",
+    "alt": "A couple stands beside a promenade railing with the bridge curving away behind them."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Bandra-Worli_Sealink-903c19a6fc8fcab440947feaec66b83c.jpg",
+    "source": "https://www.filmapia.com/scout/places/bandra-worli-sealink",
+    "credit": "Filmapia",
+    "alt": "The pale cables and pylons of the Sea Link viewed over open water."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "karwaan-2018",
+  "film": "Karwaan",
+  "year": 2018,
+  "imdb": "tt7919680",
+  "credits": {
+    "cinematography": [
+      "Avinash Arun"
+    ],
+    "production": [
+      "RSVP Movies",
+      "Ishka Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Karwaan"
+    ]
+  },
+  "country": "India",
+  "city": "Kumarakom",
+  "place": "The Zuri Kumarakom",
+  "lat": 9.59101,
+  "lon": 76.42499,
+  "scene": "Drinks beside the pool",
+  "description": "Three travelers share a drink at an outdoor counter beside the water.",
+  "analysis": "The two profiles on the edges face the front figure. A bright background separates the group from the shaded counter.",
+  "hint": "With permission, place one friend facing the camera between two others in profile. Use a shaded table with the pool beyond and expose for the middle face.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/karwaan#chota-sa-fasana-song-iv",
+  "caution": "Check resort access. Avoid photographing other guests.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Chota_Sa_Fasana_-_Song_IV-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/karwaan#chota-sa-fasana-song-iv",
+    "kind": "frame",
+    "credit": "Karwaan (2018) · Filmapia",
+    "alt": "Three travelers share a drink at an outdoor counter beside the water."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/The_Zuri_Kumarakom-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/Resort14",
+    "credit": "Filmapia",
+    "alt": "A resort pool with a lagoon and palms behind it."
+  }
+}

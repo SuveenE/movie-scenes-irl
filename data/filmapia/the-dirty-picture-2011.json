@@ -1,0 +1,44 @@
+{
+  "id": "the-dirty-picture-2011",
+  "film": "The Dirty Picture",
+  "year": 2011,
+  "imdb": "tt1954206",
+  "credits": {
+    "cinematography": [
+      "Bobby Singh"
+    ],
+    "production": [
+      "Balaji Motion Pictures",
+      "ALT Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Dirty_Picture"
+    ]
+  },
+  "country": "India",
+  "city": "Bidar",
+  "place": "Bidar Fort",
+  "lat": 17.924444,
+  "lon": 77.526667,
+  "scene": "Ishq Sufiyana by the wall",
+  "description": "A woman in red leans back against a long stretch of stone beside open grass.",
+  "analysis": "The wall makes a diagonal from the right edge to the vanishing point. The red dress separates the figure from the gray stone.",
+  "hint": "From the visitor path, aim along the outer wall and place a friend wearing red in front of it on the right. Fill the left with grass.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/the-dirty-picture#ishq-sufiyana-song-i",
+  "caution": "Stay off the walls and respect monument restrictions.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Ishq_Sufiyana_song_-_I-fbfbbd77bd78f93535100853fbbccfb4.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/the-dirty-picture#ishq-sufiyana-song-i",
+    "kind": "frame",
+    "credit": "The Dirty Picture (2011) · Filmapia",
+    "alt": "A woman in red leans back against a long stretch of stone beside open grass."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Bidar_Fort-08bcacc10fe9f9b29eaa572ab6faf471.jpg",
+    "source": "https://www.filmapia.com/scout/places/bidar-fort",
+    "credit": "Filmapia",
+    "alt": "The fort walls and towers beyond a green embankment."
+  }
+}

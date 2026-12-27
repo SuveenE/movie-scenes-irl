@@ -1,0 +1,44 @@
+{
+  "id": "kumbalangi-nights-2019",
+  "film": "Kumbalangi Nights",
+  "year": 2019,
+  "imdb": "tt8413338",
+  "credits": {
+    "cinematography": [
+      "Shyju Khalid"
+    ],
+    "production": [
+      "Fahadh Faasil and Friends",
+      "Working Class Hero"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kumbalangi_Nights"
+    ]
+  },
+  "country": "India",
+  "city": "Kochi",
+  "place": "Vypin Lighthouse",
+  "lat": 9.998397,
+  "lon": 76.221599,
+  "scene": "Uyiril Thodum at the coast",
+  "description": "Friends gather under a tree with a striped lighthouse on the left.",
+  "analysis": "The short lighthouse and the tall tree mark opposite ends of the group, leaving a broad field of blue sky.",
+  "hint": "From a public beach path, put the lighthouse low on the left. Frame friends beside a tree on the right and keep the sky above them open.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/kumbalangi-nights#uyiril-thodum-song-i",
+  "caution": "Stay well above the waterline and observe port restrictions.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Uyiril_Thodum_Song_-_I-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/kumbalangi-nights#uyiril-thodum-song-i",
+    "kind": "frame",
+    "credit": "Kumbalangi Nights (2019) · Filmapia",
+    "alt": "Friends gather under a tree with a striped lighthouse on the left."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Vypin_Lighthouse-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/scout/places/vypin-lighthouse",
+    "credit": "Filmapia",
+    "alt": "The red and white lighthouse seen beyond a boat on the sand."
+  }
+}

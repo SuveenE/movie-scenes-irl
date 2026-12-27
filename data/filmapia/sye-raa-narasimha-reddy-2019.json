@@ -1,0 +1,43 @@
+{
+  "id": "sye-raa-narasimha-reddy-2019",
+  "film": "Sye Raa Narasimha Reddy",
+  "year": 2019,
+  "imdb": "tt7283064",
+  "credits": {
+    "cinematography": [
+      "R. Rathnavelu"
+    ],
+    "production": [
+      "Konidela Production Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sye_Raa_Narasimha_Reddy"
+    ]
+  },
+  "country": "India",
+  "city": "Gandikota",
+  "place": "Penna River gorge",
+  "lat": 14.814722,
+  "lon": 78.286667,
+  "scene": "Lights in the gorge",
+  "description": "A trail of lights winds along dark water between steep canyon walls.",
+  "analysis": "A thin line of warm points traces a bend that would otherwise disappear in shadow.",
+  "hint": "From a designated public lookout in daylight, zoom into the river bend. Include the two dark sides of the canyon and crop most of the sky.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/sye-raa-narasimha-reddy#the-entry",
+  "caution": "Stay behind barriers and avoid cliff edges. Skip the night approach.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Entry-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/sye-raa-narasimha-reddy#the-entry",
+    "kind": "frame",
+    "credit": "Sye Raa Narasimha Reddy (2019) · Filmapia",
+    "alt": "A trail of lights winds along dark water between steep canyon walls."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Penna_River_Gorge-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/penna-river-gorge",
+    "credit": "Filmapia",
+    "alt": "The river cuts through the rock below Gandikota."
+  }
+}

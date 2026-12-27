@@ -1,0 +1,43 @@
+{
+  "id": "mohenjo-daro-2016",
+  "film": "Mohenjo Daro",
+  "year": 2016,
+  "imdb": "tt3859980",
+  "credits": {
+    "cinematography": [
+      "C. K. Muraleedharan"
+    ],
+    "production": [
+      "Ashutosh Gowariker Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mohenjo_Daro_(film)"
+    ]
+  },
+  "country": "India",
+  "city": "Bhedaghat",
+  "place": "Marble Rocks",
+  "lat": 23.1312,
+  "lon": 79.7965,
+  "scene": "A journey on the Narmada",
+  "description": "Three small boats enter a narrow passage between pale cliffs.",
+  "analysis": "The boats get smaller towards a sunlit opening in the high white walls.",
+  "hint": "On an authorized boat trip where photos are allowed, stay seated and aim along the gorge. Include a second boat low in the frame for scale.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/mohenjo-daro#going-to-mohenjo-daro",
+  "caution": "Check boat availability and follow crew instructions.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Going_to_Mohenjo_Daro-ef271ed2254393e14c23e7fc701b89c5.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/mohenjo-daro#going-to-mohenjo-daro",
+    "kind": "frame",
+    "credit": "Mohenjo Daro (2016) · Filmapia",
+    "alt": "Three small boats enter a narrow passage between pale cliffs."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/user_on_scene_location/Going_to_Mohenjo_Daro-73aa8edfc43380cbc4e2e46c357dbc8a.jpg",
+    "source": "https://www.filmapia.com/scout/places/marble-rocks-at-bhedaghat",
+    "credit": "Filmapia",
+    "alt": "A passenger sits below a sheer rock wall beside the water."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "bombay-1995",
+  "film": "Bombay",
+  "year": 1995,
+  "imdb": "tt0112553",
+  "credits": {
+    "cinematography": [
+      "Rajiv Menon"
+    ],
+    "production": [
+      "Aalayam Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bombay_(film)"
+    ]
+  },
+  "country": "India",
+  "city": "Bekal",
+  "place": "Bekal Fort",
+  "lat": 12.392222,
+  "lon": 75.0325,
+  "scene": "Tu Hi Re at the coast",
+  "description": "A dark watchtower rises from the grassy wall against the blue evening sky.",
+  "analysis": "The slope cuts diagonally across the image and ends at a single round tower.",
+  "hint": "From an open lower path, angle up towards a bastion and keep it near the upper right corner. Expose for the sky to darken the fort.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/bombay#tu-hi-re-song",
+  "caution": "Check visiting hours and stay on the paths inside the walls.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Tu_hi_re_song-1fadfdfd6a133ec94a69b85d63c4573d.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/bombay#tu-hi-re-song",
+    "kind": "frame",
+    "credit": "Bombay (1995) · Filmapia",
+    "alt": "A dark watchtower rises from the grassy wall against the blue evening sky."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Bekal_Fort-ddebb7b82a3957c8fa4f494bfaacff53.jpg",
+    "source": "https://www.filmapia.com/scout/places/bekal-fort",
+    "credit": "Filmapia",
+    "alt": "A stone walkway leads to the seaward bastion above breaking waves."
+  }
+}

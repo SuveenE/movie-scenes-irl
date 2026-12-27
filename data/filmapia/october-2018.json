@@ -1,0 +1,44 @@
+{
+  "id": "october-2018",
+  "film": "October",
+  "year": 2018,
+  "imdb": "tt7700730",
+  "credits": {
+    "cinematography": [
+      "Avik Mukhopadhyay"
+    ],
+    "production": [
+      "Rising Sun Films",
+      "Kino Works"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/October_(2018_film)"
+    ]
+  },
+  "country": "India",
+  "city": "New Delhi",
+  "place": "Radisson Blu, Dwarka",
+  "lat": 28.59629,
+  "lon": 77.03619,
+  "scene": "The front desk",
+  "description": "Dan stands in a dark suit at a long counter with a colleague farther along.",
+  "analysis": "The diagonal of the counter carries the eye from one figure to the next. Warm light separates both jackets from the wall.",
+  "hint": "With permission, photograph two friends along a table in a quiet area. Put one close on the left and one far back on the right, with both faces turned towards the same side.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/october#dan-and-shiuli-interning",
+  "caution": "Ask hotel staff first. Avoid guests, screens and registration details.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Dan_and_Shiuli_Interning-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/october#dan-and-shiuli-interning",
+    "kind": "frame",
+    "credit": "October (2018) · Filmapia",
+    "alt": "Dan stands in a dark suit at a long counter with a colleague farther along."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Radisson_Blu_Hotel_-_Dwarka-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/radisson-blu-hotel-dwarka",
+    "credit": "Filmapia",
+    "alt": "The illuminated hotel façade at dusk."
+  }
+}

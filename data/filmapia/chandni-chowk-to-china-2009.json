@@ -1,0 +1,44 @@
+{
+  "id": "chandni-chowk-to-china-2009",
+  "film": "Chandni Chowk to China",
+  "year": 2009,
+  "imdb": "tt1091229",
+  "credits": {
+    "cinematography": [
+      "Himman Dhamija"
+    ],
+    "production": [
+      "Ramesh Sippy Entertainment",
+      "People Tree Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chandni_Chowk_to_China"
+    ]
+  },
+  "country": "India",
+  "city": "New Delhi",
+  "place": "Agrasen ki Baoli",
+  "lat": 28.626111,
+  "lon": 77.225,
+  "scene": "At the astrologer’s stepwell",
+  "description": "The stairs rise into daylight between high rows of stone arches.",
+  "analysis": "The widest opening to the sky sits at the top of the stairs. The rows of arches shrink towards it.",
+  "hint": "From the lowest permitted landing, look straight up the stairway. Align the center of the steps with the trees above and keep a sliver of wall along the right edge.",
+  "ease": 3,
+  "angle": "aligned",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/chandni-chowk-to-china#siddhu-consulting-astrologer",
+  "caution": "Stay within the open visitor section and leave the steps free.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Siddhu_consulting_astrologer-af190937636fdc6cbf2fb08b7125b5e8.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/chandni-chowk-to-china#siddhu-consulting-astrologer",
+    "kind": "frame",
+    "credit": "Chandni Chowk to China (2009) · Filmapia",
+    "alt": "The stairs rise into daylight between high rows of stone arches."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Agrasen_ki_Baoli-822ead57348e9e2b642369d688c03a76.jpg",
+    "source": "https://www.filmapia.com/scout/places/agrasen-ki-baoli",
+    "credit": "Filmapia",
+    "alt": "The same steps climb past repeated dark openings."
+  }
+}

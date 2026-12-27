@@ -1,0 +1,44 @@
+{
+  "id": "krrish-3-2013",
+  "film": "Krrish 3",
+  "year": 2013,
+  "imdb": "tt1029231",
+  "credits": {
+    "cinematography": [
+      "Tirru"
+    ],
+    "production": [
+      "Filmkraft Productions Pvt. Ltd"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6439145",
+      "https://en.wikipedia.org/wiki/Krrish_3"
+    ]
+  },
+  "country": "Jordan",
+  "city": "Wadi Musa",
+  "place": "Petra, the Siq",
+  "lat": 30.328889,
+  "lon": 35.440278,
+  "scene": "Between the sandstone walls",
+  "description": "A dancer stands in the shade between steep rock walls split by a shaft of light.",
+  "analysis": "A bright vertical slit divides two massive rock faces while the dancer occupies a small corner below.",
+  "hint": "From the visitor trail where the canyon narrows, frame a friend at the lower left and aim up just enough to catch daylight in the gap.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/krrish-3#dil-tu-hi-bata-song-iv",
+  "caution": "Check tickets and route conditions. Let other visitors pass.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Dil_tu_hi_bata_song_-_IV-dd6d15dead2327258b9e8803f8568693.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/krrish-3#dil-tu-hi-bata-song-iv",
+    "kind": "frame",
+    "credit": "Krrish 3 (2013) · Filmapia",
+    "alt": "A dancer stands in the shade between steep rock walls split by a shaft of light."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Petra-8e4e235d872d06a497f71b2a6de145fe.jpg",
+    "source": "https://www.filmapia.com/scout/places/petra",
+    "credit": "Filmapia",
+    "alt": "Sandstone outcrops and a path at Petra."
+  }
+}

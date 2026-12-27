@@ -1,0 +1,43 @@
+{
+  "id": "nanban-2012",
+  "film": "Nanban",
+  "year": 2012,
+  "imdb": "tt2180477",
+  "credits": {
+    "cinematography": [
+      "Manoj Paramahamsa"
+    ],
+    "production": [
+      "Gemini Film Circuit"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nanban_(2012_film)"
+    ]
+  },
+  "country": "Netherlands",
+  "city": "Lisse",
+  "place": "Keukenhof",
+  "lat": 52.271256,
+  "lon": 4.546365,
+  "scene": "Asku Laska among the flowers",
+  "description": "Two figures in white walk between vivid banks of spring flowers.",
+  "analysis": "The pale path and light clothes form a single bright stripe between two darker borders.",
+  "hint": "During the flowering season, aim along a straight garden path. Put friends in pale clothing halfway down it and keep both flower beds in the frame.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/nanban#asku-laska-song-iii",
+  "caution": "Book garden admission and stay on the paths. Do not enter neighboring growing fields.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Asku_Laska_Song-III-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/nanban#asku-laska-song-iii",
+    "kind": "frame",
+    "credit": "Nanban (2012) · Filmapia",
+    "alt": "Two figures in white walk between vivid banks of spring flowers."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Keukenhof_Tulip_Garden-53140db4d394157b5edad44e833a6f0f.jpg",
+    "source": "https://www.filmapia.com/scout/places/keukenhof-tulip-garden",
+    "credit": "Filmapia",
+    "alt": "Strips of red and yellow blooms leading to farm buildings."
+  }
+}

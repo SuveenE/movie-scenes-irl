@@ -1,0 +1,43 @@
+{
+  "id": "gangster-2006",
+  "film": "Gangster",
+  "year": 2006,
+  "imdb": "tt0495032",
+  "credits": {
+    "cinematography": [
+      "Bobby Singh"
+    ],
+    "production": [
+      "Vishesh Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gangster:_A_Love_Story"
+    ]
+  },
+  "country": "South Korea",
+  "city": "Seoul",
+  "place": "Cheonggyecheon",
+  "lat": 37.57,
+  "lon": 127.006389,
+  "scene": "Along the stream",
+  "description": "A man crosses the stepping stones beneath the city towers.",
+  "analysis": "The low camera makes the stones appear large beneath the tall buildings on either side.",
+  "hint": "From a dry lower promenade, hold the phone just above knee height. Frame a friend walking along the opposite bank with the buildings rising above them.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/gangster#tu-hi-meri-shab-hai-song-ii",
+  "caution": "Use open paths and avoid stepping into water. Respect closures during rain.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Tu_hi_meri_shab_hai_song_-_II-e3fab623a212ec960f72a6f961ea0303.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/gangster#tu-hi-meri-shab-hai-song-ii",
+    "kind": "frame",
+    "credit": "Gangster (2006) · Filmapia",
+    "alt": "A man crosses the stepping stones beneath the city towers."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Cheonggyecheon_Park-ef08c73f5f16690cf804ed3aab124e06.jpg",
+    "source": "https://www.filmapia.com/scout/places/cheonggyecheon-park",
+    "credit": "Filmapia",
+    "alt": "Walkers sit on both banks beside the stream and a low bridge."
+  }
+}
