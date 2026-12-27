@@ -1,0 +1,47 @@
+{
+  "id": "stripes-1981",
+  "film": "Stripes",
+  "year": 1981,
+  "imdb": "tt0083131",
+  "credits": {
+    "cinematography": [
+      "Bill Butler"
+    ],
+    "production": [
+      "Columbia Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stripes_(film)"
+    ]
+  },
+  "place": "Greystone Mansion, 905 Loma Vista Drive",
+  "city": "Beverly Hills",
+  "country": "United States",
+  "lat": 34.092089,
+  "lon": -118.399983,
+  "scene": "A van beyond the wall",
+  "description": "A figure in red crosses the lawn as a green van passes behind the low stone wall.",
+  "analysis": "The wall separates the walker from the van. Their colors stand out on opposite sides of the dark trunk.",
+  "hint": "From a permitted path, frame the trunk near the middle and let the wall slope down to the right. Place a friend in red to the left of the tree.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/stripes",
+  "caution": "Check park hours and photography restrictions before visiting. Keep to open areas.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1782508861534-JOKDGBA99XZMNT5JNDQY/Stripes+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/stripes",
+    "screenRatio": 1.879,
+    "kind": "frame",
+    "alt": "A figure in red crosses the lawn as a green van passes behind the low stone wall.",
+    "credit": "Stripes (1981) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1782508861534-JOKDGBA99XZMNT5JNDQY/Stripes+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/stripes",
+    "screenRatio": 1.879,
+    "alt": "A single tree on the sloping lawn in front of a pale stone wall at Greystone.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

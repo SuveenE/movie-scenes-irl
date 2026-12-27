@@ -72,7 +72,12 @@ export const photoSchema = z.strictObject({
 const remoteImage = z.strictObject({
   url, source: url, credit: text, alt: text, note: text.optional(),
 })
+const panel = {
+  screenRatio: z.number().min(1).max(3).optional(),
+  screenPosition: z.enum(['top', 'bottom']).optional(),
+}
 const remotePhoto = remoteImage.extend({
+  ...panel,
   license: text.optional(),
   licenseUrl: url.optional(),
 }).refine(photo => Boolean(photo.license) === Boolean(photo.licenseUrl), {
@@ -83,10 +88,9 @@ const imageManifest = z.record(sceneSchema.shape.id, remotePhoto)
 const filmImage = remoteImage.extend({
   kind: z.enum(['frame', 'still']),
   linkedPreview: z.literal(true).optional(),
-  screenRatio: z.number().min(1).max(3).optional(),
-  screenPosition: z.literal('top').optional(),
+  ...panel,
 }).refine(image => !image.screenPosition || image.screenRatio !== undefined, {
-  message: 'Include a screen ratio when selecting the top frame',
+  message: 'Include a screen ratio when selecting a frame',
 })
 const filmManifest = z.record(sceneSchema.shape.id, filmImage)
 
@@ -100,6 +104,13 @@ export const easeRatings = z.record(sceneSchema.shape.id, ease)
 export type Scene = z.infer<typeof catalogEntrySchema> & {
   photo?: z.infer<typeof photoSchema>
   withheld?: ('film' | 'location')[]
+}
+
+export function isPanelPair({ still, placeView }: Scene) {
+  return !!(still?.screenPosition && placeView?.screenPosition && !still.linkedPreview
+    && still.kind === 'frame' && placeView.url === still.url
+    && placeView.screenPosition !== still.screenPosition
+    && still.screenRatio && still.screenRatio === placeView.screenRatio)
 }
 
 export function withRemoteImages(catalog: Scene[], stills: unknown, views: unknown): Scene[] {
@@ -121,11 +132,15 @@ export function withRemoteImages(catalog: Scene[], stills: unknown, views: unkno
     const {id, frame, still, photo, placeView} = scene
     if ((!frame && !still) || (!photo && !placeView)) delete scene.angle
     if (photo && placeView) throw new Error(`${id} already has a local photo`)
+    const paired = isPanelPair(scene)
+    if ((placeView?.screenPosition || placeView?.screenRatio) && !paired) {
+      throw new Error(`${id} needs opposite halves of the same comparison with matching ratios`)
+    }
     if (!still) continue
     if (frame) throw new Error(`${id} already has a local frame`)
     const address = new URL(still.url)
     address.hash = ''
-    if (placeView && new URL(placeView.url).href.split('#')[0] === address.href) {
+    if (placeView && !paired && new URL(placeView.url).href.split('#')[0] === address.href) {
       throw new Error(`${id} needs a separate location photo`)
     }
     const previous = used.get(address.href)

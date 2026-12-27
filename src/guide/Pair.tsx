@@ -1,10 +1,10 @@
-import { useState } from 'react'
+import { useCallback, useState } from 'react'
 import type { CSSProperties } from 'react'
 import { ArrowUpRight, Camera, Clapperboard, ImageOff, Maximize2 } from 'lucide-react'
 import type { Scene } from '../catalog'
 import { angleLabels } from '../atlas/discovery'
-import { filmImage, filmLabel, locationImage, Locator } from '../atlas/Media'
-import FilmReference from './FilmReference'
+import { filmImage, filmLabel, locationImage, LocationPhoto, Locator } from '../atlas/Media'
+import ReferenceImage from './ReferenceImage'
 import './pair.css'
 
 type Props = {
@@ -40,6 +40,7 @@ export default function Pair(props: Props) {
   const { scene, failed, onFail } = props
   const { reference, onReady } = props
   const [viewFailed, loseView] = useState(false)
+  const onViewFail = useCallback(() => loseView(true), [])
   const ratio = reference ? Math.max(1.52, Math.min(2.5, reference.width / reference.height)) : 2.14
   const film = scene.frame || scene.still
   const place = scene.photo || scene.placeView
@@ -47,7 +48,7 @@ export default function Pair(props: Props) {
   const view = viewFailed ? undefined : locationImage(scene)
   const placeLabel = !view ? 'Regional map' : scene.photo?.area ? 'Area photo' : 'Location photo'
   const style = { '--ratio': ratio } as CSSProperties
-  const image = still && film && <FilmReference src={still} alt={film.alt} screenRatio={scene.still?.screenRatio}
+  const image = still && film && <ReferenceImage src={still} alt={film.alt} half={!!scene.placeView?.screenPosition} screenRatio={scene.still?.screenRatio}
     screenPosition={scene.still?.screenPosition} onReady={onReady} onFail={onFail} />
   return <section aria-label="Film and location" className="pair" style={style}>
     <figure className="pair-film" aria-busy={!!still && !reference}>
@@ -77,9 +78,9 @@ export default function Pair(props: Props) {
       </figcaption>
     </figure>
     <figure className="pair-place">
-      <Label label={view && still && scene.angle ? placeLabel + ' · ' + angleLabels[scene.angle] : placeLabel} image={view} />
+      <Label label={view && still && scene.angle ? placeLabel + ' · ' + angleLabels[scene.angle] : placeLabel} image={scene.placeView?.screenPosition ? undefined : view} />
       <div className="pair-image">
-        {view && place ? <img className="in-person" src={view} alt={place.alt} onError={() => loseView(true)} /> : <Locator scene={scene} />}
+        {view && place ? <LocationPhoto scene={scene} className="in-person" src={view} alt={place.alt} onFail={onViewFail} /> : <Locator scene={scene} />}
       </div>
       <figcaption>
         {place && view ? <>

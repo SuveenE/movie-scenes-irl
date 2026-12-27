@@ -32,3 +32,13 @@ test('invalid holds and public files left accessible stop the build', () => {
     assert.throws(() => applyHolds([local], { local: [part] }), /remove/)
   }
 })
+
+test('either hold removes both panels of a shared comparison', () => {
+  for (const part of ['film', 'location']) {
+    const [held] = applyHolds([{ ...scene, placeView: { ...placeView, url: still.url } }], { one: [part] })
+    assert.deepEqual(new Set(held.withheld), new Set(['film', 'location']))
+    assert.equal(held.still, undefined)
+    assert.equal(held.placeView, undefined)
+    assert.equal(held.shot, undefined)
+  }
+})

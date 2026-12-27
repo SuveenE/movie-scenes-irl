@@ -1,3 +1,4 @@
+import { isPanelPair } from '../src/catalog/schema.ts'
 import { chromium } from '@playwright/test'
 import { readFileSync } from 'node:fs'
 
@@ -26,7 +27,7 @@ async function loadGuide(page, scene, requests) {
   await page.getByRole('heading', {level: 1}).filter({hasText: scene.film}).waitFor()
   const film = scene.frame ? '/frames/' + scene.frame.file : scene.still?.url
   const photo = scene.photo ? '/places/' + scene.photo.file : scene.placeView?.url
-  if (film && film === photo) throw new Error('Expected two distinct image references')
+  if (film && film === photo && !isPanelPair(scene)) throw new Error('Expected two distinct image references')
   if (scene.withheld?.includes('film')) {
     await page.getByText('Film image withheld.').waitFor()
     if (film || await page.locator('.pair-film canvas').count()) throw new Error('Film hold failed')
@@ -34,7 +35,12 @@ async function loadGuide(page, scene, requests) {
   else throw new Error('Missing film reference')
   if (scene.withheld?.includes('location')) {
     await page.locator('.pair-place .locator').waitFor()
-    if (photo || await page.locator('img.in-person').count()) throw new Error('Location hold failed')
+    if (photo || await page.locator('.in-person').count()) throw new Error('Location hold failed')
+  } else if (isPanelPair(scene)) {
+    const view = page.locator('canvas.in-person[data-ready]')
+    await view.waitFor()
+    const [w, h] = await view.evaluate(c => [c.width, c.height])
+    if (w < 120 || h < 60) throw new Error('Unexpected comparison panel dimensions')
   } else if (photo) await checkPhoto(page, photo)
   else throw new Error('Missing location photo')
 }

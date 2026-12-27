@@ -1,0 +1,46 @@
+{
+  "id": "sneakers-1992",
+  "film": "Sneakers",
+  "year": 1992,
+  "imdb": "tt0105435",
+  "credits": {
+    "cinematography": [
+      "John Lindley"
+    ],
+    "production": [
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sneakers_(1992_film)"
+    ]
+  },
+  "place": "Fox Theater, 1807 Telegraph Avenue",
+  "city": "Oakland",
+  "country": "United States",
+  "lat": 37.807744,
+  "lon": -122.270182,
+  "scene": "Last light at headquarters",
+  "description": "The team’s headquarters fills a street corner at dusk. The windows glow above a nearly dark marquee.",
+  "analysis": "The roof ornaments stand out against the violet sky. The line of lit windows draws the eye from the tower around the corner.",
+  "hint": "From the opposite sidewalk, line up the corner just right of center. Keep the vertical sign on the left and leave a thin band of sky above the roof. Try just after sunset.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/sneakers",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1641602703250-PT7EHGXAJN5YH9P7PHB1/Sneakers+%287%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/sneakers",
+    "screenRatio": 1.8462,
+    "kind": "frame",
+    "alt": "The team’s headquarters fills a street corner at dusk. The windows glow above a nearly dark marquee.",
+    "credit": "Sneakers (1992) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1641602703250-PT7EHGXAJN5YH9P7PHB1/Sneakers+%287%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/sneakers",
+    "screenRatio": 1.8462,
+    "alt": "Daylight on the Fox Theater, with the vertical sign at left and the pale corner facade to its right.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

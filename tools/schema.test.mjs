@@ -146,3 +146,19 @@ test('recreation scores have five levels and clips carry excerpt offsets', () =>
   assert.equal(sceneSchema.safeParse({ ...sample, recreation }).success, false)
   assert.equal(sceneSchema.safeParse({ ...sample, recreation: { ...recreation, offset: '0:12' } }).success, true)
 })
+
+test('one comparison can supply two distinct, credited halves of a single file', () => {
+  const still = { ...remote, kind: 'frame', screenPosition: 'bottom', screenRatio: 2.35 }
+  const placeView = { ...remote, credit: 'Photographer', screenPosition: 'top', screenRatio: 2.35 }
+  const join = (film, photo) => withRemoteImages([lead], { [lead.id]: film }, { [lead.id]: photo })
+  const [scene] = join(still, placeView)
+  assert.equal(scene.placeView.credit, 'Photographer')
+  assert.doesNotThrow(() => checkCommentary([scene]))
+  for (const patch of [{screenRatio: 2}, {screenPosition:'bottom'}, {url: remote.url + '?other'}, {screenRatio: undefined}, {screenPosition: undefined}]) {
+    assert.throws(() => join(still, {...placeView, ...patch}))
+  }
+  assert.throws(() => join({...still, linkedPreview: true}, placeView))
+  assert.throws(() => join(still, remote))
+  assert.throws(() => withRemoteImages([lead], {}, { [lead.id]: placeView }))
+  assert.throws(() => checkCommentary([scene, { ...lead, id: 'other', placeView: remote }]), /preview/)
+})

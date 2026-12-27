@@ -21,12 +21,22 @@ test.beforeAll(async ({browser}) => {
   referenceFixture = Buffer.from(fixtures[0], 'base64')
   placeFixture = Buffer.from(fixtures[1], 'base64')
 })
+const panels = new Map(catalog.filter(s => s.placeView?.screenPosition).map(s => [s.placeView.url, s.placeView]))
 const views = new Set(catalog.map(s => s.placeView?.url).filter(Boolean))
 
 test.beforeEach(async ({page}) => {
   await page.route(/^https:\/\//, route => {
     const request = route.request()
     if (request.resourceType() !== 'image') return route.abort()
+    const panel = panels.get(request.url())
+    if (panel) {
+      const h = Math.round(1440 / panel.screenRatio)
+      const picture = `<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="${2*h}">
+        <rect width="1440" height="${2*h}" fill="red"/>
+        <rect y="${panel.screenPosition === 'top' ? 0 : h}" width="1440" height="${h}" fill="blue"/>
+      </svg>`
+      return route.fulfill({contentType: 'image/svg+xml', body: picture})
+    }
     return route.fulfill({ contentType: 'image/png', body: views.has(request.url()) ? placeFixture : referenceFixture })
   })
 })
@@ -267,7 +277,10 @@ test('every mobile guide fits, loads its media, and has a working map link', asy
       await expect(page.getByText('Film image withheld.')).toBeVisible()
       await expect(page.locator('.pair-film canvas')).toHaveCount(0)
     }
-    if (scene.photo || scene.placeView) await page.locator('img.in-person').evaluate(img => img.decode())
+    if (scene.placeView?.screenPosition) {
+      await expect(page.locator('canvas.in-person[data-ready]')).toBeVisible()
+      await expect(page.locator('.pair-label a')).toHaveCount(0)
+    } else if (scene.photo || scene.placeView) await page.locator('img.in-person').evaluate(img => img.decode())
     else await expect(page.locator('figure svg.locator')).toBeVisible()
     expect(await page.evaluate(() => document.body.scrollWidth), scene.id).toBe(360)
   }
@@ -473,7 +486,7 @@ test('the index loads only locations, the globe loads one frame and the camera r
 })
 
 test('a blocked location photo keeps the film and a usable map', async ({page}) => {
-  const entry = catalog.find(s => s.placeView && s.still)
+  const entry = catalog.find(s => s.placeView && !s.placeView.screenPosition && s.still)
   await page.route(entry.placeView.url, route => route.abort())
   await page.goto('/#scene/' + entry.id)
   await expect(page.locator('.on-screen')).toBeVisible()
@@ -639,4 +652,32 @@ test('the station comparison displays only the upper film panel on the globe and
     }, image.toString('base64'))
     expect(center).toEqual([255, 0, 0, 255])
   }
+})
+
+test('a comparison shows the frame and location separately on the globe and in the guide', async ({page}) => {
+  const scene = catalog.find(s => s.placeView?.screenPosition)
+  async function checkPanel(selector, color, maxWidth) {
+    const panel = page.locator(selector + '[data-ready]')
+    await expect(panel).toBeVisible()
+    expect(await panel.evaluate(canvas => canvas.width)).toBeLessThanOrEqual(maxWidth)
+    // Read a screenshot because cross-origin images taint their destination canvas.
+    const sample = await page.evaluate(async png => {
+      const image = new Image()
+      image.src = 'data:image/png;base64,' + png
+      await image.decode()
+      const canvas = document.createElement('canvas')
+      const ctx = canvas.getContext('2d')
+      ctx.drawImage(image, 0, 0, 1, 1)
+      return [...ctx.getImageData(0, 0, 1, 1).data]
+    }, (await panel.screenshot()).toString('base64'))
+    expect(sample[color]).toBeGreaterThan(240)
+    expect(sample[2 - color]).toBeLessThan(15)
+  }
+  await page.goto('/#globe/' + scene.id)
+  await checkPanel('.preview-pair canvas.on-screen', 0, 360)
+  await checkPanel('.preview-pair canvas.location-photo', 2, 360)
+  await page.goto('/#scene/' + scene.id)
+  await checkPanel('.pair-film canvas.on-screen', 0, 720)
+  await checkPanel('.pair-place canvas.in-person', 2, 720)
+  await expect(page.locator('.pair-label a')).toHaveCount(0)
 })

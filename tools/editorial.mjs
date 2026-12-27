@@ -1,3 +1,5 @@
+import { isPanelPair } from '../src/catalog/schema.ts'
+
 const asset = url => new URL(url).href.split('#')[0]
 
 export function checkCommentary(catalog) {
@@ -5,7 +7,7 @@ export function checkCommentary(catalog) {
   const filmFiles = new Set(catalog.filter(s => s.still).map(s => asset(s.still.url)))
   for (const scene of catalog) {
     const { id, still, frame, analysis, description, hint, credits, placeView } = scene
-    if (placeView && filmFiles.has(asset(placeView.url))) {
+    if (placeView && filmFiles.has(asset(placeView.url)) && !isPanelPair(scene)) {
       throw new Error(`${id}: a film image cannot be a location preview`)
     }
     const filmPage = (still || frame)?.source
