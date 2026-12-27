@@ -1,0 +1,57 @@
+{
+  "id": "hit-man-2023",
+  "film": "Hit Man",
+  "year": 2023,
+  "imdb": "tt20215968",
+  "credits": {
+    "cinematography": [
+      "Shane F. Kelly"
+    ],
+    "production": [
+      "AGC Studios",
+      "S.H. Pictures",
+      "Monarch Media",
+      "Barnstorm Co.",
+      "Aggregate Films",
+      "Cinetic Media",
+      "Detour Filmproduction"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hit_Man_(2023_film)"
+    ]
+  },
+  "place": "University of New Orleans, Lakefront campus",
+  "city": "New Orleans",
+  "country": "United States",
+  "lat": 30.0275,
+  "lon": -90.0671,
+  "scene": "Gary and Alicia on campus",
+  "description": "Two people talk on the rim of a curved planter with trees and a pale building behind them.",
+  "analysis": "The curve of the planter turns the two sitters inward, making their conversation feel private on a busy campus.",
+  "hint": "During a permitted visit, find a low seat beside a tree and frame two friends facing each other. Keep their full figures visible with a pale building across the upper half.",
+  "angle": "context",
+  "ease": 3,
+  "source": "https://www.extstreet.com/Hit_Man.html",
+  "caution": "The pin marks the campus. Check visitor rules and avoid photographing students.",
+  "cue": {
+    "time": "00:26:09",
+    "source": "https://www.extstreet.com/Hit_Man.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1918567803155565017.jpg",
+    "source": "https://www.extstreet.com/Hit_Man.html",
+    "credit": "Hit Man (2023) via Ext.Street",
+    "alt": "Two people talk on the rim of a curved planter with trees and a pale building behind them.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/UNO_University_Center_Front.JPG/500px-UNO_University_Center_Front.JPG",
+    "credit": "Infrogmation of New Orleans · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:UNO_University_Center_Front.JPG",
+    "alt": "The broad white canopy and shaded entrance of the University Center.",
+    "note": "The University Center photo gives campus context. The precise bench in the film is not identified."
+  }
+}

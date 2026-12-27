@@ -1,0 +1,45 @@
+{
+  "id": "jabberwocky-1977",
+  "film": "Jabberwocky",
+  "year": 1977,
+  "imdb": "tt0076221",
+  "credits": {
+    "cinematography": [
+      "Terry Bedford"
+    ],
+    "production": [
+      "Python Films",
+      "Umbrella Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jabberwocky_(1977_film)"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "Pembroke",
+  "place": "Pembroke Castle",
+  "lat": 51.676944,
+  "lon": -4.920556,
+  "source": "https://www.reelstreets.com/films/jabberwocky/#tab-one-7",
+  "ease": 5,
+  "angle": "similar",
+  "scene": "The castle in the mist",
+  "description": "A dark line of battlements rises above the mist at Pembroke Castle.",
+  "hint": "Face the castle from the far side of the Mill Pond. Position the keep just right of center, crop out the water and expose for the bright sky.",
+  "analysis": "The walls lose nearly all their detail against the sky. The stepped silhouette alone describes the shape of the fortification.",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_mso2pafazc12/i/1929_zcfk9i_650.jpg",
+    "source": "https://genery.io/title/jabberwocky-1977",
+    "kind": "frame",
+    "credit": "Jabberwocky (1977) · Genery",
+    "alt": "A dark line of battlements rises above the mist at Pembroke Castle."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Pembroke_Castle_-_June_2011.jpg/960px-Pembroke_Castle_-_June_2011.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pembroke_Castle_-_June_2011.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "JKMMX · Wikimedia Commons",
+    "alt": "The round keep and long castle walls seen across the water in daylight."
+  }
+}

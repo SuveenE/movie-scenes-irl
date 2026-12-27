@@ -1,0 +1,52 @@
+{
+  "id": "the-tailor-of-panama-2001",
+  "film": "The Tailor of Panama",
+  "year": 2001,
+  "imdb": "tt0236784",
+  "credits": {
+    "cinematography": [
+      "Philippe Rousselot"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Merlin Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Tailor_of_Panama_(film)"
+    ]
+  },
+  "place": "SIS Building, Vauxhall Cross",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.487222,
+  "lon": -0.124167,
+  "scene": "The view across the Thames",
+  "description": "The stepped silhouette of the headquarters rises above a narrow strip of dark river at dusk.",
+  "analysis": "The symmetrical tiers draw the eye inward from the dark buildings at either edge, so the headquarters stands out even in low light.",
+  "hint": "Use the existing photograph to study the silhouette. Crop it mentally to leave a narrow band of water and a strip of sky above the highest central level.",
+  "angle": "aligned",
+  "ease": 1,
+  "source": "https://www.extstreet.com/The_Tailor_of_Panama.html",
+  "caution": "Use the existing images only. The pin marks the public landmark and no on-site recreation is suggested.",
+  "filesOnly": true,
+  "cue": {
+    "time": "00:00:33",
+    "source": "https://www.extstreet.com/The_Tailor_of_Panama.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/56464076604772001354833572338575164.jpg",
+    "source": "https://www.extstreet.com/The_Tailor_of_Panama.html",
+    "credit": "The Tailor of Panama (2001) via Ext.Street",
+    "alt": "The stepped silhouette of the headquarters rises above a narrow strip of dark river at dusk.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/SIS_Building%2C_Vauxhall_Cross_-_geograph.org.uk_-_4541871.jpg/960px-SIS_Building%2C_Vauxhall_Cross_-_geograph.org.uk_-_4541871.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:SIS_Building,_Vauxhall_Cross_-_geograph.org.uk_-_4541871.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Richard Cooke · Wikimedia Commons",
+    "alt": "The layered cream and green frontage of the building seen across the Thames."
+  }
+}

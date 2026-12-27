@@ -1,0 +1,46 @@
+{
+  "id": "me-before-you-2016",
+  "film": "Me Before You",
+  "year": 2016,
+  "imdb": "tt2674426",
+  "credits": {
+    "cinematography": [
+      "Remi Adefarasin"
+    ],
+    "production": [
+      "New Line Cinema",
+      "Metro-Goldwyn-Mayer Pictures",
+      "Sunswept Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Me_Before_You"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "Pembroke",
+  "place": "Pembroke Castle",
+  "lat": 51.676944,
+  "lon": -4.920556,
+  "source": "https://www.sceen-it.com/sceen/2829/Me-Before-You/Pembroke-Castle",
+  "ease": 4,
+  "angle": "similar",
+  "scene": "Winter at the castle",
+  "description": "Snow and low cloud soften the walls of Pembroke Castle around its tall round keep.",
+  "hint": "Walk along the opposite bank of the Mill Pond until the tall keep rises clear of the lower walls. Zoom in to crop away most of the water.",
+  "analysis": "The keep is the darkest upright shape in the pale winter landscape. The shorter towers step down toward the right.",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_s019ghlyeyix/i/1865_uf8j6t_650.jpg",
+    "source": "https://genery.io/title/me-before-you-2016",
+    "kind": "frame",
+    "credit": "Me Before You (2016) · Genery",
+    "alt": "Snow and low cloud soften the walls of Pembroke Castle around its tall round keep."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Pembroke_Castle_-_June_2011.jpg/960px-Pembroke_Castle_-_June_2011.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pembroke_Castle_-_June_2011.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "JKMMX · Wikimedia Commons",
+    "alt": "Warm light on the castle and its reflection across the Mill Pond."
+  }
+}

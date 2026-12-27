@@ -1,0 +1,46 @@
+{
+  "id": "the-39-steps-1935",
+  "film": "The 39 Steps",
+  "year": 1935,
+  "imdb": "tt0026029",
+  "credits": {
+    "cinematography": [
+      "Bernard Knowles"
+    ],
+    "production": [
+      "Gaumont-British Picture Corporation"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_39_Steps_(1935_film)"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "South Queensferry",
+  "place": "Forth Bridge",
+  "lat": 56.0004,
+  "lon": -3.3886,
+  "source": "https://metatake.net/film/locations/the-39-steps-1935",
+  "ease": 5,
+  "angle": "similar",
+  "scene": "The train escapes north",
+  "description": "The dark steel spans of the Forth Bridge stretch out over the water beneath a pale sky.",
+  "hint": "From the South Queensferry waterfront aim diagonally along the bridge. Include a full cantilever with the nearest pier on the left. Switch to monochrome and expose for the sky.",
+  "analysis": "The dark trusses cut a repeating pattern across the clouds and grow smaller as they approach the opposite bank.",
+  "metatake": "the-39-steps-1935",
+  "caution": "Use the public waterfront and keep away from the railway.",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_j4bjk225uvhb/i/1674_ss3qzz_650.jpg",
+    "source": "https://genery.io/title/the-39-steps-1935",
+    "kind": "frame",
+    "credit": "The 39 Steps (1935) · Genery",
+    "alt": "The dark steel spans of the Forth Bridge stretch out over the water beneath a pale sky."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Forth_Bridge_2022.jpg/960px-Forth_Bridge_2022.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Forth_Bridge_2022.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "MrMasterKeyboard · Wikimedia Commons",
+    "alt": "The red railway bridge crossing the Firth of Forth from the shore."
+  }
+}

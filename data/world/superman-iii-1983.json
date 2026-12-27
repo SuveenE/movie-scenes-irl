@@ -1,0 +1,51 @@
+{
+  "id": "superman-iii-1983",
+  "film": "Superman III",
+  "year": 1983,
+  "imdb": "tt0086393",
+  "credits": {
+    "cinematography": [
+      "Robert Paynter"
+    ],
+    "production": [
+      "Dovemead Ltd."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Superman_III"
+    ]
+  },
+  "place": "Leaning Tower, Piazza del Duomo",
+  "city": "Pisa",
+  "country": "Italy",
+  "lat": 43.723056,
+  "lon": 10.396389,
+  "scene": "Flying toward the tower",
+  "description": "The pale tower rises from a spread of red roofs with the cathedral and dome behind it.",
+  "analysis": "The tilt stands out against the distant level horizon, making a single tower easy to pick out among hundreds of roofs.",
+  "hint": "From a permitted pedestrian area on the cathedral side, frame both the tower and the dome. Keep the roofline in the lower half and let the tower lean against clear sky.",
+  "angle": "different",
+  "ease": 2,
+  "source": "https://www.extstreet.com/Superman_III.html",
+  "caution": "Use a ground view from the piazza. The film’s aerial position is not a visitor viewpoint.",
+  "cue": {
+    "time": "01:09:57",
+    "source": "https://www.extstreet.com/Superman_III.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/63208891296505980067414162.jpg",
+    "source": "https://www.extstreet.com/Superman_III.html",
+    "credit": "Superman III (1983) via Ext.Street",
+    "alt": "The pale tower rises from a spread of red roofs with the cathedral and dome behind it.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/The_Duomo_and_Tower_of_Pisa_at_sunrise.jpg/960px-The_Duomo_and_Tower_of_Pisa_at_sunrise.jpg",
+    "credit": "MHoser · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Duomo_and_Tower_of_Pisa_at_sunrise.jpg",
+    "alt": "The cathedral and the leaning tower seen across the grass in low sunlight.",
+    "note": "The cathedral is in the foreground of the ground-level photograph."
+  }
+}

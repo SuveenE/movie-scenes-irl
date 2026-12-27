@@ -1,0 +1,49 @@
+{
+  "id": "magic-mike-2012",
+  "film": "Magic Mike",
+  "year": 2012,
+  "imdb": "tt1915581",
+  "credits": {
+    "cinematography": [
+      "Peter Andrews"
+    ],
+    "production": [
+      "Nick Wechsler Productions",
+      "Iron Horse Entertainment",
+      "Extension 765"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Magic_Mike"
+    ]
+  },
+  "place": "Pinellas Bayway",
+  "city": "Tierra Verde",
+  "country": "United States",
+  "lat": 27.650133,
+  "lon": -82.71585,
+  "scene": "Pointing across the water",
+  "description": "A man seen from behind points out across the bay while a woman in a pink top turns toward him.",
+  "analysis": "The extended arm carries the eye across the nearly empty band of gold water, while the second person’s gaze brings it back to the pair.",
+  "hint": "On a public stretch of dry shoreline, frame two friends from the waist up with the bay behind them. Put the nearer person just right of center and have them point toward the horizon.",
+  "angle": "different",
+  "ease": 1,
+  "source": "https://moviemaps.org/movies/lc#2pt",
+  "caution": "Do not stop on the bridge, enter traffic or attempt a jump. Use the original scene as a reference for a land-based variation only.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/32f.10php3.940.jpg",
+    "source": "https://moviemaps.org/images/32f",
+    "credit": "© Warner Bros. · MovieMaps",
+    "alt": "A man seen from behind points out across the bay while a woman in a pink top turns toward him.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tierra_Verde%2C_FL_33715%2C_USA_-_panoramio_%281%29.jpg/500px-Tierra_Verde%2C_FL_33715%2C_USA_-_panoramio_%281%29.jpg",
+    "credit": "William “Patrick” Ma… · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tierra_Verde,_FL_33715,_USA_-_panoramio_(1).jpg",
+    "alt": "A car beside the low concrete barrier on the causeway, with open water on both sides.",
+    "note": "The photo looks along the road near the pin. The film faces out over the bay. Use the shoreline for your version."
+  }
+}

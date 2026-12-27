@@ -1,0 +1,47 @@
+{
+  "id": "hearts-beat-loud-2018",
+  "film": "Hearts Beat Loud",
+  "year": 2018,
+  "imdb": "tt7158430",
+  "credits": {
+    "cinematography": [
+      "Eric Lin"
+    ],
+    "production": [
+      "Burn Later Productions",
+      "Houston King Productions",
+      "Park Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hearts_Beat_Loud"
+    ]
+  },
+  "place": "Columbia Street Esplanade, Red Hook",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.665837,
+  "lon": -74.01123,
+  "scene": "Rose cheers for Sam",
+  "description": "Rose stands beside the waterside railing with both arms raised in front of the industrial waterfront.",
+  "analysis": "The two arms rise above the long horizontal roofs and repeat the vertical accent of the distant wind turbine.",
+  "hint": "From the open waterfront path, line up the turbine on the left and the railing rising toward the right. Have a friend stand just right of center and raise both hands.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://moviemaps.org/movies/3t5#iil",
+  "caution": "Keep the path and cycle route open. Stay behind the waterfront railing.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1btn.atyr5v.940.jpg",
+    "source": "https://moviemaps.org/images/1btn",
+    "credit": "© Hearts Beat Loud, LLC · MovieMaps",
+    "alt": "Rose stands beside the waterside railing with both arms raised in front of the industrial waterfront.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Sunset_Park_Material_Recovery_Facility_%2842856p%29.jpg/500px-Sunset_Park_Material_Recovery_Facility_%2842856p%29.jpg",
+    "credit": "Rhododendrites · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunset_Park_Material_Recovery_Facility_(42856p).jpg",
+    "alt": "The wind turbine and low industrial buildings across the water from the esplanade."
+  }
+}

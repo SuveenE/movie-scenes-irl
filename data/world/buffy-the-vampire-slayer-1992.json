@@ -1,0 +1,46 @@
+{
+  "id": "buffy-the-vampire-slayer-1992",
+  "film": "Buffy the Vampire Slayer",
+  "year": 1992,
+  "imdb": "tt0103893",
+  "credits": {
+    "cinematography": [
+      "James Hayman"
+    ],
+    "production": [
+      "Sandollar Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buffy_the_Vampire_Slayer_(film)",
+      "https://catalog.afi.com/Film/59205-BUFFY-THEVAMPIRESLAYER"
+    ]
+  },
+  "place": "Griffith Park Merry-Go-Round",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.1327,
+  "lon": -118.283793,
+  "scene": "Outside the carousel",
+  "description": "A figure in a letter jacket walks beside the railings and ticket booth of a dark carousel.",
+  "analysis": "The bright jacket sleeves separate the moving figure from the vertical bars and make the empty carousel behind him seem especially still.",
+  "hint": "From an open park path, keep the fence across the middle and put the booth or nearest post at the right edge. Ask a friend in a dark jacket to walk left of center.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://moviemaps.org/movies/8w#ggy",
+  "caution": "Observe park hours and closures. Stay outside any barriers and check posted photography rules.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1dmh.7p1y7r.940.jpg",
+    "source": "https://moviemaps.org/images/1dmh",
+    "credit": "© Twentieth Century Fox Film Corporation · MovieMaps",
+    "alt": "A figure in a letter jacket walks beside the railings and ticket booth of a dark carousel.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Los_Angeles%2C_CA%2C_S_View%2C_Griffith_Park_Merry-Go-Round%2C_2010_-_panoramio.jpg/500px-Los_Angeles%2C_CA%2C_S_View%2C_Griffith_Park_Merry-Go-Round%2C_2010_-_panoramio.jpg",
+    "credit": "Chris English · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles,_CA,_S_View,_Griffith_Park_Merry-Go-Round,_2010_-_panoramio.jpg",
+    "alt": "The striped canopy, fence and low entrance to the Griffith Park carousel."
+  }
+}

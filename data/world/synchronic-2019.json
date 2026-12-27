@@ -1,0 +1,54 @@
+{
+  "id": "synchronic-2019",
+  "film": "Synchronic",
+  "year": 2019,
+  "imdb": "tt9016974",
+  "credits": {
+    "cinematography": [
+      "Aaron Moorhead"
+    ],
+    "production": [
+      "XYZ Films",
+      "Patriot Pictures",
+      "Rustic Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Synchronic_(film)"
+    ]
+  },
+  "place": "Former Six Flags New Orleans",
+  "city": "New Orleans",
+  "country": "United States",
+  "lat": 30.051111,
+  "lon": -89.934417,
+  "scene": "The abandoned amusement park",
+  "description": "Two responders move past a line of tape toward a wooden roller coaster and empty shops.",
+  "analysis": "The bright tape draws a line across the responders while the huge curve of the coaster hangs over the otherwise empty plaza.",
+  "hint": "Study the existing photograph for the low line of shops. For an indoor variation, frame two friends from behind with a diagonal stripe of yellow paper across the lower foreground.",
+  "angle": "context",
+  "ease": 1,
+  "source": "https://www.extstreet.com/Synchronic.html",
+  "caution": "The park is closed. Do not enter the site, cross fences or approach abandoned structures.",
+  "filesOnly": true,
+  "cue": {
+    "time": "00:16:37",
+    "source": "https://www.extstreet.com/Synchronic.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2124842465290277612310.jpg",
+    "source": "https://www.extstreet.com/Synchronic.html",
+    "credit": "Synchronic (2019) via Ext.Street",
+    "alt": "Two responders move past a line of tape toward a wooden roller coaster and empty shops.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Entrance_-_Six_Flags_New_Orleans_ruins.jpg/500px-Entrance_-_Six_Flags_New_Orleans_ruins.jpg",
+    "credit": "gonzo_vision · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Entrance_-_Six_Flags_New_Orleans_ruins.jpg",
+    "alt": "The empty plaza and shuttered shopfronts near the park entrance.",
+    "note": "The archival photo shows the empty plaza. The roller coaster is outside its frame."
+  }
+}

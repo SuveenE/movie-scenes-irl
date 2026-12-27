@@ -1,0 +1,50 @@
+{
+  "id": "the-english-patient-1996",
+  "film": "The English Patient",
+  "year": 1996,
+  "imdb": "tt0116209",
+  "credits": {
+    "cinematography": [
+      "John Seale"
+    ],
+    "production": [
+      "Tiger Moth Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_English_Patient_(film)"
+    ]
+  },
+  "place": "Piazza Pio II",
+  "city": "Pienza",
+  "country": "Italy",
+  "lat": 43.0766,
+  "lon": 11.67875,
+  "scene": "The town square",
+  "description": "People gather beside a stone fountain with a tall square pedestal on the left.",
+  "analysis": "The heavy pedestal limits our view of the square, drawing the small cluster of people right up against its edge.",
+  "hint": "From the public square, let the corner of a stone structure fill the left third. Place friends on the right against the line of brown facades and crop out the sky.",
+  "angle": "context",
+  "ease": 3,
+  "source": "https://www.extstreet.com/The_English_Patient.html",
+  "cue": {
+    "time": "02:01:07",
+    "source": "https://www.extstreet.com/The_English_Patient.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1750386058730457229588363246442206261.jpg",
+    "source": "https://www.extstreet.com/The_English_Patient.html",
+    "credit": "The English Patient (1996) via Ext.Street",
+    "alt": "People gather beside a stone fountain with a tall square pedestal on the left.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/La_piazza_del_Duomo_-_panoramio.jpg/960px-La_piazza_del_Duomo_-_panoramio.jpg",
+    "credit": "Itto Ogami · Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:La_piazza_del_Duomo_-_panoramio.jpg",
+    "alt": "The paved piazza edged by stone palaces and a columned well.",
+    "note": "The photo locates the square. The columned well in the photo has a different shape from the film fountain."
+  }
+}

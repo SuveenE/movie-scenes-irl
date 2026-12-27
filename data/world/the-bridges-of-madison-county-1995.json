@@ -1,0 +1,47 @@
+{
+  "id": "the-bridges-of-madison-county-1995",
+  "film": "The Bridges of Madison County",
+  "year": 1995,
+  "imdb": "tt0112579",
+  "credits": {
+    "cinematography": [
+      "Jack N. Green"
+    ],
+    "production": [
+      "Amblin Entertainment",
+      "Malpaso Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Bridges_of_Madison_County_(film)"
+    ]
+  },
+  "country": "United States",
+  "city": "Winterset",
+  "place": "Holliwell Covered Bridge",
+  "lat": 41.322778,
+  "lon": -93.959444,
+  "source": "https://www.sceen-it.com/sceen/834/The-Bridges-of-Madison-County/Holliwell-Covered-Bridge",
+  "ease": 5,
+  "angle": "similar",
+  "scene": "A meeting at Holliwell",
+  "description": "Francesca and Robert embrace at the entrance to the covered bridge with a spot of daylight at the far end.",
+  "hint": "Stand on the approach facing the opening. Put two friends on the left with the arch above their shoulders. Keep the far exit visible beside them.",
+  "analysis": "The dark tunnel frames the two light faces. A tiny patch of daylight keeps the bridge from looking like a flat wall.",
+  "caution": "Respect posted closures and leave the approach open.",
+  "reference": "https://exploremadisoncounty.com/itineraries/bridges/",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_d4pj2b9b8b6l/i/7721_x2xovw_650.jpg",
+    "source": "https://genery.io/title/the-bridges-of-madison-county-1995",
+    "kind": "frame",
+    "credit": "The Bridges of Madison County (1995) · Genery",
+    "alt": "Francesca and Robert embrace at the entrance to the covered bridge with a spot of daylight at the far end."
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Holliwell_Covered_bridge_16_July_2011.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Holliwell_Covered_bridge_16_July_2011.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Lexandalf · Wikimedia Commons",
+    "alt": "The red wooden portal of Holliwell Covered Bridge and its pale railings above the river."
+  }
+}

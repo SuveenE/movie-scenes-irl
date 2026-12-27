@@ -1,0 +1,52 @@
+{
+  "id": "the-time-travelers-wife-2009",
+  "film": "The Time Traveler's Wife",
+  "year": 2009,
+  "imdb": "tt0452694",
+  "credits": {
+    "cinematography": [
+      "Florian Ballhaus"
+    ],
+    "production": [
+      "New Line Cinema",
+      "Plan B Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Time_Traveler's_Wife_(film)"
+    ]
+  },
+  "place": "Osgoode Hall",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.652222,
+  "lon": -79.385556,
+  "scene": "In the library",
+  "description": "Light from tall windows washes across rows of wooden reading desks and small lamps.",
+  "analysis": "The row of lamps carries the warm light of the nearest desk back into a room otherwise lit by cool daylight.",
+  "hint": "On a visit that allows photography, look down a reading aisle with the windows on the right. Keep one lamp close to the lower edge and let the desks narrow toward the back wall.",
+  "angle": "context",
+  "ease": 2,
+  "source": "https://www.extstreet.com/The_Time_Travelers_Wife.html",
+  "caution": "Check library and courthouse access in advance. Photograph only with permission and keep readers out of shot.",
+  "cue": {
+    "time": "00:04:17",
+    "source": "https://www.extstreet.com/The_Time_Travelers_Wife.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/52145760659199319684603437340863394720574.jpg",
+    "source": "https://www.extstreet.com/The_Time_Travelers_Wife.html",
+    "credit": "The Time Traveler's Wife (2009) via Ext.Street",
+    "alt": "Light from tall windows washes across rows of wooden reading desks and small lamps.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Historic_building_in_downtown_Toronto_on_an_early_snowy_morning._Ontario_courthouse._%2825129051345%29.jpg/960px-Historic_building_in_downtown_Toronto_on_an_early_snowy_morning._Ontario_courthouse._%2825129051345%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Historic_building_in_downtown_Toronto_on_an_early_snowy_morning._Ontario_courthouse._(25129051345).jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "David Whelan · Wikimedia Commons",
+    "alt": "Osgoode Hall behind a row of bare trees in winter.",
+    "note": "The winter photograph locates the library building from the street. The frame shows its interior."
+  }
+}

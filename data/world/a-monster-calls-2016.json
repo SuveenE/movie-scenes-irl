@@ -1,0 +1,49 @@
+{
+  "id": "a-monster-calls-2016",
+  "film": "A Monster Calls",
+  "year": 2016,
+  "imdb": "tt3416532",
+  "credits": {
+    "cinematography": [
+      "Óscar Faura"
+    ],
+    "production": [
+      "Participant Media",
+      "River Road Entertainment",
+      "Apaches Entertainment",
+      "Telecinco Cinema",
+      "Peliculas La Trini"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Monster_Calls_(film)"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "Blackpool",
+  "place": "North Pier",
+  "lat": 53.819,
+  "lon": -3.0593,
+  "source": "https://www.reelstreets.com/films/monster-calls-a/#tab-one-10",
+  "ease": 5,
+  "angle": "different",
+  "scene": "Taking the sea air",
+  "description": "The camera looks across the railings and lamps of North Pier toward two small roofed shelters.",
+  "hint": "From the open promenade look along the side of the pier. Line up the lamp posts so they grow closer together toward the right. Leave a narrow band of water below.",
+  "analysis": "The pattern of thin supports beneath the deck contrasts with the empty gray sky above the lamps.",
+  "caution": "Respect pier closures and watch from the promenade in rough weather.",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_qesb4k7ap3g0/i/3882_sefbah_650.jpg",
+    "source": "https://genery.io/title/a-monster-calls-2016",
+    "kind": "frame",
+    "credit": "A Monster Calls (2016) · Genery",
+    "alt": "The camera looks across the railings and lamps of North Pier toward two small roofed shelters."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Blackpool_North_Pier_Aug_2026_end.jpg/960px-Blackpool_North_Pier_Aug_2026_end.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Blackpool_North_Pier_Aug_2026_end.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Scribwik · Wikimedia Commons",
+    "alt": "An aerial view along the length of North Pier toward the promenade."
+  }
+}

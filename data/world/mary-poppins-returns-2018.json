@@ -1,0 +1,46 @@
+{
+  "id": "mary-poppins-returns-2018",
+  "film": "Mary Poppins Returns",
+  "year": 2018,
+  "imdb": "tt5028340",
+  "credits": {
+    "cinematography": [
+      "Dion Beebe"
+    ],
+    "production": [
+      "Walt Disney Pictures",
+      "Lucamar Productions",
+      "Marc Platt Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mary_Poppins_Returns"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "London",
+  "place": "Tower Bridge from Tower Wharf",
+  "lat": 51.5056,
+  "lon": -0.0753,
+  "source": "https://www.reelstreets.com/films/mary-poppins-returns/#tab-one-4",
+  "ease": 5,
+  "angle": "similar",
+  "scene": "Jack by the Thames",
+  "description": "Jack passes a riverside lamp with both towers of the bridge visible through the blue morning haze.",
+  "hint": "Look east from Tower Wharf. Move until the nearest lamp is clear of the bridge towers. Put a friend in silhouette on the left and try early morning.",
+  "analysis": "The lamppost gives the eye a measure of the distance between the figure on the path and the huge bridge.",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_urawk6hwjfjg/i/123_dxtwj5_650.jpg",
+    "source": "https://genery.io/title/mary-poppins-returns-2018",
+    "kind": "frame",
+    "credit": "Mary Poppins Returns (2018) · Genery",
+    "alt": "Jack passes a riverside lamp with both towers of the bridge visible through the blue morning haze."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tower_Bridge_at_Dawn.jpg/960px-Tower_Bridge_at_Dawn.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Fuzzypiggy · Wikimedia Commons",
+    "alt": "An illuminated Tower Bridge seen from the north bank of the Thames."
+  }
+}

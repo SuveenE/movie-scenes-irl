@@ -1,0 +1,50 @@
+{
+  "id": "shame-2011",
+  "film": "Shame",
+  "year": 2011,
+  "imdb": "tt1723811",
+  "credits": {
+    "cinematography": [
+      "Sean Bobbitt"
+    ],
+    "production": [
+      "Film4",
+      "UK Film Council",
+      "Lipsync Productions",
+      "HanWay Films",
+      "See-Saw Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shame_(2011_film)"
+    ]
+  },
+  "place": "Top of the Standard, High Line",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.740934,
+  "lon": -74.007996,
+  "scene": "Sissy at the microphone",
+  "description": "Sissy sings into a dark microphone in close-up against soft amber light.",
+  "analysis": "The dark microphone lies on the same line as the singer’s mouth, making the quiet expression above it the focus of the performance.",
+  "hint": "At an approved event, frame a consenting performer tightly from the shoulders up. Set the microphone just below the chin and focus on the eyes until the lights behind blur.",
+  "angle": "context",
+  "ease": 2,
+  "source": "https://moviemaps.org/movies/9y#3vy",
+  "caution": "Check the venue’s current rules and arrange permission. Avoid recording other patrons or performances.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/4m4.947dc8.940.jpg",
+    "source": "https://moviemaps.org/images/4m4",
+    "credit": "© Fox Searchlight Pictures · MovieMaps",
+    "alt": "Sissy sings into a dark microphone in close-up against soft amber light.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/The_Standard_High_Line_%2824245%29.jpg/500px-The_Standard_High_Line_%2824245%29.jpg",
+    "credit": "Rhododendrites · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Standard_High_Line_(24245).jpg",
+    "alt": "The upper glass floors of the Standard hotel above the waterfront.",
+    "note": "The photograph identifies the hotel where the bar is located. The performance is indoors."
+  }
+}

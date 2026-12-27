@@ -1,0 +1,52 @@
+{
+  "id": "cop-land-1997",
+  "film": "Cop Land",
+  "year": 1997,
+  "imdb": "tt0118887",
+  "credits": {
+    "cinematography": [
+      "Eric Alan Edwards"
+    ],
+    "production": [
+      "Woods Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cop_Land"
+    ]
+  },
+  "place": "George Washington Bridge",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.8517,
+  "lon": -73.9527,
+  "scene": "The bridge at night",
+  "description": "Lane markings converge beneath steel girders with distant headlights in the middle.",
+  "analysis": "The short white marks grow smaller as they approach the bright distance, making the stretch of road immediately ahead look unusually empty.",
+  "hint": "Use the reference to trace how the painted lines converge under the dark steel deck. For a safe variation, frame an empty pedestrian underpass with its exit in the center.",
+  "angle": "different",
+  "ease": 1,
+  "source": "https://www.extstreet.com/Cop_Land.html",
+  "caution": "Never stop on the bridge or enter a traffic lane for a picture. The pin identifies the bridge only.",
+  "filesOnly": true,
+  "cue": {
+    "time": "00:08:44",
+    "source": "https://www.extstreet.com/Cop_Land.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1796337402400156735.jpg",
+    "source": "https://www.extstreet.com/Cop_Land.html",
+    "credit": "Cop Land (1997) via Ext.Street",
+    "alt": "Lane markings converge beneath steel girders with distant headlights in the middle.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/George_Washington_Bridge_at_dusk.jpg/500px-George_Washington_Bridge_at_dusk.jpg",
+    "credit": "John Sears · Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:George_Washington_Bridge_at_dusk.jpg",
+    "alt": "A close look at the arch and intersecting steel members of the bridge tower.",
+    "note": "The photograph looks up at a tower. The film looks along the road."
+  }
+}

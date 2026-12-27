@@ -1,0 +1,51 @@
+{
+  "id": "jackie-brown-1997",
+  "film": "Jackie Brown",
+  "year": 1997,
+  "imdb": "tt0119396",
+  "credits": {
+    "cinematography": [
+      "Guillermo Navarro"
+    ],
+    "production": [
+      "A Band Apart"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jackie_Brown"
+    ]
+  },
+  "place": "Del Amo Fashion Center",
+  "city": "Torrance",
+  "country": "United States",
+  "lat": 33.834294,
+  "lon": -118.350708,
+  "scene": "The first look inside Del Amo Mall",
+  "description": "Two figures cross the patterned floor of a mall atrium beneath a title naming the location.",
+  "analysis": "The tiny shoppers visible beneath the large white lettering let the audience measure the scale of the mall before following anyone through it.",
+  "hint": "From a permitted upper-level public walkway, look down toward the central floor and center a pair of friends walking away below. Leave enough of the facing shops to frame the top.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.extstreet.com/Jackie_Brown.html",
+  "caution": "Check mall photography rules and stay well behind railings. Avoid identifiable shoppers.",
+  "cue": {
+    "time": "01:18:54",
+    "source": "https://www.extstreet.com/Jackie_Brown.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/56183076848463306424301970.jpg",
+    "source": "https://www.extstreet.com/Jackie_Brown.html",
+    "credit": "Jackie Brown (1997) via Ext.Street",
+    "alt": "Two figures cross the patterned floor of a mall atrium beneath a title naming the location.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Interior_of_Del_Amo_Fashion_Center.jpg/500px-Interior_of_Del_Amo_Fashion_Center.jpg",
+    "credit": "Rjung2k · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Del_Amo_Fashion_Center.jpg",
+    "alt": "A view from an upper floor across the bright central shopping gallery.",
+    "note": "The center has been redeveloped. This is an upper-level view of the mall today, with different stores and floor finishes."
+  }
+}

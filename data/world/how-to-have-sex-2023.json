@@ -1,0 +1,58 @@
+{
+  "id": "how-to-have-sex-2023",
+  "film": "How To Have Sex",
+  "year": 2023,
+  "imdb": "tt22890246",
+  "credits": {
+    "cinematography": [
+      "Nicolas Canniccioni"
+    ],
+    "production": [
+      "Film4",
+      "BFI",
+      "mk2 Films",
+      "Head Gear Films",
+      "Metrol Technology",
+      "Umedia",
+      "Wild Swim Films",
+      "Heretic"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/How_to_Have_Sex"
+    ]
+  },
+  "place": "Heraklion International Airport",
+  "city": "Heraklion",
+  "country": "Greece",
+  "lat": 35.339722,
+  "lon": 25.180278,
+  "scene": "The terminal windows",
+  "description": "Rows of chairs face the airport windows with a plane in the bright distance.",
+  "analysis": "The rigid window grid divides the open runway into small boxes, making the travelers seem separated from the aircraft outside.",
+  "hint": "From an approved waiting area, place a window upright just left of center. Aim across a row of empty seats toward daylight and keep the ceiling lights along the upper edge.",
+  "angle": "context",
+  "ease": 2,
+  "source": "https://www.extstreet.com/How_To_Have_Sex.html",
+  "caution": "Use a permitted passenger area only. Avoid security points, staff, documents and other travelers.",
+  "cue": {
+    "time": "01:24:49",
+    "source": "https://www.extstreet.com/How_To_Have_Sex.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1640591429037205166544884401144.jpg",
+    "source": "https://www.extstreet.com/How_To_Have_Sex.html",
+    "credit": "How To Have Sex (2023) via Ext.Street",
+    "alt": "Rows of chairs face the airport windows with a plane in the bright distance.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Heraklion_airport%2C_main_building.jpg/960px-Heraklion_airport%2C_main_building.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Heraklion_airport,_main_building.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Jcornelius · Wikimedia Commons",
+    "alt": "The exterior of the airport terminal under its large Greek lettering.",
+    "note": "The location photo identifies the terminal from outside. The scene is in a waiting area."
+  }
+}

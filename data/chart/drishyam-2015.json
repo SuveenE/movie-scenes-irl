@@ -1,0 +1,48 @@
+{
+  "id": "drishyam-2015",
+  "film": "Drishyam",
+  "year": 2015,
+  "imdb": "tt4430212",
+  "credits": {
+    "cinematography": [
+      "Avinash Arun"
+    ],
+    "production": [
+      "Panorama Studios",
+      "Viacom18 Motion Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Drishyam_(2015_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Old Goa",
+  "place": "Divar Island ferry, Mandovi River",
+  "lat": 15.506805,
+  "lon": 73.913446,
+  "scene": "Vijay at the ferry rail",
+  "description": "In white and sunglasses, Vijay rests his wrists over a blue rail as the Divar ferry crosses the Mandovi.",
+  "analysis": "The post at left balances Vijay on the right. With the tree line at shoulder height, the tilt of his head breaks through into the sky.",
+  "hint": "From the passenger area, face the river and hold the camera level at chest height. Put a friend in a white shirt in the right third with wrists crossed, head tilted left and the far bank just behind their shoulders.",
+  "caution": "Follow crew directions. Stay inside the passenger rail and clear of the ramp and vehicles. Skip the shot if the crossing is busy.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.gomantaktimes.com/my-goa/art-culture/drishyam-2-to-be-shot-in-goa",
+  "reference": "https://www.openstreetmap.org/node/1693125874",
+  "still": {
+    "url": "https://media.assettype.com/gomantaktimes/2022-02/58ba74ef-936e-4122-b9ff-f8617de07e02/Drishyam_1.png",
+    "source": "https://www.gomantaktimes.com/my-goa/art-culture/drishyam-2-to-be-shot-in-goa",
+    "kind": "frame",
+    "credit": "Drishyam (2015) · Gomantak Times",
+    "alt": "Vijay tilts his head beside a blue post on the ferry with a wooded shore behind him."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ferry_at_Mandovi_River%2C_Old_Goa.jpg/960px-Ferry_at_Mandovi_River%2C_Old_Goa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferry_at_Mandovi_River,_Old_Goa.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Dudva · Wikimedia Commons",
+    "alt": "Blue ferry with a lowered ramp and a wooded riverbank at Old Goa.",
+    "note": "The pin marks the Old Goa boarding point for Divar. The photo shows the crossing from shore. The exact boat and section of the route are unconfirmed."
+  }
+}

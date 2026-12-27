@@ -1,0 +1,49 @@
+{
+  "id": "seven-psychopaths-2012",
+  "film": "Seven Psychopaths",
+  "year": 2012,
+  "imdb": "tt1931533",
+  "credits": {
+    "cinematography": [
+      "Ben Davis"
+    ],
+    "production": [
+      "Blueprint Pictures",
+      "Film4",
+      "BFI",
+      "HanWay Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Seven_Psychopaths"
+    ]
+  },
+  "place": "Joshua Tree National Park",
+  "city": "Joshua Tree",
+  "country": "United States",
+  "lat": 34.13394,
+  "lon": -116.3155,
+  "scene": "Walking away into the desert",
+  "description": "A man walks away on the right while a red car sits across the left edge of a flat desert landscape.",
+  "analysis": "The empty strip between the man and the red car makes the decision to walk away register before we can see where he is going.",
+  "hint": "Use an open pedestrian trail near a designated visitor stop. Frame a friend walking away on the right and keep a parked vehicle or large rock on the left against a low horizon.",
+  "angle": "context",
+  "ease": 3,
+  "source": "https://moviemaps.org/movies/o9#315",
+  "caution": "The pin marks the Joshua Tree Visitor Center. Stay on marked routes, away from traffic, and avoid excessive heat.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3ln.eshlpd.940.jpg",
+    "source": "https://moviemaps.org/images/3ln",
+    "credit": "© CBS Films · MovieMaps",
+    "alt": "A man walks away on the right while a red car sits across the left edge of a flat desert landscape.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Joshua_Tree_-_Cyclops_%2B_Potato_Head_-_Sunrise.jpg/960px-Joshua_Tree_-_Cyclops_%2B_Potato_Head_-_Sunrise.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_-_Cyclops_%2B_Potato_Head_-_Sunrise.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Jarek Tuszyński · Wikimedia Commons",
+    "alt": "The dry desert floor and rounded rock formations of Joshua Tree National Park.",
+    "note": "The comparison shows the park landscape. The precise roadside in the frame is not identified."
+  }
+}

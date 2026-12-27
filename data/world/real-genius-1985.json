@@ -1,0 +1,51 @@
+{
+  "id": "real-genius-1985",
+  "film": "Real Genius",
+  "year": 1985,
+  "imdb": "tt0089886",
+  "credits": {
+    "cinematography": [
+      "Vilmos Zsigmond"
+    ],
+    "production": [
+      "Delphi III Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Real_Genius"
+    ]
+  },
+  "place": "Occidental College, Eagle Rock",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.1271,
+  "lon": -118.2109,
+  "scene": "Books on the steps",
+  "description": "A student in a striped shirt stands beside sunlit steps and a pale column.",
+  "analysis": "The narrow bands of shadow on the stairs repeat the stripes across the student’s back, making the still figure part of the architecture.",
+  "hint": "During a permitted visit, choose a sunlit staircase with a column at the side. Place a friend with books near the center facing away and let the shadows on the steps run diagonally behind them.",
+  "angle": "context",
+  "ease": 3,
+  "source": "https://www.extstreet.com/Real_Genius.html",
+  "caution": "Check campus visitor policies, avoid students and leave steps clear.",
+  "cue": {
+    "time": "00:28:45",
+    "source": "https://www.extstreet.com/Real_Genius.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2003057264392150964065071.jpg",
+    "source": "https://www.extstreet.com/Real_Genius.html",
+    "credit": "Real Genius (1985) via Ext.Street",
+    "alt": "A student in a striped shirt stands beside sunlit steps and a pale column.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Johnson_Student_Center_and_Freeman_College_Union_%28cropped%29.jpg/960px-Johnson_Student_Center_and_Freeman_College_Union_%28cropped%29.jpg",
+    "credit": "The original uploader was Geographer at English Wikipedia . · Wikimedia Commons",
+    "license": "CC BY 1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Johnson_Student_Center_and_Freeman_College_Union_(cropped).jpg",
+    "alt": "A long arched walkway beneath a white campus tower.",
+    "note": "The photograph shows the campus architecture. The exact steps in the frame are not identified."
+  }
+}

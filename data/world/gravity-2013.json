@@ -1,0 +1,48 @@
+{
+  "id": "gravity-2013",
+  "film": "Gravity",
+  "year": 2013,
+  "imdb": "tt1454468",
+  "credits": {
+    "cinematography": [
+      "Emmanuel Lubezki"
+    ],
+    "production": [
+      "Heyday Films",
+      "Esperanto Filmoj"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gravity_(2013_film)"
+    ]
+  },
+  "place": "Face Canyon area, Lake Powell",
+  "city": "Lake Powell",
+  "country": "United States",
+  "lat": 36.9941,
+  "lon": -111.48994,
+  "scene": "The capsule reaches the water",
+  "description": "A small capsule cuts into the surface of the lake beneath a web of parachute lines.",
+  "analysis": "The parachute lines meet at the tiny capsule, giving the eye a precise point to follow in a vast field of pale sky and water.",
+  "hint": "Use the reference for the low waterline. From a permitted shore viewpoint well back from the water, set the sandstone horizon low and leave the sky open over a small distant object.",
+  "angle": "context",
+  "ease": 1,
+  "source": "https://moviemaps.org/movies/qt#3xg",
+  "caution": "The pin identifies Wahweap Marina as a regional landmark. The water landing is for reference only. Keep out of the water and boat lanes.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/5rs.b8fsr5.940.jpg",
+    "source": "https://moviemaps.org/images/5rs",
+    "credit": "© Warner Bros. Entertainment Inc. · MovieMaps",
+    "alt": "A small capsule cuts into the surface of the lake beneath a web of parachute lines.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Lake_Powell._%2816867385857%29.jpg/500px-Lake_Powell._%2816867385857%29.jpg",
+    "credit": "Bernard Spragg. NZ from Christchurch, New Zealand · Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Powell._(16867385857).jpg",
+    "alt": "Sunlit sandstone formations reflected in Lake Powell.",
+    "note": "The photograph shows the same lake in a different area. The specific inlet and landing point are outside this view."
+  }
+}

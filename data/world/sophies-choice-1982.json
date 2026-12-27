@@ -1,0 +1,46 @@
+{
+  "id": "sophies-choice-1982",
+  "film": "Sophie's Choice",
+  "year": 1982,
+  "imdb": "tt0084707",
+  "credits": {
+    "cinematography": [
+      "Nestor Almendros"
+    ],
+    "production": [
+      "ITC Entertainment",
+      "Keith Barish Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sophie's_Choice_(film)"
+    ]
+  },
+  "country": "United States",
+  "city": "New York City",
+  "place": "Brooklyn Bridge",
+  "lat": 40.7057,
+  "lon": -73.9964,
+  "source": "https://www.sceen-it.com/sceen/1008/Sophie-s-Choice/The-Brooklyn-Bridge",
+  "ease": 4,
+  "angle": "different",
+  "scene": "The climb to the arches",
+  "description": "Two stone arches rise above a symmetrical web of cables along the Brooklyn Bridge walkway.",
+  "hint": "Use the pedestrian path. Frame one tower head on, with the center line between the two arches and the cables entering both upper corners. Try blue hour.",
+  "analysis": "Repeating cables make the dark stone tower appear to converge on the small patch of blue above the walkway.",
+  "caution": "Keep moving on the busy walkway. Never use the traffic or bike lanes.",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_hz8bhl7kpjo1/i/8826_xpzi71_650.jpg",
+    "source": "https://genery.io/title/sophies-choice-1982",
+    "kind": "frame",
+    "credit": "Sophie's Choice (1982) · Genery",
+    "alt": "Two stone arches rise above a symmetrical web of cables along the Brooklyn Bridge walkway."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg/960px-Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach,_New_York.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Christian David · Wikimedia Commons",
+    "alt": "The bridge deck and stone towers seen from across the East River in daylight."
+  }
+}
