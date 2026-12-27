@@ -719,6 +719,12 @@ for (const width of [320, 390, 768, 1360]) {
     const rome = catalog.find(s => s.id === 'bonnie-and-clyde-italian-style-1983')
     test.skip(!!rome.withheld, 'This reference is withheld')
     await page.setViewportSize({width, height: 850})
+    for (const [url, height] of [[rome.still.url, 384], [rome.placeView.url, 336]]) {
+      await page.route(url, route => route.fulfill({
+        contentType: 'image/svg+xml',
+        body: `<svg xmlns="http://www.w3.org/2000/svg" width="500" height="${height}"><rect width="500" height="${height}"/></svg>`,
+      }))
+    }
     await page.goto('/#scene/' + rome.id)
     await expect(page.getByRole('link', {name: 'Open in Google Maps'})).toBeInViewport()
     await expect(page.locator('.pair .sketch')).toHaveCount(2)
@@ -737,13 +743,23 @@ for (const width of [320, 390, 768, 1360]) {
     await expect(page.locator('.pair .sketch, .pair .pencil')).toHaveCount(0)
     await page.getByRole('button', {name:'Show notes'}).click()
     for (const name of ['Enlarge film frame', 'Enlarge location photo']) {
-      await page.getByRole('button', {name}).click()
+      const trigger = page.getByRole('button', { name })
+      const original = await trigger.evaluate(button => button.clientWidth)
+      await trigger.click()
       const dialog = page.getByRole('dialog')
       await expect(dialog.locator('.sketch')).toBeVisible()
       await expect(dialog.locator('canvas')).toBeInViewport()
       expect(await dialog.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true)
-      await page.keyboard.press('Escape')
+      const enlarged = await dialog.locator('canvas').evaluate(canvas => canvas.clientWidth)
+      expect(enlarged).toBeGreaterThan(original)
+      if (name === 'Enlarge film frame') {
+        expect(enlarged).toBeLessThanOrEqual(720)
+        await page.keyboard.press('Escape')
+      } else {
+        await dialog.getByRole('button', {name: 'Close image'}).click()
+      }
       await expect(dialog).toHaveCount(0)
+      await expect(trigger).toBeFocused()
     }
 
     const steps = page.locator('.steps button')

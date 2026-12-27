@@ -29,6 +29,7 @@ function Enlargement({ image, alt, point, close }: {
   const ref = useRef<HTMLDialogElement>(null)
   const ratio = aspect(image)
   const width = image instanceof HTMLImageElement ? Math.min(image.naturalWidth, 1600, 1600 * ratio) : image.width
+  const displayWidth = Math.max(720, width)
   useEffect(() => {
     const dialog = ref.current!
     const canvas = dialog.querySelector('canvas')!
@@ -36,11 +37,11 @@ function Enlargement({ image, alt, point, close }: {
     dialog.showModal()
     return () => dialog.close()
   }, [image])
-  return <dialog className="guide-zoom" ref={ref} onCancel={close} aria-label={alt} onClick={e => {
-    if (e.target === e.currentTarget) close()
+  return <dialog className="guide-zoom" ref={ref} onClose={close} aria-label={alt} onClick={e => {
+    if (e.target === e.currentTarget) e.currentTarget.close()
   }}>
-    <button className="round" onClick={close} aria-label="Close image"><X /></button>
-    <div style={{ width: `min(86vw, ${70 * ratio}dvh, ${width}px)` }}>
+    <button className="round" onClick={() => ref.current?.close()} aria-label="Close image"><X /></button>
+    <div style={{ width: `min(86vw, ${76 * ratio}dvh, ${displayWidth}px)` }}>
       <canvas width={Math.round(width)} height={Math.round(width / ratio)} aria-label={alt} role="img" />
       {point && <Sketch point={point} ratio={ratio} />}
     </div>
