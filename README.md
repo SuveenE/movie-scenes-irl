@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  Explore <b>1,976 scenes from 1,963 films in 84 countries and territories</b> on a hand-drawn globe. See the film frame, find the spot on Google Maps and line up your camera.
+  Explore <b>2,013 scenes from 2,000 films in 85 countries and territories</b> on a hand-drawn globe. See the film frame, find the spot on Google Maps and line up your camera.
 </p>
 
 <p align="center">
@@ -88,20 +88,20 @@ Bookmark places you want to try. After the shot, select **Mark as recreated**. T
 
 ## What the catalog contains
 
-Every entry has a location, a description of the moment, an original reading of the shot and a tip on framing it. All 1,976 include sourced cinematography and production credits. These identify the filmmakers and selected companies. They do not establish current copyright ownership. **Pins are starting points.** Exact camera positions have not been verified in the field. Check access and current photography rules before traveling. Some sets have disappeared.
+Every entry has a location, a description of the moment, an original reading of the shot and a tip on framing it. All 2,013 include sourced cinematography and production credits. These identify the filmmakers and selected companies. They do not establish current copyright ownership. **Pins are starting points.** Exact camera positions have not been verified in the field. Check access and current photography rules before traveling. Some sets have disappeared.
 
 | Reference | Coverage |
 | --- | --- |
-| Film images | All 1,976 guides identify a **Film frame** through an archive, shot comparison or film excerpt. [See the evidence for four recent matches](docs/frame-research.md). One linked YouTube preview is excluded from alignment. |
-| Location photos | 95 guides use bundled photos and 1,881 load photos from their publishers. A few films share a view of the same landmark. The three **Area photo** captions identify broader views. Photos may show a different angle, date or part of the site. |
+| Film images | All 2,013 guides identify a **Film frame** through an archive, shot comparison or film excerpt. [See the evidence for four recent matches](docs/frame-research.md). One linked YouTube preview is excluded from alignment. |
+| Location photos | 95 guides use bundled photos and 1,918 load photos from their publishers. A few films share a view of the same landmark. The **Area photo** captions identify broader views. Photos may show a different angle, date or part of the site. |
 | Timing | 667 guides have a sourced scene cue or frame time. A cue can refer to a sequence, and release cuts can differ. |
 | More comparisons | Every guide links to the image sources. 83 also include a `shot` link, sometimes to a different moment at the same venue. |
 
-The *Tears of Steel* frame at 00:00:40 is bundled under CC BY 3.0. The other 1,975 film images load over the network from [credited publishers](ATTRIBUTION.md#references-served-by-other-sites). Third-party URLs can change. If a film image fails, use the source link. A failed location photo falls back to a regional map.
+The *Tears of Steel* frame at 00:00:40 is bundled under CC BY 3.0. The other 2,012 film images load over the network from [credited publishers](ATTRIBUTION.md#references-served-by-other-sites). Third-party URLs can change. If a film image fails, use the source link. A failed location photo falls back to a regional map.
 
 ### Help find a missing frame
 
-Across the guides and [Missing frames](http://localhost:4173/#index?missing=1), Explore covers 2,557 distinct titles. **1,963 have guides.** The other 594 are research requests. Start with the [remaining live-action chart titles](http://localhost:4173/#index?missing=1&imdb=250) or search for a film. Open its gallery or trailer, identify the shot and choose **Suggest a frame** to share links on GitHub. Verify any suggested place before planning a visit.
+Across the guides and [Missing frames](http://localhost:4173/#index?missing=1), Explore covers 2,589 distinct titles. **2,000 have guides.** The other 589 are research requests. Start with the [remaining live-action chart titles](http://localhost:4173/#index?missing=1&imdb=250) or search for a film. Open its gallery or comparison page, identify the shot and choose **Suggest a frame** to share links on GitHub. Verify any suggested place before planning a visit.
 
 ### Finding films from the IMDb Top 250
 
@@ -113,7 +113,7 @@ Try the [steps in Parasite](data/extstreet/parasite-2019.json), [the ferry in Ja
 
 Movie Scenes IRL is free and ad-free. The globe shows a single selected film reference at up to 360 pixels wide alongside the location. The guide shows it at up to 720 pixels wide. The index and saved list show location photos or a map when a publisher combines both images in a single file. The live camera can reuse this reference where the guide permits it. The browser may receive a larger file from its publisher. The app offers no standalone film download.
 
-Run `npm run rights` to review the two images in each guide separately. Of 1,976 guides, one frame has a recorded license and 1,975 require an individual assessment for the intended use. Of the location photos, 1,397 have links to terms or public domain designations and 579 need further review. See [how to interpret the report](COPYRIGHT.md#audit-a-release).
+Run `npm run rights` to review the two images in each guide separately. Of 2,013 guides, one frame has a recorded license and 2,012 require an individual assessment for the intended use. Of the location photos, 1,428 have links to terms or public domain designations and 585 need further review. See [how to interpret the report](COPYRIGHT.md#audit-a-release).
 
 [Report a rights concern](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=copyright.yml) or use the link on the globe or in a guide to include the scene ID. GitHub issues are public. Leave out personal information. The [policy](COPYRIGHT.md) explains removal requests and provides an alternative for viewers without access.
 

@@ -55,13 +55,19 @@ For the [2015 Hindi version of Drishyam](../data/chart/drishyam-2015.json), [Gom
 
 Three titles still need a match. We could not verify the exact lake in *Children of Heaven* or the stretch of beach in *Maharaja*. For *Gangs of Wasseypur*, a published disc review has frames but the venue for an individual shot still needs checking.
 
+### Reaching 2,000 films
+
+Starting with 1,314 films, we matched 97 of the 686 requests and added 589 more films from other searches. We prioritized the chart gaps, used IMDb vote counts to find widely seen films and included regional hits. Each new guide has a distinct IMDb title ID. The atlas now has 2,013 guides for 2,000 films.
+
+Of those 686 additions, 180 show a matching angle and 316 show a similar angle. Another 96 show the same place from a different angle. The remaining 94 offer location context. For example, [The Hunger Games](../data/world/the-hunger-games-2012.json) shows how the falls line up behind Katniss. [Juror #2](../data/world/juror-2-2024.json) uses a park sign to identify Monterey Square, where the crew filmed the coffee cart scene. The [image credits](../ATTRIBUTION.md) and [rights report](../COPYRIGHT.md#audit-a-release) cover these sources separately.
+
 ### Checking the film requests
 
 A title and a venue can both be right while the frame shows a different place. For [Death in Venice](../data/world/death-in-venice-1971.json), the hotel was a lead. The domes and the tower on the point in the frame identify the waterfront at Punta della Dogana. The guide points to that view and explains where to look back across the water.
 
-Prioritize comparisons that show the same viewpoint, such as [Jules and Jim](../data/world/jules-and-jim-1962.json). Compare fixed features like the openings in the railings, the line of the horizon and the buildings on either side. If the surviving photo shows the approach or another part of the site, choose **Context** and explain what the visitor will still have to find. Leave the film in research when the shot or the venue is uncertain. Check each new guide in the built site with `npm run check:pairs -- <scene-id>`. A successful image load only confirms availability.
+Prioritize comparisons that show the same viewpoint, such as [Jules and Jim](../data/world/jules-and-jim-1962.json). Compare fixed features like the openings in the railings, the line of the horizon and the buildings on either side. If the surviving photo shows the approach or another part of the site, choose **Location only** and explain what the visitor will still have to find. Leave the film in research when the shot or the venue is uncertain. Check each new guide in the built site with `npm run check:pairs -- <scene-id>`. A successful image load only confirms availability.
 
-The [594 film requests](../research/films.json) each have a gallery or comparison link. For 403 films we also have a tentative filming location. The location and gallery are independent leads. Neither proves that a particular shot shows that place. We matched publisher records by title and release year, checked IDs against the atlas and screened for animation using film type and genre metadata. Some links were found through publisher indexes. We have not checked every image on those sites.
+The [589 film requests](../research/films.json) each have a gallery or comparison link. For 398 films we also have a tentative filming location. The location and gallery are independent leads. Neither proves that a particular shot shows that place. We matched publisher records by title and release year, checked IDs against the atlas and screened for animation using film type and genre metadata. Some links were found through publisher indexes. We have not checked every image on those sites.
 
 1. Match the release and cut. Find a frame with recognizable landmarks and record the source and timing if known.
 2. Verify the real filming site independently of the story. Check rooflines, doorways and sightlines against a separately credited location photo.

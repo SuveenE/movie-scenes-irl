@@ -1,0 +1,51 @@
+{
+  "id": "the-dark-tower-2017",
+  "film": "The Dark Tower",
+  "year": 2017,
+  "imdb": "tt1648190",
+  "city": "Graskop",
+  "country": "South Africa",
+  "place": "Blyde River Canyon Nature Reserve",
+  "lat": -24.57366,
+  "lon": 30.79849,
+  "scene": "Looking into Mid-World",
+  "description": "A pale blue gorge recedes into mist between two steep wooded slopes.",
+  "hint": "Start at the Three Rondavels viewpoint and use a longer lens to isolate a V between the near ridges with a strip of blue haze behind.",
+  "analysis": "The dark vertical cliff at the right gives the distant blue valley its extraordinary depth.",
+  "source": "https://www.atlasofwonders.com/2017/07/the-dark-tower-filming-locations.html",
+  "credits": {
+    "cinematography": [
+      "Rasmus Videbæk"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "MRC",
+      "Imagine Entertainment",
+      "Weed Road Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Dark_Tower_(2017_film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRoubHWi1ZXz5_XTVwx2r5UBxA_2AeMdU1INIZ175KM7XEhVDNfOfrlkXa2-Pkd9dCYn63zAdCtO60sTpz6-UJw0MS-zGBmhfxLHZAM7UZV31Ns7DdTBXxX9ADgTfBb4dFTw3BQQxt-f-gqspUP670zGL0z7-36VCvJSQ32Nbnid5wWw/s1600/6.jpg",
+    "source": "https://www.atlasofwonders.com/2017/07/the-dark-tower-filming-locations.html",
+    "screenRatio": 2.18281,
+    "alt": "A pale blue gorge recedes into mist between two steep wooded slopes.",
+    "credit": "The Dark Tower (2017) · Atlas of Wonders",
+    "kind": "frame",
+    "screenPosition": "top"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/20131119_162543b.jpg/960px-20131119_162543b.jpg",
+    "credit": "Claudirene · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:20131119_162543b.jpg",
+    "alt": "Forested ridges drop toward water in Blyde River Canyon.",
+    "note": "The pin marks an accessible reserve viewpoint. The precise aerial angle is unknown."
+  },
+  "caution": "Observe reserve opening hours and keep behind barriers."
+}

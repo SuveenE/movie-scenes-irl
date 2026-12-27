@@ -1,0 +1,45 @@
+{
+  "id": "hubie-halloween-2020",
+  "film": "Hubie Halloween",
+  "year": 2020,
+  "imdb": "tt10682266",
+  "city": "Salem",
+  "country": "United States",
+  "place": "Salem Witch Museum",
+  "lat": 42.523734,
+  "lon": -70.891141,
+  "scene": "A line outside the museum",
+  "description": "Visitors wait beneath a pointed doorway while a figure rises from a large rock on the left.",
+  "hint": "From the common side of the street, put the statue at left and zoom until the entrance fills the right half of the picture.",
+  "analysis": "The statue and its rock interrupt the line of visitors and give the view a much deeper foreground.",
+  "source": "https://www.atlasofwonders.com/2020/10/hubie-halloween-locations.html",
+  "credits": {
+    "cinematography": [
+      "Seamus Tierney"
+    ],
+    "production": [
+      "Happy Madison Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hubie_Halloween"
+    ]
+  },
+  "ease": 5,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgetwNCvWXhtZn-v4S7IXe4roBVjpDGxjvRNQEPWvP6yoXca-H7mj_OHlFVeb2oHLk6F405FLl9DZZOYHWGv5bzQlKJrXn3mM2Ht0SlHPXwnpVM4af6y6BSXf8C7_pr7ol7wTojuuDKXYM-lhF_TlMUoQe2OhLAGi5vgxskPUPhAykmAQ/s1600/8.jpg",
+    "source": "https://www.atlasofwonders.com/2020/10/hubie-halloween-locations.html",
+    "alt": "Visitors wait beneath a pointed doorway while a figure rises from a large rock on the left.",
+    "credit": "Hubie Halloween (2020) · Atlas of Wonders",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Salem_Witch_Museum%2C_January_2021.jpg/960px-Salem_Witch_Museum%2C_January_2021.jpg",
+    "credit": "Fletcher · Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Salem_Witch_Museum,_January_2021.jpg",
+    "alt": "The central window of the Salem Witch Museum glows red above the stone doorway.",
+    "note": "The evening photo faces the museum without the foreground statue."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "the-revenant-2015",
+  "film": "The Revenant",
+  "year": 2015,
+  "imdb": "tt1663202",
+  "city": "Libby",
+  "country": "United States",
+  "place": "Kootenai Falls",
+  "lat": 48.448001,
+  "lon": -115.782668,
+  "scene": "The river sweeps Glass away",
+  "description": "A line of white water runs diagonally across the foreground below a narrowing valley.",
+  "hint": "From a signed viewpoint, crop the nearer bank away and angle across the drop with the valley opening in the upper third.",
+  "analysis": "The calm V of the distant hills makes the sudden drop across the bottom of the frame feel steeper.",
+  "source": "https://www.atlasofwonders.com/2016/01/the-revenant-filming-locations.html",
+  "credits": {
+    "cinematography": [
+      "Emmanuel Lubezki"
+    ],
+    "production": [
+      "Regency Enterprises",
+      "RatPac Entertainment",
+      "New Regency",
+      "Anonymous Content",
+      "M Productions",
+      "Appian Way Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Revenant_(2015_film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "different",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZrRYrd8TTfK7U7_3R9ioQyOyQ_Q0ZiGUz3QfW3xyNEEZYv82mxQtQRI7B2MzdfQ8WlMXaqFYupudZWQy-e4fkUWScT3BxxrVdRG5eiIoYkSrejHAhu-FW6A8azeytMqCWtagzYkl31B7WHTA2HiJusEWyGzrDyf_yrj8Us5lmHbScYIF0hI9TmTsFAXU/s800/9.jpg",
+    "source": "https://www.atlasofwonders.com/2016/01/the-revenant-filming-locations.html",
+    "screenRatio": 2.42424,
+    "alt": "A line of white water runs diagonally across the foreground below a narrowing valley.",
+    "credit": "The Revenant (2015) · Atlas of Wonders",
+    "kind": "frame",
+    "screenPosition": "top"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Kootenai_Falls_2019-07-13.jpg/960px-Kootenai_Falls_2019-07-13.jpg",
+    "credit": "Jeff Hitchcock · Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kootenai_Falls_2019-07-13.jpg",
+    "alt": "Rapids split around a rock shelf beneath the wooded slopes of the Kootenai River.",
+    "note": "The film adds snowy hills to this Montana river."
+  },
+  "caution": "Use the trail viewpoints and keep well away from the water.",
+  "metatake": "the-revenant-2015"
+}

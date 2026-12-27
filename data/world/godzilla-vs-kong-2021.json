@@ -1,0 +1,45 @@
+{
+  "id": "godzilla-vs-kong-2021",
+  "film": "Godzilla vs. Kong",
+  "year": 2021,
+  "imdb": "tt5034838",
+  "city": "Honolulu",
+  "country": "United States",
+  "place": "Aloha Tower Marketplace",
+  "lat": 21.306563,
+  "lon": -157.865652,
+  "scene": "Panic at the waterfront",
+  "description": "Strings of warm lights hang above red terrace umbrellas beneath an upper gallery.",
+  "hint": "On a public walkway by the marketplace, face a two-tier gallery at dusk and put a line of umbrellas or tables along the lower edge.",
+  "analysis": "The light strings dip toward the near tables while the upper rail divides the crowded terrace into two levels.",
+  "source": "https://www.atlasofwonders.com/2021/04/where-was-godzilla-vs-kong-filmed.html",
+  "credits": {
+    "cinematography": [
+      "Ben Seresin"
+    ],
+    "production": [
+      "Legendary Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Godzilla_vs._Kong"
+    ]
+  },
+  "ease": 3,
+  "angle": "context",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxiD5Uu9aDYV2HNcNsQUH9QO_pXX0rl6tcwLNH3T10ieXsMxv_b5JiBlIt33ub-Li_XLBEYCSPY1ciaPjIkU1mO22_du-YUcUA5lLDET55WY4eGAcTIe87XgQg7T_MWrlhQQQhYMlw60L0AbJbRMMxdY8S8t0jpWJax2MdQD2KFPY60w/s1600/3.jpg",
+    "source": "https://www.atlasofwonders.com/2021/04/where-was-godzilla-vs-kong-filmed.html",
+    "alt": "Strings of warm lights hang above red terrace umbrellas beneath an upper gallery.",
+    "credit": "Godzilla vs. Kong (2021) · Atlas of Wonders",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/01-front.jpg/960px-01-front.jpg",
+    "credit": "Sharkyaloha2017 · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:01-front.jpg",
+    "alt": "Green roofs of Aloha Tower Marketplace run along Honolulu Harbor.",
+    "note": "The waterfront photo shows the complex that stood in for Pensacola. The exact terrace is hard to identify."
+  }
+}

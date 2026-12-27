@@ -1,0 +1,50 @@
+{
+  "id": "killers-of-the-flower-moon-2023",
+  "film": "Killers of the Flower Moon",
+  "year": 2023,
+  "imdb": "tt5537002",
+  "city": "Norman",
+  "country": "United States",
+  "place": "Carpenter Hall, University of Oklahoma",
+  "lat": 35.210324,
+  "lon": -97.44417,
+  "scene": "Across the North Oval",
+  "description": "People pass the arched entry of a long Gothic building in the black-and-white opening footage.",
+  "hint": "From the North Oval path, put the doorway left of center and let a companion walk across the lower right as you shoot in monochrome.",
+  "analysis": "The pale stone grid makes the moving figures stand out and gives the opening the texture of a newsreel.",
+  "source": "https://www.atlasofwonders.com/2023/12/where-was-killers-of-the-flower-moon-filmed.html",
+  "credits": {
+    "cinematography": [
+      "Rodrigo Prieto"
+    ],
+    "production": [
+      "Apple Studios",
+      "Imperative Entertainment",
+      "Sikelia Productions",
+      "Appian Way Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Killers_of_the_Flower_Moon"
+    ]
+  },
+  "ease": 5,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWlLU0dzhmuHwOecLZNFT9O9eairnlbGMVEZaPoEs70wC-_TIBIOwWqbnG2NU21oODfTlMiHjQhx2oON15vmt1hAVZgrmnZjHG1bpD28ysIzmzlOqbUhdZCiqr1-uBmWC0wyDDTmyXAeK956hmNEBS93wr-PUSzNRO_u3EBzhBHQXt7g/s1600/9.jpg",
+    "source": "https://www.atlasofwonders.com/2023/12/where-was-killers-of-the-flower-moon-filmed.html",
+    "screenRatio": 2.0,
+    "alt": "People pass the arched entry of a long Gothic building in the black-and-white opening footage.",
+    "credit": "Killers of the Flower Moon (2023) · Atlas of Wonders",
+    "kind": "frame",
+    "screenPosition": "top"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/University_of_Oklahoma_September_2014_01_%28Carpenter_Hall%29.jpg/960px-University_of_Oklahoma_September_2014_01_%28Carpenter_Hall%29.jpg",
+    "credit": "Michael Barera · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:University_of_Oklahoma_September_2014_01_(Carpenter_Hall).jpg",
+    "alt": "Carpenter Hall rises beyond the lawn with a stone entrance in the middle."
+  },
+  "metatake": "killers-of-the-flower-moon-2023"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "beverly-hills-cop-axel-f-2024",
+  "film": "Beverly Hills Cop: Axel F",
+  "year": 2024,
+  "imdb": "tt3083016",
+  "city": "Los Angeles",
+  "country": "United States",
+  "place": "Los Angeles City Hall",
+  "lat": 34.053714,
+  "lon": -118.242653,
+  "scene": "Before the trial",
+  "description": "Two civic buildings flank a narrow gap in a high view of downtown Los Angeles.",
+  "hint": "From a public sidewalk, look toward the bridge between City Hall and City Hall East and frame both facades tightly around it.",
+  "analysis": "The narrow gap and connecting bridge give a human scale to the imposing blocks on either side.",
+  "source": "https://www.atlasofwonders.com/2024/07/where-was-beverly-hills-cop-axel-f-filmed.html",
+  "credits": {
+    "cinematography": [
+      "Edu Grau"
+    ],
+    "production": [
+      "Don Simpson/Jerry Bruckheimer Films",
+      "Eddie Murphy Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Beverly_Hills_Cop:_Axel_F"
+    ]
+  },
+  "ease": 4,
+  "angle": "different",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaJviu_sATkgD7dquL3v8May177Pp-HCR_I1jry1iBLCiMS5z1wAn0_qFY0hVU57HAZ3WC9YNmU6Q1l4J4qoTEo19JwPd5e7YCDZMv4PGE7hjqrbQomt6X5cpzrIlJtC1K3Nk6D-O2cDTvdb5be1Hno0GfOlBv0JgFgyNkt9jl_5e9FzI/s1600/9.jpg",
+    "source": "https://www.atlasofwonders.com/2024/07/where-was-beverly-hills-cop-axel-f-filmed.html",
+    "alt": "Two civic buildings flank a narrow gap in a high view of downtown Los Angeles.",
+    "credit": "Beverly Hills Cop: Axel F (2024) · Atlas of Wonders",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Los_Angeles_City_Hall_2013.jpg/960px-Los_Angeles_City_Hall_2013.jpg",
+    "credit": "Michael J Fromholtz · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_City_Hall_2013.jpg",
+    "alt": "The illuminated tower and lower wings of City Hall seen from the street.",
+    "note": "The shot is elevated. The night photo shows the main tower from below."
+  }
+}

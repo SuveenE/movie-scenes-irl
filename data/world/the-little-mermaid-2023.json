@@ -1,0 +1,50 @@
+{
+  "id": "the-little-mermaid-2023",
+  "film": "The Little Mermaid",
+  "year": 2023,
+  "imdb": "tt5971474",
+  "city": "Castelsardo",
+  "country": "Italy",
+  "place": "Castelsardo fortress",
+  "lat": 40.917503,
+  "lon": 8.713663,
+  "scene": "Along the castle wall",
+  "description": "A stone path follows the shadowed hillside down toward a glowing sea.",
+  "hint": "From an open castle path near sunset, point toward the water and keep the wall on the left as it bends down toward the shore.",
+  "analysis": "The dark triangle of hillside cuts across the peach reflection and makes a strong diagonal into the sea.",
+  "source": "https://www.atlasofwonders.com/2023/08/where-was-the-little-mermaid-filmed.html",
+  "credits": {
+    "cinematography": [
+      "Dion Beebe"
+    ],
+    "production": [
+      "Walt Disney Pictures",
+      "DeLuca Marshall",
+      "Marc Platt Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Little_Mermaid_(2023_film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "context",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnWnGd7QCtd9ZAHanVjy3NUgzOGImBd4JkDpFM3-pVVBPIYN2A9xER-mbAev0oJJS7NJd0maMsSvs5AERh2BwQzK3qa0_oy63pEZwJnkjj7dsqQa4mA9BVysZa7fRcTvmvSwiAO-RLGRaOy-qRsfkx8gonw8kHqoMwmpPQOOYvZm98HA/s1600/5.jpg",
+    "source": "https://www.atlasofwonders.com/2023/08/where-was-the-little-mermaid-filmed.html",
+    "screenRatio": 2.42424,
+    "alt": "A stone path follows the shadowed hillside down toward a glowing sea.",
+    "credit": "The Little Mermaid (2023) · Atlas of Wonders",
+    "kind": "frame",
+    "screenPosition": "top"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnWnGd7QCtd9ZAHanVjy3NUgzOGImBd4JkDpFM3-pVVBPIYN2A9xER-mbAev0oJJS7NJd0maMsSvs5AERh2BwQzK3qa0_oy63pEZwJnkjj7dsqQa4mA9BVysZa7fRcTvmvSwiAO-RLGRaOy-qRsfkx8gonw8kHqoMwmpPQOOYvZm98HA/s1600/5.jpg",
+    "source": "https://www.atlasofwonders.com/2023/08/where-was-the-little-mermaid-filmed.html",
+    "screenRatio": 2.42424,
+    "screenPosition": "bottom",
+    "alt": "The walled town of Castelsardo crowns a steep hill.",
+    "credit": "Maymonides · Atlas of Wonders",
+    "note": "The town view shows the fortress from below. The film looks out from the grounds."
+  },
+  "caution": "Check access to the fortress gardens before visiting."
+}

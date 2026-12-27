@@ -1,0 +1,47 @@
+{
+  "id": "remarkably-bright-creatures-2026",
+  "film": "Remarkably Bright Creatures",
+  "year": 2026,
+  "imdb": "tt33100314",
+  "city": "Richmond",
+  "country": "Canada",
+  "place": "Blue Canoe Waterfront Restaurant, Steveston",
+  "lat": 49.123609,
+  "lon": -123.18364,
+  "scene": "By the wharf railing",
+  "description": "Two people talk beside a blue rail outside a restaurant with the water stretching away at right.",
+  "hint": "Use the open boardwalk and place a friend to either side of the rail post, keeping the restaurant windows at left and water at right.",
+  "analysis": "The line between the building and the water runs directly between the two speakers.",
+  "source": "https://www.atlasofwonders.com/2026/05/where-was-remarkably-bright-creatures-filmed-sowell-bay.html",
+  "credits": {
+    "cinematography": [
+      "Ashley Connor"
+    ],
+    "production": [
+      "Anonymous Content",
+      "Night Owl Stories"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Remarkably_Bright_Creatures_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIgntnobAcHiLJ6h4huvy21t9UoJW_vZOiuDI0Jkg9_ZFJZHgp8YtSQ5E4wOfs8RLvhg4m2HMeNBGdXkyJDHAPCT0sr5fHmyJywAQrNPReT6ASPXHAE6UnAsHGmplMd1RMnNKAOn_TkFj73FrgFiNQZpiqs0-r2rW97La6ExC4kN87et8/s1600/2.jpg",
+    "source": "https://www.atlasofwonders.com/2026/05/where-was-remarkably-bright-creatures-filmed-sowell-bay.html",
+    "alt": "Two people talk beside a blue rail outside a restaurant with the water stretching away at right.",
+    "credit": "Remarkably Bright Creatures (2026) · Atlas of Wonders",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Steveston_-_Steveston_Landing_on_piles.jpg/960px-Steveston_-_Steveston_Landing_on_piles.jpg",
+    "credit": "Travis Zhang ( traviszhang.com ) · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Steveston_-_Steveston_Landing_on_piles.jpg",
+    "alt": "A blue railing leads toward the waterside restaurants at Steveston Landing.",
+    "note": "The wider photograph shows the approach along the landing."
+  },
+  "caution": "Keep entrances and dock access clear."
+}

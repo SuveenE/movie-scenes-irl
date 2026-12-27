@@ -1,0 +1,47 @@
+{
+  "id": "enola-holmes-2020",
+  "film": "Enola Holmes",
+  "year": 2020,
+  "imdb": "tt7846844",
+  "city": "Arley",
+  "country": "United Kingdom",
+  "place": "Arley station, Severn Valley Railway",
+  "lat": 52.416951,
+  "lon": -2.348231,
+  "scene": "Enola meets her brothers",
+  "description": "Enola stands with her back to the camera between two men beside a carriage.",
+  "hint": "From a permitted spot on the platform, shoot behind one friend with two others facing them and keep a carriage down the right edge.",
+  "analysis": "The green station wall and the line of carriage windows converge around the three figures.",
+  "source": "https://www.atlasofwonders.com/2020/09/enola-holmes-house-filming-locations.html",
+  "credits": {
+    "cinematography": [
+      "Giles Nuttgens"
+    ],
+    "production": [
+      "Legendary Pictures",
+      "PCMA Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enola_Holmes_(film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "different",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1SfgWfYtyENv7ieiI4lN3Qt8x3veiMEJNu5LQDxTXNxX14yc3CNDHI8FmiZfEZXPlszPcBAdTvhIa7ViMI1q_tH1Syvz1qGTMaOvBVjy7mT3je-BzoeAHSN9Lr2EK9_4GLJeeq3eEnPPc7Ucl9oRi5cLmbLAcIK0iDGU8d1N2mBHKHA/s1600/8.jpg",
+    "source": "https://www.atlasofwonders.com/2020/09/enola-holmes-house-filming-locations.html",
+    "alt": "Enola stands with her back to the camera between two men beside a carriage.",
+    "credit": "Enola Holmes (2020) · Atlas of Wonders",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Trains_passing_at_Arley_%28geograph_5797173%29.jpg/960px-Trains_passing_at_Arley_%28geograph_5797173%29.jpg",
+    "credit": "Philip Pankhurst · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Trains_passing_at_Arley_(geograph_5797173).jpg",
+    "alt": "A view from above of trains beside the station buildings at Arley.",
+    "note": "The photo looks down on both platforms."
+  },
+  "caution": "Check train times and ticket requirements. Stay clear of the platform edge."
+}

@@ -1,0 +1,49 @@
+{
+  "id": "ghostbusters-afterlife-2021",
+  "film": "Ghostbusters: Afterlife",
+  "year": 2021,
+  "imdb": "tt4513678",
+  "city": "Fort Macleod",
+  "country": "Canada",
+  "place": "Empress Theatre, 24 Street",
+  "lat": 49.725563,
+  "lon": -113.407285,
+  "scene": "The ghost chase reaches the theater",
+  "description": "The Empress marquee projects from a brick storefront as a blast hits the upper facade.",
+  "hint": "On the sidewalk, look diagonally along the shops with the marquee high at right and the stone storefronts receding to the left.",
+  "analysis": "The projecting letters break up the long roofline and direct attention to the smoke above the entrance.",
+  "source": "https://www.atlasofwonders.com/2022/01/where-was-ghostbusters-afterlife-filmed.html",
+  "credits": {
+    "cinematography": [
+      "Eric Steelberg"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Bron Creative",
+      "Ghost Corps"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghostbusters:_Afterlife"
+    ]
+  },
+  "ease": 5,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg10TW9Jz7aa_n0S9G-tTVxkfr6rzRQXnTMagzMXNUKaghm_xYBVk0jdzWxLuiH830y0E5Sob0feeakulIpOlSdAguuLu1GgbEt21f1ALZEKKHyZYUrEOBxkUyUWhiz51_04W4JPW6t3JDPedhrn8QAq7fIT4o3mAzcH8pl06T1A1yABg/s1600/12.jpg",
+    "source": "https://www.atlasofwonders.com/2022/01/where-was-ghostbusters-afterlife-filmed.html",
+    "screenRatio": 2.66667,
+    "alt": "The Empress marquee projects from a brick storefront as a blast hits the upper facade.",
+    "credit": "Ghostbusters: Afterlife (2021) · Atlas of Wonders",
+    "kind": "frame",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Exterior_of_the_Empress_Theatre_in_Fort_MacLeod%2C_Alberta.jpg/960px-Exterior_of_the_Empress_Theatre_in_Fort_MacLeod%2C_Alberta.jpg",
+    "credit": "Kkiefuik · Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Empress_Theatre_in_Fort_MacLeod,_Alberta.jpg",
+    "alt": "The red arched front of the Empress Theatre and neighboring stone shops.",
+    "note": "The street photo faces the theater more squarely."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "murder-mystery-2019",
+  "film": "Murder Mystery",
+  "year": 2019,
+  "imdb": "tt1618434",
+  "city": "Milan",
+  "country": "Italy",
+  "place": "Milano Centrale railway station",
+  "lat": 45.487012,
+  "lon": 9.205479,
+  "scene": "Heading for the Orient Express",
+  "description": "A couple pulls bags beside a tall stone wall as a vaulted roof recedes behind them.",
+  "hint": "In a public part of the concourse, aim along the vaulted roof and let two friends walk toward you on the left with bags at their sides.",
+  "analysis": "The sweeping roof and parallel floor lines lead away from the pair and make the station seem enormous.",
+  "source": "https://www.atlasofwonders.com/2019/06/murder-mystery-filming-locations.html",
+  "credits": {
+    "cinematography": [
+      "Amir Mokri"
+    ],
+    "production": [
+      "Happy Madison Productions",
+      "Endgame Entertainment",
+      "Vinson Films",
+      "Tower Hill Entertainment",
+      "Mythology Entertainment",
+      "Denver and Delilah Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Murder_Mystery_(film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXoX4jW4n_HEo-aNegB426hK0pXpYft2HCE_I_Oa37YhbBQZvxEEIR_oHWkjvv2Kmswfd-uVGoKl1w5sU3ogcDBTq6Dab7Lvs-CLqYnxgxemi7CL4BClDTcVLaQQz-i_RyVspZAKf0h2K2Tuokcxp42kKKclundKXaijzNkTDrhvjw5A/s1600/5.jpg",
+    "source": "https://www.atlasofwonders.com/2019/06/murder-mystery-filming-locations.html",
+    "screenRatio": 2.66667,
+    "alt": "A couple pulls bags beside a tall stone wall as a vaulted roof recedes behind them.",
+    "credit": "Murder Mystery (2019) · Atlas of Wonders",
+    "kind": "frame",
+    "screenPosition": "top"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Milano_-_Stazione_di_Milano_Centrale_-_3.jpg/960px-Milano_-_Stazione_di_Milano_Centrale_-_3.jpg",
+    "credit": "Benjamin Smith · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Milano_-_Stazione_di_Milano_Centrale_-_3.jpg",
+    "alt": "The station concourse and curved train shed above the platforms.",
+    "note": "The station photo is taken further into the train shed."
+  },
+  "caution": "Respect station photography rules and leave passenger routes clear."
+}

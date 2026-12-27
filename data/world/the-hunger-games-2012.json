@@ -1,0 +1,50 @@
+{
+  "id": "the-hunger-games-2012",
+  "film": "The Hunger Games",
+  "year": 2012,
+  "imdb": "tt1392170",
+  "city": "Cedar Mountain",
+  "country": "United States",
+  "place": "Triple Falls, DuPont State Recreational Forest",
+  "lat": 35.199017,
+  "lon": -82.617121,
+  "scene": "Katniss searches for Peeta",
+  "description": "Katniss looks over a rock shelf at a cascade, her head blocking the right side of the view.",
+  "hint": "Stay on the marked overlook trail and frame a friend from behind on the right, leaving the lowest cascade visible over their left shoulder.",
+  "analysis": "The white water pulls the eye past the near silhouette to the place Katniss is searching.",
+  "source": "https://www.atlasofwonders.com/2023/08/where-was-the-hunger-games-filmed.html",
+  "credits": {
+    "cinematography": [
+      "Tom Stern"
+    ],
+    "production": [
+      "Lionsgate",
+      "Color Force"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hunger_Games_(film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEid7rPAYo4QBsODNuU2zt_jXl5_ehtm-Uz7sMRQ8Beb8uwsrml0HGfo7ig74PFRcJ3UvOqP77XBkgmRgfnkKbSDMc8kFL_Bmqq_nYYv34bfoVdZI0kB_AbzVuX6bWSub-FEbhsvJ7zjP90mtQ4Xm4UA0tm0xr2MwpBcB1R9C3LQIRFTgw/s1600/8.jpg",
+    "source": "https://www.atlasofwonders.com/2023/08/where-was-the-hunger-games-filmed.html",
+    "screenRatio": 2.42424,
+    "alt": "Katniss looks over a rock shelf at a cascade, her head blocking the right side of the view.",
+    "credit": "The Hunger Games (2012) · Atlas of Wonders",
+    "kind": "frame",
+    "screenPosition": "top"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Triple_Falls%2C_North_Carolina_%288-11-2006%29.jpg/960px-Triple_Falls%2C_North_Carolina_%288-11-2006%29.jpg",
+    "credit": "5minutes at English Wikipedia · Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "source": "https://commons.wikimedia.org/wiki/File:Triple_Falls,_North_Carolina_(8-11-2006).jpg",
+    "alt": "Three white cascades step down the wooded gorge.",
+    "note": "The overlook shows more of the upper tiers than the film does."
+  },
+  "caution": "Stay on the trail and off wet rock shelves.",
+  "metatake": "the-hunger-games-2012"
+}

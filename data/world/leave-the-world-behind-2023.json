@@ -1,0 +1,49 @@
+{
+  "id": "leave-the-world-behind-2023",
+  "film": "Leave the World Behind",
+  "year": 2023,
+  "imdb": "tt12747748",
+  "city": "Kings Park",
+  "country": "United States",
+  "place": "Sunken Meadow State Park Beach",
+  "lat": 40.910249,
+  "lon": -73.247987,
+  "scene": "The approaching tanker",
+  "description": "A dark tanker faces the beach between scattered sunbathers and a tall lifeguard chair.",
+  "hint": "From the open sand, hold the camera low with the horizon across the lower third and center a distant boat between two friends.",
+  "analysis": "The low viewpoint keeps the people small against a vast clear sky and leaves the bow alone at the center.",
+  "source": "https://www.atlasofwonders.com/2023/12/where-was-leave-the-world-behind-filmed.html",
+  "credits": {
+    "cinematography": [
+      "Tod Campbell"
+    ],
+    "production": [
+      "Esmail Corp",
+      "Red Om Films",
+      "Higher Ground Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leave_the_World_Behind_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "different",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkoMSKTDBfT7HvKWqM-MprD7731UwzPuDZId2A3VSe3d_CPtpouCkq-0BbZpmjRasKe-4HZVM1ndvVnIbZ1xFxmFE0fGTnmNtAvGv4mBq9AyQSGEbn5FMZJIK1xwyE29F0haQuEyTq8hiiHo60rsM-jx6yn9yPcQyMERkSaxXoXwBCow/s1600/10.jpg",
+    "source": "https://www.atlasofwonders.com/2023/12/where-was-leave-the-world-behind-filmed.html",
+    "screenRatio": 2.42424,
+    "alt": "A dark tanker faces the beach between scattered sunbathers and a tall lifeguard chair.",
+    "credit": "Leave the World Behind (2023) · Atlas of Wonders",
+    "kind": "frame",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Sunken_meadow_boardwalk_sunset.jpg/960px-Sunken_meadow_boardwalk_sunset.jpg",
+    "credit": "Mchaelh · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunken_meadow_boardwalk_sunset.jpg",
+    "alt": "A boardwalk runs along the beach as the sun sets over Long Island Sound.",
+    "note": "The boardwalk photo looks along the beach where the film looks out to sea."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "the-king-2019",
+  "film": "The King",
+  "year": 2019,
+  "imdb": "tt7984766",
+  "city": "Bakewell",
+  "country": "United Kingdom",
+  "place": "Haddon Hall",
+  "lat": 53.1939,
+  "lon": -1.6498,
+  "scene": "The leaded window",
+  "description": "A tall latticed window glows beyond a dark wooden rail.",
+  "hint": "During a permitted visit, place the window centrally above the rail and expose for the glass so that the woodwork falls into shadow.",
+  "analysis": "The contrast between the bright panes and heavy railing gives the small space a formal symmetry.",
+  "source": "https://www.atlasofwonders.com/2019/11/the-king-filming-locations.html",
+  "credits": {
+    "cinematography": [
+      "Adam Arkapaw"
+    ],
+    "production": [
+      "Plan B Entertainment",
+      "Blue-Tongue Films",
+      "Porchlight Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_King_(2019_film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6uQZ9l9K-AyenfZUxxN0ZjRxTPcGqUY2B39f7iCTVeOtyDF6-II0EQ71JdA-WUS9-28G3VETrIaGdT5JWFq2atXv7u2y2qUICtEPMXSbX61vgoqJ69wEcmmjAgEWcJ4XLrtKmUaaK_HUs3N0v3zOKV2orf6VyBXFyGuJXgPFHXOq2aQ/s1600/2.jpg",
+    "source": "https://www.atlasofwonders.com/2019/11/the-king-filming-locations.html",
+    "screenRatio": 2.66667,
+    "alt": "A tall latticed window glows beyond a dark wooden rail.",
+    "credit": "The King (2019) · Atlas of Wonders",
+    "kind": "frame",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6uQZ9l9K-AyenfZUxxN0ZjRxTPcGqUY2B39f7iCTVeOtyDF6-II0EQ71JdA-WUS9-28G3VETrIaGdT5JWFq2atXv7u2y2qUICtEPMXSbX61vgoqJ69wEcmmjAgEWcJ4XLrtKmUaaK_HUs3N0v3zOKV2orf6VyBXFyGuJXgPFHXOq2aQ/s1600/2.jpg",
+    "source": "https://www.atlasofwonders.com/2019/11/the-king-filming-locations.html",
+    "screenRatio": 2.66667,
+    "screenPosition": "top",
+    "alt": "A timber gallery, arched doorway and tall glazed window inside Haddon Hall.",
+    "credit": "Tom Blackie · Atlas of Wonders",
+    "note": "The photo includes more of the surrounding hall."
+  },
+  "caution": "Check opening dates, admission and interior photography rules."
+}
