@@ -1,0 +1,46 @@
+{
+  "id": "the-paramedic-2020",
+  "film": "The Paramedic",
+  "year": 2020,
+  "imdb": "tt11127690",
+  "credits": {
+    "cinematography": [
+      "Juan Sebastián Vásquez"
+    ],
+    "production": [
+      "Zabriskie Films"
+    ],
+    "sources": [
+      "https://cineuropa.org/en/film/398739/",
+      "https://zabriskiefilms.com/title-item/the-paramedic/"
+    ]
+  },
+  "place": "Parc de la Pegaso",
+  "city": "Barcelona",
+  "country": "Spain",
+  "lat": 41.42722,
+  "lon": 2.189179,
+  "scene": "On the park path",
+  "description": "A man in sunglasses moves toward us in a wheelchair beside a low stone border.",
+  "analysis": "The low diagonal of the stone border carries the eye directly to the approaching figure while the foliage closes in behind him.",
+  "hint": "Choose a straight stretch of path with a low planted border on the left. Frame a friend coming toward you near the center, leaving room for the path to curve away behind them.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://moviemaps.org/movies/4ny#o0a",
+  "caution": "Keep the path open and give other park users space.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/225u.822xmf.940.jpg",
+    "source": "https://moviemaps.org/images/225u",
+    "credit": "© Netflix Worldwide Entertainment, LLC · MovieMaps",
+    "alt": "A man in sunglasses moves toward us in a wheelchair beside a low stone border.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/La_Pegaso_Park_%286961967251%29.jpg/960px-La_Pegaso_Park_%286961967251%29.jpg",
+    "credit": "Oh-Barcelona.com from Barcelona, Spain · Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Pegaso_Park_(6961967251).jpg",
+    "alt": "A broad dirt path through dense trees and shrubs in the park."
+  }
+}

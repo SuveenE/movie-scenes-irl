@@ -1,0 +1,45 @@
+{
+  "id": "the-core-2003",
+  "film": "The Core",
+  "year": 2003,
+  "imdb": "tt0298814",
+  "credits": {
+    "cinematography": [
+      "John Lindley"
+    ],
+    "production": [
+      "David Foster Productions",
+      "MFP Munich Film Partners"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Core"
+    ]
+  },
+  "place": "Vancouver Art Gallery",
+  "city": "Vancouver",
+  "country": "Canada",
+  "lat": 49.28293,
+  "lon": -123.120452,
+  "scene": "The Academy of Sciences",
+  "description": "A row of tall columns rises to the words Academy of Sciences above two large banners.",
+  "analysis": "Looking up between the columns puts the academy’s name at the highest point of the frame and gives it the weight of a monument.",
+  "hint": "Stand on the open plaza and tilt up toward the portico. Crop away the steps, leaving the columns to fill the frame below the inscription line.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://moviemaps.org/movies/g7#1ze",
+  "caution": "Keep to the open public plaza and observe any barriers.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/4t0.zh0qw.940.jpg",
+    "source": "https://moviemaps.org/images/4t0",
+    "credit": "© Paramount Pictures · MovieMaps",
+    "alt": "A row of tall columns rises to the words Academy of Sciences above two large banners.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2zh.el5tf1.940.jpg",
+    "source": "https://moviemaps.org/images/2zh",
+    "credit": "(CC BY) Jeff Hitchcock · MovieMaps",
+    "alt": "The steps and three high columns at the gallery portico.",
+    "note": "The Academy of Sciences lettering and banners belong to the film."
+  }
+}

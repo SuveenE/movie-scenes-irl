@@ -1,0 +1,50 @@
+{
+  "id": "spring-breakers-2012",
+  "film": "Spring Breakers",
+  "year": 2012,
+  "imdb": "tt2101441",
+  "credits": {
+    "cinematography": [
+      "Benoît Debie"
+    ],
+    "production": [
+      "Muse Productions",
+      "Annapurna Pictures",
+      "Division Films",
+      "Radar Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spring_Breakers"
+    ]
+  },
+  "place": "Former Redington Long Pier",
+  "city": "Redington Shores",
+  "country": "United States",
+  "lat": 27.822933,
+  "lon": -82.829788,
+  "scene": "The sunset on the pier",
+  "description": "A raised hand and a group of friends catch orange light above the water beside the pier rail.",
+  "analysis": "The oversized hand in the foreground cuts into a broad field of orange light and puts us right in the middle of the group.",
+  "hint": "Use the archival photo for the pier itself. For a beach variation, stay on dry sand and frame two friends against the sunset with a hand raised close to the lens.",
+  "angle": "different",
+  "ease": 1,
+  "source": "https://moviemaps.org/movies/i1#306",
+  "caution": "The pier was demolished in 2020. Stay on public dry sand and away from the surf.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3l6.1bihcf.940.jpg",
+    "source": "https://moviemaps.org/images/3l6",
+    "credit": "© A24 · MovieMaps",
+    "alt": "A raised hand and a group of friends catch orange light above the water beside the pier rail.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Redington_Long_Pier_Sunset_Silhouette_%2828108622979%29.jpg/960px-Redington_Long_Pier_Sunset_Silhouette_%2828108622979%29.jpg",
+    "credit": "Gregory Urbano from St. Petersburg, Florida, USA · Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Redington_Long_Pier_Sunset_Silhouette_(28108622979).jpg",
+    "alt": "The old wooden fishing pier in silhouette against an orange evening sky.",
+    "note": "The photograph records the lost pier from shore. The frame looks along the deck."
+  }
+}

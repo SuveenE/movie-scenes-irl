@@ -1,0 +1,48 @@
+{
+  "id": "the-sentinel-2006",
+  "film": "The Sentinel",
+  "year": 2006,
+  "imdb": "tt0443632",
+  "credits": {
+    "cinematography": [
+      "Gabriel Beristain"
+    ],
+    "production": [
+      "Regency Enterprises",
+      "Furthur Films",
+      "New Regency Productions",
+      "Dune Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Sentinel_(2006_film)"
+    ]
+  },
+  "place": "Toronto City Hall, Nathan Phillips Square",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.653497,
+  "lon": -79.384086,
+  "scene": "The towers from above",
+  "description": "A high overhead view looks down into the space between the curved towers of City Hall.",
+  "analysis": "The steep overhead angle turns the familiar pair of towers into a nearly closed circle around a single bright disk.",
+  "hint": "Use the existing images to trace the two curves around the chamber. For a ground-level variation, center the chamber between the towers from the square.",
+  "angle": "different",
+  "ease": 1,
+  "source": "https://moviemaps.org/movies/1d0#mhh",
+  "caution": "The aerial position cannot be reached from the square. Use an existing photograph.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1xqw.8pp130.940.jpg",
+    "source": "https://moviemaps.org/images/1xqw",
+    "credit": "© Twentieth Century Fox Film Corporation, Dune Entertainment LLC, and Regency Entertainment (USA), Inc. · MovieMaps",
+    "alt": "A high overhead view looks down into the space between the curved towers of City Hall.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/qhh.atuto8.940.jpg",
+    "source": "https://moviemaps.org/images/qhh",
+    "credit": "(CC BY) Jeff Hitchcock · MovieMaps",
+    "alt": "The paired towers around the low circular chamber seen from Nathan Phillips Square.",
+    "note": "The photo shows the same curves from ground level."
+  }
+}

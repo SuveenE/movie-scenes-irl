@@ -1,0 +1,50 @@
+{
+  "id": "the-drama-2026",
+  "film": "The Drama",
+  "year": 2026,
+  "imdb": "tt33071426",
+  "credits": {
+    "cinematography": [
+      "Arseni Khachaturan"
+    ],
+    "production": [
+      "Square Peg"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Drama_(film)"
+    ]
+  },
+  "place": "Addison Gallery of American Art",
+  "city": "Andover",
+  "country": "United States",
+  "lat": 42.648611,
+  "lon": -71.133333,
+  "scene": "Outside the museum after dark",
+  "description": "Two figures pause by the base of the lit gallery steps at night.",
+  "analysis": "Bright strips of light pick out the white columns while the two figures almost disappear against the railings.",
+  "hint": "Visit during public gallery hours. From the front walk, line up the stairs to the left of center and place two friends by the lower rail on the right.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.extstreet.com/The_Drama.html",
+  "caution": "Check visitor access at the gallery. Avoid photographing students or entering other campus buildings.",
+  "cue": {
+    "time": "00:07:47",
+    "source": "https://www.extstreet.com/The_Drama.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/68889845182687937262.jpg",
+    "source": "https://www.extstreet.com/The_Drama.html",
+    "credit": "The Drama (2026) via Ext.Street",
+    "alt": "Two figures pause by the base of the lit gallery steps at night.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Addison_Gallery_of_American_Art_-_Phillips_Academy_Andover_-_Andover%2C_Massachusetts_-_DSC05242.jpg/960px-Addison_Gallery_of_American_Art_-_Phillips_Academy_Andover_-_Andover%2C_Massachusetts_-_DSC05242.jpg",
+    "credit": "Daderot · Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Addison_Gallery_of_American_Art_-_Phillips_Academy_Andover_-_Andover,_Massachusetts_-_DSC05242.jpg",
+    "alt": "The wide front staircase leading to white columns on the brick gallery facade."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "fear-street-part-one-1994-2021",
+  "film": "Fear Street Part One: 1994",
+  "year": 2021,
+  "imdb": "tt6566576",
+  "credits": {
+    "cinematography": [
+      "Caleb Heymann"
+    ],
+    "production": [
+      "Chernin Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fear_Street_Part_One:_1994"
+    ]
+  },
+  "place": "Former North DeKalb Mall",
+  "city": "Decatur",
+  "country": "United States",
+  "lat": 33.808273,
+  "lon": -84.278043,
+  "scene": "The cinema at Shadyside Mall",
+  "description": "Two friends face a third figure beneath blue cinema lettering and a wash of red light.",
+  "analysis": "Opposing red and blue light splits the two sides of the conversation, letting the figures stand out against the almost empty mall.",
+  "hint": "Use the archival exterior to locate the former mall. At home, place two friends under a blue lamp and let red light spill in from beside the camera.",
+  "angle": "context",
+  "ease": 1,
+  "source": "https://moviemaps.org/movies/4e2#mrt",
+  "caution": "The old mall was demolished for redevelopment. Do not enter the site.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1w3r.8ytd06.940.jpg",
+    "source": "https://moviemaps.org/images/1w3r",
+    "credit": "Fear Street Part One: 1994 (2021) · MovieMaps",
+    "alt": "Two friends face a third figure beneath blue cinema lettering and a wash of red light.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Northdekalb2007.jpg/960px-Northdekalb2007.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Northdekalb2007.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Etittle1978 · Wikimedia Commons",
+    "alt": "A view across the parking area toward North DeKalb Mall before redevelopment.",
+    "note": "The exterior predates demolition. The cinema interior was dressed for the film."
+  }
+}

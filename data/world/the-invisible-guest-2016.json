@@ -1,0 +1,48 @@
+{
+  "id": "the-invisible-guest-2016",
+  "film": "The Invisible Guest",
+  "year": 2016,
+  "imdb": "tt4857264",
+  "credits": {
+    "cinematography": [
+      "Xavi Jiménez"
+    ],
+    "production": [
+      "Think Studio",
+      "Atresmedia Cine",
+      "Colosé Producciones",
+      "Nostromo Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Invisible_Guest"
+    ]
+  },
+  "place": "Barcelona Pavilion, Montjuïc",
+  "city": "Barcelona",
+  "country": "Spain",
+  "lat": 41.370556,
+  "lon": 2.15,
+  "scene": "The reception across the water",
+  "description": "Guests stand in silhouette under a long flat roof with reflections below them.",
+  "analysis": "A bright rectangle behind the guests reduces them to a row of silhouettes, repeated upside down in the water.",
+  "hint": "From a permitted path opposite the reflecting pool, frame a horizontal strip of glass below the roof. Let friends stand against the light and preserve their reflections below.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://moviemaps.org/movies/4mz#nuh",
+  "caution": "Check opening times and photography rules. Stay back from the edge of the pool.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/21es.cci7cj.940.jpg",
+    "source": "https://moviemaps.org/images/21es",
+    "credit": "© Habitacion Cerrada A.I.E., Antena 3 Films S.L.U., Think Studio S.L.U., Colosé Producciones S.L. · MovieMaps",
+    "alt": "Guests stand in silhouette under a long flat roof with reflections below them.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg/960px-The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Barcelona_Pavilion,_Barcelona,_2010.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Ashley Pomeroy at English Wikipedia · Wikimedia Commons",
+    "alt": "The broad roof and illuminated glass walls of the Barcelona Pavilion beside its pool."
+  }
+}

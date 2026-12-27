@@ -1,0 +1,48 @@
+{
+  "id": "the-mule-2018",
+  "film": "The Mule",
+  "year": 2018,
+  "imdb": "tt7959026",
+  "credits": {
+    "cinematography": [
+      "Yves Bélanger"
+    ],
+    "production": [
+      "Imperative Entertainment",
+      "Bron Creative",
+      "Malpaso Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Mule_(2018_film)"
+    ]
+  },
+  "place": "Saint Paul’s Church",
+  "city": "Augusta",
+  "country": "United States",
+  "lat": 33.476206,
+  "lon": -81.961253,
+  "scene": "The wedding reception",
+  "description": "Guests turn toward a couple dancing in the middle of a room lit by table lamps.",
+  "analysis": "The bright tabletop in front draws the eye toward the couple, while the surrounding faces form a loose circle around them.",
+  "hint": "At an authorized event, use the edge of a dance floor to frame two friends. Put a small warm light in the foreground and let the guests behind them fall into shadow.",
+  "angle": "context",
+  "ease": 2,
+  "source": "https://moviemaps.org/movies/4eh#mva",
+  "caution": "This is a place of worship. Attend only with permission and never interrupt services or private events.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1yv4.9u4b9l.940.jpg",
+    "source": "https://moviemaps.org/images/1yv4",
+    "credit": "© Warner Bros. Entertainment Inc., Imperative Entertainment, LLC, and BRON Creative USA, Corp. · MovieMaps",
+    "alt": "Guests turn toward a couple dancing in the middle of a room lit by table lamps.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/St._Paul_view_from_courtyard_2.JPG/960px-St._Paul_view_from_courtyard_2.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:St._Paul_view_from_courtyard_2.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Annalisa.frazier · Wikimedia Commons",
+    "alt": "The clock tower and pediment of Saint Paul’s Church seen from the grounds.",
+    "note": "The photograph identifies the church exterior. The wedding sequence was filmed inside the venue."
+  }
+}

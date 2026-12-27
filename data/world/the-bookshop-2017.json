@@ -1,0 +1,49 @@
+{
+  "id": "the-bookshop-2017",
+  "film": "The Bookshop",
+  "year": 2017,
+  "imdb": "tt3127022",
+  "credits": {
+    "cinematography": [
+      "Jean-Claude Larrieu"
+    ],
+    "production": [
+      "Diagonal Televisió",
+      "Inferno Pictures",
+      "A Contracorriente Films",
+      "Zephyr Films",
+      "One Two Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Bookshop_(film)"
+    ]
+  },
+  "place": "Biblioteca Pública Arús",
+  "city": "Barcelona",
+  "country": "Spain",
+  "lat": 41.393049,
+  "lon": 2.178717,
+  "scene": "Reading in the stacks",
+  "description": "A reader sits low against dark wooden bookcases with an open book catching the light.",
+  "analysis": "The white page is almost the only bright patch in the narrow aisle, drawing the eye to the reader before the surroundings come into focus.",
+  "hint": "With permission, look along the cabinets from seated height. Place an open book in a friend’s hands on the right and let the rows of shelves fade into shadow.",
+  "angle": "similar",
+  "ease": 2,
+  "source": "https://moviemaps.org/movies/4kl#nmc",
+  "caution": "Check visitor and photography rules. Avoid disturbing readers and keep the aisles clear.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/20tl.e001g8.940.jpg",
+    "source": "https://moviemaps.org/images/20tl",
+    "credit": "© Green Films A.I.E., Diagonal Televisió, S.L.U., A Contracorriente Films, S.L., Zephyr Films Ltd. · MovieMaps",
+    "alt": "A reader sits low against dark wooden bookcases with an open book catching the light.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Biblioteca_P%C3%BAblica_Ar%C3%BAs_de_Barcelona_%2814%29.JPG/960px-Biblioteca_P%C3%BAblica_Ar%C3%BAs_de_Barcelona_%2814%29.JPG",
+    "credit": "Kippelboy · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Biblioteca_P%C3%BAblica_Ar%C3%BAs_de_Barcelona_(14).JPG",
+    "alt": "Tall glazed bookcases on two levels in the Arús library."
+  }
+}

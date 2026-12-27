@@ -1,0 +1,53 @@
+{
+  "id": "singles-1992",
+  "film": "Singles",
+  "year": 1992,
+  "imdb": "tt0105415",
+  "credits": {
+    "cinematography": [
+      "Tak Fujimoto",
+      "Ueli Steiger"
+    ],
+    "production": [
+      "Warner Bros. Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q282041",
+      "https://en.wikipedia.org/wiki/Singles_(1992_film)"
+    ]
+  },
+  "place": "Gas Works Park",
+  "city": "Seattle",
+  "country": "United States",
+  "lat": 47.646,
+  "lon": -122.335,
+  "scene": "A bench above the lake",
+  "description": "Two figures sit on a bench on the crest of a grassy rise beside the dark industrial towers.",
+  "analysis": "The tiny pair on the bench balances the heavy outline of the machinery across a stretch of empty sky.",
+  "hint": "From a lower public path, put the old plant on the left and raise the horizon until the lawn hides everything behind it. Seat two friends close together on the right skyline.",
+  "angle": "different",
+  "ease": 4,
+  "source": "https://www.extstreet.com/Singles.html",
+  "caution": "Stay on open park grounds, outside the fenced plant.",
+  "cue": {
+    "time": "01:08:34",
+    "source": "https://www.extstreet.com/Singles.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2197963823130995732.jpg",
+    "source": "https://www.extstreet.com/Singles.html",
+    "credit": "Singles (1992) via Ext.Street",
+    "alt": "Two figures sit on a bench on the crest of a grassy rise beside the dark industrial towers.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Aerial_Gas_Works_Park_September_2011.jpg/960px-Aerial_Gas_Works_Park_September_2011.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_Gas_Works_Park_September_2011.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Photo by Liesl Matthies · Wikimedia Commons",
+    "alt": "A high view of Gas Works Park showing the old plant and sloping lawns.",
+    "note": "The aerial photo locates the towers and lawn. The film camera looks uphill from ground level."
+  }
+}

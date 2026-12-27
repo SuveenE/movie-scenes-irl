@@ -1,0 +1,50 @@
+{
+  "id": "vanity-fair-2004",
+  "film": "Vanity Fair",
+  "year": 2004,
+  "imdb": "tt0241025",
+  "credits": {
+    "cinematography": [
+      "Declan Quinn"
+    ],
+    "production": [
+      "Granada Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vanity_Fair_(2004_film)"
+    ]
+  },
+  "place": "Great Pulteney Street",
+  "city": "Bath",
+  "country": "United Kingdom",
+  "lat": 51.3844,
+  "lon": -2.3543,
+  "scene": "The road into London",
+  "description": "Pedestrians and carriages spread across a long avenue between matching terraces.",
+  "analysis": "The repeating windows shrink to pinpricks behind the crowd, making a single street stand in for a vast city.",
+  "hint": "Frame the length of the street from the pedestrian area by the fountain in Laura Place. Keep both cornices running toward the same point above the center.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.extstreet.com/Vanity_Fair.html",
+  "caution": "Stay on the pavement. Use the fountain in place of the carriage at the bottom of the frame.",
+  "cue": {
+    "time": "00:35:35",
+    "source": "https://www.extstreet.com/Vanity_Fair.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2094207775166955239307751.jpg",
+    "source": "https://www.extstreet.com/Vanity_Fair.html",
+    "credit": "Vanity Fair (2004) via Ext.Street",
+    "alt": "Pedestrians and carriages spread across a long avenue between matching terraces.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/GreatPulteneyStreet.jpg/960px-GreatPulteneyStreet.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:GreatPulteneyStreet.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "KevLD · Wikimedia Commons",
+    "alt": "A low fountain in front of the paired rows of houses along Great Pulteney Street."
+  }
+}

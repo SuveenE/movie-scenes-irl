@@ -1,0 +1,47 @@
+{
+  "id": "the-hunger-games-catching-fire-2013",
+  "film": "The Hunger Games: Catching Fire",
+  "year": 2013,
+  "imdb": "tt1951264",
+  "credits": {
+    "cinematography": [
+      "Jo Willems"
+    ],
+    "production": [
+      "Lionsgate",
+      "Color Force"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hunger_Games:_Catching_Fire"
+    ]
+  },
+  "place": "The Goat Farm Arts Center",
+  "city": "Atlanta",
+  "country": "United States",
+  "lat": 33.785552,
+  "lon": -84.416167,
+  "scene": "The Reaping in District 12",
+  "description": "Rows of heads fill the foreground below a raised stage and a massive doorway.",
+  "analysis": "The rows of heads compress everyone into a single mass, leaving the speaker conspicuously alone above them.",
+  "hint": "With permission, face a tall opening in the courtyard and hold the camera behind a few friends. Keep their heads along the bottom and the doorway high in the center.",
+  "angle": "context",
+  "ease": 2,
+  "source": "https://moviemaps.org/movies/n1#2wl",
+  "caution": "Check public events and visitor access. Stay out of closed or working spaces.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3xr.c3gqkx.940.jpg",
+    "source": "https://moviemaps.org/images/3xr",
+    "credit": "© Lionsgate · MovieMaps",
+    "alt": "Rows of heads fill the foreground below a raised stage and a massive doorway.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Goat_farm-005.JPG/960px-Goat_farm-005.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Goat_farm-005.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Keizers · Wikimedia Commons",
+    "alt": "An open brick courtyard with tall empty windows at the Goat Farm.",
+    "note": "The stage and stone facade were built for the scene. The photograph shows the underlying brick complex."
+  }
+}

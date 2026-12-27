@@ -1,0 +1,51 @@
+{
+  "id": "the-thomas-crown-affair-1999",
+  "film": "The Thomas Crown Affair",
+  "year": 1999,
+  "imdb": "tt0155267",
+  "credits": {
+    "cinematography": [
+      "Tom Priestley Jr."
+    ],
+    "production": [
+      "United Artists",
+      "Irish DreamTime"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Thomas_Crown_Affair_(1999_film)"
+    ]
+  },
+  "place": "The Metropolitan Museum of Art, Fifth Avenue",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.7794,
+  "lon": -73.9631,
+  "scene": "Arriving at the museum",
+  "description": "Yellow cabs and a line of traffic pass the museum steps in late light.",
+  "analysis": "The row of cabs continues the diagonal of the museum facade, carrying the eye into the crowd on the steps.",
+  "hint": "From the Fifth Avenue sidewalk, aim along the front of the museum with the steps rising at right. Wait for a yellow cab to pass across the lower edge.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.extstreet.com/The_Thomas_Crown_Affair.html",
+  "caution": "Stay on the sidewalk and leave the taxi lane clear.",
+  "cue": {
+    "time": "00:02:39",
+    "source": "https://www.extstreet.com/The_Thomas_Crown_Affair.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/52145760639936836830101132496996772967445.jpg",
+    "source": "https://www.extstreet.com/The_Thomas_Crown_Affair.html",
+    "credit": "The Thomas Crown Affair (1999) via Ext.Street",
+    "alt": "Yellow cabs and a line of traffic pass the museum steps in late light.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park%2C_NYC.jpg/960px-Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park%2C_NYC.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Metropolitan_Museum_of_Art_(The_Met)_-_Central_Park,_NYC.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Hugo Schneider · Wikimedia Commons",
+    "alt": "The three arched entrances above the wide Fifth Avenue staircase."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "kiss-of-death-1947",
+  "film": "Kiss of Death",
+  "year": 1947,
+  "imdb": "tt0039536",
+  "credits": {
+    "cinematography": [
+      "Norbert Brodine"
+    ],
+    "production": [
+      "20th Century-Fox"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kiss_of_Death_(1947_film)"
+    ]
+  },
+  "place": "Criminal Courts Building, 100 Centre Street",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.71572,
+  "lon": -74.001794,
+  "scene": "The courthouse steps",
+  "description": "A streetlamp stands in front of enormous stone piers at the courthouse entrance.",
+  "analysis": "The dark slots between the stone uprights make the entrance resemble a set of bars even from across the street.",
+  "hint": "Use the opposite public sidewalk and frame the lower part of the building. Set two piers across the middle of the picture and leave a slim band of street below them.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.extstreet.com/Kiss_of_Death.html",
+  "caution": "Photograph only the exterior. Avoid people, security posts and court activity.",
+  "cue": {
+    "time": "00:07:12",
+    "source": "https://www.extstreet.com/Kiss_of_Death.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/57110471320616219354565281.jpg",
+    "source": "https://www.extstreet.com/Kiss_of_Death.html",
+    "credit": "Kiss of Death (1947) via Ext.Street",
+    "alt": "A streetlamp stands in front of enormous stone piers at the courthouse entrance.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/100_Centre_Street_Criminal_Courts_Building.jpg/960px-100_Centre_Street_Criminal_Courts_Building.jpg",
+    "credit": "Beyond My Ken · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:100_Centre_Street_Criminal_Courts_Building.jpg",
+    "alt": "A street corner view up the tall vertical ribs of the Criminal Courts Building."
+  }
+}
