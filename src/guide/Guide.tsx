@@ -1,11 +1,13 @@
 import { useCallback, useState } from 'react'
-import { ArrowLeft, ArrowUpRight, Camera, Check, CircleCheck, Copy, MapPin } from 'lucide-react'
-import { cityLink, globeLink, newScene, region } from '../atlas/discovery'
+import { ArrowUpRight, Camera, Check, CircleCheck, Copy, MapPin, PenLine, ChevronDown } from 'lucide-react'
+import { cityLink, newScene, region } from '../atlas/discovery'
 import { Ease } from '../atlas/Ease'
 import { BookmarkButton } from '../atlas/Explore'
 import type { Selection } from '../atlas/Explore'
-import { coordinates, filmLabel } from '../atlas/Media'
+import { filmLabel } from '../atlas/Media'
 import Pair from './Pair'
+import { MapActions, SceneMap } from './SceneMap'
+import { framingSteps } from './framing'
 import Capture from '../capture/Capture'
 import type { Scene } from '../catalog'
 import './guide.css'
@@ -18,9 +20,12 @@ function CopyLink() {
       change('copied')
     } catch { change('manual') }
   }
+  const label = state === 'copied' ? 'Copied' : 'Copy link'
   return state === 'manual' ?
     <input aria-label="Scene URL" readOnly autoFocus onFocus={e => e.target.select()} value={window.location.href} /> :
-    <button onClick={copy}>{state === 'copied' ? <><Check /> Copied</> : <><Copy /> Copy link</>}</button>
+    <button className="round" title={label} aria-label={label} onClick={copy}>
+      {state === 'copied' ? <Check /> : <Copy />}
+    </button>
 }
 
 function FilmCredits({ credits }: {credits: NonNullable<Scene['credits']>}) {
@@ -49,6 +54,24 @@ function Sources({ scene }: {scene: Scene}) {
   </div>
 }
 
+export function GuideTools(props: Selection) {
+  return <div className="guide-tools"><CopyLink /><BookmarkButton {...props} /></div>
+}
+
+function Steps({ scene }: { scene: Scene }) {
+  const [checked, setChecked] = useState<number[]>([])
+  return <ol className="steps">
+    {framingSteps(scene).map((step, i) => {
+      const active = checked.includes(i)
+      return <li key={i}>
+        <button aria-pressed={active} onClick={() => setChecked(active ? checked.filter(n => n !== i) : [...checked, i])}>
+          <span>{active ? <Check /> : i + 1}</span>{step}
+        </button>
+      </li>
+    })}
+  </ol>
+}
+
 export function Guide(props: Selection & { completed: boolean; toggleDone: () => void }) {
   const { scene } = props
   const { frame, recreation } = scene
@@ -58,32 +81,55 @@ export function Guide(props: Selection & { completed: boolean; toggleDone: () =>
   const [focused, focus] = useState(0)
   const [capturing, capture] = useState(false)
   const cameraFrame = !scene.filesOnly && !scene.still?.linkedPreview && !failed ? reference : undefined
-  const mapLink = `https://www.google.com/maps/search/?api=1&query=${scene.lat},${scene.lon}`
+  const [showNotes, setNotes] = useState(true)
+  const [showMap, setMap] = useState(false)
 
   return <main className="guide">
-    <div className="guide-nav">
-      <a href={globeLink(scene)}><ArrowLeft /> Show on globe</a>
-      <CopyLink />
-      <BookmarkButton {...props} />
-    </div>
     <div className="guide-heading">
       <div>
         <h1>{scene.film} <span className="year">{scene.year}</span></h1>
         <p className="address"><MapPin /><span>{scene.place} · <a className="city-link" href={cityLink(scene)} aria-label={'Films shot in ' + region(scene)}>{region(scene)}</a></span></p>
       </div>
+      <MapActions scene={scene} open={showMap} onToggle={() => setMap(!showMap)} />
+    </div>
+    <div id="scene-map">{showMap && <SceneMap scene={scene} />}</div>
+    <div className="shot-meta">
+      <Ease scene={scene} />
+      {(scene.framing || frame) && <button aria-pressed={showNotes} onClick={() => setNotes(!showNotes)}>
+        <PenLine /> {showNotes ? 'Hide notes' : 'Show notes'}
+      </button>}
+    </div>
+    <Pair scene={scene} focused={focused} focus={focus} showNotes={showNotes} failed={failed}
+      onFail={onFail} reference={reference} onReady={setReference} />
+    <section className="framing">
+      <div>
+        <h2>{recreation?.title ?? 'How to frame it'}</h2>
+        {scene.caution && <p className="access-note">{scene.caution}</p>}
+        <Steps scene={scene} />
+        {frame && <div className="instructions">
+          {frame.anchors.map((a, i) => <button key={i} aria-pressed={focused === i} onClick={() => { focus(i); setNotes(true) }}>
+            <span>{i + 1}</span>
+            <span><strong>{a.label}</strong>{a.instruction}</span>
+          </button>)}
+        </div>}
+        {recreation && <div className="pose-sources">
+          <a href={recreation.source} target="_blank" rel="noreferrer">Why fans visit <ArrowUpRight /></a>
+          {recreation.rules && <a href={recreation.rules} target="_blank" rel="noreferrer">Venue rules <ArrowUpRight /></a>}
+          <a href="#index?popular=1">Popular reshoots <ArrowUpRight /></a>
+        </div>}
+      </div>
       <div className="guide-actions">
-        <a className="action" href={mapLink} target="_blank" rel="noreferrer">Open in Google Maps <ArrowUpRight /></a>
-        <button aria-pressed={props.completed} onClick={props.toggleDone}>
+        {cameraFrame && <>
+          <button className="action" onClick={() => capture(true)}><Camera /> Match the shot</button>
+          <p>Your photo stays on this device.</p>
+        </>}
+        <button className="recreated" aria-pressed={props.completed} onClick={props.toggleDone}>
           <CircleCheck /> {props.completed ? 'Recreated' : 'Mark as recreated'}
         </button>
       </div>
-    </div>
-    <div className="shot-meta">
-      <Ease scene={scene} />
-      {recreation && <a href="#index?popular=1">Popular reshoots <ArrowUpRight /></a>}
-    </div>
-    <Pair scene={scene} focused={focused} focus={focus} failed={failed} onFail={onFail} reference={reference} onReady={setReference} />
-    <div className="spread">
+    </section>
+    <details className="scene-notes">
+      <summary>Scene notes &amp; credits <ChevronDown /></summary>
       <section className="direction">
         <h2>{scene.scene}</h2>
         <p>{scene.description}</p>
@@ -97,35 +143,7 @@ export function Guide(props: Selection & { completed: boolean; toggleDone: () =>
         </a>}
         {scene.credits && <FilmCredits credits={scene.credits} />}
       </section>
-      <section className="direction pose">
-        <h3>{recreation?.title ?? 'How to frame it'}</h3>
-        <p>{scene.hint ?? 'Choose a frame from the film. Start with a fixed point in the background and line up the horizon before placing your subject.'}</p>
-        {recreation && <div className="pose-sources">
-          <a href={recreation.source} target="_blank" rel="noreferrer">Why fans visit <ArrowUpRight /></a>
-          {recreation.rules && <a href={recreation.rules} target="_blank" rel="noreferrer">Venue rules <ArrowUpRight /></a>}
-        </div>}
-        {scene.caution && <p className="access-note">{scene.caution}</p>}
-        {frame && <div className="instructions">
-          {frame.anchors.map((a, i) => <button key={i} aria-pressed={focused === i} onClick={() => focus(i)}>
-            <span>{i + 1}</span>
-            <span><strong>{a.label}</strong>{a.instruction}</span>
-          </button>)}
-        </div>}
-        {cameraFrame && <>
-          <button className="action" onClick={() => capture(true)}><Camera /> Match the shot</button>
-          <p className="privacy">Line up the frame with your camera. Your photo stays on this device.</p>
-        </>}
-      </section>
-    </div>
-    <section className="directions">
-      <div>
-        <h3>Finding the spot</h3>
-        <p>Use the pin as a starting point. The exact camera position is unverified.</p>
-      </div>
-      <div>
-        <span>{coordinates(scene)}</span>
-      </div>
-    </section>
+    </details>
     <Sources scene={scene} />
     {capturing && cameraFrame && <Capture
       frame={cameraFrame} label={filmLabel(scene)}

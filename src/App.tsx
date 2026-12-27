@@ -7,7 +7,7 @@ import { MissingFrames } from './atlas/MissingFrames'
 import { Index } from './atlas/Index'
 import { Copyright } from './guide/Copyright'
 import { Developer } from './developer/Developer'
-import { Guide } from './guide/Guide'
+import { Guide, GuideTools } from './guide/Guide'
 import { AddScene } from './contribute/AddScene'
 import { useCollection } from './atlas/useCollection'
 import './style.css'
@@ -52,15 +52,16 @@ export default function App() {
   useEffect(() => { window.scrollTo(0, 0) }, [view, research])
 
   const selection = { scene, saved: saved.items.has(scene.id), toggle: () => saved.toggle(scene.id) }
+  const developer = <a className="developer-link" href="#developer" aria-current={view === 'developer' ? 'page' : undefined}><CodeXml /> Developer</a>
   return <div className="page">
-    <header className="mast">
+    <header className={view === 'scene' ? 'mast scene-mast' : 'mast'}>
       <a href="#globe" className="brand" aria-label="Movie Scenes IRL home">Movie Scenes <em>irl</em></a>
       <nav aria-label="Browse">
-        <a href={globeLink(last)} aria-current={view === 'globe' ? 'page' : undefined}><Globe2 /> Globe</a>
+        <a href={globeLink(last)} aria-current={view === 'globe' ? 'page' : undefined}><Globe2 /> {view === 'scene' ? 'Show on globe' : 'Globe'}</a>
         <a href="#index" aria-current={view === 'index' ? 'page' : undefined} aria-keyshortcuts="/" title="Explore (/)"><Search /> Explore</a>
         <a href={saved.items.size || !completed.items.size ? '#saved' : '#saved?done=1'} aria-current={view === 'saved' ? 'page' : undefined}><Bookmark /> Saved{total > 0 && ` (${total})`}</a>
       </nav>
-      <a className="developer-link" href="#developer" aria-current={view === 'developer' ? 'page' : undefined}><CodeXml /> Developer</a>
+      {view === 'scene' ? <GuideTools key={scene.id} {...selection} /> : developer}
     </header>
     {(saved.temporary || completed.temporary) && <div role="status">Storage unavailable. Changes last until you reload.</div>}
     {view === 'developer' ? <Developer /> : view === 'copyright' ? <Copyright scene={report} /> :
@@ -72,6 +73,7 @@ export default function App() {
         onlySaved={view === 'saved'} filters={filters} change={change} />}
     <footer>
       <span><a href="https://metatake.net/">Metatake</a> · <a href="https://moviemaps.org/">MovieMaps</a> · <a href="https://movieloci.com/">Movieloci</a> · <a href={github + '/blob/main/ATTRIBUTION.md'}>All credits</a> · <a href={view === 'scene' || view === 'globe' ? '#copyright/' + scene.id : '#copyright'}>Copyright &amp; takedowns</a></span>
+      {view === 'scene' && developer}
       <a href="#add"><Plus /> Add a scene</a>
       <a href={github} aria-label="GitHub"><Github /></a>
     </footer>

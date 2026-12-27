@@ -1,98 +1,108 @@
-.guide { width: min(100%, 1210px); margin: 0 auto; padding: 20px 0 48px; }
-.guide-nav, .guide-nav a, .guide-nav button, .address, .sources, .sources a, .directions a, .guide .metadata a { display: flex; align-items: center; gap: 8px; }
-.guide-nav { margin-bottom: 20px; gap: 24px; font-size: 14px; }
-.guide-nav a { margin-right: auto; }
-.guide-nav input { width: min(32vw, 250px); font-size: 14px; }
-.guide-nav a, .guide-nav button, .sources a { min-height: 44px; }
-.guide a:hover { text-decoration: underline; text-underline-offset: 4px; }
-.address { margin-top: 12px; }
+.guide { width: min(100%, 1210px); margin: 0 auto; padding-bottom: 28px; }
+.guide a:not(.action):hover { text-decoration: underline; text-underline-offset: 4px; }
+.mast.scene-mast { min-height: 72px; margin-inline: auto; width: min(100%, 1210px); }
+.guide-tools { display: flex; justify-self: end; align-items: center; }
+.guide-tools input { padding: 6px; width: min(20vw, 180px); font-size: 14px; border: 1px solid var(--rule); }
+.guide-heading, .address, .map-actions, .map-toggle, .scene-map > div, .scene-map button,
+.shot-meta, .shot-meta button, .framing, .guide-actions, .recreated, .pose-sources, .pose-sources a,
+.sources, .sources a, .scene-notes summary { display: flex; align-items: center; gap: 8px; }
+.guide-heading { gap: 24px; padding: clamp(24px, 2.3vw, 34px) 0 8px; justify-content: space-between; }
+.guide-heading > div:first-child { min-width: 0; }
+.guide-heading h1 { font-size: clamp(34px, 3.4vw, 52px); }
+.address { margin-top: 10px; font-size: 16px; }
 .address svg { color: var(--accent); }
-.spread { padding-top: 28px; border-top: 1px solid var(--rule); margin: 26px auto 36px; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); align-items: start; gap: 24px; }
-.direction { min-width: 0; }
-.direction p { max-width: 58ch; }
-.guide .direction h3 { margin-top: 0; }
-.sources .lucide { width: 15px; height: 15px; }
-.guide figcaption, .guide figcaption p { font-size: 13px; line-height: 1.55; color: var(--muted); }
-
-.guide h3 { margin: 23px 0 8px; }
-.direction h2 { margin-bottom: 12px; }
-.direction p { font-size: 16px; }
-.direction .action { margin-top: 24px; padding-inline: 22px; }
-.direction .privacy { margin-top: 10px; font-size: 13px; color: var(--muted); max-width: 45ch; }
-.target { position: absolute; width: 44px; height: 44px; transform: translate(-50%, -50%); }
-.target span, .instructions button > span:first-child { width: 27px; height: 27px; flex-shrink: 0; display: grid; place-items: center; background: var(--paper); border: 1px solid var(--ink); color: var(--ink); border-radius: 50%; font-size: 14px; font-weight: 600; }
-.target[aria-pressed=true] span, .instructions [aria-pressed=true] > span:first-child { background: var(--accent); color: white; border-color: var(--accent); }
-.target::before { content: ''; width: 21px; height: 21px; border-radius: 50%; border: 2px solid white; box-shadow: 0 0 0 1px #142336a8, inset 0 0 0 1px #142336a8; }
-.target[aria-pressed=true]::before { border-color: #ffcf78; }
-.target span { position: absolute; bottom: 68%; right: 68%; width: 24px; height: 24px; box-shadow: 0 0 0 2px white, 0 0 6px #0006; }
-.target.on-left span { right: auto; left: 68%; }
-.target.at-top span { bottom: auto; top: 68%; }
-.instructions { margin-top: 18px; }
-.instructions button { display: flex; align-items: start; justify-content: start; gap: 13px; width: 100%; padding: 13px 0; text-align: left; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px; }
-.instructions button:last-child { padding-bottom: 0; }
+.map-actions { gap: 12px; flex-shrink: 0; }
+.guide .action, .map-toggle { min-height: 46px; gap: 8px; padding: 11px 16px; border-radius: 7px; }
+.map-toggle { border: 1px solid #b9bfc2; font-size: 14px; font-weight: 550; padding-inline: 13px; }
+.map-toggle:hover, .steps button:hover span { background: var(--wash); }
+.map-toggle[aria-expanded=true] svg:last-child, .scene-notes[open] summary svg { transform: rotate(180deg); }
+.map-toggle .lucide:last-child { width: 16px; }
+.scene-map { margin: 12px 0 6px; }
+.scene-map iframe { width: 100%; height: clamp(224px, 34vh, 360px); border: 0; border-radius: 7px; display: block; background: var(--wash); }
+.scene-map > div { justify-content: space-between; flex-wrap: wrap; color: var(--muted); font-size: 14px; gap: 0 16px; }
+.scene-map button { min-height: 44px; font-variant-numeric: tabular-nums; color: var(--ink); }
+.scene-map button svg { width: 15px; }
+.shot-meta { justify-content: space-between; min-height: 44px; border-bottom: 1px solid var(--rule); padding-bottom: 5px; }
+.shot-meta button { gap: 6px; min-height: 44px; font-size: 14px; font-weight: 550; }
+.shot-meta button .lucide { color: var(--accent); width: 17px; }
+.framing { border-top: 1px solid var(--rule); margin-top: 22px; align-items: start; gap: 34px; justify-content: space-between; padding: 24px 0; }
+.framing > div:first-child { min-width: 0; max-width: 76ch; }
+.framing h2 { font-size: 26px; }
+.guide-actions { flex: none; flex-direction: column; gap: 6px; }
+.guide-actions .action { width: 100%; }
+.guide-actions p { font-size: 13px; color: var(--muted); }
+.recreated { min-height: 44px; font-weight: 530; font-size: 14px; }
+.recreated[aria-pressed=true], .pose-sources a { color: var(--accent); }
+.steps { list-style: none; padding: 0; margin: 10px 0 0; }
+.steps button, .instructions button { justify-content: flex-start; align-items: flex-start; gap: 13px; text-align: left; padding: 7px 0; min-height: 42px; font-size: 16px; }
+.steps button span, .target span, .instructions button > span:first-child {
+  width: 27px; height: 27px; flex-shrink: 0; display: grid; place-items: center; background: var(--wash);
+  color: var(--ink); border-radius: 50%; font-size: 14px; font-weight: 650;
+}
+.steps button[aria-pressed=true] span, .target[aria-pressed=true] span, .instructions [aria-pressed=true] > span:first-child { background: var(--accent); color: white; }
+.steps .lucide { width: 16px; }
+.steps button[aria-pressed=true] { color: var(--muted); }
+.access-note { border-left: 3px solid #d99b42; padding-left: 12px; font-size: 15px; margin: 14px 0; }
+.instructions { margin-top: 14px; }
+.instructions button { width: 100%; padding: 13px 0; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px; }
 .instructions strong { display: block; color: var(--ink); font-weight: 650; margin-bottom: 2px; }
 .instructions button:hover strong { color: var(--accent); }
-.directions { display: flex; justify-content: space-between; gap: 24px; border-block: 1px solid var(--rule); padding: 28px 0; align-items: center; }
-.directions h3 { margin-top: 0; }
-.directions p { font-size: 15px; max-width: 74ch; }
-.directions p + p { margin-top: 5px; }
-.directions span { display: block; color: var(--muted); font: 13px/1.5 ui-monospace, monospace; white-space: pre; }
-.directions a { margin-top: 6px; font-size: 15px; font-weight: 600; }
-.sources { font-size: 14px; flex-wrap: wrap; column-gap: 25px; margin-top: 12px; }
-.sources a { gap: 4px; }
-@media (max-width: 860px) {
-  .guide { max-width: 740px; padding: 12px 0 24px; }
-  .guide-nav { gap: 12px; margin-bottom: 14px; }
-  .guide-nav a, .guide-nav button { gap: 5px; }
-  .address { font-size: 15px; }
-  .spread .pose { order: -1; }
-  .spread { display: flex; flex-direction: column; align-items: stretch; margin: 24px 0; gap: 24px; }
-  .guide h1 { font-size: clamp(32px, 8vw, 44px); }
-  .guide figcaption, .guide figcaption p { font-size: 12px; }
-  .directions { flex-direction: column; align-items: start; }
-  .sources { gap: 0 16px; }
-}
-@media (max-width: 380px) {
-  .guide-nav { gap: 5px; }
-  .guide-nav, .guide-nav button { font-size: 12px; }
-}
+.sources, .pose-sources { font-size: 14px; flex-wrap: wrap; gap: 0 22px; margin-top: 10px; }
+.sources a, .pose-sources a { gap: 4px; min-height: 40px; }
+.sources .lucide, .pose-sources .lucide { width: 15px; }
+.scene-notes { border-block: 1px solid var(--rule); }
+.scene-notes summary { min-height: 58px; justify-content: space-between; font-size: 15px; font-weight: 570; cursor: pointer; list-style: none; }
+.scene-notes summary::-webkit-details-marker { display: none; }
+.direction { padding: 8px 0 28px; max-width: 74ch; }
+.direction h2 { font-size: 24px; margin-bottom: 10px; }
+.direction h3 { margin: 20px 0 8px; }
+.direction p { font-size: 16px; }
 .cue { display: flex; gap: 10px; align-items: center; color: var(--muted); font-size: 13px; margin-top: 16px; }
 .cue strong { white-space: nowrap; font: 13px ui-monospace, monospace; color: var(--ink); background: #fae9b7; padding: 4px 5px; }
 .cue .lucide { width: 15px; }
-.reading { margin-top: 22px; }
 .film-credits { display: grid; grid-template-columns: auto 1fr; gap: 5px 18px; font-size: 14px; line-height: 1.5; margin: 20px 0 0; }
 .film-credits dt { color: var(--muted); }
 .film-credits dd { margin: 0; overflow-wrap: anywhere; }
 .film-credits a { display: inline-flex; align-items: center; gap: 3px; margin-right: 12px; }
-.film-credits .lucide { width: 13px; height: 13px; }
-@media (max-width: 480px) {
-  .film-credits { gap: 6px 12px; font-size: 13px; }
+.film-credits a .lucide { width: 13px; height: 13px; }
+@media (max-width: 940px) {
+  .guide-heading { flex-direction: column; align-items: start; gap: 16px; padding-top: 19px; }
+  .framing { gap: 22px; }
 }
-
-.guide-heading, .guide-actions, .shot-meta, .shot-meta a, .pose-sources, .pose-sources a {
-  display: flex; align-items: center; gap: 12px;
+@media (max-width: 740px) {
+  .scene-map iframe { height: 210px; }
+  .page:has(.guide) { padding-inline: clamp(14px, 4.5vw, 28px); }
+  .mast.scene-mast { gap: 0; padding-top: 4px; }
+  .scene-mast .brand { font-size: 22px; }
+  .scene-mast .brand em { font-size: 29px; }
+  .scene-mast nav { gap: 12px; }
+  .scene-mast nav a { font-size: 13px; }
+  .guide-heading h1 { font-size: clamp(28px, 7vw, 35px); }
+  .guide .year { font-size: 16px; }
+  .address { font-size: 14px; margin-top: 7px; gap: 5px; }
+  .guide-heading { gap: 12px; padding: 14px 0 3px; }
+  .map-actions { width: 100%; gap: 8px; }
+  .map-actions .action, .map-toggle { flex: 1 auto; padding-inline: 9px; font-size: 14px; gap: 5px; white-space: nowrap; min-height: 44px; }
+  .map-actions .lucide { width: 16px; }
+  .shot-meta .ease, .shot-meta button { font-size: 13px; }
+  .shot-meta .ease { gap: 4px; }
+  .shot-meta { padding: 0; flex-wrap: wrap; gap: 0 4px; }
+  .framing { flex-direction: column; margin-top: 16px; padding: 18px 0 12px; gap: 13px; }
+  .framing h2 { font-size: 23px; }
+  .steps button { font-size: 15px; gap: 10px; }
+  .guide-actions { width: 100%; }
+  .film-credits { gap: 6px 10px; font-size: 13px; }
+  .sources { gap: 0 16px; }
 }
-.guide-heading { justify-content: space-between; align-items: flex-start; gap: 20px; }
-.guide-heading > div:first-child { min-width: 0; }
-.guide-actions { flex-shrink: 0; flex-direction: column; gap: 4px; }
-.guide-actions button { min-height: 44px; gap: 6px; font-size: 14px; }
-.guide-actions button[aria-pressed=true], .pose-sources a, .shot-meta a { color: var(--accent); }
-.shot-meta, .pose-sources { gap: 0 18px; flex-wrap: wrap; margin-top: 8px; }
-.shot-meta { min-height: 36px; }
-.shot-meta a, .pose-sources a { min-height: 40px; font-weight: 550; font-size: 14px; gap: 4px; }
-.shot-meta .lucide, .pose-sources .lucide { width: 15px; }
-.guide .pair { margin-top: 10px; }
-.direction .access-note { border-left: 3px solid #e1ae4e; padding-left: 12px; font-size: 14px; margin-top: 14px; }
-@media (max-width: 860px) {
-  .guide-heading { flex-direction: column; gap: 14px; }
-  .guide-actions { flex-direction: row; flex-wrap: wrap; gap: 0 16px; }
-  .guide-actions .action { padding-inline: 12px; font-size: 14px; gap: 5px; }
-  .guide-actions .lucide { width: 16px; }
-  .guide .pair { margin-top: 4px; }
+@media (max-width: 475px) {
+  .shot-meta .ease-label, .map-toggle .lucide:first-child { display: none; }
+  .shot-meta .ease-scale i { width: 4px; height: 11px; }
+  .scene-mast nav a { gap: 4px; }
 }
-@media (max-width: 450px) {
-  .guide-actions { width: 100%; justify-content: space-between; gap: 0 6px; }
-  .guide-actions .action, .guide-actions button { font-size: 13px; }
-  .guide-actions .action { padding-inline: 9px; min-height: 44px; }
-  .shot-meta .ease-label { display: none; }
+@media (max-width: 360px) {
+  .map-actions .action, .map-toggle { padding-inline: 5px; font-size: 13px; gap: 3px; }
+  .scene-mast nav { gap: 5px; }
+  .scene-mast nav a { font-size: 12px; }
+  .scene-mast nav a .lucide { width: 15px; }
+  .shot-meta .ease-scale { display: none; }
 }

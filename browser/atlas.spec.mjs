@@ -288,7 +288,23 @@ test('every mobile guide fits, loads its media, and has a working map link', asy
       await expect(page.locator('.pair-label a')).toHaveCount(0)
     } else if (scene.photo || scene.placeView) await page.locator('img.in-person').evaluate(img => img.decode())
     else await expect(page.locator('figure svg.locator')).toBeVisible()
-    expect(await page.evaluate(() => document.body.scrollWidth), scene.id).toBe(360)
+    const layout = await page.evaluate(() => {
+      const film = document.querySelector('.pair-film').getBoundingClientRect()
+      const photo = document.querySelector('.pair-place').getBoundingClientRect()
+      return {
+        width: document.body.scrollWidth,
+        paired: film.right < photo.left,
+        steps: document.querySelectorAll('.steps li').length,
+        first: document.querySelector('.steps li')?.textContent,
+        maps: document.querySelectorAll('.scene-map iframe').length,
+      }
+    })
+    expect(layout.width, scene.id).toBe(360)
+    expect(layout.paired, scene.id).toBe(true)
+    expect(layout.steps, scene.id).toBeGreaterThan(1)
+    if (scene.framing?.setup) expect(layout.first, scene.id).toContain(scene.framing.setup)
+    expect(layout.maps, scene.id).toBe(0)
+    if (scene.framing) await expect(page.locator('.picture .sketch'), scene.id).toHaveCount(2)
   }
   expect(errors).toEqual([])
 })
@@ -647,6 +663,7 @@ test('the station comparison displays only the upper film panel on the globe and
     await page.goto('/#' + view + '/' + station.id)
     const canvas = page.locator('canvas.on-screen')
     await expect(canvas).toHaveJSProperty('height', view === 'globe' ? 144 : 288)
+    if (view === 'scene' && station.framing) await page.getByRole('button', {name: 'Hide notes'}).click()
     const image = await canvas.screenshot()
     const center = await page.evaluate(async data => {
       const img = new Image()
@@ -689,9 +706,57 @@ test('a comparison shows the frame and location separately on the globe and in t
     await checkPanel('.preview-pair canvas.on-screen', 0, 360)
     await checkPanel('.preview-pair canvas.location-photo', 2, 360)
     await page.goto('/#scene/' + scene.id)
+    if (scene.framing) await page.getByRole('button', {name: 'Hide notes'}).click()
     await checkPanel('.pair-film canvas.on-screen', 0, 720)
     await checkPanel('.pair-place canvas.in-person', 2, 720)
     await expect(page.locator('.pair-label a')).toHaveCount(0)
   }
   expect(comparisons.length).toBeGreaterThan(0)
 })
+
+for (const width of [320, 390, 768, 1360]) {
+  test(`scene notes, map and shot checklist work at ${width}px`, async ({ page }) => {
+    const rome = catalog.find(s => s.id === 'bonnie-and-clyde-italian-style-1983')
+    test.skip(!!rome.withheld, 'This reference is withheld')
+    await page.setViewportSize({width, height: 850})
+    await page.goto('/#scene/' + rome.id)
+    await expect(page.getByRole('link', {name: 'Open in Google Maps'})).toBeInViewport()
+    await expect(page.locator('.pair .sketch')).toHaveCount(2)
+    await expect(page.locator('.pencil')).toHaveText([rome.framing.film.label, rome.framing.location.label])
+    await expect(page.locator('.scene-map iframe')).toHaveCount(0)
+    await page.getByRole('button', {name:'Show map'}).click()
+    const embed = page.getByTitle(/^Map of /)
+    await expect(embed).toBeVisible()
+    const map = new URL(await embed.getAttribute('src'))
+    expect(map.origin).toBe('https://www.openstreetmap.org')
+    expect(map.searchParams.get('marker')).toBe(rome.lat + ',' + rome.lon)
+    await page.getByRole('button', {name:'Hide map'}).click()
+    await expect(embed).toHaveCount(0)
+
+    await page.getByRole('button', {name:'Hide notes'}).click()
+    await expect(page.locator('.pair .sketch, .pair .pencil')).toHaveCount(0)
+    await page.getByRole('button', {name:'Show notes'}).click()
+    for (const name of ['Enlarge film frame', 'Enlarge location photo']) {
+      await page.getByRole('button', {name}).click()
+      const dialog = page.getByRole('dialog')
+      await expect(dialog.locator('.sketch')).toBeVisible()
+      await expect(dialog.locator('canvas')).toBeInViewport()
+      expect(await dialog.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true)
+      await page.keyboard.press('Escape')
+      await expect(dialog).toHaveCount(0)
+    }
+
+    const steps = page.locator('.steps button')
+    await expect(steps).toHaveCount(3)
+    await steps.nth(1).click()
+    await expect(steps.nth(1)).toHaveAttribute('aria-pressed', 'true')
+    await expect(steps.first()).toHaveAttribute('aria-pressed', 'false')
+    await expect(page.getByRole('button',{name: 'Mark as recreated'})).toHaveAttribute('aria-pressed','false')
+    await page.getByText('Scene notes & credits').click()
+    await expect(page.locator('.reading p')).toBeVisible()
+    expect(await page.evaluate(() => document.body.scrollWidth)).toBe(width)
+    await page.goto('/#scene/rocky-1976')
+    await expect(page.getByRole('heading',{level:1})).toContainText('Rocky')
+    await expect(steps.nth(1)).toHaveAttribute('aria-pressed', 'false')
+  })
+}
