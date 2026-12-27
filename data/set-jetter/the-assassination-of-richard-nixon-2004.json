@@ -1,0 +1,48 @@
+{
+  "id": "the-assassination-of-richard-nixon-2004",
+  "film": "The Assassination of Richard Nixon",
+  "year": 2004,
+  "imdb": "tt0364961",
+  "credits": {
+    "cinematography": [
+      "Emmanuel Lubezki"
+    ],
+    "production": [
+      "Anhelo Productions",
+      "Appian Way",
+      "Esperanto Filmoj"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Assassination_of_Richard_Nixon"
+    ]
+  },
+  "place": "1502 Jackson Street",
+  "city": "Omaha",
+  "country": "United States",
+  "lat": 41.254496,
+  "lon": -95.935974,
+  "scene": "A light in the doorway",
+  "description": "One bright entrance lights the foot of a dark brick building.",
+  "analysis": "The warm doorway is isolated by the band of dark glass alongside it.",
+  "hint": "Face the shopfront from across the street at dusk. Put the door on the left third and crop above the first row of windows.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/nixon",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1753416582432-5QCAUKHI0KH6P9JJOXQV/Assassination+of+Richard+Nixon+%280%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/nixon",
+    "screenRatio": 1.7771,
+    "kind": "frame",
+    "alt": "One bright entrance lights the foot of a dark brick building.",
+    "credit": "The Assassination of Richard Nixon (2004) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1753416582432-5QCAUKHI0KH6P9JJOXQV/Assassination+of+Richard+Nixon+%280%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/nixon",
+    "screenRatio": 1.7771,
+    "alt": "A pale doorway and rows of square windows on Jackson Street.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "darkman-1990",
+  "film": "Darkman",
+  "year": 1990,
+  "imdb": "tt0099365",
+  "credits": {
+    "cinematography": [
+      "Bill Pope"
+    ],
+    "production": [
+      "Renaissance Pictures",
+      "Darkman Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darkman"
+    ]
+  },
+  "place": "Chinatown, 845 North Broadway",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.063117,
+  "lon": -118.237991,
+  "scene": "Passing the restaurant",
+  "description": "Two cars pass a low block of shops with a restaurant sign near the right edge.",
+  "analysis": "The pole breaks the long roofline and draws attention to the corner sign.",
+  "hint": "Stand across Broadway and angle along the shopfronts. Keep the sign right of center with the curb running along the bottom.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/darkman",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1566678018462-XY8SVQGTFCA540Z89JYA/Darkman+20.jpg",
+    "source": "https://www.set-jetter.com/ontheset/darkman",
+    "screenRatio": 1.854,
+    "kind": "frame",
+    "alt": "Two cars pass a low block of shops with a restaurant sign near the right edge.",
+    "credit": "Darkman (1990) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1566678018462-XY8SVQGTFCA540Z89JYA/Darkman+20.jpg",
+    "source": "https://www.set-jetter.com/ontheset/darkman",
+    "screenRatio": 1.854,
+    "alt": "A row of Chinatown storefronts beneath a reddish roofline across Broadway.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

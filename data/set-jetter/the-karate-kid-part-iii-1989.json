@@ -1,0 +1,47 @@
+{
+  "id": "the-karate-kid-part-iii-1989",
+  "film": "The Karate Kid Part III",
+  "year": 1989,
+  "imdb": "tt0097647",
+  "credits": {
+    "cinematography": [
+      "Steve Yaconelli"
+    ],
+    "production": [
+      "Columbia Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Karate_Kid_Part_III"
+    ]
+  },
+  "place": "North Avenue 50 at the former bonsai shop site",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.104569,
+  "lon": -118.201956,
+  "scene": "Lights at the crossing",
+  "description": "Red lights streak across the dark street in front of the shop site.",
+  "analysis": "The band of red cuts the darkness in two and picks out the cars underneath it.",
+  "hint": "Look across from a public sidewalk at dusk. Frame the buildings above a low strip of reflections. The shop was built for the film.",
+  "angle": "context",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/karatekidpartiii",
+  "caution": "Stay well clear of the tracks and crossing equipment.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1640838776594-PS8IX37E3UOTYV841TIF/Karate+Kid+Part+III+%2824%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/karatekidpartiii",
+    "screenRatio": 1.768,
+    "kind": "frame",
+    "alt": "Red lights streak across the dark street in front of the shop site.",
+    "credit": "The Karate Kid Part III (1989) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1640838776594-PS8IX37E3UOTYV841TIF/Karate+Kid+Part+III+%2824%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/karatekidpartiii",
+    "screenRatio": 1.768,
+    "alt": "Rail crossing and buildings along North Avenue 50 in daylight.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "amazon-women-on-the-moon-1987",
+  "film": "Amazon Women on the Moon",
+  "year": 1987,
+  "imdb": "tt0092546",
+  "credits": {
+    "cinematography": [
+      "Daniel Pearl"
+    ],
+    "production": [
+      "Hollywood Road Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amazon_Women_on_the_Moon"
+    ]
+  },
+  "place": "Former pharmacy, 1309 South Pacific Avenue",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 33.732286,
+  "lon": -118.288003,
+  "scene": "The pharmacy at night",
+  "description": "A neon sign glows above a dark awning with parked cars along the curb.",
+  "analysis": "The line of parked cars echoes the long band of awnings above the windows.",
+  "hint": "From across the street fit the brick shop on the left and keep the adjoining facade on the right. Try dusk.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/amazonwomenonthemoon",
+  "caution": "The pharmacy sign has changed.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1663507822963-B0OO4CCZEUD4HCVBNNHT/Amazon+Women+On+The+Moon+%287%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/amazonwomenonthemoon",
+    "screenRatio": 1.8442,
+    "kind": "frame",
+    "alt": "A neon sign glows above a dark awning with parked cars along the curb.",
+    "credit": "Amazon Women on the Moon (1987) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1663507822963-B0OO4CCZEUD4HCVBNNHT/Amazon+Women+On+The+Moon+%287%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/amazonwomenonthemoon",
+    "screenRatio": 1.8442,
+    "alt": "A brick shop and pale neighboring wall behind two parked cars.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

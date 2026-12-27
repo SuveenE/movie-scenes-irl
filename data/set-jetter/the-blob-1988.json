@@ -1,0 +1,46 @@
+{
+  "id": "the-blob-1988",
+  "film": "The Blob",
+  "year": 1988,
+  "imdb": "tt0094761",
+  "credits": {
+    "cinematography": [
+      "Mark Irwin"
+    ],
+    "production": [
+      "Palisades California Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Blob_(1988_film)"
+    ]
+  },
+  "place": "Theater site, 108 South Jefferson Street",
+  "city": "Abbeville",
+  "country": "United States",
+  "lat": 29.973594,
+  "lon": -92.136934,
+  "scene": "Waiting at the theater",
+  "description": "A young man leans back against the wall on the right, looking toward the street.",
+  "analysis": "The wall makes a dark backdrop for the face while the brighter road opens up in the direction of the gaze.",
+  "hint": "Put a friend against the wall on the right. Frame their profile at shoulder height with the curved curb on the left.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/theblob",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1596601727200-AWL5AGYPDMU2Q8QD0I0Z/034a.jpg",
+    "source": "https://www.set-jetter.com/ontheset/theblob",
+    "screenRatio": 1.868,
+    "kind": "frame",
+    "alt": "A young man leans back against the wall on the right, looking toward the street.",
+    "credit": "The Blob (1988) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1596601727200-AWL5AGYPDMU2Q8QD0I0Z/034a.jpg",
+    "source": "https://www.set-jetter.com/ontheset/theblob",
+    "screenRatio": 1.868,
+    "alt": "A recessed wall by a curved curb and a brick planter.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "the-fly-ii-1989",
+  "film": "The Fly II",
+  "year": 1989,
+  "imdb": "tt0097368",
+  "credits": {
+    "cinematography": [
+      "Robin Vidgeon"
+    ],
+    "production": [
+      "Brooksfilms"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Fly_II"
+    ]
+  },
+  "place": "Simon Fraser University, Burnaby campus",
+  "city": "Burnaby",
+  "country": "Canada",
+  "lat": 49.27861,
+  "lon": -122.91278,
+  "scene": "Bartok Industries",
+  "description": "A dark concrete upper floor projects over narrow columns at the research facility.",
+  "analysis": "A row of thin supports makes the dark upper story appear to float.",
+  "hint": "Use a public campus path and look up at the corner. Fit one short side on the left with most of the long face to the right.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/flyii",
+  "caution": "Check campus photography rules.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1739234657724-7S5XU995Z5W5JVOTLPGW/The+Fly+II+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/flyii",
+    "screenRatio": 1.8462,
+    "kind": "frame",
+    "alt": "A dark concrete upper floor projects over narrow columns at the research facility.",
+    "credit": "The Fly II (1989) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1739234657724-7S5XU995Z5W5JVOTLPGW/The+Fly+II+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/flyii",
+    "screenRatio": 1.8462,
+    "alt": "The upper level of the concrete campus building in daylight.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

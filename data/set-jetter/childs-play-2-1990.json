@@ -1,0 +1,46 @@
+{
+  "id": "childs-play-2-1990",
+  "film": "Child's Play 2",
+  "year": 1990,
+  "imdb": "tt0099253",
+  "credits": {
+    "cinematography": [
+      "Stefan Czapsky"
+    ],
+    "production": [
+      "Living Doll Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Child's_Play_2"
+    ]
+  },
+  "place": "Adoption center exterior, 635 Mateo Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.036447,
+  "lon": -118.232572,
+  "scene": "Rain at the adoption center",
+  "description": "Rain falls in front of the arched windows of the dark brick building.",
+  "analysis": "The lit arches repeat along both walls, making the corner legible through the rain.",
+  "hint": "From across Mateo Street, line up the building corner just left of center. Leave the gate visible on the right. Try dusk.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/childsplay2",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1604982540601-PWVMVTCNVKG7LQ7873TG/Childs+Play+2+007.jpg",
+    "source": "https://www.set-jetter.com/ontheset/childsplay2",
+    "screenRatio": 1.853,
+    "kind": "frame",
+    "alt": "Rain falls in front of the arched windows of the dark brick building.",
+    "credit": "Child's Play 2 (1990) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1604982540601-PWVMVTCNVKG7LQ7873TG/Childs+Play+2+007.jpg",
+    "source": "https://www.set-jetter.com/ontheset/childsplay2",
+    "screenRatio": 1.853,
+    "alt": "The corner of a brick warehouse with pale arches above the windows.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

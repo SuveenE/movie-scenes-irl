@@ -1,0 +1,46 @@
+{
+  "id": "repossessed-1990",
+  "film": "Repossessed",
+  "year": 1990,
+  "imdb": "tt0100475",
+  "credits": {
+    "cinematography": [
+      "Michael D. Margulies"
+    ],
+    "production": [
+      "Carolco Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Repossessed_(film)"
+    ]
+  },
+  "place": "Church doors, 435 South Occidental Boulevard",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.065696,
+  "lon": -118.283561,
+  "scene": "Leaving church",
+  "description": "Visitors gather on the steps in front of a pair of ornate wooden doors.",
+  "analysis": "The carved strip falls between the two groups and separates the foreground conversation from the doorway.",
+  "hint": "From the public approach align the center carving between the doors. Have a friend stand in profile on the right.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/repossessed",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1751244482300-AK5JWB3ZRRW7N3DSI6T7/Repossessed+%2819%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/repossessed",
+    "screenRatio": 1.8636,
+    "kind": "frame",
+    "alt": "Visitors gather on the steps in front of a pair of ornate wooden doors.",
+    "credit": "Repossessed (1990) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1751244482300-AK5JWB3ZRRW7N3DSI6T7/Repossessed+%2819%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/repossessed",
+    "screenRatio": 1.8636,
+    "alt": "Decorative stone trim separates the tall paneled doors.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

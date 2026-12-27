@@ -1,0 +1,46 @@
+{
+  "id": "mr-mom-1983",
+  "film": "Mr. Mom",
+  "year": 1983,
+  "imdb": "tt0085970",
+  "credits": {
+    "cinematography": [
+      "Victor J. Kemper"
+    ],
+    "production": [
+      "Sherwood Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mr._Mom"
+    ]
+  },
+  "place": "Restaurant at 2640 Main Street",
+  "city": "Santa Monica",
+  "country": "United States",
+  "lat": 34.001726,
+  "lon": -118.483369,
+  "scene": "The waiting crowd",
+  "description": "A group waits outside the restaurant under a striped awning.",
+  "analysis": "The dark canopy gathers the scattered figures into one group along the curb.",
+  "hint": "From the opposite sidewalk frame the entrance with a tree on each side and a strip of road below.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/mrmom",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1597536870160-1CUXE1BB8QL1QVHSUPOA/Mr+Mom+%2812%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/mrmom",
+    "screenRatio": 2.0,
+    "kind": "frame",
+    "alt": "A group waits outside the restaurant under a striped awning.",
+    "credit": "Mr. Mom (1983) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1597536870160-1CUXE1BB8QL1QVHSUPOA/Mr+Mom+%2812%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/mrmom",
+    "screenRatio": 2.0,
+    "alt": "Trees and customers along a fenced patio.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "halloween-4-the-return-of-michael-myers-1988",
+  "film": "Halloween 4: The Return of Michael Myers",
+  "year": 1988,
+  "imdb": "tt0095271",
+  "credits": {
+    "cinematography": [
+      "Peter Lyons Collister"
+    ],
+    "production": [
+      "Trancas International"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halloween_4:_The_Return_of_Michael_Myers"
+    ]
+  },
+  "place": "Ottinger Hall, 233 Canyon Road",
+  "city": "Salt Lake City",
+  "country": "United States",
+  "lat": 40.774733,
+  "lon": -111.885942,
+  "scene": "Help arrives",
+  "description": "A police car approaches from the left as two figures huddle in the lower right.",
+  "analysis": "The lights on the far side of the road pull the eye away from the tightly grouped figures.",
+  "hint": "Stand back from the curb. Place two friends low on the right, with the steps beyond them and the left side open.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/halloween4",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1503256519012-BUI2OZN9MWFC3BR9ZJHM/Halloween4-473.jpg",
+    "source": "https://www.set-jetter.com/ontheset/halloween4",
+    "screenRatio": 1.87,
+    "kind": "frame",
+    "alt": "A police car approaches from the left as two figures huddle in the lower right.",
+    "credit": "Halloween 4: The Return of Michael Myers (1988) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1503256519012-BUI2OZN9MWFC3BR9ZJHM/Halloween4-473.jpg",
+    "source": "https://www.set-jetter.com/ontheset/halloween4",
+    "screenRatio": 1.87,
+    "alt": "The street opposite Ottinger Hall with steps and a bright blue door.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

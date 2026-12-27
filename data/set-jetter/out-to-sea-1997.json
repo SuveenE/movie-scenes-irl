@@ -1,0 +1,47 @@
+{
+  "id": "out-to-sea-1997",
+  "film": "Out to Sea",
+  "year": 1997,
+  "imdb": "tt0119848",
+  "credits": {
+    "cinematography": [
+      "Lajos Koltai"
+    ],
+    "production": [
+      "Davis Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Out_to_Sea"
+    ]
+  },
+  "place": "Santa Anita Park",
+  "city": "Arcadia",
+  "country": "United States",
+  "lat": 34.14064,
+  "lon": -118.04435,
+  "scene": "The fountain at the entrance",
+  "description": "Flags rise above the racecourse entrance and a fountain in the opening shot.",
+  "analysis": "The low curve around the fountain contrasts with the tall narrow facade behind it.",
+  "hint": "From an open visitor path place the fountain on the left and the tallest section of the building near the middle.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/outtosea",
+  "caution": "Check racecourse hours and admission.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1788066097648-D2N539W1U3MH4YNCJ0LM/Out+To+Sea+%2811%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/outtosea",
+    "screenRatio": 1.8261,
+    "kind": "frame",
+    "alt": "Flags rise above the racecourse entrance and a fountain in the opening shot.",
+    "credit": "Out to Sea (1997) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1788066097648-D2N539W1U3MH4YNCJ0LM/Out+To+Sea+%2811%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/outtosea",
+    "screenRatio": 1.8261,
+    "alt": "The broad entrance building beyond a fenced fountain.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

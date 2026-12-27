@@ -1,0 +1,48 @@
+{
+  "id": "halloween-5-the-revenge-of-michael-myers-1989",
+  "film": "Halloween 5: The Revenge of Michael Myers",
+  "year": 1989,
+  "imdb": "tt0097474",
+  "credits": {
+    "cinematography": [
+      "Robert Draper"
+    ],
+    "production": [
+      "Magnum Pictures",
+      "Trancas International"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halloween_5:_The_Revenge_of_Michael_Myers"
+    ]
+  },
+  "place": "Former store site, 89 D Street East",
+  "city": "Salt Lake City",
+  "country": "United States",
+  "lat": 40.771537,
+  "lon": -111.879133,
+  "scene": "Beside the car",
+  "description": "A figure bends over a car with a red cloth in hand and the shop across the road.",
+  "analysis": "The cloth interrupts the muted colors between the dark jacket and pale background.",
+  "hint": "Stay on the pavement. Put a friend in profile on the right, leaning toward a bright red prop low in the frame.",
+  "angle": "context",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/halloween5",
+  "caution": "The shop is absent in the visit photo.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1502753428155-53OGV0SFBGHBSVNJVLIH/Halloween5-144.jpg",
+    "source": "https://www.set-jetter.com/ontheset/halloween5",
+    "screenRatio": 1.87,
+    "kind": "frame",
+    "alt": "A figure bends over a car with a red cloth in hand and the shop across the road.",
+    "credit": "Halloween 5: The Revenge of Michael Myers (1989) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1502753428155-53OGV0SFBGHBSVNJVLIH/Halloween5-144.jpg",
+    "source": "https://www.set-jetter.com/ontheset/halloween5",
+    "screenRatio": 1.87,
+    "alt": "A path and planting on the former shop block.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

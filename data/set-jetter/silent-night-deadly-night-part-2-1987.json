@@ -1,0 +1,46 @@
+{
+  "id": "silent-night-deadly-night-part-2-1987",
+  "film": "Silent Night, Deadly Night Part 2",
+  "year": 1987,
+  "imdb": "tt0093974",
+  "credits": {
+    "cinematography": [
+      "Harvey Genkins"
+    ],
+    "production": [
+      "Lawrence Appelbaum Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Silent_Night,_Deadly_Night_Part_2"
+    ]
+  },
+  "place": "City Hall, 232 West Sierra Madre Boulevard",
+  "city": "Sierra Madre",
+  "country": "United States",
+  "lat": 34.161796,
+  "lon": -118.057796,
+  "scene": "The city hall plaque",
+  "description": "A dark city hall plaque hangs just above the hedge.",
+  "analysis": "The straight edge of the lettering stands out against the uneven tops of the leaves.",
+  "hint": "From the public walkway zoom until the plaque fills the middle third with a narrow strip of hedge below.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/silentnight2",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1510036007107-R5GYUVCXUU24ECMKZOJL/Silent2+001.jpg",
+    "source": "https://www.set-jetter.com/ontheset/silentnight2",
+    "screenRatio": 1.84,
+    "kind": "frame",
+    "alt": "A dark city hall plaque hangs just above the hedge.",
+    "credit": "Silent Night, Deadly Night Part 2 (1987) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1510036007107-R5GYUVCXUU24ECMKZOJL/Silent2+001.jpg",
+    "source": "https://www.set-jetter.com/ontheset/silentnight2",
+    "screenRatio": 1.84,
+    "alt": "A long plaque on brickwork with foliage below.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

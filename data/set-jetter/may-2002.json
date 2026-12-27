@@ -1,0 +1,46 @@
+{
+  "id": "may-2002",
+  "film": "May",
+  "year": 2002,
+  "imdb": "tt0303361",
+  "credits": {
+    "cinematography": [
+      "Steve Yedlin"
+    ],
+    "production": [
+      "2 Loop Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/May_(film)"
+    ]
+  },
+  "place": "Garage at 2022 Hyperion Avenue",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.098188,
+  "lon": -118.274498,
+  "scene": "The mechanic’s shop",
+  "description": "A hillside rises behind the low shop and its hand-lettered sign.",
+  "analysis": "The light shop wall stands apart from the busy pattern of homes on the slope.",
+  "hint": "Work from the opposite sidewalk. Keep the shop on the left and fit the hillside into the upper third.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/may",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1610517006282-OL6SFLE3OLKXTWJI17JV/May+%2825%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/may",
+    "screenRatio": 1.7778,
+    "kind": "frame",
+    "alt": "A hillside rises behind the low shop and its hand-lettered sign.",
+    "credit": "May (2002) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1610517006282-OL6SFLE3OLKXTWJI17JV/May+%2825%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/may",
+    "screenRatio": 1.7778,
+    "alt": "The garage frontage below a hillside dotted with buildings.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

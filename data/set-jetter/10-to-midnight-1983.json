@@ -1,0 +1,47 @@
+{
+  "id": "10-to-midnight-1983",
+  "film": "10 to Midnight",
+  "year": 1983,
+  "imdb": "tt0085121",
+  "credits": {
+    "cinematography": [
+      "Adam Greenberg"
+    ],
+    "production": [
+      "Cannon Group",
+      "City Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/10_to_Midnight"
+    ]
+  },
+  "place": "Kenneth Hahn Hall of Administration",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.057294,
+  "lon": -118.245537,
+  "scene": "Across the civic plaza",
+  "description": "People cross a shadowed plaza toward the bright entrance.",
+  "analysis": "A bright rectangle of windows rises above the dark foreground and silhouettes the walkers.",
+  "hint": "Center the entrance between two trees. Leave the foreground in shade and line up the bands of windows horizontally.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/10tomidnight",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1552169610561-CMYJXHR10VQTMUNC1Y6D/Ten+To+Midnight+01.jpg",
+    "source": "https://www.set-jetter.com/ontheset/10tomidnight",
+    "screenRatio": 1.85,
+    "kind": "frame",
+    "alt": "People cross a shadowed plaza toward the bright entrance.",
+    "credit": "10 to Midnight (1983) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1552169610561-CMYJXHR10VQTMUNC1Y6D/Ten+To+Midnight+01.jpg",
+    "source": "https://www.set-jetter.com/ontheset/10tomidnight",
+    "screenRatio": 1.85,
+    "alt": "A pale government building and a line of bollards beyond the plaza.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

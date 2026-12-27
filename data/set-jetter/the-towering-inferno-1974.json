@@ -1,0 +1,49 @@
+{
+  "id": "the-towering-inferno-1974",
+  "film": "The Towering Inferno",
+  "year": 1974,
+  "imdb": "tt0072308",
+  "credits": {
+    "cinematography": [
+      "Fred J. Koenekamp",
+      "Joseph Biroc"
+    ],
+    "production": [
+      "20th Century-Fox",
+      "Warner Bros.",
+      "Irwin Allen Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Towering_Inferno"
+    ]
+  },
+  "place": "555 California Street",
+  "city": "San Francisco",
+  "country": "United States",
+  "lat": 37.792618,
+  "lon": -122.404134,
+  "scene": "Arrival at the tower",
+  "description": "A man in a suit crosses the plaza in front of enormous dark columns.",
+  "analysis": "The pedestrian gives scale to a building whose upper floors are entirely out of sight.",
+  "hint": "Frame only the base of the tower from the public walkway. Place a friend in profile on the right, walking across the columns.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/toweringinferno",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1719458653681-0AS2WDFIVLU6J7LXCYTS/The+Towering+Inferno+%2819%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/toweringinferno",
+    "screenRatio": 2.3529,
+    "kind": "frame",
+    "alt": "A man in a suit crosses the plaza in front of enormous dark columns.",
+    "credit": "The Towering Inferno (1974) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1719458653681-0AS2WDFIVLU6J7LXCYTS/The+Towering+Inferno+%2819%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/toweringinferno",
+    "screenRatio": 2.3529,
+    "alt": "Steps leading to a row of tall reflective entrance bays.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "the-canyons-2013",
+  "film": "The Canyons",
+  "year": 2013,
+  "imdb": "tt2292959",
+  "credits": {
+    "cinematography": [
+      "John DeFazio"
+    ],
+    "production": [
+      "Post Empire Films",
+      "Sodium Fox",
+      "Prettybird Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Canyons_(film)"
+    ]
+  },
+  "place": "Restaurant at 8615 Sunset Boulevard",
+  "city": "West Hollywood",
+  "country": "United States",
+  "lat": 34.092522,
+  "lon": -118.3794,
+  "scene": "Across Sunset",
+  "description": "Cars pass beneath the green awnings of a low white restaurant.",
+  "analysis": "The pale wall makes a clean outline around the green awning despite the passing cars.",
+  "hint": "Shoot from the opposite sidewalk and keep both ends of the awning visible. Leave a strip of traffic below.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/thecanyons",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1596342539445-4HNQ9BA55UJ0XSWOZX82/image-asset.jpeg",
+    "source": "https://www.set-jetter.com/ontheset/thecanyons",
+    "screenRatio": 2.3433,
+    "kind": "frame",
+    "alt": "Cars pass beneath the green awnings of a low white restaurant.",
+    "credit": "The Canyons (2013) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1596342539445-4HNQ9BA55UJ0XSWOZX82/image-asset.jpeg",
+    "source": "https://www.set-jetter.com/ontheset/thecanyons",
+    "screenRatio": 2.3433,
+    "alt": "Green awnings behind signposts at the corner.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

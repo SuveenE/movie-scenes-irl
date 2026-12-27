@@ -1,0 +1,48 @@
+{
+  "id": "kicking-and-screaming-1995",
+  "film": "Kicking and Screaming",
+  "year": 1995,
+  "imdb": "tt0113537",
+  "credits": {
+    "production": [
+      "Sandollar"
+    ],
+    "cinematography": [
+      "Steven Bernstein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kicking_and_Screaming_(1995_film)",
+      "https://catalog.afi.com/Film/59938-KICKING-AND-SCREAMING"
+    ]
+  },
+  "place": "Occidental College",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.1271,
+  "lon": -118.2109,
+  "scene": "A conversation on campus",
+  "description": "A young man in a jacket faces a woman seen from behind beside a campus walkway.",
+  "analysis": "The near shoulder cuts into the walkway and directs attention to the face on the right.",
+  "hint": "From a permitted walkway, place a friend in the near left foreground facing a second person on the right. Include the low wall.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/kickingandscreaming",
+  "caution": "Check visitor access before going.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1602041579540-4HTCSTDLGYWK7IVY5T6T/Kicking+001.jpg",
+    "source": "https://www.set-jetter.com/ontheset/kickingandscreaming",
+    "screenRatio": 1.879,
+    "kind": "frame",
+    "alt": "A young man in a jacket faces a woman seen from behind beside a campus walkway.",
+    "credit": "Kicking and Screaming (1995) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1602041579540-4HTCSTDLGYWK7IVY5T6T/Kicking+001.jpg",
+    "source": "https://www.set-jetter.com/ontheset/kickingandscreaming",
+    "screenRatio": 1.879,
+    "alt": "A visitor beside the light-colored wall along a campus path.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

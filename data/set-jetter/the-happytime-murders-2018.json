@@ -1,0 +1,51 @@
+{
+  "id": "the-happytime-murders-2018",
+  "film": "The Happytime Murders",
+  "year": 2018,
+  "imdb": "tt1308728",
+  "credits": {
+    "cinematography": [
+      "Mitchell Amundsen"
+    ],
+    "production": [
+      "STX Films",
+      "H. Brothers",
+      "Black Bear Pictures",
+      "TMP",
+      "Henson Alternative",
+      "On the Day Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Happytime_Murders"
+    ]
+  },
+  "place": "Restaurant at 21601 Sherman Way",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.20108,
+  "lon": -118.600345,
+  "scene": "At the door",
+  "description": "A small figure stands in the shaded entrance beside a sunlit sidewalk.",
+  "analysis": "The diagonal trunk frames a bright patch of pavement that sets off the figure in the doorway.",
+  "hint": "Keep the tree trunk on the right and aim along the windows toward the entrance on your left.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/happytimemurders",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1598247323264-UP197SXUKJ6MXA75QSIC/028.jpg",
+    "source": "https://www.set-jetter.com/ontheset/happytimemurders",
+    "screenRatio": 2.4,
+    "kind": "frame",
+    "alt": "A small figure stands in the shaded entrance beside a sunlit sidewalk.",
+    "credit": "The Happytime Murders (2018) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1598247323264-UP197SXUKJ6MXA75QSIC/028.jpg",
+    "source": "https://www.set-jetter.com/ontheset/happytimemurders",
+    "screenRatio": 2.4,
+    "alt": "Recessed door and windows beside a leaning tree.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "the-sweetest-thing-2002",
+  "film": "The Sweetest Thing",
+  "year": 2002,
+  "imdb": "tt0253867",
+  "credits": {
+    "cinematography": [
+      "Anthony B. Richmond"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Konrad Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Sweetest_Thing_(film)"
+    ]
+  },
+  "place": "Washington Avenue near number 104",
+  "city": "Richmond",
+  "country": "United States",
+  "lat": 37.927098,
+  "lon": -122.384907,
+  "scene": "The dress shop stop",
+  "description": "The camera looks down a tree-lined shopping street toward a hill.",
+  "analysis": "Tree canopies meet above the street, turning the brighter road into a narrow passage.",
+  "hint": "Look down the avenue from the corner. Use a slight zoom to bring the hill closer and keep the vanishing point near the middle.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/thesweetestthing",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1730776191161-RN4O89IKWOTNK7P83JC9/The+Sweetest+Thing+%2854%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thesweetestthing",
+    "screenRatio": 1.8141,
+    "kind": "frame",
+    "alt": "The camera looks down a tree-lined shopping street toward a hill.",
+    "credit": "The Sweetest Thing (2002) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1730776191161-RN4O89IKWOTNK7P83JC9/The+Sweetest+Thing+%2854%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thesweetestthing",
+    "screenRatio": 1.8141,
+    "alt": "Branches shade a long line of parked cars along Washington Avenue.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

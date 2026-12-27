@@ -1,0 +1,48 @@
+{
+  "id": "idle-hands-1999",
+  "film": "Idle Hands",
+  "year": 1999,
+  "imdb": "tt0138510",
+  "credits": {
+    "cinematography": [
+      "Christopher Baffa"
+    ],
+    "production": [
+      "Licht/Mueller Film Corporation",
+      "Team Todd"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Idle_Hands"
+    ]
+  },
+  "place": "Burger Jungle site, 14900 Hawthorne Boulevard",
+  "city": "Lawndale",
+  "country": "United States",
+  "lat": 33.896378,
+  "lon": -118.35231,
+  "scene": "A line at Burger Jungle",
+  "description": "Cars queue beside a brightly lit fast-food restaurant.",
+  "analysis": "The corner divides the long restaurant wall from a tight line of cars.",
+  "hint": "Use a public sidewalk near the corner. Capture two sides of the building with the roofline high in the frame.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/idlehands",
+  "caution": "The original view is elevated. Keep clear of the drive-through.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1588218039060-PTZZCJT96S3CPHI9L8RJ/Idle+044.jpg",
+    "source": "https://www.set-jetter.com/ontheset/idlehands",
+    "screenRatio": 1.89,
+    "kind": "frame",
+    "alt": "Cars queue beside a brightly lit fast-food restaurant.",
+    "credit": "Idle Hands (1999) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1588218039060-PTZZCJT96S3CPHI9L8RJ/Idle+044.jpg",
+    "source": "https://www.set-jetter.com/ontheset/idlehands",
+    "screenRatio": 1.89,
+    "alt": "A low restaurant building with yellow and red roof trim.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

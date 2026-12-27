@@ -1,0 +1,46 @@
+{
+  "id": "summer-school-1987",
+  "film": "Summer School",
+  "year": 1987,
+  "imdb": "tt0094072",
+  "credits": {
+    "cinematography": [
+      "David M. Walsh"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Summer_School_(1987_film)"
+    ]
+  },
+  "place": "Point Dume",
+  "city": "Malibu",
+  "country": "United States",
+  "lat": 34.00087,
+  "lon": -118.80684,
+  "scene": "The beach game",
+  "description": "A crowd on the sand faces the camera with a lifeguard tower in the distance.",
+  "analysis": "The staggered rows of players give depth to an almost uninterrupted plane of sand.",
+  "hint": "Look inland from the open beach. Put friends across the lower half and keep the bluff along the top edge.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/summerschool",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1595275645897-NX8I40KDWFRGPI7DD5L7/011.jpg",
+    "source": "https://www.set-jetter.com/ontheset/summerschool",
+    "screenRatio": 1.774,
+    "kind": "frame",
+    "alt": "A crowd on the sand faces the camera with a lifeguard tower in the distance.",
+    "credit": "Summer School (1987) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1595275645897-NX8I40KDWFRGPI7DD5L7/011.jpg",
+    "source": "https://www.set-jetter.com/ontheset/summerschool",
+    "screenRatio": 1.774,
+    "alt": "Open sand and beachgoers beneath the bluff at Point Dume.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

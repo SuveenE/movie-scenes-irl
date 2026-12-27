@@ -1,0 +1,50 @@
+{
+  "id": "children-of-the-corn-1984",
+  "film": "Children of the Corn",
+  "year": 1984,
+  "imdb": "tt0087050",
+  "credits": {
+    "cinematography": [
+      "João Fernandes (as Raoul Lomas)"
+    ],
+    "production": [
+      "Angeles Entertainment Group, Inc.",
+      "Hal Roach Studios",
+      "Inverness Productions, Inc.",
+      "New World Pictures",
+      "Gatlin Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Children_of_the_Corn_(1984_film)"
+    ]
+  },
+  "place": "Diner site, 620 Whittier Street",
+  "city": "Whiting",
+  "country": "United States",
+  "lat": 42.127497,
+  "lon": -96.152381,
+  "scene": "Pulling up to the diner",
+  "description": "A car approaches the dark storefronts on the right side of the street.",
+  "analysis": "The receding shop signs pull the eye past the car toward the end of the block.",
+  "hint": "Look along the block from the sidewalk. Keep the large pale structure at the far left and the shop windows on your right.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/childrenofthecorn",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1552115265682-XSIRWAV764SDS4JJ3F3N/Children+078.jpg",
+    "source": "https://www.set-jetter.com/ontheset/childrenofthecorn",
+    "screenRatio": 1.85,
+    "kind": "frame",
+    "alt": "A car approaches the dark storefronts on the right side of the street.",
+    "credit": "Children of the Corn (1984) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1552115265682-XSIRWAV764SDS4JJ3F3N/Children+078.jpg",
+    "source": "https://www.set-jetter.com/ontheset/childrenofthecorn",
+    "screenRatio": 1.85,
+    "alt": "A low row of shops and a grain structure in the distance.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

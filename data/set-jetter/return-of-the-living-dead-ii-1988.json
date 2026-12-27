@@ -1,0 +1,47 @@
+{
+  "id": "return-of-the-living-dead-ii-1988",
+  "film": "Return of the Living Dead II",
+  "year": 1988,
+  "imdb": "tt0095990",
+  "credits": {
+    "production": [
+      "Greenfox"
+    ],
+    "cinematography": [
+      "Robert Elswit"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Return_of_the_Living_Dead_Part_II",
+      "https://www.latimes.com/archives/la-xpm-1988-01-16-ca-9078-story.html"
+    ]
+  },
+  "place": "Former pet shop, 41 North Baldwin Avenue",
+  "city": "Sierra Madre",
+  "country": "United States",
+  "lat": 34.162886,
+  "lon": -118.052694,
+  "scene": "A sign in the window",
+  "description": "A red neon sign shines under the shop light.",
+  "analysis": "The bright red rectangle sits at a slight tilt against an otherwise dark window.",
+  "hint": "Frame a window tightly from the pavement and look for lettering reflected in the glass. The film sign is gone.",
+  "angle": "context",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/returnofthelivingdeadpartii",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1610767271342-P8JKZMDGRDK084GC0VJ3/Return+of+the+Living+Dead+Part+II+%2813%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/returnofthelivingdeadpartii",
+    "screenRatio": 1.7778,
+    "kind": "frame",
+    "alt": "A red neon sign shines under the shop light.",
+    "credit": "Return of the Living Dead II (1988) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1610767271342-P8JKZMDGRDK084GC0VJ3/Return+of+the+Living+Dead+Part+II+%2813%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/returnofthelivingdeadpartii",
+    "screenRatio": 1.7778,
+    "alt": "A sunlit wall with branches over the former shop site.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

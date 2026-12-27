@@ -1,0 +1,47 @@
+{
+  "id": "strange-brew-1983",
+  "film": "Strange Brew",
+  "year": 1983,
+  "imdb": "tt0086373",
+  "credits": {
+    "cinematography": [
+      "Steven Poster"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Strange_Brew"
+    ]
+  },
+  "place": "Hearn Generating Station",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.6455,
+  "lon": -79.33508,
+  "scene": "The brewery exterior",
+  "description": "An industrial building doubles as the brewery, with trucks at the base.",
+  "analysis": "The vehicles read as tiny shapes against the almost windowless brick facade.",
+  "hint": "Look from a public waterfront viewpoint. Keep a thin band of water or ground below the red walls and include the tall block.",
+  "angle": "different",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/strangebrew",
+  "caution": "Stay outside the fenced industrial site.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1572193183572-68J2B0L3Y6HNE3ZV1F1K/Strange+Brew+004.jpg",
+    "source": "https://www.set-jetter.com/ontheset/strangebrew",
+    "screenRatio": 1.805,
+    "kind": "frame",
+    "alt": "An industrial building doubles as the brewery, with trucks at the base.",
+    "credit": "Strange Brew (1983) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1572193183572-68J2B0L3Y6HNE3ZV1F1K/Strange+Brew+004.jpg",
+    "source": "https://www.set-jetter.com/ontheset/strangebrew",
+    "screenRatio": 1.805,
+    "alt": "The long red generating station seen across the water.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

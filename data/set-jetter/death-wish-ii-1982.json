@@ -1,0 +1,50 @@
+{
+  "id": "death-wish-ii-1982",
+  "film": "Death Wish II",
+  "year": 1982,
+  "imdb": "tt0082250",
+  "credits": {
+    "cinematography": [
+      "Thomas Del Ruth",
+      "Richard H. Kline"
+    ],
+    "production": [
+      "Golan-Globus Productions",
+      "Landers-Roberts Productions",
+      "City Films",
+      "American European Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Death_Wish_II"
+    ]
+  },
+  "place": "El Pueblo de Los Ángeles",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.05694,
+  "lon": -118.23778,
+  "scene": "Across the plaza",
+  "description": "A man seen from behind faces the arcaded building across the square.",
+  "analysis": "The repeating arches make the outline of the solitary figure especially clear.",
+  "hint": "Place a friend with their back to you just left of center and shoot level toward the arcade.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/deathwishii",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1720220590482-8J353NJNAQWWMRH3KEPJ/Death+Wish+II+%2811%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/deathwishii",
+    "screenRatio": 1.8426,
+    "kind": "frame",
+    "alt": "A man seen from behind faces the arcaded building across the square.",
+    "credit": "Death Wish II (1982) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1720220590482-8J353NJNAQWWMRH3KEPJ/Death+Wish+II+%2811%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/deathwishii",
+    "screenRatio": 1.8426,
+    "alt": "Two rows of arched openings beside a paved plaza.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

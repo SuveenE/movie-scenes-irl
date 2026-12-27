@@ -1,0 +1,47 @@
+{
+  "id": "they-them-2022",
+  "film": "They/Them",
+  "year": 2022,
+  "imdb": "tt14502344",
+  "credits": {
+    "cinematography": [
+      "Lyn Moncrief"
+    ],
+    "production": [
+      "Blumhouse Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q108934012"
+    ]
+  },
+  "place": "Camp Rutledge, Hard Labor Creek State Park",
+  "city": "Rutledge",
+  "country": "United States",
+  "lat": 33.664,
+  "lon": -83.6064,
+  "scene": "Facing the cabin",
+  "description": "A ponytailed figure seen from behind faces a weathered cabin.",
+  "analysis": "The centered head hides the doorway and preserves the symmetry of the two windows.",
+  "hint": "With park approval, line up a friend directly below the peak of the roof and frame from behind at shoulder height.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/theythem",
+  "caution": "The pin marks the park. Verify access to Camp Rutledge and respect booked groups.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1659795051807-16V7DI62FES8DH6B553Z/They+Them+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/theythem",
+    "screenRatio": 2.5,
+    "kind": "frame",
+    "alt": "A ponytailed figure seen from behind faces a weathered cabin.",
+    "credit": "They/Them (2022) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1659795051807-16V7DI62FES8DH6B553Z/They+Them+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/theythem",
+    "screenRatio": 2.5,
+    "alt": "The cabin front with a central door and a window on each side.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

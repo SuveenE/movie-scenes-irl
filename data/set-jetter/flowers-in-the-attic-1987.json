@@ -1,0 +1,47 @@
+{
+  "id": "flowers-in-the-attic-1987",
+  "film": "Flowers in the Attic",
+  "year": 1987,
+  "imdb": "tt0093036",
+  "credits": {
+    "cinematography": [
+      "Gil Hubbs"
+    ],
+    "production": [
+      "Fries Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flowers_in_the_Attic_(1987_film)"
+    ]
+  },
+  "place": "Greystone Mansion, 905 Loma Vista Drive",
+  "city": "Beverly Hills",
+  "country": "United States",
+  "lat": 34.092089,
+  "lon": -118.399983,
+  "scene": "At the terrace railing",
+  "description": "Two women in pale dresses face one another against a screen of dark trees.",
+  "analysis": "The bright dresses meet at the center while the dark foliage picks out each profile.",
+  "hint": "From a permitted garden path, put two friends in profile in front of greenery. Keep the railing low and shoot from waist height.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/flowersintheattic",
+  "caution": "Keep away from edges and check photography rules.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1637424448585-JTZ6G5C2UUXFPJ615E2A/Flowers+In+The+Attic+%2812%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/flowersintheattic",
+    "screenRatio": 1.8444,
+    "kind": "frame",
+    "alt": "Two women in pale dresses face one another against a screen of dark trees.",
+    "credit": "Flowers in the Attic (1987) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1637424448585-JTZ6G5C2UUXFPJ615E2A/Flowers+In+The+Attic+%2812%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/flowersintheattic",
+    "screenRatio": 1.8444,
+    "alt": "A stone parapet in front of dense foliage.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

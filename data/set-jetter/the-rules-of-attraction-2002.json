@@ -1,0 +1,47 @@
+{
+  "id": "the-rules-of-attraction-2002",
+  "film": "The Rules of Attraction",
+  "year": 2002,
+  "imdb": "tt0292644",
+  "credits": {
+    "cinematography": [
+      "Robert Brinkmann"
+    ],
+    "production": [
+      "Kingsgate Films",
+      "Roger Avary Filmproduktion GmbH"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Rules_of_Attraction_(film)"
+    ]
+  },
+  "place": "Japanese Garden entrance, 6100 Woodley Avenue",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.180068,
+  "lon": -118.482629,
+  "scene": "The campus boundary",
+  "description": "A low wall and dense trees line the dark approach to campus.",
+  "analysis": "The bright edge of the curb makes a diagonal below a nearly featureless stretch of trees.",
+  "hint": "From a visitor path, face along the wall with the curb falling toward the lower right. Try late afternoon for longer shadows.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/rulesofattraction",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1609598295097-AGZGA15380VP2OE5RUXB/Rules+055.jpg",
+    "source": "https://www.set-jetter.com/ontheset/rulesofattraction",
+    "screenRatio": 1.779,
+    "kind": "frame",
+    "alt": "A low wall and dense trees line the dark approach to campus.",
+    "credit": "The Rules of Attraction (2002) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1609598295097-AGZGA15380VP2OE5RUXB/Rules+055.jpg",
+    "source": "https://www.set-jetter.com/ontheset/rulesofattraction",
+    "screenRatio": 1.779,
+    "alt": "A pale wall follows the curb beside the garden entrance.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "terms-of-endearment-1983",
+  "film": "Terms of Endearment",
+  "year": 1983,
+  "imdb": "tt0086425",
+  "credits": {
+    "cinematography": [
+      "Andrzej Bartkowiak"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q185071",
+      "https://en.wikipedia.org/wiki/Terms_of_Endearment"
+    ]
+  },
+  "place": "St. Mary’s Catholic Church, 1420 K Street",
+  "city": "Lincoln",
+  "country": "United States",
+  "lat": 40.80925,
+  "lon": -96.700843,
+  "scene": "Outside the church",
+  "description": "Emma finds the boys by the church steps below a pointed arch.",
+  "analysis": "Small figures stand out against the wall where tree shadows break up the pale masonry.",
+  "hint": "From the pavement, look along the wall toward the entrance. Set the arch on the right third and put a friend near the foot of the steps.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/termsofendearment",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1483217304381-JS0XODKNJ5CQ8F4LJCEQ/Terms+92.jpg",
+    "source": "https://www.set-jetter.com/ontheset/termsofendearment",
+    "screenRatio": 1.773,
+    "kind": "frame",
+    "alt": "Emma finds the boys by the church steps below a pointed arch.",
+    "credit": "Terms of Endearment (1983) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1483217304381-JS0XODKNJ5CQ8F4LJCEQ/Terms+92.jpg",
+    "source": "https://www.set-jetter.com/ontheset/termsofendearment",
+    "screenRatio": 1.773,
+    "alt": "Side wall of the church with narrow windows and a stone base.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

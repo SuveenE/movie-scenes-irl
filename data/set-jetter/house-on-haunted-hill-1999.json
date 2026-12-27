@@ -1,0 +1,47 @@
+{
+  "id": "house-on-haunted-hill-1999",
+  "film": "House on Haunted Hill",
+  "year": 1999,
+  "imdb": "tt0185371",
+  "credits": {
+    "cinematography": [
+      "Rick Bota"
+    ],
+    "production": [
+      "Dark Castle Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/House_on_Haunted_Hill_(1999_film)"
+    ]
+  },
+  "place": "Griffith Observatory",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.11833,
+  "lon": -118.30033,
+  "scene": "The hospital in the headlines",
+  "description": "A newsreel caption appears over the bright walls of the hospital exterior.",
+  "analysis": "The hard contrast between the pale building and deep shadows makes the newsreel lettering stand out.",
+  "hint": "Find the terraced walls from the public paths. Shoot from below in monochrome and leave the middle clear for a caption.",
+  "angle": "context",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/houseonhauntedhill1999",
+  "caution": "The observatory has changed since filming.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1613616019125-9ZKKG9VJ68MWIQLTLLEA/House+on+Haunted+Hill+1999+%284%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/houseonhauntedhill1999",
+    "screenRatio": 1.8455,
+    "kind": "frame",
+    "alt": "A newsreel caption appears over the bright walls of the hospital exterior.",
+    "credit": "House on Haunted Hill (1999) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1613616019125-9ZKKG9VJ68MWIQLTLLEA/House+on+Haunted+Hill+1999+%284%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/houseonhauntedhill1999",
+    "screenRatio": 1.8455,
+    "alt": "Stepped white walls below the observatory.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

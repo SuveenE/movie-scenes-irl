@@ -1,0 +1,47 @@
+{
+  "id": "seed-of-chucky-2004",
+  "film": "Seed of Chucky",
+  "year": 2004,
+  "imdb": "tt0387575",
+  "credits": {
+    "cinematography": [
+      "Vernon Layton"
+    ],
+    "production": [
+      "La Sienaga Productions",
+      "David Kirschner Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Seed_of_Chucky"
+    ]
+  },
+  "place": "6565 Sunset Boulevard",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.098041,
+  "lon": -118.332768,
+  "scene": "Lights along Sunset",
+  "description": "Strips of light cross the dark glass facade at night.",
+  "analysis": "Bright horizontal lines make the height of the thin palms easier to read.",
+  "hint": "Shoot from across Sunset after dusk. Angle toward the corner and keep two palm trunks against the windows on the left.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/seedofchucky",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1633826498089-F9J9MAMP7AELB0XNNMHS/Seed+Of+Chucky+%2820%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/seedofchucky",
+    "screenRatio": 1.8493,
+    "kind": "frame",
+    "alt": "Strips of light cross the dark glass facade at night.",
+    "credit": "Seed of Chucky (2004) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1633826498089-F9J9MAMP7AELB0XNNMHS/Seed+Of+Chucky+%2820%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/seedofchucky",
+    "screenRatio": 1.8493,
+    "alt": "A blue glass building and narrow palm trunks in daylight.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

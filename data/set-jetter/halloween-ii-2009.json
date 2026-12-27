@@ -1,0 +1,48 @@
+{
+  "id": "halloween-ii-2009",
+  "film": "Halloween II",
+  "year": 2009,
+  "imdb": "tt1311067",
+  "credits": {
+    "cinematography": [
+      "Brandon Trost"
+    ],
+    "production": [
+      "Dimension Films",
+      "Trancas International Films",
+      "Spectacle Entertainment Group"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halloween_II_(2009_film)"
+    ]
+  },
+  "place": "Bookshop site, 1113 Floyd Street",
+  "city": "Covington",
+  "country": "United States",
+  "lat": 33.5969,
+  "lon": -83.85889,
+  "scene": "The book in the window",
+  "description": "Laurie approaches the bookstore along a row of brick shopfronts.",
+  "analysis": "The dark post separates the approaching figure from the repeating windows.",
+  "hint": "Align the lamp post on the left third and look down the sidewalk with the windows close on your right.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/halloween-ii-2009",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1477144176516-ACBQG61U0E1WV021TH0P/Halloween+II+comparison+67.jpg",
+    "source": "https://www.set-jetter.com/ontheset/halloween-ii-2009",
+    "screenRatio": 2.0,
+    "kind": "frame",
+    "alt": "Laurie approaches the bookstore along a row of brick shopfronts.",
+    "credit": "Halloween II (2009) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1477144176516-ACBQG61U0E1WV021TH0P/Halloween+II+comparison+67.jpg",
+    "source": "https://www.set-jetter.com/ontheset/halloween-ii-2009",
+    "screenRatio": 2.0,
+    "alt": "A lamp post and shop windows along Floyd Street.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

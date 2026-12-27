@@ -1,0 +1,47 @@
+{
+  "id": "halloween-resurrection-2002",
+  "film": "Halloween: Resurrection",
+  "year": 2002,
+  "imdb": "tt0220506",
+  "credits": {
+    "cinematography": [
+      "David Geddes"
+    ],
+    "production": [
+      "Nightfall Productions",
+      "Trancas International Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halloween:_Resurrection"
+    ]
+  },
+  "place": "2400 Motel, 2400 Kingsway",
+  "city": "Vancouver",
+  "country": "Canada",
+  "lat": 49.240428,
+  "lon": -123.056068,
+  "scene": "Neon at the motel",
+  "description": "A tall 2400 sign glows above the low motel buildings at blue hour.",
+  "analysis": "The red column of numbers gives the low roofline a strong vertical break.",
+  "hint": "From the opposite sidewalk keep the sign just left of center. Try twilight while the trees still stand out from the sky.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/halloweenresurrection",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1594263260998-9QB7B6VGLIRBUMFL197H/015.jpg",
+    "source": "https://www.set-jetter.com/ontheset/halloweenresurrection",
+    "screenRatio": 2.362,
+    "kind": "frame",
+    "alt": "A tall 2400 sign glows above the low motel buildings at blue hour.",
+    "credit": "Halloween: Resurrection (2002) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1594263260998-9QB7B6VGLIRBUMFL197H/015.jpg",
+    "source": "https://www.set-jetter.com/ontheset/halloweenresurrection",
+    "screenRatio": 2.362,
+    "alt": "The tall roadside sign in front of the white cabins on Kingsway.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

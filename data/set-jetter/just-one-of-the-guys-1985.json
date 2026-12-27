@@ -1,0 +1,47 @@
+{
+  "id": "just-one-of-the-guys-1985",
+  "film": "Just One of the Guys",
+  "year": 1985,
+  "imdb": "tt0089393",
+  "credits": {
+    "cinematography": [
+      "John McPherson"
+    ],
+    "production": [
+      "Summa Entertainment Group",
+      "Triton"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Just_One_of_the_Guys"
+    ]
+  },
+  "place": "Hole-in-the-Rock, Papago Park",
+  "city": "Phoenix",
+  "country": "United States",
+  "lat": 33.4565,
+  "lon": -111.9455,
+  "scene": "The opening in the rock",
+  "description": "A deep opening cuts into the ridge of a sandstone formation.",
+  "analysis": "The dark opening cuts across the warm face of the rock in a single horizontal stroke.",
+  "hint": "From a marked trail, frame the ridge against the sky and align the largest opening just above the center.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/justoneoftheguys",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1619442919580-H7H649UPJIHUA7YFJMKL/Just+005.jpg",
+    "source": "https://www.set-jetter.com/ontheset/justoneoftheguys",
+    "screenRatio": 1.307,
+    "kind": "frame",
+    "alt": "A deep opening cuts into the ridge of a sandstone formation.",
+    "credit": "Just One of the Guys (1985) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1619442919580-H7H649UPJIHUA7YFJMKL/Just+005.jpg",
+    "source": "https://www.set-jetter.com/ontheset/justoneoftheguys",
+    "screenRatio": 1.307,
+    "alt": "A red rock formation with a wide natural hole above the trailhead.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

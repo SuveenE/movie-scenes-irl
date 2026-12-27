@@ -1,0 +1,46 @@
+{
+  "id": "shocker-1989",
+  "film": "Shocker",
+  "year": 1989,
+  "imdb": "tt0098320",
+  "credits": {
+    "cinematography": [
+      "Jacques Haitkin"
+    ],
+    "production": [
+      "Alive Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shocker_(film)"
+    ]
+  },
+  "place": "Garfield Park, 1000 Park Avenue",
+  "city": "South Pasadena",
+  "country": "United States",
+  "lat": 34.115415,
+  "lon": -118.147655,
+  "scene": "A blur by the lawn",
+  "description": "A figure blurs past the camera at the right edge of the park.",
+  "analysis": "The sharp line of the path makes the blurred movement in the foreground feel faster.",
+  "hint": "Aim across the grass and have a friend walk briskly through the right edge. Hold the background steady.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/shocker",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1572190204754-JC4UWAOYM37S8GUVP9SL/Shocker+185.jpg",
+    "source": "https://www.set-jetter.com/ontheset/shocker",
+    "screenRatio": 1.85,
+    "kind": "frame",
+    "alt": "A figure blurs past the camera at the right edge of the park.",
+    "credit": "Shocker (1989) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1572190204754-JC4UWAOYM37S8GUVP9SL/Shocker+185.jpg",
+    "source": "https://www.set-jetter.com/ontheset/shocker",
+    "screenRatio": 1.85,
+    "alt": "Dappled shade and grass beside a winding path.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

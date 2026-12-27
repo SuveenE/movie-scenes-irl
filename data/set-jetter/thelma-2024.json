@@ -1,0 +1,46 @@
+{
+  "id": "thelma-2024",
+  "film": "Thelma",
+  "year": 2024,
+  "imdb": "tt23778968",
+  "credits": {
+    "cinematography": [
+      "David Bolen"
+    ],
+    "production": [
+      "Bandwagon"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thelma_(2024_film)"
+    ]
+  },
+  "place": "North Hollywood Recreation Center, 11430 Chandler Boulevard",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.168001,
+  "lon": -118.380104,
+  "scene": "The post office",
+  "description": "Two figures walk beside the angular brick walls of the post office.",
+  "analysis": "The strong diagonal shadow divides two planes of brick behind the walkers.",
+  "hint": "Face the corner from a public footpath and wait until the sun catches one wall while the other stays in shade.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/thelma",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1718834892592-AQ1U5D4QWFI4VYM3AIBY/Thelma+%2816%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thelma",
+    "screenRatio": 2.3979,
+    "kind": "frame",
+    "alt": "Two figures walk beside the angular brick walls of the post office.",
+    "credit": "Thelma (2024) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1718834892592-AQ1U5D4QWFI4VYM3AIBY/Thelma+%2816%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thelma",
+    "screenRatio": 2.3979,
+    "alt": "Parked cars beneath the recreation center’s blocky brick facade.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

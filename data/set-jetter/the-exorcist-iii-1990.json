@@ -1,0 +1,47 @@
+{
+  "id": "the-exorcist-iii-1990",
+  "film": "The Exorcist III",
+  "year": 1990,
+  "imdb": "tt0099528",
+  "credits": {
+    "cinematography": [
+      "Gerry Fisher"
+    ],
+    "production": [
+      "Morgan Creek Productions",
+      "Carter DeHaven Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Exorcist_III"
+    ]
+  },
+  "place": "Former cinema, 1303 Wisconsin Avenue NW",
+  "city": "Washington",
+  "country": "United States",
+  "lat": 38.90694,
+  "lon": -77.063016,
+  "scene": "Outside the theater",
+  "description": "A man turns toward the camera at a street corner with traffic behind him.",
+  "analysis": "The face fills one side while the line of roofs carries the eye beyond the intersection.",
+  "hint": "Stand on the broad part of the sidewalk. Put a friend close on the left and face down the street so the shops recede to the right.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/exorcistiii",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1534535068161-8JQER3M0A0XGM6KJFW5I/Ex+015.jpg",
+    "source": "https://www.set-jetter.com/ontheset/exorcistiii",
+    "screenRatio": 2.0,
+    "kind": "frame",
+    "alt": "A man turns toward the camera at a street corner with traffic behind him.",
+    "credit": "The Exorcist III (1990) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1534535068161-8JQER3M0A0XGM6KJFW5I/Ex+015.jpg",
+    "source": "https://www.set-jetter.com/ontheset/exorcistiii",
+    "screenRatio": 2.0,
+    "alt": "A pale corner facade and the row of buildings across the junction.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

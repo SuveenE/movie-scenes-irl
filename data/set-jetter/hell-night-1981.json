@@ -1,0 +1,47 @@
+{
+  "id": "hell-night-1981",
+  "film": "Hell Night",
+  "year": 1981,
+  "imdb": "tt0082511",
+  "credits": {
+    "cinematography": [
+      "Mac Ahlberg"
+    ],
+    "production": [
+      "BLT Productions, Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hell_Night"
+    ]
+  },
+  "place": "University of Redlands",
+  "city": "Redlands",
+  "country": "United States",
+  "lat": 34.06306,
+  "lon": -117.16389,
+  "scene": "Lights between the columns",
+  "description": "A car approaches a row of uplighted columns at night.",
+  "analysis": "The columns catch narrow strips of light, leaving dark gaps between them.",
+  "hint": "Look along the entrance from the side. Leave the row of columns on the left and space for the drive at right.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/hellnight",
+  "caution": "Use a public viewpoint during campus visiting hours.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1598149057575-R3RC4YK9VWULSX207VU5/Hell+Night+04.jpg",
+    "source": "https://www.set-jetter.com/ontheset/hellnight",
+    "screenRatio": 1.78,
+    "kind": "frame",
+    "alt": "A car approaches a row of uplighted columns at night.",
+    "credit": "Hell Night (1981) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1598149057575-R3RC4YK9VWULSX207VU5/Hell+Night+04.jpg",
+    "source": "https://www.set-jetter.com/ontheset/hellnight",
+    "screenRatio": 1.78,
+    "alt": "A columned portico on the university campus in daylight.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

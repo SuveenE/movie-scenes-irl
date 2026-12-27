@@ -1,0 +1,47 @@
+{
+  "id": "prince-of-darkness-1987",
+  "film": "Prince of Darkness",
+  "year": 1987,
+  "imdb": "tt0093777",
+  "credits": {
+    "cinematography": [
+      "Gary B. Kibbe"
+    ],
+    "production": [
+      "Alive Films",
+      "Larry Franco Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Prince_of_Darkness_(film)"
+    ]
+  },
+  "place": "Church exterior, 120 Judge John Aiso Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.050597,
+  "lon": -118.240606,
+  "scene": "The church between buildings",
+  "description": "A brick church with a triangular portico stands against a grey sky.",
+  "analysis": "The front columns crowd together at this angle while the dark side of the church stretches away to the left.",
+  "hint": "Stand across the street toward the left side of the facade. Align the pediment right of center and include the long side wall.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/princeofdarkness",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1666418976834-AMFAQ97K9HCG0L92SGK5/Prince+of+Darkness+%2849%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/princeofdarkness",
+    "screenRatio": 2.3455,
+    "kind": "frame",
+    "alt": "A brick church with a triangular portico stands against a grey sky.",
+    "credit": "Prince of Darkness (1987) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1666418976834-AMFAQ97K9HCG0L92SGK5/Prince+of+Darkness+%2849%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/princeofdarkness",
+    "screenRatio": 2.3455,
+    "alt": "The columned entrance and side wall of the church in daylight.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

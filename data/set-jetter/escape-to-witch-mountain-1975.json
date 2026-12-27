@@ -1,0 +1,46 @@
+{
+  "id": "escape-to-witch-mountain-1975",
+  "film": "Escape to Witch Mountain",
+  "year": 1975,
+  "imdb": "tt0072951",
+  "credits": {
+    "cinematography": [
+      "Frank V. Phillips, ASC"
+    ],
+    "production": [
+      "Walt Disney Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Escape_to_Witch_Mountain_(1975_film)"
+    ]
+  },
+  "place": "Fine Arts Theatre, 429 California Avenue",
+  "city": "Palo Alto",
+  "country": "United States",
+  "lat": 37.426045,
+  "lon": -122.144864,
+  "scene": "Under the marquee",
+  "description": "A visitor passes the recessed box office beneath a bright theater sign.",
+  "analysis": "The projecting canopy catches the light above the darker ticket window.",
+  "hint": "Face the marquee at a slight angle. Use a portrait-length crop of the entrance within a horizontal frame and leave the pavement visible.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/escapetowitchmountain",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1647910581334-6ULC9T8HTQW07Y27X47I/Escape+to+Witch+Mountain+%2815%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/escapetowitchmountain",
+    "screenRatio": 1.8,
+    "kind": "frame",
+    "alt": "A visitor passes the recessed box office beneath a bright theater sign.",
+    "credit": "Escape to Witch Mountain (1975) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1647910581334-6ULC9T8HTQW07Y27X47I/Escape+to+Witch+Mountain+%2815%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/escapetowitchmountain",
+    "screenRatio": 1.8,
+    "alt": "The Fine Arts marquee and entrance seen across the street.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

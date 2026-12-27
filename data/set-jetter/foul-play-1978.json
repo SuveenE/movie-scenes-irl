@@ -1,0 +1,48 @@
+{
+  "id": "foul-play-1978",
+  "film": "Foul Play",
+  "year": 1978,
+  "imdb": "tt0077578",
+  "credits": {
+    "cinematography": [
+      "David M. Walsh"
+    ],
+    "production": [
+      "Miller-Boyett Productions",
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1306758",
+      "https://en.wikipedia.org/wiki/Foul_Play_(1978_film)"
+    ]
+  },
+  "place": "Nuart Theatre, 11272 Santa Monica Boulevard",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.04645,
+  "lon": -118.448,
+  "scene": "Tonight at the Nuart",
+  "description": "The glowing Nuart lettering sits above rows of film titles.",
+  "analysis": "The red name and white panel divide the image into two bold strips.",
+  "hint": "From the sidewalk, zoom until the theatre name spans the frame and leave a line of lettering below.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/foulplay",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1594539076870-RAP2ZO22RJGJ368UY18Z/008.jpg",
+    "source": "https://www.set-jetter.com/ontheset/foulplay",
+    "screenRatio": 1.734,
+    "kind": "frame",
+    "alt": "The glowing Nuart lettering sits above rows of film titles.",
+    "credit": "Foul Play (1978) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1594539076870-RAP2ZO22RJGJ368UY18Z/008.jpg",
+    "source": "https://www.set-jetter.com/ontheset/foulplay",
+    "screenRatio": 1.734,
+    "alt": "A close view along the projecting theatre marquee.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

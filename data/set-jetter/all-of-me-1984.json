@@ -1,0 +1,46 @@
+{
+  "id": "all-of-me-1984",
+  "film": "All of Me",
+  "year": 1984,
+  "imdb": "tt0086873",
+  "credits": {
+    "cinematography": [
+      "Richard H. Kline"
+    ],
+    "production": [
+      "Kings Road Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/All_of_Me_(1984_film)"
+    ]
+  },
+  "place": "Church at 4350 Wilshire Boulevard",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.061756,
+  "lon": -118.32293,
+  "scene": "The rose window",
+  "description": "An American flag stands beside a church facade with a dark circular window.",
+  "analysis": "The circular window anchors the shot between the verticals of the tower and flagpole.",
+  "hint": "Step back along the pavement until the tower appears on the left. Include the flagpole to the right of the window.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/allofme",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1632194253494-0J5JZTERX7JEJ2FW8V9Q/All+of+Me+%2816%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/allofme",
+    "screenRatio": 1.3333,
+    "kind": "frame",
+    "alt": "An American flag stands beside a church facade with a dark circular window.",
+    "credit": "All of Me (1984) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1632194253494-0J5JZTERX7JEJ2FW8V9Q/All+of+Me+%2816%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/allofme",
+    "screenRatio": 1.3333,
+    "alt": "A low-angle view of the carved entrance and rose window.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

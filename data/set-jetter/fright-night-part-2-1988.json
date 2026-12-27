@@ -1,0 +1,47 @@
+{
+  "id": "fright-night-part-2-1988",
+  "film": "Fright Night Part 2",
+  "year": 1988,
+  "imdb": "tt0097390",
+  "credits": {
+    "production": [
+      "The Vista Organization"
+    ],
+    "cinematography": [
+      "Mark Irwin"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fright_Night_Part_2",
+      "https://thetvdb.com/movies/fright-night-part-2"
+    ]
+  },
+  "place": "Natural History Museum, 900 Exposition Boulevard",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.018075,
+  "lon": -118.290185,
+  "scene": "Three arches at the museum",
+  "description": "People gather below the three arches at the museum entrance.",
+  "analysis": "The two matching side towers frame a central opening tall enough to dwarf the visitors.",
+  "hint": "Face the entrance straight on. Align the central arch with the round ornament above it and leave the steps visible.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/frightnight2",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1621391585062-GE7T1QFYNAFK96YWNGVS/Fright+Night+Part+2+%2816%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/frightnight2",
+    "screenRatio": 2.3529,
+    "kind": "frame",
+    "alt": "People gather below the three arches at the museum entrance.",
+    "credit": "Fright Night Part 2 (1988) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1621391585062-GE7T1QFYNAFK96YWNGVS/Fright+Night+Part+2+%2816%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/frightnight2",
+    "screenRatio": 2.3529,
+    "alt": "Three arches set in an ornate brick and stone facade.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

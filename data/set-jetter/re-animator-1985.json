@@ -1,0 +1,46 @@
+{
+  "id": "re-animator-1985",
+  "film": "Re-Animator",
+  "year": 1985,
+  "imdb": "tt0089885",
+  "credits": {
+    "cinematography": [
+      "Mac Ahlberg"
+    ],
+    "production": [
+      "Re-Animator Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Re-Animator"
+    ]
+  },
+  "place": "1901 Venice Boulevard",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.044283,
+  "lon": -118.294415,
+  "scene": "A stand-in for Zurich",
+  "description": "A low view of the brick university exterior puts a sign in front of the right gable.",
+  "analysis": "A dark fringe of leaves closes the bright sky above the pointed brick gable.",
+  "hint": "From the sidewalk, move toward the right end of the building. Tilt up until the roofline slopes toward the left edge.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/re-animator",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1665011196732-1PICH1JYX64VB8OMAN8X/Re-Animator+%284%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/re-animator",
+    "screenRatio": 1.7917,
+    "kind": "frame",
+    "alt": "A low view of the brick university exterior puts a sign in front of the right gable.",
+    "credit": "Re-Animator (1985) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1665011196732-1PICH1JYX64VB8OMAN8X/Re-Animator+%284%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/re-animator",
+    "screenRatio": 1.7917,
+    "alt": "The brick facade viewed across the street, with a gable at each end.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

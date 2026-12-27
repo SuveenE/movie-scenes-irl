@@ -1,0 +1,48 @@
+{
+  "id": "the-indian-runner-1991",
+  "film": "The Indian Runner",
+  "year": 1991,
+  "imdb": "tt0102116",
+  "credits": {
+    "cinematography": [
+      "Anthony B. Richmond"
+    ],
+    "production": [
+      "Columbia Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1661276",
+      "https://en.wikipedia.org/wiki/The_Indian_Runner"
+    ]
+  },
+  "place": "Main Street at number 247",
+  "city": "Plattsmouth",
+  "country": "United States",
+  "lat": 41.011087,
+  "lon": -95.878804,
+  "scene": "Beside the service door",
+  "description": "Two people in profile face each other by a gray service door.",
+  "analysis": "The narrow posts draw a line down the center of the conversation.",
+  "hint": "Use the public sidewalk to frame two friends from the waist up, keeping the yellow posts between them.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/indianrunner",
+  "caution": "Keep clear of working entrances.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1632108723538-GVX09VV7U4I5RI6ELDXE/Indian+Runner+%2846%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/indianrunner",
+    "screenRatio": 1.8417,
+    "kind": "frame",
+    "alt": "Two people in profile face each other by a gray service door.",
+    "credit": "The Indian Runner (1991) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1632108723538-GVX09VV7U4I5RI6ELDXE/Indian+Runner+%2846%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/indianrunner",
+    "screenRatio": 1.8417,
+    "alt": "Yellow posts mark the edge of a metal door.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

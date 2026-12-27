@@ -1,0 +1,48 @@
+{
+  "id": "go-1999",
+  "film": "Go",
+  "year": 1999,
+  "imdb": "tt0139239",
+  "credits": {
+    "cinematography": [
+      "Doug Liman"
+    ],
+    "production": [
+      "Banner Entertainment",
+      "Saratoga Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Go_(1999_film)"
+    ]
+  },
+  "place": "Gas station, 500 South Alameda Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.04136,
+  "lon": -118.238157,
+  "scene": "A meeting on wet pavement",
+  "description": "One figure approaches another at the edge of a dark forecourt.",
+  "analysis": "The row of lights reflected on the pavement traces the path between the two figures.",
+  "hint": "With permission, frame a friend in the right foreground and another walking toward you on the left. Try blue hour for reflected light.",
+  "angle": "context",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/go",
+  "caution": "Keep out of vehicle lanes and the pump area.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1617943359363-JHCBC4AGR7ED3HZYY0JD/Go+%2816%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/go",
+    "screenRatio": 2.3391,
+    "kind": "frame",
+    "alt": "One figure approaches another at the edge of a dark forecourt.",
+    "credit": "Go (1999) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1617943359363-JHCBC4AGR7ED3HZYY0JD/Go+%2816%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/go",
+    "screenRatio": 2.3391,
+    "alt": "Daylight under a blue canopy with the service building on the right.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

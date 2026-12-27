@@ -1,0 +1,48 @@
+{
+  "id": "grand-canyon-1991",
+  "film": "Grand Canyon",
+  "year": 1991,
+  "imdb": "tt0101969",
+  "credits": {
+    "cinematography": [
+      "Owen Roizman"
+    ],
+    "production": [
+      "20th Century Studios"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1542548",
+      "https://en.wikipedia.org/wiki/Grand_Canyon_(1991_film)"
+    ]
+  },
+  "place": "Retail building, 8491 Santa Monica Boulevard",
+  "city": "West Hollywood",
+  "country": "United States",
+  "lat": 34.089903,
+  "lon": -118.375906,
+  "scene": "At the donation box",
+  "description": "A man in a purple shirt faces a red donation box against a blank wall.",
+  "analysis": "The red bin and purple shirt break up a broad expanse of gray wall.",
+  "hint": "With permission, frame a friend from behind and keep the high window in the upper left, clear of their head.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/grandcanyon",
+  "caution": "The bin may have moved. Stay in public areas.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1787634432837-3UBVJWOO3FQNX13DVQMC/Grand+Canyon+%2816%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/grandcanyon",
+    "screenRatio": 2.3684,
+    "kind": "frame",
+    "alt": "A man in a purple shirt faces a red donation box against a blank wall.",
+    "credit": "Grand Canyon (1991) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1787634432837-3UBVJWOO3FQNX13DVQMC/Grand+Canyon+%2816%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/grandcanyon",
+    "screenRatio": 2.3684,
+    "alt": "A red collection bin below a high window on a pale wall.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

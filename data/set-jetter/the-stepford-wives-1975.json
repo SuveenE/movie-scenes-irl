@@ -1,0 +1,47 @@
+{
+  "id": "the-stepford-wives-1975",
+  "film": "The Stepford Wives",
+  "year": 1975,
+  "imdb": "tt0073747",
+  "credits": {
+    "cinematography": [
+      "Owen Roizman"
+    ],
+    "production": [
+      "Palomar Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Stepford_Wives_(1975_film)"
+    ]
+  },
+  "place": "Lockwood–Mathews Mansion",
+  "city": "Norwalk",
+  "country": "United States",
+  "lat": 41.1088,
+  "lon": -73.4171,
+  "scene": "The Men’s Association",
+  "description": "Only the windows and roofline of the mansion emerge from the darkness.",
+  "analysis": "A few bright edges trace the outline of the building and leave the foreground in deep shade.",
+  "hint": "Use an open path facing the facade. Center the tower above the porch with the lawn across the bottom.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/thestepfordwives",
+  "caution": "Check park hours and closures. Recreate the night look in daylight.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1676141811007-OQ81Y9BN9T3DCK0YI06E/The+Stepford+Wives+%2853%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thestepfordwives",
+    "screenRatio": 1.7778,
+    "kind": "frame",
+    "alt": "Only the windows and roofline of the mansion emerge from the darkness.",
+    "credit": "The Stepford Wives (1975) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1676141811007-OQ81Y9BN9T3DCK0YI06E/The+Stepford+Wives+%2853%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thestepfordwives",
+    "screenRatio": 1.7778,
+    "alt": "The mansion’s ornate porch and tower beyond a broad lawn.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

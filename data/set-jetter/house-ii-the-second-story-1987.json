@@ -1,0 +1,49 @@
+{
+  "id": "house-ii-the-second-story-1987",
+  "film": "House II: The Second Story",
+  "year": 1987,
+  "imdb": "tt0093220",
+  "credits": {
+    "cinematography": [
+      "Mac Ahlberg"
+    ],
+    "production": [
+      "New World Pictures",
+      "Sean S. Cunningham Films",
+      "Manley Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/House_II:_The_Second_Story"
+    ]
+  },
+  "place": "Western Town, Paramount Ranch",
+  "city": "Agoura Hills",
+  "country": "United States",
+  "lat": 34.1181,
+  "lon": -118.7525,
+  "scene": "A western street after dark",
+  "description": "A lone figure stands between the porch at the left and a frontier building beyond.",
+  "analysis": "The near posts on the left recede toward a pool of light at the far end of the street.",
+  "hint": "From an open trail look along the line of porches with a friend to the left. Use the photo as a historical reference.",
+  "angle": "similar",
+  "ease": 2,
+  "source": "https://www.set-jetter.com/ontheset/houseii",
+  "caution": "The original set burned. Check current access and expect reconstructed or missing buildings.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1598146411659-Q6DMT1W63APMR2EPZRMH/House+2+009.jpg",
+    "source": "https://www.set-jetter.com/ontheset/houseii",
+    "screenRatio": 1.872,
+    "kind": "frame",
+    "alt": "A lone figure stands between the porch at the left and a frontier building beyond.",
+    "credit": "House II: The Second Story (1987) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1598146411659-Q6DMT1W63APMR2EPZRMH/House+2+009.jpg",
+    "source": "https://www.set-jetter.com/ontheset/houseii",
+    "screenRatio": 1.872,
+    "alt": "An earlier daytime view of the wooden fronts around the dirt street.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

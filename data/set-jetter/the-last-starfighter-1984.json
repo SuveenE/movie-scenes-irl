@@ -1,0 +1,48 @@
+{
+  "id": "the-last-starfighter-1984",
+  "film": "The Last Starfighter",
+  "year": 1984,
+  "imdb": "tt0087597",
+  "credits": {
+    "cinematography": [
+      "King Baggot"
+    ],
+    "production": [
+      "Lorimar Productions",
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Last_Starfighter"
+    ]
+  },
+  "place": "Starfighter game site, 9411 Soledad Canyon Road",
+  "city": "Santa Clarita",
+  "country": "United States",
+  "lat": 34.439706,
+  "lon": -118.297107,
+  "scene": "By the arcade cabinet",
+  "description": "A player in profile leans into the arcade game beside a small building.",
+  "analysis": "The black mass of the game frames the player against the bright open space behind him.",
+  "hint": "Only with permission, shoot a friend in profile with hands out in front. Leave a tall strip of space to the right for the absent cabinet.",
+  "angle": "context",
+  "ease": 2,
+  "source": "https://www.set-jetter.com/ontheset/laststarfighter",
+  "caution": "This is private property. Use a local arcade to recreate the pose instead.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1594524164595-RI0P29ZAPTLVPNMT3727/004.jpg",
+    "source": "https://www.set-jetter.com/ontheset/laststarfighter",
+    "screenRatio": 2.36,
+    "kind": "frame",
+    "alt": "A player in profile leans into the arcade game beside a small building.",
+    "credit": "The Last Starfighter (1984) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1594524164595-RI0P29ZAPTLVPNMT3727/004.jpg",
+    "source": "https://www.set-jetter.com/ontheset/laststarfighter",
+    "screenRatio": 2.36,
+    "alt": "Sunlight crosses the surviving wall and doorway.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

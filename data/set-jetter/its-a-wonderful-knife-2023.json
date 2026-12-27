@@ -1,0 +1,46 @@
+{
+  "id": "its-a-wonderful-knife-2023",
+  "film": "It's a Wonderful Knife",
+  "year": 2023,
+  "imdb": "tt27619382",
+  "credits": {
+    "cinematography": [
+      "Nicholas Piatnik"
+    ],
+    "production": [
+      "Divide/Conquer"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/It's_a_Wonderful_Knife"
+    ]
+  },
+  "place": "Clova Theatre, 5732 176 Street",
+  "city": "Surrey",
+  "country": "Canada",
+  "lat": 49.1066,
+  "lon": -122.735,
+  "scene": "The Clova sign",
+  "description": "The camera looks up along the vertical theater name against a gray sky.",
+  "analysis": "The sloping edge of the canopy guides the eye up the vertical string of red letters.",
+  "hint": "Stand on the sidewalk beside the marquee. Point up along the wall, keeping the letters near the center with sky to their right.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/wonderfulknife",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1731997133875-J8PISAIRFIJO96HTO2LL/Its+A+Wonderful+Knife+%2828%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/wonderfulknife",
+    "screenRatio": 2.3896,
+    "kind": "frame",
+    "alt": "The camera looks up along the vertical theater name against a gray sky.",
+    "credit": "It's a Wonderful Knife (2023) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1731997133875-J8PISAIRFIJO96HTO2LL/Its+A+Wonderful+Knife+%2828%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/wonderfulknife",
+    "screenRatio": 2.3896,
+    "alt": "The red letters of the Clova sign against the pale facade.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "sorority-boys-2002",
+  "film": "Sorority Boys",
+  "year": 2002,
+  "imdb": "tt0279781",
+  "credits": {
+    "cinematography": [
+      "Michael D. O'Shea"
+    ],
+    "production": [
+      "Touchstone Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sorority_Boys"
+    ]
+  },
+  "place": "Former Park Plaza Hotel, 607 South Park View Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.060824,
+  "lon": -118.278837,
+  "scene": "The great window",
+  "description": "A tall arched window glows in the dim interior of the former hotel.",
+  "analysis": "The isolated circle in the glass stands out against the vertical bars beneath it.",
+  "hint": "With permission, stand in line with the center of the window and include a column at either edge. Expose for the glass.",
+  "angle": "aligned",
+  "ease": 2,
+  "source": "https://www.set-jetter.com/ontheset/sororityboys",
+  "caution": "Arrange access with the venue.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1616464656359-C5NQX9QKFY7DDSESC63L/Sorority+Boys+%289%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/sororityboys",
+    "screenRatio": 1.8569,
+    "kind": "frame",
+    "alt": "A tall arched window glows in the dim interior of the former hotel.",
+    "credit": "Sorority Boys (2002) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1616464656359-C5NQX9QKFY7DDSESC63L/Sorority+Boys+%289%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/sororityboys",
+    "screenRatio": 1.8569,
+    "alt": "The arched window between pale columns and palms.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

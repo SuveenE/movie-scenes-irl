@@ -1,0 +1,47 @@
+{
+  "id": "tucker-the-man-and-his-dream-1988",
+  "film": "Tucker: The Man and His Dream",
+  "year": 1988,
+  "imdb": "tt0096316",
+  "credits": {
+    "cinematography": [
+      "Vittorio Storaro"
+    ],
+    "production": [
+      "Lucasfilm Ltd.",
+      "Zoetrope Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tucker:_The_Man_and_His_Dream"
+    ]
+  },
+  "place": "Malt shop site, 601 San Mateo Avenue",
+  "city": "San Bruno",
+  "country": "United States",
+  "lat": 37.626501,
+  "lon": -122.411344,
+  "scene": "Outside the malt shop",
+  "description": "People move along a dark row of shop windows beside a parked car.",
+  "analysis": "The diminishing reflections in the windows mark the depth of the sidewalk.",
+  "hint": "Face down the block with windows close on the left and keep the street lights visible in the distance.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/tucker",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1597212993780-N9EO2HTQSNMYF7FF446C/005.jpg",
+    "source": "https://www.set-jetter.com/ontheset/tucker",
+    "screenRatio": 2.0,
+    "kind": "frame",
+    "alt": "People move along a dark row of shop windows beside a parked car.",
+    "credit": "Tucker: The Man and His Dream (1988) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1597212993780-N9EO2HTQSNMYF7FF446C/005.jpg",
+    "source": "https://www.set-jetter.com/ontheset/tucker",
+    "screenRatio": 2.0,
+    "alt": "Brick storefronts and broad windows along the sidewalk.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

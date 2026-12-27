@@ -1,0 +1,48 @@
+{
+  "id": "twilight-zone-the-movie-1983",
+  "film": "Twilight Zone: The Movie",
+  "year": 1983,
+  "imdb": "tt0086491",
+  "credits": {
+    "cinematography": [
+      "Allen Daviau",
+      "John Hora",
+      "Stevan Larner"
+    ],
+    "production": [
+      "Warner Bros."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie"
+    ]
+  },
+  "place": "Center Street at number 3869",
+  "city": "Piru",
+  "country": "United States",
+  "lat": 34.415439,
+  "lon": -118.796256,
+  "scene": "A stranger with a suitcase",
+  "description": "A traveler carrying a case stands on the sidewalk with a church across the street.",
+  "analysis": "The white walls beyond the road outline the dark figure in front.",
+  "hint": "Frame a friend from the knees up with a case at their side. Keep the church visible over one shoulder and wait for the street to clear.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/twilightzonemovie",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1592965386316-OEKC0KW9IU8RGPNDVBNU/Twilight+Zone+007.jpg",
+    "source": "https://www.set-jetter.com/ontheset/twilightzonemovie",
+    "screenRatio": 1.78,
+    "kind": "frame",
+    "alt": "A traveler carrying a case stands on the sidewalk with a church across the street.",
+    "credit": "Twilight Zone: The Movie (1983) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1592965386316-OEKC0KW9IU8RGPNDVBNU/Twilight+Zone+007.jpg",
+    "source": "https://www.set-jetter.com/ontheset/twilightzonemovie",
+    "screenRatio": 1.78,
+    "alt": "White church with a pointed roof and an arched entry on Center Street.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

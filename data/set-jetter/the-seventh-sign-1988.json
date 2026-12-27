@@ -1,0 +1,47 @@
+{
+  "id": "the-seventh-sign-1988",
+  "film": "The Seventh Sign",
+  "year": 1988,
+  "imdb": "tt0096073",
+  "credits": {
+    "cinematography": [
+      "Juan Ruiz Anchía"
+    ],
+    "production": [
+      "Interscope Communications",
+      "ML Delphi Premier Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Seventh_Sign"
+    ]
+  },
+  "place": "Paradise Motel, 1116 Sunset Boulevard",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.065734,
+  "lon": -118.249489,
+  "scene": "The motel sign",
+  "description": "The motel sign glows through haze above the roof of a vehicle.",
+  "analysis": "The dark slope of the car roof points up toward the glowing letters.",
+  "hint": "From a public sidewalk, line up the sign just left of center and use the top of a parked car along the lower edge.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/seventhsign",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1730597953941-QM2E5UQCL3IKCFCTF2R5/Seventh+Sign+%2851%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/seventhsign",
+    "screenRatio": 2.3531,
+    "kind": "frame",
+    "alt": "The motel sign glows through haze above the roof of a vehicle.",
+    "credit": "The Seventh Sign (1988) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1730597953941-QM2E5UQCL3IKCFCTF2R5/Seventh+Sign+%2851%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/seventhsign",
+    "screenRatio": 2.3531,
+    "alt": "Daylight view of the sign and low motel roof.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

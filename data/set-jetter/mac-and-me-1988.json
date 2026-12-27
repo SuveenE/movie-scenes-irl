@@ -1,0 +1,47 @@
+{
+  "id": "mac-and-me-1988",
+  "film": "Mac and Me",
+  "year": 1988,
+  "imdb": "tt0095560",
+  "credits": {
+    "cinematography": [
+      "Nick McLean"
+    ],
+    "production": [
+      "Mac and Me Joint Venture"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mac_and_Me"
+    ]
+  },
+  "place": "Nordhoff Street at number 20525",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.231897,
+  "lon": -118.580254,
+  "scene": "Night traffic",
+  "description": "Headlights approach beside a long low wall on a dark street.",
+  "analysis": "The bright points of the headlights trace a diagonal against the nearly black road.",
+  "hint": "From a safe sidewalk, look down the street with the hedge on your left and the vanishing point beyond the middle.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/macandme",
+  "caution": "Use the sidewalk for a side view. Never stop in the roadway.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1597292650867-XTJ0M7G6YUPPUA4MNCEV/011.jpg",
+    "source": "https://www.set-jetter.com/ontheset/macandme",
+    "screenRatio": 1.924,
+    "kind": "frame",
+    "alt": "Headlights approach beside a long low wall on a dark street.",
+    "credit": "Mac and Me (1988) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1597292650867-XTJ0M7G6YUPPUA4MNCEV/011.jpg",
+    "source": "https://www.set-jetter.com/ontheset/macandme",
+    "screenRatio": 1.924,
+    "alt": "Daylight on the wall and hedge along Nordhoff Street.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

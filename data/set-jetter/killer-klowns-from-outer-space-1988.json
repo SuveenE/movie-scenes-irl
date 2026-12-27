@@ -1,0 +1,47 @@
+{
+  "id": "killer-klowns-from-outer-space-1988",
+  "film": "Killer Klowns from Outer Space",
+  "year": 1988,
+  "imdb": "tt0095444",
+  "credits": {
+    "cinematography": [
+      "Alfred Taylor"
+    ],
+    "production": [
+      "Sarlui / Diamant",
+      "Chiodo Bros. Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Killer_Klowns_from_Outer_Space"
+    ]
+  },
+  "place": "Main Street at number 470",
+  "city": "Watsonville",
+  "country": "United States",
+  "lat": 36.911222,
+  "lon": -121.757892,
+  "scene": "After hours on Main Street",
+  "description": "A familiar shop sign glows faintly above dark windows at the corner.",
+  "analysis": "A bright horizontal sign gives the eye a place to settle beside the tiny streetlights.",
+  "hint": "From the opposite pavement, frame the shop sign high on the left and let a narrow strip of cross street show on the right.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/killerklowns",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1590558044938-T56J1RZBKKGL17Q1N00P/Killer+004.jpg",
+    "source": "https://www.set-jetter.com/ontheset/killerklowns",
+    "screenRatio": 2.0,
+    "kind": "frame",
+    "alt": "A familiar shop sign glows faintly above dark windows at the corner.",
+    "credit": "Killer Klowns from Outer Space (1988) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1590558044938-T56J1RZBKKGL17Q1N00P/Killer+004.jpg",
+    "source": "https://www.set-jetter.com/ontheset/killerklowns",
+    "screenRatio": 2.0,
+    "alt": "The Goodwill sign and traffic lights at the corner.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

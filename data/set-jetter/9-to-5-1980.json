@@ -1,0 +1,46 @@
+{
+  "id": "9-to-5-1980",
+  "film": "9 to 5",
+  "year": 1980,
+  "imdb": "tt0080319",
+  "credits": {
+    "cinematography": [
+      "Reynaldo Villalobos"
+    ],
+    "production": [
+      "IPC Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/9_to_5_(film)"
+    ]
+  },
+  "place": "Century Plaza Hotel, 2025 Avenue of the Stars",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.057897,
+  "lon": -118.415351,
+  "scene": "A wall of balconies",
+  "description": "Rows of identical balconies fill the view of Missy’s hotel.",
+  "analysis": "The rows bend slightly at the sides, revealing the curve of the building even in a tight crop.",
+  "hint": "Stand in the public area across from the hotel. Zoom to remove the sky and ground, keeping the middle row level.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/ninetofive",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1487496016945-28J04VIOSQXCDFR9UNYG/Nine+To+Five+comparison+124.jpg",
+    "source": "https://www.set-jetter.com/ontheset/ninetofive",
+    "screenRatio": 1.8605,
+    "kind": "frame",
+    "alt": "Rows of identical balconies fill the view of Missy’s hotel.",
+    "credit": "9 to 5 (1980) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1487496016945-28J04VIOSQXCDFR9UNYG/Nine+To+Five+comparison+124.jpg",
+    "source": "https://www.set-jetter.com/ontheset/ninetofive",
+    "screenRatio": 1.8605,
+    "alt": "A close view of the white balcony grid at Century Plaza.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}
