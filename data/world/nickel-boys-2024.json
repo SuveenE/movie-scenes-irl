@@ -1,0 +1,49 @@
+{
+  "id": "nickel-boys-2024",
+  "film": "Nickel Boys",
+  "year": 2024,
+  "imdb": "tt23055660",
+  "credits": {
+    "cinematography": [
+      "Jomo Fray"
+    ],
+    "production": [
+      "Orion Pictures",
+      "Plan B Entertainment",
+      "Anonymous Content",
+      "Louverture Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nickel_Boys"
+    ]
+  },
+  "place": "Ferd H. Block Building, West 3rd Street",
+  "city": "Thibodaux",
+  "country": "United States",
+  "lat": 29.79832,
+  "lon": -90.819132,
+  "scene": "A walk through town",
+  "description": "Two women walk away holding a child’s hands along a sunlit downtown street.",
+  "analysis": "The linked arms give the trio a single outline, set against the irregular gaps between pedestrians and parked cars.",
+  "hint": "From the open sidewalk near the Block Building, look down the row of shopfronts. Frame three friends walking away hand in hand with the shortest in the middle.",
+  "angle": "context",
+  "ease": 4,
+  "source": "https://moviemaps.org/movies/4x7#pio",
+  "caution": "Stay on the sidewalk and avoid moving vehicles.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2am8.co0qbi.940.jpg",
+    "source": "https://moviemaps.org/images/2am8",
+    "credit": "© Orion Releasing LLC · MovieMaps",
+    "alt": "Two women walk away holding a child’s hands along a sunlit downtown street.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Drag_in_downtown_Thibodaux.jpg/960px-Drag_in_downtown_Thibodaux.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Drag_in_downtown_Thibodaux.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "ian munroe from Steinwenden, Germany · Wikimedia Commons",
+    "alt": "Low shopfronts and projecting canopies lining the street in central Thibodaux.",
+    "note": "The photo gives the downtown street setting. The exact shopfronts in the frame are hard to identify."
+  }
+}

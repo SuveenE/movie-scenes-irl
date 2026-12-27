@@ -1,0 +1,47 @@
+{
+  "id": "man-on-a-ledge-2012",
+  "film": "Man on a Ledge",
+  "year": 2012,
+  "imdb": "tt1568338",
+  "credits": {
+    "cinematography": [
+      "Paul Cameron"
+    ],
+    "production": [
+      "Di Bonaventura Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Man_on_a_Ledge"
+    ]
+  },
+  "place": "The Roosevelt Hotel, Madison Avenue",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.754838,
+  "lon": -73.977205,
+  "scene": "The view from the ledge",
+  "description": "A man stands at the left of a deep gap between buildings with a street far below.",
+  "analysis": "The stonework projects just far enough into the frame to support the figure, leaving the rest of the picture open to the drop below.",
+  "hint": "Use an existing image to study the narrow vertical gap between buildings. For a safe variation at ground level, line up two walls and place a friend by the left one.",
+  "angle": "different",
+  "ease": 1,
+  "source": "https://moviemaps.org/movies/c6#1o8",
+  "caution": "Never approach a ledge, window, roof or restricted area. The original shot is for reference only.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1gw.1ppxts.940.jpg",
+    "source": "https://moviemaps.org/images/1gw",
+    "credit": "© Summit Entertainment · MovieMaps",
+    "alt": "A man stands at the left of a deep gap between buildings with a street far below.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Roosevelt_Hotel.jpg/960px-Roosevelt_Hotel.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Roosevelt_Hotel.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "gargola87 from Charlottesville, VA · Wikimedia Commons",
+    "alt": "The tall brick walls of the Roosevelt Hotel seen from the street.",
+    "note": "The location image looks up at the hotel from the street."
+  }
+}

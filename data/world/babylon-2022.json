@@ -1,0 +1,50 @@
+{
+  "id": "babylon-2022",
+  "film": "Babylon",
+  "year": 2022,
+  "imdb": "tt10640346",
+  "credits": {
+    "cinematography": [
+      "Linus Sandgren"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "C2 Motion Picture Group",
+      "Marc Platt Productions",
+      "Wild Chickens Productions",
+      "Organism Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Babylon_(2022_film)"
+    ]
+  },
+  "place": "Orpheum Theatre, South Broadway",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.042616,
+  "lon": -118.25532,
+  "scene": "In the audience",
+  "description": "A man looks upward near the center of a dark auditorium with a crowd behind him.",
+  "analysis": "The upward tilt of one illuminated face cuts through the field of dark suits and carries our attention toward the unseen screen.",
+  "hint": "If the theater permits pictures before a show, face a seated friend from one row ahead. Have them look up past the lens while the rows behind recede into shadow.",
+  "angle": "context",
+  "ease": 2,
+  "source": "https://moviemaps.org/movies/4tg#omv",
+  "caution": "Ask the venue and your subjects before taking photographs. Put the camera away during performances.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/25fl.f63lmo.940.jpg",
+    "source": "https://moviemaps.org/images/25fl",
+    "credit": "Babylon (2022) · MovieMaps",
+    "alt": "A man looks upward near the center of a dark auditorium with a crowd behind him.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Los_angeles_orpheum_marquee.JPG/960px-Los_angeles_orpheum_marquee.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_angeles_orpheum_marquee.JPG",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Oleknutlee at en.wikipedia · Wikimedia Commons",
+    "alt": "The neon Orpheum Theatre marquee lit against the night sky.",
+    "note": "The image shows the theater’s exterior sign. The film camera faced into the audience."
+  }
+}

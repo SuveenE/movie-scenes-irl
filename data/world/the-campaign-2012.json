@@ -1,0 +1,46 @@
+{
+  "id": "the-campaign-2012",
+  "film": "The Campaign",
+  "year": 2012,
+  "imdb": "tt1790886",
+  "credits": {
+    "cinematography": [
+      "Jim Denault"
+    ],
+    "production": [
+      "Gary Sanchez Productions",
+      "Everyman Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Campaign_(film)"
+    ]
+  },
+  "place": "Gretna City Hall",
+  "city": "Gretna",
+  "country": "United States",
+  "lat": 29.916908,
+  "lon": -90.065695,
+  "scene": "Marty out on the lawn",
+  "description": "Marty crosses the lawn beside a path leading straight to the three arched entrances.",
+  "analysis": "The diagonal stride across the foreground breaks the neat symmetry of the civic building behind Marty.",
+  "hint": "Look along the public walkway toward City Hall. Position the three arches on the right and have a friend walk in from the left, glancing back at you.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://moviemaps.org/movies/pl#3bk",
+  "caution": "Keep the path open and photograph from the public square.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/49r.5tmaly.940.jpg",
+    "source": "https://moviemaps.org/images/49r",
+    "credit": "© Warner Bros. Pictures · MovieMaps",
+    "alt": "Marty crosses the lawn beside a path leading straight to the three arched entrances.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Gretna_CH_1.jpg/960px-Gretna_CH_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gretna_CH_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Nutriawood · Wikimedia Commons",
+    "alt": "The symmetrical front of City Hall with tall columns above three arches."
+  }
+}

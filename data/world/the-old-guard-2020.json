@@ -1,0 +1,49 @@
+{
+  "id": "the-old-guard-2020",
+  "film": "The Old Guard",
+  "year": 2020,
+  "imdb": "tt7556122",
+  "credits": {
+    "cinematography": [
+      "Tami Reiker",
+      "Barry Ackroyd"
+    ],
+    "production": [
+      "Skydance",
+      "Denver and Delilah Productions",
+      "Marc Evans Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Old_Guard_(2020_film)"
+    ]
+  },
+  "place": "Bourne Wood",
+  "city": "Farnham",
+  "country": "United Kingdom",
+  "lat": 51.192914,
+  "lon": -0.774815,
+  "scene": "Riders leave the trees",
+  "description": "Riders burst from a dark line of trees into a sunlit clearing.",
+  "analysis": "The dark ranks of trunks give way to a patch of almost white sky, making the riders easy to pick out as they leave cover.",
+  "hint": "From an open woodland path, frame the trees on the right and leave a broad strip of lighter ground to the left. Have friends walk into the clearing along the path.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://moviemaps.org/movies/4a0#lm1",
+  "caution": "Respect any closures for forestry or filming. Recreate the movement on foot.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1row.bhqzw9.940.jpg",
+    "source": "https://moviemaps.org/images/1row",
+    "credit": "© Netflix US, LLC · MovieMaps",
+    "alt": "Riders burst from a dark line of trees into a sunlit clearing.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Bourne_Wood_hill_A.jpg/960px-Bourne_Wood_hill_A.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bourne_Wood_hill_A.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "BabelStone · Wikimedia Commons",
+    "alt": "A sloping expanse of dry grass below a stand of tall pines.",
+    "note": "The woodland photo shows the clearing from farther back."
+  }
+}

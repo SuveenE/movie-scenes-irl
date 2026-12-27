@@ -1,0 +1,50 @@
+{
+  "id": "the-big-blue-1988",
+  "film": "The Big Blue",
+  "year": 1988,
+  "imdb": "tt0095250",
+  "credits": {
+    "cinematography": [
+      "Carlo Varini"
+    ],
+    "production": [
+      "Gaumont"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Big_Blue"
+    ]
+  },
+  "place": "Taormina-Giardini station",
+  "city": "Taormina",
+  "country": "Italy",
+  "lat": 37.845533,
+  "lon": 15.282519,
+  "scene": "The train at the platform",
+  "description": "Sunlight forms a narrow triangle between a dark train and the platform canopy.",
+  "analysis": "The narrow strip of daylight between the two dark edges points straight down the platform toward the distant figures.",
+  "hint": "From a permitted waiting area well back from the platform edge, look along the canopy. Place its supports on your right and wait for a train to come to a complete stop on the left.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.extstreet.com/The_Big_Blue.html",
+  "caution": "Check station photography rules and ticket requirements. Keep all equipment behind the safety line.",
+  "cue": {
+    "time": "00:43:34",
+    "source": "https://www.extstreet.com/The_Big_Blue.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/63621216911815182792525629.jpg",
+    "source": "https://www.extstreet.com/The_Big_Blue.html",
+    "credit": "The Big Blue (1988) via Ext.Street",
+    "alt": "Sunlight forms a narrow triangle between a dark train and the platform canopy.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Il_piazzale_della_stazione_di_Taormina-Giardini_Naxos.jpg/960px-Il_piazzale_della_stazione_di_Taormina-Giardini_Naxos.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Il_piazzale_della_stazione_di_Taormina-Giardini_Naxos.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "VincentLR · Wikimedia Commons",
+    "alt": "Twin canopies converge beyond the tracks at Taormina-Giardini."
+  }
+}

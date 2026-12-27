@@ -1,0 +1,47 @@
+{
+  "id": "howl-2015",
+  "film": "Howl",
+  "year": 2015,
+  "imdb": "tt2393827",
+  "credits": {
+    "cinematography": [
+      "Adam Biddle"
+    ],
+    "production": [
+      "Starchild Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Howl_(2015_film)",
+      "https://www.screendaily.com/cannes-news/alchemy-takes-werewolf-thriller-howl-for-us/5087935.article"
+    ]
+  },
+  "place": "Waterloo station",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.50246,
+  "lon": -0.113254,
+  "scene": "Commuters under the departure board",
+  "description": "Passengers cross the pale concourse beneath the Waterloo Station sign and departures board.",
+  "analysis": "Seen from above, the moving passengers form small dark marks scattered across the light floor beneath the solid black board.",
+  "hint": "From an open passenger area, look across the concourse with the departures board at upper left. Keep a strip of bright floor below the silhouettes of travelers.",
+  "angle": "context",
+  "ease": 3,
+  "source": "https://moviemaps.org/movies/23i#9p9",
+  "caution": "Use only open passenger areas. Follow station rules, keep routes clear and avoid recognizable faces.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1sn8.asq0tb.940.jpg",
+    "source": "https://moviemaps.org/images/1sn8",
+    "credit": "© Starchild Pictures Limited · MovieMaps",
+    "alt": "Passengers cross the pale concourse beneath the Waterloo Station sign and departures board.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Waterloo_railway_station_2.jpg/960px-Waterloo_railway_station_2.jpg",
+    "credit": "Rodhullandemu · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Waterloo_railway_station_2.jpg",
+    "alt": "The repeating roof peaks along the street side of the station.",
+    "note": "The photograph identifies the exterior of the terminal. The film shows the indoor concourse."
+  }
+}

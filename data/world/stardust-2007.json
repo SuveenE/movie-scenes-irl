@@ -1,0 +1,52 @@
+{
+  "id": "stardust-2007",
+  "film": "Stardust",
+  "year": 2007,
+  "imdb": "tt0486655",
+  "credits": {
+    "cinematography": [
+      "Ben Davis"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "Marv Films",
+      "Ingenious Film Partners"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stardust_(2007_film)"
+    ]
+  },
+  "place": "The Quiraing, Trotternish",
+  "city": "Isle of Skye",
+  "country": "United Kingdom",
+  "lat": 57.640833,
+  "lon": -6.273889,
+  "scene": "Lamia looks out over Stormhold",
+  "description": "A green plateau drops away to a distant strip of water with steep ridges on the right.",
+  "analysis": "The near ledge cuts off the view of the valley floor, making the landscape feel suspended high above the sea.",
+  "hint": "From an open viewpoint near the marked trail, keep a strip of water on the left. Let the grassy foreground run across the bottom and the ridgeline climb toward the right.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.extstreet.com/Stardust.html",
+  "caution": "Stay on the marked trail well away from the cliff edge. Check weather and path conditions.",
+  "cue": {
+    "time": "00:41:48",
+    "source": "https://www.extstreet.com/Stardust.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/68406001048748821190.jpg",
+    "source": "https://www.extstreet.com/Stardust.html",
+    "credit": "Stardust (2007) via Ext.Street",
+    "alt": "A green plateau drops away to a distant strip of water with steep ridges on the right.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/North_over_the_Quiraing%2C_Isle_of_Skye.jpg/960px-North_over_the_Quiraing%2C_Isle_of_Skye.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:North_over_the_Quiraing,_Isle_of_Skye.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Colin · Wikimedia Commons",
+    "alt": "A broad green slope beneath the dark edge of the Quiraing escarpment."
+  }
+}

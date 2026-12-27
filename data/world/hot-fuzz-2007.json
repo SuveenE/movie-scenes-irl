@@ -1,0 +1,52 @@
+{
+  "id": "hot-fuzz-2007",
+  "film": "Hot Fuzz",
+  "year": 2007,
+  "imdb": "tt0425112",
+  "credits": {
+    "cinematography": [
+      "Jess Hall"
+    ],
+    "production": [
+      "Working Title Films",
+      "Big Talk Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hot_Fuzz"
+    ]
+  },
+  "place": "St Cuthbert’s Church",
+  "city": "Wells",
+  "country": "United Kingdom",
+  "lat": 51.208172,
+  "lon": -2.650028,
+  "scene": "The church fête",
+  "description": "A banner hangs over the fête with the church wall on the right and stalls filling the lawn.",
+  "analysis": "The banner cuts the crowd off at shoulder height, making the jumble of stalls appear even tighter against the church wall.",
+  "hint": "From the open churchyard path, place the long stone wall to your right. Frame a small group on the lawn in the lower half while keeping the tree above them.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.extstreet.com/Hot_Fuzz.html",
+  "caution": "Respect services and churchyard rules. Leave paths clear and use a handheld sign only with permission.",
+  "cue": {
+    "time": "00:55:03",
+    "source": "https://www.extstreet.com/Hot_Fuzz.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/59628047350681415168.jpg",
+    "source": "https://www.extstreet.com/Hot_Fuzz.html",
+    "credit": "Hot Fuzz (2007) via Ext.Street",
+    "alt": "A banner hangs over the fête with the church wall on the right and stalls filling the lawn.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/St_Cuthberts_Church_Wells_-_panoramio.jpg/960px-St_Cuthberts_Church_Wells_-_panoramio.jpg",
+    "credit": "Jusben · Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:St_Cuthberts_Church_Wells_-_panoramio.jpg",
+    "alt": "A path beside the tower and grassy churchyard at St Cuthbert’s.",
+    "note": "The churchyard photo shows the lawn without the stalls and banner."
+  }
+}

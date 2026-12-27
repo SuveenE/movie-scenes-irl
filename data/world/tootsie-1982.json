@@ -1,0 +1,50 @@
+{
+  "id": "tootsie-1982",
+  "film": "Tootsie",
+  "year": 1982,
+  "imdb": "tt0084805",
+  "credits": {
+    "cinematography": [
+      "Owen Roizman"
+    ],
+    "production": [
+      "Mirage Enterprises"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tootsie"
+    ]
+  },
+  "place": "The Russian Tea Room, West 57th Street",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.765,
+  "lon": -73.979444,
+  "scene": "Under the red canopy",
+  "description": "A woman walks toward us under the red canopy with the restaurant name reflected in the glass.",
+  "analysis": "The reflected words double the width of the sign, turning a narrow entrance into a stage for the arriving figure.",
+  "hint": "From the sidewalk, look along the storefront with the windows on your right. Keep the lettering across the top and have a friend approach just left of the doorway.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.extstreet.com/Tootsie.html",
+  "caution": "Leave room for pedestrians and diners.",
+  "cue": {
+    "time": "00:25:28",
+    "source": "https://www.extstreet.com/Tootsie.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2228327792692352666.jpg",
+    "source": "https://www.extstreet.com/Tootsie.html",
+    "credit": "Tootsie (1982) via Ext.Street",
+    "alt": "A woman walks toward us under the red canopy with the restaurant name reflected in the glass.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Russian_Tea_Room_entrance_2025.jpg/960px-Russian_Tea_Room_entrance_2025.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Russian_Tea_Room_entrance_2025.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Seasider53 · Wikimedia Commons",
+    "alt": "A red awning extends over the sidewalk below the narrow restaurant facade."
+  }
+}

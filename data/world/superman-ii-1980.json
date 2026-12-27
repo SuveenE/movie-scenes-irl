@@ -1,0 +1,52 @@
+{
+  "id": "superman-ii-1980",
+  "film": "Superman II",
+  "year": 1980,
+  "imdb": "tt0081573",
+  "credits": {
+    "cinematography": [
+      "Geoffrey Unsworth",
+      "Robert Paynter"
+    ],
+    "production": [
+      "Dovemead Ltd.",
+      "International Film Production"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Superman_II"
+    ]
+  },
+  "place": "Horseshoe Falls, Table Rock",
+  "city": "Niagara Falls",
+  "country": "Canada",
+  "lat": 43.07882,
+  "lon": -79.0787,
+  "scene": "The mist over Niagara",
+  "description": "A Canadian flag rises over a line of spectators with spray filling the left half of the shot.",
+  "analysis": "The plume almost wipes out the horizon, leaving the flag and the tiny spectators to give the falls their scale.",
+  "hint": "From a public viewing area at Table Rock, put the line of falling water high on the right. Leave the left side open for mist and include the railing along the bottom.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.extstreet.com/Superman_II.html",
+  "caution": "Stay behind every barrier. The pin marks the visitor area on the Canadian side.",
+  "cue": {
+    "time": "00:33:22",
+    "source": "https://www.extstreet.com/Superman_II.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2038996493435676795341182.jpg",
+    "source": "https://www.extstreet.com/Superman_II.html",
+    "credit": "Superman II (1980) via Ext.Street",
+    "alt": "A Canadian flag rises over a line of spectators with spray filling the left half of the shot.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Horseshoe_Falls%2C_viewed_from_Table_Rock_Centre_in_Niagara_Falls%2C_Ontario.jpg/960px-Horseshoe_Falls%2C_viewed_from_Table_Rock_Centre_in_Niagara_Falls%2C_Ontario.jpg",
+    "credit": "Ethan Sahagun · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Horseshoe_Falls,_viewed_from_Table_Rock_Centre_in_Niagara_Falls,_Ontario.jpg",
+    "alt": "Water curling over the lip of Horseshoe Falls beside Table Rock."
+  }
+}

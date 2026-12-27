@@ -1,0 +1,46 @@
+{
+  "id": "the-day-the-earth-stood-still-2008",
+  "film": "The Day The Earth Stood Still",
+  "year": 2008,
+  "imdb": "tt0970416",
+  "credits": {
+    "cinematography": [
+      "David Tattersall"
+    ],
+    "production": [
+      "20th Century Fox",
+      "3 Arts Entertainment",
+      "Dune Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Day_the_Earth_Stood_Still_(2008_film)"
+    ]
+  },
+  "place": "Pacific Central Station",
+  "city": "Vancouver",
+  "country": "Canada",
+  "lat": 49.273744,
+  "lon": -123.097879,
+  "scene": "The silver train",
+  "description": "A silver train stretches into the distance under an arched platform canopy.",
+  "analysis": "The repeated horizontal ridges on the silver cars draw the eye to the bright patch of daylight at the far end of the platform.",
+  "hint": "Use a permitted passenger waiting area to frame a stationary train on the left. Keep the platform supports on the right and let both lines meet just right of center.",
+  "angle": "context",
+  "ease": 2,
+  "source": "https://moviemaps.org/movies/16#4eq",
+  "caution": "Travel and staff permission may be required. Stay away from tracks, platform edges and inspection areas.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/5kj.d8kg9g.940.jpg",
+    "source": "https://moviemaps.org/images/5kj",
+    "credit": "© 20th Century Fox · MovieMaps",
+    "alt": "A silver train stretches into the distance under an arched platform canopy.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2bw.8daiat.940.jpg",
+    "source": "https://moviemaps.org/images/2bw",
+    "credit": "(CC BY) Jeff Hitchcock · MovieMaps",
+    "alt": "The street front of Pacific Central Station with its rooftop lettering.",
+    "note": "The photograph identifies the station exterior. The train scene is on the platform side."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "superman-iv-the-quest-for-peace-1987",
+  "film": "Superman IV: The Quest for Peace",
+  "year": 1987,
+  "imdb": "tt0094074",
+  "credits": {
+    "cinematography": [
+      "Ernest Day"
+    ],
+    "production": [
+      "The Cannon Group, Inc.",
+      "Golan-Globus Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Superman_IV:_The_Quest_for_Peace"
+    ]
+  },
+  "place": "Milton Keynes Central station, Station Square",
+  "city": "Milton Keynes",
+  "country": "United Kingdom",
+  "lat": 52.034,
+  "lon": -0.7747,
+  "scene": "Outside the United Nations",
+  "description": "People move across a broad paved square toward horizontal bands of mirrored windows.",
+  "analysis": "The grid of windows dwarfs the group and lends an ordinary station the scale of an international headquarters.",
+  "hint": "Stand in the open pedestrian square facing the station. Keep the window bands level and frame friends from behind as they walk away on the right.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.extstreet.com/Superman_IV.html",
+  "caution": "Stay clear of the bus lanes and station doors.",
+  "cue": {
+    "time": "00:31:31",
+    "source": "https://www.extstreet.com/Superman_IV.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2038996493435677167498320.jpg",
+    "source": "https://www.extstreet.com/Superman_IV.html",
+    "credit": "Superman IV: The Quest for Peace (1987) via Ext.Street",
+    "alt": "People move across a broad paved square toward horizontal bands of mirrored windows.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Milton_Keynes_Central_Railway_Station_-_geograph.org.uk_-_3953086.jpg/960px-Milton_Keynes_Central_Railway_Station_-_geograph.org.uk_-_3953086.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Milton_Keynes_Central_Railway_Station_-_geograph.org.uk_-_3953086.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Chris Whippet · Wikimedia Commons",
+    "alt": "The station entrance beneath a long wall of reflective glass."
+  }
+}

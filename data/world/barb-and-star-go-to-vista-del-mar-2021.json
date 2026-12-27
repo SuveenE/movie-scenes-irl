@@ -1,0 +1,47 @@
+{
+  "id": "barb-and-star-go-to-vista-del-mar-2021",
+  "film": "Barb and Star Go to Vista Del Mar",
+  "year": 2021,
+  "imdb": "tt3797512",
+  "credits": {
+    "cinematography": [
+      "Toby Oliver"
+    ],
+    "production": [
+      "Lionsgate",
+      "Gloria Sanchez Productions",
+      "Stellie"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barb_and_Star_Go_to_Vista_Del_Mar"
+    ]
+  },
+  "place": "Hyatt Zilara Cancún",
+  "city": "Cancún",
+  "country": "Mexico",
+  "lat": 21.118957,
+  "lon": -86.756356,
+  "scene": "Poolside reading",
+  "description": "Two women in sun hats hold matching magazines at the edge of a blue pool.",
+  "analysis": "The twin hats and matching covers turn the two readers into a nearly symmetrical pair against the busy pool.",
+  "hint": "With resort permission, use a dry spot at deck level facing the hotel. Put two friends shoulder to shoulder behind open magazines with their hats against the pale building.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://moviemaps.org/movies/4jk#ngv",
+  "caution": "Guest access or permission is required. Avoid including other guests in the shot.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1zln.5mq4y8.940.jpg",
+    "source": "https://moviemaps.org/images/1zln",
+    "credit": "© Lionsgate · MovieMaps",
+    "alt": "Two women in sun hats hold matching magazines at the edge of a blue pool.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Hyatt_Zilara_Canc%C3%BAn_%285543162550%29.jpg/960px-Hyatt_Zilara_Canc%C3%BAn_%285543162550%29.jpg",
+    "credit": "Rodrigo Pizarro from Santiago, Chile · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyatt_Zilara_Canc%C3%BAn_(5543162550).jpg",
+    "alt": "The pool below the resort’s stepped tiers of white balconies."
+  }
+}

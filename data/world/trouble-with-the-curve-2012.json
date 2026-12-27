@@ -1,0 +1,47 @@
+{
+  "id": "trouble-with-the-curve-2012",
+  "film": "Trouble with the Curve",
+  "year": 2012,
+  "imdb": "tt2083383",
+  "credits": {
+    "cinematography": [
+      "Tom Stern"
+    ],
+    "production": [
+      "Malpaso Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trouble_with_the_Curve"
+    ]
+  },
+  "place": "Former Turner Field",
+  "city": "Atlanta",
+  "country": "United States",
+  "lat": 33.73558,
+  "lon": -84.389408,
+  "scene": "A smile by the ball field",
+  "description": "A smiling woman stands at the edge of a baseball field below empty blue seats.",
+  "analysis": "The horizontal strip of bright grass separates the dark jacket from the much darker rows of seats behind the smiling face.",
+  "hint": "Use an existing photo of the baseball grounds for the original layout. At a local public field, frame a friend from the waist up against a narrow band of grass and rows of seats.",
+  "angle": "different",
+  "ease": 1,
+  "source": "https://moviemaps.org/movies/j3#2ha",
+  "caution": "The stadium has been converted for football. Do not enter the field or player areas.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/3c3.1qu4ob.940.jpg",
+    "source": "https://moviemaps.org/images/3c3",
+    "credit": "© Warner Bros Pictures · MovieMaps",
+    "alt": "A smiling woman stands at the edge of a baseball field below empty blue seats.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Turner_Field_2013.jpg/960px-Turner_Field_2013.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Turner_Field_2013.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Zpb52 · Wikimedia Commons",
+    "alt": "The old baseball diamond at Turner Field viewed from behind home plate.",
+    "note": "The archival photo shows the original diamond from the stands before conversion."
+  }
+}

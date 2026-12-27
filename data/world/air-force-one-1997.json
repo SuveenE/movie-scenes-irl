@@ -1,0 +1,48 @@
+{
+  "id": "air-force-one-1997",
+  "film": "Air Force One",
+  "year": 1997,
+  "imdb": "tt0118571",
+  "credits": {
+    "cinematography": [
+      "Michael Ballhaus"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Beacon Pictures",
+      "Radiant Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Air_Force_One_(film)"
+    ]
+  },
+  "place": "The Ebell of Los Angeles, Wilshire Boulevard",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.061164,
+  "lon": -118.324808,
+  "scene": "The president’s address",
+  "description": "The speaker’s back fills the lower center with an audience and chandeliers beyond.",
+  "analysis": "The speaker’s dark silhouette divides a hall full of faces into two even blocks, putting us just behind the president’s shoulder.",
+  "hint": "During an authorized visit, place a friend with their back to the camera near the front of the room. Center a chandelier above them with the rows of seats opening out on both sides.",
+  "angle": "context",
+  "ease": 2,
+  "source": "https://moviemaps.org/movies/ox#34q",
+  "caution": "Arrange access and permission with the venue. Keep out of private events.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1eyh.cy0pht.940.jpg",
+    "source": "https://moviemaps.org/images/1eyh",
+    "credit": "© Beacon Communications Corp. · MovieMaps",
+    "alt": "The speaker’s back fills the lower center with an audience and chandeliers beyond.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Ebell_of_Los_Angeles%2C_Los_Angeles.JPG/960px-Ebell_of_Los_Angeles%2C_Los_Angeles.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Ebell_of_Los_Angeles,_Los_Angeles.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Los Angeles · Wikimedia Commons",
+    "alt": "The arched entrance and pale exterior of the Ebell seen from Wilshire Boulevard.",
+    "note": "The photo locates the building on Wilshire Boulevard. The scene takes place inside the hall."
+  }
+}

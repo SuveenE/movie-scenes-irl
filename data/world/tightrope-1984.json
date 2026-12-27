@@ -1,0 +1,50 @@
+{
+  "id": "tightrope-1984",
+  "film": "Tightrope",
+  "year": 1984,
+  "imdb": "tt0088272",
+  "credits": {
+    "cinematography": [
+      "Bruce Surtees"
+    ],
+    "production": [
+      "The Malpaso Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tightrope_(film)"
+    ]
+  },
+  "place": "Piazza d’Italia",
+  "city": "New Orleans",
+  "country": "United States",
+  "lat": 29.947778,
+  "lon": -90.066389,
+  "scene": "The fountain at night",
+  "description": "Colored light catches the curved columns and water around the dark center of the piazza.",
+  "analysis": "The arc of repeating columns and its reflection direct attention toward the much darker space in the middle.",
+  "hint": "On an open public approach, face the fountain and frame the curve of the columns around it. Expose for the brightest lights as the sky darkens.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.extstreet.com/Tightrope.html",
+  "caution": "Use the paved plaza when open. Stay out of the fountain.",
+  "cue": {
+    "time": "01:08:55",
+    "source": "https://www.extstreet.com/Tightrope.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2136483963127387364750.jpg",
+    "source": "https://www.extstreet.com/Tightrope.html",
+    "credit": "Tightrope (1984) via Ext.Street",
+    "alt": "Colored light catches the curved columns and water around the dark center of the piazza.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Piazza_D%27Italia.jpg/960px-Piazza_D%27Italia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Piazza_D%27Italia.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "TheEWDSDS · Wikimedia Commons",
+    "alt": "Daylight on the stepped fountain and curved arcade of the Piazza d’Italia."
+  }
+}

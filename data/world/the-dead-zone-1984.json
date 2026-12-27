@@ -1,0 +1,50 @@
+{
+  "id": "the-dead-zone-1984",
+  "film": "The Dead Zone",
+  "year": 1984,
+  "imdb": "tt0085407",
+  "credits": {
+    "cinematography": [
+      "Mark Irwin"
+    ],
+    "production": [
+      "Dino De Laurentiis Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Dead_Zone_(film)"
+    ]
+  },
+  "place": "Screaming Tunnel, Warner Road",
+  "city": "Niagara Falls",
+  "country": "Canada",
+  "lat": 43.14518,
+  "lon": -79.14497,
+  "scene": "The lights in the tunnel",
+  "description": "Two figures stand inside a narrow stone arch with bright light behind them.",
+  "analysis": "The repeating arches narrow to a bright opening, making the two small figures read as silhouettes before their faces become visible.",
+  "hint": "Stay outside the entrance on an open public route. Center the small patch of light at the far end and zoom until the dark stones surround it on all sides.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.extstreet.com/The_Dead_Zone.html",
+  "caution": "Stay outside the tunnel and away from tracks, water and ice. Observe all trail closures.",
+  "cue": {
+    "time": "00:43:46",
+    "source": "https://www.extstreet.com/The_Dead_Zone.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1972257769853081532373376814.jpg",
+    "source": "https://www.extstreet.com/The_Dead_Zone.html",
+    "credit": "The Dead Zone (1984) via Ext.Street",
+    "alt": "Two figures stand inside a narrow stone arch with bright light behind them.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Screaming_Tunnel-Southern_Entrance-_Niagara_Falls-Ontario-20220205.jpg/960px-Screaming_Tunnel-Southern_Entrance-_Niagara_Falls-Ontario-20220205.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Screaming_Tunnel-Southern_Entrance-_Niagara_Falls-Ontario-20220205.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Mhsheikholeslami · Wikimedia Commons",
+    "alt": "The southern entrance to the arched stone tunnel in snow."
+  }
+}

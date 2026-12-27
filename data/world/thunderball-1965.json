@@ -1,0 +1,51 @@
+{
+  "id": "thunderball-1965",
+  "film": "Thunderball",
+  "year": 1965,
+  "imdb": "tt0059800",
+  "credits": {
+    "cinematography": [
+      "Ted Moore"
+    ],
+    "production": [
+      "Eon Productions Limited"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thunderball_(film)"
+    ]
+  },
+  "place": "Château d’Anet",
+  "city": "Anet",
+  "country": "France",
+  "lat": 48.858611,
+  "lon": 1.438333,
+  "scene": "The château beyond the lawn",
+  "description": "The main house rises above the grass between two bare trees.",
+  "analysis": "A narrow strip of grass hides the foot of the house and makes the regular rows of windows seem to float above the slope.",
+  "hint": "On a permitted visit, look for a view across the lawn toward the main house. Keep the roofline nearly horizontal and let trees frame the outer edges.",
+  "angle": "different",
+  "ease": 3,
+  "source": "https://www.extstreet.com/Thunderball.html",
+  "caution": "Check opening hours and photography rules. Stay on the visitor route.",
+  "cue": {
+    "time": "00:01:46",
+    "source": "https://www.extstreet.com/Thunderball.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/66217751584888673373307.jpg",
+    "source": "https://www.extstreet.com/Thunderball.html",
+    "credit": "Thunderball (1965) via Ext.Street",
+    "alt": "The main house rises above the grass between two bare trees.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/ChateaudAnetNorthernFront.jpg/960px-ChateaudAnetNorthernFront.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ChateaudAnetNorthernFront.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "audinou · Wikimedia Commons",
+    "alt": "The steep slate roof and pale stone trim of the château seen beyond a long wall.",
+    "note": "The photo shows the northern side from beside the boundary wall."
+  }
+}

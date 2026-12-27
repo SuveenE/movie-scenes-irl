@@ -1,0 +1,44 @@
+{
+  "id": "the-limits-of-control-2009",
+  "film": "The Limits of Control",
+  "year": 2009,
+  "imdb": "tt1135092",
+  "credits": {
+    "cinematography": [
+      "Christopher Doyle"
+    ],
+    "production": [
+      "Entertainment Farm",
+      "PointBlank Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Limits_of_Control"
+    ]
+  },
+  "place": "Torres Blancas, Avenida de América",
+  "city": "Madrid",
+  "country": "Spain",
+  "lat": 40.439895,
+  "lon": -3.671889,
+  "scene": "Looking up at the tower",
+  "description": "A man seen from behind looks up at curved concrete balconies against the sky.",
+  "analysis": "The rounded roof echoes the shape of the man’s head, linking the two silhouettes despite their vast difference in size.",
+  "hint": "From the public pavement, hold the phone below a friend’s shoulders and tilt it up. Fill the left corner with their back and let the nearest circular roof rise above them.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://moviemaps.org/movies/1f0#8vw",
+  "caution": "Stay on public pavement. Avoid the entrance and keep residents out of frame.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/211o.20i54o.940.jpg",
+    "source": "https://moviemaps.org/images/211o",
+    "credit": "© PointBlank Films Inc. · MovieMaps",
+    "alt": "A man seen from behind looks up at curved concrete balconies against the sky.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://storage.googleapis.com/moviemaps/img/27bf.gayu3f.940.jpg",
+    "source": "https://moviemaps.org/images/27bf",
+    "credit": "(CC BY) Jeff Hitchcock · MovieMaps",
+    "alt": "The rounded balconies and projecting roof of Torres Blancas from street level."
+  }
+}

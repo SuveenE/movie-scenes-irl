@@ -1,0 +1,53 @@
+{
+  "id": "the-shallows-2016",
+  "film": "The Shallows",
+  "year": 2016,
+  "imdb": "tt4052882",
+  "credits": {
+    "cinematography": [
+      "Flavio Labiano"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Weimaraner Republic Pictures",
+      "Ombra Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Shallows_(film)"
+    ]
+  },
+  "place": "Ned’s Beach",
+  "city": "Lord Howe Island",
+  "country": "Australia",
+  "lat": -31.518389,
+  "lon": 159.065333,
+  "scene": "The hidden beach",
+  "description": "Palm fronds frame a strip of pale sand below turquoise water and rocky islands.",
+  "analysis": "The narrow gap between the palms gives a first glimpse of the clear water before we see the full extent of the beach.",
+  "hint": "Choose an open beach access point above the sand. Face the water, set the offshore rocks near the upper third and use nearby greenery to cover one lower corner.",
+  "angle": "different",
+  "ease": 3,
+  "source": "https://www.extstreet.com/The_Shallows.html",
+  "caution": "Stay on open paths and dry sand. Avoid fragile dune vegetation.",
+  "cue": {
+    "time": "00:05:18",
+    "source": "https://www.extstreet.com/The_Shallows.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2052297750767792838743497.jpg",
+    "source": "https://www.extstreet.com/The_Shallows.html",
+    "credit": "The Shallows (2016) via Ext.Street",
+    "alt": "Palm fronds frame a strip of pale sand below turquoise water and rocky islands.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Lord_Howe_Island_Ned%27s_Beach.jpg/960px-Lord_Howe_Island_Ned%27s_Beach.jpg",
+    "credit": "Fanny Schertzer · Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Lord_Howe_Island_Ned%27s_Beach.jpg",
+    "alt": "A grassy verge beside the beach with a headland jutting into the water.",
+    "note": "The location photo looks along the bay toward the headland. The film looks out toward the offshore rocks."
+  }
+}

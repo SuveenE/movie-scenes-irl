@@ -1,0 +1,47 @@
+{
+  "id": "fear-street-part-three-1666-2021",
+  "film": "Fear Street Part Three: 1666",
+  "year": 2021,
+  "imdb": "tt9701942",
+  "credits": {
+    "cinematography": [
+      "Caleb Heymann"
+    ],
+    "production": [
+      "Chernin Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fear_Street_Part_Three:_1666"
+    ]
+  },
+  "place": "Former North DeKalb Mall",
+  "city": "Decatur",
+  "country": "United States",
+  "lat": 33.808273,
+  "lon": -84.278043,
+  "scene": "Red light in the mall",
+  "description": "A figure crouches against a wall between two dark shoulders washed in red light.",
+  "analysis": "The red shoulders at the edges close off both exits from the frame, leaving the crouching figure caught in a strip of contrasting green.",
+  "hint": "Use the historic photo for the location. Recreate the shot indoors with a seated friend against a wall and a red lamp behind a second friend’s shoulder.",
+  "angle": "context",
+  "ease": 1,
+  "source": "https://moviemaps.org/movies/4e4#mu7",
+  "caution": "The mall has been demolished for redevelopment. Keep out of the site.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1wfz.d4kzuo.940.jpg",
+    "source": "https://moviemaps.org/images/1wfz",
+    "credit": "Fear Street Part Three: 1666 (2021) · MovieMaps",
+    "alt": "A figure crouches against a wall between two dark shoulders washed in red light.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Northdekalb2007.jpg/960px-Northdekalb2007.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Northdekalb2007.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Etittle1978 · Wikimedia Commons",
+    "alt": "The original North DeKalb Mall facade beyond an open parking lot.",
+    "note": "The photograph documents the building from outside before demolition. The frame shows a dressed interior."
+  }
+}

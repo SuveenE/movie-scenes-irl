@@ -1,0 +1,54 @@
+{
+  "id": "collateral-2004",
+  "film": "Collateral",
+  "year": 2004,
+  "imdb": "tt0369339",
+  "credits": {
+    "cinematography": [
+      "Dion Beebe",
+      "Paul Cameron"
+    ],
+    "production": [
+      "DreamWorks Pictures",
+      "Paramount Pictures",
+      "Parkes/MacDonald Productions",
+      "Edge City"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Collateral_(film)"
+    ]
+  },
+  "place": "Harbor Freeway station",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 33.9287,
+  "lon": -118.2808,
+  "scene": "An open door on the last train",
+  "description": "A bright open doorway breaks the line of windows in the side of a train at night.",
+  "analysis": "The doorway is a single bright vertical break in a band of amber windows, drawing attention to the empty space where someone might emerge.",
+  "hint": "From a permitted waiting area well behind the platform edge, line up a stopped train broadside. Center one open door and leave equal runs of windows to either side.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.extstreet.com/Collateral.html",
+  "caution": "Use passenger areas only. Keep clear of the platform edge, doors and boarding passengers.",
+  "cue": {
+    "time": "01:48:31",
+    "source": "https://www.extstreet.com/Collateral.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/53513485655271438051847.jpg",
+    "source": "https://www.extstreet.com/Collateral.html",
+    "credit": "Collateral (2004) via Ext.Street",
+    "alt": "A bright open doorway breaks the line of windows in the side of a train at night.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Harbor_Fwy_Station-11.JPG/960px-Harbor_Fwy_Station-11.JPG",
+    "credit": "METRO96 · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Harbor_Fwy_Station-11.JPG",
+    "alt": "A Metro train beside the sunlit platform at Harbor Freeway."
+  }
+}

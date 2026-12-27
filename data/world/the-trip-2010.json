@@ -1,0 +1,48 @@
+{
+  "id": "the-trip-2010",
+  "film": "The Trip",
+  "year": 2010,
+  "imdb": "tt1740047",
+  "credits": {
+    "cinematography": [
+      "Ben Smithard"
+    ],
+    "production": [
+      "Baby Cow Productions",
+      "BBC",
+      "Revolution Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Trip_(2010_film)"
+    ]
+  },
+  "place": "Malham Cove limestone pavement",
+  "city": "Malham",
+  "country": "United Kingdom",
+  "lat": 54.073052,
+  "lon": -2.158443,
+  "scene": "Above the valley",
+  "description": "Two tiny figures stand on the pale rock high above a patchwork of fields.",
+  "analysis": "The two figures barely interrupt the horizontal ledges of rock, giving the long drop into the valley a human scale.",
+  "hint": "From a dry marked route well inland, put pale limestone across the lower third. Keep two friends on a safe section of path and frame them small against the fields.",
+  "angle": "similar",
+  "ease": 2,
+  "source": "https://moviemaps.org/movies/9i#13b",
+  "caution": "Keep well away from all drops and fissures. Skip the shot in poor visibility or slippery conditions.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/150.4i7f2q.940.jpg",
+    "source": "https://moviemaps.org/images/150",
+    "credit": "© IFC Films · MovieMaps",
+    "alt": "Two tiny figures stand on the pale rock high above a patchwork of fields.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Limestone_pavement_above_Malham_Cove_-_geograph.org.uk_-_6266769.jpg/960px-Limestone_pavement_above_Malham_Cove_-_geograph.org.uk_-_6266769.jpg",
+    "credit": "David Martin · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Limestone_pavement_above_Malham_Cove_-_geograph.org.uk_-_6266769.jpg",
+    "alt": "Fissured limestone paving and a view across the green valley above Malham Cove.",
+    "note": "The photo looks out over the pavement. The film looks across it from farther away."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "the-sure-thing-1985",
+  "film": "The Sure Thing",
+  "year": 1985,
+  "imdb": "tt0090103",
+  "credits": {
+    "cinematography": [
+      "Robert Elswit"
+    ],
+    "production": [
+      "Monument Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Sure_Thing"
+    ]
+  },
+  "place": "The Culver Hotel, Culver Boulevard",
+  "city": "Culver City",
+  "country": "United States",
+  "lat": 34.02385,
+  "lon": -118.39427,
+  "scene": "Waiting at the bus station",
+  "description": "A coach stands beside an arched window with a green glow behind the glass.",
+  "analysis": "The coach hides most of the lower facade, leaving a single lit arch to explain the scale of this makeshift station.",
+  "hint": "From the public plaza, crop down to the arches at street level. Put the brightest window to the right and reserve the left half for a friend with a bag.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.extstreet.com/The_Sure_Thing.html",
+  "caution": "Use pedestrian space only and leave the hotel entrance clear.",
+  "cue": {
+    "time": "00:41:24",
+    "source": "https://www.extstreet.com/The_Sure_Thing.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/61140002623700807638666629259.jpg",
+    "source": "https://www.extstreet.com/The_Sure_Thing.html",
+    "credit": "The Sure Thing (1985) via Ext.Street",
+    "alt": "A coach stands beside an arched window with a green glow behind the glass.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Culver_by_Night_-_Seiichi_Niitsuma.jpg/960px-Culver_by_Night_-_Seiichi_Niitsuma.jpg",
+    "credit": "CulverHotel · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Culver_by_Night_-_Seiichi_Niitsuma.jpg",
+    "alt": "The illuminated corner of the Culver Hotel with arched ground-floor windows.",
+    "note": "The hotel played a bus station. The photo shows the building without the bus or film signs."
+  }
+}

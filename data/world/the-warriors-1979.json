@@ -1,0 +1,50 @@
+{
+  "id": "the-warriors-1979",
+  "film": "The Warriors",
+  "year": 1979,
+  "imdb": "tt0080120",
+  "credits": {
+    "cinematography": [
+      "Andrew Laszlo"
+    ],
+    "production": [
+      "Lawrence Gordon Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Warriors_(film)"
+    ]
+  },
+  "place": "New Utrecht Avenue station, Brooklyn",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.626086,
+  "lon": -73.997887,
+  "scene": "A run for the train",
+  "description": "The Warriors crowd into a pair of blue station doors after dark.",
+  "analysis": "The small rectangle of light over each shoulder gives the group a way out of the dark street.",
+  "hint": "Look straight at the pair of doors from the public sidewalk. Put two friends side by side facing the entrance and crop just above the windows.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.extstreet.com/The_Warriors.html",
+  "caution": "Keep the entrance clear for passengers.",
+  "cue": {
+    "time": "00:40:55",
+    "source": "https://www.extstreet.com/The_Warriors.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/63621233260683130381393601.jpg",
+    "source": "https://www.extstreet.com/The_Warriors.html",
+    "credit": "The Warriors (1979) via Ext.Street",
+    "alt": "The Warriors crowd into a pair of blue station doors after dark.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/62nd_Street-New_Utrecht_Avenue_head_house.JPG/960px-62nd_Street-New_Utrecht_Avenue_head_house.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:62nd_Street-New_Utrecht_Avenue_head_house.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Harrison Leong · Wikimedia Commons",
+    "alt": "Blue doors and tiled pillars beneath the long roof of the station entrance."
+  }
+}
