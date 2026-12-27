@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { basename, join } from 'node:path'
+import { writeWebCatalog } from './web-catalog.mjs'
 import { publicationCatalog } from './publication.mjs'
 import { applyHolds } from './holds.mjs'
 import { checkCommentary } from './editorial.mjs'
@@ -81,5 +82,6 @@ const catalog = publicationCatalog(applyHolds(joined, JSON.parse(readFileSync('d
 const distinct = key => new Set(catalog.map(key)).size
 const frames = catalog.filter(s => s.frame || s.still?.kind === 'frame').length
 const stills = catalog.filter(s => s.still?.kind === 'still').length
+writeWebCatalog(catalog, JSON.parse(readFileSync('src/catalog/featured.json', 'utf8')))
 writeFileSync('src/catalog/generated.json', JSON.stringify(catalog))
 if (!process.argv.includes('--quiet')) console.log(`${catalog.length} scenes, ${distinct(s => s.film.toLowerCase() + '|' + s.year)} films, ${distinct(s => s.country)} countries, ${catalog.filter(s => s.analysis && s.credits).length} with commentary and credits, ${frames} frames, ${stills} unconfirmed stills, ${photos.size} local photos, ${catalog.filter(s => s.placeView).length} remote views, ${catalog.filter(s => s.shot).length} scene links, ${catalog.filter(s => s.frame?.time || s.cue).length} with timings`)

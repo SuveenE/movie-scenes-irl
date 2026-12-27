@@ -9,9 +9,9 @@
   "scripts": {
     "catalog": "node tools/catalog.mjs",
     "start": "npm run catalog && expo start --web",
-    "build": "npm run catalog && expo export --platform web",
+    "build": "npm run catalog && node --env-file=tools/export.env node_modules/expo/bin/cli export --platform web",
     "typecheck": "npm run catalog && tsc --noEmit",
-    "test": "node --experimental-strip-types --test",
+    "test": "node tools/catalog.mjs --quiet && node --experimental-strip-types --test",
     "check": "npm run typecheck && npm test && npm run build",
     "rights": "node tools/catalog.mjs --quiet && node tools/report-rights.mjs",
     "check:pairs": "node tools/check-pairs.mjs",

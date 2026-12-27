@@ -1,4 +1,5 @@
 import '@expo/metro-runtime'
+import 'expo'
 import { createRoot } from 'react-dom/client'
 import App from './src/App'
 
