@@ -1,0 +1,47 @@
+{
+  "id": "the-war-of-the-worlds-1953",
+  "film": "The War of the Worlds",
+  "year": 1953,
+  "imdb": "tt0046534",
+  "credits": {
+    "cinematography": [
+      "George Barnes"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1113303",
+      "https://en.wikipedia.org/wiki/The_War_of_the_Worlds_(1953_film)"
+    ]
+  },
+  "place": "Church at 175 North Lake Avenue",
+  "city": "Pasadena",
+  "country": "United States",
+  "lat": 34.149112,
+  "lon": -118.132455,
+  "scene": "The tower against the sky",
+  "description": "A narrow church tower rises above the crowd beside a fiery sky.",
+  "analysis": "The vertical tower interrupts the streaks of color across the sky.",
+  "hint": "Look down the sidewalk and place the tower just right of center. Try sunset and let foreground figures fall into silhouette.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/waroftheworlds",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1598491793303-96XUWYILWYCQNWGEQ6H6/018.jpg",
+    "source": "https://www.set-jetter.com/ontheset/waroftheworlds",
+    "screenRatio": 1.292,
+    "kind": "frame",
+    "alt": "A narrow church tower rises above the crowd beside a fiery sky.",
+    "credit": "The War of the Worlds (1953) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1598491793303-96XUWYILWYCQNWGEQ6H6/018.jpg",
+    "source": "https://www.set-jetter.com/ontheset/waroftheworlds",
+    "screenRatio": 1.292,
+    "alt": "A tower framed by trees and palms along North Lake Avenue.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

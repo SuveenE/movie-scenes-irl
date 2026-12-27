@@ -1,0 +1,50 @@
+{
+  "id": "cant-buy-me-love-1987",
+  "film": "Can't Buy Me Love",
+  "year": 1987,
+  "imdb": "tt0092718",
+  "credits": {
+    "cinematography": [
+      "Peter Lyons Collister"
+    ],
+    "production": [
+      "Touchstone Pictures",
+      "Silver Screen Partners III",
+      "Apollo Pictures",
+      "The Mount Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Can't_Buy_Me_Love_(film)"
+    ]
+  },
+  "place": "Former Scoops site, 2910 East Speedway Boulevard",
+  "city": "Tucson",
+  "country": "United States",
+  "lat": 32.235959,
+  "lon": -110.929393,
+  "scene": "A night at Scoops",
+  "description": "Neon shines above an ice cream shop surrounded by parked cars.",
+  "analysis": "The glow of the shop draws the parked cars together against a black sky.",
+  "hint": "Look across from a pedestrian area at twilight. Include both the front and side of the low building and keep the sign above the roof.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/cantbuymelove",
+  "caution": "The restaurant and signs have changed.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1597381935408-22YBG3KY3GU1BGPEUZSM/006.jpg",
+    "source": "https://www.set-jetter.com/ontheset/cantbuymelove",
+    "screenRatio": 2.0,
+    "kind": "frame",
+    "alt": "Neon shines above an ice cream shop surrounded by parked cars.",
+    "credit": "Can't Buy Me Love (1987) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1597381935408-22YBG3KY3GU1BGPEUZSM/006.jpg",
+    "source": "https://www.set-jetter.com/ontheset/cantbuymelove",
+    "screenRatio": 2.0,
+    "alt": "A low fast-food restaurant with striped awnings on the same site.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

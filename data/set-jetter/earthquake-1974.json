@@ -1,0 +1,47 @@
+{
+  "id": "earthquake-1974",
+  "film": "Earthquake",
+  "year": 1974,
+  "imdb": "tt0071455",
+  "credits": {
+    "cinematography": [
+      "Philip H. Lathrop"
+    ],
+    "production": [
+      "The Filmakers Group"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Earthquake_(1974_film)"
+    ]
+  },
+  "place": "Mulholland Dam, Hollywood Reservoir",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.11806,
+  "lon": -118.33111,
+  "scene": "The reservoir wall",
+  "description": "A view from above follows the dam across the hillside with the city behind.",
+  "analysis": "The long curve separates the smooth reservoir from the dense texture of the city.",
+  "hint": "From an open trail across the reservoir, keep the dam level through the lower half. Use zoom to reduce the amount of foreground water.",
+  "angle": "different",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/earthquake",
+  "caution": "Use the visitor trail for a lower view. Respect closures and fences.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1719024875714-8RJXAR1PADZ6TITLJN3S/Earthquake+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/earthquake",
+    "screenRatio": 2.2051,
+    "kind": "frame",
+    "alt": "A view from above follows the dam across the hillside with the city behind.",
+    "credit": "Earthquake (1974) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1719024875714-8RJXAR1PADZ6TITLJN3S/Earthquake+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/earthquake",
+    "screenRatio": 2.2051,
+    "alt": "The pale dam seen across the water of Hollywood Reservoir.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

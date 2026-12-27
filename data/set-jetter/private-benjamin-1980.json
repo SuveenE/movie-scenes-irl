@@ -1,0 +1,48 @@
+{
+  "id": "private-benjamin-1980",
+  "film": "Private Benjamin",
+  "year": 1980,
+  "imdb": "tt0081375",
+  "credits": {
+    "cinematography": [
+      "David M. Walsh"
+    ],
+    "production": [
+      "Warner Bros. Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q83649",
+      "https://en.wikipedia.org/wiki/Private_Benjamin_(1980_film)"
+    ]
+  },
+  "place": "Fort MacArthur, 3601 South Gaffey Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 33.711331,
+  "lon": -118.292914,
+  "scene": "The bus arrives",
+  "description": "A coach pulls in beside a long pale barracks building.",
+  "analysis": "The bus cuts across the line of identical windows, hiding most of the low building.",
+  "hint": "From a permitted visitor area align the roof with the top third and leave space for the coach at left.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/privatebenjamin",
+  "caution": "Check public access and stay outside restricted areas.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1728533148409-QI5TG7ZB2G71NEGY46ZO/Private+Benjamin+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/privatebenjamin",
+    "screenRatio": 1.3333,
+    "kind": "frame",
+    "alt": "A coach pulls in beside a long pale barracks building.",
+    "credit": "Private Benjamin (1980) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1728533148409-QI5TG7ZB2G71NEGY46ZO/Private+Benjamin+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/privatebenjamin",
+    "screenRatio": 1.3333,
+    "alt": "A low building with a red roof beyond a grassy strip.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

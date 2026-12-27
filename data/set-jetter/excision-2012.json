@@ -1,0 +1,46 @@
+{
+  "id": "excision-2012",
+  "film": "Excision",
+  "year": 2012,
+  "imdb": "tt1984153",
+  "credits": {
+    "cinematography": [
+      "Itay Gross"
+    ],
+    "production": [
+      "BXR Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Excision_(film)"
+    ]
+  },
+  "place": "Church at 1015 California Avenue",
+  "city": "Santa Monica",
+  "country": "United States",
+  "lat": 34.025443,
+  "lon": -118.493873,
+  "scene": "The cross above the arch",
+  "description": "The camera tilts toward a cross above a broad arch with a tower at the right.",
+  "analysis": "The curve of the arch leads up to a single point against the sky.",
+  "hint": "Stand in front of the facade and look up with the cross centered. Leave the top of the side tower in the right corner.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/excision",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1639171853168-YLWJDBIPQVBP32GC24XV/Excision+%283%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/excision",
+    "screenRatio": 2.4,
+    "kind": "frame",
+    "alt": "The camera tilts toward a cross above a broad arch with a tower at the right.",
+    "credit": "Excision (2012) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1639171853168-YLWJDBIPQVBP32GC24XV/Excision+%283%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/excision",
+    "screenRatio": 2.4,
+    "alt": "White molding surrounds the arch beneath the gable.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

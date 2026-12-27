@@ -1,0 +1,47 @@
+{
+  "id": "night-of-the-comet-1984",
+  "film": "Night of the Comet",
+  "year": 1984,
+  "imdb": "tt0087799",
+  "credits": {
+    "cinematography": [
+      "Arthur Albert"
+    ],
+    "production": [
+      "Thomas Coleman and Michael Rosenblatt Productions",
+      "Film Development Fund"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Night_of_the_Comet"
+    ]
+  },
+  "place": "El Rey Theatre, 5515 Wilshire Boulevard",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.062447,
+  "lon": -118.349576,
+  "scene": "Midnight show",
+  "description": "The neon theater blade rises above the midnight show marquee.",
+  "analysis": "Cropping out the doors leaves only neon lettering and black sky.",
+  "hint": "Look up from the sidewalk after dark. Move along the frontage until the vertical sign rises behind the marquee.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/nightofthecomet",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1637126840025-PR45JKW3X8QI9FKM6ZL8/Night+of+the+Comet+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/nightofthecomet",
+    "screenRatio": 1.8462,
+    "kind": "frame",
+    "alt": "The neon theater blade rises above the midnight show marquee.",
+    "credit": "Night of the Comet (1984) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1637126840025-PR45JKW3X8QI9FKM6ZL8/Night+of+the+Comet+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/nightofthecomet",
+    "screenRatio": 1.8462,
+    "alt": "Daylight view of the vertical sign and canopy from the side.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

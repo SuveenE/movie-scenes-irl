@@ -1,0 +1,48 @@
+{
+  "id": "burnt-offerings-1976",
+  "film": "Burnt Offerings",
+  "year": 1976,
+  "imdb": "tt0074258",
+  "credits": {
+    "cinematography": [
+      "Jacques R. Marquette"
+    ],
+    "production": [
+      "Dan Curtis Productions",
+      "Produzioni Europee Associati"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnt_Offerings_(film)"
+    ]
+  },
+  "place": "Dunsmuir Hellman Historic Estate",
+  "city": "Oakland",
+  "country": "United States",
+  "lat": 37.74278,
+  "lon": -122.14111,
+  "scene": "The house beyond the lawn",
+  "description": "A white mansion appears at the far edge of an expanse of grass.",
+  "analysis": "The broad strip of empty ground isolates the bright house from the viewer.",
+  "hint": "Use an open visitor path across the lawn. Place the house slightly right of center and keep a generous band of trees behind it.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/burntofferings",
+  "caution": "Check public opening dates.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1678067101046-YPZXJHRJ9V6IXA1N0A8F/Burnt+Offerings+%282%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/burntofferings",
+    "screenRatio": 1.8561,
+    "kind": "frame",
+    "alt": "A white mansion appears at the far edge of an expanse of grass.",
+    "credit": "Burnt Offerings (1976) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1678067101046-YPZXJHRJ9V6IXA1N0A8F/Burnt+Offerings+%282%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/burntofferings",
+    "screenRatio": 1.8561,
+    "alt": "Dunsmuir House in a clearing surrounded by tall trees.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "revenge-of-the-nerds-1984",
+  "film": "Revenge of the Nerds",
+  "year": 1984,
+  "imdb": "tt0088000",
+  "credits": {
+    "cinematography": [
+      "King Baggot"
+    ],
+    "production": [
+      "20th Century-Fox",
+      "Interscope Communications"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Revenge_of_the_Nerds"
+    ]
+  },
+  "place": "Cochise Hall, University of Arizona",
+  "city": "Tucson",
+  "country": "United States",
+  "lat": 32.23053,
+  "lon": -110.952968,
+  "scene": "Moving in",
+  "description": "Students carry boxes in front of a tall colonnade on move-in day.",
+  "analysis": "The columns dwarf the uneven stack of boxes at the bottom of the steps.",
+  "hint": "Use an open campus path. Center the doorway between the two inner columns and keep a friend with a box low in the frame.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/revengeofthenerds",
+  "caution": "Respect campus rules and the privacy of residents. Photograph only the exterior.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1596993708765-OH9NATL4GNHTQ155JXOZ/004.jpg",
+    "source": "https://www.set-jetter.com/ontheset/revengeofthenerds",
+    "screenRatio": 1.769,
+    "kind": "frame",
+    "alt": "Students carry boxes in front of a tall colonnade on move-in day.",
+    "credit": "Revenge of the Nerds (1984) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1596993708765-OH9NATL4GNHTQ155JXOZ/004.jpg",
+    "source": "https://www.set-jetter.com/ontheset/revengeofthenerds",
+    "screenRatio": 1.769,
+    "alt": "Four white columns and the brick entrance at Cochise Hall.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

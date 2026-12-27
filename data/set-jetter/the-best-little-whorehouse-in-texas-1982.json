@@ -1,0 +1,48 @@
+{
+  "id": "the-best-little-whorehouse-in-texas-1982",
+  "film": "The Best Little Whorehouse in Texas",
+  "year": 1982,
+  "imdb": "tt0083642",
+  "credits": {
+    "cinematography": [
+      "William A. Fraker"
+    ],
+    "production": [
+      "Miller-Milkis-Boyett Productions",
+      "RKO Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Best_Little_Whorehouse_in_Texas_(film)"
+    ]
+  },
+  "place": "Texas State Capitol rotunda",
+  "city": "Austin",
+  "country": "United States",
+  "lat": 30.27472,
+  "lon": -97.74056,
+  "scene": "The curved gallery",
+  "description": "A man gestures from a curved gallery with portraits above him.",
+  "analysis": "The bend in the railing makes a shallow arc beneath the row of rectangular portraits.",
+  "hint": "From an open floor below, frame three portraits and the curved railing. Put a friend near the middle portrait if allowed.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/bestlittlewhorehouseintexas",
+  "caution": "Follow visitor rules and stay behind railings.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1595218959984-92XSW3H39UX9R5RJ5IIR/007.jpg",
+    "source": "https://www.set-jetter.com/ontheset/bestlittlewhorehouseintexas",
+    "screenRatio": 2.352,
+    "kind": "frame",
+    "alt": "A man gestures from a curved gallery with portraits above him.",
+    "credit": "The Best Little Whorehouse in Texas (1982) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1595218959984-92XSW3H39UX9R5RJ5IIR/007.jpg",
+    "source": "https://www.set-jetter.com/ontheset/bestlittlewhorehouseintexas",
+    "screenRatio": 2.352,
+    "alt": "Portraits and the railing around the Capitol rotunda.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

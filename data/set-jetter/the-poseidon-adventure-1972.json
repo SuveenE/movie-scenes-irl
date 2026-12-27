@@ -1,0 +1,47 @@
+{
+  "id": "the-poseidon-adventure-1972",
+  "film": "The Poseidon Adventure",
+  "year": 1972,
+  "imdb": "tt0069113",
+  "credits": {
+    "cinematography": [
+      "Harold E. Stine"
+    ],
+    "production": [
+      "Kent Productions, Ltd."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Poseidon_Adventure_(1972_film)"
+    ]
+  },
+  "place": "RMS Queen Mary",
+  "city": "Long Beach",
+  "country": "United States",
+  "lat": 33.75314,
+  "lon": -118.195263,
+  "scene": "An audience on deck",
+  "description": "Rows of seated passengers face a speaker on the ship’s deck.",
+  "analysis": "The bright stairway lifts the speaker above the rows of heads and shoulders.",
+  "hint": "On an authorized deck visit, put the short flight of steps just right of center and frame a friend at its foot from seated height.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/poseidonadventure",
+  "caution": "Check tour access before boarding.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1764437007554-BA5T3MJ6AGGES1Y43IM5/Poseidon+Adventure+%2813%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/poseidonadventure",
+    "screenRatio": 2.3684,
+    "kind": "frame",
+    "alt": "Rows of seated passengers face a speaker on the ship’s deck.",
+    "credit": "The Poseidon Adventure (1972) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1764437007554-BA5T3MJ6AGGES1Y43IM5/Poseidon+Adventure+%2813%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/poseidonadventure",
+    "screenRatio": 2.3684,
+    "alt": "An empty deck and a short stair rising between white bulkheads.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

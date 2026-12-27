@@ -1,0 +1,48 @@
+{
+  "id": "paranormal-activity-the-marked-ones-2014",
+  "film": "Paranormal Activity: The Marked Ones",
+  "year": 2014,
+  "imdb": "tt2473682",
+  "credits": {
+    "cinematography": [
+      "Gonzalo Amat"
+    ],
+    "production": [
+      "Blumhouse Productions",
+      "Solana Films",
+      "Room 101, Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paranormal_Activity:_The_Marked_Ones"
+    ]
+  },
+  "place": "Auto shop, 4863 West Adams Boulevard",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.032594,
+  "lon": -118.346271,
+  "scene": "Across from the garage",
+  "description": "A dark pole cuts across a distant blue garage with a bright yellow sign.",
+  "analysis": "The bright sign holds the eye even behind a dark vertical obstruction.",
+  "hint": "From the far sidewalk, shift until a pole overlaps the right side of the shop. Keep a strip of road along the bottom.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/paranormalactivitythemarkedones",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1640757255441-HQ64I2DUANH8778TH0QX/Paranormal+Activity+The+Marked+Ones+%2812%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/paranormalactivitythemarkedones",
+    "screenRatio": 1.7778,
+    "kind": "frame",
+    "alt": "A dark pole cuts across a distant blue garage with a bright yellow sign.",
+    "credit": "Paranormal Activity: The Marked Ones (2014) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1640757255441-HQ64I2DUANH8778TH0QX/Paranormal+Activity+The+Marked+Ones+%2812%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/paranormalactivitythemarkedones",
+    "screenRatio": 1.7778,
+    "alt": "Blue garage doors and a yellow sign across West Adams.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

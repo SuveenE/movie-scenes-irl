@@ -1,0 +1,51 @@
+{
+  "id": "the-forever-purge-2021",
+  "film": "The Forever Purge",
+  "year": 2021,
+  "imdb": "tt10327252",
+  "credits": {
+    "cinematography": [
+      "Luis Sansans"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Perfect World Pictures",
+      "Blumhouse Productions",
+      "Platinum Dunes",
+      "Man in a Tree Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Forever_Purge"
+    ]
+  },
+  "place": "American Legion Post 112, 1400 South Vineyard Avenue",
+  "city": "Ontario",
+  "country": "United States",
+  "lat": 34.048486,
+  "lon": -117.610983,
+  "scene": "Light at the door",
+  "description": "Two figures flank a door in the dark hall as a light sweeps the wall.",
+  "analysis": "The small pool of light at the bottom draws attention to the empty space between silhouettes.",
+  "hint": "With permission, center the door and place friends on opposite sides. Aim a light toward the floor between them.",
+  "angle": "similar",
+  "ease": 2,
+  "source": "https://www.set-jetter.com/ontheset/foreverpurge",
+  "caution": "Interior access requires permission.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1719980216932-0QN9YLH7NZ11XVCOBPKJ/Forever+Purge+%2850%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/foreverpurge",
+    "screenRatio": 1.8426,
+    "kind": "frame",
+    "alt": "Two figures flank a door in the dark hall as a light sweeps the wall.",
+    "credit": "The Forever Purge (2021) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1719980216932-0QN9YLH7NZ11XVCOBPKJ/Forever+Purge+%2850%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/foreverpurge",
+    "screenRatio": 1.8426,
+    "alt": "A plain pale door beside a small wall fixture.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

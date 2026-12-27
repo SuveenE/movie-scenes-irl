@@ -1,0 +1,46 @@
+{
+  "id": "leprechaun-2-1994",
+  "film": "Leprechaun 2",
+  "year": 1994,
+  "imdb": "tt0110329",
+  "credits": {
+    "cinematography": [
+      "Jane Castle"
+    ],
+    "production": [
+      "Planet Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leprechaun_2"
+    ]
+  },
+  "place": "Former theater, 1313 Third Street Promenade",
+  "city": "Santa Monica",
+  "country": "United States",
+  "lat": 34.016837,
+  "lon": -118.49738,
+  "scene": "An evening on the promenade",
+  "description": "Pedestrians pass glowing storefronts beneath strings of lights.",
+  "analysis": "The lights draw a line into the distance above the moving crowd.",
+  "hint": "Aim along the shopfronts at dusk. Put friends walking away in the center and keep a band of small lights overhead.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/leprechaun2",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1521267054647-NXO75NGZ5LNB3MX26UI2/Lep2+096.jpg",
+    "source": "https://www.set-jetter.com/ontheset/leprechaun2",
+    "screenRatio": 1.78,
+    "kind": "frame",
+    "alt": "Pedestrians pass glowing storefronts beneath strings of lights.",
+    "credit": "Leprechaun 2 (1994) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1521267054647-NXO75NGZ5LNB3MX26UI2/Lep2+096.jpg",
+    "source": "https://www.set-jetter.com/ontheset/leprechaun2",
+    "screenRatio": 1.78,
+    "alt": "Shops and trees along Third Street Promenade in daylight.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

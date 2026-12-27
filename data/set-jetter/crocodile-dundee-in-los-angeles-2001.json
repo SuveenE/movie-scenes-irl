@@ -1,0 +1,47 @@
+{
+  "id": "crocodile-dundee-in-los-angeles-2001",
+  "film": "Crocodile Dundee in Los Angeles",
+  "year": 2001,
+  "imdb": "tt0231402",
+  "credits": {
+    "cinematography": [
+      "David Burr"
+    ],
+    "production": [
+      "Silver Lion Films",
+      "Bangalow Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crocodile_Dundee_in_Los_Angeles"
+    ]
+  },
+  "place": "Boardner’s, 1652 North Cherokee Avenue",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.100688,
+  "lon": -118.33496,
+  "scene": "Under the neon",
+  "description": "Two figures stand below a vertical neon sign between arched windows.",
+  "analysis": "The narrow sign breaks the symmetry of the two dark arches.",
+  "hint": "Stand on the opposite sidewalk, crop just above the arches and let a strip of the neighboring shop appear at right.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/crocodiledundeeinla",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1688848802878-DRE1TMTB7LS5S289YEQP/Crocodile+Dundee+in+Los+Angeles+%2853%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/crocodiledundeeinla",
+    "screenRatio": 1.7771,
+    "kind": "frame",
+    "alt": "Two figures stand below a vertical neon sign between arched windows.",
+    "credit": "Crocodile Dundee in Los Angeles (2001) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1688848802878-DRE1TMTB7LS5S289YEQP/Crocodile+Dundee+in+Los+Angeles+%2853%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/crocodiledundeeinla",
+    "screenRatio": 1.7771,
+    "alt": "The arched facade and entrance of Boardner’s in daylight.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "waitress-2007",
+  "film": "Waitress",
+  "year": 2007,
+  "imdb": "tt0473308",
+  "credits": {
+    "cinematography": [
+      "Matthew Irving"
+    ],
+    "production": [
+      "Night & Day Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Waitress_(2007_film)"
+    ]
+  },
+  "place": "Halfway House Cafe, 15564 Sierra Highway",
+  "city": "Santa Clarita",
+  "country": "United States",
+  "lat": 34.465535,
+  "lon": -118.406103,
+  "scene": "A newspaper at the diner",
+  "description": "A man reads in a booth as a waitress approaches from the bright windows.",
+  "analysis": "Backlight outlines the waitress while the reader sits in the warm shadow of the booth.",
+  "hint": "Ask for permission and use a booth. Seat a friend on the left with an open paper and leave the aisle clear on the right.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/waitress",
+  "caution": "Ask before photographing anyone.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1590373610579-BLJOXMDOLFZ7MRAJF8VQ/image-asset.jpeg",
+    "source": "https://www.set-jetter.com/ontheset/waitress",
+    "screenRatio": 1.826,
+    "kind": "frame",
+    "alt": "A man reads in a booth as a waitress approaches from the bright windows.",
+    "credit": "Waitress (2007) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1590373610579-BLJOXMDOLFZ7MRAJF8VQ/image-asset.jpeg",
+    "source": "https://www.set-jetter.com/ontheset/waitress",
+    "screenRatio": 1.826,
+    "alt": "The booths and windows of the cafe with a seated visitor.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

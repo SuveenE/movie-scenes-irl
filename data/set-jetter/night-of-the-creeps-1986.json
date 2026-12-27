@@ -1,0 +1,47 @@
+{
+  "id": "night-of-the-creeps-1986",
+  "film": "Night of the Creeps",
+  "year": 1986,
+  "imdb": "tt0091630",
+  "credits": {
+    "production": [
+      "Delphi V Productions"
+    ],
+    "cinematography": [
+      "Robert C. New"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Night_of_the_Creeps",
+      "https://www.fast-rewind.com/nightofthecreeps.htm"
+    ]
+  },
+  "place": "14530 Sylvan Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.184596,
+  "lon": -118.449602,
+  "scene": "A passing patrol",
+  "description": "A patrol passes a row of arches in the dark.",
+  "analysis": "The pale plaster outlines the dark entrance and makes it visible even in deep shadow.",
+  "hint": "Stay on the public sidewalk and put the first arch just right of center. Include the tree on the left.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/nightofthecreeps",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1629649169542-HRMRDQZ4UXO0FD4H45QH/Night+of+the+Creeps+alley+%288%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/nightofthecreeps",
+    "screenRatio": 1.82,
+    "kind": "frame",
+    "alt": "A patrol passes a row of arches in the dark.",
+    "credit": "Night of the Creeps (1986) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1629649169542-HRMRDQZ4UXO0FD4H45QH/Night+of+the+Creeps+alley+%288%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/nightofthecreeps",
+    "screenRatio": 1.82,
+    "alt": "Two arched windows over steps and an iron fence.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

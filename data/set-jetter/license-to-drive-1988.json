@@ -1,0 +1,47 @@
+{
+  "id": "license-to-drive-1988",
+  "film": "License to Drive",
+  "year": 1988,
+  "imdb": "tt0095519",
+  "credits": {
+    "cinematography": [
+      "Bruce Surtees"
+    ],
+    "production": [
+      "Davis Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/License_to_Drive"
+    ]
+  },
+  "place": "El Rey Theatre, 5515 Wilshire Boulevard",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.062447,
+  "lon": -118.349576,
+  "scene": "Theater crowds",
+  "description": "People spill out onto the pavement beneath a glowing red theater name.",
+  "analysis": "The lit canopy runs across the frame like a ceiling over the crowd.",
+  "hint": "Use a public viewpoint across Wilshire after sunset. Center the marquee and leave the bottom third for pedestrians.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/licensetodrive",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1593909790420-JIQ60DH3MDQU0RL2VM46/011.jpg",
+    "source": "https://www.set-jetter.com/ontheset/licensetodrive",
+    "screenRatio": 1.776,
+    "kind": "frame",
+    "alt": "People spill out onto the pavement beneath a glowing red theater name.",
+    "credit": "License to Drive (1988) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1593909790420-JIQ60DH3MDQU0RL2VM46/011.jpg",
+    "source": "https://www.set-jetter.com/ontheset/licensetodrive",
+    "screenRatio": 1.776,
+    "alt": "A projecting marquee seen from a low angle.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  },
+  "reference": "https://www.theelrey.com/"
+}

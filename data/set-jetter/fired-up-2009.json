@@ -1,0 +1,49 @@
+{
+  "id": "fired-up-2009",
+  "film": "Fired Up!",
+  "year": 2009,
+  "imdb": "tt1083456",
+  "credits": {
+    "cinematography": [
+      "Thomas E. Ackerman"
+    ],
+    "production": [
+      "Moving Pictures",
+      "Gross Entertainment",
+      "Weinstock Productions",
+      "Stage 6 Films (uncredited)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fired_Up!"
+    ]
+  },
+  "place": "Meridian Iron Works Museum, 913 Meridian Avenue",
+  "city": "South Pasadena",
+  "country": "United States",
+  "lat": 34.115638,
+  "lon": -118.15719,
+  "scene": "Two friends at the stop",
+  "description": "Two friends stand shoulder to shoulder with part of a museum sign behind them.",
+  "analysis": "The pale sign peeks out above one shoulder, tying the close shot to the street.",
+  "hint": "Keep the museum to the right and the open sidewalk on the left. Frame two friends from the chest up facing the camera.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/firedup",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1774740485626-5BC9WY7PNBMWOFAKHMUW/Fired+Up%21+%2839%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/firedup",
+    "screenRatio": 2.3925,
+    "kind": "frame",
+    "alt": "Two friends stand shoulder to shoulder with part of a museum sign behind them.",
+    "credit": "Fired Up! (2009) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1774740485626-5BC9WY7PNBMWOFAKHMUW/Fired+Up%21+%2839%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/firedup",
+    "screenRatio": 2.3925,
+    "alt": "A red museum wall beside a tree-lined sidewalk.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

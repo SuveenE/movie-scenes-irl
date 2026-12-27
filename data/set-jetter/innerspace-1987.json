@@ -1,0 +1,46 @@
+{
+  "id": "innerspace-1987",
+  "film": "Innerspace",
+  "year": 1987,
+  "imdb": "tt0093260",
+  "credits": {
+    "cinematography": [
+      "Andrew Laszlo"
+    ],
+    "production": [
+      "Amblin Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Innerspace"
+    ]
+  },
+  "place": "Former supermarket, 14845 Ventura Boulevard",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.152299,
+  "lon": -118.456697,
+  "scene": "Carts in the parking lot",
+  "description": "Two people push a line of shopping carts across a wide stretch of pavement.",
+  "analysis": "The line of carts points across the open lane toward the line of parked cars.",
+  "hint": "Keep to the pedestrian edge. Face the pale building with a row of parked cars on the right and place a friend on the left.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/innerspace",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1593485532627-ISVYZPSOO3ZDDW0MAOAG/036.jpg",
+    "source": "https://www.set-jetter.com/ontheset/innerspace",
+    "screenRatio": 1.7921,
+    "kind": "frame",
+    "alt": "Two people push a line of shopping carts across a wide stretch of pavement.",
+    "credit": "Innerspace (1987) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1593485532627-ISVYZPSOO3ZDDW0MAOAG/036.jpg",
+    "source": "https://www.set-jetter.com/ontheset/innerspace",
+    "screenRatio": 1.7921,
+    "alt": "Cars line the lot near a tall pale building and trees.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

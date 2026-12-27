@@ -1,0 +1,47 @@
+{
+  "id": "psycho-1998",
+  "film": "Psycho",
+  "year": 1998,
+  "imdb": "tt0155975",
+  "credits": {
+    "cinematography": [
+      "Christopher Doyle"
+    ],
+    "production": [
+      "Imagine Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Psycho_(1998_film)"
+    ]
+  },
+  "place": "Former hardware store, 10577 West Pico Boulevard",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.043888,
+  "lon": -118.421374,
+  "scene": "Inside the shop",
+  "description": "American flags stand above the merchandise inside the hardware store.",
+  "analysis": "The row of small flags makes a strong vertical accent amid the clutter of the counter.",
+  "hint": "Only with permission, face the entrance from inside. Let nearby shelves fill the left edge with a bright opening beyond.",
+  "angle": "context",
+  "ease": 2,
+  "source": "https://www.set-jetter.com/ontheset/psycho1998",
+  "caution": "The interior has changed. Check access with the current occupant.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1607053893566-9J7A23P51339G5VWLPH5/045.jpg",
+    "source": "https://www.set-jetter.com/ontheset/psycho1998",
+    "screenRatio": 1.865,
+    "kind": "frame",
+    "alt": "American flags stand above the merchandise inside the hardware store.",
+    "credit": "Psycho (1998) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1607053893566-9J7A23P51339G5VWLPH5/045.jpg",
+    "source": "https://www.set-jetter.com/ontheset/psycho1998",
+    "screenRatio": 1.865,
+    "alt": "A round opening around the entrance in a later interior.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

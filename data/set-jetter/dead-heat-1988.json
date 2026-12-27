@@ -1,0 +1,46 @@
+{
+  "id": "dead-heat-1988",
+  "film": "Dead Heat",
+  "year": 1988,
+  "imdb": "tt0094961",
+  "credits": {
+    "cinematography": [
+      "Robert Yeoman"
+    ],
+    "production": [
+      "Helpern/Meltzer"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dead_Heat_(1988_film)"
+    ]
+  },
+  "place": "Storefront at 8471 Melrose Place",
+  "city": "West Hollywood",
+  "country": "United States",
+  "lat": 34.083658,
+  "lon": -118.375628,
+  "scene": "A car at the jeweler’s",
+  "description": "A light car stands directly in front of a pale jewelry shop between two other storefronts.",
+  "analysis": "The parked car acts as a low horizontal line across the three narrow shopfronts.",
+  "hint": "From the opposite sidewalk face the central storefront squarely and include just one doorway on either side.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/deadheat",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1704835085322-KYGAH38A7U330CIUQDEQ/Dead+Heat+%286%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/deadheat",
+    "screenRatio": 1.8558,
+    "kind": "frame",
+    "alt": "A light car stands directly in front of a pale jewelry shop between two other storefronts.",
+    "credit": "Dead Heat (1988) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1704835085322-KYGAH38A7U330CIUQDEQ/Dead+Heat+%286%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/deadheat",
+    "screenRatio": 1.8558,
+    "alt": "A blue pickup occupies the curb in front of a pink shop.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "urban-legend-1998",
+  "film": "Urban Legend",
+  "year": 1998,
+  "imdb": "tt0146336",
+  "credits": {
+    "cinematography": [
+      "James Chressanthis"
+    ],
+    "production": [
+      "Original Film",
+      "Phoenix Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Urban_Legend_(film)"
+    ]
+  },
+  "place": "Humber Lakeshore, Building G, 3155 Lake Shore Boulevard West",
+  "city": "Toronto",
+  "country": "Canada",
+  "lat": 43.59778,
+  "lon": -79.51583,
+  "scene": "Beyond the entrance arch",
+  "description": "A dark arch opens toward a lamp-lit path on campus.",
+  "analysis": "The black curve of the arch makes the little lights beyond it look especially bright.",
+  "hint": "From an open path put the arch on the left and angle toward the lamps beyond it. Expose for the light at the far end.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/urbanlegend",
+  "caution": "The pin marks the campus grounds. Check visitor access.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1538195613971-NU1YCEKV5HAM4IZNRPW2/Urban+Legend+005.jpg",
+    "source": "https://www.set-jetter.com/ontheset/urbanlegend",
+    "screenRatio": 2.438,
+    "kind": "frame",
+    "alt": "A dark arch opens toward a lamp-lit path on campus.",
+    "credit": "Urban Legend (1998) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1538195613971-NU1YCEKV5HAM4IZNRPW2/Urban+Legend+005.jpg",
+    "source": "https://www.set-jetter.com/ontheset/urbanlegend",
+    "screenRatio": 2.438,
+    "alt": "The arched passage in the red brick building at Humber Lakeshore.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

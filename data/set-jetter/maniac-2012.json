@@ -1,0 +1,51 @@
+{
+  "id": "maniac-2012",
+  "film": "Maniac",
+  "year": 2012,
+  "imdb": "tt2103217",
+  "credits": {
+    "cinematography": [
+      "Maxime Alexandre"
+    ],
+    "production": [
+      "Canal+",
+      "Ciné+",
+      "La Petite Reine",
+      "Studio 37",
+      "Blue Underground"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maniac_(2012_film)"
+    ]
+  },
+  "place": "Shopfront at 107 West 11th Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.039724,
+  "lon": -118.259016,
+  "scene": "The shutter chain",
+  "description": "A close view looks up at the chain and wheel above a shop shutter.",
+  "analysis": "The diagonal edge of the shutter leads directly to the small wheel.",
+  "hint": "From the sidewalk, look up along the shutter. Use zoom to place the wheel high on the right with the chain hanging vertically.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/maniac",
+  "caution": "Keep clear of the mechanism and entrance.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1622001373924-MZJYTV0JVY2OIMDCUO9I/Maniac+%2830%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/maniac",
+    "screenRatio": 2.4096,
+    "kind": "frame",
+    "alt": "A close view looks up at the chain and wheel above a shop shutter.",
+    "credit": "Maniac (2012) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1622001373924-MZJYTV0JVY2OIMDCUO9I/Maniac+%2830%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/maniac",
+    "screenRatio": 2.4096,
+    "alt": "A pulley beside a pale metal rolling door.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

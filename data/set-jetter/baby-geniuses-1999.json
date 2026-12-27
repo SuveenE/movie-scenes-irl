@@ -1,0 +1,48 @@
+{
+  "id": "baby-geniuses-1999",
+  "film": "Baby Geniuses",
+  "year": 1999,
+  "imdb": "tt0118665",
+  "credits": {
+    "cinematography": [
+      "Stephen M. Katz"
+    ],
+    "production": [
+      "TriStar Pictures",
+      "Crystal Sky Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baby_Geniuses"
+    ]
+  },
+  "place": "Sony Pictures Plaza",
+  "city": "Culver City",
+  "country": "United States",
+  "lat": 34.021141,
+  "lon": -118.39821,
+  "scene": "An audience in the atrium",
+  "description": "A crowd fills both sides of the bright glass atrium under the title.",
+  "analysis": "Two rows of spectators leave a clear stripe of floor leading toward the title.",
+  "hint": "With access, face down the middle of the atrium and align the distant windows with the center of the floor.",
+  "angle": "similar",
+  "ease": 2,
+  "source": "https://www.set-jetter.com/ontheset/babygeniuses",
+  "caution": "Arrange permission with the property before entering.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1552364378369-46FALYUT5FR61B2I7Y2I/BG+011.jpg",
+    "source": "https://www.set-jetter.com/ontheset/babygeniuses",
+    "screenRatio": 1.703,
+    "kind": "frame",
+    "alt": "A crowd fills both sides of the bright glass atrium under the title.",
+    "credit": "Baby Geniuses (1999) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1552364378369-46FALYUT5FR61B2I7Y2I/BG+011.jpg",
+    "source": "https://www.set-jetter.com/ontheset/babygeniuses",
+    "screenRatio": 1.703,
+    "alt": "Light falls across the empty floor beneath the glass roof.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

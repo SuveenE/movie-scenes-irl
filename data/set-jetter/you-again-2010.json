@@ -1,0 +1,49 @@
+{
+  "id": "you-again-2010",
+  "film": "You Again",
+  "year": 2010,
+  "imdb": "tt1414382",
+  "credits": {
+    "cinematography": [
+      "David Hennings"
+    ],
+    "production": [
+      "Touchstone Pictures",
+      "Frontier Pictures",
+      "The Tannenbaum Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/You_Again"
+    ]
+  },
+  "place": "The Langham Huntington, 1401 South Oak Knoll Avenue",
+  "city": "Pasadena",
+  "country": "United States",
+  "lat": 34.122345,
+  "lon": -118.133833,
+  "scene": "Across the lawn",
+  "description": "A hotel tower rises above symmetrical rows of windows and a bright lawn.",
+  "analysis": "The central tower interrupts the bands of windows directly above the brightest part of the lawn.",
+  "hint": "With hotel permission, face the central tower across the lawn and include the bend in the wing on the right.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/youagain",
+  "caution": "Guest access and permission may be required.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1636950337928-L8CW3H4EJBXJ01PXIC33/You+Again+%2823%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/youagain",
+    "screenRatio": 2.487,
+    "kind": "frame",
+    "alt": "A hotel tower rises above symmetrical rows of windows and a bright lawn.",
+    "credit": "You Again (2010) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1636950337928-L8CW3H4EJBXJ01PXIC33/You+Again+%2823%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/youagain",
+    "screenRatio": 2.487,
+    "alt": "The hotel and gardens seen through foreground shade.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

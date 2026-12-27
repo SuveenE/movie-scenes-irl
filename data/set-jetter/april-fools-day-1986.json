@@ -1,0 +1,47 @@
+{
+  "id": "april-fools-day-1986",
+  "film": "April Fool's Day",
+  "year": 1986,
+  "imdb": "tt0090655",
+  "credits": {
+    "cinematography": [
+      "Charles Minsky"
+    ],
+    "production": [
+      "Hometown Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/April_Fool's_Day_(1986_film)"
+    ]
+  },
+  "place": "Brentwood Bay ferry terminal",
+  "city": "Brentwood Bay",
+  "country": "Canada",
+  "lat": 48.5774,
+  "lon": -123.46469,
+  "scene": "Before the crossing",
+  "description": "The group gathers with luggage and a red car behind them at the dock.",
+  "analysis": "The group forms a loose semicircle with a small gap in the center for the bright car.",
+  "hint": "Use an open pedestrian waiting area and group four friends across the lower half, keeping the trees beyond in view.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/aprilfoolsday",
+  "caution": "Stay clear of ramps and vehicle queues.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1459545270587-7V5CBCUNILOD53QM7NKW/April+comparison+2.jpg",
+    "source": "https://www.set-jetter.com/ontheset/aprilfoolsday",
+    "screenRatio": 2.372,
+    "kind": "frame",
+    "alt": "The group gathers with luggage and a red car behind them at the dock.",
+    "credit": "April Fool's Day (1986) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1459545270587-7V5CBCUNILOD53QM7NKW/April+comparison+2.jpg",
+    "source": "https://www.set-jetter.com/ontheset/aprilfoolsday",
+    "screenRatio": 2.372,
+    "alt": "White railings along the ferry approach with buildings beyond.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

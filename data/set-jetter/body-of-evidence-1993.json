@@ -1,0 +1,46 @@
+{
+  "id": "body-of-evidence-1993",
+  "film": "Body of Evidence",
+  "year": 1993,
+  "imdb": "tt0106453",
+  "credits": {
+    "cinematography": [
+      "Douglas Milsome"
+    ],
+    "production": [
+      "Dino De Laurentiis Communications"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Body_of_Evidence_(1993_film)"
+    ]
+  },
+  "place": "Corner at 203 NW Third Avenue",
+  "city": "Portland",
+  "country": "United States",
+  "lat": 45.524612,
+  "lon": -122.673517,
+  "scene": "The corner store",
+  "description": "Cars pass the shop windows on a corner beneath a pale evening sky.",
+  "analysis": "The turn in the facade opens a narrow view along the street.",
+  "hint": "Angle along the shop windows. Set the corner right of center and keep the street lamp against the sky beyond.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/bodyofevidence",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1610746269168-NR5MCTKEWUJL03F541XJ/Body+of+Evidence+%28187%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/bodyofevidence",
+    "screenRatio": 1.8391,
+    "kind": "frame",
+    "alt": "Cars pass the shop windows on a corner beneath a pale evening sky.",
+    "credit": "Body of Evidence (1993) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1610746269168-NR5MCTKEWUJL03F541XJ/Body+of+Evidence+%28187%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/bodyofevidence",
+    "screenRatio": 1.8391,
+    "alt": "A green corner storefront and ornate street lamps.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

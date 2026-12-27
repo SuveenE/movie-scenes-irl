@@ -1,0 +1,47 @@
+{
+  "id": "earth-girls-are-easy-1988",
+  "film": "Earth Girls Are Easy",
+  "year": 1988,
+  "imdb": "tt0097257",
+  "credits": {
+    "cinematography": [
+      "Oliver Stapleton"
+    ],
+    "production": [
+      "Kestrel Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Earth_Girls_Are_Easy"
+    ]
+  },
+  "place": "Curl Up & Dye site, 5545 West Manchester Avenue",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 33.959953,
+  "lon": -118.377931,
+  "scene": "Outside the salon",
+  "description": "A bright yellow vehicle passes the little salon at the corner.",
+  "analysis": "The vivid car stands out against the soft pastel color of the storefront.",
+  "hint": "From a sidewalk opposite the building, leave a gap on the right for the side drive. Keep the shop close to the middle.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/earthgirlsareeasy",
+  "caution": "Use a ground-level approximation of the elevated view.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1620867896387-8JESILF0KC5FAWLGU723/Blank+1600+x+1490+%284%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/earthgirlsareeasy",
+    "screenRatio": 2.1477,
+    "kind": "frame",
+    "alt": "A bright yellow vehicle passes the little salon at the corner.",
+    "credit": "Earth Girls Are Easy (1988) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1620867896387-8JESILF0KC5FAWLGU723/Blank+1600+x+1490+%284%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/earthgirlsareeasy",
+    "screenRatio": 2.1477,
+    "alt": "Two-story corner building with dark awnings and a narrow side drive.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

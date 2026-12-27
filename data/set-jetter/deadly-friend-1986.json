@@ -1,0 +1,48 @@
+{
+  "id": "deadly-friend-1986",
+  "film": "Deadly Friend",
+  "year": 1986,
+  "imdb": "tt0090917",
+  "credits": {
+    "production": [
+      "Warner Bros., Inc."
+    ],
+    "cinematography": [
+      "Philip H. Lathrop"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deadly_Friend",
+      "https://catalog.afi.com/Film/57301-DEADLY-FRIEND"
+    ]
+  },
+  "place": "USC Center for International and Public Affairs",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.0206,
+  "lon": -118.2848,
+  "scene": "After the rain",
+  "description": "Students walk away across a wet campus path toward a brick building.",
+  "analysis": "The sheen of the paving doubles the color of the walkers’ clothes against the grass.",
+  "hint": "From an open walkway place two friends on the left and follow them toward the building. Look for reflections after rain.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/deadlyfriend",
+  "caution": "Check university access before visiting.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1665423865694-AOVVB56WS8A8G8JW9Q19/Deadly+Friend+%2811%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/deadlyfriend",
+    "screenRatio": 1.7778,
+    "kind": "frame",
+    "alt": "Students walk away across a wet campus path toward a brick building.",
+    "credit": "Deadly Friend (1986) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1665423865694-AOVVB56WS8A8G8JW9Q19/Deadly+Friend+%2811%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/deadlyfriend",
+    "screenRatio": 1.7778,
+    "alt": "The broad path across the lawn toward the campus building.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

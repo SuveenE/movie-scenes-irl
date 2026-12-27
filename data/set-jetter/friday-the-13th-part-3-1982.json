@@ -1,0 +1,48 @@
+{
+  "id": "friday-the-13th-part-3-1982",
+  "film": "Friday the 13th: Part 3",
+  "year": 1982,
+  "imdb": "tt0083972",
+  "credits": {
+    "cinematography": [
+      "Gerald Feil"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "Jason Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Friday_the_13th_Part_III"
+    ]
+  },
+  "place": "Spunky Canyon Store, 15488 Spunky Canyon Road",
+  "city": "Green Valley",
+  "country": "United States",
+  "lat": 34.616268,
+  "lon": -118.403566,
+  "scene": "Face to face in the store",
+  "description": "Two women face each other across the foreground with shelves of snacks behind them.",
+  "analysis": "The near shoulder blocks the right side and directs attention to the expression on the left.",
+  "hint": "Ask first. Put two friends on opposite edges of the frame with one facing away. Keep a strip of shelves visible between their shoulders.",
+  "angle": "similar",
+  "ease": 2,
+  "source": "https://www.set-jetter.com/ontheset/fridaythe13thpart3",
+  "caution": "Only take photos with permission and keep customers out of frame.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1464246868913-AHEYXJEWNHIBHMCEYI19/Friday+the+13th+Part+3+compairson+150.jpg",
+    "source": "https://www.set-jetter.com/ontheset/fridaythe13thpart3",
+    "screenRatio": 2.353,
+    "kind": "frame",
+    "alt": "Two women face each other across the foreground with shelves of snacks behind them.",
+    "credit": "Friday the 13th: Part 3 (1982) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1464246868913-AHEYXJEWNHIBHMCEYI19/Friday+the+13th+Part+3+compairson+150.jpg",
+    "source": "https://www.set-jetter.com/ontheset/fridaythe13thpart3",
+    "screenRatio": 2.353,
+    "alt": "Colorful snack shelves along a brightly lit aisle.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

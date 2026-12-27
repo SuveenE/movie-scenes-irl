@@ -1,0 +1,46 @@
+{
+  "id": "my-bodyguard-1980",
+  "film": "My Bodyguard",
+  "year": 1980,
+  "imdb": "tt0081207",
+  "credits": {
+    "cinematography": [
+      "Michael D. Margulies"
+    ],
+    "production": [
+      "Melvin Simon Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/My_Bodyguard"
+    ]
+  },
+  "place": "Hotel entrance, 1301 North State Parkway",
+  "city": "Chicago",
+  "country": "United States",
+  "lat": 41.905878,
+  "lon": -87.628668,
+  "scene": "Beneath the hotel canopy",
+  "description": "A cab pulls up below a deep awning with figures waiting at the curb.",
+  "analysis": "The broad dark canopy compresses the action into a narrow strip below it.",
+  "hint": "From the public sidewalk frame the awning across the upper half, angled toward the right. Include a sliver of the curb.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/mybodyguard",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1594267233784-GNHEWNWX2C5UXNTVNK28/image-asset.jpeg",
+    "source": "https://www.set-jetter.com/ontheset/mybodyguard",
+    "screenRatio": 1.779,
+    "kind": "frame",
+    "alt": "A cab pulls up below a deep awning with figures waiting at the curb.",
+    "credit": "My Bodyguard (1980) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1594267233784-GNHEWNWX2C5UXNTVNK28/image-asset.jpeg",
+    "source": "https://www.set-jetter.com/ontheset/mybodyguard",
+    "screenRatio": 1.779,
+    "alt": "The hotel canopy over a recessed entrance with a taxi in front.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

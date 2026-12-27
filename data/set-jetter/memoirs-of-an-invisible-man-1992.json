@@ -1,0 +1,49 @@
+{
+  "id": "memoirs-of-an-invisible-man-1992",
+  "film": "Memoirs of an Invisible Man",
+  "year": 1992,
+  "imdb": "tt0104850",
+  "credits": {
+    "cinematography": [
+      "William A. Fraker"
+    ],
+    "production": [
+      "Le Studio Canal+",
+      "Regency Enterprises",
+      "Alcor Films",
+      "Cornelius Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Memoirs_of_an_Invisible_Man_(film)"
+    ]
+  },
+  "place": "Regional Transportation Center, 1000 East Santa Ana Boulevard",
+  "city": "Santa Ana",
+  "country": "United States",
+  "lat": 33.752764,
+  "lon": -117.856948,
+  "scene": "The station tower",
+  "description": "At night a lit entrance stands below the pale station tower.",
+  "analysis": "The small bright window echoes the doorway and draws the eye straight up the tower.",
+  "hint": "Face the angled corner squarely and let the wings slope away on either side. Leave a margin above the tower.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/memoirsofaninvisibleman",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1614553905967-6VI3L6J49TA2G3VHG73B/Memoirs+of+an+Invisible+Man+%2858%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/memoirsofaninvisibleman",
+    "screenRatio": 2.3456,
+    "kind": "frame",
+    "alt": "At night a lit entrance stands below the pale station tower.",
+    "credit": "Memoirs of an Invisible Man (1992) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1614553905967-6VI3L6J49TA2G3VHG73B/Memoirs+of+an+Invisible+Man+%2858%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/memoirsofaninvisibleman",
+    "screenRatio": 2.3456,
+    "alt": "Station tower between two wings and palm trees.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

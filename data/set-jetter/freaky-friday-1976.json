@@ -1,0 +1,47 @@
+{
+  "id": "freaky-friday-1976",
+  "film": "Freaky Friday",
+  "year": 1976,
+  "imdb": "tt0076054",
+  "credits": {
+    "cinematography": [
+      "Charles F. Wheeler"
+    ],
+    "production": [
+      "Walt Disney Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Freaky_Friday_(1976_film)"
+    ]
+  },
+  "place": "Park at 16953 Ventura Boulevard",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.159447,
+  "lon": -118.50164,
+  "scene": "The climbing frame",
+  "description": "A man in a pale coat approaches a climbing dome in a shaded park.",
+  "analysis": "The pale coat separates the man from the darker foliage and the lattice of the climbing frame.",
+  "hint": "Use a quiet patch of shade and frame a friend from behind. Leave the upper part of the shot open to the trees.",
+  "angle": "context",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/freakyfriday1976",
+  "caution": "Use an empty area without children in view. The playground equipment has changed.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1797227214104-86LJUUF6SXZ4ATPH2POM/Freaky+Friday+%2895%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/freakyfriday1976",
+    "screenRatio": 1.8492,
+    "kind": "frame",
+    "alt": "A man in a pale coat approaches a climbing dome in a shaded park.",
+    "credit": "Freaky Friday (1976) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1797227214104-86LJUUF6SXZ4ATPH2POM/Freaky+Friday+%2895%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/freakyfriday1976",
+    "screenRatio": 1.8492,
+    "alt": "Open ground under mature trees along the edge of the park.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

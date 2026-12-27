@@ -1,0 +1,48 @@
+{
+  "id": "the-return-of-the-living-dead-1985",
+  "film": "The Return of the Living Dead",
+  "year": 1985,
+  "imdb": "tt0089907",
+  "credits": {
+    "cinematography": [
+      "Jules Brenner"
+    ],
+    "production": [
+      "Hemdale Film Corporation",
+      "Fox Films, Ltd.",
+      "Cinema '84"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Return_of_the_Living_Dead"
+    ]
+  },
+  "place": "698 Moulton Avenue",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.064609,
+  "lon": -118.219514,
+  "scene": "Uneeda Medical Supply",
+  "description": "A rooftop sign rises above the corner of the supply building.",
+  "analysis": "The blank sky isolates the sign, so it reads before the row of dark windows.",
+  "hint": "Stay on the sidewalk. Look up at the corner with just a sliver of the side wall visible on the right. Crop out the ground floor.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/returnofthelivingdead",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1597524308923-BS1Q6HQPGQ31KZGB0VSM/020.jpg",
+    "source": "https://www.set-jetter.com/ontheset/returnofthelivingdead",
+    "screenRatio": 2.0,
+    "kind": "frame",
+    "alt": "A rooftop sign rises above the corner of the supply building.",
+    "credit": "The Return of the Living Dead (1985) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1597524308923-BS1Q6HQPGQ31KZGB0VSM/020.jpg",
+    "source": "https://www.set-jetter.com/ontheset/returnofthelivingdead",
+    "screenRatio": 2.0,
+    "alt": "Large windows wrap around the pale industrial building below a faded rooftop sign.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

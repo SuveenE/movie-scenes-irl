@@ -1,0 +1,47 @@
+{
+  "id": "the-next-best-thing-2000",
+  "film": "The Next Best Thing",
+  "year": 2000,
+  "imdb": "tt0156841",
+  "credits": {
+    "cinematography": [
+      "Elliot Davis"
+    ],
+    "production": [
+      "Lakeshore Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Next_Best_Thing"
+    ]
+  },
+  "place": "Rae’s Restaurant, 2901 Pico Boulevard",
+  "city": "Santa Monica",
+  "country": "United States",
+  "lat": 34.024861,
+  "lon": -118.45938,
+  "scene": "A table by the counter",
+  "description": "Diners sit along a lunch counter opposite a row of booths lit by tall windows.",
+  "analysis": "The bright windows throw stripes of light across the tables beside the darker counter.",
+  "hint": "Ask before shooting. Look straight down the aisle with the counter at left, keeping the vanishing point between the rows of seats.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/thenextbestthing",
+  "caution": "Avoid photographing customers and keep the aisle clear.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1614793011118-6HIXV1C5U1N2O82KXWT6/Next+Best+Thing+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thenextbestthing",
+    "screenRatio": 1.8438,
+    "kind": "frame",
+    "alt": "Diners sit along a lunch counter opposite a row of booths lit by tall windows.",
+    "credit": "The Next Best Thing (2000) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1614793011118-6HIXV1C5U1N2O82KXWT6/Next+Best+Thing+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thenextbestthing",
+    "screenRatio": 1.8438,
+    "alt": "A narrow aisle separates the blue stools and red booths.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

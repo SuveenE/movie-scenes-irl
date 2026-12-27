@@ -1,0 +1,48 @@
+{
+  "id": "kalifornia-1993",
+  "film": "Kalifornia",
+  "year": 1993,
+  "imdb": "tt0107302",
+  "credits": {
+    "cinematography": [
+      "Bojan Bazelli"
+    ],
+    "production": [
+      "PolyGram Filmed Entertainment",
+      "Propaganda Films",
+      "Viacom Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kalifornia"
+    ]
+  },
+  "place": "Dahlberg Hall, 30 Courtland Street SE",
+  "city": "Atlanta",
+  "country": "United States",
+  "lat": 33.753083,
+  "lon": -84.385626,
+  "scene": "Outside the university",
+  "description": "Students cross the pavement below the overhang at the university.",
+  "analysis": "The dark canopy cuts across the bright face of the building and frames the passing students.",
+  "hint": "Face up the slope with a tree at the left edge. Have a friend walk parallel to the ramp in the shadow of the entrance.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/kalifornia",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1567317144409-PSQYYWI6SAJ0M4KEAZW9/Kalifornia+001.jpg",
+    "source": "https://www.set-jetter.com/ontheset/kalifornia",
+    "screenRatio": 2.342,
+    "kind": "frame",
+    "alt": "Students cross the pavement below the overhang at the university.",
+    "credit": "Kalifornia (1993) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1567317144409-PSQYYWI6SAJ0M4KEAZW9/Kalifornia+001.jpg",
+    "source": "https://www.set-jetter.com/ontheset/kalifornia",
+    "screenRatio": 2.342,
+    "alt": "Trees and columns beside the ramp at Dahlberg Hall.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "invasion-of-the-body-snatchers-1956",
+  "film": "Invasion of the Body Snatchers",
+  "year": 1956,
+  "imdb": "tt0049366",
+  "credits": {
+    "cinematography": [
+      "Ellsworth Fredericks"
+    ],
+    "production": [
+      "Walter Wanger Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Invasion_of_the_Body_Snatchers"
+    ]
+  },
+  "place": "North Beachwood Drive near number 2690",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.119992,
+  "lon": -118.321038,
+  "scene": "A stop for fuel",
+  "description": "The gas station canopy hangs over the street with a two-story building beyond.",
+  "analysis": "The horizontal canopy draws a line straight toward the shops on the far side.",
+  "hint": "Look across the street from the sidewalk and place the two-story corner on the right. Set your phone to monochrome.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/invasionofthebodysnatchers1956",
+  "caution": "The filling station has disappeared. Use the facing block as the reference.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1612547983426-ATVXTHBKW4WCFFASZP4Q/Invasion+of+the+Body+Snatchers+1956+%2838%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/invasionofthebodysnatchers1956",
+    "screenRatio": 2.0,
+    "kind": "frame",
+    "alt": "The gas station canopy hangs over the street with a two-story building beyond.",
+    "credit": "Invasion of the Body Snatchers (1956) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1612547983426-ATVXTHBKW4WCFFASZP4Q/Invasion+of+the+Body+Snatchers+1956+%2838%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/invasionofthebodysnatchers1956",
+    "screenRatio": 2.0,
+    "alt": "Pale storefronts and trees along North Beachwood Drive.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

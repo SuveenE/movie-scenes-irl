@@ -1,0 +1,49 @@
+{
+  "id": "grease-2-1982",
+  "film": "Grease 2",
+  "year": 1982,
+  "imdb": "tt0084021",
+  "credits": {
+    "cinematography": [
+      "Frank Stanley"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "Allan Carr Enterprises",
+      "Stigwood Group"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grease_2"
+    ]
+  },
+  "place": "Pink Motel and Cadillac Jack’s, 9457 San Fernando Road",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.241184,
+  "lon": -118.395855,
+  "scene": "Waiting by the screen wall",
+  "description": "People gather beside the perforated wall at the diner entrance.",
+  "analysis": "The repeated openings in the wall give a scale for the figures waiting beside it.",
+  "hint": "With permission, face the screen wall head on. Place two friends beside its right edge with the doorway beyond.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/grease2",
+  "caution": "This is a filming property. Arrange access before entering.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1592353495458-QSNDPTQMY01ZN72WUEGG/Grease2+070.jpg",
+    "source": "https://www.set-jetter.com/ontheset/grease2",
+    "screenRatio": 2.35,
+    "kind": "frame",
+    "alt": "People gather beside the perforated wall at the diner entrance.",
+    "credit": "Grease 2 (1982) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1592353495458-QSNDPTQMY01ZN72WUEGG/Grease2+070.jpg",
+    "source": "https://www.set-jetter.com/ontheset/grease2",
+    "screenRatio": 2.35,
+    "alt": "Pink walls and a bright blue screen beside a recessed doorway.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

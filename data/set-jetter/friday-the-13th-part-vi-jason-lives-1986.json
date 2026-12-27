@@ -1,0 +1,47 @@
+{
+  "id": "friday-the-13th-part-vi-jason-lives-1986",
+  "film": "Friday the 13th Part VI: Jason Lives",
+  "year": 1986,
+  "imdb": "tt0091080",
+  "credits": {
+    "cinematography": [
+      "Jon Kranhouse"
+    ],
+    "production": [
+      "Terror, Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Friday_the_13th_Part_VI:_Jason_Lives"
+    ]
+  },
+  "place": "Camp Daniel Morgan, Hard Labor Creek State Park",
+  "city": "Rutledge",
+  "country": "United States",
+  "lat": 33.664,
+  "lon": -83.6064,
+  "scene": "The camp entrance",
+  "description": "A dirt road passes beneath a wooden sign beside a cabin.",
+  "analysis": "The pale road leads through the gateway into a much darker patch of woods.",
+  "hint": "Ask the park about access to Camp Daniel Morgan. From an approved path frame the left cabin tightly and center the gap between trees.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/jasonlives",
+  "caution": "The pin marks the park. Do not enter a booked camp.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1596255212820-ZA9KV5TBIUBESO0MUXDA/F13-6+005.jpg",
+    "source": "https://www.set-jetter.com/ontheset/jasonlives",
+    "screenRatio": 1.769,
+    "kind": "frame",
+    "alt": "A dirt road passes beneath a wooden sign beside a cabin.",
+    "credit": "Friday the 13th Part VI: Jason Lives (1986) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1596255212820-ZA9KV5TBIUBESO0MUXDA/F13-6+005.jpg",
+    "source": "https://www.set-jetter.com/ontheset/jasonlives",
+    "screenRatio": 1.769,
+    "alt": "Cabins on either side of a tree-lined camp road.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

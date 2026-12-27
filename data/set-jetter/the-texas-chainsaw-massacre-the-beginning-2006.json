@@ -1,0 +1,49 @@
+{
+  "id": "the-texas-chainsaw-massacre-the-beginning-2006",
+  "film": "The Texas Chainsaw Massacre: The Beginning",
+  "year": 2006,
+  "imdb": "tt0420294",
+  "credits": {
+    "cinematography": [
+      "Lukas Ettlin"
+    ],
+    "production": [
+      "Next Entertainment",
+      "Platinum Dunes",
+      "Vortex/Henkel/Hooper"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Texas_Chainsaw_Massacre:_The_Beginning"
+    ]
+  },
+  "place": "Former gas station, 18726 Cameron Road",
+  "city": "Manor",
+  "country": "United States",
+  "lat": 30.440412,
+  "lon": -97.523344,
+  "scene": "A stop in the trees",
+  "description": "Late light reaches the front of the roadside station beyond a dark screen of trees.",
+  "analysis": "The heavy shadow near the camera makes the sunlit wall seem farther away.",
+  "hint": "Use a public viewpoint off the road. Frame a trunk on the left and let the building sit back on the right.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/texaschainsawbeginning",
+  "caution": "Skip the shot if there is no safe pull-off. Stay outside the property.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1507222461639-7XUPYVT5ZAVZE4TKB388/Texas5+027.jpg",
+    "source": "https://www.set-jetter.com/ontheset/texaschainsawbeginning",
+    "screenRatio": 1.7641,
+    "kind": "frame",
+    "alt": "Late light reaches the front of the roadside station beyond a dark screen of trees.",
+    "credit": "The Texas Chainsaw Massacre: The Beginning (2006) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1507222461639-7XUPYVT5ZAVZE4TKB388/Texas5+027.jpg",
+    "source": "https://www.set-jetter.com/ontheset/texaschainsawbeginning",
+    "screenRatio": 1.7641,
+    "alt": "A pickup stands in the grass beyond the trees at the service station.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

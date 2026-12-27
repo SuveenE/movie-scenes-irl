@@ -1,0 +1,49 @@
+{
+  "id": "poltergeist-2015",
+  "film": "Poltergeist",
+  "year": 2015,
+  "imdb": "tt1029360",
+  "credits": {
+    "cinematography": [
+      "Javier Aguirresarobe"
+    ],
+    "production": [
+      "Fox 2000 Pictures",
+      "Metro-Goldwyn-Mayer Pictures",
+      "Ghost House Pictures",
+      "Vertigo Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Poltergeist_(2015_film)"
+    ]
+  },
+  "place": "Town Center Drive at 24201 Valencia Boulevard",
+  "city": "Santa Clarita",
+  "country": "United States",
+  "lat": 34.413096,
+  "lon": -118.556209,
+  "scene": "A glance in the mirror",
+  "description": "A dark mirror rim frames a view back toward the mall parking lot.",
+  "analysis": "The black border squeezes a wide landscape into the driver’s field of view.",
+  "hint": "From a footpath on Town Center Drive, face the food court. Use a small hand mirror close to the lens and focus on the reflection.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/poltergeist2015",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1463532536091-TWRSIZYFK9J6OAQZ9OEO/Poltergeist+mall+comparison+01+x.jpg",
+    "source": "https://www.set-jetter.com/ontheset/poltergeist2015",
+    "screenRatio": 2.0,
+    "kind": "frame",
+    "alt": "A dark mirror rim frames a view back toward the mall parking lot.",
+    "credit": "Poltergeist (2015) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1463532536091-TWRSIZYFK9J6OAQZ9OEO/Poltergeist+mall+comparison+01+x.jpg",
+    "source": "https://www.set-jetter.com/ontheset/poltergeist2015",
+    "screenRatio": 2.0,
+    "alt": "A tree-lined lot beside the shopping center.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

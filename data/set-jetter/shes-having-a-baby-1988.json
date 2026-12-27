@@ -1,0 +1,46 @@
+{
+  "id": "shes-having-a-baby-1988",
+  "film": "She's Having a Baby",
+  "year": 1988,
+  "imdb": "tt0096094",
+  "credits": {
+    "cinematography": [
+      "Donald Peterman"
+    ],
+    "production": [
+      "Hughes Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/She's_Having_a_Baby"
+    ]
+  },
+  "place": "Church at 725 Pine Street",
+  "city": "Winnetka",
+  "country": "United States",
+  "lat": 42.108449,
+  "lon": -87.731722,
+  "scene": "A steeple above the roof",
+  "description": "The top of a pointed steeple rises to the right of a triangular gable.",
+  "analysis": "The lower triangle repeats the sharp point of the much taller spire.",
+  "hint": "Look up from the sidewalk. Keep the gable low on the left and place the tip of the steeple just inside the top edge.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/sheshavingababy",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1612495995287-B4O4PK8TGCXZE0J76PVC/She%27s+Having+A+Baby+%285%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/sheshavingababy",
+    "screenRatio": 1.7778,
+    "kind": "frame",
+    "alt": "The top of a pointed steeple rises to the right of a triangular gable.",
+    "credit": "She's Having a Baby (1988) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1612495995287-B4O4PK8TGCXZE0J76PVC/She%27s+Having+A+Baby+%285%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/sheshavingababy",
+    "screenRatio": 1.7778,
+    "alt": "A brick tower and low pediment beneath overhanging branches.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

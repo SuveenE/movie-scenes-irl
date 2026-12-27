@@ -1,0 +1,49 @@
+{
+  "id": "peggy-sue-got-married-1986",
+  "film": "Peggy Sue Got Married",
+  "year": 1986,
+  "imdb": "tt0091738",
+  "credits": {
+    "cinematography": [
+      "Jordan Cronenweth"
+    ],
+    "production": [
+      "American Zoetrope",
+      "Delphi V Productions",
+      "Rastar"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peggy_Sue_Got_Married"
+    ]
+  },
+  "place": "Former Donut Hole Cafe, 600 Petaluma Boulevard South",
+  "city": "Petaluma",
+  "country": "United States",
+  "lat": 38.230486,
+  "lon": -122.631856,
+  "scene": "Coffee after dark",
+  "description": "A glowing donut sign rises above the lit cafe windows.",
+  "analysis": "The bright lettering lifts the eye from the long row of lit windows.",
+  "hint": "Look across the street at blue hour. Keep the low building on the left and leave room above the roof for the old sign.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/peggysuegotmarried",
+  "caution": "The original neon sign is gone.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1601872884411-3Q11FS3869RZKUGD12D4/Peggy+042.jpg",
+    "source": "https://www.set-jetter.com/ontheset/peggysuegotmarried",
+    "screenRatio": 1.325,
+    "kind": "frame",
+    "alt": "A glowing donut sign rises above the lit cafe windows.",
+    "credit": "Peggy Sue Got Married (1986) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1601872884411-3Q11FS3869RZKUGD12D4/Peggy+042.jpg",
+    "source": "https://www.set-jetter.com/ontheset/peggysuegotmarried",
+    "screenRatio": 1.325,
+    "alt": "The later orange storefront at the same corner.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

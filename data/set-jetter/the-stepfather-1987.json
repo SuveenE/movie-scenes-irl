@@ -1,0 +1,46 @@
+{
+  "id": "the-stepfather-1987",
+  "film": "The Stepfather",
+  "year": 1987,
+  "imdb": "tt0094035",
+  "credits": {
+    "cinematography": [
+      "John W. Lindley"
+    ],
+    "production": [
+      "ITC Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Stepfather_(1987_film)"
+    ]
+  },
+  "place": "Former photo shop, 3102 Edgemont Boulevard",
+  "city": "North Vancouver",
+  "country": "Canada",
+  "lat": 49.337728,
+  "lon": -123.101909,
+  "scene": "At the photo shop",
+  "description": "A man steps into view beside the striped brick column of a shop entrance.",
+  "analysis": "The warm bands of brick draw a sharp line between the figure and the glass display.",
+  "hint": "Frame the vertical band of brick in the middle and have a friend stand to its left, facing the window.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/thestepfather",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1622912475912-2ROP9BGYU2BJGY693OU8/The+Stepfather+1987+%2817%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thestepfather",
+    "screenRatio": 1.7544,
+    "kind": "frame",
+    "alt": "A man steps into view beside the striped brick column of a shop entrance.",
+    "credit": "The Stepfather (1987) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1622912475912-2ROP9BGYU2BJGY693OU8/The+Stepfather+1987+%2817%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thestepfather",
+    "screenRatio": 1.7544,
+    "alt": "Brick bands around the recessed doorway on Edgemont.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}
