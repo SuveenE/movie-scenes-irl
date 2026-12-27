@@ -101,7 +101,16 @@ export const catalogEntrySchema = sceneSchema.extend({
 })
 export const angleReviews = z.record(sceneSchema.shape.id, angle)
 export const easeRatings = z.record(sceneSchema.shape.id, ease)
+const percent = z.number().int().min(0).max(100)
+const cuePoint = z.strictObject({ x: percent, y: percent, label: text.max(40) })
+export const framingNotes = z.record(sceneSchema.shape.id, z.strictObject({
+  film: cuePoint,
+  location: cuePoint,
+  setup: text.max(180).optional(),
+}))
+export type CuePoint = z.infer<typeof cuePoint>
 export type Scene = z.infer<typeof catalogEntrySchema> & {
+  framing?: z.infer<typeof framingNotes>[string]
   photo?: z.infer<typeof photoSchema>
   withheld?: ('film' | 'location')[]
 }
