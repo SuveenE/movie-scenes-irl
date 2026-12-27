@@ -1,0 +1,55 @@
+{
+  "id": "monster-2023",
+  "film": "Monster",
+  "year": 2023,
+  "imdb": "tt23736044",
+  "credits": {
+    "cinematography": [
+      "Ryuto Kondo"
+    ],
+    "production": [
+      "Gaga",
+      "Toho",
+      "Fuji Television Network",
+      "AOI Pro",
+      "Bun-Buku"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Monster_(2023_Japanese_film)"
+    ]
+  },
+  "place": "Kami-Suwa Station",
+  "city": "Suwa",
+  "country": "Japan",
+  "lat": 36.046758,
+  "lon": 138.116464,
+  "scene": "Mr Hori at the station",
+  "description": "Mr Hori stands between passing travelers near the top of a station stairway in dim light.",
+  "analysis": "The figures facing away among the passengers leave the one face toward the camera almost alone in the darkness.",
+  "hint": "In an open waiting area well clear of the stairs, frame a friend from a little below eye level. Let two other friends turn away on either side to isolate the central face.",
+  "angle": "context",
+  "ease": 3,
+  "source": "https://www.extstreet.com/Monster_(2023).html",
+  "caution": "Follow station photography rules. Leave stairways free and use consenting friends for the figures.",
+  "cue": {
+    "time": "00:44:45",
+    "source": "https://www.extstreet.com/Monster_(2023).html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/56412997112689224718668604184.jpg",
+    "source": "https://www.extstreet.com/Monster_(2023).html",
+    "credit": "Monster (2023) via Ext.Street",
+    "alt": "Mr Hori stands between passing travelers near the top of a station stairway in dim light.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/160603_Kami-Suwa_Station_Suwa_Nagano_pref_Japan05n.jpg/500px-160603_Kami-Suwa_Station_Suwa_Nagano_pref_Japan05n.jpg",
+    "credit": "663highland · Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:160603_Kami-Suwa_Station_Suwa_Nagano_pref_Japan05n.jpg",
+    "alt": "The low roof and entrance of Kami-Suwa Station seen from the forecourt.",
+    "note": "The photo identifies the station entrance. The scene is inside the station."
+  }
+}

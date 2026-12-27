@@ -1,0 +1,47 @@
+{
+  "id": "the-adjustment-bureau-2011",
+  "film": "The Adjustment Bureau",
+  "year": 2011,
+  "imdb": "tt1385826",
+  "credits": {
+    "cinematography": [
+      "John Toll"
+    ],
+    "production": [
+      "Media Rights Capital",
+      "Gambit Pictures",
+      "Electric Shepherd Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Adjustment_Bureau"
+    ]
+  },
+  "country": "United States",
+  "city": "New York City",
+  "place": "New York Public Library, Stephen A. Schwarzman Building",
+  "lat": 40.753056,
+  "lon": -73.981944,
+  "source": "https://www.sceen-it.com/sceen/3173/The-Adjustment-Bureau/New-York-Public-Library",
+  "ease": 2,
+  "angle": "context",
+  "scene": "Through the reading room",
+  "description": "Two figures run down the aisle between long desks beneath tall arched windows.",
+  "hint": "From an allowed visitor viewpoint align the central aisle with the middle of your frame. Use seated readers only as a distant sense of scale if photography is permitted.",
+  "analysis": "The bright windows and lamps repeat in parallel rows, turning a long room into a narrow path for the two figures.",
+  "caution": "The photo shows the building from outside. Follow library rules, stay quiet and skip the running.",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_oq9lfwcfsruq/i/1874_es7aem_650.jpg",
+    "source": "https://genery.io/title/the-adjustment-bureau-2011",
+    "kind": "frame",
+    "credit": "The Adjustment Bureau (2011) · Genery",
+    "alt": "Two figures run down the aisle between long desks beneath tall arched windows."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Public_Building_Library.jpg/960px-Public_Building_Library.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Public_Building_Library.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Hanzon · Wikimedia Commons",
+    "alt": "An elevated exterior view of the library among the towers of Midtown."
+  }
+}

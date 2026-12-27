@@ -1,0 +1,46 @@
+{
+  "id": "funeral-in-berlin-1966",
+  "film": "Funeral in Berlin",
+  "year": 1966,
+  "imdb": "tt0060437",
+  "credits": {
+    "cinematography": [
+      "Otto Heller"
+    ],
+    "production": [
+      "Lowndes Productions",
+      "Jovera S.A."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Funeral_in_Berlin_(film)"
+    ]
+  },
+  "country": "Germany",
+  "city": "Potsdam",
+  "place": "Glienicke Bridge",
+  "lat": 52.413431,
+  "lon": 13.090114,
+  "source": "https://www.reelstreets.com/films/funeral-in-berlin/#tab-one-63",
+  "ease": 4,
+  "angle": "different",
+  "scene": "At the border crossing",
+  "description": "A dark car approaches the checkpoint below the steel arches of Glienicke Bridge.",
+  "hint": "From the pedestrian path at the end of the bridge, angle along the trusses. Shift sideways until the nearer arch surrounds the far one.",
+  "analysis": "The steel frames shrink toward the center, boxing in the car as it nears the checkpoint.",
+  "caution": "Stay on the pedestrian path. The border installations are gone.",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_yth434l7kz1q/i/3898_l2f1pd_650.jpg",
+    "source": "https://genery.io/title/funeral-in-berlin-1966",
+    "kind": "frame",
+    "credit": "Funeral in Berlin (1966) · Genery",
+    "alt": "A dark car approaches the checkpoint below the steel arches of Glienicke Bridge."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Glienicker_Br%C3%BCcke.JPG/960px-Glienicker_Br%C3%BCcke.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Glienicker_Br%C3%BCcke.JPG",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Uwca at German Wikipedia · Wikimedia Commons",
+    "alt": "The blue steel span over the Havel seen from across the water."
+  }
+}

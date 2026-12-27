@@ -45,13 +45,15 @@ The first line gives the count. The remaining lines list missing IDs. Multiple g
 
 ## Working through missing frames
 
-[Explore → Missing frames](http://localhost:4173/#index?missing=1) keeps candidate films separate from the globe. Of the 33 remaining chart titles, 29 animated titles were set aside. The other 4 appear first in the list. The guides cover 176 titles in the Top 200, 192 in the Top 220 and 217 in the Top 250. The chart filter uses the original rankings, so skipping a film never changes another film’s rank.
+[Explore → Missing frames](http://localhost:4173/#index?missing=1) keeps candidate films separate from the globe. Of the 32 remaining chart titles, 29 animated titles were set aside. The other 3 appear first in the list. The guides cover 176 titles in the Top 200, 192 in the Top 220 and 218 in the Top 250. The chart filter uses the original rankings, so skipping a film never changes another film’s rank.
 
 Seven more films moved from this list into [guides](../data/chart/). *I Swear* shows the investiture at Glasgow City Chambers. The *A Separation* screenplay names the shoemakers’ section of Tehran’s bazaar. Its guide shows the entrance for context. We could not verify the exact workshop.
 
 The [12th Fail guide](../data/chart/12th-fail-2023.json) pairs a frame of Manoj and Shraddha at dusk with the Dilli Haat entrance. Scene 66 in the published screenplay puts the conversation inside the market. The precise aisle is unknown.
 
-Four titles still need a match. We could not verify the exact lake in *Children of Heaven*, the stretch of beach in *Maharaja* or the ferry crossing in the 2015 Hindi *Drishyam*. For *Gangs of Wasseypur*, a published disc review has frames but the venue for an individual shot still needs checking.
+For the [2015 Hindi version of Drishyam](../data/chart/drishyam-2015.json), [Gomantak Times](https://www.gomantaktimes.com/my-goa/art-culture/drishyam-2-to-be-shot-in-goa) identifies Divar’s ferry in its caption. The guide uses the Old Goa landing as a starting point. The riverbank photo shows the crossing from outside the boat.
+
+Three titles still need a match. We could not verify the exact lake in *Children of Heaven* or the stretch of beach in *Maharaja*. For *Gangs of Wasseypur*, a published disc review has frames but the venue for an individual shot still needs checking.
 
 ### Checking the film requests
 
@@ -59,7 +61,7 @@ A title and a venue can both be right while the frame shows a different place. F
 
 Prioritize comparisons that show the same viewpoint, such as [Jules and Jim](../data/world/jules-and-jim-1962.json). Compare fixed features like the openings in the railings, the line of the horizon and the buildings on either side. If the surviving photo shows the approach or another part of the site, choose **Context** and explain what the visitor will still have to find. Leave the film in research when the shot or the venue is uncertain. Check each new guide in the built site with `npm run check:pairs -- <scene-id>`. A successful image load only confirms availability.
 
-The [623 film requests](../research/films.json) include 622 gallery or comparison links and 1 trailer link. For 411 films we also have a tentative filming location. The location and gallery are independent leads. Neither proves that a particular shot shows that place. We matched publisher records by title and release year, checked IDs against the atlas and screened for animation using film type and genre metadata. Some links were found through publisher indexes. We have not checked every image on those sites.
+The [594 film requests](../research/films.json) each have a gallery or comparison link. For 403 films we also have a tentative filming location. The location and gallery are independent leads. Neither proves that a particular shot shows that place. We matched publisher records by title and release year, checked IDs against the atlas and screened for animation using film type and genre metadata. Some links were found through publisher indexes. We have not checked every image on those sites.
 
 1. Match the release and cut. Find a frame with recognizable landmarks and record the source and timing if known.
 2. Verify the real filming site independently of the story. Check rooflines, doorways and sightlines against a separately credited location photo.

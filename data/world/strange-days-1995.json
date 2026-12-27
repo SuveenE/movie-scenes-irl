@@ -1,0 +1,51 @@
+{
+  "id": "strange-days-1995",
+  "film": "Strange Days",
+  "year": 1995,
+  "imdb": "tt0114558",
+  "credits": {
+    "cinematography": [
+      "Matthew F. Leonetti"
+    ],
+    "production": [
+      "Lightstorm Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Strange_Days_(film)"
+    ]
+  },
+  "place": "Sunset Tower Hotel",
+  "city": "West Hollywood",
+  "country": "United States",
+  "lat": 34.095,
+  "lon": -118.371389,
+  "scene": "The St James Club entrance",
+  "description": "A broad hotel canopy spans the top of the picture above a bright red entrance at night.",
+  "analysis": "The strip of lettering acts like a low ceiling, squeezing the figures into the small pools of light at street level.",
+  "hint": "From the public sidewalk, crop down to the canopy and doors. Wait for a little evening light to bring out the red and let the lettering run across the top.",
+  "angle": "different",
+  "ease": 4,
+  "source": "https://www.extstreet.com/Strange_Days.html",
+  "caution": "Stay out of the driveway and respect the privacy of hotel guests.",
+  "cue": {
+    "time": "00:32:50",
+    "source": "https://www.extstreet.com/Strange_Days.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/63186838950345021463323141.jpg",
+    "source": "https://www.extstreet.com/Strange_Days.html",
+    "credit": "Strange Days (1995) via Ext.Street",
+    "alt": "A broad hotel canopy spans the top of the picture above a bright red entrance at night.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Highsmithargylehotelsunsetstrip.jpg/960px-Highsmithargylehotelsunsetstrip.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Highsmithargylehotelsunsetstrip.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Carol M. Highsmith · Wikimedia Commons",
+    "alt": "The pale Art Deco tower with a lower canopy facing Sunset Boulevard.",
+    "note": "The full tower is visible in the photograph. The club name in the film belongs to an earlier period."
+  }
+}

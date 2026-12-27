@@ -1,0 +1,52 @@
+{
+  "id": "flash-gordon-1980",
+  "film": "Flash Gordon",
+  "year": 1980,
+  "imdb": "tt0080745",
+  "credits": {
+    "cinematography": [
+      "Gilbert Taylor"
+    ],
+    "production": [
+      "Starling Productions",
+      "Famous Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flash_Gordon_(film)"
+    ]
+  },
+  "place": "Broadford Airfield, Ashaig",
+  "city": "Isle of Skye",
+  "country": "United Kingdom",
+  "lat": 57.253306,
+  "lon": -5.824729,
+  "scene": "The airfield under storm clouds",
+  "description": "A small car sits on the tarmac under a bank of heavy cloud with low hills in the distance.",
+  "analysis": "The sky takes up so much space that the car and the buildings below look defenseless against the gathering storm.",
+  "hint": "Use the photographs as a guide to the proportions. At an open public viewpoint elsewhere on Skye, keep the horizon in the lowest quarter beneath a broad expanse of cloud.",
+  "angle": "similar",
+  "ease": 1,
+  "source": "https://www.extstreet.com/Flash_Gordon.html",
+  "caution": "The pin marks the airfield entrance. Do not enter the airfield, stop on the approach or attempt the runway view.",
+  "filesOnly": true,
+  "cue": {
+    "time": "00:04:11",
+    "source": "https://www.extstreet.com/Flash_Gordon.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1726780038328776828776440.jpg",
+    "source": "https://www.extstreet.com/Flash_Gordon.html",
+    "credit": "Flash Gordon (1980) via Ext.Street",
+    "alt": "A small car sits on the tarmac under a bank of heavy cloud with low hills in the distance.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Nasty_weather_for_flying_-_geograph.org.uk_-_783038.jpg/500px-Nasty_weather_for_flying_-_geograph.org.uk_-_783038.jpg",
+    "credit": "James Allan · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nasty_weather_for_flying_-_geograph.org.uk_-_783038.jpg",
+    "alt": "The open airstrip under low clouds with a line of hills beyond."
+  }
+}

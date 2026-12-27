@@ -1,0 +1,45 @@
+{
+  "id": "barton-fink-1991",
+  "film": "Barton Fink",
+  "year": 1991,
+  "imdb": "tt0101410",
+  "credits": {
+    "cinematography": [
+      "Roger Deakins"
+    ],
+    "production": [
+      "Circle Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barton_Fink"
+    ]
+  },
+  "country": "United States",
+  "city": "Malibu",
+  "place": "Zuma Beach",
+  "lat": 34.021,
+  "lon": -118.831,
+  "source": "https://metatake.net/film/locations/barton-fink-1991",
+  "ease": 5,
+  "angle": "similar",
+  "scene": "A walk along the waterline",
+  "description": "Barton walks along the water’s edge with the surf to his left and the coastline fading behind him.",
+  "hint": "Stay above the wet sand. Look along the shore with the water on the left and have a friend walk toward you along the diagonal edge of the foam.",
+  "analysis": "The long white line of surf leads to the only upright figure on the beach.",
+  "metatake": "barton-fink-1991",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_kmhw5b61ejjn/i/6676_mgy1wi_650.jpg",
+    "source": "https://genery.io/title/barton-fink-1991",
+    "kind": "frame",
+    "credit": "Barton Fink (1991) · Genery",
+    "alt": "Barton walks along the water’s edge with the surf to his left and the coastline fading behind him."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/ZumaBeachCountyPark.jpg/960px-ZumaBeachCountyPark.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ZumaBeachCountyPark.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Dave Parker · Wikimedia Commons",
+    "alt": "Waves break on Zuma Beach below a line of low hills."
+  }
+}

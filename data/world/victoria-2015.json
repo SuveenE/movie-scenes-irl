@@ -1,0 +1,56 @@
+{
+  "id": "victoria-2015",
+  "film": "Victoria",
+  "year": 2015,
+  "imdb": "tt4226388",
+  "credits": {
+    "cinematography": [
+      "Sturla Brandth Grøvlen"
+    ],
+    "production": [
+      "MonkeyBoy",
+      "Deutschfilm",
+      "RadicalMedia",
+      "WDR",
+      "Arte",
+      "The Match Factory"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_(2015_film)"
+    ]
+  },
+  "place": "The Westin Grand, Friedrichstraße",
+  "city": "Berlin",
+  "country": "Germany",
+  "lat": 52.51573,
+  "lon": 13.38829,
+  "scene": "Outside the hotel",
+  "description": "A woman in red stands with her back to the camera facing a man beneath the hotel entrance canopy.",
+  "analysis": "The red jacket draws the eye to the conversation while the pale shopfronts and repeated planters make the street behind seem oddly quiet.",
+  "hint": "From a public pavement near the hotel, face across the street. Put one friend close to the lens in a red top and another farther back on the left facing them.",
+  "angle": "different",
+  "ease": 4,
+  "source": "https://www.extstreet.com/Victoria.html",
+  "caution": "Stay on the sidewalk and leave the hotel approach clear.",
+  "cue": {
+    "time": "01:55:10",
+    "source": "https://www.extstreet.com/Victoria.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/70491197579917002146.jpg",
+    "source": "https://www.extstreet.com/Victoria.html",
+    "credit": "Victoria (2015) via Ext.Street",
+    "alt": "A woman in red stands with her back to the camera facing a man beneath the hotel entrance canopy.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Berlin%2C_Mitte%2C_Friedrichstrasse_157-164%2C_Westin_Grand.jpg/500px-Berlin%2C_Mitte%2C_Friedrichstrasse_157-164%2C_Westin_Grand.jpg",
+    "credit": "Jörg Zägel · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Friedrichstrasse_157-164,_Westin_Grand.jpg",
+    "alt": "The corner of the Westin Grand and its arched entrance on Friedrichstraße.",
+    "note": "The photograph faces the building. The film looks away from its entrance toward the opposite side of the street."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "american-graffiti-1973",
+  "film": "American Graffiti",
+  "year": 1973,
+  "imdb": "tt0069704",
+  "credits": {
+    "cinematography": [
+      "Ron Eveslage",
+      "Jan D'Alquen",
+      "Haskell Wexler"
+    ],
+    "production": [
+      "Lucasfilm Ltd.",
+      "The Coppola Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Graffiti"
+    ]
+  },
+  "place": "Kentucky Street, downtown",
+  "city": "Petaluma",
+  "country": "United States",
+  "lat": 38.234531,
+  "lon": -122.641717,
+  "scene": "Curt watches television",
+  "description": "A dark parked car cuts across the bright shop windows where Curt stands watching the screens.",
+  "analysis": "The car hides the lower half of Curt’s body, leaving his silhouette framed by the light of the television sets.",
+  "hint": "From the opposite sidewalk at dusk, frame a lit shop window near the middle. Have a friend look in with their back to you and let a parked car cover the lower right corner.",
+  "angle": "context",
+  "ease": 4,
+  "source": "https://www.extstreet.com/American_Graffiti.html",
+  "caution": "Keep to the sidewalk. Choose a window where photography is welcome.",
+  "cue": {
+    "time": "00:53:15",
+    "source": "https://www.extstreet.com/American_Graffiti.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1429153954346012518733731976562449.jpg",
+    "source": "https://www.extstreet.com/American_Graffiti.html",
+    "credit": "American Graffiti (1973) via Ext.Street",
+    "alt": "A dark parked car cuts across the bright shop windows where Curt stands watching the screens.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Holiday_Open_House_and_Kentucky_Street_Marketplace_-_December_2022_-_Sarah_Stierch_01.jpg/960px-Holiday_Open_House_and_Kentucky_Street_Marketplace_-_December_2022_-_Sarah_Stierch_01.jpg",
+    "credit": "Missvain · Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Holiday_Open_House_and_Kentucky_Street_Marketplace_-_December_2022_-_Sarah_Stierch_01.jpg",
+    "alt": "Shop awnings and a painted pedestrian area on Kentucky Street.",
+    "note": "The photo identifies the shopping street. The original television display is gone."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "alien3-1992",
+  "film": "Alien³",
+  "year": 1992,
+  "imdb": "tt0103644",
+  "credits": {
+    "cinematography": [
+      "Alex Thomson"
+    ],
+    "production": [
+      "20th Century Fox",
+      "Brandywine Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alien_3"
+    ]
+  },
+  "place": "Blast Beach, Nose’s Point",
+  "city": "Seaham",
+  "country": "United Kingdom",
+  "lat": 54.82157,
+  "lon": -1.3216,
+  "scene": "The shore of Fury 161",
+  "description": "A dark curving beach runs below a row of towering industrial shapes with the sea on the left.",
+  "analysis": "The pale line of foam is the only soft curve in a horizon crowded with pointed mechanical shapes.",
+  "hint": "From a marked viewing area at Nose’s Point, look along the shoreline with the sea on the left. Set the horizon high and let the nearest rocks interrupt the lower edge.",
+  "angle": "different",
+  "ease": 3,
+  "source": "https://www.extstreet.com/Alien3.html",
+  "caution": "Use a marked coastal path well back from unstable edges. The pin identifies the headland.",
+  "cue": {
+    "time": "00:03:55",
+    "source": "https://www.extstreet.com/Alien3.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/2659737243168161.jpg",
+    "source": "https://www.extstreet.com/Alien3.html",
+    "credit": "Alien³ (1992) via Ext.Street",
+    "alt": "A dark curving beach runs below a row of towering industrial shapes with the sea on the left.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/The_Blast_Beach_-_geograph.org.uk_-_1358202.jpg/500px-The_Blast_Beach_-_geograph.org.uk_-_1358202.jpg",
+    "credit": "peter robinson · Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Blast_Beach_-_geograph.org.uk_-_1358202.jpg",
+    "alt": "The long curve of Blast Beach seen from above with grass and bare rock in the foreground.",
+    "note": "The photograph faces the other way along the beach. The industrial skyline belongs to the fictional setting."
+  }
+}

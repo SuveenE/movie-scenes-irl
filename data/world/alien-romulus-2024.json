@@ -1,0 +1,49 @@
+{
+  "id": "alien-romulus-2024",
+  "film": "Alien: Romulus",
+  "year": 2024,
+  "imdb": "tt18412256",
+  "credits": {
+    "cinematography": [
+      "Galo Olivares"
+    ],
+    "production": [
+      "20th Century Studios",
+      "Scott Free Productions",
+      "Brandywine Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alien:_Romulus"
+    ]
+  },
+  "place": "Mátra Power Plant",
+  "city": "Visonta",
+  "country": "Hungary",
+  "lat": 47.78,
+  "lon": 20.03,
+  "scene": "The crowd at Jackson’s Star",
+  "description": "Workers walk away through a crowded industrial passage lit by rows of orange lamps.",
+  "analysis": "The lines of lamps draw the workers toward a hazy center, making a huge industrial space feel congested and airless.",
+  "hint": "Use the source images for reference. In an ordinary open hallway, photograph a friend from behind beneath a row of warm lights with shoulders filling the lower corners.",
+  "angle": "context",
+  "ease": 1,
+  "source": "https://moviemaps.org/movies/4w5#pdz",
+  "caution": "The pin marks the nearby village. This is a working power facility. Use existing images only and do not approach the plant.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/2aqi.8w7ugg.940.jpg",
+    "source": "https://moviemaps.org/images/2aqi",
+    "credit": "© 20th Century Studios · MovieMaps",
+    "alt": "Workers walk away through a crowded industrial passage lit by rows of orange lamps.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Abas%C3%A1r%2C_M%C3%A1trai_Er%C5%91m%C5%B1_l%C3%A1tk%C3%A9pe_2021_01.jpg/500px-Abas%C3%A1r%2C_M%C3%A1trai_Er%C5%91m%C5%B1_l%C3%A1tk%C3%A9pe_2021_01.jpg",
+    "credit": "Pasztilla aka Attila Terbócs · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Abas%C3%A1r,_M%C3%A1trai_Er%C5%91m%C5%B1_l%C3%A1tk%C3%A9pe_2021_01.jpg",
+    "alt": "The cooling towers and tall striped stack of the power station from a distance.",
+    "note": "The photo identifies the industrial complex from a distance. The frame shows the dressed colony set at the site."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "the-other-boleyn-girl-2008",
+  "film": "The Other Boleyn Girl",
+  "year": 2008,
+  "imdb": "tt0467200",
+  "credits": {
+    "cinematography": [
+      "Kieran McGugan"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Focus Features",
+      "Relativity Media",
+      "BBC Films",
+      "Scott Rudin Productions",
+      "Ruby Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Other_Boleyn_Girl_(2008_film)"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "Dover",
+  "place": "Dover Castle",
+  "lat": 51.1297,
+  "lon": 1.3214,
+  "source": "https://www.reelstreets.com/films/other-boleyn-girl-the/#tab-one-13",
+  "ease": 2,
+  "angle": "different",
+  "scene": "The Tower of London",
+  "description": "Fog surrounds the square keep and stone walls as Dover Castle stands in for the Tower of London.",
+  "hint": "For a ground-level version use the visitor route near the keep. Frame a low outer wall in front of the taller square tower and try an overcast day.",
+  "analysis": "The fog hides the coast and most of the landscape, reducing the castle to a series of enclosing walls.",
+  "caution": "The film uses a high viewpoint. Check admission and stay on visitor paths.",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_rupnbf1pmts6/i/4535_meeli7_650.jpg",
+    "source": "https://genery.io/title/the-other-boleyn-girl-2008",
+    "kind": "frame",
+    "credit": "The Other Boleyn Girl (2008) · Genery",
+    "alt": "Fog surrounds the square keep and stone walls as Dover Castle stands in for the Tower of London."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/1_dover_castle_aerial_panorama_2017.jpg/960px-1_dover_castle_aerial_panorama_2017.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:1_dover_castle_aerial_panorama_2017.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Chensiyuan · Wikimedia Commons",
+    "alt": "A daylight aerial view of the keep and rings of curtain walls at Dover."
+  }
+}

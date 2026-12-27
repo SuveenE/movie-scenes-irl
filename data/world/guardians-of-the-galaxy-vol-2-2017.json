@@ -1,0 +1,47 @@
+{
+  "id": "guardians-of-the-galaxy-vol-2-2017",
+  "film": "Guardians of the Galaxy Vol. 2",
+  "year": 2017,
+  "imdb": "tt3896198",
+  "credits": {
+    "cinematography": [
+      "Henry Braham"
+    ],
+    "production": [
+      "Marvel Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
+    ]
+  },
+  "place": "South Public Square by East Main Street",
+  "city": "Cartersville",
+  "country": "United States",
+  "lat": 34.165705,
+  "lon": -84.795491,
+  "scene": "The crowd watches the blue mass",
+  "description": "People with phones gather below a towering blue cloud beside the shopfronts of downtown Cartersville.",
+  "analysis": "The small bright screens and tilted heads point up toward the huge blue mass, making it seem to spill beyond the edges of the street.",
+  "hint": "On the public sidewalk near Wall Street, keep a low row of shopfronts on the left. Frame friends from behind as they raise their phones toward the open sky to the right.",
+  "angle": "context",
+  "ease": 3,
+  "source": "https://moviemaps.org/movies/38l#exz",
+  "reference": "https://www.movie-locations.com/movies/g/Guardians-Of-The-Galaxy-2.php",
+  "caution": "Stay out of the parking lanes, traffic and railway area. The blue mass is a digital effect.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/10j8.8albj2.940.jpg",
+    "source": "https://moviemaps.org/images/10j8",
+    "credit": "© Marvel · MovieMaps",
+    "alt": "People with phones gather below a towering blue cloud beside the shopfronts of downtown Cartersville.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Downtown_-_panoramio_%2813%29.jpg/500px-Downtown_-_panoramio_%2813%29.jpg",
+    "credit": "Thomson M · Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Downtown_-_panoramio_(13).jpg",
+    "alt": "A view across the paved downtown square toward the depot and the surrounding brick buildings.",
+    "note": "The photograph looks across the downtown area toward the depot. The frame faces the shopfront side of the square."
+  }
+}

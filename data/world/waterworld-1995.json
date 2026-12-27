@@ -1,0 +1,54 @@
+{
+  "id": "waterworld-1995",
+  "film": "Waterworld",
+  "year": 1995,
+  "imdb": "tt0114898",
+  "credits": {
+    "cinematography": [
+      "Dean Semler"
+    ],
+    "production": [
+      "Gordon Company",
+      "Davis Entertainment",
+      "Licht/Mueller Film Corporation"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Waterworld"
+    ]
+  },
+  "place": "Waipiʻo Valley Lookout, Hawaiʻi",
+  "city": "Honokaʻa",
+  "country": "United States",
+  "lat": 20.1177,
+  "lon": -155.5836,
+  "scene": "Below the waterfall",
+  "description": "A figure stands on dark rocks beneath ribbons of water and a steep green wall.",
+  "analysis": "The small patch of color on the figure draws attention to the scale of the falls against the nearly continuous green slope.",
+  "hint": "Use the existing images to compare the tall green slopes. At a permitted scenic viewpoint, keep the steepest slope on the left and a friend small and well back from the railing on the right.",
+  "angle": "context",
+  "ease": 1,
+  "source": "https://www.extstreet.com/Waterworld.html",
+  "caution": "The pin marks the public overlook. Do not descend into the valley or approach the waterfall. Check posted closures.",
+  "filesOnly": true,
+  "cue": {
+    "time": "02:01:08",
+    "source": "https://www.extstreet.com/Waterworld.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/68316656175993356490657.jpg",
+    "source": "https://www.extstreet.com/Waterworld.html",
+    "credit": "Waterworld (1995) via Ext.Street",
+    "alt": "A figure stands on dark rocks beneath ribbons of water and a steep green wall.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Waipio_Lookout_View.jpg/960px-Waipio_Lookout_View.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Waipio_Lookout_View.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "credit": "Paul Hirst ( Phirst ) · Wikimedia Commons",
+    "alt": "The valley and cliff-lined coast seen from the Waipiʻo overlook.",
+    "note": "The photograph shows the valley from above. The waterfall in the film is outside this view."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "rock-of-ages-2012",
+  "film": "Rock of Ages",
+  "year": 2012,
+  "imdb": "tt1336608",
+  "credits": {
+    "cinematography": [
+      "Bojan Bazelli"
+    ],
+    "production": [
+      "New Line Cinema",
+      "Offspring Entertainment",
+      "Corner Stone Entertainment",
+      "Material Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rock_of_Ages_(2012_film)"
+    ]
+  },
+  "place": "Seminole Hard Rock Hotel & Casino, Florida",
+  "city": "Hollywood",
+  "country": "United States",
+  "lat": 26.051532,
+  "lon": -80.212506,
+  "scene": "The shower of sparks",
+  "description": "Performers occupy the middle of a stage under a bright curtain of falling sparks.",
+  "analysis": "The bright vertical lines of light make the performers appear tiny and place the stage itself at the center of the spectacle.",
+  "hint": "With venue permission, center a pair of performers against the brightest part of the stage. Use ordinary backlighting to outline them and leave dark space along the bottom.",
+  "angle": "context",
+  "ease": 2,
+  "source": "https://moviemaps.org/movies/kv#2nz",
+  "caution": "The venue has changed. Follow event and camera policies and never try to reproduce the pyrotechnics.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/31e.rxe03.940.jpg",
+    "source": "https://moviemaps.org/images/31e",
+    "credit": "© Warner Bros. · MovieMaps",
+    "alt": "Performers occupy the middle of a stage under a bright curtain of falling sparks.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Hard_Rock_Casino_Hotel_Fort_Lauderdale_Florida%2C_June_2021.jpg/960px-Hard_Rock_Casino_Hotel_Fort_Lauderdale_Florida%2C_June_2021.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hard_Rock_Casino_Hotel_Fort_Lauderdale_Florida,_June_2021.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Rob Olivera · Wikimedia Commons",
+    "alt": "The later guitar-shaped hotel tower at the Seminole Hard Rock complex.",
+    "note": "The exterior photo identifies the resort after expansion. It does not show the original stage."
+  }
+}

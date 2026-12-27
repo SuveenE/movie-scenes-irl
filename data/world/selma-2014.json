@@ -1,0 +1,50 @@
+{
+  "id": "selma-2014",
+  "film": "Selma",
+  "year": 2014,
+  "imdb": "tt1020072",
+  "credits": {
+    "cinematography": [
+      "Bradford Young"
+    ],
+    "production": [
+      "Pathé",
+      "Cloud Eight Films",
+      "Plan B Entertainment",
+      "Harpo Films",
+      "Ingenious Media",
+      "Redgill Selma Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Selma_(film)"
+    ]
+  },
+  "country": "United States",
+  "city": "Selma",
+  "place": "Edmund Pettus Bridge",
+  "lat": 32.405556,
+  "lon": -87.018611,
+  "source": "https://www.sceen-it.com/sceen/1726/Selma/Edmund-Pettus-Bridge",
+  "ease": 3,
+  "angle": "different",
+  "scene": "The march across the bridge",
+  "description": "The marchers fill the roadway between the steel sides of the Edmund Pettus Bridge.",
+  "hint": "From the pedestrian walkway look along the span with the steelwork receding toward the center. Keep the walkway clear and photograph the structure itself.",
+  "analysis": "The trusses follow the edges of the procession. Row after row of faces extends beyond the visible slope of the bridge.",
+  "caution": "Respect the civil rights memorial and its visitors. Stay on the pedestrian walkway.",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_phwctmqm450a/i/6832_bw0u35_650.jpg",
+    "source": "https://genery.io/title/selma-2014",
+    "kind": "frame",
+    "credit": "Selma (2014) · Genery",
+    "alt": "The marchers fill the roadway between the steel sides of the Edmund Pettus Bridge."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Edmund_Pettus_Bridge_03.jpg/960px-Edmund_Pettus_Bridge_03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Edmund_Pettus_Bridge_03.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Carol M. Highsmith · Wikimedia Commons",
+    "alt": "The steel arch and piers seen across the Alabama River."
+  }
+}

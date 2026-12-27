@@ -1,0 +1,51 @@
+{
+  "id": "working-girl-1988",
+  "film": "Working Girl",
+  "year": 1988,
+  "imdb": "tt0096463",
+  "credits": {
+    "cinematography": [
+      "Michael Ballhaus"
+    ],
+    "production": [
+      "20th Century Fox"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Working_Girl"
+    ]
+  },
+  "place": "Alexander Hamilton U.S. Custom House, Bowling Green",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.704167,
+  "lon": -74.013611,
+  "scene": "Outside Trask Industries",
+  "description": "A woman in a dark dress steps through glass doors framed by pale stone.",
+  "analysis": "The two strips of pale stone make a second frame inside the picture, separating the arriving figure from the reflection in the doors.",
+  "hint": "Face the entrance from an open public area and zoom until the doorway fills the center. Ask a friend in a dark outfit to walk forward on the right with the stone surround still visible.",
+  "angle": "different",
+  "ease": 4,
+  "source": "https://www.extstreet.com/Working_Girl.html",
+  "caution": "Observe building rules and keep security points and other visitors out of frame.",
+  "cue": {
+    "time": "01:28:07",
+    "source": "https://www.extstreet.com/Working_Girl.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/65979445544024961806667696.jpg",
+    "source": "https://www.extstreet.com/Working_Girl.html",
+    "credit": "Working Girl (1988) via Ext.Street",
+    "alt": "A woman in a dark dress steps through glass doors framed by pale stone.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Alexander_Hamilton_U.S._Custom_House_%2851520726607%29.jpg/960px-Alexander_Hamilton_U.S._Custom_House_%2851520726607%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexander_Hamilton_U.S._Custom_House_(51520726607).jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "ajay_suresh · Wikimedia Commons",
+    "alt": "The columned facade and corner of the Custom House at Bowling Green.",
+    "note": "The location photo takes in the whole building from a corner."
+  }
+}

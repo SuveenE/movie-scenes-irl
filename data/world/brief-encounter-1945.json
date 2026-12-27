@@ -1,0 +1,46 @@
+{
+  "id": "brief-encounter-1945",
+  "film": "Brief Encounter",
+  "year": 1945,
+  "imdb": "tt0037558",
+  "credits": {
+    "production": [
+      "Cineguild"
+    ],
+    "cinematography": [
+      "Robert Krasker"
+    ],
+    "sources": [
+      "https://cineuropa.org/en/film/400912",
+      "https://www.sensesofcinema.com/2004/great-directors/lean/"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "Carnforth",
+  "place": "Carnforth railway station",
+  "lat": 54.129624,
+  "lon": -2.771489,
+  "source": "https://www.networkrail.co.uk/stories/people-and-the-railway-75-years-of-brief-encounter",
+  "ease": 3,
+  "angle": "context",
+  "scene": "Under the station clock",
+  "description": "A round clock hangs high on the left as travelers descend below the platform in a pool of light.",
+  "hint": "Look for the clock from the public visitor area. Set the face in the upper left and use the lines of the canopy to frame the space beneath it. Try monochrome.",
+  "analysis": "The bright clock cuts into the dark roof and draws the eye away from the figures disappearing down the ramp.",
+  "caution": "The photo shows the entrance. Keep away from platform edges and check visitor access.",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_eb9fmlr8wqrz/i/3828_o3u996_650.jpg",
+    "source": "https://genery.io/title/brief-encounter-1945",
+    "kind": "frame",
+    "credit": "Brief Encounter (1945) · Genery",
+    "alt": "A round clock hangs high on the left as travelers descend below the platform in a pool of light."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Carnforth_railway_station.JPG/960px-Carnforth_railway_station.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Carnforth_railway_station.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "Phil Scott, aka User:Our Phellap · Wikimedia Commons",
+    "alt": "Stone frontage of Carnforth station and its entrance from the street."
+  }
+}

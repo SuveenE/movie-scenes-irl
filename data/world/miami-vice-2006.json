@@ -1,0 +1,54 @@
+{
+  "id": "miami-vice-2006",
+  "film": "Miami Vice",
+  "year": 2006,
+  "imdb": "tt0430357",
+  "credits": {
+    "cinematography": [
+      "Dion Beebe"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Motion Picture ETA Produktionsgesellschaft mbH & Co. KG",
+      "Forward Pass",
+      "Metropolis Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Miami_Vice_(film)"
+    ]
+  },
+  "place": "Marina beside Murano Grande",
+  "city": "Miami Beach",
+  "country": "United States",
+  "lat": 25.772843,
+  "lon": -80.140324,
+  "scene": "After the boat race",
+  "description": "A man in sunglasses turns toward us with a line of spectators behind him near the water.",
+  "analysis": "The near face almost touches the top of the picture, pushing the spectators behind into a narrow band of movement.",
+  "hint": "From an open public waterfront path near the marina, hold the phone just below eye level. Put a friend in sunglasses close at left, turning toward you, and leave room to the right for the water.",
+  "angle": "context",
+  "ease": 4,
+  "source": "https://www.extstreet.com/Miami_Vice.html",
+  "caution": "Use public waterfront paths only. Avoid residential areas and private docks.",
+  "cue": {
+    "time": "00:03:34",
+    "source": "https://www.extstreet.com/Miami_Vice.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1965412424858341390282.jpg",
+    "source": "https://www.extstreet.com/Miami_Vice.html",
+    "credit": "Miami Vice (2006) via Ext.Street",
+    "alt": "A man in sunglasses turns toward us with a line of spectators behind him near the water.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Muranograndeatportofino.jpg/960px-Muranograndeatportofino.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Muranograndeatportofino.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Averette at English Wikipedia · Wikimedia Commons",
+    "alt": "Curved glass towers rising over the marina at Murano Grande.",
+    "note": "The photo identifies the marina by its towers. The film looks along the waterfront at crowd level."
+  }
+}

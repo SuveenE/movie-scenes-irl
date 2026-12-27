@@ -1,0 +1,51 @@
+{
+  "id": "cocoon-1985",
+  "film": "Cocoon",
+  "year": 1985,
+  "imdb": "tt0088933",
+  "credits": {
+    "cinematography": [
+      "Donald Peterman"
+    ],
+    "production": [
+      "Zanuck/Brown Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cocoon_(film)"
+    ]
+  },
+  "place": "John’s Pass Village",
+  "city": "Madeira Beach",
+  "country": "United States",
+  "lat": 27.785621,
+  "lon": -82.781129,
+  "scene": "Jack’s boat at the dock",
+  "description": "A white cabin cruiser fills the middle of the picture with a narrow wooden dock below it.",
+  "analysis": "The boat’s white cabin rises above the distant shoreline, making the little dock feel like the threshold to a much larger world.",
+  "hint": "Use a public section of the boardwalk to frame a stationary boat broadside. Keep the far shore high and leave a narrow strip of boardwalk in the foreground.",
+  "angle": "context",
+  "ease": 3,
+  "source": "https://www.extstreet.com/Cocoon.html",
+  "caution": "Stay on public pedestrian paths and clear of working docks.",
+  "cue": {
+    "time": "00:08:43",
+    "source": "https://www.extstreet.com/Cocoon.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/1868951133932238.jpg",
+    "source": "https://www.extstreet.com/Cocoon.html",
+    "credit": "Cocoon (1985) via Ext.Street",
+    "alt": "A white cabin cruiser fills the middle of the picture with a narrow wooden dock below it.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Sunset_on_John%27s_Pass_Madeira_Beach%2C_Florida_-_panoramio.jpg/960px-Sunset_on_John%27s_Pass_Madeira_Beach%2C_Florida_-_panoramio.jpg",
+    "credit": "Richard Mc Neil · Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunset_on_John%27s_Pass_Madeira_Beach,_Florida_-_panoramio.jpg",
+    "alt": "The waterfront at John’s Pass beneath streaks of pink sunset light.",
+    "note": "The waterfront has been redeveloped. The photo shows the wider area across the water."
+  }
+}

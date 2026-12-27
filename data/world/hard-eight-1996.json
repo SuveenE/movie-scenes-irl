@@ -1,0 +1,51 @@
+{
+  "id": "hard-eight-1996",
+  "film": "Hard Eight",
+  "year": 1996,
+  "imdb": "tt0119256",
+  "credits": {
+    "cinematography": [
+      "Robert Elswit"
+    ],
+    "production": [
+      "Rysher Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hard_Eight_(film)"
+    ]
+  },
+  "place": "Peppermill Resort, South Virginia Street",
+  "city": "Reno",
+  "country": "United States",
+  "lat": 39.497745,
+  "lon": -119.80145,
+  "scene": "Outside Sydney’s hotel",
+  "description": "Two men stand under red lights with the hood of a white car cutting across the lower right.",
+  "analysis": "The white hood interrupts the dark foreground and points toward the gap between the two men beneath the strip of red light.",
+  "hint": "From an approved pedestrian area, frame two friends beneath the entrance canopy as the lights come on. Leave space low on the right for a passing car.",
+  "angle": "context",
+  "ease": 3,
+  "source": "https://www.extstreet.com/Hard_Eight.html",
+  "caution": "Ask the hotel about photography. Stay off the driveway and away from gaming areas.",
+  "cue": {
+    "time": "01:20:07",
+    "source": "https://www.extstreet.com/Hard_Eight.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/56960827876713220710288.jpg",
+    "source": "https://www.extstreet.com/Hard_Eight.html",
+    "credit": "Hard Eight (1996) via Ext.Street",
+    "alt": "Two men stand under red lights with the hood of a white car cutting across the lower right.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Peppermill_Reno.jpg/960px-Peppermill_Reno.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Peppermill_Reno.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Lvtalon at English Wikipedia · Wikimedia Commons",
+    "alt": "The long Peppermill hotel facade and its covered entrance in daylight.",
+    "note": "The hotel has been redeveloped. The photo identifies the resort from farther back."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "brazil-1985",
+  "film": "Brazil",
+  "year": 1985,
+  "imdb": "tt0088846",
+  "credits": {
+    "cinematography": [
+      "Roger Pratt"
+    ],
+    "production": [
+      "Embassy International Pictures",
+      "Brazil Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brazil_(1985_film)"
+    ]
+  },
+  "place": "Millennium Mills, Royal Victoria Dock",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.505318,
+  "lon": 0.030173,
+  "scene": "Lowry visits the Buttle family",
+  "description": "Lowry looks up from beside his car at repeating floors of a huge gray building.",
+  "analysis": "The extreme low angle makes the walls seem to fold over Lowry, reducing the open sky to a small pale patch above his head.",
+  "hint": "From a public waterfront viewpoint across the dock, crop into a bank of upper windows and put a friend in the right foreground looking up. Keep the roofline just out of frame.",
+  "angle": "different",
+  "ease": 2,
+  "source": "https://www.extstreet.com/Brazil.html",
+  "caution": "The original complex has changed. Stay on public waterfront paths and outside all barriers.",
+  "cue": {
+    "time": "00:40:51",
+    "source": "https://www.extstreet.com/Brazil.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/57195767205713201.jpg",
+    "source": "https://www.extstreet.com/Brazil.html",
+    "credit": "Brazil (1985) via Ext.Street",
+    "alt": "Lowry looks up from beside his car at repeating floors of a huge gray building.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Millennium_Mills%2C_Royal_Victoria_Dock%2C_London_-_2023-06-04.jpg/500px-Millennium_Mills%2C_Royal_Victoria_Dock%2C_London_-_2023-06-04.jpg",
+    "credit": "The wub · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Millennium_Mills,_Royal_Victoria_Dock,_London_-_2023-06-04.jpg",
+    "alt": "The broad industrial facade at Millennium Mills reflected in the dock.",
+    "note": "The dockside photo shows the surviving mill from farther away. The film looks up into a corner of the complex."
+  }
+}

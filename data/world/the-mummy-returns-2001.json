@@ -1,0 +1,45 @@
+{
+  "id": "the-mummy-returns-2001",
+  "film": "The Mummy Returns",
+  "year": 2001,
+  "imdb": "tt0209163",
+  "credits": {
+    "cinematography": [
+      "Adrian Biddle"
+    ],
+    "production": [
+      "Alphaville Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Mummy_Returns"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "London",
+  "place": "Tower Bridge",
+  "lat": 51.5056,
+  "lon": -0.0753,
+  "source": "https://www.sceen-it.com/sceen/1969/The-Mummy-Returns/Tower-Bridge",
+  "ease": 4,
+  "angle": "different",
+  "scene": "The skyline at night",
+  "description": "The twin towers of Tower Bridge appear beyond a dark rooftop in a night view of London.",
+  "hint": "From the riverside west of the bridge, place both towers on the right and include a dark railing or roofline low on the left. Try blue hour.",
+  "analysis": "The towers rise out of a nearly black band of rooftops. Their small points of light give the skyline depth.",
+  "caution": "The film view is elevated and includes effects. Use the riverside for a lower version.",
+  "still": {
+    "url": "https://cdn.genery.online/scene/ttl_k89o39qzw0qh/i/1288_gveplj_650.jpg",
+    "source": "https://genery.io/title/the-mummy-returns-2001",
+    "kind": "frame",
+    "credit": "The Mummy Returns (2001) · Genery",
+    "alt": "The twin towers of Tower Bridge appear beyond a dark rooftop in a night view of London."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tower_Bridge_at_Dawn.jpg/960px-Tower_Bridge_at_Dawn.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Fuzzypiggy · Wikimedia Commons",
+    "alt": "Tower Bridge and its reflection in the Thames at dawn."
+  }
+}

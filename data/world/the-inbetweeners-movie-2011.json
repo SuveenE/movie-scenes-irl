@@ -1,0 +1,53 @@
+{
+  "id": "the-inbetweeners-movie-2011",
+  "film": "The Inbetweeners Movie",
+  "year": 2011,
+  "imdb": "tt1716772",
+  "credits": {
+    "cinematography": [
+      "Ben Wheeler"
+    ],
+    "production": [
+      "Film4",
+      "Bwark Productions",
+      "Young Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Inbetweeners_Movie"
+    ]
+  },
+  "place": "Platja de Magaluf, Mallorca",
+  "city": "Magaluf",
+  "country": "Spain",
+  "lat": 39.511,
+  "lon": 2.5375,
+  "scene": "The boat party",
+  "description": "A long line of people stretches across a narrow jetty to a white party boat.",
+  "analysis": "The turquoise water isolates a thin horizontal line of figures, making it easy to follow the queue all the way to the boat.",
+  "hint": "Use a permitted shore viewpoint with a view along the beach. Frame a line of friends against the water, leaving room at the right for a passing boat.",
+  "angle": "context",
+  "ease": 2,
+  "source": "https://www.extstreet.com/The_Inbetweeners_Movie.html",
+  "caution": "The high viewpoint may be inaccessible. Stay on the public shore away from boarding ramps.",
+  "cue": {
+    "time": "01:14:00",
+    "source": "https://www.extstreet.com/The_Inbetweeners_Movie.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/52145753654498976077509425350842329396953.jpg",
+    "source": "https://www.extstreet.com/The_Inbetweeners_Movie.html",
+    "credit": "The Inbetweeners Movie (2011) via Ext.Street",
+    "alt": "A long line of people stretches across a narrow jetty to a white party boat.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Magalluf-Mallorca-rafax.JPG/960px-Magalluf-Mallorca-rafax.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Magalluf-Mallorca-rafax.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "Rafael Ortega Díaz · Wikimedia Commons",
+    "alt": "The sandy waterfront and hotels of Magaluf seen from the water.",
+    "note": "The photo shows the bay. The boat and boarding jetty are outside this view."
+  }
+}

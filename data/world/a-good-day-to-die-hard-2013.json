@@ -1,0 +1,48 @@
+{
+  "id": "a-good-day-to-die-hard-2013",
+  "film": "A Good Day to Die Hard",
+  "year": 2013,
+  "imdb": "tt1606378",
+  "credits": {
+    "cinematography": [
+      "Jonathan Sela"
+    ],
+    "production": [
+      "Giant Pictures",
+      "Temple Hill Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Good_Day_to_Die_Hard"
+    ]
+  },
+  "place": "Adria Palace, Szabadság tér",
+  "city": "Budapest",
+  "country": "Hungary",
+  "lat": 47.504815,
+  "lon": 19.049265,
+  "scene": "The winding stairs",
+  "description": "A dark stairwell curls around a central shaft with blue light catching the upper rail.",
+  "analysis": "The spiral makes it hard to read the floor level and turns the movement on the stairs into a circling pattern.",
+  "hint": "Use the reference images to compare the rails and curved ceiling. For an accessible version, frame an ordinary staircase from its foot and let one rail curve into a dark corner.",
+  "angle": "context",
+  "ease": 1,
+  "source": "https://moviemaps.org/movies/3l7#mtp",
+  "caution": "The palace interior may be closed. Do not enter without permission or lean over a stair rail.",
+  "filesOnly": true,
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1x12.3usfka.940.jpg",
+    "source": "https://moviemaps.org/images/1x12",
+    "credit": "© Twentieth Century Fox Film Corporation and TSG Entertainment Finance LLC · MovieMaps",
+    "alt": "A dark stairwell curls around a central shaft with blue light catching the upper rail.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Budapest%2C_Szabads%C3%A1g_t%C3%A9r_16%2C_Adria-palota%2C_22.jpg/500px-Budapest%2C_Szabads%C3%A1g_t%C3%A9r_16%2C_Adria-palota%2C_22.jpg",
+    "credit": "Random photos 1989 · Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Budapest,_Szabads%C3%A1g_t%C3%A9r_16,_Adria-palota,_22.jpg",
+    "alt": "A stone flight of stairs under a high arch inside Adria Palace.",
+    "note": "The photograph shows a staircase in the palace, viewed from below. The exact spiral is not confirmed."
+  }
+}

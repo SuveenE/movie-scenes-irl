@@ -1,0 +1,51 @@
+{
+  "id": "fatal-attraction-1987",
+  "film": "Fatal Attraction",
+  "year": 1987,
+  "imdb": "tt0093010",
+  "credits": {
+    "cinematography": [
+      "Howard Atherton"
+    ],
+    "production": [
+      "Jaffe/Lansing Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fatal_Attraction"
+    ]
+  },
+  "place": "Playland boardwalk",
+  "city": "Rye",
+  "country": "United States",
+  "lat": 40.9675,
+  "lon": -73.6739,
+  "scene": "Ice cream on the boardwalk",
+  "description": "Alex and Ellen face a vendor with colorful treats and the waterfront railing behind them.",
+  "analysis": "The bright treats hang between the vendor and the pair, giving the conversation a cheerful surface against the pale water.",
+  "hint": "From a clear spot on the boardwalk, point toward the water with the railing level. Frame two friends chest high and let another hand enter with an ice cream cone from the right.",
+  "angle": "different",
+  "ease": 4,
+  "source": "https://www.extstreet.com/Fatal_Attraction.html",
+  "caution": "Check the boardwalk is open and keep other visitors out of frame.",
+  "cue": {
+    "time": "01:37:13",
+    "source": "https://www.extstreet.com/Fatal_Attraction.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/49210748198633542451548001288895.jpg",
+    "source": "https://www.extstreet.com/Fatal_Attraction.html",
+    "credit": "Fatal Attraction (1987) via Ext.Street",
+    "alt": "Alex and Ellen face a vendor with colorful treats and the waterfront railing behind them.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Rye_Beach_Boardwalk.jpg/120px-Rye_Beach_Boardwalk.jpg",
+    "credit": "PointsofNoReturn · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rye_Beach_Boardwalk.jpg",
+    "alt": "Wooden boards beside a green fence and the beach at Rye Playland.",
+    "note": "The photo looks along the waterfront. The film faces across the boards from a counter."
+  }
+}

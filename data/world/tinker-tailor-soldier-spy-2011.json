@@ -1,0 +1,55 @@
+{
+  "id": "tinker-tailor-soldier-spy-2011",
+  "film": "Tinker Tailor Soldier Spy",
+  "year": 2011,
+  "imdb": "tt1340800",
+  "credits": {
+    "cinematography": [
+      "Hoyte van Hoytema"
+    ],
+    "production": [
+      "StudioCanal",
+      "Karla Films",
+      "Paradis Films",
+      "Kinowelt Filmproduktion",
+      "Working Title Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tinker_Tailor_Soldier_Spy_(film)"
+    ]
+  },
+  "place": "Fisherman’s Bastion",
+  "city": "Budapest",
+  "country": "Hungary",
+  "lat": 47.5027,
+  "lon": 19.0344,
+  "scene": "Budapest through the arches",
+  "description": "The parliament dome appears beyond a line of dark stone arches with a figure at the right.",
+  "analysis": "The dark central pillar divides the city into separate glimpses, allowing the figure and the distant dome to occupy different windows.",
+  "hint": "From an open visitor terrace facing the river, frame the distant dome through one of the arches. Expose for the sky and have a friend stand within the neighboring opening.",
+  "angle": "different",
+  "ease": 3,
+  "source": "https://www.extstreet.com/Tinker_Tailor_Soldier_Spy.html",
+  "caution": "Observe terrace hours and ticket requirements. Keep clear of railings and pathways.",
+  "cue": {
+    "time": "00:02:51",
+    "source": "https://www.extstreet.com/Tinker_Tailor_Soldier_Spy.html",
+    "note": "Ext.Street lists this frame time. Other releases may differ."
+  },
+  "still": {
+    "url": "https://www.extstreet.com/stills/50137377792729447378926127480794745667805982.jpg",
+    "source": "https://www.extstreet.com/Tinker_Tailor_Soldier_Spy.html",
+    "credit": "Tinker Tailor Soldier Spy (2011) via Ext.Street",
+    "alt": "The parliament dome appears beyond a line of dark stone arches with a figure at the right.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Hal%C3%A1szb%C3%A1stya_2017.jpg/960px-Hal%C3%A1szb%C3%A1stya_2017.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hal%C3%A1szb%C3%A1stya_2017.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Brian Adamson · Wikimedia Commons",
+    "alt": "The pointed towers and open arches of Fisherman’s Bastion seen from the square.",
+    "note": "The photo faces the terrace from the square. The film looks outward over the Danube."
+  }
+}

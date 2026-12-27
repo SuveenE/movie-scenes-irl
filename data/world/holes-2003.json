@@ -1,0 +1,49 @@
+{
+  "id": "holes-2003",
+  "film": "Holes",
+  "year": 2003,
+  "imdb": "tt0311289",
+  "credits": {
+    "cinematography": [
+      "Stephen St. John"
+    ],
+    "production": [
+      "Walt Disney Pictures",
+      "Walden Media",
+      "Phoenix Pictures",
+      "Chicago Pacific Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Holes_(film)"
+    ]
+  },
+  "place": "Former Sixth Street Viaduct",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.038513,
+  "lon": -118.228095,
+  "scene": "Running along the parapet",
+  "description": "A boy runs past the old concrete railing below an expanse of pale sky.",
+  "analysis": "The row of dark openings in the concrete parapet repeats the runner’s stride and emphasizes how far he has to go.",
+  "hint": "For a modern variation, use an open pedestrian walkway on the new bridge. Photograph a friend walking in profile from left to right, with the railing across the lower half.",
+  "angle": "context",
+  "ease": 2,
+  "source": "https://moviemaps.org/movies/26r#9xv",
+  "caution": "Use only the pedestrian path, away from bicycles and moving traffic. Never climb the arches or railings.",
+  "still": {
+    "url": "https://storage.googleapis.com/moviemaps/img/1koy.5l0ecj.940.jpg",
+    "source": "https://moviemaps.org/images/1koy",
+    "credit": "© Walden Media, LLC · MovieMaps",
+    "alt": "A boy runs past the old concrete railing below an expanse of pale sky.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sixth_Street_Viaduct_from_northeast.jpg/960px-Sixth_Street_Viaduct_from_northeast.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sixth_Street_Viaduct_from_northeast.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Spaghettifier · Wikimedia Commons",
+    "alt": "The sweeping concrete arches of the replacement viaduct over the Los Angeles River.",
+    "note": "The original bridge was replaced. The photo shows the new crossing at the same site."
+  }
+}
