@@ -1,0 +1,43 @@
+{
+  "id": "roja-1992",
+  "film": "Roja",
+  "year": 1992,
+  "imdb": "tt0105271",
+  "credits": {
+    "cinematography": [
+      "Santosh Sivan"
+    ],
+    "production": [
+      "Kavithalayaa Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roja_(film)"
+    ]
+  },
+  "country": "India",
+  "city": "Hogenakkal",
+  "place": "Hogenakkal Falls",
+  "lat": 12.1182,
+  "lon": 77.77385,
+  "scene": "The falls in Roja",
+  "description": "White water tumbles through a deep gap in dark rock under the tree line.",
+  "analysis": "The narrow white streaks stand out against the nearly vertical dark faces.",
+  "hint": "From a designated viewpoint, zoom into a gap where two rock walls frame the stream. Keep the trees near the top edge.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/roja#dil-hai-chota-sa-song-ii",
+  "caution": "Check seasonal closures and stay behind barriers.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Dil_Hai_Chota_sa_song_-_II-25e3098380801bb55eb7d21f1c30daa3.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/roja#dil-hai-chota-sa-song-ii",
+    "kind": "frame",
+    "credit": "Roja (1992) · Filmapia",
+    "alt": "White water tumbles through a deep gap in dark rock under the tree line."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Hogenakkal_Falls-f92f940c59252f060bad401ee90e6f04.jpg",
+    "source": "https://www.filmapia.com/scout/places/hogenakkal-falls",
+    "credit": "Filmapia",
+    "alt": "The falls spread over jagged rock in the mist."
+  }
+}

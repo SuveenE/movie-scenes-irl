@@ -1,0 +1,43 @@
+{
+  "id": "yuva-2004",
+  "film": "Yuva",
+  "year": 2004,
+  "imdb": "tt0382383",
+  "credits": {
+    "cinematography": [
+      "Ravi K. Chandran"
+    ],
+    "production": [
+      "Madras Talkies"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yuva"
+    ]
+  },
+  "country": "India",
+  "city": "Kolkata",
+  "place": "Vidyasagar Setu",
+  "lat": 22.557105,
+  "lon": 88.327757,
+  "scene": "On the bridge",
+  "description": "A man turns against the cables and tall tower of Vidyasagar Setu.",
+  "analysis": "The diagonal cables converge behind the man’s shoulder, pulling attention towards the tower.",
+  "hint": "From a permitted riverside path near Prinsep Ghat, zoom towards a tower. Place a friend on the left looking away, with the cables visible on the right.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/yuva#site-of-the-accident",
+  "caution": "The pin identifies the bridge. Use the riverbank and never stop or pose on the roadway.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Site_of_the_accident_-ee5a4e6323e5f16216c003cbaf5e2da1.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/yuva#site-of-the-accident",
+    "kind": "frame",
+    "credit": "Yuva (2004) · Filmapia",
+    "alt": "A man turns against the cables and tall tower of Vidyasagar Setu."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Vidyasagar_Setu-c4d56d1f103680cd61660725b20883d7.jpg",
+    "source": "https://www.filmapia.com/scout/places/vidyasagar-setu",
+    "credit": "Filmapia",
+    "alt": "The cable-stayed bridge crosses the river in a side view."
+  }
+}

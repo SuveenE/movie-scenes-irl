@@ -1,0 +1,45 @@
+{
+  "id": "newton-2017",
+  "film": "Newton",
+  "year": 2017,
+  "imdb": "tt6484982",
+  "credits": {
+    "cinematography": [
+      "Swapnil S. Sonawane"
+    ],
+    "production": [
+      "Eros International",
+      "Drishyam Films",
+      "Colour Yellow Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newton_(film)"
+    ]
+  },
+  "country": "India",
+  "city": "Dalli Rajhara",
+  "place": "Forest near Dalli Rajhara",
+  "lat": 20.58,
+  "lon": 81.08,
+  "scene": "The election team",
+  "description": "Newton walks at the head of a group between thin sunlit trees.",
+  "analysis": "The bright gaps in the trees make a pattern behind the central face. The people farther back fall out of focus.",
+  "hint": "Use an open public woodland path where you live. Frame a friend head on with a few companions several steps behind. Focus on the nearest face.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/newton#newton-and-the-election-team",
+  "caution": "The pin marks the town near the production area. The route is unconfirmed. Avoid remote forest areas and use ordinary clothing.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Newton_and_the_Election_Team-d41d8cd98f00b204e9800998ecf8427e_Ium5fKB.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/newton#newton-and-the-election-team",
+    "kind": "frame",
+    "credit": "Newton (2017) · Filmapia",
+    "alt": "Newton walks at the head of a group between thin sunlit trees."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Dalli_Rajhara_Forest-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/dalli-rajhara-forest",
+    "credit": "Filmapia",
+    "alt": "A trail climbs through a forest of slender trunks."
+  }
+}

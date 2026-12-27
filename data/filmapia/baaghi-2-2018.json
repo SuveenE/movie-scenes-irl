@@ -1,0 +1,43 @@
+{
+  "id": "baaghi-2-2018",
+  "film": "Baaghi 2",
+  "year": 2018,
+  "imdb": "tt6843812",
+  "credits": {
+    "cinematography": [
+      "Santhana Krishnan Ravichandran"
+    ],
+    "production": [
+      "Nadiadwala Grandson Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baaghi_2"
+    ]
+  },
+  "country": "India",
+  "city": "Old Goa",
+  "place": "St. Augustine’s Tower",
+  "lat": 15.500417,
+  "lon": 73.906611,
+  "scene": "Lo Safar at the ruins",
+  "description": "A solitary figure stands below the tall ruined tower in a sharply tilted view.",
+  "analysis": "The ground rises to the right and the tower leans left, opening a bright wedge around the figure.",
+  "hint": "From the marked visitor area, keep the tower at the far left and place a friend low on the right. Rotate the phone slightly until the ground crosses the frame diagonally.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/baaghi-2#lo-safar-song-i",
+  "caution": "Stay outside closed areas and away from unstable masonry.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Lo_Safar_song-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/baaghi-2#lo-safar-song-i",
+    "kind": "frame",
+    "credit": "Baaghi 2 (2018) · Filmapia",
+    "alt": "A solitary figure stands below the tall ruined tower in a sharply tilted view."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/St.Augustines_Ruins-b9a831e32c232954973121f3cc1cce1a.jpg",
+    "source": "https://www.filmapia.com/scout/places/staugustines-ruins",
+    "credit": "Filmapia",
+    "alt": "A single section of the church tower rises against a pale sky."
+  }
+}

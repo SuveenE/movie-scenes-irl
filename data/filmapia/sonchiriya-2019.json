@@ -1,0 +1,44 @@
+{
+  "id": "sonchiriya-2019",
+  "film": "Sonchiriya",
+  "year": 2019,
+  "imdb": "tt8108200",
+  "credits": {
+    "cinematography": [
+      "Anuj Rakesh Dhawan"
+    ],
+    "production": [
+      "RSVP Movies",
+      "MacGuffin Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sonchiriya"
+    ]
+  },
+  "country": "India",
+  "city": "Chambal Valley",
+  "place": "National Chambal Sanctuary",
+  "lat": 26.768198,
+  "lon": 78.644579,
+  "scene": "Crossing the Chambal",
+  "description": "A small boat drifts across still water in front of a narrow band of hills.",
+  "analysis": "The dark boat is the only break in the pale band of water. Its small size leaves room for the empty sky.",
+  "hint": "On an authorized sanctuary visit, frame a distant boat against a low stretch of bank. Put the boat left of center and leave the upper half open.",
+  "ease": 2,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/sonchiriya#protecting-sonchiriya",
+  "caution": "The pin marks the sanctuary. The exact crossing is uncertain. Follow your guide and keep away from wildlife.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/On_Run-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/sonchiriya#protecting-sonchiriya",
+    "kind": "frame",
+    "credit": "Sonchiriya (2019) · Filmapia",
+    "alt": "A small boat drifts across still water in front of a narrow band of hills."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/National_Chambal_Sanctuary-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/national-chambal-sanctuary",
+    "credit": "Filmapia",
+    "alt": "Birds gather along a sandy bend of the river."
+  }
+}

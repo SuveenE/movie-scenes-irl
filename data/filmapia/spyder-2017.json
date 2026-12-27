@@ -1,0 +1,44 @@
+{
+  "id": "spyder-2017",
+  "film": "Spyder",
+  "year": 2017,
+  "imdb": "tt6522546",
+  "credits": {
+    "cinematography": [
+      "Santosh Sivan"
+    ],
+    "production": [
+      "NVR Cinema LLP",
+      "Reliance Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spyder_(film)"
+    ]
+  },
+  "country": "Germany",
+  "city": "Rust",
+  "place": "Euro-Mir, Europa-Park",
+  "lat": 48.264722,
+  "lon": 7.719722,
+  "scene": "Above the theme park",
+  "description": "A cylindrical blue tower glows beside the night skyline.",
+  "analysis": "The narrow tower interrupts a broad strip of lights, separating the land from dark sky.",
+  "hint": "From a permitted park walkway near dusk, isolate a single cylinder with the lights low on its left. Crop the base to approximate the high viewpoint.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/spyder#shiva-and-bhairava-in-roller-coaster",
+  "caution": "Check park tickets and photography rules. Keep the phone put away on rides.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Shiva_and_Bhairava_in_roller_coaster-686ccb64342d08492d39a91e4f7bbff7.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/spyder#shiva-and-bhairava-in-roller-coaster",
+    "kind": "frame",
+    "credit": "Spyder (2017) · Filmapia",
+    "alt": "A cylindrical blue tower glows beside the night skyline."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Euro_Mir-0c3cd7869e0dbdeb01f34d07cbfa1c4a.jpg",
+    "source": "https://www.filmapia.com/scout/places/euro-mir",
+    "credit": "Filmapia",
+    "alt": "A roller coaster curves around reflective cylindrical towers."
+  }
+}

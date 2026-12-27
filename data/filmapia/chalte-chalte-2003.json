@@ -1,0 +1,43 @@
+{
+  "id": "chalte-chalte-2003",
+  "film": "Chalte Chalte",
+  "year": 2003,
+  "imdb": "tt0346723",
+  "credits": {
+    "cinematography": [
+      "Ashok Mehta"
+    ],
+    "production": [
+      "Dreamz Unlimited"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chalte_Chalte_(2003_film)"
+    ]
+  },
+  "country": "Greece",
+  "city": "Mykonos",
+  "place": "Panagia Paraportiani",
+  "lat": 37.4471,
+  "lon": 25.3257,
+  "scene": "White walls under blue sky",
+  "description": "A dancer in pink stands beside the brilliant white church.",
+  "analysis": "The pale curves occupy most of the right half. The color of the dancer holds the much narrower strip on the left.",
+  "hint": "From the public lane, place a friend left of the white wall. Hold the phone low and lower the exposure until the shape of the roof returns.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/chalte-chalte#tauba-tumhare-yeh-ishaare-song-iii",
+  "caution": "Respect services and use a still pose away from the entrance.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Tauba_tumhare_yeh_ishaare_song_-_III-0272f55dc1b66e68f84c89028edd5503.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/chalte-chalte#tauba-tumhare-yeh-ishaare-song-iii",
+    "kind": "frame",
+    "credit": "Chalte Chalte (2003) · Filmapia",
+    "alt": "A dancer in pink stands beside the brilliant white church."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/user_on_scene_location/Tauba_tumhare_yeh_ishaare_song_-_III-1214d0e8d2ea11f773134e85089c4f38.jpg",
+    "source": "https://www.filmapia.com/scout/places/church-of-panagia-paraportiani",
+    "credit": "Filmapia",
+    "alt": "The rounded walls and bell opening beside a visitor."
+  }
+}

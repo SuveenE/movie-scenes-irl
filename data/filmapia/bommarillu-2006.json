@@ -1,0 +1,42 @@
+{
+  "id": "bommarillu-2006",
+  "film": "Bommarillu",
+  "year": 2006,
+  "imdb": "tt0843326",
+  "credits": {
+    "cinematography": [
+      "Vijay K. Chakravarthy"
+    ],
+    "production": [
+      "Sri Venkateswara Creations"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bommarillu"
+    ]
+  },
+  "country": "Germany",
+  "city": "Frankfurt",
+  "place": "Alte Oper",
+  "lat": 50.115833,
+  "lon": 8.671944,
+  "scene": "By the fountain",
+  "description": "A figure passes a fountain in front of the opera house in Kannulu Therichina.",
+  "analysis": "The building fills one half of the frame. Spray from the fountain breaks up the open space across the other half.",
+  "hint": "Stand beside the fountain on Opernplatz with the opera house on your left. Put a walking friend between the arches and the water and keep the skyline level.",
+  "ease": 5,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/bommarillu#kannulu-terrichi-song-ii",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Kannulu_Terrichi_song_-_II-fd7f89e638dd2beadafcb3f28b695949.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/bommarillu#kannulu-terrichi-song-ii",
+    "kind": "frame",
+    "credit": "Bommarillu (2006) · Filmapia",
+    "alt": "A figure passes a fountain in front of the opera house in Kannulu Therichina."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Alte_Oper-1f47d243a81cccd3296249b6223c75d5.jpg",
+    "source": "https://www.filmapia.com/scout/places/alte-oper",
+    "credit": "Filmapia",
+    "alt": "The arched entrance of the Old Opera from across the square."
+  }
+}

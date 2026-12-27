@@ -1,0 +1,45 @@
+{
+  "id": "bol-bachchan-2012",
+  "film": "Bol Bachchan",
+  "year": 2012,
+  "imdb": "tt1728986",
+  "credits": {
+    "cinematography": [
+      "Dudley"
+    ],
+    "production": [
+      "Ajay Devgn FFilms",
+      "Shree Ashtavinayak Cine Vision",
+      "Shree Ashtavinayak LFS Infra"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bol_Bachchan"
+    ]
+  },
+  "country": "India",
+  "city": "Jaipur",
+  "place": "Amber Fort",
+  "lat": 26.9859,
+  "lon": 75.8507,
+  "scene": "Nachle Nachle in the courtyard",
+  "description": "A dancer in a checked shirt reaches forward in front of a crowd beneath the arches.",
+  "analysis": "The arm reaches almost to the lens, standing out from a broad field of pink and red.",
+  "hint": "In an open visitor area, center a friend in a checked shirt with an arcade behind them. Hold the phone low and ask them to reach forward with one hand.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/bol-bachchan#nachle-nachle-song",
+  "caution": "Check admission and photo rules. Avoid blocking entrances.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Nachle_nachle_song-86e45a01c7abb5b6b1e9b56f94118bf3.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/bol-bachchan#nachle-nachle-song",
+    "kind": "frame",
+    "credit": "Bol Bachchan (2012) · Filmapia",
+    "alt": "A dancer in a checked shirt reaches forward in front of a crowd beneath the arches."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Amber_Fort-c25be70d73ae6a13b504d119122fb61b.jpg",
+    "source": "https://www.filmapia.com/scout/places/ameramber-fort",
+    "credit": "Filmapia",
+    "alt": "The decorated gateway of Amber Fort and the courtyard below."
+  }
+}

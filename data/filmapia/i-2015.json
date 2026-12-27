@@ -1,0 +1,43 @@
+{
+  "id": "i-2015",
+  "film": "I",
+  "year": 2015,
+  "imdb": "tt2302966",
+  "credits": {
+    "cinematography": [
+      "P. C. Sreeram"
+    ],
+    "production": [
+      "Aascar Films Pvt. Ltd."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/I_(2015_film)"
+    ]
+  },
+  "country": "China",
+  "city": "Hongcun",
+  "place": "Hongcun village",
+  "lat": 30.0033,
+  "lon": 117.9905,
+  "scene": "Above the rooftops",
+  "description": "Figures cross the gray tiled rooftops between white buildings.",
+  "analysis": "The pale houses cut a jagged line against the sky while rows of tiles carry the eye across the shot.",
+  "hint": "From a public path beside the water, zoom into the overlapping rooflines. Use a friend in dark clothes in the foreground for a grounded version.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/i-film#bike-fight-sequence-in-china",
+  "caution": "Stay on public paths. Do not climb onto roofs or reproduce the stunt.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Bike_fight_sequence_in_China-6dea668106c9a639bf8625965b1e7d1e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/i-film#bike-fight-sequence-in-china",
+    "kind": "frame",
+    "credit": "I (2015) · Filmapia",
+    "alt": "Figures cross the gray tiled rooftops between white buildings."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Hongcun_Village-cc496d37202948f170d0c916ba81c398.jpg",
+    "source": "https://www.filmapia.com/scout/places/hongcun-village",
+    "credit": "Filmapia",
+    "alt": "White walls and dark roofs reflected in the village pond."
+  }
+}

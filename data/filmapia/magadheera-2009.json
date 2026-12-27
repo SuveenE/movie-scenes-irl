@@ -1,0 +1,45 @@
+{
+  "id": "magadheera-2009",
+  "film": "Magadheera",
+  "year": 2009,
+  "imdb": "tt1447500",
+  "credits": {
+    "cinematography": [
+      "Senthil Kumar"
+    ],
+    "production": [
+      "Geetha Arts",
+      "Sri Venkateswara Cine Chitra"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1134677",
+      "https://en.wikipedia.org/wiki/Magadheera"
+    ]
+  },
+  "country": "Switzerland",
+  "city": "Bern",
+  "place": "Zytglogge",
+  "lat": 46.948056,
+  "lon": 7.447778,
+  "scene": "Dancing by the clock tower",
+  "description": "Two dancers look away from each other beneath the ornate clock face.",
+  "analysis": "The gold dial reads almost as a third face above the two dancers.",
+  "hint": "Use the pavement on the side with the astronomical clock. Hold the camera low, put two friends in the left half and fit the dial into the upper right corner.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/magadheera#nakosam-nuvvu-song-i",
+  "caution": "Stay clear of buses and tram lines.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Nakosam_Nuvvu_song_-_I-2d4c0b4581cee06926728cae72fc7255.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/magadheera#nakosam-nuvvu-song-i",
+    "kind": "frame",
+    "credit": "Magadheera (2009) · Filmapia",
+    "alt": "Two dancers look away from each other beneath the ornate clock face."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Zytglogge_Tower-b5d95de18bebe0099af530007a49f2ca.jpg",
+    "source": "https://www.filmapia.com/scout/places/zytglogge-tower",
+    "credit": "Filmapia",
+    "alt": "The clock tower stands at the end of the street."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "kannathil-muthamittal-2002",
+  "film": "Kannathil Muthamittal",
+  "year": 2002,
+  "imdb": "tt0312859",
+  "credits": {
+    "cinematography": [
+      "Ravi K. Chandran"
+    ],
+    "production": [
+      "Madras Talkies"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kannathil_Muthamittal"
+    ]
+  },
+  "country": "Sri Lanka",
+  "city": "Colombo",
+  "place": "Seema Malaka, Gangaramaya Temple",
+  "lat": 6.917623,
+  "lon": 79.853257,
+  "scene": "Passing the temple on Beira Lake",
+  "description": "A blue-roofed pavilion flashes past the lakeside trees in Colombo.",
+  "analysis": "The strip of dark roof cuts across the pale skyline. Distant buildings appear in the gap between the pavilion and the trees.",
+  "hint": "From the public lakeside path, face the blue pavilion at an angle. Zoom slightly to keep its roof low on the left and a taller city building visible over the water.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/kannathil-muthamittal#travelling-in-colombo-ii",
+  "caution": "Photograph from the shore and respect the worship space.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Travelling_in_Colombo_-_II-e7d0de4f6fb4bbab6ad7b029ef5a4352.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/kannathil-muthamittal#travelling-in-colombo-ii",
+    "kind": "frame",
+    "credit": "Kannathil Muthamittal (2002) · Filmapia",
+    "alt": "A blue-roofed pavilion flashes past the lakeside trees in Colombo."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Gangaramaya_Temple-8f62e46f90b179c8fde815b4b574a9d3.jpg",
+    "source": "https://www.filmapia.com/scout/places/gangaramaya-temple",
+    "credit": "Filmapia",
+    "alt": "The blue pavilion stands above the water beyond a narrow walkway."
+  }
+}

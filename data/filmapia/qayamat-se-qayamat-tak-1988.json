@@ -1,0 +1,43 @@
+{
+  "id": "qayamat-se-qayamat-tak-1988",
+  "film": "Qayamat Se Qayamat Tak",
+  "year": 1988,
+  "imdb": "tt0095936",
+  "credits": {
+    "cinematography": [
+      "Kiran Deohans"
+    ],
+    "production": [
+      "Nasir Hussain Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Qayamat_Se_Qayamat_Tak"
+    ]
+  },
+  "country": "India",
+  "city": "Ooty",
+  "place": "Pine Forest",
+  "lat": 11.44032,
+  "lon": 76.65957,
+  "scene": "Ghazab Ka Hai Din",
+  "description": "A woman in red and yellow appears between pine trunks opposite a man in pale clothes.",
+  "analysis": "The narrow trunks break the pair into separate spaces. The uncluttered middle lets us see how far apart they stand.",
+  "hint": "From the visitor path, have friends stand at opposite edges beside two trees. Frame them full length and keep the vertical trunks straight.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/qayamat-se-qayamat-tak#ghazab-ka-hai-din-song",
+  "caution": "Check entry conditions and avoid leaving the path.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Ghazab_ka_hai_din_song-31b0e1451bea7545bfc35f0bf2c731f8.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/qayamat-se-qayamat-tak#ghazab-ka-hai-din-song",
+    "kind": "frame",
+    "credit": "Qayamat Se Qayamat Tak (1988) · Filmapia",
+    "alt": "A woman in red and yellow appears between pine trunks opposite a man in pale clothes."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Pine_Forest-9adc7c0d6f2173e3e71c5e56580d5665.jpg",
+    "source": "https://www.filmapia.com/scout/places/pine-forest",
+    "credit": "Filmapia",
+    "alt": "A narrow forest path runs between dense rows of pines."
+  }
+}

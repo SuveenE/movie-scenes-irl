@@ -1,0 +1,45 @@
+{
+  "id": "sairat-2016",
+  "film": "Sairat",
+  "year": 2016,
+  "imdb": "tt5312232",
+  "credits": {
+    "cinematography": [
+      "Sudhakar Reddy Yakkanti"
+    ],
+    "production": [
+      "Zee Studios",
+      "Aatpat Production",
+      "Essel Vision Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sairat"
+    ]
+  },
+  "country": "India",
+  "city": "Karmala",
+  "place": "Kamala Bhavani Temple",
+  "lat": 18.4047,
+  "lon": 75.20947,
+  "scene": "Sairat Zaala Ji",
+  "description": "Two figures lean near the railing under a golden arcade with towers beyond.",
+  "analysis": "The vaults get smaller towards the left and the figures stop the eye beside the brightest opening.",
+  "hint": "With permission, stand near one end of the arcade and aim along the row of arches. Place friends beside a bright opening on the right, keeping a tower visible beyond.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/sairat#sairat-zaala-ji-song-i",
+  "caution": "Observe prayer times, dress rules and any photo restrictions.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Sairat_Zaala_Ji_song_-_I-642dbfd00fcbd7bf606ffafd6b3af6da.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/sairat#sairat-zaala-ji-song-i",
+    "kind": "frame",
+    "credit": "Sairat (2016) · Filmapia",
+    "alt": "Two figures lean near the railing under a golden arcade with towers beyond."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Karmala_-_Kamala_Bhavani_Temple-e5640b182752f2c4af1b4fe147fdfe9f.jpg",
+    "source": "https://www.filmapia.com/scout/places/karmala-kamala-bhavani-temple",
+    "credit": "Filmapia",
+    "alt": "Tall carved towers in the temple courtyard."
+  }
+}

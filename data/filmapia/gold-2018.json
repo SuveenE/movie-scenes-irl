@@ -1,0 +1,42 @@
+{
+  "id": "gold-2018",
+  "film": "Gold",
+  "year": 2018,
+  "imdb": "tt6173990",
+  "credits": {
+    "cinematography": [
+      "Álvaro Gutiérrez"
+    ],
+    "production": [
+      "Excel Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gold_(2018_film)"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "Bradford",
+  "place": "Cartwright Hall",
+  "lat": 53.81205,
+  "lon": -1.77163,
+  "scene": "A hockey reception",
+  "description": "A federation sign stands on the lawn with the central tower of Cartwright Hall above it.",
+  "analysis": "The vertical tower rises from the midpoint of the long sign. A strip of sky separates it from the tree line.",
+  "hint": "Face the building straight on from Lister Park. Keep the clock tower centered, the outer wings level and a band of grass along the lower edge.",
+  "ease": 5,
+  "angle": "aligned",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/gold#reception-of-the-indian-hockey-team",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Reception_of_the_Indian_Hockey_Team-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/gold#reception-of-the-indian-hockey-team",
+    "kind": "frame",
+    "credit": "Gold (2018) · Filmapia",
+    "alt": "A federation sign stands on the lawn with the central tower of Cartwright Hall above it."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Cartwright_Hall-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/cartwright-hall",
+    "credit": "Filmapia",
+    "alt": "The hall faces the camera across a curved garden path."
+  }
+}

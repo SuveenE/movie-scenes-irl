@@ -1,0 +1,42 @@
+{
+  "id": "housefull-2010",
+  "film": "Housefull",
+  "year": 2010,
+  "imdb": "tt1573072",
+  "credits": {
+    "cinematography": [
+      "Vikas Sivaraman"
+    ],
+    "production": [
+      "Nadiadwala Grandson Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Housefull_(2010_film)"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "London",
+  "place": "Tower Bridge",
+  "lat": 51.5056,
+  "lon": -0.0753,
+  "scene": "A wedding by the Thames",
+  "description": "Guests gather beside the river with Tower Bridge behind them.",
+  "analysis": "The low river crossing gives the crowd a bright backdrop. A single tower rises in the gap between the heads.",
+  "hint": "Use a riverside promenade on the west side of the bridge. Face downstream and group friends near the lower corners, keeping one tower clear behind them.",
+  "ease": 5,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/housefull#aarush-devika-wedding",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Aarush-Devika_wedding-79ce9a5f712fb0738fee31eedae88496.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/housefull#aarush-devika-wedding",
+    "kind": "frame",
+    "credit": "Housefull (2010) · Filmapia",
+    "alt": "Guests gather beside the river with Tower Bridge behind them."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/London_Tower_Bridge-74119d6a9c91e121a14366106d124b8b.jpg",
+    "source": "https://www.filmapia.com/scout/places/london-tower-bridge",
+    "credit": "Filmapia",
+    "alt": "The bascules rise between the two bridge towers."
+  }
+}

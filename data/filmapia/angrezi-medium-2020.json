@@ -1,0 +1,44 @@
+{
+  "id": "angrezi-medium-2020",
+  "film": "Angrezi Medium",
+  "year": 2020,
+  "imdb": "tt8907986",
+  "credits": {
+    "cinematography": [
+      "Anil Mehta"
+    ],
+    "production": [
+      "Maddock Films",
+      "London Calling Production"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Angrezi_Medium"
+    ]
+  },
+  "country": "India",
+  "city": "Udaipur",
+  "place": "Lake Pichola",
+  "lat": 24.572,
+  "lon": 73.679,
+  "scene": "Evening on Lake Pichola",
+  "description": "The illuminated waterfront fills one side of the lake at dusk.",
+  "analysis": "The empty water on the right balances the mass of buildings on the left shore.",
+  "hint": "From an open lakeside terrace or public ghat, sweep along the shoreline until the buildings end near the middle. Let the last daylight outline the hills.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/angrezi-medium#ek-zindagi-song-ii",
+  "caution": "Use a dry landing with room for passersby.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Ek_Zindagi_Song_-_II-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/angrezi-medium#ek-zindagi-song-ii",
+    "kind": "frame",
+    "credit": "Angrezi Medium (2020) · Filmapia",
+    "alt": "The illuminated waterfront fills one side of the lake at dusk."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Lake_Pichola-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/lake-pichola",
+    "credit": "Filmapia",
+    "alt": "White buildings, boats and low hills around Lake Pichola."
+  }
+}

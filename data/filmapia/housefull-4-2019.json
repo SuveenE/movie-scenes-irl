@@ -1,0 +1,44 @@
+{
+  "id": "housefull-4-2019",
+  "film": "Housefull 4",
+  "year": 2019,
+  "imdb": "tt7721946",
+  "credits": {
+    "cinematography": [
+      "Sudeep Chatterjee"
+    ],
+    "production": [
+      "Fox Star Studios",
+      "Nadiadwala Grandson Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Housefull_4"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "Woodstock",
+  "place": "Blenheim Palace",
+  "lat": 51.841363,
+  "lon": -1.360948,
+  "scene": "The palace assembly",
+  "description": "A crowd fills the approach to Blenheim Palace in two blocks divided by a broad avenue.",
+  "analysis": "The unoccupied central strip points straight to the portico while the towers mark the outer edges of the crowd.",
+  "hint": "From an open visitor approach, line the path up with the central columns. Place pairs of friends near the two lower corners for a smaller ground version.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/housefull-4#ek-chumma-song-ii",
+  "caution": "The original is elevated. Check admission and event closures.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Ek_Chumma_Song_-_II-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/housefull-4#ek-chumma-song-ii",
+    "kind": "frame",
+    "credit": "Housefull 4 (2019) · Filmapia",
+    "alt": "A crowd fills the approach to Blenheim Palace in two blocks divided by a broad avenue."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Blenheim_Palace-025831a365c77d9659bb13a96e11e39d.jpg",
+    "source": "https://www.filmapia.com/scout/places/blenheim-palace",
+    "credit": "Filmapia",
+    "alt": "The palace and central pediment seen across a lawn."
+  }
+}

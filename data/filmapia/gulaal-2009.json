@@ -1,0 +1,43 @@
+{
+  "id": "gulaal-2009",
+  "film": "Gulaal",
+  "year": 2009,
+  "imdb": "tt1261047",
+  "credits": {
+    "cinematography": [
+      "Rajeev Ravi"
+    ],
+    "production": [
+      "Jhamu Sughand"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gulaal_(film)"
+    ]
+  },
+  "country": "India",
+  "city": "Chomu",
+  "place": "Chomu Palace",
+  "lat": 27.1694,
+  "lon": 75.7208,
+  "scene": "Red against the arches",
+  "description": "A man in a bright red shirt turns in front of a row of pale arches.",
+  "analysis": "The saturated shirt takes over one side of the frame and leaves the quieter arches visible across the other.",
+  "hint": "With permission, take a waist-up portrait from a low angle. Keep the person on the left and show two or three openings behind the other shoulder.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/gulaal#dilip-singhs-college-dukey-banas-house",
+  "caution": "Confirm hotel access and avoid private event areas.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Dilip_Singhs_college_Dukey_Banas_house-1dd220cce7c5656020c8d71dd028208d.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/gulaal#dilip-singhs-college-dukey-banas-house",
+    "kind": "frame",
+    "credit": "Gulaal (2009) · Filmapia",
+    "alt": "A man in a bright red shirt turns in front of a row of pale arches."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Chomu_Palace-56ff6b77df0b408e8efb4ae86ce4f1ea.jpg",
+    "source": "https://www.filmapia.com/scout/places/chomu-palace",
+    "credit": "Filmapia",
+    "alt": "Balconies and a central pavilion above the palace courtyard."
+  }
+}

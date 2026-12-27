@@ -1,0 +1,44 @@
+{
+  "id": "madras-cafe-2013",
+  "film": "Madras Cafe",
+  "year": 2013,
+  "imdb": "tt2855648",
+  "credits": {
+    "cinematography": [
+      "Kamaljeet Negi"
+    ],
+    "production": [
+      "JA Entertainment",
+      "Rising Sun Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Madras_Cafe"
+    ]
+  },
+  "country": "India",
+  "city": "Athirappilly",
+  "place": "Athirappilly Falls",
+  "lat": 10.284722,
+  "lon": 76.568611,
+  "scene": "A glimpse through the trees",
+  "description": "The waterfall appears through a screen of branches above the forest.",
+  "analysis": "The shaded leaves around the edges make the pale water the brightest part of the shot.",
+  "hint": "Use a signed overlook, framing the falls between trunks with one patch of leaves at the bottom. Zoom until the white water fills the central gap.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/madras-cafe#ambush-bhaskaran",
+  "caution": "Check admission and seasonal restrictions. Remain on the marked trail.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Ambush_Bhaskaran-96f02c3184b9e85d64250495fb96b9d3.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/madras-cafe#ambush-bhaskaran",
+    "kind": "frame",
+    "credit": "Madras Cafe (2013) · Filmapia",
+    "alt": "The waterfall appears through a screen of branches above the forest."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Athirapally_Falls-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/athirapally-falls",
+    "credit": "Filmapia",
+    "alt": "Water spills over the dark ledge into a broad rocky river."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "sivaji-2007",
+  "film": "Sivaji",
+  "year": 2007,
+  "imdb": "tt0479751",
+  "credits": {
+    "cinematography": [
+      "K. V. Anand"
+    ],
+    "production": [
+      "AVM Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sivaji:_The_Boss"
+    ]
+  },
+  "country": "Spain",
+  "city": "Bilbao",
+  "place": "Guggenheim Museum Bilbao",
+  "lat": 43.268611,
+  "lon": -2.933889,
+  "scene": "Style outside the museum",
+  "description": "Two performers in bright jackets gesture against the curving metal walls.",
+  "analysis": "The jackets stand out against the almost white surface while the seams in the cladding suggest movement.",
+  "hint": "On the public plaza, point the phone slightly up at the metal curves. Frame two friends full length against a single bright panel and have them reach in opposite directions.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/sivaji#style-song-i",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Style_song_-_I-6a9fce785d5d7af660c203404f9058be.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/sivaji#style-song-i",
+    "kind": "frame",
+    "credit": "Sivaji (2007) · Filmapia",
+    "alt": "Two performers in bright jackets gesture against the curving metal walls."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Guggenheim_de_Bilbao_Museoa-d81f5baeb06ef446a51cde5d01d2b9d6.jpg",
+    "source": "https://www.filmapia.com/scout/places/guggenheim-de-bilbao-museoa",
+    "credit": "Filmapia",
+    "alt": "The museum’s metallic curves reflected in a pool of water."
+  }
+}

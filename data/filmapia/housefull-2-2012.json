@@ -1,0 +1,43 @@
+{
+  "id": "housefull-2-2012",
+  "film": "Housefull 2",
+  "year": 2012,
+  "imdb": "tt1980986",
+  "credits": {
+    "cinematography": [
+      "Manoj Soni"
+    ],
+    "production": [
+      "Nadiadwala Grandson Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Housefull_2"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "Stamford",
+  "place": "Burghley House",
+  "lat": 52.642393,
+  "lon": -0.452585,
+  "scene": "On the estate lawn",
+  "description": "A uniformed figure strides past two men beside a formal hedge.",
+  "analysis": "Clipped greenery makes a plain backdrop for the contrasting light and dark outfits.",
+  "hint": "On a permitted garden path, frame three friends in profile in front of a hedge. Ask one to take a long step while the others remain still.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/housefull-2#jds-house-garden",
+  "caution": "Check garden admission. Recreate the timing without any contact.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/JDs_house_garden-08668130c1ffe3f706433bfd9cfa55a0.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/housefull-2#jds-house-garden",
+    "kind": "frame",
+    "credit": "Housefull 2 (2012) · Filmapia",
+    "alt": "A uniformed figure strides past two men beside a formal hedge."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Burghley_House-08e1bbc3a0625b6330c073be2c0cb020.jpg",
+    "source": "https://www.filmapia.com/scout/places/burghley-house",
+    "credit": "Filmapia",
+    "alt": "The many towers of Burghley House across the grounds."
+  }
+}

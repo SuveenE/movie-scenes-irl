@@ -1,0 +1,44 @@
+{
+  "id": "lootera-2013",
+  "film": "Lootera",
+  "year": 2013,
+  "imdb": "tt2224317",
+  "credits": {
+    "cinematography": [
+      "Mahendra J. Shetty"
+    ],
+    "production": [
+      "Balaji Motion Pictures",
+      "Phantom Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lootera"
+    ]
+  },
+  "country": "India",
+  "city": "Khanyan",
+  "place": "Itachuna Rajbari",
+  "lat": 23.031028,
+  "lon": 88.308639,
+  "scene": "Entering the courtyard",
+  "description": "A man appears in silhouette in a dark doorway facing a bright courtyard.",
+  "analysis": "The frame within the doorway reduces the courtyard to a few bright arches behind a dark figure.",
+  "hint": "Stand in a permitted shaded passage and point out towards the arcade. Position a friend in the opening facing away and tap the bright wall to darken their outline.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/lootera#entering-the-zamindars-house",
+  "caution": "Check heritage hotel visiting hours and permissions.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Entering_the_zamindars_house-f2f46355f5f04bbb9edbc272a7a231c4.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/lootera#entering-the-zamindars-house",
+    "kind": "frame",
+    "credit": "Lootera (2013) · Filmapia",
+    "alt": "A man appears in silhouette in a dark doorway facing a bright courtyard."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/The_Itachuna_Rajbari-89a08159061f981a42396550bc0d5b98.jpg",
+    "source": "https://www.filmapia.com/scout/places/the-itachuna-rajbari",
+    "credit": "Filmapia",
+    "alt": "The red courtyard and white arches around a planted square."
+  }
+}

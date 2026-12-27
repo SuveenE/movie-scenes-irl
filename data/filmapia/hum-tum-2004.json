@@ -1,0 +1,43 @@
+{
+  "id": "hum-tum-2004",
+  "film": "Hum Tum",
+  "year": 2004,
+  "imdb": "tt0378072",
+  "credits": {
+    "cinematography": [
+      "Sunil Patel"
+    ],
+    "production": [
+      "Yash Raj Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hum_Tum_(film)"
+    ]
+  },
+  "country": "Netherlands",
+  "city": "Amsterdam",
+  "place": "Rijksmuseum",
+  "lat": 52.36,
+  "lon": 4.8853,
+  "scene": "Chak De at Museumplein",
+  "description": "A group dances in front of the museum with fountains and trees on either side.",
+  "analysis": "The dancers fill a small strip below the arch. Two rows of trees draw the eye towards the center.",
+  "hint": "From Museumplein, line up the central passage between two friends. Use a wide horizontal frame and leave space for the towers.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/hum-tum#chak-de-song",
+  "caution": "Stay on the pedestrian area and give cyclists room.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Chak_De_song-bc4f52e44fd81ee89e5b5c52e297871e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/hum-tum#chak-de-song",
+    "kind": "frame",
+    "credit": "Hum Tum (2004) · Filmapia",
+    "alt": "A group dances in front of the museum with fountains and trees on either side."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Rijksmuseum-28d7feff4c66ce91fe032ed3ffbd760c.jpg",
+    "source": "https://www.filmapia.com/scout/places/rijksmuseum",
+    "credit": "Filmapia",
+    "alt": "The Rijksmuseum’s brick towers seen along a broad public path."
+  }
+}

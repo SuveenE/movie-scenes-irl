@@ -1,0 +1,45 @@
+{
+  "id": "simmba-2018",
+  "film": "Simmba",
+  "year": 2018,
+  "imdb": "tt7212726",
+  "credits": {
+    "cinematography": [
+      "Jomon T. John"
+    ],
+    "production": [
+      "Reliance Entertainment",
+      "Dharma Productions",
+      "Rohit Shetty Picturez"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Simmba"
+    ]
+  },
+  "country": "Switzerland",
+  "city": "Iseltwald",
+  "place": "Iseltwald landing stage, Lake Brienz",
+  "lat": 46.7,
+  "lon": 7.966667,
+  "scene": "Tere Bin by the lake",
+  "description": "A couple stands on the landing stage with autumn colors on the far bank.",
+  "analysis": "The side view turns the pier into a narrow line across the lake. The two figures balance the dark trees.",
+  "hint": "From a permitted shore path beside the jetty, angle across the boards. Put two friends near its inner end with the wooded bank just above their shoulders.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/simmba#tere-bin-song-iii",
+  "caution": "Check landing stage fees and access. Keep clear of boats and other visitors.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Tere_Bin-_Song_III-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/simmba#tere-bin-song-iii",
+    "kind": "frame",
+    "credit": "Simmba (2018) · Filmapia",
+    "alt": "A couple stands on the landing stage with autumn colors on the far bank."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Iseltwald-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/iseltwald",
+    "credit": "Filmapia",
+    "alt": "A wooden jetty reaches into turquoise water between mountains."
+  }
+}

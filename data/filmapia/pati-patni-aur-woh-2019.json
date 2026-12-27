@@ -1,0 +1,44 @@
+{
+  "id": "pati-patni-aur-woh-2019",
+  "film": "Pati Patni Aur Woh",
+  "year": 2019,
+  "imdb": "tt9680136",
+  "credits": {
+    "cinematography": [
+      "Chirantan Das"
+    ],
+    "production": [
+      "T-Series",
+      "B. R. Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pati_Patni_Aur_Woh_(2019_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Lucknow",
+  "place": "Gomti Riverfront Park",
+  "lat": 26.85187,
+  "lon": 80.97135,
+  "scene": "A complaint at night",
+  "description": "A man talks beside a pale column with square pools of light receding behind him.",
+  "analysis": "A line of bright openings in the distance echoes the near column and isolates the face.",
+  "hint": "On a permitted riverside path at dusk, put a friend in soft light beside a post. Aim along the lamps and focus on their face to soften the background.",
+  "ease": 4,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/pati-patni-aur-woh-2019#the-complaint",
+  "caution": "Check park closing time. The specific column is uncertain.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Complaint-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/pati-patni-aur-woh-2019#the-complaint",
+    "kind": "frame",
+    "credit": "Pati Patni Aur Woh (2019) · Filmapia",
+    "alt": "A man talks beside a pale column with square pools of light receding behind him."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Gomti_Riverfront_Park-d41d8cd98f00b204e9800998ecf8427e_vGMpk9c.JPG",
+    "source": "https://www.filmapia.com/scout/places/gomti-riverfront-park",
+    "credit": "Filmapia",
+    "alt": "A domed pavilion frames the river and a low bridge."
+  }
+}

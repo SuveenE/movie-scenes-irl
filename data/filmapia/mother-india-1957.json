@@ -1,0 +1,43 @@
+{
+  "id": "mother-india-1957",
+  "film": "Mother India",
+  "year": 1957,
+  "imdb": "tt0050188",
+  "credits": {
+    "cinematography": [
+      "Faredoon A. Irani"
+    ],
+    "production": [
+      "Mehboob Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mother_India"
+    ]
+  },
+  "country": "India",
+  "city": "Panchwad",
+  "place": "Panchwad countryside",
+  "lat": 17.8568,
+  "lon": 73.9547,
+  "scene": "After the floods",
+  "description": "A woman stands in water with an animal behind her in the flooded fields.",
+  "analysis": "Golden light flattens the flooded ground into a reflective band. The vertical figure breaks that band in the middle.",
+  "hint": "From a public path beside the fields at sunset, center a figure against the low horizon. Use a small puddle in the foreground to suggest the reflection.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/mother-india#after-the-floods",
+  "caution": "The field was altered for filming. Stay on dry public ground outside farmland.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/After_the_floods-579e574979049b56dcd265b357bac1c1.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/mother-india#after-the-floods",
+    "kind": "frame",
+    "credit": "Mother India (1957) · Filmapia",
+    "alt": "A woman stands in water with an animal behind her in the flooded fields."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Panchwad-e0856af1cf1280e1784ca021c9333563.jpg",
+    "source": "https://www.filmapia.com/scout/places/panchwad",
+    "credit": "Filmapia",
+    "alt": "A patchwork of green fields below the hills near Panchwad."
+  }
+}

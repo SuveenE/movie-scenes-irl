@@ -1,0 +1,43 @@
+{
+  "id": "rangasthalam-2018",
+  "film": "Rangasthalam",
+  "year": 2018,
+  "imdb": "tt7392212",
+  "credits": {
+    "cinematography": [
+      "R. Rathnavelu"
+    ],
+    "production": [
+      "Mythri Movie Makers"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rangasthalam"
+    ]
+  },
+  "country": "India",
+  "city": "Rampachodavaram",
+  "place": "Bhupathipalem Reservoir",
+  "lat": 17.446837,
+  "lon": 81.765295,
+  "scene": "Across the shallows",
+  "description": "A small group forms a line against the mountains and bright water during Yentha Sakkagunnave.",
+  "analysis": "The distant silhouettes give the broad waterline a sense of movement.",
+  "hint": "From an open lakeside path, frame a group walking parallel to the water on dry ground. Zoom until the hillside fills the background and only a slim strip of sky remains.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/rangasthalam#yentha-sakkagunnave-song-i",
+  "caution": "Use a public viewpoint outside the dam works. Stay out of the reservoir.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Yentha_Sakkagunnave_-_Song_I-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/rangasthalam#yentha-sakkagunnave-song-i",
+    "kind": "frame",
+    "credit": "Rangasthalam (2018) · Filmapia",
+    "alt": "A small group forms a line against the mountains and bright water during Yentha Sakkagunnave."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Bhupathipalem_Reservoir-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/bhupathipalem-reservoir",
+    "credit": "Filmapia",
+    "alt": "A forested hill behind the reservoir."
+  }
+}

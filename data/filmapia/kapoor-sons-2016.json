@@ -1,0 +1,44 @@
+{
+  "id": "kapoor-sons-2016",
+  "film": "Kapoor & Sons",
+  "year": 2016,
+  "imdb": "tt4900716",
+  "credits": {
+    "cinematography": [
+      "Donald McAlpine"
+    ],
+    "production": [
+      "Dharma Productions"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q19824742",
+      "https://en.wikipedia.org/wiki/Kapoor_&_Sons"
+    ]
+  },
+  "country": "India",
+  "city": "Coonoor",
+  "place": "Tiger Hill Cemetery",
+  "lat": 11.3413979,
+  "lon": 76.8076515,
+  "scene": "A quiet conversation",
+  "description": "Two friends sit in the shade between trees, facing the green slope beyond.",
+  "analysis": "The figures share the middle of the image with their backs towards us. The dark trunks at either side leave a bright opening.",
+  "hint": "For a respectful version, use a bench on a nearby public garden path. Photograph two friends from behind, between tree trunks, with a bright lawn beyond.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/kapoor-sons#soul-searching-in-the-cemetery",
+  "caution": "Respect mourners and access rules. Avoid graves and identifiable memorials.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Soul_searching_in_the_cemetery-e21febff2c104245dd73f40a94d83c54.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/kapoor-sons#soul-searching-in-the-cemetery",
+    "kind": "frame",
+    "credit": "Kapoor & Sons (2016) · Filmapia",
+    "alt": "Two friends sit in the shade between trees, facing the green slope beyond."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Tiger_Hill_Cemetery-bc18eed285fbae50094485e3c44398c2.jpg",
+    "source": "https://www.filmapia.com/scout/places/tiger-hill-cemetery",
+    "credit": "Filmapia",
+    "alt": "A pointed stone arch marks the cemetery entrance."
+  }
+}

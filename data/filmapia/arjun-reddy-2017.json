@@ -1,0 +1,44 @@
+{
+  "id": "arjun-reddy-2017",
+  "film": "Arjun Reddy",
+  "year": 2017,
+  "imdb": "tt7294534",
+  "credits": {
+    "cinematography": [
+      "Raj Thota",
+      "Nagesh Banell"
+    ],
+    "production": [
+      "Bhadrakali Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arjun_Reddy"
+    ]
+  },
+  "country": "Italy",
+  "city": "Vernazza",
+  "place": "Vernazza harbor",
+  "lat": 44.133333,
+  "lon": 9.683333,
+  "scene": "The harbor call",
+  "description": "Arjun takes a phone call at the edge of the harbor with the hillside in the distance.",
+  "analysis": "The dark profile against the left edge leaves most of the frame for the bright waterfront.",
+  "hint": "From a public walkway above the harbor, put a friend on the left with a phone at their ear. Tilt down slightly to keep the boats and buildings over their shoulder.",
+  "ease": 5,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/arjun-reddy#oopiri-aguthunnadhey-song-v",
+  "caution": "Use the inside of the path away from the drop.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Oopiri_Aguthunnadhey_Song_-_V-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/arjun-reddy#oopiri-aguthunnadhey-song-v",
+    "kind": "frame",
+    "credit": "Arjun Reddy (2017) · Filmapia",
+    "alt": "Arjun takes a phone call at the edge of the harbor with the hillside in the distance."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Vernazza_Beach-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/vernazza-beach",
+    "credit": "Filmapia",
+    "alt": "Small boats beside a sheltered beach at the foot of the hillside."
+  }
+}

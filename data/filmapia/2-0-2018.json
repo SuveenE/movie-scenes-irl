@@ -1,0 +1,43 @@
+{
+  "id": "2-0-2018",
+  "film": "2.0",
+  "year": 2018,
+  "imdb": "tt5080556",
+  "credits": {
+    "cinematography": [
+      "Nirav Shah"
+    ],
+    "production": [
+      "Lyca Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2.0_(film)"
+    ]
+  },
+  "country": "India",
+  "city": "Kolkata",
+  "place": "Victoria Memorial",
+  "lat": 22.5449,
+  "lon": 88.3425,
+  "scene": "Over the gardens",
+  "description": "The white domed memorial fills an elevated view above dark green paths.",
+  "analysis": "The white dome stays at the center while the grounds turn into dark geometric shapes around it.",
+  "hint": "From the visitor path facing the main façade, keep the central dome directly above the entrance. Step back until both end towers and a band of green fit.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/20#discussions-with-the-ministers",
+  "caution": "The film uses an aerial view. Use a ground angle and check garden admission.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Discussions_with_the_Ministers-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/20#discussions-with-the-ministers",
+    "kind": "frame",
+    "credit": "2.0 (2018) · Filmapia",
+    "alt": "The white domed memorial fills an elevated view above dark green paths."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Victoria_Memorial-2d5f0b9d14afaaa0f01d1e15ddbe0135.jpg",
+    "source": "https://www.filmapia.com/scout/places/victoria-memorial",
+    "credit": "Filmapia",
+    "alt": "The memorial seen straight on across its lawn."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "raabta-2017",
+  "film": "Raabta",
+  "year": 2017,
+  "imdb": "tt5542802",
+  "credits": {
+    "cinematography": [
+      "Martin Preiss"
+    ],
+    "production": [
+      "Maddock Films",
+      "T-Series"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raabta_(film)"
+    ]
+  },
+  "country": "Hungary",
+  "city": "Budapest",
+  "place": "Liberty Bridge",
+  "lat": 47.485833,
+  "lon": 19.055,
+  "scene": "By the green bridge",
+  "description": "A seated figure appears at the foot of stone steps beside the green iron span.",
+  "analysis": "A long green band pulls the eye from the small figure in the corner across the river.",
+  "hint": "Choose a public riverside walkway close to a bridge approach. Put a seated friend low on the left and let the steel span cut across the upper half.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/raabta#lambiyaan-si-judaiyaan",
+  "caution": "Use a public bench or dry terrace. Keep away from flooded sections and traffic.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Lambiyaan_Si_Judaiyaan-65b042d069165f8cc4b25141f5965ef3.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/raabta#lambiyaan-si-judaiyaan",
+    "kind": "frame",
+    "credit": "Raabta (2017) · Filmapia",
+    "alt": "A seated figure appears at the foot of stone steps beside the green iron span."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Liberty_Bridge-268068ee8ac196b5f4aff51586b3ab9f.jpg",
+    "source": "https://www.filmapia.com/scout/places/liberty-bridge",
+    "credit": "Filmapia",
+    "alt": "The illuminated bridge crosses the Danube in a high night view."
+  }
+}

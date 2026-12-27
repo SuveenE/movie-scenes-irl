@@ -1,0 +1,44 @@
+{
+  "id": "bala-2019",
+  "film": "Bala",
+  "year": 2019,
+  "imdb": "tt9420648",
+  "credits": {
+    "cinematography": [
+      "Anuj Rakesh Dhawan"
+    ],
+    "production": [
+      "Maddock Films",
+      "Jio Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bala_(2019_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Lucknow",
+  "place": "The Residency",
+  "lat": 26.8618,
+  "lon": 80.9257,
+  "scene": "Remembering Pari",
+  "description": "Bala and Pari stand close together on a straight path against a weathered brick wall.",
+  "analysis": "The pale path leads to the figures from below. The horizontal line of grass stops just behind their waists.",
+  "hint": "From an open path, center two friends against the brickwork. Aim at waist height to keep the strip of lawn level and leave an arch visible at one side.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/bala#pyaar-toh-tha-song-i",
+  "caution": "Check tickets and photography rules for the monument.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Pyaar_Toh_Tha_Song_-__I-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/bala#pyaar-toh-tha-song-i",
+    "kind": "frame",
+    "credit": "Bala (2019) · Filmapia",
+    "alt": "Bala and Pari stand close together on a straight path against a weathered brick wall."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/The_Residency_-_Lucknow-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/scout/places/the-residency-lucknow",
+    "credit": "Filmapia",
+    "alt": "An arched brick building with a strip of lawn and a tree."
+  }
+}

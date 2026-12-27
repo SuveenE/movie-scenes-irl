@@ -1,0 +1,44 @@
+{
+  "id": "dev-d-2009",
+  "film": "Dev.D",
+  "year": 2009,
+  "imdb": "tt1327035",
+  "credits": {
+    "cinematography": [
+      "Rajeev Ravi"
+    ],
+    "production": [
+      "UTV Spotboy",
+      "Bindass"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dev.D"
+    ]
+  },
+  "country": "India",
+  "city": "New Delhi",
+  "place": "Paharganj",
+  "lat": 28.645,
+  "lon": 77.213056,
+  "scene": "Beside the neon",
+  "description": "Chanda stands in front of a red sign above a street blurred by traffic.",
+  "analysis": "Cool evening light separates the white jacket from the red glow close behind her.",
+  "hint": "Choose a public café terrace with permission. Place a friend in front of a bright sign at dusk and focus on their face, leaving the street soft behind.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/dev-d#chandas-brothel",
+  "caution": "The pin marks the neighborhood. The exact balcony is uncertain. Avoid private entrances.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Chandas_brothel-268c4420c72483fac6e37b4a93fcc804.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/dev-d#chandas-brothel",
+    "kind": "frame",
+    "credit": "Dev.D (2009) · Filmapia",
+    "alt": "Chanda stands in front of a red sign above a street blurred by traffic."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Paharganj-078c9be94e5cf435016a733a62d5e1df.jpg",
+    "source": "https://www.filmapia.com/scout/places/paharganj",
+    "credit": "Filmapia",
+    "alt": "A café table and chairs in the Paharganj neighborhood."
+  }
+}

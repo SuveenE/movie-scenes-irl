@@ -1,0 +1,44 @@
+{
+  "id": "badla-2019",
+  "film": "Badla",
+  "year": 2019,
+  "imdb": "tt8130968",
+  "credits": {
+    "cinematography": [
+      "Avik Mukhopadhyay"
+    ],
+    "production": [
+      "Red Chillies Entertainment",
+      "Azure Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Badla_(2019_film)"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "Glasgow",
+  "place": "South Portland Street Suspension Bridge",
+  "lat": 55.854984,
+  "lon": -4.255561,
+  "scene": "Across the Clyde",
+  "description": "A man in a dark coat walks down the suspended walkway with his back to the camera.",
+  "analysis": "The chains and white lattice make a funnel around the walking figure.",
+  "hint": "Face along the deck and have a friend walk away from you. Hold the phone near waist level and keep equal lengths of the white railing on both sides.",
+  "ease": 5,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/badla-2019#badal-on-mission",
+  "caution": "Wait for a quiet moment and keep the walkway open.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Badal_On_Mission-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/badla-2019#badal-on-mission",
+    "kind": "frame",
+    "credit": "Badla (2019) · Filmapia",
+    "alt": "A man in a dark coat walks down the suspended walkway with his back to the camera."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/South_Portland_Street_Suspension_Bridge-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/south-portland-street-suspension-bridge",
+    "credit": "Filmapia",
+    "alt": "The bridge spans the river between stone towers."
+  }
+}

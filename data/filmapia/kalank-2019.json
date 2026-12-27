@@ -1,0 +1,44 @@
+{
+  "id": "kalank-2019",
+  "film": "Kalank",
+  "year": 2019,
+  "imdb": "tt6988116",
+  "credits": {
+    "cinematography": [
+      "Binod Pradhan"
+    ],
+    "production": [
+      "Dharma Productions",
+      "Nadiadwala Grandson Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kalank"
+    ]
+  },
+  "country": "India",
+  "city": "Indore",
+  "place": "Lal Bagh Palace",
+  "lat": 22.70204,
+  "lon": 75.84668,
+  "scene": "A gathering by lamplight",
+  "description": "People sit on the floor among columns in a warmly lit hall.",
+  "analysis": "The darker vertical lines of the columns break up the warm glow near the seated group.",
+  "hint": "In a permitted hall, lower the phone to the height of a seated friend. Use amber light from the side and keep a line of columns behind the group.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/kalank#kalank-nahi-ishq-he-song",
+  "caution": "Check interior photography rules. If needed, stage the seated portrait in a separate space.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Wedding-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/kalank#kalank-nahi-ishq-he-song",
+    "kind": "frame",
+    "credit": "Kalank (2019) · Filmapia",
+    "alt": "People sit on the floor among columns in a warmly lit hall."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Lalbagh__Palace-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/lalbagh-palace",
+    "credit": "Filmapia",
+    "alt": "A pale palace façade faces a circular driveway."
+  }
+}

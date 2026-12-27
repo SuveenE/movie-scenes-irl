@@ -1,0 +1,44 @@
+{
+  "id": "lakshya-2004",
+  "film": "Lakshya",
+  "year": 2004,
+  "imdb": "tt0323013",
+  "credits": {
+    "cinematography": [
+      "Christopher Popp"
+    ],
+    "production": [
+      "Excel Entertainment",
+      "UTV Motion Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lakshya_(2004_film)"
+    ]
+  },
+  "country": "India",
+  "city": "New Delhi",
+  "place": "Tughlaqabad Fort",
+  "lat": 28.511944,
+  "lon": 77.260833,
+  "scene": "Two silhouettes",
+  "description": "Two figures face one another in a dark opening looking out on the ruins.",
+  "analysis": "The sunlit stone between their profiles keeps the silhouettes distinct.",
+  "hint": "From a permitted sheltered passage, point towards a bright wall. Put friends in profile on either side of the opening and tap the lit stones to darken the foreground.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/lakshya#agar-mein-kahu-song",
+  "caution": "Use marked routes and leave old masonry untouched.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Agar_mein_kahu_song-2b709a7fc1b677f4c93e53e3ef0d606b.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/lakshya#agar-mein-kahu-song",
+    "kind": "frame",
+    "credit": "Lakshya (2004) · Filmapia",
+    "alt": "Two figures face one another in a dark opening looking out on the ruins."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Tughlaqabad_Fort-4639e67841c48455e3c4f11c0c5520f2.jpg",
+    "source": "https://www.filmapia.com/scout/places/tughlaqabad-fort",
+    "credit": "Filmapia",
+    "alt": "The fort walls run downhill beyond a broken parapet."
+  }
+}

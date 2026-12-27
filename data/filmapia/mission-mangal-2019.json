@@ -1,0 +1,45 @@
+{
+  "id": "mission-mangal-2019",
+  "film": "Mission Mangal",
+  "year": 2019,
+  "imdb": "tt9248972",
+  "credits": {
+    "cinematography": [
+      "Ravi Varman"
+    ],
+    "production": [
+      "Fox Star Studios",
+      "Cape of Good Films",
+      "Hope Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mission_Mangal"
+    ]
+  },
+  "country": "India",
+  "city": "Bengaluru",
+  "place": "Vidhana Soudha",
+  "lat": 12.9796,
+  "lon": 77.5906,
+  "scene": "An inspired idea",
+  "description": "The long stone façade of Vidhana Soudha appears across a busy road.",
+  "analysis": "The roadway makes a narrow band under the building, while leaves in the upper corners soften the outline.",
+  "hint": "From a permitted public footway across the road, fit the outer towers into a wide view. Use a tree canopy as a small border in one corner.",
+  "ease": 5,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/mission-mangal#an-inspired-tara",
+  "caution": "Follow public building restrictions and keep off the carriageway.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/An_Inspired_Tara-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/mission-mangal#an-inspired-tara",
+    "kind": "frame",
+    "credit": "Mission Mangal (2019) · Filmapia",
+    "alt": "The long stone façade of Vidhana Soudha appears across a busy road."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Vidhana_Soudha-743a0a8535ca99b88cab9489756cd44b.jpg",
+    "source": "https://www.filmapia.com/scout/places/vidhana-soudha",
+    "credit": "Filmapia",
+    "alt": "The central dome rises above columns and a green lawn."
+  }
+}

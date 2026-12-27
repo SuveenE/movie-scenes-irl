@@ -1,0 +1,43 @@
+{
+  "id": "sam-bahadur-2023",
+  "film": "Sam Bahadur",
+  "year": 2023,
+  "imdb": "tt10786774",
+  "credits": {
+    "cinematography": [
+      "Jay I. Patel"
+    ],
+    "production": [
+      "RSVP Movies"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sam_Bahadur_(film)"
+    ]
+  },
+  "country": "India",
+  "city": "Jodhpur",
+  "place": "Umaid Bhawan Palace",
+  "lat": 26.280833,
+  "lon": 73.046944,
+  "scene": "The investiture",
+  "description": "Sam faces a man in a white cap beneath the palace arches.",
+  "analysis": "The dark peaked cap cuts across the bright corridor. The other man’s head fills the lower right corner.",
+  "hint": "From an approved visitor space, frame a friend from the chest up on the left. Shoot past the blurred shoulder of a second person and keep a bright arch in the background.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/sam-bahadur#the-honour",
+  "caution": "Much of the palace is private. Use an authorized space or a similar public arcade.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Honour-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/sam-bahadur#the-honour",
+    "kind": "frame",
+    "credit": "Sam Bahadur (2023) · Filmapia",
+    "alt": "Sam faces a man in a white cap beneath the palace arches."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Umaid_Bhawan_Palace-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/umaid-bhawan-palace",
+    "credit": "Filmapia",
+    "alt": "A high barrel vault spans a long dining hall at Umaid Bhawan Palace."
+  }
+}

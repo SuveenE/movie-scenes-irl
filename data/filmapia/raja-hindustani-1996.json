@@ -1,0 +1,43 @@
+{
+  "id": "raja-hindustani-1996",
+  "film": "Raja Hindustani",
+  "year": 1996,
+  "imdb": "tt0117437",
+  "credits": {
+    "cinematography": [
+      "W.B. Rao"
+    ],
+    "production": [
+      "Cineyug Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raja_Hindustani"
+    ]
+  },
+  "country": "India",
+  "city": "Srirangapatna",
+  "place": "Brindavan Gardens",
+  "lat": 12.426111,
+  "lon": 76.576111,
+  "scene": "Kitna Pyaara Tujhe",
+  "description": "A woman in red raises one arm beside bright fountain jets with a man behind her.",
+  "analysis": "The raised arm repeats the vertical jets, while the second figure stands away from the water.",
+  "hint": "From the path beside the fountains, frame a friend in red with one arm lifted. Place a second friend a few steps behind and wait for the water to rise.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/raja-hindustani#kitna-pyaara-tujhe-song-iii",
+  "caution": "Check admission and fountain schedules. Stay on dry paths.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Kitna_Pyaara_tujhe_song_-_III-5179f1802e9a8c9ac8c7951d2ea3d109.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/raja-hindustani#kitna-pyaara-tujhe-song-iii",
+    "kind": "frame",
+    "credit": "Raja Hindustani (1996) · Filmapia",
+    "alt": "A woman in red raises one arm beside bright fountain jets with a man behind her."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Brindavan_Gardens-dd61b0f723a0938100f166371437d9cd.JPG",
+    "source": "https://www.filmapia.com/scout/places/brindavan-gardens",
+    "credit": "Filmapia",
+    "alt": "The central watercourse and paths of Brindavan Gardens."
+  }
+}

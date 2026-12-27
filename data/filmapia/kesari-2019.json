@@ -1,0 +1,46 @@
+{
+  "id": "kesari-2019",
+  "film": "Kesari",
+  "year": 2019,
+  "imdb": "tt6264938",
+  "credits": {
+    "cinematography": [
+      "Anshul Chobey"
+    ],
+    "production": [
+      "Zee Studios",
+      "Dharma Productions",
+      "Cape of Good Films",
+      "Azure Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kesari_(2019_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Komic",
+  "place": "Komic village, Spiti Valley",
+  "lat": 32.2331,
+  "lon": 78.1087,
+  "scene": "Teri Mitti in Spiti",
+  "description": "A man stands in profile beside a dusty track with snow on the mountains beyond.",
+  "analysis": "The dark profile occupies the right third, leaving the rest of the image open in the direction of his gaze.",
+  "hint": "From a permitted viewpoint near the village, frame a friend looking left across the valley. Keep the distant peaks level with the top of their head.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/kesari#teri-mitti-song-i",
+  "caution": "This is high mountain terrain. Check local conditions and stay off roads. The specific track is uncertain.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Teri_Mitti_Song_-_I-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/kesari#teri-mitti-song-i",
+    "kind": "frame",
+    "credit": "Kesari (2019) · Filmapia",
+    "alt": "A man stands in profile beside a dusty track with snow on the mountains beyond."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Komik_Village-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/komik-village",
+    "credit": "Filmapia",
+    "alt": "A river winds between steep slopes below snowy peaks in Spiti."
+  }
+}

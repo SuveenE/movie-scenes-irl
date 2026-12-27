@@ -1,0 +1,44 @@
+{
+  "id": "parineeta-2005",
+  "film": "Parineeta",
+  "year": 2005,
+  "imdb": "tt0437407",
+  "credits": {
+    "cinematography": [
+      "Natty Subramaniam"
+    ],
+    "production": [
+      "UTV Motion Pictures",
+      "Vinod Chopra Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parineeta_(2005_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Kolkata",
+  "place": "Prinsep Ghat",
+  "lat": 22.556781,
+  "lon": 88.3316,
+  "scene": "Piyu Bole in the colonnade",
+  "description": "A figure in red stands between pale columns near a piano.",
+  "analysis": "The wide bases of the columns mark out alternating bands of shadow. The red figure breaks the rhythm near the right edge.",
+  "hint": "Where allowed, look across the columns from the shaded side. Put a friend in red near the right and use another seated friend to suggest the pianist.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/parineeta#piyu-bole-song-ii",
+  "caution": "Observe monument rules and keep the passage open.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Piyu_Bole_song_-_II-3109cda97a19aea9475a8e104bfec16e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/parineeta#piyu-bole-song-ii",
+    "kind": "frame",
+    "credit": "Parineeta (2005) · Filmapia",
+    "alt": "A figure in red stands between pale columns near a piano."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Prinsep_Ghat-7300500e83933140ac01288d1208182b.jpg",
+    "source": "https://www.filmapia.com/scout/places/prinsep-ghat",
+    "credit": "Filmapia",
+    "alt": "The white monument beneath the cables of Vidyasagar Setu."
+  }
+}

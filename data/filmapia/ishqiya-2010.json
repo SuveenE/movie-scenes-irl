@@ -1,0 +1,44 @@
+{
+  "id": "ishqiya-2010",
+  "film": "Ishqiya",
+  "year": 2010,
+  "imdb": "tt1345777",
+  "credits": {
+    "cinematography": [
+      "Mohana Krishna"
+    ],
+    "production": [
+      "Vishal Bhardwaj Pictures",
+      "Shemaroo Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ishqiya"
+    ]
+  },
+  "country": "India",
+  "city": "Wai",
+  "place": "Dhom reservoir",
+  "lat": 17.981499,
+  "lon": 73.795445,
+  "scene": "A dance by the water",
+  "description": "Two men turn towards each other in front of a lake and distant hills.",
+  "analysis": "The close pair on the right leaves space for smaller figures on the opposite bank.",
+  "hint": "From an open shoreline viewpoint, have friends turn towards each other in the right half of a waist-up portrait. Leave a narrow band of lake behind them.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/ishqiya#kalujaan-and-babban-dancing",
+  "caution": "Use an authorized public path and stay clear of restricted dam facilities.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Kalujaan_and_Babban_dancing-b3e12b9737beadf568de4f870f319110.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/ishqiya#kalujaan-and-babban-dancing",
+    "kind": "frame",
+    "credit": "Ishqiya (2010) · Filmapia",
+    "alt": "Two men turn towards each other in front of a lake and distant hills."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Dhom_Dam-46341c58b79fcd1bf19e0b84afb5779d.jpg",
+    "source": "https://www.filmapia.com/scout/places/dhom-dam",
+    "credit": "Filmapia",
+    "alt": "The water and long dam wall below a mountain ridge."
+  }
+}

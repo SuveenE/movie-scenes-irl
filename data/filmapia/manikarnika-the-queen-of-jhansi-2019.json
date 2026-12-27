@@ -1,0 +1,45 @@
+{
+  "id": "manikarnika-the-queen-of-jhansi-2019",
+  "film": "Manikarnika: The Queen of Jhansi",
+  "year": 2019,
+  "imdb": "tt6903440",
+  "credits": {
+    "cinematography": [
+      "Kiran Deohans",
+      "Gnana Shekar V. S."
+    ],
+    "production": [
+      "Zee Studios",
+      "Kairos Kontent Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manikarnika:_The_Queen_of_Jhansi"
+    ]
+  },
+  "country": "India",
+  "city": "Jodhpur",
+  "place": "Mehrangarh Fort",
+  "lat": 26.298056,
+  "lon": 73.018889,
+  "scene": "Training below the battlements",
+  "description": "A woman in yellow lifts a round shield below the crenellated walls.",
+  "analysis": "The rounded top of the shield repeats the curved stones along the skyline.",
+  "hint": "From a public courtyard, hold the phone low. Frame a friend in yellow with an arm raised below a clear run of battlements.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/manikarnika-the-queen-of-jhansi#vijaya-bhavi-song-i",
+  "caution": "Check admission and photography rules. Omit weapons and props.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Vijaya_Bhavi-_Song_I-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/manikarnika-the-queen-of-jhansi#vijaya-bhavi-song-i",
+    "kind": "frame",
+    "credit": "Manikarnika: The Queen of Jhansi (2019) · Filmapia",
+    "alt": "A woman in yellow lifts a round shield below the crenellated walls."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Mehrangarh_Fort-0eaa9c17f818ba2eedd5683edde2b669.jpg",
+    "source": "https://www.filmapia.com/scout/places/mehrangarh-fort",
+    "credit": "Filmapia",
+    "alt": "The high fort dominates a hillside of blue buildings."
+  }
+}

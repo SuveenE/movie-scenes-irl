@@ -1,0 +1,44 @@
+{
+  "id": "bodyguard-2011",
+  "film": "Bodyguard",
+  "year": 2011,
+  "imdb": "tt1729637",
+  "credits": {
+    "cinematography": [
+      "Sejal Shah"
+    ],
+    "production": [
+      "Reel Life Productions",
+      "Reliance Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bodyguard_(2011_Hindi_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Pune",
+  "place": "Pune–Okayama Friendship Garden",
+  "lat": 18.491306,
+  "lon": 73.836806,
+  "scene": "The park meeting",
+  "description": "A woman turns away while a man in a checked shirt follows close behind her.",
+  "analysis": "The two faces are nearly level and the overlapping shoulders make the pause feel tense.",
+  "hint": "From a permitted path, put one friend half a step behind another. Ask the front person to look past the camera and frame them against bright shrubs.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/bodyguard#divya-and-lovely-in-the-park",
+  "caution": "Check admission and camera rules. Stay on the paths.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Divya_and_Lovely_in_the_park-5ce9b1f412450e6ead6b091fd02b8cb9.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/bodyguard#divya-and-lovely-in-the-park",
+    "kind": "frame",
+    "credit": "Bodyguard (2011) · Filmapia",
+    "alt": "A woman turns away while a man in a checked shirt follows close behind her."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Pu_La_Deshpande_Park_Okayama_Friendship_Garden-385371611d54e5223531a3b607142251.jpg",
+    "source": "https://www.filmapia.com/scout/places/pu-la-deshpande-park-okayama-friendship-garden",
+    "credit": "Filmapia",
+    "alt": "Paths and clipped shrubs curve around a large pond."
+  }
+}

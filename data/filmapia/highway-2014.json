@@ -1,0 +1,44 @@
+{
+  "id": "highway-2014",
+  "film": "Highway",
+  "year": 2014,
+  "imdb": "tt2980794",
+  "credits": {
+    "cinematography": [
+      "Anil Mehta"
+    ],
+    "production": [
+      "Window Seat Films",
+      "Nadiadwala Grandson Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Highway_(2014_Hindi_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Tabo",
+  "place": "Tabo Monastery",
+  "lat": 32.08,
+  "lon": 78.38,
+  "scene": "Against the mountain",
+  "description": "A solitary figure stands near a white chorten under a steep ochre cliff.",
+  "analysis": "The mountainside nearly fills the picture. The tiny figure at its base brings out its scale.",
+  "hint": "From a permitted outdoor area, line up the ridge behind a friend. Keep them small and place a white structure to one side. Leave a sliver of sky.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/highway#in-tabo-monastery",
+  "caution": "This is an active monastery at altitude. Check local access and avoid photographing ceremonies or interiors.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/In_Tabo_monastery-f99b82fe8a940f0e3faeefa8a631de87.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/highway#in-tabo-monastery",
+    "kind": "frame",
+    "credit": "Highway (2014) · Filmapia",
+    "alt": "A solitary figure stands near a white chorten under a steep ochre cliff."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Tabo_Monastery-78bd504c4aabbda9ffe0610dbaee3667.JPG",
+    "source": "https://www.filmapia.com/scout/places/tabo-monastery",
+    "credit": "Filmapia",
+    "alt": "Flat earthen monastery roofs beneath barren ridges."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "padosan-1968",
+  "film": "Padosan",
+  "year": 1968,
+  "imdb": "tt0063404",
+  "credits": {
+    "cinematography": [
+      "K. H. Kapadia"
+    ],
+    "production": [
+      "Mehmood"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Padosan"
+    ]
+  },
+  "country": "India",
+  "city": "Srirangapatna",
+  "place": "Brindavan Gardens",
+  "lat": 12.426111,
+  "lon": 76.576111,
+  "scene": "Bindu and Masterji",
+  "description": "Two figures dressed in white walk together on a garden path.",
+  "analysis": "The pale outfits stand out against the dark hedges and the two paths disappearing behind them.",
+  "hint": "Line up the formal gardens behind two friends walking side by side. Keep a pale strip of paving between them and the lower edge.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/padosan#bindu-and-masterji-in-the-garden",
+  "caution": "Check garden hours, admission and camera permissions.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Bindu_and_Masterji_in_the_garden-a36bb824a8f5222d0166697a93ddaa87.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/padosan#bindu-and-masterji-in-the-garden",
+    "kind": "frame",
+    "credit": "Padosan (1968) · Filmapia",
+    "alt": "Two figures dressed in white walk together on a garden path."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Brindavan_Gardens-dd61b0f723a0938100f166371437d9cd.JPG",
+    "source": "https://www.filmapia.com/scout/places/brindavan-gardens",
+    "credit": "Filmapia",
+    "alt": "A long straight channel runs between clipped beds at Brindavan Gardens."
+  }
+}

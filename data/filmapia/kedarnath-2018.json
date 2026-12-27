@@ -1,0 +1,44 @@
+{
+  "id": "kedarnath-2018",
+  "film": "Kedarnath",
+  "year": 2018,
+  "imdb": "tt7027278",
+  "credits": {
+    "cinematography": [
+      "Tushar Kanti Ray"
+    ],
+    "production": [
+      "RSVP Movies",
+      "Guy in the Sky Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kedarnath_(film)"
+    ]
+  },
+  "country": "India",
+  "city": "Kedarnath",
+  "place": "Kedarnath Temple",
+  "lat": 30.733335,
+  "lon": 79.066659,
+  "scene": "Namo Namo",
+  "description": "A crowd approaches the temple head on beneath snow-covered peaks.",
+  "analysis": "The two lines of stalls narrow towards the doorway, putting the center of the crowd below the roof peak.",
+  "hint": "If outdoor photos are permitted, align the doorway beneath the ridge. Keep neighboring roofs at both sides and leave room for snow above the roof.",
+  "ease": 2,
+  "angle": "aligned",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/kedarnath#namo-namo-song-v",
+  "caution": "This is a seasonal pilgrimage at altitude. Check route and photography restrictions and keep the approach open.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Namo_Namo-_Song_V-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/kedarnath#namo-namo-song-v",
+    "kind": "frame",
+    "credit": "Kedarnath (2018) · Filmapia",
+    "alt": "A crowd approaches the temple head on beneath snow-covered peaks."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Kedarnath_Temple-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/kedarnath-temple",
+    "credit": "Filmapia",
+    "alt": "The front of the stone shrine with a mountain directly behind."
+  }
+}

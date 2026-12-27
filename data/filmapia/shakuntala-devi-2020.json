@@ -1,0 +1,45 @@
+{
+  "id": "shakuntala-devi-2020",
+  "film": "Shakuntala Devi",
+  "year": 2020,
+  "imdb": "tt10964468",
+  "credits": {
+    "cinematography": [
+      "Keiko Nakahara"
+    ],
+    "production": [
+      "Abundantia Entertainment",
+      "Sony Pictures Networks Productions",
+      "Genius Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shakuntala_Devi_(film)"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "London",
+  "place": "Alexandra Palace",
+  "lat": 51.594167,
+  "lon": -0.130833,
+  "scene": "Outside the television studio",
+  "description": "A woman walks along the broad terrace below a long brick façade.",
+  "analysis": "The building and the balustrade narrow towards the same point. The walker occupies the opening between them.",
+  "hint": "From an open palace terrace, aim along the outer wall. Place a friend in a dark coat near the railing and leave a run of empty paving ahead of them.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/shakuntala-devi#tv-show",
+  "caution": "Check event closures and keep clear of service vehicles.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/T.V._Show-d41d8cd98f00b204e9800998ecf8427e.png",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/shakuntala-devi#tv-show",
+    "kind": "frame",
+    "credit": "Shakuntala Devi (2020) · Filmapia",
+    "alt": "A woman walks along the broad terrace below a long brick façade."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Alexandra_Palace-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/alexandra-palace",
+    "credit": "Filmapia",
+    "alt": "Alexandra Palace and its grounds from an elevated position."
+  }
+}

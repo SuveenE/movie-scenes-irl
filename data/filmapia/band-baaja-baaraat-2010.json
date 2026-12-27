@@ -1,0 +1,43 @@
+{
+  "id": "band-baaja-baaraat-2010",
+  "film": "Band Baaja Baaraat",
+  "year": 2010,
+  "imdb": "tt1610452",
+  "credits": {
+    "cinematography": [
+      "Aseem Mishra"
+    ],
+    "production": [
+      "Yash Raj Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Band_Baaja_Baaraat"
+    ]
+  },
+  "country": "India",
+  "city": "Bikaner",
+  "place": "Lalgarh Palace",
+  "lat": 28.041,
+  "lon": 73.3316,
+  "scene": "On the wedding lawn",
+  "description": "The group sits in pale chairs in a semicircle on the palace lawn.",
+  "analysis": "The arc of chairs repeats the rounded roof shapes. The seated figures leave room for the palace between them.",
+  "hint": "With permission, use a public lawn viewpoint looking towards the domes. Have friends face one another at the lower corners and keep the middle open.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/band-baaja-baaraat#sidwani-wedding-venue",
+  "caution": "Check visitor and hotel access. Keep off event grounds.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Sidwani_Wedding_Venue-c3998dc69a46510e7b1da49378ca4fb1.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/band-baaja-baaraat#sidwani-wedding-venue",
+    "kind": "frame",
+    "credit": "Band Baaja Baaraat (2010) · Filmapia",
+    "alt": "The group sits in pale chairs in a semicircle on the palace lawn."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Lalgarh_Palace-c24796171bb7a98b228f2ae7cbad5188.jpg",
+    "source": "https://www.filmapia.com/scout/places/lalgarh-palace",
+    "credit": "Filmapia",
+    "alt": "The red palace façade seen across the grass."
+  }
+}

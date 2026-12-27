@@ -1,0 +1,43 @@
+{
+  "id": "amar-akbar-anthony-1977",
+  "film": "Amar Akbar Anthony",
+  "year": 1977,
+  "imdb": "tt0075669",
+  "credits": {
+    "cinematography": [
+      "Peter Pereira"
+    ],
+    "production": [
+      "Manmohan Desai"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amar_Akbar_Anthony"
+    ]
+  },
+  "country": "India",
+  "city": "Mumbai",
+  "place": "Mount Mary Basilica, Bandra",
+  "lat": 19.046667,
+  "lon": 72.8225,
+  "scene": "Anthony’s church",
+  "description": "A man in a white shirt faces a woman outside the church with a pointed tower above them.",
+  "analysis": "The near shoulder fills the left edge and leaves a small patch of sky for the pointed spire.",
+  "hint": "From a permitted public approach, shoot over the shoulder of one friend towards another. Fit a tower in the gap between their heads.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/amar-akbar-anthony#anthonys-church",
+  "caution": "Keep the church entrance open and avoid filming worshippers.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Anthonys_church_-5d27b36ca053ec77c872504fecac339d.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/amar-akbar-anthony#anthonys-church",
+    "kind": "frame",
+    "credit": "Amar Akbar Anthony (1977) · Filmapia",
+    "alt": "A man in a white shirt faces a woman outside the church with a pointed tower above them."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Mount_Mary_Church-a67357c8b805832e1f72d418498b24b8.jpg",
+    "source": "https://www.filmapia.com/scout/places/mount-mary-church",
+    "credit": "Filmapia",
+    "alt": "The twin Gothic towers on either side of the entrance."
+  }
+}

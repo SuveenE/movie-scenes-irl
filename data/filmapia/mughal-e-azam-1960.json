@@ -1,0 +1,43 @@
+{
+  "id": "mughal-e-azam-1960",
+  "film": "Mughal-E-Azam",
+  "year": 1960,
+  "imdb": "tt0054098",
+  "credits": {
+    "cinematography": [
+      "R. D. Mathur"
+    ],
+    "production": [
+      "Sterling Investment Corporation (Shapoorji Pallonji Group)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mughal-e-Azam"
+    ]
+  },
+  "country": "India",
+  "city": "Fatehpur Sikri",
+  "place": "Panch Mahal",
+  "lat": 27.097241,
+  "lon": 77.665664,
+  "scene": "The emperor’s palace",
+  "description": "Open tiers of stone columns rise above a green courtyard.",
+  "analysis": "The offset layers rise like steps against the sky, with the broadest level just above the lawn.",
+  "hint": "From a permitted courtyard path, frame the pavilion on the right. Include the tall row of lower arches and leave blue sky above the successive terraces.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/mughal-e-azam#akbars-fort",
+  "caution": "Check admission and keep to the public route.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Akbars_Fort-d1117b67d06283685668b9e43cb70f9d.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/mughal-e-azam#akbars-fort",
+    "kind": "frame",
+    "credit": "Mughal-E-Azam (1960) · Filmapia",
+    "alt": "Open tiers of stone columns rise above a green courtyard."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Fatehpur_Sikri-460af9343f445801c90eaa315fa235ec.jpg",
+    "source": "https://www.filmapia.com/scout/places/panch-mahal",
+    "credit": "Filmapia",
+    "alt": "A corner view of the five-tiered pavilion."
+  }
+}

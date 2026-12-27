@@ -1,0 +1,43 @@
+{
+  "id": "padmaavat-2018",
+  "film": "Padmaavat",
+  "year": 2018,
+  "imdb": "tt5935704",
+  "credits": {
+    "cinematography": [
+      "Sudeep Chatterjee"
+    ],
+    "production": [
+      "Bhansali Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Padmaavat"
+    ]
+  },
+  "country": "India",
+  "city": "Chittorgarh",
+  "place": "Chittorgarh Fort",
+  "lat": 24.887222,
+  "lon": 74.646944,
+  "scene": "Dressed for battle",
+  "description": "An armored ruler stands beside a woman in red with domed pavilions behind them.",
+  "analysis": "The soft dark openings between the pavilions make the gold details on the two costumes sparkle.",
+  "hint": "For a simpler portrait from a public terrace, frame friends shoulder to shoulder against a distant pavilion. Tap the closer face and leave the roofline visible.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/padmaavat#rawal-singh-off-to-war",
+  "caution": "Check admission and photo rules. The fort photo gives context and the precise backdrop may include set work.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Rawal_Singh_Off_to_War-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/padmaavat#rawal-singh-off-to-war",
+    "kind": "frame",
+    "credit": "Padmaavat (2018) · Filmapia",
+    "alt": "An armored ruler stands beside a woman in red with domed pavilions behind them."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Chittorgarh_Fort-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/scout/places/chittorgarh-fort",
+    "credit": "Filmapia",
+    "alt": "The hill fort and the tower rising above the outer walls."
+  }
+}

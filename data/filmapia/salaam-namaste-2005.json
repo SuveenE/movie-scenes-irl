@@ -1,0 +1,43 @@
+{
+  "id": "salaam-namaste-2005",
+  "film": "Salaam Namaste",
+  "year": 2005,
+  "imdb": "tt0456165",
+  "credits": {
+    "cinematography": [
+      "Sunil Patel"
+    ],
+    "production": [
+      "Yash Raj Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Salaam_Namaste"
+    ]
+  },
+  "country": "Australia",
+  "city": "Aireys Inlet",
+  "place": "Split Point Lighthouse",
+  "lat": -38.467972,
+  "lon": 144.104472,
+  "scene": "Tu Jahan at the lighthouse",
+  "description": "A lone silhouette stands below the tall white lighthouse in blue evening light.",
+  "analysis": "The figure is almost black against the blue sky. The bright shaft of the tower is the only clear vertical shape.",
+  "hint": "From an open visitor path, hold the phone low and keep the lighthouse just right of center. Frame a friend in front of it and expose for the evening sky.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/salaam-namaste#tu-jahan-main-wahan-song-i",
+  "caution": "Use the public path within opening hours and keep away from coastal edges.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Tu_jahan_main_wahan_song_-_I-e691aed0408ef75aa8dbc7679cbd5ba8.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/salaam-namaste#tu-jahan-main-wahan-song-i",
+    "kind": "frame",
+    "credit": "Salaam Namaste (2005) · Filmapia",
+    "alt": "A lone silhouette stands below the tall white lighthouse in blue evening light."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/user_on_scene_location/Tu_jahan_main_wahan_song_-_I-dd3b856ef91f2d5bb354112b0bcc1d0f.jpg",
+    "source": "https://www.filmapia.com/scout/places/split-point-lighthouse",
+    "credit": "Filmapia",
+    "alt": "A visitor looks up at the pale lighthouse against a gray sky."
+  }
+}

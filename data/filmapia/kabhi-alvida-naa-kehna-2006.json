@@ -1,0 +1,43 @@
+{
+  "id": "kabhi-alvida-naa-kehna-2006",
+  "film": "Kabhi Alvida Naa Kehna",
+  "year": 2006,
+  "imdb": "tt0449999",
+  "credits": {
+    "cinematography": [
+      "Anil Mehta"
+    ],
+    "production": [
+      "Dharma Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kabhi_Alvida_Naa_Kehna"
+    ]
+  },
+  "country": "United States",
+  "city": "New York",
+  "place": "Brooklyn Bridge",
+  "lat": 40.7057,
+  "lon": -73.9964,
+  "scene": "Among the walkers",
+  "description": "A bright red coat stands out in a crowd beneath the bridge cables.",
+  "analysis": "The dark coats on both sides make a frame inside the picture. The person in red occupies the opening.",
+  "hint": "From the pedestrian walkway, have a friend in red walk towards you with the cables behind them. Zoom slightly to bring the distant tower closer.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/kabhi-alvida-naa-kehna#tumhi-dekho-na-song-v",
+  "caution": "Keep moving with pedestrian traffic and avoid photographing strangers up close.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Tumhi_dekho_na_song_-_V-ab010525339e3df4eec9584f913ae3dc.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/kabhi-alvida-naa-kehna#tumhi-dekho-na-song-v",
+    "kind": "frame",
+    "credit": "Kabhi Alvida Naa Kehna (2006) · Filmapia",
+    "alt": "A bright red coat stands out in a crowd beneath the bridge cables."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Brooklyn_Bridge-2c9d40b36e77181d1fa1d2947cc4402e.jpg",
+    "source": "https://www.filmapia.com/scout/places/brooklyn-bridge",
+    "credit": "Filmapia",
+    "alt": "The Manhattan skyline behind the Brooklyn Bridge seen from the waterfront."
+  }
+}

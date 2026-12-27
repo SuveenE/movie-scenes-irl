@@ -1,0 +1,43 @@
+{
+  "id": "billu-2009",
+  "film": "Billu",
+  "year": 2009,
+  "imdb": "tt1230448",
+  "credits": {
+    "cinematography": [
+      "V. Manikandan"
+    ],
+    "production": [
+      "Red Chillies Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billu_Barber"
+    ]
+  },
+  "country": "India",
+  "city": "Pollachi",
+  "place": "Aliyar Reservoir",
+  "lat": 10.484745,
+  "lon": 76.971196,
+  "scene": "Khudaya Khair by the lake",
+  "description": "Colorfully dressed figures pass below a dark row of mountains beside the reservoir.",
+  "analysis": "The bright clothing forms a narrow band along the lower edge. Successive ridges fade into blue above it.",
+  "hint": "Use an authorized lakeside visitor area facing the hills. Put friends in bright colors near the lower edge and leave most of the frame for the ridges.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/billu#khudaya-khair-song",
+  "caution": "Stay outside dam works and obey photography restrictions.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Khudaya_Khair_song-bb6a3a4d0af73a8dc450d5e4ddcbc4fa.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/billu#khudaya-khair-song",
+    "kind": "frame",
+    "credit": "Billu (2009) · Filmapia",
+    "alt": "Colorfully dressed figures pass below a dark row of mountains beside the reservoir."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/user_on_scene_location/Khudaya_Khair_song-ad875ab82174987280433073220e01a3.JPG",
+    "source": "https://www.filmapia.com/scout/places/aliyar-dam",
+    "credit": "Filmapia",
+    "alt": "A pair of visitors faces still water and hills beyond."
+  }
+}

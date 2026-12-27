@@ -1,0 +1,44 @@
+{
+  "id": "tubelight-2017",
+  "film": "Tubelight",
+  "year": 2017,
+  "imdb": "tt5882970",
+  "credits": {
+    "cinematography": [
+      "Aseem Mishra"
+    ],
+    "production": [
+      "Salman Khan Films",
+      "Kabir Khan Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tubelight_(2017_Hindi_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Marhi",
+  "place": "Marhi, Himachal Pradesh",
+  "lat": 32.348996,
+  "lon": 77.217858,
+  "scene": "An embrace in the mountains",
+  "description": "Two men embrace in front of a small stone building and pale mountains.",
+  "analysis": "The dark coats overlap to form one shape in front of the pale stone. A ridge above them completes the outline.",
+  "hint": "Use a designated viewpoint with mountains behind it. Frame two friends in an embrace slightly left of center and leave the upper third for the skyline.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/tubelight#laxman-paying-homage-to-his-brother",
+  "caution": "The pin marks the area. Check mountain access and weather. Keep off the road.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Laxman_paying_homage_to_his_brother-834a617cc49e95244d129777134750fe.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/tubelight#laxman-paying-homage-to-his-brother",
+    "kind": "frame",
+    "credit": "Tubelight (2017) · Filmapia",
+    "alt": "Two men embrace in front of a small stone building and pale mountains."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Marhi-92f5a619c3d784101a8f3fcd1f2b02e1.jpg",
+    "source": "https://www.filmapia.com/scout/places/marhi",
+    "credit": "Filmapia",
+    "alt": "A green high valley beneath the mountain pass."
+  }
+}

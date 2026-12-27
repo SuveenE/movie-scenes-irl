@@ -1,0 +1,44 @@
+{
+  "id": "zero-2018",
+  "film": "Zero",
+  "year": 2018,
+  "imdb": "tt6527426",
+  "credits": {
+    "cinematography": [
+      "Manu Anand"
+    ],
+    "production": [
+      "Red Chillies Entertainment",
+      "Colour Yellow Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zero_(2018_film)"
+    ]
+  },
+  "country": "United States",
+  "city": "New York",
+  "place": "West 47th Street, Times Square",
+  "lat": 40.7586,
+  "lon": -73.9832,
+  "scene": "Bauua in Manhattan",
+  "description": "A yellow cab cuts into a night view of bright signs and traffic.",
+  "analysis": "The yellow door in the foreground echoes the warm points of light scattered above the road.",
+  "hint": "From the pedestrian plaza by West 47th Street, aim along the lights after dark. Wait for a passing cab to fill the right edge of the composition.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/zero-2018#bauuas-usa-feel",
+  "caution": "Keep both photographer and subject on the pavement. Skip the moving-car stunt.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Bauuas_USA_Feel-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/zero-2018#bauuas-usa-feel",
+    "kind": "frame",
+    "credit": "Zero (2018) · Filmapia",
+    "alt": "A yellow cab cuts into a night view of bright signs and traffic."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/47th_Street-_Manhattan-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/47th-street-manhattan",
+    "credit": "Filmapia",
+    "alt": "Cars and pedestrians between high billboards in Times Square."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "josh-2000",
+  "film": "Josh",
+  "year": 2000,
+  "imdb": "tt0151150",
+  "credits": {
+    "cinematography": [
+      "K. V. Anand"
+    ],
+    "production": [
+      "Venus Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Josh_(2000_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Panaji",
+  "place": "Our Lady of the Immaculate Conception Church",
+  "lat": 15.498333,
+  "lon": 73.829444,
+  "scene": "Dancing under the church steps",
+  "description": "A line of dancers moves below the white zigzag staircases in Sailaru.",
+  "analysis": "The two flights cross behind the line of dancers and point to the central landing.",
+  "hint": "From the public square, center the broad white landing and put friends in a row along the lower edge. Zoom until the stairs fill the background.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/josh#sailaru-song",
+  "caution": "Respect services. Stay on the pedestrian side and avoid staging a dance on the church steps.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Sailaru_song-28ec006eb52c62be8b2810ddfe0ce5e8.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/josh#sailaru-song",
+    "kind": "frame",
+    "credit": "Josh (2000) · Filmapia",
+    "alt": "A line of dancers moves below the white zigzag staircases in Sailaru."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Church_of_Our_Lady_of_Immaculate_Conception-ba629044278355fb7c11366e1b6bd9b4.jpg",
+    "source": "https://www.filmapia.com/scout/places/church-of-our-lady-of-immaculate-conception",
+    "credit": "Filmapia",
+    "alt": "The white church and symmetric stairways between palm trees."
+  }
+}
