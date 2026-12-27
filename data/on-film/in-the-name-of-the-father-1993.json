@@ -9,18 +9,18 @@
   "lat": 53.34166667,
   "lon": -6.30944444,
   "source": "https://www.dublinconventionbureau.com/wp-content/uploads/2020/08/The-Dublin-Directory.pdf#page=9",
-  "scene": "Banners over the galleries",
-  "description": "During the prison protest, inmates hang hand-painted signs from the curved galleries of the cell block. Dublin’s Kilmainham Gaol stood in for an English prison.",
-  "analysis": "The low angle stacks one row of banners above the next. The arch in the middle keeps the speaker visible among the signs and strips of ceiling light.",
-  "hint": "Where the tour allows, look up at the curved end of the hall from floor level. Put the arch between the cells in the middle and crop out the glass roof.",
+  "scene": "A visit to the prison",
+  "description": "As Gerry recalls Gareth Peirce’s arrival, two men in pale coats walk between uniformed officers beside the iron staircase.",
+  "analysis": "The dark stair fills the left edge and a guard in navy closes off the right. Between them, the two light coats stand out against the bars and falling sparks.",
+  "hint": "From the tour floor, frame the base of the iron stair at the left edge. If portraits are permitted, place two friends in light coats to its right, walking towards you and turning to each other. Crop at the knees.",
   "caution": "This is a historic prison and memorial. Stay with your guide and follow the museum’s photography instructions.",
   "filesOnly": true,
   "still": {
-    "url": "https://www.dvdbeaver.com/film4/blu-ray_reviews_59/in_the_name_of_the_father_blu-ray_/800__in_the_name_of_the_father_blu-ray_12_.jpg",
-    "source": "https://www.dvdbeaver.com/film4/blu-ray_reviews_59/in_the_name_of_the_father_blu-ray.htm",
+    "url": "https://clip.cafe/img800/and-then-you-arrived-gareth.jpg",
+    "source": "https://clip.cafe/in-the-name-of-the-father-1993/and-then-you-arrived-gareth/",
     "kind": "frame",
-    "credit": "In the Name of the Father (1993) via DVDBeaver Blu-ray review",
-    "alt": "Protest banners hang from two levels of curved railings around a man standing beneath an arch."
+    "credit": "In the Name of the Father (1993) · Clip.Cafe",
+    "alt": "Sparks fall beside iron steps as two men in light coats pass through a group of uniformed officers."
   },
   "placeView": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Kilmainham_Gaol_Main_Hall_2016-06-03.jpg/960px-Kilmainham_Gaol_Main_Hall_2016-06-03.jpg",
@@ -29,7 +29,7 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "alt": "The central staircase and gallery railings under the glass roof of Kilmainham Gaol.",
-    "note": "The photograph looks along the Victorian wing. The film frames the upper galleries more tightly."
+    "note": "The wider photograph shows the full staircase and the galleries in the east wing. The film looks past the foot of the stairs."
   },
   "credits": {
     "cinematography": [
@@ -41,5 +41,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/In_the_Name_of_the_Father"
     ]
+  },
+  "cue": {
+    "time": "01:26:52",
+    "source": "https://clip.cafe/in-the-name-of-the-father-1993/and-then-you-arrived-gareth/",
+    "note": "Clip.Cafe lists this as the start of Gerry’s recollection of Gareth Peirce’s arrival."
   }
 }
