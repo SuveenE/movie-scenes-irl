@@ -1,0 +1,45 @@
+{
+  "id": "super-30-2019",
+  "film": "Super 30",
+  "year": 2019,
+  "imdb": "tt7485048",
+  "credits": {
+    "cinematography": [
+      "Anay Goswamy"
+    ],
+    "production": [
+      "Phantom Films",
+      "Nadiadwala Grandson Entertainment",
+      "HRX Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_30_(film)"
+    ]
+  },
+  "country": "India",
+  "city": "Varanasi",
+  "place": "Ramnagar Fort",
+  "lat": 25.26972,
+  "lon": 83.02472,
+  "scene": "A moment during Jugraafiya",
+  "description": "Anand leans towards Ritu beside a warm stone column.",
+  "analysis": "The bright opening between their faces outlines both profiles. Soft gold fabric catches the same light as the stone.",
+  "hint": "Use an open visitor area where photos are allowed. Stand two friends beside one column facing each other and frame at chest height towards a bright doorway.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/super-30#-jugraafiya-song",
+  "caution": "Interior photography may be restricted. Use the exterior or another permitted courtyard.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/_Jugraafiya_Song-d41d8cd98f00b204e9800998ecf8427e_pJY2TCH.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/super-30#-jugraafiya-song",
+    "kind": "frame",
+    "credit": "Super 30 (2019) · Filmapia",
+    "alt": "Anand leans towards Ritu beside a warm stone column."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Ramnagar_Fort_Palace-f45281ed90cf9685bffe310aa7548714.jpg",
+    "source": "https://www.filmapia.com/scout/places/ramnagar-fort-palace",
+    "credit": "Filmapia",
+    "alt": "A projecting balcony and carved stonework on the fort façade."
+  }
+}

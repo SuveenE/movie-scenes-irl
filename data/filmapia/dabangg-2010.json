@@ -1,0 +1,44 @@
+{
+  "id": "dabangg-2010",
+  "film": "Dabangg",
+  "year": 2010,
+  "imdb": "tt1620719",
+  "credits": {
+    "cinematography": [
+      "Mahesh Limaye"
+    ],
+    "production": [
+      "Shree Ashtavinayak Cine Vision",
+      "Arbaaz Khan Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dabangg"
+    ]
+  },
+  "country": "India",
+  "city": "Menawali",
+  "place": "Menawali Ghat",
+  "lat": 17.968344,
+  "lon": 73.862361,
+  "scene": "Hud Hud Dabangg",
+  "description": "Chulbul dances in front of the stone shrines on the riverbank.",
+  "analysis": "The gaps between the dancers reveal the shrines. A light shirt at the center pulls the figures together.",
+  "hint": "From a dry public spot, keep the temple spires above the shoulder line of three friends in a loose row. Put a person in a pale shirt one pace forward.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/dabangg#hud-hud-dabangg-song",
+  "caution": "Keep worship areas and access to the water clear. Use a still pose.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Hud_hud_dabangg_song-8e1fcf22e3c1c15972d2f239e4626712.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/dabangg#hud-hud-dabangg-song",
+    "kind": "frame",
+    "credit": "Dabangg (2010) · Filmapia",
+    "alt": "Chulbul dances in front of the stone shrines on the riverbank."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Menavali_Ghat-fec4853ab13f16f12d063bd2cadcf9dd.jpg",
+    "source": "https://www.filmapia.com/scout/places/menavali-ghat",
+    "credit": "Filmapia",
+    "alt": "Temple spires and stone steps beside the water at Menawali."
+  }
+}

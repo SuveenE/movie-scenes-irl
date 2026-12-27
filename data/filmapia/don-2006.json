@@ -1,0 +1,43 @@
+{
+  "id": "don-2006",
+  "film": "Don",
+  "year": 2006,
+  "imdb": "tt0461936",
+  "credits": {
+    "cinematography": [
+      "K. U. Mohanan"
+    ],
+    "production": [
+      "Excel Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don_(2006_Hindi_film)"
+    ]
+  },
+  "country": "Malaysia",
+  "city": "Kuala Lumpur",
+  "place": "Petronas Twin Towers",
+  "lat": 3.1578,
+  "lon": 101.7117,
+  "scene": "The skybridge escape",
+  "description": "A close view of the skybridge joins two bands of glass and steel far above the streets.",
+  "analysis": "The narrow link between the two towers lands at the center. Cropping the spires out leaves no clue where the buildings end.",
+  "hint": "From KLCC Park, back away until the bridge clears the trees, then zoom into the space between the towers. Let the outer sides and spires run beyond the frame.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/don#arjun-and-son-escape-route",
+  "caution": "Use a ground view for this elevated shot. Stay in public areas.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Arjun_and_son_escape_route-a8cac3761a5d009a87c9306f5e493147.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/don#arjun-and-son-escape-route",
+    "kind": "frame",
+    "credit": "Don (2006) · Filmapia",
+    "alt": "A close view of the skybridge joins two bands of glass and steel far above the streets."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Kuala_Lumpur-ced81a6877c77900ab9d076fcccd0354.jpg",
+    "source": "https://www.filmapia.com/scout/places/petronas-twin-towers",
+    "credit": "Filmapia",
+    "alt": "The Petronas towers lit against the night skyline."
+  }
+}

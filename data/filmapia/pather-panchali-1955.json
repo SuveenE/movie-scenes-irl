@@ -1,0 +1,43 @@
+{
+  "id": "pather-panchali-1955",
+  "film": "Pather Panchali",
+  "year": 1955,
+  "imdb": "tt0048473",
+  "credits": {
+    "cinematography": [
+      "Subrata Mitra"
+    ],
+    "production": [
+      "Government of West Bengal"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pather_Panchali"
+    ]
+  },
+  "country": "India",
+  "city": "Palsit",
+  "place": "Palsit railway station area",
+  "lat": 23.196622,
+  "lon": 88.003161,
+  "scene": "The train in the grasses",
+  "description": "Two children head through tall white grasses as a steam train passes in the distance.",
+  "analysis": "A dark horizontal train almost disappears behind pale grass. The small figures beneath make the locomotive seem vast.",
+  "hint": "From a public path well away from the railway, hold the camera low behind foreground grass. Leave the upper third for a distant passing train and try monochrome.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/pather-panchali#the-train-scene",
+  "caution": "The station marks the area. The precise field is uncertain. Stay off farmland, tracks and railway property.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Train_Scene-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/pather-panchali#the-train-scene",
+    "kind": "frame",
+    "credit": "Pather Panchali (1955) · Filmapia",
+    "alt": "Two children head through tall white grasses as a steam train passes in the distance."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Railway_Station_-_Palsit-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/railway-station-palsit",
+    "credit": "Filmapia",
+    "alt": "A modern train beyond open land near Palsit."
+  }
+}

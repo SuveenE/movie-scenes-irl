@@ -1,0 +1,47 @@
+{
+  "id": "tumbbad-2018",
+  "film": "Tumbbad",
+  "year": 2018,
+  "imdb": "tt8239946",
+  "credits": {
+    "cinematography": [
+      "Pankaj Kumar"
+    ],
+    "production": [
+      "Eros International",
+      "Sohum Shah Films",
+      "Colour Yellow Productions",
+      "Film i Väst",
+      "Filmgate Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tumbbad"
+    ]
+  },
+  "country": "India",
+  "city": "Sangam Mahuli",
+  "place": "Kashi Vishweshwar Temple",
+  "lat": 17.69164,
+  "lon": 74.05117,
+  "scene": "A new town by the water",
+  "description": "Vinayak and his son pause opposite the riverside buildings at Sangam Mahuli.",
+  "analysis": "The two men stand on either side of a steep diagonal. The water behind them picks out the pale fabric of their clothes.",
+  "hint": "From dry ground by the temple steps, put two friends in profile one pace apart. Frame just above their knees, keeping a glimpse of the opposite bank between their heads.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/tumbbad#return-of-vinayak-with-his-son",
+  "caution": "Give worshippers space and stay well back from the river.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Return_of_Vinayak_with_his_Son-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/tumbbad#return-of-vinayak-with-his-son",
+    "kind": "frame",
+    "credit": "Tumbbad (2018) · Filmapia",
+    "alt": "Vinayak and his son pause opposite the riverside buildings at Sangam Mahuli."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Sri_Kashi_Vishweshwar_Temple-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/scout/places/sri-kashi-vishweshwar-temple",
+    "credit": "Filmapia",
+    "alt": "A long flight of steps leads up to a temple sheltered by trees."
+  }
+}

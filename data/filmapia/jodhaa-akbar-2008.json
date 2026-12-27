@@ -1,0 +1,43 @@
+{
+  "id": "jodhaa-akbar-2008",
+  "film": "Jodhaa Akbar",
+  "year": 2008,
+  "imdb": "tt0449994",
+  "credits": {
+    "cinematography": [
+      "Kiran Deohans"
+    ],
+    "production": [
+      "Ashutosh Gowariker Productions Private Limited"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jodhaa_Akbar"
+    ]
+  },
+  "country": "India",
+  "city": "Jaipur",
+  "place": "Amber Fort",
+  "lat": 26.9859,
+  "lon": 75.8507,
+  "scene": "Inside Jodhaa’s home",
+  "description": "A high view looks down into a warm stone courtyard filled with figures.",
+  "analysis": "The courtyard floor is a pale rectangle set inside darker terraces. The rows of figures reveal the scale.",
+  "hint": "From an open upper gallery, angle down to include the opposite parapet. Keep a corner of the courtyard near the bottom edge and follow the lines of the balconies.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/jodhaa-akbar#jodhaas-maternal-home",
+  "caution": "Check entry fees and gallery access. Stay behind railings and use only permitted photo areas.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Jodhaas_maternal_home_-ff82fafc7e5ab400fa96bf977031161b.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/jodhaa-akbar#jodhaas-maternal-home",
+    "kind": "frame",
+    "credit": "Jodhaa Akbar (2008) · Filmapia",
+    "alt": "A high view looks down into a warm stone courtyard filled with figures."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Amber_Fort-c25be70d73ae6a13b504d119122fb61b.jpg",
+    "source": "https://www.filmapia.com/scout/places/ameramber-fort",
+    "credit": "Filmapia",
+    "alt": "A decorated gateway above visitors at Amber Fort."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "udaan-2010",
+  "film": "Udaan",
+  "year": 2010,
+  "imdb": "tt1639426",
+  "credits": {
+    "cinematography": [
+      "Mahendra J. Shetty"
+    ],
+    "production": [
+      "UTV Spotboy",
+      "Anurag Kashyap Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Udaan_(2010_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Jamshedpur",
+  "place": "Jubilee Park",
+  "lat": 22.810037,
+  "lon": 86.195158,
+  "scene": "Poetry by the lake",
+  "description": "Three figures sit on two benches looking across the water beneath trees.",
+  "analysis": "Tree trunks mark the two edges of the shot and the empty space between the benches opens onto bright water.",
+  "hint": "Look for a shaded lakeside path in the park. Frame friends seated with their backs to you and leave a narrow band of bright water under the dark canopy.",
+  "ease": 4,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/udaan#reading-poetry",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Reading_poetry-993badece094960508dd8e4076cf8b04.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/udaan#reading-poetry",
+    "kind": "frame",
+    "credit": "Udaan (2010) · Filmapia",
+    "alt": "Three figures sit on two benches looking across the water beneath trees."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Jubilee_Park-0cc119c87c5c27a74f352c4ae074e2fe.jpg",
+    "source": "https://www.filmapia.com/scout/places/jubilee-park",
+    "credit": "Filmapia",
+    "alt": "A statue overlooks the planted gardens in Jubilee Park.",
+    "note": "The photo shows the park gardens. The exact benches are unconfirmed."
+  }
+}

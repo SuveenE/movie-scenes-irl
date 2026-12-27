@@ -1,0 +1,47 @@
+{
+  "id": "baby-2015",
+  "film": "Baby",
+  "year": 2015,
+  "imdb": "tt3848892",
+  "credits": {
+    "cinematography": [
+      "Sudeep Chatterjee",
+      "Sudheer Palsane"
+    ],
+    "production": [
+      "T-Series Films",
+      "Friday Filmworks",
+      "Cape of Good Films",
+      "Crouching Tiger Motion Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baby_(2015_Hindi_film)"
+    ]
+  },
+  "country": "Nepal",
+  "city": "Bhaktapur",
+  "place": "Nyatapola Temple",
+  "lat": 27.671389,
+  "lon": 85.428611,
+  "scene": "Watching the square",
+  "description": "Ajay looks down over Taumadhi Square, his cap in profile beside the tiers of the temple.",
+  "analysis": "A face and a tall pagoda share the skyline. Their different sizes reveal how high the lookout is.",
+  "hint": "From a permitted upper terrace facing the square, hold the camera beside your friend’s shoulder. Keep the face at the right edge and all five roof tiers to the left.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/baby#ajay-waiting-for-abdul",
+  "caution": "Use a public terrace with permission. Leave railings in place and check visitor fees.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Ajay_waiting_for_Abdul-a7c28f97265674a0b371324aae0f1296.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/baby#ajay-waiting-for-abdul",
+    "kind": "frame",
+    "credit": "Baby (2015) · Filmapia",
+    "alt": "Ajay looks down over Taumadhi Square, his cap in profile beside the tiers of the temple."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Nyatapola_Temple-d6123b895e1436588a1392f209cbb02c.jpg",
+    "source": "https://www.filmapia.com/scout/places/nyatapola-temple",
+    "credit": "Filmapia",
+    "alt": "The tiered roof of Nyatapola above Bhaktapur."
+  }
+}

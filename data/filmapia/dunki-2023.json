@@ -1,0 +1,47 @@
+{
+  "id": "dunki-2023",
+  "film": "Dunki",
+  "year": 2023,
+  "imdb": "tt15428134",
+  "credits": {
+    "cinematography": [
+      "C. K. Muraleedharan",
+      "Manush Nandan",
+      "Amit Roy"
+    ],
+    "production": [
+      "Jio Studios",
+      "Red Chillies Entertainment",
+      "Rajkumar Hirani Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dunki_(film)"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "London",
+  "place": "Westminster Bridge",
+  "lat": 51.500833,
+  "lon": -0.121944,
+  "scene": "London at blue hour",
+  "description": "Two dark figures walk towards the clock tower as the lamps along the bridge begin to glow.",
+  "analysis": "The tower and the nearest lamppost make two bright marks in the blue dusk. The palace runs away to the left.",
+  "hint": "At dusk, face the Elizabeth Tower from the bridge footway on the palace side. Put the clock on the right third and frame the backs of friends walking away.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/dunki#the-immigrants-enter-london",
+  "caution": "Remain on the pavement and leave the footway open.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Hardy_In_London-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/dunki#the-immigrants-enter-london",
+    "kind": "frame",
+    "credit": "Dunki (2023) · Filmapia",
+    "alt": "Two dark figures walk towards the clock tower as the lamps along the bridge begin to glow."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Westminster_Bridge-0d1f2218c981d6387002b7d9eaef4612.JPG",
+    "source": "https://www.filmapia.com/scout/places/westminster-bridge",
+    "credit": "Filmapia",
+    "alt": "Westminster Bridge crosses the Thames in front of the Palace of Westminster."
+  }
+}

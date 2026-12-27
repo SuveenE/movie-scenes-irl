@@ -1,0 +1,43 @@
+{
+  "id": "tiger-3-2023",
+  "film": "Tiger 3",
+  "year": 2023,
+  "imdb": "tt18411490",
+  "credits": {
+    "cinematography": [
+      "Anay Goswamy"
+    ],
+    "production": [
+      "Yash Raj Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tiger_3"
+    ]
+  },
+  "country": "Türkiye",
+  "city": "Serik",
+  "place": "Aspendos Theatre",
+  "lat": 36.938889,
+  "lon": 31.172222,
+  "scene": "A meeting in the stands",
+  "description": "A bearded man turns against a blur of stepped stone seating.",
+  "analysis": "Rows of sunlit stone make an almost striped background. Their diagonal is visible even in soft focus.",
+  "hint": "From a visitor section, fill the right half with a friend’s face and shoulder. Aim across the tiers and tap the near eye to soften the rows behind.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/tiger-3#zoya-meets-aatish-rehman",
+  "caution": "Check admission and use only open seating areas.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Zoya_meets_Aatish_Rehman-d41d8cd98f00b204e9800998ecf8427e_KYTSMtY.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/tiger-3#zoya-meets-aatish-rehman",
+    "kind": "frame",
+    "credit": "Tiger 3 (2023) · Filmapia",
+    "alt": "A bearded man turns against a blur of stepped stone seating."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Aspendos_Theatre-b817e414b32d62a5f0a55b9e7f47ee5f.jpg",
+    "source": "https://www.filmapia.com/scout/places/aspendos-theatre",
+    "credit": "Filmapia",
+    "alt": "Rows of seats curve around the open theater."
+  }
+}

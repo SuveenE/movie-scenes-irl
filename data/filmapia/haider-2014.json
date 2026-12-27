@@ -1,0 +1,44 @@
+{
+  "id": "haider-2014",
+  "film": "Haider",
+  "year": 2014,
+  "imdb": "tt3390572",
+  "credits": {
+    "cinematography": [
+      "Pankaj Kumar"
+    ],
+    "production": [
+      "UTV Motion Pictures",
+      "VB Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Haider_(film)"
+    ]
+  },
+  "country": "India",
+  "city": "Anantnag",
+  "place": "Martand Sun Temple",
+  "lat": 33.745556,
+  "lon": 75.220278,
+  "scene": "Bismil among the ruins",
+  "description": "Haider leads a tightly grouped dance beneath the tall broken arch.",
+  "analysis": "The open arch sits exactly above the lead performer. Stone projections repeat the stepped outline of the crowd.",
+  "hint": "From a permitted path facing the entrance, line the central gap up above a standing friend. Frame the flanking stones symmetrically and include a strip of ground.",
+  "ease": 3,
+  "angle": "aligned",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/haider#bismil-song",
+  "caution": "Respect the sacred ruins and local restrictions. Stay off the stonework and use a quiet still pose.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Bismil_Song-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/haider#bismil-song",
+    "kind": "frame",
+    "credit": "Haider (2014) · Filmapia",
+    "alt": "Haider leads a tightly grouped dance beneath the tall broken arch."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Martand_Sun_Temple-81683eb2783b50731426f75cf1f464a6.jpg",
+    "source": "https://www.filmapia.com/scout/places/martand-sun-temple",
+    "credit": "Filmapia",
+    "alt": "The ruined entrance seen straight on, with the opening at center."
+  }
+}

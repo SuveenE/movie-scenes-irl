@@ -1,0 +1,43 @@
+{
+  "id": "ghajini-2008",
+  "film": "Ghajini",
+  "year": 2008,
+  "imdb": "tt1166100",
+  "credits": {
+    "cinematography": [
+      "Ravi K. Chandran"
+    ],
+    "production": [
+      "Geetha Arts"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghajini_(2008_film)"
+    ]
+  },
+  "country": "South Africa",
+  "city": "Paarl",
+  "place": "Afrikaans Language Monument",
+  "lat": -33.76576,
+  "lon": 18.94257,
+  "scene": "Dancing below the spire",
+  "description": "A dancer leans forward below the sweeping dark curve of the Taal Monument in Behka.",
+  "analysis": "The figure bends towards the rising curve. A bright patch of sky keeps the two silhouettes separate.",
+  "hint": "From a visitor path beside the base, hold the phone low and put the tallest point on the right. Place a friend on the left, bending towards it, and expose for the sky.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/ghajini#behka-song-i",
+  "caution": "Check opening hours and tickets. Keep feet on the path.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Behka_song_-I-da5f133bde4874ec334b14cc234c4419.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/ghajini#behka-song-i",
+    "kind": "frame",
+    "credit": "Ghajini (2008) · Filmapia",
+    "alt": "A dancer leans forward below the sweeping dark curve of the Taal Monument in Behka."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/The_Taal_Monument-bc0d70178c362a11fd9aa6a7812c1072.JPG",
+    "source": "https://www.filmapia.com/scout/places/the-taal-monument",
+    "credit": "Filmapia",
+    "alt": "Two stone curves rise on either side of a flight of steps."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "asoka-2001",
+  "film": "Asoka",
+  "year": 2001,
+  "imdb": "tt0249371",
+  "credits": {
+    "cinematography": [
+      "Santosh Sivan"
+    ],
+    "production": [
+      "Dreamz Unlimited",
+      "Arclightz Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Asoka_(2001_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Maheshwar",
+  "place": "Ahilya Fort",
+  "lat": 22.17149,
+  "lon": 75.58884,
+  "scene": "Below the palace",
+  "description": "Two women turn towards each other at the riverside, with the fort high behind them.",
+  "analysis": "The two bright costumes take up most of the frame. A sloping line of stonework links their faces to the palace.",
+  "hint": "From level public ground below the fort, hold the phone just below shoulder height. Place two friends close together and leave a band of towers above their heads.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/asoka#asokas-palace",
+  "caution": "Give worshippers room and keep away from wet steps.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Asokas_palace-f449cde24dcf976647b9dd28505ee176.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/asoka#asokas-palace",
+    "kind": "frame",
+    "credit": "Asoka (2001) · Filmapia",
+    "alt": "Two women turn towards each other at the riverside, with the fort high behind them."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Maheshwar_-_Ahilya_Fort-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/maheshwar-ahilya-fort",
+    "credit": "Filmapia",
+    "alt": "The steps below Ahilya Fort seen from across the water."
+  }
+}

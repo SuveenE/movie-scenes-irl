@@ -1,0 +1,43 @@
+{
+  "id": "jab-tak-hai-jaan-2012",
+  "film": "Jab Tak Hai Jaan",
+  "year": 2012,
+  "imdb": "tt2176013",
+  "credits": {
+    "cinematography": [
+      "Anil Mehta"
+    ],
+    "production": [
+      "Yash Raj Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jab_Tak_Hai_Jaan"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "London",
+  "place": "Trafalgar Square",
+  "lat": 51.508056,
+  "lon": -0.128056,
+  "scene": "Challa on the square",
+  "description": "Samar carries his guitar through a stream of pedestrians near the National Gallery.",
+  "analysis": "The dark checked scarf runs diagonally across the guitarist. It makes him easy to pick out against the pale stone and passing crowd.",
+  "hint": "Face the gallery from beside the fountains and put a friend in three-quarter profile at center. Frame from the waist up and let the background fall slightly out of focus.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/jab-tak-hai-jaan#challa-song-ii",
+  "caution": "Skip amplification or street performance. Give people room to pass.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Challa_song_-_II-fd4ebf6c633e8cbfcfb7eea99d2c3f13.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/jab-tak-hai-jaan#challa-song-ii",
+    "kind": "frame",
+    "credit": "Jab Tak Hai Jaan (2012) · Filmapia",
+    "alt": "Samar carries his guitar through a stream of pedestrians near the National Gallery."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/user_on_scene_location/Challa_song_-_II-e18b3d6e1716c56de5f4d5e35e1296f5.jpg",
+    "source": "https://www.filmapia.com/scout/places/trafalgar-square",
+    "credit": "Filmapia",
+    "alt": "A fountain and the National Gallery across Trafalgar Square."
+  }
+}

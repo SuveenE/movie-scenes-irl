@@ -1,0 +1,43 @@
+{
+  "id": "rab-ne-bana-di-jodi-2008",
+  "film": "Rab Ne Bana Di Jodi",
+  "year": 2008,
+  "imdb": "tt1182937",
+  "credits": {
+    "cinematography": [
+      "Ravi K. Chandran"
+    ],
+    "production": [
+      "Yash Raj Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rab_Ne_Bana_Di_Jodi"
+    ]
+  },
+  "country": "India",
+  "city": "Amritsar",
+  "place": "Golden Temple",
+  "lat": 31.62,
+  "lon": 74.876389,
+  "scene": "A quiet moment at the temple",
+  "description": "A man in white stands with the golden façade directly behind him.",
+  "analysis": "The light head covering picks up the color of the pale domes, while the darker central doorway frames the figure.",
+  "hint": "Where photography is permitted, face the sanctuary across the pool. Keep the top of the dome clear and center a single figure against the lower arches.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/rab-ne-bana-di-jodi#mujhe-aap-mein-rab-dikta-hai",
+  "caution": "Observe posted photography rules, cover your head and respect worshippers. Use the reference alone where photos are prohibited.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Mujhe_aap_mein_rab_dikta_hai-43ab56835a6c1bebb0c00386a45ccf3e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/rab-ne-bana-di-jodi#mujhe-aap-mein-rab-dikta-hai",
+    "kind": "frame",
+    "credit": "Rab Ne Bana Di Jodi (2008) · Filmapia",
+    "alt": "A man in white stands with the golden façade directly behind him."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/user_on_scene_location/Mujhe_aap_mein_rab_dikta_hai-1381df81defcbaee50e10316204063ef.jpg",
+    "source": "https://www.filmapia.com/scout/places/golden-temple",
+    "credit": "Filmapia",
+    "alt": "A visitor beside the pool with the Golden Temple on the opposite bank."
+  }
+}

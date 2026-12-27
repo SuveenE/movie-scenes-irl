@@ -1,0 +1,42 @@
+{
+  "id": "jab-we-met-2007",
+  "film": "Jab We Met",
+  "year": 2007,
+  "imdb": "tt1093370",
+  "credits": {
+    "cinematography": [
+      "Natarajan Subramaniam"
+    ],
+    "production": [
+      "Shree Ashtavinayak Cine Vision"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jab_We_Met"
+    ]
+  },
+  "country": "India",
+  "city": "Shimla",
+  "place": "Mall Road and the Ridge",
+  "lat": 31.105,
+  "lon": 77.172,
+  "scene": "Following Geet",
+  "description": "The camera looks along a broad street towards the hill during Aaoge Jab Tum.",
+  "analysis": "The pale paving takes up the lower third and the buildings converge at the foot of the hill.",
+  "hint": "Where the street opens out, hold your phone level and point towards the wooded slope. Keep a line of shops down the left and wait for a break in foot traffic.",
+  "ease": 5,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/jab-we-met#aaoge-jab-tum-song",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Aaoge_jab_tum_song-2778d47d9cdd37a7896bfa4bcf6ac24c.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/jab-we-met#aaoge-jab-tum-song",
+    "kind": "frame",
+    "credit": "Jab We Met (2007) · Filmapia",
+    "alt": "The camera looks along a broad street towards the hill during Aaoge Jab Tum."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Shimla_Mall_Road-9addedd565d206e2f1b1879c97a6bf48.jpg",
+    "source": "https://www.filmapia.com/scout/places/shimla-mall-road",
+    "credit": "Filmapia",
+    "alt": "People walk across an open stretch of Shimla’s pedestrian center."
+  }
+}

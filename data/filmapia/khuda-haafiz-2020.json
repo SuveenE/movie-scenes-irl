@@ -1,0 +1,43 @@
+{
+  "id": "khuda-haafiz-2020",
+  "film": "Khuda Haafiz",
+  "year": 2020,
+  "imdb": "tt7363104",
+  "credits": {
+    "cinematography": [
+      "Jitan Harmeet Singh"
+    ],
+    "production": [
+      "Panorama Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khuda_Haafiz"
+    ]
+  },
+  "country": "India",
+  "city": "Lucknow",
+  "place": "Rumi Darwaza",
+  "lat": 26.860556,
+  "lon": 80.915833,
+  "scene": "The city gate",
+  "description": "The camera looks down at the great pointed arch of Rumi Darwaza rising through haze.",
+  "analysis": "The upper ornament sits right on the central line. Haze softens the buildings on both sides and leaves the arch dominant.",
+  "hint": "From a safe pedestrian viewpoint, use a wide lens and keep the top ornament centered. Let the sides of the gate fill the lower edge for a ground-level version.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/khuda-haafiz#the-job-loss",
+  "caution": "The original is elevated. Stay away from traffic and use only public viewpoints.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Job_Loss-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/khuda-haafiz#the-job-loss",
+    "kind": "frame",
+    "credit": "Khuda Haafiz (2020) · Filmapia",
+    "alt": "The camera looks down at the great pointed arch of Rumi Darwaza rising through haze."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Rumi_Darwaza-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/rumi-darwaza",
+    "credit": "Filmapia",
+    "alt": "An elevated view of the gateway and the road passing under it."
+  }
+}

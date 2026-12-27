@@ -1,0 +1,43 @@
+{
+  "id": "dhoom-3-2013",
+  "film": "Dhoom 3",
+  "year": 2013,
+  "imdb": "tt1833673",
+  "credits": {
+    "cinematography": [
+      "Sudeep Chatterjee"
+    ],
+    "production": [
+      "Yash Raj Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dhoom_3"
+    ]
+  },
+  "country": "United States",
+  "city": "Chicago",
+  "place": "Jay Pritzker Pavilion, Millennium Park",
+  "lat": 41.8825,
+  "lon": -87.6225,
+  "scene": "Tu Hi Junoon on the lawn",
+  "description": "Dancers in white spread beneath the overhead trellis in front of the pavilion.",
+  "analysis": "The steel bars converge above the dancers and carry the eye straight towards the stage.",
+  "hint": "When the lawn is open, stand near its central axis and aim at the stage. Fit two or three steel arcs above two friends with their arms out to the sides.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/dhoom-3#tu-hi-junoon-song-i",
+  "caution": "Check event closures and stay off the stage.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Tu_Hi_Junoon_song_-_I-3591579aef4fcaf1832896c807dacedc.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/dhoom-3#tu-hi-junoon-song-i",
+    "kind": "frame",
+    "credit": "Dhoom 3 (2013) · Filmapia",
+    "alt": "Dancers in white spread beneath the overhead trellis in front of the pavilion."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/The_Millenium_Park-55255f70dd936aef2992ef6267e50b53.jpg",
+    "source": "https://www.filmapia.com/scout/places/the-millenium-park",
+    "credit": "Filmapia",
+    "alt": "The curved steel pavilion seen from the Great Lawn under the trellis."
+  }
+}

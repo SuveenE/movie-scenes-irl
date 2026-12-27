@@ -1,0 +1,45 @@
+{
+  "id": "the-archies-2023",
+  "film": "The Archies",
+  "year": 2023,
+  "imdb": "tt15979666",
+  "credits": {
+    "cinematography": [
+      "Nikos Andritsakis"
+    ],
+    "production": [
+      "Riverdale Productions",
+      "Graphic India",
+      "Tiger Baby Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Archies_(film)"
+    ]
+  },
+  "country": "Mauritius",
+  "city": "Souillac",
+  "place": "Rochester Falls",
+  "lat": -20.50262,
+  "lon": 57.51695,
+  "scene": "A splash at the falls",
+  "description": "Two friends face the columns of rock beside a curtain of white water.",
+  "analysis": "The two figures repeat the shape of the vertical rock columns beneath the stream.",
+  "hint": "From a dry public viewpoint, put two friends with their backs to the camera in front of the waterfall. Zoom until the vertical columns fill the background.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/the-archies#the-splash-time",
+  "caution": "Conditions and access vary. Stay on dry paths and skip the jump.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Splash_Time-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/the-archies#the-splash-time",
+    "kind": "frame",
+    "credit": "The Archies (2023) · Filmapia",
+    "alt": "Two friends face the columns of rock beside a curtain of white water."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Rochester_Falls-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/rochester-falls",
+    "credit": "Filmapia",
+    "alt": "Rochester Falls drops over a dark basalt ledge into the pool."
+  }
+}

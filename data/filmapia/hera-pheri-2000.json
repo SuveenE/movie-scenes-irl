@@ -1,0 +1,43 @@
+{
+  "id": "hera-pheri-2000",
+  "film": "Hera Pheri",
+  "year": 2000,
+  "imdb": "tt0242519",
+  "credits": {
+    "cinematography": [
+      "Jeeva"
+    ],
+    "production": [
+      "A. G. Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hera_Pheri_(2000_film)"
+    ]
+  },
+  "country": "South Africa",
+  "city": "Sun City",
+  "place": "Valley of Waves",
+  "lat": -25.340278,
+  "lon": 27.090833,
+  "scene": "An inflatable in the shallows",
+  "description": "Two men stand either side of a bright inflatable in the wave pool during Dene Wala.",
+  "analysis": "The yellow float is a small bright spot between two darker figures, with the far wall filling the background.",
+  "hint": "With permission, stay on the dry poolside and zoom towards the far wall. Have two friends stand on either side of a float at the edge of the water.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/hera-pheri#dene-wala-song-i",
+  "caution": "Check resort admission and pool rules. Avoid photographing other swimmers.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Dene_wala_song_-_I-7e12c7d0f89b8e51868d4ed517c96f70.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/hera-pheri#dene-wala-song-i",
+    "kind": "frame",
+    "credit": "Hera Pheri (2000) · Filmapia",
+    "alt": "Two men stand either side of a bright inflatable in the wave pool during Dene Wala."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Sun_City_-_Valley_of_Waves-c87d2f11bdf011f845d8d64a98984645.jpg",
+    "source": "https://www.filmapia.com/scout/places/sun-city-valley-of-waves",
+    "credit": "Filmapia",
+    "alt": "A rock wall and trees surround the broad blue wave pool."
+  }
+}

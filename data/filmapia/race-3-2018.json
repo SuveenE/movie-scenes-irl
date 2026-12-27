@@ -1,0 +1,44 @@
+{
+  "id": "race-3-2018",
+  "film": "Race 3",
+  "year": 2018,
+  "imdb": "tt7431594",
+  "credits": {
+    "cinematography": [
+      "Ayananka Bose"
+    ],
+    "production": [
+      "Salman Khan Films",
+      "Tips Industries"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Race_3"
+    ]
+  },
+  "country": "United Arab Emirates",
+  "city": "Abu Dhabi",
+  "place": "Yas Marina Circuit",
+  "lat": 24.467222,
+  "lon": 54.603056,
+  "scene": "Back in the race",
+  "description": "Sikander adjusts his sunglasses with a turquoise curve of track behind him.",
+  "analysis": "A gold reflection in the glasses draws attention away from the soft lines of the racing circuit.",
+  "hint": "From an authorized spectator area, frame a friend from the chest up. Have them touch both sides of their glasses as the painted bend crosses behind one shoulder.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/race-3#sikander-back-in-the-race",
+  "caution": "Use a public event or venue tour. Keep off the track.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Sikander_back_in_the_race-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/race-3#sikander-back-in-the-race",
+    "kind": "frame",
+    "credit": "Race 3 (2018) · Filmapia",
+    "alt": "Sikander adjusts his sunglasses with a turquoise curve of track behind him."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Yas_Marina_Circuit-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/yas-marina-circuit",
+    "credit": "Filmapia",
+    "alt": "Turquoise markings curve past the grandstand at Yas Marina Circuit."
+  }
+}

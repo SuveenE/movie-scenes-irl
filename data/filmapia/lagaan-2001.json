@@ -1,0 +1,43 @@
+{
+  "id": "lagaan-2001",
+  "film": "Lagaan",
+  "year": 2001,
+  "imdb": "tt0169102",
+  "credits": {
+    "cinematography": [
+      "Anil Mehta"
+    ],
+    "production": [
+      "Aamir Khan Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lagaan"
+    ]
+  },
+  "country": "India",
+  "city": "Mandvi",
+  "place": "Vijaya Vilas Palace",
+  "lat": 22.83408,
+  "lon": 69.284795,
+  "scene": "Captain Russell’s headquarters",
+  "description": "The domed palace stands on the right with a long strip of open ground and trees to its left.",
+  "analysis": "Leaving half the frame for sky and distant trees makes the palace feel isolated.",
+  "hint": "From a permitted path, find a corner where two façades meet and a turret rises above the roofline. Shift the palace to the right, then lower the horizon until the sky fills half the view.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/lagaan#capt-russells-headquarters",
+  "caution": "Check visitor hours, entry fees and photography rules.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Capt._Russells_headquarters_-9d1b7752206f14ce3f37e2cce461d488.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/lagaan#capt-russells-headquarters",
+    "kind": "frame",
+    "credit": "Lagaan (2001) · Filmapia",
+    "alt": "The domed palace stands on the right with a long strip of open ground and trees to its left."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Vijay_Vilas_Palace-46e1881b8991ff68dffb962845d6d63c.jpg",
+    "source": "https://www.filmapia.com/scout/places/vijay-vilas-palace",
+    "credit": "Filmapia",
+    "alt": "A corner view shows the stone balconies beneath the palace domes."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "lage-raho-munna-bhai-2006",
+  "film": "Lage Raho Munna Bhai",
+  "year": 2006,
+  "imdb": "tt0456144",
+  "credits": {
+    "cinematography": [
+      "C. K. Muraleedharan"
+    ],
+    "production": [
+      "Vinod Chopra Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lage_Raho_Munna_Bhai"
+    ]
+  },
+  "country": "India",
+  "city": "Mumbai",
+  "place": "Mahalaxmi Dhobi Ghat",
+  "lat": 18.9829,
+  "lon": 72.8254,
+  "scene": "Munna at the laundry",
+  "description": "Munna sits among the dark wash pens under scattered lights.",
+  "analysis": "Glints on wet surfaces mark the edges of the pens. The seated figure occupies a small patch of light on the right.",
+  "hint": "From the public overlook, use a tighter crop to isolate a few rows of pens. For a portrait, seat a friend elsewhere in the right third against warm lights.",
+  "ease": 2,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/lage-raho-munnabhai#a-depressed-munna",
+  "caution": "This is a working laundry. Stay on the public side and avoid identifiable portraits without consent.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/A_depressed_Munna-b38b8eaa7c19c97cfe4141d9eafc2b71.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/lage-raho-munnabhai#a-depressed-munna",
+    "kind": "frame",
+    "credit": "Lage Raho Munna Bhai (2006) · Filmapia",
+    "alt": "Munna sits among the dark wash pens under scattered lights."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Dhobi_Ghat-ec93a06561eb54bd3ac9600ea2ec01d6.jpg",
+    "source": "https://www.filmapia.com/scout/places/dhobi-ghat",
+    "credit": "Filmapia",
+    "alt": "An elevated view across rows of washing pens and hanging laundry."
+  }
+}

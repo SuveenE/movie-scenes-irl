@@ -1,0 +1,43 @@
+{
+  "id": "chhichhore-2019",
+  "film": "Chhichhore",
+  "year": 2019,
+  "imdb": "tt9052870",
+  "credits": {
+    "cinematography": [
+      "Amalendu Chaudhary"
+    ],
+    "production": [
+      "Nadiadwala Grandson Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chhichhore"
+    ]
+  },
+  "country": "India",
+  "city": "Mumbai",
+  "place": "IIT Bombay, covered walkways",
+  "lat": 19.133636,
+  "lon": 72.915358,
+  "scene": "Crossing the campus",
+  "description": "Two students cross a raised walkway among trees during Khairiyat.",
+  "analysis": "The parapet hides the lower halves of the figures, leaving their heads against the green canopy.",
+  "hint": "On a permitted campus path, frame a walkway square on from a little below its level. Wait for two friends to face one another above the rail with trees behind them.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/chhichhore#khairiyat-song-i",
+  "caution": "Campus access and photography require permission. The specific span is uncertain.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Khairiyat_Song_-_I-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/chhichhore#khairiyat-song-i",
+    "kind": "frame",
+    "credit": "Chhichhore (2019) · Filmapia",
+    "alt": "Two students cross a raised walkway among trees during Khairiyat."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Indian_Institute_of_Bombay-_Walkways-d41d8cd98f00b204e9800998ecf8427e.jpeg",
+    "source": "https://www.filmapia.com/scout/places/indian-institute-of-technology-bombay-walkways",
+    "credit": "Filmapia",
+    "alt": "A shaded campus walkway runs past trees and concrete columns."
+  }
+}

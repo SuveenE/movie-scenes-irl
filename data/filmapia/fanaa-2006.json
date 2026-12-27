@@ -1,0 +1,43 @@
+{
+  "id": "fanaa-2006",
+  "film": "Fanaa",
+  "year": 2006,
+  "imdb": "tt0439662",
+  "credits": {
+    "cinematography": [
+      "Ravi K. Chandran"
+    ],
+    "production": [
+      "Yash Raj Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fanaa_(2006_film)"
+    ]
+  },
+  "country": "India",
+  "city": "New Delhi",
+  "place": "Qutb Minar complex",
+  "lat": 28.524355,
+  "lon": 77.185248,
+  "scene": "Chaand Sifarish among the columns",
+  "description": "Rehan moves between stone pillars with the minaret rising behind him.",
+  "analysis": "The near pillars divide the frame into vertical strips. One strip reveals the much larger column beyond.",
+  "hint": "From an open walkway, aim through a gap in the colonnade. Place a friend beside the opening and crop the minaret high enough to show its width.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/fanaa#chaand-sifarish-song-i",
+  "caution": "Check visitor hours and tickets. Stay on approved paths.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Chaand_Sifarish_song_-_I-1c15f63218a87407b96f3aa846db84f0.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/fanaa#chaand-sifarish-song-i",
+    "kind": "frame",
+    "credit": "Fanaa (2006) · Filmapia",
+    "alt": "Rehan moves between stone pillars with the minaret rising behind him."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Qutub_Minar_complex-af2f7854cf1878a03ecf8b3291c3453c.jpg",
+    "source": "https://www.filmapia.com/scout/places/qutub-minar-complex",
+    "credit": "Filmapia",
+    "alt": "The fluted minaret and ruined arches from across the lawn."
+  }
+}

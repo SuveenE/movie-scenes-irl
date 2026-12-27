@@ -1,0 +1,45 @@
+{
+  "id": "pushpa-the-rise-2021",
+  "film": "Pushpa: The Rise",
+  "year": 2021,
+  "imdb": "tt9389998",
+  "credits": {
+    "cinematography": [
+      "Miroslaw Kuba Brozek"
+    ],
+    "production": [
+      "Mythri Movie Makers",
+      "Muttamsetty Media"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pushpa:_The_Rise"
+    ]
+  },
+  "country": "India",
+  "city": "Panpoli",
+  "place": "Thirumalai Kumaraswamy Temple",
+  "lat": 9.035699,
+  "lon": 77.225698,
+  "scene": "Srivalli on the steps",
+  "description": "Srivalli and her companions climb between red and white parapets with the valley far below.",
+  "analysis": "The stripes grow steadily wider towards the lens. Beyond the walkers they converge at a little patch of blue.",
+  "hint": "From a permitted landing looking down the steps, line the two walls up symmetrically. Photograph friends walking up towards you, leaving a band of distant green above their heads.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/pushpa-the-rise#srivalli-song",
+  "reference": "https://www.onmanorama.com/travel/outside-kerala/2022/08/17/pushpa-village-allu-arjun-travel-western-ghats-panpozhi-thirumalai-kovil.html",
+  "caution": "Keep the stairs free for worshippers. Ask about photography rules before shooting.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Srivalli_Song-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/pushpa-the-rise#srivalli-song",
+    "kind": "frame",
+    "credit": "Pushpa: The Rise (2021) · Filmapia",
+    "alt": "Srivalli and her companions climb between red and white parapets with the valley far below."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Thirumalai_Kumaraswamy_Temple-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/scout/places/thirumalai-kumaraswamy-temple",
+    "credit": "Filmapia",
+    "alt": "The striped walls lead down the steps to the small gateway at the foot of the hill."
+  }
+}

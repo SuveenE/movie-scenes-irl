@@ -1,0 +1,44 @@
+{
+  "id": "dhoom-2-2006",
+  "film": "Dhoom 2",
+  "year": 2006,
+  "imdb": "tt0441048",
+  "credits": {
+    "cinematography": [
+      "Nirav Shah",
+      "Vikas Sivaraman"
+    ],
+    "production": [
+      "Yash Raj Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dhoom_2"
+    ]
+  },
+  "country": "Brazil",
+  "city": "Rio de Janeiro",
+  "place": "Christ the Redeemer, Corcovado",
+  "lat": -22.951944,
+  "lon": -43.210556,
+  "scene": "My Name Is Ali",
+  "description": "A small group gathers below the open arms of Christ the Redeemer.",
+  "analysis": "The low camera puts the outstretched arms against a plain blue field. The entire group fits beneath the plinth.",
+  "hint": "From a permitted standing area on the terrace, hold the phone low and keep the statue centered. Place friends near the bottom, leaving both stone hands clear of the frame edges.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/dhoom-2#my-name-is-ali-song-ii",
+  "caution": "Check tickets and make the shot quickly without stopping on steps.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/My_name_is_Ali_song_-_II-454f674f720b72807d75b0e6c3cbbf4e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/dhoom-2#my-name-is-ali-song-ii",
+    "kind": "frame",
+    "credit": "Dhoom 2 (2006) · Filmapia",
+    "alt": "A small group gathers below the open arms of Christ the Redeemer."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/user_on_scene_location/My_name_is_Ali_song_-_II-9e2d46db4ed8cc9e7da905ffc8d29b5c.jpg",
+    "source": "https://www.filmapia.com/scout/places/christ-the-redeemer",
+    "credit": "Filmapia",
+    "alt": "A visitor poses beneath the statue with one arm extended."
+  }
+}

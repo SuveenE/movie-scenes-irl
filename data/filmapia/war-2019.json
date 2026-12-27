@@ -1,0 +1,43 @@
+{
+  "id": "war-2019",
+  "film": "War",
+  "year": 2019,
+  "imdb": "tt7430722",
+  "credits": {
+    "cinematography": [
+      "Benjamin Jasper"
+    ],
+    "production": [
+      "Yash Raj Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/War_(2019_film)"
+    ]
+  },
+  "country": "Portugal",
+  "city": "Sesimbra",
+  "place": "Cape Espichel Lighthouse",
+  "lat": 38.41556,
+  "lon": -9.21639,
+  "scene": "A confrontation at the cape",
+  "description": "Two men face each other with the white lighthouse visible over a raised arm.",
+  "analysis": "The tower fits into a small wedge of blue between the foreground figure and the right edge.",
+  "hint": "On a broad level public path, put two friends in the left half of a tight portrait. Step sideways until the lighthouse clears their shoulders and keep its lantern in view.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/war#the-fight",
+  "caution": "Keep well away from the cliffs. Skip the fight and stay outside restricted grounds.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Fight-d41d8cd98f00b204e9800998ecf8427e_uKZxwyL.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/war#the-fight",
+    "kind": "frame",
+    "credit": "War (2019) · Filmapia",
+    "alt": "Two men face each other with the white lighthouse visible over a raised arm."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Cape_Espichel_Lighthouse-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/cape-espichel-lighthouse",
+    "credit": "Filmapia",
+    "alt": "The lighthouse and its red lantern on the low cape."
+  }
+}

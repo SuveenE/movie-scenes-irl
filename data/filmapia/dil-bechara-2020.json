@@ -1,0 +1,43 @@
+{
+  "id": "dil-bechara-2020",
+  "film": "Dil Bechara",
+  "year": 2020,
+  "imdb": "tt8110330",
+  "credits": {
+    "cinematography": [
+      "Satyajit Pande"
+    ],
+    "production": [
+      "Fox Star Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dil_Bechara"
+    ]
+  },
+  "country": "France",
+  "city": "Paris",
+  "place": "Sacré-Cœur, Montmartre",
+  "lat": 48.88665,
+  "lon": 2.34295,
+  "scene": "Looking up in Montmartre",
+  "description": "Visitors turn towards the white basilica at the top of the hill during Khulke Jeene Ka.",
+  "analysis": "The central dome and the back of a visitor’s head sit on almost the same vertical line, emphasizing the climb.",
+  "hint": "Walk up the main approach to an open landing. Aim above shoulder level and put a friend facing the church just left of center, leaving room for the top of the dome.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/dil-bechara#khulke-jeene-ka-song-i",
+  "caution": "Keep the steps clear for other visitors.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Khulke_Jeene_Ka_Song_-_1-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/dil-bechara#khulke-jeene-ka-song-i",
+    "kind": "frame",
+    "credit": "Dil Bechara (2020) · Filmapia",
+    "alt": "Visitors turn towards the white basilica at the top of the hill during Khulke Jeene Ka."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Sacre_Coeur_-_Paris-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/sacre-coeur-paris",
+    "credit": "Filmapia",
+    "alt": "Gardens and flights of stairs rise to the basilica on the hill."
+  }
+}

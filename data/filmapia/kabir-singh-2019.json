@@ -1,0 +1,44 @@
+{
+  "id": "kabir-singh-2019",
+  "film": "Kabir Singh",
+  "year": 2019,
+  "imdb": "tt8983202",
+  "credits": {
+    "cinematography": [
+      "Santhana Krishnan Ravichandran"
+    ],
+    "production": [
+      "T-Series Films",
+      "Cine1 Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kabir_Singh"
+    ]
+  },
+  "country": "India",
+  "city": "Mussoorie",
+  "place": "The Savoy",
+  "lat": 30.4601,
+  "lon": 78.0617,
+  "scene": "A snowy walk",
+  "description": "Two figures walk beside a long green railing in the snow during Pehla Pyaar.",
+  "analysis": "The railing widens towards the left edge. The two dark coats stand out against the snow at the narrow end.",
+  "hint": "On a permitted garden path, look along a railing and place two friends near its vanishing point. A pale misty day gives a similar contrast.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/kabir-singh#pehla-pyaar-song",
+  "caution": "The hotel may limit access to guests. Confirm permission and avoid icy paths.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Pehla_Pyaar_Song-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/kabir-singh#pehla-pyaar-song",
+    "kind": "frame",
+    "credit": "Kabir Singh (2019) · Filmapia",
+    "alt": "Two figures walk beside a long green railing in the snow during Pehla Pyaar."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Welcome_Hotel_The_Savoy-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/welcome-hotel-the-savoy",
+    "credit": "Filmapia",
+    "alt": "Two pointed roofs frame the hotel lawn and front steps."
+  }
+}

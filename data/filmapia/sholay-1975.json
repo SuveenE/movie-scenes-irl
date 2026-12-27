@@ -1,0 +1,44 @@
+{
+  "id": "sholay-1975",
+  "film": "Sholay",
+  "year": 1975,
+  "imdb": "tt0073707",
+  "credits": {
+    "cinematography": [
+      "Dwarka Divecha"
+    ],
+    "production": [
+      "United Producers",
+      "Sippy Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sholay"
+    ]
+  },
+  "country": "India",
+  "city": "Bengaluru",
+  "place": "Dodda Alada Mara",
+  "lat": 12.909444,
+  "lon": 77.395556,
+  "scene": "Through the banyan roots",
+  "description": "A sunlit path runs between hanging roots during Yeh Dosti.",
+  "analysis": "The tunnel of roots almost closes around the distant figures. A strip of light keeps the path visible.",
+  "hint": "From the marked path, find two dark groups of roots framing a bright opening. Place a friend far down the middle and aim straight through the gap.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/sholay#yeh-dosti-song",
+  "caution": "Leave the tree and its supporting roots undisturbed.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Yeh_Dosti_song-effb3c5a7e08545111c4b0766647fc37.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/sholay#yeh-dosti-song",
+    "kind": "frame",
+    "credit": "Sholay (1975) · Filmapia",
+    "alt": "A sunlit path runs between hanging roots during Yeh Dosti."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/The_Big_Banyan_Tree_Dodda_Alada_Mara-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/the-big-banyan-tree-dodda-alada-mara-bangalore",
+    "credit": "Filmapia",
+    "alt": "Thick trunks and aerial roots spread across the banyan garden."
+  }
+}
