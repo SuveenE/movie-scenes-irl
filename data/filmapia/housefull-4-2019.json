@@ -25,7 +25,7 @@
   "analysis": "The unoccupied central strip points straight to the portico while the towers mark the outer edges of the crowd.",
   "hint": "From an open visitor approach, line the path up with the central columns. Place pairs of friends near the two lower corners for a smaller ground version.",
   "ease": 2,
-  "angle": "similar",
+  "angle": "context",
   "source": "https://www.filmapia.com/where-is-it-shot/films/housefull-4#ek-chumma-song-ii",
   "caution": "The original is elevated. Check admission and event closures.",
   "still": {
@@ -36,9 +36,12 @@
     "alt": "A crowd fills the approach to Blenheim Palace in two blocks divided by a broad avenue."
   },
   "placeView": {
-    "url": "https://www.filmapia.com/media/images/property/Blenheim_Palace-025831a365c77d9659bb13a96e11e39d.jpg",
-    "source": "https://www.filmapia.com/scout/places/blenheim-palace",
-    "credit": "Filmapia",
-    "alt": "The palace and central pediment seen across a lawn."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Blenheim_Palace_North_Gate_2014.jpg/960px-Blenheim_Palace_North_Gate_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Blenheim_Palace_North_Gate_2014.jpg",
+    "credit": "Blenheim Palace North Gate 2014 · Blenheim Palace",
+    "alt": "Blenheim Palace in United Kingdom.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "The North Gate marks the site. The scene shows the approach to the palace."
   }
 }

@@ -22,10 +22,12 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/1g5d.ce2nll.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "source": "https://moviemaps.org/images/1g5d",
+    "credit": "The Reform Club · Jeff Hitchcock via MovieMaps",
+    "source": "https://www.flickr.com/photos/arbron/48121538917/",
     "alt": "Reform Club in London.",
-    "note": "The photograph shows the exterior. The club is private and the gallery is inside."
+    "note": "The photograph shows the exterior. The club is private and the gallery is inside.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "credits": {
     "cinematography": [

@@ -67,20 +67,24 @@ export function Preview({ scene }: {scene: Scene}) {
   const photo = scene.photo || scene.placeView
   const url = viewFailed ? undefined : locationImage(scene)
   const link = sceneLink(scene)
+  const filmLink = scene.sourceOnly?.film
+  const photoLink = scene.sourceOnly?.location
+  const external = filmLink?.source || (scene.still?.linkedPreview ? scene.still.source : undefined)
   const label = scene.photo?.area ? 'Area photo' : 'Location photo'
   const angle = still && frame !== 'failed' && scene.angle ? angleLabels[scene.angle] : undefined
   return <div className="preview-pair">
     <figure>
-      <a className="mat" href={scene.still?.linkedPreview ? scene.still.source : link}
-        target={scene.still?.linkedPreview ? '_blank' : undefined} rel="noreferrer"
-        aria-label={(scene.still?.linkedPreview ? 'Watch excerpt from ' : 'Explore ') + scene.film}>
-        {still && film && frame !== 'failed' ? <>
+      <a className="mat" href={external || link}
+        target={external ? '_blank' : undefined} rel="noreferrer"
+        aria-label={(filmLink ? 'Open film source for ' : external ? 'Watch excerpt from ' : 'Explore ') + scene.film}>
+        {filmLink ? <span>View at source <ArrowUpRight /></span> : still && film && frame !== 'failed' ? <>
           <ReferenceImage src={still} alt={film.alt} half={!!scene.placeView?.screenPosition} screenRatio={scene.still?.screenRatio} screenPosition={scene.still?.screenPosition}
             maxWidth={360} onReady={onReady} onFail={onFail} />
           {frame === 'loading' && <span>Loading frame…</span>}
         </> : <span>{scene.withheld?.includes('film') ? 'Frame withheld' : 'Frame unavailable'}</span>}
       </a>
       <figcaption>
+        {filmLink && <>Film source<small><span title={filmLink.credit}>{filmLink.credit}</span></small></>}
         {film && <a href={film.source} target="_blank" rel="noreferrer" title={film.credit}>
           {filmLabel(scene)} <ArrowUpRight />
         </a>}
@@ -101,6 +105,9 @@ export function Preview({ scene }: {scene: Scene}) {
             <span title={photo.credit}>{photo.credit}</span>
             {photo.licenseUrl && <> · <a href={photo.licenseUrl}>{photo.license}</a></>}
           </small>
+        </> : photoLink ? <>
+          <a href={photoLink.source} target="_blank" rel="noreferrer">Photo source <ArrowUpRight /></a>
+          <small>Map · Natural Earth</small>
         </> : <>Regional map<small>Natural Earth</small></>}
       </figcaption>
     </figure>

@@ -28,12 +28,19 @@ async function loadGuide(page, scene, requests) {
   const film = scene.frame ? '/frames/' + scene.frame.file : scene.still?.url
   const photo = scene.photo ? '/places/' + scene.photo.file : scene.placeView?.url
   if (film && film === photo && !isPanelPair(scene)) throw new Error('Expected two distinct image references')
-  if (scene.withheld?.includes('film')) {
+  if (scene.sourceOnly?.film) {
+    const link = await page.locator('.pair-film .absent a').getAttribute('href')
+    if (link !== scene.sourceOnly.film.source || film) throw new Error('Wrong external film source')
+  } else if (scene.withheld?.includes('film')) {
     await page.getByText('Film image withheld.').waitFor()
     if (film || await page.locator('.pair-film canvas').count()) throw new Error('Film hold failed')
   } else if (film) await checkFilm(page, scene, film, requests)
   else throw new Error('Missing film reference')
-  if (scene.withheld?.includes('location')) {
+  if (scene.sourceOnly?.location) {
+    await page.locator('.pair-place .locator').waitFor()
+    const link = await page.locator('.pair-place figcaption a').getAttribute('href')
+    if (link !== scene.sourceOnly.location.source || photo) throw new Error('Wrong external photo source')
+  } else if (scene.withheld?.includes('location')) {
     await page.locator('.pair-place .locator').waitFor()
     if (photo || await page.locator('.in-person').count()) throw new Error('Location hold failed')
   } else if (isPanelPair(scene)) {
@@ -87,8 +94,8 @@ try {
   await browser.close()
 }
 const passed = scenes.filter(s => !failures.some(([id]) => id === s.id))
-const pairs = scenes.filter(s => !s.withheld)
-console.log(`${passed.filter(s => !s.withheld).length}/${pairs.length} guides loaded both images, ${passed.filter(s => s.withheld).length} holds verified`)
+const pair = s => !s.withheld && !s.sourceOnly
+console.log(`${passed.filter(pair).length}/${scenes.filter(pair).length} guides loaded both images, ${passed.filter(s => s.sourceOnly).length} source links checked, ${passed.filter(s => s.withheld).length} holds verified`)
 const frames = scenes.filter(s => s.frame || s.still?.kind === 'frame')
 const stills = scenes.filter(s => s.still?.kind === 'still')
 console.log(`${frames.length} frame references, ${stills.length} film stills`)

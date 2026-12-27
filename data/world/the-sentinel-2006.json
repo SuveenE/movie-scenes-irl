@@ -40,9 +40,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/qhh.atuto8.940.jpg",
-    "source": "https://moviemaps.org/images/qhh",
-    "credit": "(CC BY) Jeff Hitchcock · MovieMaps",
+    "source": "https://www.flickr.com/photos/arbron/33343039990/",
+    "credit": "Toronto City Hall · Jeff Hitchcock via MovieMaps",
     "alt": "The paired towers around the low circular chamber seen from Nathan Phillips Square.",
-    "note": "The photo shows the same curves from ground level."
+    "note": "The photo shows the same curves from ground level.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   }
 }

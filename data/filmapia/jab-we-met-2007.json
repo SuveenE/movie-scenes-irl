@@ -24,7 +24,7 @@
   "analysis": "The pale paving takes up the lower third and the buildings converge at the foot of the hill.",
   "hint": "Where the street opens out, hold your phone level and point towards the wooded slope. Keep a line of shops down the left and wait for a break in foot traffic.",
   "ease": 5,
-  "angle": "similar",
+  "angle": "context",
   "source": "https://www.filmapia.com/where-is-it-shot/films/jab-we-met#aaoge-jab-tum-song",
   "still": {
     "url": "https://www.filmapia.com/media/images/scenes/Aaoge_jab_tum_song-2778d47d9cdd37a7896bfa4bcf6ac24c.jpg",
@@ -34,9 +34,12 @@
     "alt": "The camera looks along a broad street towards the hill during Aaoge Jab Tum."
   },
   "placeView": {
-    "url": "https://www.filmapia.com/media/images/property/Shimla_Mall_Road-9addedd565d206e2f1b1879c97a6bf48.jpg",
-    "source": "https://www.filmapia.com/scout/places/shimla-mall-road",
-    "credit": "Filmapia",
-    "alt": "People walk across an open stretch of Shimla’s pedestrian center."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Ridge_Shimla_3.jpg/960px-The_Ridge_Shimla_3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Ridge_Shimla_3.jpg",
+    "credit": "Virusism · Wikimedia Commons",
+    "alt": "Pedestrians cross the Ridge in front of the yellow church tower and red roofs in Shimla.",
+    "note": "The photograph shows the Ridge near Christ Church. The film looks along the street.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   }
 }

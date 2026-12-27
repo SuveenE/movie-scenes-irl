@@ -28,7 +28,7 @@
   "analysis": "The tower and the nearest lamppost make two bright marks in the blue dusk. The palace runs away to the left.",
   "hint": "At dusk, face the Elizabeth Tower from the bridge footway on the palace side. Put the clock on the right third and frame the backs of friends walking away.",
   "ease": 4,
-  "angle": "different",
+  "angle": "context",
   "source": "https://www.filmapia.com/where-is-it-shot/films/dunki#the-immigrants-enter-london",
   "caution": "Remain on the pavement and leave the footway open.",
   "still": {
@@ -39,9 +39,12 @@
     "alt": "Two dark figures walk towards the clock tower as the lamps along the bridge begin to glow."
   },
   "placeView": {
-    "url": "https://www.filmapia.com/media/images/property/Westminster_Bridge-0d1f2218c981d6387002b7d9eaef4612.JPG",
-    "source": "https://www.filmapia.com/scout/places/westminster-bridge",
-    "credit": "Filmapia",
-    "alt": "Westminster Bridge crosses the Thames in front of the Palace of Westminster."
+    "url": "https://storage.googleapis.com/moviemaps/img/1bmf.c617kr.940.jpg",
+    "source": "https://www.flickr.com/photos/arbron/44126835760/",
+    "credit": "Jeff Hitchcock · Westminster Bridge",
+    "alt": "Westminster Bridge in London.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "note": "The photograph identifies the bridge. Face the clock tower from the footway for the film view."
   }
 }

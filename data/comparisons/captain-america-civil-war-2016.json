@@ -20,10 +20,12 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/2atp.a64ph2.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Hotel Colee · Jeff Hitchcock via MovieMaps",
     "alt": "Hotel Colee in Atlanta.",
-    "source": "https://moviemaps.org/images/2atp",
-    "note": "The film shows an interior. The location photo identifies the venue from outside."
+    "source": "https://www.flickr.com/photos/arbron/54692978634/",
+    "note": "The film shows an interior. The location photo identifies the venue from outside.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
   "imdb": "tt3498820",
   "analysis": "Two dark figures bracket a small, bright television. The strip of news text is almost the only color in the room, pulling our attention to the report before we can read either face.",

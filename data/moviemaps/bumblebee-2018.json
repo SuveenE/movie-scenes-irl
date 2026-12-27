@@ -22,10 +22,12 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/25yo.8cfoov.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "source": "https://moviemaps.org/images/25yo",
+    "credit": "Santa Cruz Beach Boardwalk · Jeff Hitchcock via MovieMaps",
+    "source": "https://www.flickr.com/photos/arbron/52628230083/",
     "alt": "Santa Cruz Beach Boardwalk in Santa Cruz.",
-    "note": "The photograph shows the entrance to the same boardwalk."
+    "note": "The photograph shows the entrance to the same boardwalk.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "credits": {
     "cinematography": [

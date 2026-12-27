@@ -36,7 +36,13 @@
     "alt": "Beverly faces the camera with a red covered bridge stretching away behind her right shoulder in the picture.",
     "credit": "It (2017) · Atlas of Wonders",
     "kind": "frame",
-    "screenPosition": "top"
+    "screenPosition": "top",
+    "otherPanel": {
+      "source": "https://commons.wikimedia.org/wiki/File:West_Montrose_Covered_Bridge,_West_Montrose,_ON.jpg",
+      "credit": "Peter K Burian · West Montrose Covered Bridge, West Montrose, ON",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
   },
   "placeView": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/The_West_Montrose_Covered_Bridge_%2850399543916%29.jpg/960px-The_West_Montrose_Covered_Bridge_%2850399543916%29.jpg",

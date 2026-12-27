@@ -35,16 +35,17 @@
     "alt": "A group in furs leans over a rough stone parapet among tall trees.",
     "credit": "How to Train Your Dragon (2025) · Atlas of Wonders",
     "kind": "frame",
-    "screenPosition": "top"
+    "screenPosition": "top",
+    "otherPanel": "location"
   },
   "placeView": {
-    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmAIRNK_sIoBrAMJikUtzdSkIhfTponaF-54UMHHzAU4-ottr07esIfgESi1FCEYLIsggwtkZeEWK8UOYBE_k81ZLZpGq9c7kzDqZDwXOxrGpAudDezGaMo3QIkTRHaWfEJz5Hyviqn228T67g5OVGBDpazGkNq0fR2-ukzJhSmQsQE6Y/s1600/3.jpg",
-    "source": "https://www.atlasofwonders.com/2025/06/where-was-how-to-train-your-dragon.html",
-    "screenRatio": 2.42424,
-    "screenPosition": "bottom",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Foley%27s_Bridge%2C_Tollymore_forest_%281%29_-_geograph.org.uk_-_644080.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AFoley%27s_Bridge%2C_Tollymore_forest_%281%29_-_geograph.org.uk_-_644080.jpg",
+    "credit": "Albert Bridge / Foley's Bridge, Tollymore forest (1) / Geograph",
     "alt": "A low stone arch carries Foley’s Bridge over a wooded stream.",
-    "credit": "Albert Bridge · Atlas of Wonders",
-    "note": "The wider view includes the full arch below the parapet."
+    "note": "The photograph shows the full arch below the parapet.",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
   },
   "caution": "Stay on the path and keep the crossing clear."
 }

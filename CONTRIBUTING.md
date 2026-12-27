@@ -117,6 +117,10 @@ Original code is contributed under [MIT](LICENSE). Original catalog prose is con
 
 ## Before public release
 
+Run `npm run rights` and inspect the two rows for your guide with `npm run --silent rights -- --json`. A photo without a supported versioned license or public domain designation becomes a map with a publisher link. The raw media URL stays out of the public build. The same rule covers any frame sharing that file. A new film publisher starts as a link. Review the publisher’s terms and the individual use, then record evidence in the pull request before changing [the publication rules](tools/publication.mjs).
+
+If `still.screenPosition` selects part of a file and the guide uses a separate photo, review the entire file. Set `still.otherPanel` to `film` for another shot or `location` for the same credited photo. For a different licensed photo, provide its `source`, `credit`, `license` and `licenseUrl`. See the [comparison audit](docs/film-rights.md#check-what-the-crop-leaves-out). Leave the field unset if you cannot verify the other panel. The guide will link to the publisher.
+
 - Check each film image and each location photo separately, including embedding terms, territory, license obligations and the basis for commentary. Seek legal review for unresolved uses. A free site and a credit line alone do not grant rights.
 - Review repository history, screenshots and issue contents for restricted material or private reports. Confirm that a rights holder outside the repository can reach a monitored reporting channel. Update the repository links for forks and test the issue form using an account without collaborator access.
 - Keep this project free and ad-free. The MIT code can be reused under its own terms. A different use of the data or images needs its own rights assessment.

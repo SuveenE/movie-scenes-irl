@@ -22,10 +22,12 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/1jtb.2byglq.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "source": "https://moviemaps.org/images/1jtb",
+    "credit": "Aldwych Tube Station · Jeff Hitchcock via MovieMaps",
+    "source": "https://www.flickr.com/photos/arbron/48964801132/",
     "alt": "Aldwych Underground station in London.",
-    "note": "The station is closed to regular service. The photograph shows the street entrance."
+    "note": "The station is closed to regular service. The photograph shows the street entrance.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "credits": {
     "cinematography": [

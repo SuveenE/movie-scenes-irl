@@ -37,10 +37,12 @@
     "kind": "frame"
   },
   "placeView": {
-    "url": "https://storage.googleapis.com/moviemaps/img/2bw.8daiat.940.jpg",
-    "source": "https://moviemaps.org/images/2bw",
-    "credit": "(CC BY) Jeff Hitchcock · MovieMaps",
-    "alt": "The street front of Pacific Central Station with its rooftop lettering.",
-    "note": "The photograph identifies the station exterior. The train scene is on the platform side."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Pacific_Central_Station_concourse_2026.JPG/960px-Pacific_Central_Station_concourse_2026.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Pacific_Central_Station_concourse_2026.JPG",
+    "credit": "Canmenwalker · Wikimedia Commons",
+    "alt": "Wooden benches and pendant lights in Pacific Central Station’s high entrance hall, with a clock on the left.",
+    "note": "The photograph shows the station concourse. The train in the film stands beside the platform beyond it.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
   }
 }

@@ -1,6 +1,6 @@
 # Copyright and takedowns
 
-Movie Scenes IRL is a free, ad-free guide to the craft of filming on location. Each comparison pairs one film image with a view of the real place. The guide explains a specific choice in the composition and suggests how to line up a new photograph. The project sells no images or access to them.
+Movie Scenes IRL is a free, ad-free guide to the craft of filming on location. Where the sources allow, a guide pairs a film image with a view of the real place. The guide explains a specific choice in the composition and suggests how to line up a new photograph. The project sells no images or access to them.
 
 ## Ask us to remove or correct something
 
@@ -31,7 +31,7 @@ The public form requires a GitHub account. Anyone without an account can copy th
 
 ## Why the images appear
 
-We use a single relevant image for criticism, study and comparison. The globe pairs the selected film image with a location photo at up to 360 pixels per film frame. The guide includes the commentary and, where available, a local alignment tool. The guide distinguishes a documented screen capture from a still whose exact appearance in the released film is uncertain. The index and saved lists use location views only. The app renders each film reference at up to 720 pixels wide, offers no film download and exports only the visitor’s photograph. A remote publisher may deliver a larger file to the browser.
+We use at most one film image per guide for criticism, study and comparison. The globe pairs the selected film image with a location photo at up to 360 pixels per film frame. The guide includes the commentary and, where available, a local alignment tool. The guide distinguishes a documented screen capture from a still whose exact appearance in the released film is uncertain. The index and saved lists use location views only. The app renders each film reference at up to 720 pixels wide, offers no film download and exports only the visitor’s photograph. A remote publisher may deliver a larger file to the browser.
 
 Some images carry explicit licenses. For others, our rationale is limited use for commentary and teaching where the applicable law allows it. Whether a particular use qualifies depends on the work, purpose, amount, market effect and jurisdiction. Free access, attribution, a small image and a removal policy do not settle that question. See the [U.S. Copyright Office’s overview of fair use](https://www.copyright.gov/fair-use/more-info.html). Assess each use in its intended jurisdiction before publishing or reusing material.
 
@@ -39,13 +39,14 @@ For a Singapore publication, review the [fair use factors in section 191](https:
 
 ## Audit a release
 
-Run `npm run rights` for a summary or `npm run --silent rights -- --json` for an inventory with one row per film and location image. The report lists source pages, credits, delivery method and any recorded terms. It omits withheld references and direct image addresses.
+Run `npm run rights` for a summary or `npm run --silent rights -- --json` for an inventory with one row per film and location image. The report lists source pages, credits, delivery method and any recorded terms. It omits direct image addresses and hides the sources of withheld images.
 
 - **Terms linked** means the record links to terms or a public domain designation. Check the scope, author, license version, required notices, modifications and restrictions. A site-wide license may cover only some contributions.
-- **Commentary review** identifies a film reference without a recorded image license. Assess the specific analysis and the proposed display, including any alignment tool.
-- **Photo review** includes references without explicit terms and incomplete license notices such as CC BY without a version. Obtain a usable grant, document another applicable basis or replace or withhold the photograph before publication.
-- **Withheld** and **missing** identify blocked references and incomplete comparisons respectively. A missing image makes the report command fail.
+- **Commentary use** identifies a remote film reference accompanied by shot analysis and production credits. The [film review](docs/film-rights.md) covers the publishers, cropping decisions and limits of that rationale. This label describes the display purpose. It does not establish fair use or a license.
+- **Source only** means the public build retains a credit and publisher link but omits the media URL. For an unverified [location photo](docs/photo-rights.md), the app shows a regional map. A separate film frame can still appear. A shared file stays out of both panels. The BFI link goes to its home page because its terms restrict deep links.
+- **Withheld** means the takedown process blocks the reference, including its media citation. It takes priority over publication rules.
+- **Missing**, **photo review** and **commentary review** stop the release if a record lacks a reference or one of the expected checks failed.
 
-A successful report measures coverage. It grants no permission. Check source availability with `npm run check:pairs` separately. If you host your own copy, provide a reporting channel your audience can reach.
+The audit checks submitted evidence and delivery decisions. It cannot determine ownership or guarantee that a publisher still offers the same terms. Check availability with `npm run check:pairs`. If you host your own copy, provide a reporting channel your audience can reach.
 
 Maintainers can follow the [removal procedure](CONTRIBUTING.md#handle-a-rights-report).

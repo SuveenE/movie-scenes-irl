@@ -26,7 +26,7 @@
   "analysis": "The arc of leaves above the water echoes the dome, drawing the eye back from the colonnade.",
   "hint": "Follow the lagoon path until the rotunda falls left of center. Frame it through an overhanging branch and leave the water as a thin band along the bottom.",
   "ease": 5,
-  "angle": "similar",
+  "angle": "context",
   "source": "https://www.filmapia.com/where-is-it-shot/films/my-name-is-khan#sajda-song",
   "still": {
     "url": "https://www.filmapia.com/media/images/scenes/Sajda_song-5eb73f95a3a47bc44d02c02ab0ed7e8a.jpg",
@@ -36,9 +36,12 @@
     "alt": "Sunlight fills the openings in the rotunda beyond the lagoon, with trees hanging into the top of the frame."
   },
   "placeView": {
-    "url": "https://www.filmapia.com/media/images/user_on_scene_location/Sajda_song-9186a9c56a11b96993b1570b3a3c714e.jpg",
-    "source": "https://www.filmapia.com/scout/places/palace-of-fine-arts",
-    "credit": "Filmapia",
-    "alt": "The rotunda and a visitor on the lawn beside the lagoon."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Palace_of_Fine_Arts_%2816794p%29.jpg/960px-Palace_of_Fine_Arts_%2816794p%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Palace_of_Fine_Arts_(16794p).jpg",
+    "credit": "Rhododendrites · Wikimedia Commons",
+    "alt": "The Palace of Fine Arts reflected in the lagoon between two stretches of colonnade.",
+    "note": "The view across the lagoon shows the dome and colonnade. The film includes overhanging branches.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   }
 }

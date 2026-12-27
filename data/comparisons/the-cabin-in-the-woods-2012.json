@@ -20,10 +20,12 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/1j60.egfu27.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Coquihalla Canyon Park · Jeff Hitchcock via MovieMaps",
     "alt": "Coquihalla Canyon Park in Hope.",
-    "source": "https://moviemaps.org/images/1j60",
-    "note": "The park is visible here. The cabin was built for filming."
+    "source": "https://www.flickr.com/photos/arbron/48932606572/",
+    "note": "The park is visible here. The cabin was built for filming.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt1259521",
   "filesOnly": true,

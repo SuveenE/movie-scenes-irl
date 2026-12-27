@@ -37,8 +37,10 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/27bf.gayu3f.940.jpg",
-    "source": "https://moviemaps.org/images/27bf",
-    "credit": "(CC BY) Jeff Hitchcock · MovieMaps",
-    "alt": "The rounded balconies and projecting roof of Torres Blancas from street level."
+    "source": "https://www.flickr.com/photos/arbron/52898300946/",
+    "credit": "Torres Blancas · Jeff Hitchcock via MovieMaps",
+    "alt": "The rounded balconies and projecting roof of Torres Blancas from street level.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   }
 }

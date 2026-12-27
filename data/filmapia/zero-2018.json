@@ -25,7 +25,7 @@
   "analysis": "The yellow door in the foreground echoes the warm points of light scattered above the road.",
   "hint": "From the pedestrian plaza by West 47th Street, aim along the lights after dark. Wait for a passing cab to fill the right edge of the composition.",
   "ease": 4,
-  "angle": "similar",
+  "angle": "context",
   "source": "https://www.filmapia.com/where-is-it-shot/films/zero-2018#bauuas-usa-feel",
   "caution": "Keep both photographer and subject on the pavement. Skip the moving-car stunt.",
   "still": {
@@ -36,9 +36,12 @@
     "alt": "A yellow cab cuts into a night view of bright signs and traffic."
   },
   "placeView": {
-    "url": "https://www.filmapia.com/media/images/property/47th_Street-_Manhattan-d41d8cd98f00b204e9800998ecf8427e.jpg",
-    "source": "https://www.filmapia.com/scout/places/47th-street-manhattan",
-    "credit": "Filmapia",
-    "alt": "Cars and pedestrians between high billboards in Times Square."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/New_york_times_square-terabass.jpg/960px-New_york_times_square-terabass.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg",
+    "credit": "New york times square-terabass · Terabass (Oto Godfrey)",
+    "alt": "Broadway and Seventh Avenue meet below illuminated signs in Times Square.",
+    "note": "The photograph shows the square. The scene puts the taxi close to the camera on West 47th Street.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   }
 }

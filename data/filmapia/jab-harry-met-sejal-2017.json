@@ -24,7 +24,7 @@
   "analysis": "Blue light above the stone makes the warm points of light under the arches more visible.",
   "hint": "After sunset, face the long side of the amphitheater from a public footway. Keep the skyline low and frame a strip of the street below the arches.",
   "ease": 5,
-  "angle": "similar",
+  "angle": "context",
   "source": "https://www.filmapia.com/where-is-it-shot/films/jab-harry-met-sejal#harry-the-guide-ii",
   "caution": "Take the picture from the pedestrian side of the barriers.",
   "still": {
@@ -35,9 +35,12 @@
     "alt": "A wide evening view shows lit arches beyond the street."
   },
   "placeView": {
-    "url": "https://www.filmapia.com/media/images/property/The_Colosseum-b1ea83ec7ef7ee297384c4c622b01af0.jpg",
-    "source": "https://www.filmapia.com/scout/places/the-colosseum",
-    "credit": "Filmapia",
-    "alt": "The outer wall curves away into a lower section of exposed arches."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+    "credit": "FeaturedPics · Wikimedia Commons",
+    "alt": "The outer wall of the Colosseum.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Look for the arches in the outer wall. The shot in the film takes place at dusk."
   }
 }

@@ -24,7 +24,7 @@
   "analysis": "The low river crossing gives the crowd a bright backdrop. A single tower rises in the gap between the heads.",
   "hint": "Use a riverside promenade on the west side of the bridge. Face downstream and group friends near the lower corners, keeping one tower clear behind them.",
   "ease": 5,
-  "angle": "similar",
+  "angle": "context",
   "source": "https://www.filmapia.com/where-is-it-shot/films/housefull#aarush-devika-wedding",
   "still": {
     "url": "https://www.filmapia.com/media/images/scenes/Aarush-Devika_wedding-79ce9a5f712fb0738fee31eedae88496.jpg",
@@ -34,9 +34,12 @@
     "alt": "Guests gather beside the river with Tower Bridge behind them."
   },
   "placeView": {
-    "url": "https://www.filmapia.com/media/images/property/London_Tower_Bridge-74119d6a9c91e121a14366106d124b8b.jpg",
-    "source": "https://www.filmapia.com/scout/places/london-tower-bridge",
-    "credit": "Filmapia",
-    "alt": "The bascules rise between the two bridge towers."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tower_Bridge_at_Dawn.jpg/960px-Tower_Bridge_at_Dawn.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
+    "credit": "Tower Bridge at Dawn · Fuzzypiggy",
+    "alt": "Tower Bridge and its reflection in the Thames at dawn.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "note": "Use the tower as a background for the group. The photo shows the whole bridge."
   }
 }

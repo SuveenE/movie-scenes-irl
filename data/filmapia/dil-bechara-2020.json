@@ -24,7 +24,7 @@
   "analysis": "The central dome and the back of a visitor’s head sit on almost the same vertical line, emphasizing the climb.",
   "hint": "Walk up the main approach to an open landing. Aim above shoulder level and put a friend facing the church just left of center, leaving room for the top of the dome.",
   "ease": 4,
-  "angle": "similar",
+  "angle": "context",
   "source": "https://www.filmapia.com/where-is-it-shot/films/dil-bechara#khulke-jeene-ka-song-i",
   "caution": "Keep the steps clear for other visitors.",
   "still": {
@@ -35,9 +35,12 @@
     "alt": "Visitors turn towards the white basilica at the top of the hill during Khulke Jeene Ka."
   },
   "placeView": {
-    "url": "https://www.filmapia.com/media/images/property/Sacre_Coeur_-_Paris-d41d8cd98f00b204e9800998ecf8427e.jpg",
-    "source": "https://www.filmapia.com/scout/places/sacre-coeur-paris",
-    "credit": "Filmapia",
-    "alt": "Gardens and flights of stairs rise to the basilica on the hill."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Le_sacre_coeur.jpg/960px-Le_sacre_coeur.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_sacre_coeur.jpg",
+    "credit": "Le sacre coeur · Tonchino",
+    "alt": "Sacré-Cœur, Paris.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "note": "Use the central dome to line up the visitor below the basilica."
   }
 }

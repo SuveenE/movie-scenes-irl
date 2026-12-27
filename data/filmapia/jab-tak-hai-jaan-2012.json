@@ -24,7 +24,7 @@
   "analysis": "The dark checked scarf runs diagonally across the guitarist. It makes him easy to pick out against the pale stone and passing crowd.",
   "hint": "Face the gallery from beside the fountains and put a friend in three-quarter profile at center. Frame from the waist up and let the background fall slightly out of focus.",
   "ease": 4,
-  "angle": "similar",
+  "angle": "context",
   "source": "https://www.filmapia.com/where-is-it-shot/films/jab-tak-hai-jaan#challa-song-ii",
   "caution": "Skip amplification or street performance. Give people room to pass.",
   "still": {
@@ -35,9 +35,12 @@
     "alt": "Samar carries his guitar through a stream of pedestrians near the National Gallery."
   },
   "placeView": {
-    "url": "https://www.filmapia.com/media/images/user_on_scene_location/Challa_song_-_II-e18b3d6e1716c56de5f4d5e35e1296f5.jpg",
-    "source": "https://www.filmapia.com/scout/places/trafalgar-square",
-    "credit": "Filmapia",
-    "alt": "A fountain and the National Gallery across Trafalgar Square."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Trafalgar_Square%2C_London_2_-_Jun_2009.jpg/960px-Trafalgar_Square%2C_London_2_-_Jun_2009.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Trafalgar_Square,_London_2_-_Jun_2009.jpg",
+    "credit": "Trafalgar Square, London 2, Jun 2009 · DAVID ILIFF (Diliff)",
+    "alt": "Trafalgar Square.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "note": "The wider view shows the square. Place the guitarist near the National Gallery."
   }
 }

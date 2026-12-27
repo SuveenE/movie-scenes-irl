@@ -22,10 +22,12 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/262v.gefz8w.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "source": "https://moviemaps.org/images/262v",
+    "credit": "Redwood Bar & Grill · Jeff Hitchcock via MovieMaps",
+    "source": "https://www.flickr.com/photos/arbron/52637001057/",
     "alt": "Redwood Bar & Grill in Los Angeles.",
-    "note": "The photograph identifies the bar from the street."
+    "note": "The photograph identifies the bar from the street.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "credits": {
     "cinematography": [

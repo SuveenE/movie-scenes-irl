@@ -25,7 +25,7 @@
   "hint": "Walk around the fountain until St Martin-in-the-Fields appears across the water. Place two friends beside the rim, one in profile and one turned towards you. Crop close enough for the spire to sit between their heads.",
   "caution": "Keep feet on dry paving and leave the fountain edge clear for others.",
   "ease": 5,
-  "angle": "similar",
+  "angle": "context",
   "source": "https://www.bfi.org.uk/features/night-city-locations",
   "still": {
     "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2020-08/night-and-the-city-1950-two-men-chatting-next-to-fountain.jpeg/600x0/night-and-the-city-1950-two-men-chatting-next-to-fountain.jpeg",
@@ -35,10 +35,12 @@
     "kind": "frame"
   },
   "placeView": {
-    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2020-08/night-and-the-city-1950-modern-location-trafalgar-square.jpg/600x0/night-and-the-city-1950-modern-location-trafalgar-square.jpg",
-    "source": "https://www.bfi.org.uk/features/night-city-locations",
-    "alt": "The rounded basin of a Trafalgar Square fountain with St Martin-in-the-Fields in the distance.",
-    "credit": "Adam Scovell · British Film Institute, Then and now",
-    "note": "The photograph is wider than the film. Use the curve of the rim and the church tower to find the position."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Trafalgar_Square%2C_London_2_-_Jun_2009.jpg/960px-Trafalgar_Square%2C_London_2_-_Jun_2009.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Trafalgar_Square,_London_2_-_Jun_2009.jpg",
+    "credit": "Trafalgar Square, London 2, Jun 2009 · DAVID ILIFF (Diliff)",
+    "alt": "Trafalgar Square.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "note": "The photograph shows the square. The scene was filmed closer to a fountain."
   }
 }

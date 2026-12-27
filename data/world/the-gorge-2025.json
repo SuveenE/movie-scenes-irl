@@ -34,7 +34,8 @@
     "alt": "A dark figure stands to the right of a small drop in the river surrounded by trees.",
     "credit": "The Gorge (2025) · Atlas of Wonders",
     "kind": "frame",
-    "screenPosition": "top"
+    "screenPosition": "top",
+    "otherPanel": "location"
   },
   "placeView": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Low-Force-Waterfall-Teesdale-Steven-Iceton.jpg/960px-Low-Force-Waterfall-Teesdale-Steven-Iceton.jpg",

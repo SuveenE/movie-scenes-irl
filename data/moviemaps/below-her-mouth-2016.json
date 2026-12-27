@@ -22,9 +22,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/14d9.4ynuv6.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "source": "https://moviemaps.org/images/14d9",
-    "alt": "Dundas Video in Toronto."
+    "credit": "Dundas Video · Jeff Hitchcock via MovieMaps",
+    "source": "https://www.flickr.com/photos/arbron/38570271446/",
+    "alt": "Dundas Video in Toronto.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "credits": {
     "cinematography": [

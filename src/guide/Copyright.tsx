@@ -21,7 +21,7 @@ export function Copyright({ scene }: { scene?: Scene }) {
       <ArrowLeft /> {scene ? scene.film : 'Scene index'}
     </a>
     <h1>Copyright &amp; takedowns</h1>
-    <p>Movie Scenes IRL is a free, ad-free guide to filming locations. We use one film image per guide to study the composition and compare it with the real place.</p>
+    <p>Movie Scenes IRL is a free, ad-free guide to filming locations. We use up to one film image per guide to study the composition. When photo terms are unclear, we show a map and link to the publisher.</p>
     <h2>Report a rights concern</h2>
     {scene && <p className="subject">{scene.film} ({scene.year}) · {scene.place}</p>}
     <p>Tell us which image or passage concerns you, how you’re connected to the work and what you want removed or corrected. A public source link helps. Leave out personal details, attachments and confidential documents.</p>
