@@ -1,0 +1,46 @@
+{
+  "id": "spl-sha-po-lang-2005",
+  "film": "SPL: Sha Po Lang",
+  "year": 2005,
+  "imdb": "tt0478024",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Statue Square",
+  "lat": 22.2815226,
+  "lon": 114.1600376,
+  "scene": "A Father’s Day meeting",
+  "description": "Kwok comes to the square hoping to see his daughter.",
+  "hint": "Set two seated figures near the bottom, with the memorial behind and a little to their left.",
+  "analysis": "The lit monument and rippled canopy separate the dark figures from the city. Empty space beside the pair gives their wait some weight.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2021/11/spl-donnie-yen-2005-statue-square.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/a/AVvXsEis21TGDDr7K0teUVfzjms6Wynlxwl6Wm9J8jOgnEyHW_53b6uWjXJ95jbqf3Ko2xUA96vKALANob87AdvOkTaLF-qRLBfDRmdHMb7kYssg2KWCVc098Ur7mJKtLlTql6RSL-HRsxqY0acRWXa_aLnQ-n_HtVK_SL71LCf6IIi0Vj3zLsDsI9SGMM-Z9A=w400-h225-rw",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2021/11/spl-donnie-yen-2005-statue-square.html",
+    "credit": "SPL: Sha Po Lang (2005) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Kwok comes to the square hoping to see his daughter.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/HK_Statue_Square_Plaza_Overview.jpg/960px-HK_Statue_Square_Plaza_Overview.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:HK_Statue_Square_Plaza_Overview.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "WiNG · Wikimedia Commons",
+    "alt": "Palms and a folded canopy stand below the towers that surround Statue Square.",
+    "note": "The square in daylight, including its distinctive folded canopy."
+  },
+  "credits": {
+    "cinematography": [
+      "Lam Wah-chuen"
+    ],
+    "production": [
+      "ABBA Movies Co. Ltd.",
+      "1618 Action Limited"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/SPL:_Sha_Po_Lang"
+    ]
+  },
+  "ease": 5,
+  "angle": "similar"
+}

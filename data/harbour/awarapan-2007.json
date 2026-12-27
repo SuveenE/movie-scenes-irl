@@ -1,0 +1,45 @@
+{
+  "id": "awarapan-2007",
+  "film": "Awarapan",
+  "year": 2007,
+  "imdb": "tt1020937",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Aberdeen Harbour",
+  "lat": 22.2434725,
+  "lon": 114.1617244,
+  "scene": "Across the water to Jumbo",
+  "description": "Shivam heads toward a floating restaurant cast as a nightclub.",
+  "hint": "Keep a companion’s back against the brightest part of the sunset, with the harbour spreading to either side.",
+  "analysis": "The sun sinks into a gap between the towers. Its narrow reflection leads straight back to the passenger in silhouette.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2025/08/awarapan-emraan-hashmi-2007-jumbo.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNo3UT2YnJjUTP6SlV-cZnW4KEyh2o8982i6UtOlWPibVxOyAOZr4h_Eyzsy7CJl1I8DmQm5LVaoWo-vKZya42I5MM1P75pNfm8quTwYc1LC3ETkTB97LscaEkiKuxOpxdX8-ep5xP_Xls3gbq2yRb-XunXSZbtcghXS11iT9D7UAvv6vT6LE3niZwgkk/w400-h199-rw/Screenshot%202025-05-31%20121308.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2025/08/awarapan-emraan-hashmi-2007-jumbo.html",
+    "credit": "Awarapan (2007) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Shivam heads toward a floating restaurant cast as a nightclub.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Aberdeen_Promenade_201508.jpg/960px-Aberdeen_Promenade_201508.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aberdeen_Promenade_201508.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Wing1990hk · Wikimedia Commons",
+    "alt": "A tree-lined section of Aberdeen Promenade overlooks the boats in the harbour.",
+    "note": "This public waterfront offers a shore view of the harbour. The floating restaurant seen from the boat has gone."
+  },
+  "credits": {
+    "cinematography": [
+      "Raaj Chakravarti"
+    ],
+    "production": [
+      "Vishesh Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Awarapan"
+    ]
+  },
+  "ease": 3,
+  "angle": "different"
+}

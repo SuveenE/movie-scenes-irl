@@ -1,0 +1,47 @@
+{
+  "id": "geostorm-2017",
+  "film": "Geostorm",
+  "year": 2017,
+  "imdb": "tt1981128",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Tung Choi Street",
+  "lat": 22.32168844401694,
+  "lon": 114.17009051163942,
+  "scene": "A late-night errand",
+  "description": "Cheng steps out for refreshments after finding an anomaly at work.",
+  "hint": "Frame the brightly lit shop on the left and allow the street to vanish into shadow beneath the walkway.",
+  "analysis": "The shop lighting spills across only half the pavement. The dark gap at the centre makes even this ordinary stop seem uneasy.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2020/05/geostorm-gerard-butler-2017-tung-choi.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaFSY11jWjAIoituim6CKpUGivVAyRELDOvi5pElLMcchyphenhyphenFYm_rNo8py4Pr-X2d5tqgcpv2VRy7ClVF4izCxLJuOOPcAxKsco07PxlCs-xfMsjj6DZ3YJ8PFsBFdmXDtzf_wcbteBaVLH5/s400-rw/vlcsnap-00006.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2020/05/geostorm-gerard-butler-2017-tung-choi.html",
+    "credit": "Geostorm (2017) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Cheng steps out for refreshments after finding an anomaly at work.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Tung_Choi_Street_201705.JPG/960px-Tung_Choi_Street_201705.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Tung_Choi_Street_201705.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Wpcpey · Wikimedia Commons",
+    "alt": "A row of market stalls and residential blocks on Tung Choi Street in daylight.",
+    "note": "The comparison shows the street market by day."
+  },
+  "credits": {
+    "cinematography": [
+      "Roberto Schaefer"
+    ],
+    "production": [
+      "Skydance",
+      "RatPac-Dune Entertainment",
+      "Electric Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Geostorm"
+    ]
+  },
+  "ease": 4,
+  "angle": "context"
+}

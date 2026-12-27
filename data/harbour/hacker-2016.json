@@ -1,0 +1,46 @@
+{
+  "id": "hacker-2016",
+  "film": "Hacker",
+  "year": 2016,
+  "imdb": "tt3173594",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Hennessy Road at Yee Wo Street",
+  "lat": 22.280164,
+  "lon": 114.184648,
+  "scene": "Past the department store",
+  "description": "A red taxi passes SOGO among the double-deckers.",
+  "hint": "Look across from the pavement with the store sign upper left and the nearest bus low in the middle.",
+  "analysis": "The low viewpoint lets a bus fill the gap between towers. A smaller patch of red at the kerb singles out the taxi.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2025/04/hacker-callan-mcauliffe-2016-yee-wo.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZKKGtyVm49ym8Fah4GTPzhgrF9riaFzqfG3rQXs3EDaLbWENfczIrobUaptudnet-3LcPTOZi-jwMrb9SkxGiJR7UcVz_xS6zr0wHyD9rdBf4uJ7xOStWZNU45Ekm8IoCyr2q5JK6e9VRuYMQBgzmGp9x8p-6a0zSuTTddbfRlb2j39EKgsyz6O4jMTY/w400-h168-rw/Screenshot%202025-04-14%20102007.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2025/04/hacker-callan-mcauliffe-2016-yee-wo.html",
+    "credit": "Hacker (2016) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A red taxi passes SOGO among the double-deckers.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Sogo%2C_Causeway_Bay_%28Hong_Kong%29.jpg/960px-Sogo%2C_Causeway_Bay_%28Hong_Kong%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sogo,_Causeway_Bay_(Hong_Kong).jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Mk2010 · Wikimedia Commons",
+    "alt": "The SOGO store stands above the traffic and tram lines at the junction in Causeway Bay.",
+    "note": "The curve of the store and its upper sign are visible across the tram tracks."
+  },
+  "credits": {
+    "cinematography": [
+      "Pasha Patriki"
+    ],
+    "production": [
+      "Know Rules Media"
+    ],
+    "sources": [
+      "https://watch.afi.com/movie/hacker-2",
+      "https://astanatimes.com/2013/09/akan-satayev-to-direct-canadian-film-hacker/"
+    ]
+  },
+  "ease": 5,
+  "angle": "similar"
+}

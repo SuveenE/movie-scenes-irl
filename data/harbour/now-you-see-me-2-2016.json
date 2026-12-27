@@ -1,0 +1,47 @@
+{
+  "id": "now-you-see-me-2-2016",
+  "film": "Now You See Me 2",
+  "year": 2016,
+  "imdb": "tt3110958",
+  "credits": {
+    "cinematography": [
+      "Peter Deming"
+    ],
+    "production": [
+      "Summit Entertainment",
+      "K/O Paper Products",
+      "TIK Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Now_You_See_Me_2"
+    ]
+  },
+  "place": "Macao Science Center",
+  "country": "Macau",
+  "city": "Macau",
+  "lat": 22.186245,
+  "lon": 113.55694,
+  "scene": "Arriving for the heist",
+  "description": "A black car pulls up beneath a footbridge at the silver cone that stands in for the tech facility.",
+  "hint": "From the pedestrian side of the entrance, lower the camera and line up the covered staircase with the top right corner. Wait for a car to pass beneath it.",
+  "analysis": "The footbridge cuts across the broad curve of the building. Cropping off the tip of the cone makes the car below look tiny.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2019/08/now-you-see-me-2-mark-ruffalo-2016.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhY0_KAxKExA7miqSbJmx6lHCQCvta4cjUAs9tHMwwMOYgGxCYDacf7xh0JgqatDrDwf8v4MdhTxfMKI5RqNSbeQ_S3iAIe0fhTCOSiFoLQE-k1n1pdyX5IXgRqcUSr0hMuU38EHTVsoctd/s400-rw/vlcsnap-00045.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2019/08/now-you-see-me-2-mark-ruffalo-2016.html",
+    "kind": "frame",
+    "credit": "Now You See Me 2 (2016) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A black car pulls up beneath a footbridge at the silver cone that stands in for the tech facility."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Macao_Science_Center_2011.JPG/960px-Macao_Science_Center_2011.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Macao_Science_Center_2011.JPG",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Seader · Wikimedia Commons",
+    "alt": "A covered flight of steps leads up to a conical silver building behind a row of palms.",
+    "note": "A wider view of the exterior shows how the raised walkway wraps around the building. The interiors may have been filmed elsewhere."
+  },
+  "ease": 5,
+  "angle": "similar"
+}

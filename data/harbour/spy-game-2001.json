@@ -1,0 +1,48 @@
+{
+  "id": "spy-game-2001",
+  "film": "Spy Game",
+  "year": 2001,
+  "imdb": "tt0266987",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Central skyline",
+  "lat": 22.28038549463382,
+  "lon": 114.15947507136138,
+  "scene": "Central in close-up",
+  "description": "Office towers introduce the consulate sequence, which also uses a London location.",
+  "hint": "Frame two office blocks tightly, letting a small patch of hillside appear above the lower roofs.",
+  "analysis": "The windows form a dense pattern on the left. Shadows on the neighboring buildings give the impression of looking into a narrow canyon.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2018/11/spy-game-robert-redford-2001-central.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuswrPQ88-04dAnB6GH2Pxb51aUBz2_VR8_1Y2rVQS4jn-xu5WNlJUCzUuyhlHYxoGwQth0ckXjCUi6i3z2d9A6foEZxpc9Vwdf2ZcQj4EY2xuxiRHOnf2clYHJQ_O0vRDkZeWkdZ3wj2G/s400-rw/vlcsnap-00030.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2018/11/spy-game-robert-redford-2001-central.html",
+    "credit": "Spy Game (2001) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Office towers introduce the consulate sequence, which also uses a London location.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Hong_Kong_Island_Skyline_2009.jpg/960px-Hong_Kong_Island_Skyline_2009.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Island_Skyline_2009.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "WiNG · Wikimedia Commons",
+    "alt": "Office towers rise between Victoria Harbour and the green ridge on Hong Kong Island.",
+    "note": "A wider skyline view from across the water. The actors’ lift scenes were filmed in London."
+  },
+  "caution": "The film viewpoint is elevated. Compare existing skyline images.",
+  "filesOnly": true,
+  "credits": {
+    "cinematography": [
+      "Dan Mindel"
+    ],
+    "production": [
+      "Beacon Pictures",
+      "Red Wagon"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spy_Game"
+    ]
+  },
+  "ease": 1,
+  "angle": "context"
+}

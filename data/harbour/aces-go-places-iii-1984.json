@@ -1,0 +1,47 @@
+{
+  "id": "aces-go-places-iii-1984",
+  "film": "Aces Go Places III",
+  "year": 1984,
+  "imdb": "tt0088457",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Duddell Street",
+  "lat": 22.2800334,
+  "lon": 114.1572338,
+  "scene": "King Kong on wheels",
+  "description": "King Kong’s skateboard chase carries him over the parked cars.",
+  "hint": "From the pedestrian landing, aim down the steps and let the buildings frame the street. Keep any parked vehicles near the middle.",
+  "analysis": "The dark window edges squeeze the bright road into a narrow strip. The line of cars gives the stunt a clear direction and scale.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2024/06/mad-mission-3-our-man-from-bond-street_28.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9mBABeIjCbClDQ143N57TP1od1yXvFcXnvO75wrvTuxZmvud_nIR1F5rE34baT-vgS7pkWFamCDHRRQDjWyiVq_TIZn6yFKJ6-3DLXkr47xmpZBMHHs-0tP65rZ1GfIFFXcvW7I5E0fj5gUR9fv2Y_n2ji6DbZ8LXsBunSPzhAjJOGE9Y3pQEuW6LJVk/w400-h170-rw/vlcsnap-00137.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2024/06/mad-mission-3-our-man-from-bond-street_28.html",
+    "credit": "Aces Go Places III (1984) via Hong Kong and Macau Film & TV Locations",
+    "alt": "King Kong’s skateboard chase carries him over the parked cars.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Duddell_Street_Steps_%28facing_north%29.JPG/960px-Duddell_Street_Steps_%28facing_north%29.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Duddell_Street_Steps_(facing_north).JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "Isaac Wong ( 惡德神父 ) · Wikimedia Commons",
+    "alt": "Stone steps descend between buildings to a straight stretch of Duddell Street in daylight.",
+    "note": "The daylight view looks back down from the steps."
+  },
+  "caution": "Stay on the pavement and leave the stunt to the film.",
+  "credits": {
+    "cinematography": [
+      "Bill Wong",
+      "Joe Chan"
+    ],
+    "production": [
+      "Cinema City & Films Co."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aces_Go_Places_3"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar"
+}

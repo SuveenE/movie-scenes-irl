@@ -1,0 +1,49 @@
+{
+  "id": "lust-caution-2007",
+  "film": "Lust, Caution",
+  "year": 2007,
+  "imdb": "tt0808357",
+  "credits": {
+    "cinematography": [
+      "Rodrigo Prieto"
+    ],
+    "production": [
+      "River Road Entertainment",
+      "Haishang Films",
+      "Sil-Metropole Organisation",
+      "Shanghai Film Group"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lust,_Caution"
+    ]
+  },
+  "place": "Main Building, University of Hong Kong",
+  "country": "Hong Kong",
+  "city": "Hong Kong",
+  "lat": 22.283969,
+  "lon": 114.137853,
+  "scene": "The audience arrives",
+  "description": "The audience climbs the steps outside the university building for a performance by the students.",
+  "hint": "From the permitted approach, face the entrance squarely and place a companion at the foot of the steps. Frame the doorway with a lamp on either side.",
+  "analysis": "The line of dark coats rises in steps toward the brightest part of the entrance. The paired lamps pull the eye to the narrow doorway above the crowd.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2017/10/lust-caution-tang-wei-2007-hong-kong.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0Fe-7ToSq1DQbHMhijIp0N0iBr5lfVWlSW90vp-eb5UpgoiF0MWtkiDdmlkN-Wv5GH-jJSJE4MhtUkblo7DQFIgxg6E4mFcLODXZMx31jNxAGMG0sm3IWKFUSUL_WMnSavNEtQPcd8U9z/s400-rw/vlcsnap-00012.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2017/10/lust-caution-tang-wei-2007-hong-kong.html",
+    "kind": "frame",
+    "credit": "Lust, Caution (2007) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The audience climbs the steps outside the university building for a performance by the students."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/HKU_Bonham_Road_PFL_campus_Loke_Yew_Hall_facade_Jan-2016_DSC_001.JPG/960px-HKU_Bonham_Road_PFL_campus_Loke_Yew_Hall_facade_Jan-2016_DSC_001.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:HKU_Bonham_Road_PFL_campus_Loke_Yew_Hall_facade_Jan-2016_DSC_001.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "GSCLMenyaewh · Wikimedia Commons",
+    "alt": "Visitors gather beside the red brick and stone façade of the Main Building at the University of Hong Kong.",
+    "note": "A daytime view from the side of the entrance shows the building that doubles for Lingnan University in the film."
+  },
+  "ease": 3,
+  "angle": "different",
+  "caution": "Check university visitor and photography rules before going. Keep the entrance clear."
+}

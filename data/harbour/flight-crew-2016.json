@@ -1,0 +1,48 @@
+{
+  "id": "flight-crew-2016",
+  "film": "Flight Crew",
+  "year": 2016,
+  "imdb": "tt5653294",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Central skyline",
+  "lat": 22.2799907,
+  "lon": 114.1587983,
+  "scene": "Cities on the route",
+  "description": "Central flashes past in a montage of the pilots’ destinations.",
+  "hint": "In a high skyline view, centre the angular Bank of China Tower with a slice of water behind it.",
+  "analysis": "The stepped towers rise almost to the upper edge. The strip of harbour behind them separates the nearer cluster from distant Kowloon.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2024/12/flight-crew-danila-koslovsky-2016-brief.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieGgLx_nCdEWjwp53WlLdmZfumKNO_QzxMByN9zTJEQ0e83bP0fQ3pPlGxObwrpWvnVuSg_OodktgB8Ydy23XVBH0txqdDuhsR64lVEzgb2KtQt0H8EUTZauj0YhuHlFnVq-ErTk6c-OXtbaEcjGZGTYNgkl6p6B2o-x3Lk3Y1JA2necGv6iEImnyIGvA/w400-h151-rw/Screenshot%202024-11-15%20131536.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2024/12/flight-crew-danila-koslovsky-2016-brief.html",
+    "credit": "Flight Crew (2016) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Central flashes past in a montage of the pilots’ destinations.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Hong_Kong_Harbour_Night_2019-06-11.jpg/960px-Hong_Kong_Harbour_Night_2019-06-11.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Harbour_Night_2019-06-11.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Benh LIEU SONG ( Flickr ) · Wikimedia Commons",
+    "alt": "The illuminated towers of Central stand between the slopes of the Peak and the harbour.",
+    "note": "This view from the Peak at night shows a wider section of the same skyline."
+  },
+  "caution": "The film uses an elevated city view. Compare existing images.",
+  "filesOnly": true,
+  "credits": {
+    "cinematography": [
+      "Irek Hartowicz"
+    ],
+    "production": [
+      "Three T Productions",
+      "Russia-1"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flight_Crew_(film)"
+    ]
+  },
+  "ease": 1,
+  "angle": "similar"
+}

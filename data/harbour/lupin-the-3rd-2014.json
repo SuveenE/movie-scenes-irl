@@ -1,0 +1,58 @@
+{
+  "id": "lupin-the-3rd-2014",
+  "film": "Lupin the 3rd",
+  "year": 2014,
+  "imdb": "tt0862748",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Victoria Peak",
+  "lat": 22.27660630408412,
+  "lon": 114.14394122415978,
+  "scene": "Looking down from the Peak",
+  "description": "A glimpse of the city introduces the Hong Kong section of the story.",
+  "hint": "Look east from a public overlook and let the green hillside fill the lower right of the frame.",
+  "analysis": "The dark slope cuts a long diagonal across the pale harbour. A thin band of high-rises appears squeezed between hillside and water.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2020/06/lupin-3rd-shun-oguri-2014-hong-kong.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgw2wrK9GQmRV-HxQ7O3yMMB2ipq-XWELWmBbg298rd2Od0gu97JMer3swxcdl2kQZDwukbWlVnHiJOMcPzk2sEKN8qIAZLZ_FAcR_-sAUamYQUNNvfzYon-kVsALUkhQ5Wdv3kk6z_rrYi/s400-rw/vlcsnap-00001.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2020/06/lupin-3rd-shun-oguri-2014-hong-kong.html",
+    "credit": "Lupin the 3rd (2014) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A glimpse of the city introduces the Hong Kong section of the story.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Victoria_Harbour_%28Hong_Kong%29.jpg/960px-Victoria_Harbour_%28Hong_Kong%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Victoria_Harbour_(Hong_Kong).jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Mk2010 · Wikimedia Commons",
+    "alt": "A daylight view over Hong Kong Island and the harbour from high on the hillside.",
+    "note": "This view takes in more of the harbour. The film uses an earlier skyline and places the wooded slope at the right edge."
+  },
+  "credits": {
+    "cinematography": [
+      "Pedro J. Márquez"
+    ],
+    "production": [
+      "TBS Pictures",
+      "Kadokawa Pictures",
+      "Tristone Entertainment",
+      "Avex Pictures",
+      "TMS Entertainment",
+      "East Japan Marketing & Communications Inc.",
+      "Toho",
+      "KDDI Corporation",
+      "RKB Mainichi Broadcasting Corporation",
+      "Mainichi Broadcasting System",
+      "CBC Television",
+      "GyaO",
+      "Hokkaido Broadcasting Company",
+      "Tohan Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lupin_the_3rd_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar"
+}

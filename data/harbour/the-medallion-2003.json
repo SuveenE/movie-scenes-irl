@@ -1,0 +1,45 @@
+{
+  "id": "the-medallion-2003",
+  "film": "The Medallion",
+  "year": 2003,
+  "imdb": "tt0288045",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Fa Yuen Street",
+  "lat": 22.31654582328606,
+  "lon": 114.17165816403201,
+  "scene": "Into the night traffic",
+  "description": "A police vehicle pulls away into the lights of Fa Yuen Street.",
+  "hint": "From the pavement, look along the shops with the signs stacked above a vehicle near the centre.",
+  "analysis": "A dark vehicle blocks the brightest part of the shopfronts. Bands of yellow and red signs lead the eye over its roof.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2017/11/the-medallion-jackie-chan-2003-fa-yuen.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiovEuVTxDoFOuPrdBByHkLcN4fZLPke7uxnbtsRbj0fJ7IRZrGx3kGXPD8MYwdWXZvxSeN1oe3SEaJGaeuHfNltW7wWwFozqH8r_t8NFzYlIfZW2eDJ_ONgcWcDrAnZhSjf_3eMfPdqiyz/s400-rw/vlcsnap-00014.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2017/11/the-medallion-jackie-chan-2003-fa-yuen.html",
+    "credit": "The Medallion (2003) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A police vehicle pulls away into the lights of Fa Yuen Street.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Fa_Yuen_Street_201405.jpg/960px-Fa_Yuen_Street_201405.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fa_Yuen_Street_201405.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Wing1990hk · Wikimedia Commons",
+    "alt": "Vans pass the densely packed shopfronts of Fa Yuen Street in daylight.",
+    "note": "A daylight view with different shop signs."
+  },
+  "credits": {
+    "cinematography": [
+      "Arthur Wong"
+    ],
+    "production": [
+      "Emperor Multimedia Group"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Medallion"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar"
+}

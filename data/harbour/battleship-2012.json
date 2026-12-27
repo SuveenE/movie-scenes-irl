@@ -1,0 +1,47 @@
+{
+  "id": "battleship-2012",
+  "film": "Battleship",
+  "year": 2012,
+  "imdb": "tt1440129",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Victoria Peak",
+  "lat": 22.27539621430593,
+  "lon": 114.14576053619385,
+  "scene": "Impact on the Peak",
+  "description": "A spacecraft strikes the masts above the city.",
+  "hint": "Frame the ridge against a pale sky and place its tallest point just to the right of centre.",
+  "analysis": "The dark outline of the hill leads directly to the explosion. The burst of orange sits alone against the blue-grey sky.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2017/11/battleship-taylor-kitsch-2012-victoria.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjW5UXbDEd2GAVT_niKvRn9O0ae3bCwEKoft_yrgj5Ry5tRhy36xFHn84Mv76HggVRuwrmIptElV38ANjyjGkU0K21ukkg0zQw4h6NT0jeNwQ5596yZ27VObotHIja8s62twczIMTHnvvjK/s400-rw/vlcsnap-00009.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2017/11/battleship-taylor-kitsch-2012-victoria.html",
+    "credit": "Battleship (2012) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A spacecraft strikes the masts above the city.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/High_West_and_Victoria_Peak_from_Victoria_Gap_%28crop1%29.jpg/960px-High_West_and_Victoria_Peak_from_Victoria_Gap_%28crop1%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:High_West_and_Victoria_Peak_from_Victoria_Gap_(crop1).jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Daniel Case · Wikimedia Commons",
+    "alt": "Tree-covered Victoria Peak and the high-rise blocks on its flank.",
+    "note": "A different view of the Peak. The attack was created for the film."
+  },
+  "credits": {
+    "cinematography": [
+      "Tobias A. Schliessler"
+    ],
+    "production": [
+      "Hasbro Studios",
+      "Bluegrass Films",
+      "Film 44"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Battleship_(film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "different"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "7-aum-arivu-2011",
+  "film": "7 Aum Arivu",
+  "year": 2011,
+  "imdb": "tt1725795",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Kowloon Public Pier",
+  "lat": 22.2930527,
+  "lon": 114.169713,
+  "scene": "Dancing by the pier",
+  "description": "The musical number moves underneath the elevated promenade in Tsim Sha Tsui.",
+  "hint": "Use the canopy as a diagonal overhead and spread companions across a line facing the camera.",
+  "analysis": "The low viewpoint makes the ceiling sweep away from the dancers. Behind them the pale harbour keeps the outstretched arms clearly separated.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2025/05/7-aum-arivu-suriya-2011-kowloon-public.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuVuxDlOgJ6475SWTloFykPKO1-c5tbNCUOsha1OATKyW2S5d6yYt8Y948HqPjf4x_QZyp2uJhh1nzLMeKGMc8dR5AQNW8Y4P-BRmthe6y5HhftUyAo5kX0-9QuWlHJ3yR2FteyG63bbq8EirZE-ckrK7NJF2KSheRv4agx0DGmwSEPlFH-ND4FxlU2aE/w400-h174-rw/Screenshot%202025-05-01%20125309.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2025/05/7-aum-arivu-suriya-2011-kowloon-public.html",
+    "credit": "7 Aum Arivu (2011) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The musical number moves underneath the elevated promenade in Tsim Sha Tsui.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Tsim_Sha_Tsui_Waterfront.jpg/960px-Tsim_Sha_Tsui_Waterfront.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Waterfront.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Alan · Wikimedia Commons",
+    "alt": "The public pier and the sweeping roof of the Hong Kong Cultural Centre seen across the water.",
+    "note": "The promenade and public pier are seen from the water."
+  },
+  "credits": {
+    "cinematography": [
+      "Ravi K. Chandran"
+    ],
+    "production": [
+      "Red Giant Movies"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/7_Aum_Arivu"
+    ]
+  },
+  "ease": 4,
+  "angle": "different"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "12th-fail-2023",
+  "film": "12th Fail",
+  "year": 2023,
+  "imdb": "tt23849204",
+  "credits": {
+    "cinematography": [
+      "Rangarajan Ramabadran"
+    ],
+    "production": [
+      "Vinod Chopra Films"
+    ],
+    "sources": [
+      "https://vinodchoprafilms.com/movies/12th-fail/",
+      "https://www.youtube.com/watch?v=KjbtuqENvVE"
+    ]
+  },
+  "country": "India",
+  "city": "New Delhi",
+  "place": "Dilli Haat, INA",
+  "lat": 28.57301,
+  "lon": 77.2073,
+  "scene": "A conversation at dusk",
+  "description": "At Dilli Haat, Shraddha tells Manoj about going to Delhi. The last light of the day catches the space between them.",
+  "analysis": "The two faces are almost silhouettes. A bright strip of sky in the middle outlines their profiles, while the passing crowd blurs into the background.",
+  "hint": "Near dusk, find a walkway inside the market with light at the far end. Put two friends in profile facing each other, frame their shoulders and leave a gap between their faces. Tap the bright gap to darken the foreground.",
+  "caution": "Check entry fees and photography rules. Keep the walkway open and avoid framing other visitors up close.",
+  "ease": 4,
+  "angle": "context",
+  "source": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/12th-fail-first-lm-to-get-delhi-film-policy-subsidy/articleshow/111693616.cms",
+  "reference": "https://www.vinodchoprafilms.com/wp-content/uploads/2025/06/12th-Fail-Official-Screenplay.pdf#page=56",
+  "cue": {
+    "time": "01:04:12",
+    "source": "https://clip.cafe/12th-fail-2023/i-told-papa-he-said-go-delhi/",
+    "note": "Clip.Cafe lists this time for the exchange in scene 66 of the published screenplay."
+  },
+  "still": {
+    "url": "https://clip.cafe/img400/i-told-papa-he-said-go-delhi.jpg",
+    "source": "https://clip.cafe/12th-fail-2023/i-told-papa-he-said-go-delhi/",
+    "kind": "frame",
+    "credit": "12th Fail (2023) · Clip.Cafe",
+    "alt": "Manoj at left faces Shraddha at right in a crowded market, their profiles lit from behind."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Dilli_Haat_-_INA.jpg/960px-Dilli_Haat_-_INA.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dilli_Haat_-_INA.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "JyotiPN · Wikimedia Commons",
+    "alt": "The tree-lined approach to the red entrance arch of Dilli Haat, INA, in Delhi.",
+    "note": "The entrance identifies the right market. The dialogue takes place inside, and the precise aisle is unconfirmed."
+  }
+}

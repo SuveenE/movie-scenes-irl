@@ -1,0 +1,47 @@
+{
+  "id": "push-2009",
+  "film": "Push",
+  "year": 2009,
+  "imdb": "tt0465580",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Yee Wo Street",
+  "lat": 22.279820522875493,
+  "lon": 114.18532559682012,
+  "scene": "Beneath the signs",
+  "description": "Buses pass beneath the illuminated signs of Causeway Bay.",
+  "hint": "Aim along the road from a pedestrian bridge with the shop signs stacked on the right.",
+  "analysis": "Red lamps and glowing letters spread almost horizontally across the shot. Below them the traffic lanes pull the eye into the distance.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2016/10/push-chris-evans-2009-yee-wo-street.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz3YNC7OYZwTw-6ogS1l98ZnoXt2y0XGBIGb3Hk9j3EElfpNC94MlbN5GJy390GxNXGc6pyZei9jEadnF6wJxqTW67cFWQxS_um4rel3-ztl_ZOUKt2cv6pXWNKrUa5j6Fn6SwPWd6NAad/s400-rw/vlcsnap-00131.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2016/10/push-chris-evans-2009-yee-wo-street.html",
+    "credit": "Push (2009) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Buses pass beneath the illuminated signs of Causeway Bay.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/HongKongCitizens.jpg/960px-HongKongCitizens.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:HongKongCitizens.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Toby Oxborrow · Wikimedia Commons",
+    "alt": "Tall signs jut into the gap between apartment buildings along Yee Wo Street.",
+    "note": "The comparison shows the same shopping corridor at another hour."
+  },
+  "credits": {
+    "cinematography": [
+      "Peter Sova"
+    ],
+    "production": [
+      "Summit Entertainment",
+      "Icon Productions",
+      "Infinity Features Entertainment, Inc."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Push_(2009_film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "the-protector-1985",
+  "film": "The Protector",
+  "year": 1985,
+  "imdb": "tt0089847",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Man Mo Temple, Sheung Wan",
+  "lat": 22.28414505820404,
+  "lon": 114.15009547486875,
+  "scene": "Uphill past Man Mo Temple",
+  "description": "Pedestrians pass the temple along a steep side street in Sheung Wan.",
+  "hint": "Include the temple roof to the left and let the side street rise on the right.",
+  "analysis": "A dull red wall on the right echoes the temple doors opposite. The strip of pale pavement between them carries the walkers uphill.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2011/06/the-protector-jackie-chan-1985-man-mo.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvNTm1YNwyGw2BhOmnuwpbWnhyxGTFpFhLvdMv4ojJdnO_EhwtlpTI8O3_TvOJ2pZOoSgcRwq068jP4SK_3GG1ThfyrgIYzBR84M98wzLJjc4uT2zxBXC3_iLVJmttCkhzM-WWm9q5oXE/s400-rw/ManMoTemple1.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2011/06/the-protector-jackie-chan-1985-man-mo.html",
+    "credit": "The Protector (1985) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Pedestrians pass the temple along a steep side street in Sheung Wan.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Man_Mo_Temple%2C_1847-62%2C_Sheung_Wan%2C_Hong_Kong_%2817%29_%2832748033042%29.jpg/960px-Man_Mo_Temple%2C_1847-62%2C_Sheung_Wan%2C_Hong_Kong_%2817%29_%2832748033042%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Man_Mo_Temple,_1847-62,_Sheung_Wan,_Hong_Kong_(17)_(32748033042).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Richard Mortel from Riyadh, Saudi Arabia · Wikimedia Commons",
+    "alt": "A close view of the entrance to Man Mo Temple in Sheung Wan.",
+    "note": "The comparison moves in to the carved temple entrance."
+  },
+  "credits": {
+    "cinematography": [
+      "Mark Irwin"
+    ],
+    "production": [
+      "Golden Harvest",
+      "Eurasia Investments"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q267526",
+      "https://en.wikipedia.org/wiki/The_Protector_(1985_film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "different"
+}

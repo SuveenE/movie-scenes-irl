@@ -1,0 +1,45 @@
+{
+  "id": "the-heir-apparent-largo-winch-2008",
+  "film": "The Heir Apparent: Largo Winch",
+  "year": 2008,
+  "imdb": "tt0808339",
+  "credits": {
+    "cinematography": [
+      "Denis Rouden"
+    ],
+    "production": [
+      "Pan Européenne Production"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Largo_Winch_(film)"
+    ]
+  },
+  "place": "Chater Road at Pedder Street",
+  "country": "Hong Kong",
+  "city": "Hong Kong",
+  "lat": 22.281802,
+  "lon": 114.158146,
+  "scene": "The executive car",
+  "description": "A dark saloon rounds the corner onto Chater Road on its way to the Winch offices.",
+  "hint": "Stand on the pavement at the Pedder Street junction. Aim diagonally across the yellow box and wait for a car to fill the lower right corner.",
+  "analysis": "The white cars behind the dark saloon make its outline easy to follow. The crossing lines underneath it emphasise the turn.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2015/10/largo-winch-tomer-sisley-2008-chater.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyxrBw9pxP6kUbdL1dGc9RXAZkMs6KtfJK-FNhaHkr9v7WnPe5fmowCNpzQhlV1FKdjrAe-gyeo2FIp11UhzXCOdpLOaDSBjfY6HQZYwoKhNKxPaE8ukwm4jG_Ut2j6SI0oSCxpcIT4LM/s400-rw/20151012-vlcsnap-2015-10-12-14h33m26s3.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2015/10/largo-winch-tomer-sisley-2008-chater.html",
+    "kind": "frame",
+    "credit": "The Heir Apparent: Largo Winch (2008) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A dark saloon rounds the corner onto Chater Road on its way to the Winch offices."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Chater_Road_Activities_201402.jpg/960px-Chater_Road_Activities_201402.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chater_Road_Activities_201402.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Wing1990hk · Wikimedia Commons",
+    "alt": "An elevated view along Chater Road between glass shopfronts during a street event.",
+    "note": "The comparison looks down the same road during a pedestrian event. The film camera was close to the junction."
+  },
+  "ease": 4,
+  "angle": "different"
+}

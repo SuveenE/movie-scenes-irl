@@ -1,0 +1,50 @@
+{
+  "id": "man-of-tai-chi-2013",
+  "film": "Man of Tai Chi",
+  "year": 2013,
+  "imdb": "tt2016940",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Stonecutters Bridge",
+  "lat": 22.32551204603259,
+  "lon": 114.1191088011376,
+  "scene": "Across the bridge",
+  "description": "Traffic races beneath the cables of Stonecutters Bridge.",
+  "hint": "In a passenger photograph, place a pylon left of centre and line up the mountains beneath the cables.",
+  "analysis": "The diagonal cables seem to cut through a mass of cloud. A blurred railing along the bottom gives the shot its speed.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2018/11/man-of-tai-chi-keanu-reeves-2013_11.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9Yba9dqNAIZD5jYEgI6zuqiWM-Zt3tL-XNZqpbF1QHg19idyS0sewLdF24J2JadE_BQ4PooZfxXZh_FVgTSagmuddcxiNM91-tTfiU4vh7905HFOUDkQeL4qNr5JV3mB1bmAzd-DEzp2K/s400-rw/vlcsnap-00016.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2018/11/man-of-tai-chi-keanu-reeves-2013_11.html",
+    "credit": "Man of Tai Chi (2013) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Traffic races beneath the cables of Stonecutters Bridge.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Stonecutters%27_Bridge.jpg/960px-Stonecutters%27_Bridge.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Stonecutters%27_Bridge.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Exploringlife · Wikimedia Commons",
+    "alt": "The full span and both towers of Stonecutters Bridge seen across the water.",
+    "note": "The entire bridge appears in profile in the comparison."
+  },
+  "caution": "Use a passenger image. There is no pedestrian position in this traffic.",
+  "filesOnly": true,
+  "credits": {
+    "cinematography": [
+      "Elliot Davis"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Village Roadshow Pictures Asia",
+      "China Film Co., Ltd",
+      "Wanda Media"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Man_of_Tai_Chi"
+    ]
+  },
+  "ease": 1,
+  "angle": "different"
+}

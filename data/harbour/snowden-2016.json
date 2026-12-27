@@ -1,0 +1,47 @@
+{
+  "id": "snowden-2016",
+  "film": "Snowden",
+  "year": 2016,
+  "imdb": "tt3774114",
+  "credits": {
+    "cinematography": [
+      "Anthony Dod Mantle"
+    ],
+    "production": [
+      "Endgame Entertainment",
+      "Vendian Entertainment",
+      "KrautPack Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Snowden_(film)"
+    ]
+  },
+  "place": "The Mira, Nathan Road",
+  "country": "Hong Kong",
+  "city": "Hong Kong",
+  "lat": 22.30027778,
+  "lon": 114.17222222,
+  "scene": "The hotel in Kowloon",
+  "description": "The name of the hotel where Snowden meets the journalists comes into view through the trees.",
+  "hint": "Look up from the Kowloon Park side of Nathan Road. Let branches frame the hotel name near the upper right and crop out the street.",
+  "analysis": "The small gaps in the leaves let through patches of blue sky. Against them the grid of hotel windows looks almost solid.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2018/12/snowden-joseph-gordon-levitt-2016-mira.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmEcbcbGKi2XGeelamPFVsUG9TQVFGvCcMhr_YI5e9SeQefOQTXsYKkWVcpJVP_sb5M-gurG03OKdRSrpRR5rh6TDau0ZAZ489JcU0i6hDNn0BaFEG4TEF62prOjOejgMtD498jpA9LQOs/s400-rw/vlcsnap-00003.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2018/12/snowden-joseph-gordon-levitt-2016-mira.html",
+    "kind": "frame",
+    "credit": "Snowden (2016) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The name of the hotel where Snowden meets the journalists comes into view through the trees."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/The_Mira.jpg/960px-The_Mira.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Mira.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "WiNG · Wikimedia Commons",
+    "alt": "Trees line the lower edge of the blue glass hotel façade with its rooftop sign.",
+    "note": "This wider daylight photograph includes the corner of the hotel and the street below the windows."
+  },
+  "ease": 5,
+  "angle": "similar"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "the-pillow-book-1996",
+  "film": "The Pillow Book",
+  "year": 1996,
+  "imdb": "tt0114134",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Hong Kong Park",
+  "lat": 22.27806083976329,
+  "lon": 114.16207149206548,
+  "scene": "Glass above the park",
+  "description": "A glimpse of the office towers rises above Hong Kong Park.",
+  "hint": "Tilt up from the garden paths with a little tree canopy at the bottom right.",
+  "analysis": "The bright gap of sky runs vertically between two dark towers. Reflections multiply the lines and edges of the buildings around the garden.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2015/11/the-pillow-book-vivian-wu-1996-hong.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpKqP-4mq-RUqHJpqChd6VquZQZVvskXvYL1OCLD8ojiatw5KXynKJn0_Fcfb8kXaNEwvhG_sIEAidsP_70asfOWbFZsNKfQ7Thi3gamrpp39ofbn8TEOSDAQx_2gqX7Yec6aNGSR7q5c/s400-rw/vlcsnap-2015-11-09-22h14m00s182.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2015/11/the-pillow-book-vivian-wu-1996-hong.html",
+    "credit": "The Pillow Book (1996) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A glimpse of the office towers rises above Hong Kong Park.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/HK_Bank_of_China_Tower_2008_%282%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:HK_Bank_of_China_Tower_2008_(2).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "WiNG · Wikimedia Commons",
+    "alt": "A tower of mirrored glass with diagonal white braces rises against a blue sky.",
+    "note": "Look for the Bank of China Tower on the right of the film frame. The photograph shows its full height from farther back."
+  },
+  "credits": {
+    "cinematography": [
+      "Sacha Vierny"
+    ],
+    "production": [
+      "Alpha Films",
+      "Channel Four Films",
+      "Delux Productions",
+      "Kasander & Wigman Productions",
+      "Le Studio Canal+",
+      "Woodline Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Pillow_Book_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "different"
+}

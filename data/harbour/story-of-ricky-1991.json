@@ -1,0 +1,47 @@
+{
+  "id": "story-of-ricky-1991",
+  "film": "Riki-Oh: The Story of Ricky",
+  "year": 1991,
+  "imdb": "tt0102293",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Nai Chung shoreline",
+  "lat": 22.4329111,
+  "lon": 114.2620559,
+  "scene": "Flying model aircraft",
+  "description": "Ricky remembers flying a model aircraft with his girlfriend by the water.",
+  "hint": "Set a pair of friends against the water with a low ridge near the top of the image.",
+  "analysis": "The short bands of grass, water and mountain read almost as stripes. The controller in the foreground suggests what both figures are watching.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2024/03/story-of-ricky-louis-fan-siu-wong-1992_31.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2hfiWZPfwRanUaeI7vOvUWTjkNrRyJZtyd1XpQ6XRgFnJ2ulGzTOSN2hN0fTMol9vb2FAda49X1XDyh6VVeFEa5SitYViyVSn2hoVfSPaV20sid0vJ5MJMqvLLUS6bNvQlreAMJlsHZcdCTVwydXpxvkUEFXi0bvbVsLxKt0CRiEAOx2KrdDfaJChGAo/w400-h225-rw/vlcsnap-2024-03-23-15h12m47s444.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2024/03/story-of-ricky-louis-fan-siu-wong-1992_31.html",
+    "credit": "Story of Ricky (1991) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Ricky remembers flying a model aircraft with his girlfriend by the water.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Nai_Chung_Pebbles_Beach_03.jpg/960px-Nai_Chung_Pebbles_Beach_03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nai_Chung_Pebbles_Beach_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Underwaterbuffalo · Wikimedia Commons",
+    "alt": "The wooded shore curves around a sheltered beach at Nai Chung, with hills in the distance.",
+    "note": "This view looks along the shoreline. The camera in the film points farther out across the water."
+  },
+  "credits": {
+    "cinematography": [
+      "Mak Hoi-man"
+    ],
+    "production": [
+      "Diagonal Pictures",
+      "Paragon Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Riki-Oh:_The_Story_of_Ricky"
+    ]
+  },
+  "ease": 3,
+  "angle": "different",
+  "caution": "Use a prop controller and leave any model aircraft on the ground."
+}

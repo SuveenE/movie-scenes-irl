@@ -1,0 +1,49 @@
+{
+  "id": "code-46-2003",
+  "film": "Code 46",
+  "year": 2003,
+  "imdb": "tt0345061",
+  "credits": {
+    "cinematography": [
+      "Alwin Kuchler",
+      "Marcel Zyskind"
+    ],
+    "production": [
+      "United Artists",
+      "UK Film Council",
+      "BBC Films",
+      "Revolution Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Code_46"
+    ]
+  },
+  "place": "Victoria Harbour, Tsim Sha Tsui waterfront",
+  "country": "Hong Kong",
+  "city": "Hong Kong",
+  "lat": 22.293047,
+  "lon": 114.174739,
+  "scene": "A hospital in Central",
+  "description": "The skyline of Central fills the screen as the film locates the hospital where William is recovering.",
+  "hint": "From the Tsim Sha Tsui promenade, look across to Central. Zoom in until the Bank of China Tower is just left of centre, leaving only a sliver of water.",
+  "analysis": "The diagonal braces on one tower break up the vertical bands of glass. The slope of the Peak echoes that diagonal on a much larger scale.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2018/03/code-46-tim-robbins-2003-victoria.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3Q-qeZoiSWaHVN0GvEQdVlWsgwKQVq2ga8dmXeViTp4ahDMT_4cx7sLqewG9lJMuJtXAyPKRRxNValpslUrcSB1pQtxwtztSl0JtADfRyH-MMo3oubXZuwxfATNX37DNoAtOfjcW__C2A/s400-rw/vlcsnap-00009.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2018/03/code-46-tim-robbins-2003-victoria.html",
+    "kind": "frame",
+    "credit": "Code 46 (2003) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The skyline of Central fills the screen as the film locates the hospital where William is recovering."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Hong_Kong_Island_Skyline_2009.jpg/960px-Hong_Kong_Island_Skyline_2009.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Island_Skyline_2009.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "WiNG · Wikimedia Commons",
+    "alt": "A band of densely packed towers separates the harbour from the green hills of Hong Kong Island.",
+    "note": "The wider view shows the skyline the film crops tightly around Central. The pin marks a shore viewpoint."
+  },
+  "ease": 4,
+  "angle": "similar"
+}
