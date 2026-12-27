@@ -1,0 +1,44 @@
+{
+  "id": "bohemian-rhapsody-2018",
+  "film": "Bohemian Rhapsody",
+  "year": 2018,
+  "imdb": "tt1727824",
+  "credits": {
+    "cinematography": [
+      "Newton Thomas Sigel"
+    ],
+    "production": [
+      "Regency Enterprises",
+      "GK Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bohemian_Rhapsody_(film)"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "London",
+  "place": "Hornsey Town Hall",
+  "lat": 51.5788,
+  "lon": -0.1223,
+  "scene": "Leaving the office",
+  "description": "The four members of Queen stand in a loose line with red telephone boxes behind them.",
+  "analysis": "The dark outfits read as one shape until the members turn their heads at different angles. The tall red boxes give the left edge a strong accent.",
+  "hint": "From an open part of the forecourt, line up four friends in dark jackets and stagger them by half a step. Face the group straight on from waist height with something red behind the leftmost person.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/bohemian-rhapsody#denial-scene",
+  "caution": "Respect barriers and building works. The period street furniture may be gone.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Denial_Scene-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/bohemian-rhapsody#denial-scene",
+    "kind": "frame",
+    "credit": "Bohemian Rhapsody (2018) · Filmapia",
+    "alt": "The four members of Queen stand in a loose line with red telephone boxes behind them."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Old_Town_Hall-_Hornsey-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/old-town-hall-hornsey",
+    "credit": "Filmapia",
+    "alt": "The flat brick walls and tall clock tower at Hornsey Town Hall."
+  }
+}

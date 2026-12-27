@@ -1,0 +1,43 @@
+{
+  "id": "law-abiding-citizen-2009",
+  "film": "Law Abiding Citizen",
+  "year": 2009,
+  "imdb": "tt1197624",
+  "credits": {
+    "cinematography": [
+      "Jonathan Sela"
+    ],
+    "production": [
+      "The Film Department"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Law_Abiding_Citizen"
+    ]
+  },
+  "country": "United States",
+  "city": "Philadelphia",
+  "place": "Philadelphia City Hall",
+  "lat": 39.952394,
+  "lon": -75.163597,
+  "scene": "Nick outside City Hall",
+  "description": "Two figures in suits pass through steam with a tall gray façade behind them.",
+  "analysis": "A pale cloud separates the two dark coats. The narrow rows of windows behind them keep the figures upright in the composition.",
+  "hint": "In the public plaza, frame friends in dark jackets a few steps apart with a bright section of stone between them. Crop below the tower to show the lower windows above their heads.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/law-abiding-citizen#nicks-introduction",
+  "caution": "Stay away from vents and traffic. Use the natural contrast of the wall instead of smoke.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Nicks_Introduction-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/law-abiding-citizen#nicks-introduction",
+    "kind": "frame",
+    "credit": "Law Abiding Citizen (2009) · Filmapia",
+    "alt": "Two figures in suits pass through steam with a tall gray façade behind them."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Philadelphia_City_Hall-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/philadelphia-city-hall",
+    "credit": "Filmapia",
+    "alt": "The ornate stonework of City Hall and its clock tower above an open plaza."
+  }
+}

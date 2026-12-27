@@ -1,0 +1,48 @@
+{
+  "id": "civil-war-2024",
+  "film": "Civil War",
+  "year": 2024,
+  "imdb": "tt17279496",
+  "city": "Atlanta",
+  "country": "United States",
+  "place": "Greenbriar Mall",
+  "lat": 33.688394,
+  "lon": -84.493522,
+  "scene": "The press vehicle at the mall",
+  "description": "A white press SUV fills the lower right of an empty lot facing a damaged department store.",
+  "hint": "Stand on a pedestrian path with permission and place a parked vehicle low on the right against a long stretch of mall wall.",
+  "analysis": "The blank wall behind the small silhouette of the wreck gives a sense of just how empty the lot has become.",
+  "source": "https://www.atlasofwonders.com/2024/05/where-was-civil-war-filmed.html",
+  "credits": {
+    "cinematography": [
+      "Rob Hardy"
+    ],
+    "production": [
+      "DNA Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Civil_War_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "different",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjv_4_XptBPWiY_NDClE4khsCkYhqebDoKMfIwboJb6_mPZcfKb2UBF5udgWpsMURnfa6OcaK-0YesOss-bwg7DhAkmdjYO5_n8ORTs9qI4C8JIdc-n84egg8A0AcGcG2H3iAwXNw2QMwhNECj7pK4D39A9xgn5y6ptCwoKl0jZPHT-qHE/s1600/45.jpg",
+    "source": "https://www.atlasofwonders.com/2024/05/where-was-civil-war-filmed.html",
+    "screenRatio": 2.0,
+    "alt": "A white press SUV fills the lower right of an empty lot facing a damaged department store.",
+    "credit": "Civil War (2024) · Atlas of Wonders",
+    "kind": "frame",
+    "screenPosition": "top"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/32/GreenbriarBackEntrance.jpg/960px-GreenbriarBackEntrance.jpg",
+    "credit": "Dreman1731 · Wikimedia Commons",
+    "license": "CC-BY-SA-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://en.wikipedia.org/wiki/File:GreenbriarBackEntrance.jpg",
+    "alt": "The back entrance to Greenbriar Mall seen from its parking area.",
+    "note": "The present-day photo shows another mall entrance. The film added the department store signage."
+  },
+  "caution": "Keep clear of cars and active driveways."
+}

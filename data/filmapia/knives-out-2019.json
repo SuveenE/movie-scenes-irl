@@ -1,0 +1,46 @@
+{
+  "id": "knives-out-2019",
+  "film": "Knives Out",
+  "year": 2019,
+  "imdb": "tt8946378",
+  "credits": {
+    "cinematography": [
+      "Steve Yedlin"
+    ],
+    "production": [
+      "MRC",
+      "T-Street",
+      "Ram Bergman Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Knives_Out"
+    ]
+  },
+  "country": "United States",
+  "city": "Easton",
+  "place": "Ames Mansion, Borderland State Park",
+  "lat": 42.0671,
+  "lon": -71.1567,
+  "scene": "Inside the Thrombey estate",
+  "description": "A red chair stands out in the shadowy room beneath a gallery lined with books.",
+  "analysis": "Amber light marks out small groups of people below the dark horizontal line of the gallery rail.",
+  "hint": "On an authorized tour where photos are permitted, frame from across the room. Hold the gallery edge level in the upper third and use a brightly colored chair as a foreground anchor.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/knives-out#the-estate",
+  "caution": "Check tour arrangements and indoor photography rules before visiting. Leave all furnishings in place.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Estate-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/knives-out#the-estate",
+    "kind": "frame",
+    "credit": "Knives Out (2019) · Filmapia",
+    "alt": "A red chair stands out in the shadowy room beneath a gallery lined with books."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Ames_Mansion-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/ames-mansion",
+    "credit": "Filmapia",
+    "alt": "Ivy covers the front of Ames Mansion across a curved driveway.",
+    "note": "The photo identifies the mansion used for interiors. Other buildings supplied the exterior of the film house."
+  }
+}

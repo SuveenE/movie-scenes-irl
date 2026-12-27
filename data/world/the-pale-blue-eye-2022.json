@@ -1,0 +1,50 @@
+{
+  "id": "the-pale-blue-eye-2022",
+  "film": "The Pale Blue Eye",
+  "year": 2022,
+  "imdb": "tt14138650",
+  "city": "Laughlintown",
+  "country": "United States",
+  "place": "Compass Inn Museum",
+  "lat": 40.211911,
+  "lon": -79.198789,
+  "scene": "Benny’s Haven after dark",
+  "description": "The upper story of the tavern recedes above a line of porch posts in the dark.",
+  "hint": "During visiting hours, stand at the end of the porch and look along the white posts with the eaves descending toward the right.",
+  "analysis": "The darkened porch exaggerates the contrast between the line of posts and the almost black windows above.",
+  "source": "https://www.atlasofwonders.com/2023/01/where-was-the-pale-blue-eye-filmed.html",
+  "credits": {
+    "cinematography": [
+      "Masanobu Takayanagi"
+    ],
+    "production": [
+      "Cross Creek Pictures",
+      "Streamline Global Group",
+      "Le Grisbi Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Pale_Blue_Eye"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYiJhhr2rpY0M-uK47YnFRShoDouNVniLOgMOCwMI6ifLFUg3gMe2tFv0muFugerRDpJ5CIMB6gW_f4lXps3tyi7CWVTOpDiR07IJBilobV1P9R1fX7fwJlLddizShHv3sjnM2yYoT8dLyUFVnSOCmAcypeOmW7Nf4JUjKIhTzfsyAbw/s1600/9.jpg",
+    "source": "https://www.atlasofwonders.com/2023/01/where-was-the-pale-blue-eye-filmed.html",
+    "screenRatio": 2.42424,
+    "alt": "The upper story of the tavern recedes above a line of porch posts in the dark.",
+    "credit": "The Pale Blue Eye (2022) · Atlas of Wonders",
+    "kind": "frame",
+    "screenPosition": "top"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Compass_Inn_Pennsylvania.jpg/960px-Compass_Inn_Pennsylvania.jpg",
+    "credit": "Canadian2006 · Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Compass_Inn_Pennsylvania.jpg",
+    "alt": "The two-story museum and its long porch in daylight.",
+    "note": "The production changed parts of the inn’s exterior."
+  },
+  "caution": "Follow museum access rules and stay away from road traffic."
+}

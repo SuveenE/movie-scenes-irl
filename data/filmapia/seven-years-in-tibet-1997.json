@@ -1,0 +1,44 @@
+{
+  "id": "seven-years-in-tibet-1997",
+  "film": "Seven Years in Tibet",
+  "year": 1997,
+  "imdb": "tt0120102",
+  "credits": {
+    "cinematography": [
+      "Robert Fraisse"
+    ],
+    "production": [
+      "TriStar Pictures",
+      "Mandalay Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Seven_Years_in_Tibet_(1997_film)"
+    ]
+  },
+  "country": "Argentina",
+  "city": "Mendoza",
+  "place": "Aconcagua Provincial Park",
+  "lat": -32.653056,
+  "lon": -70.011667,
+  "scene": "On the expedition",
+  "description": "A climber with a heavy pack looks back while the rest of the party crosses snow on the right.",
+  "analysis": "The enormous difference between the climber at left and the tiny figures on the slope makes the snowfield feel almost endless.",
+  "hint": "Use an authorized lower viewpoint with the peak visible. Put a friend in a hood and backpack close on the left, looking over one shoulder, then zoom in slightly to bring the snowy hillside closer.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/seven-years-in-tibet#expedition-in-the-himalayas",
+  "caution": "The pin marks the mountain. Check park access and trail conditions and stay at the visitor viewpoints. No ascent is needed.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Expedition_in_the_Himalayas-534d317c41d5cb7cc22c49e006b2461b.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/seven-years-in-tibet#expedition-in-the-himalayas",
+    "kind": "frame",
+    "credit": "Seven Years in Tibet (1997) · Filmapia",
+    "alt": "A climber with a heavy pack looks back while the rest of the party crosses snow on the right."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Aconcagua_Mountains-0bc0036f05cff15b9a2eea8dc5d0c1c8.jpg",
+    "source": "https://www.filmapia.com/scout/places/aconcagua-mountains",
+    "credit": "Filmapia",
+    "alt": "A small line of trekkers below a snowy slope on Aconcagua."
+  }
+}

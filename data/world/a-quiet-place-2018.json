@@ -1,0 +1,50 @@
+{
+  "id": "a-quiet-place-2018",
+  "film": "A Quiet Place",
+  "year": 2018,
+  "imdb": "tt6644200",
+  "city": "New Paltz",
+  "country": "United States",
+  "place": "Springtown Bridge, Wallkill Valley Rail Trail",
+  "lat": 41.77651,
+  "lon": -74.089054,
+  "scene": "Crossing the bridge",
+  "description": "A child walks toward the camera between rusted steel trusses on a wooded trail.",
+  "hint": "Wait for a clear stretch of trail, then photograph a walking companion between the rails from waist height with a full span above them.",
+  "analysis": "Light catches the path down the middle while the dark trusses close in from both sides.",
+  "source": "https://www.atlasofwonders.com/2018/04/a-quiet-place-filming-locations.html",
+  "credits": {
+    "cinematography": [
+      "Charlotte Bruus Christensen"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "Platinum Dunes",
+      "Sunday Night Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Quiet_Place"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhw87TQKjaa4JbGbNcJLOtUcMgldRJr5z5by6xy4BOcvHep_WAt-nrdZeWhCY_55Cn7lk67HELcnAqkm6zU0357wjbzRn5_yNZ8PjqiRpf3eiSMmbg75HFkQs0nRd6qY4qQasX_9QNr-3MZghGO6_9V_zetuf6yR6tnrcWyReGsWrA-qhc/s1600/7.jpg",
+    "source": "https://www.atlasofwonders.com/2018/04/a-quiet-place-filming-locations.html",
+    "screenRatio": 2.42424,
+    "alt": "A child walks toward the camera between rusted steel trusses on a wooded trail.",
+    "credit": "A Quiet Place (2018) · Atlas of Wonders",
+    "kind": "frame",
+    "screenPosition": "top"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Wallkill_River_Bridge.jpg/960px-Wallkill_River_Bridge.jpg",
+    "credit": "Rock nj at English Wikipedia · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Wallkill_River_Bridge.jpg",
+    "alt": "The deck of the old railway bridge runs through rust-colored steel triangles."
+  },
+  "caution": "Give other trail users room to pass.",
+  "metatake": "a-quiet-place-2018"
+}

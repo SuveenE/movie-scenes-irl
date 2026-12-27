@@ -1,0 +1,50 @@
+{
+  "id": "mulan-2020",
+  "film": "Mulan",
+  "year": 2020,
+  "imdb": "tt4566758",
+  "city": "Zhangye",
+  "country": "China",
+  "place": "Zhangye Danxia National Geopark",
+  "lat": 38.916014,
+  "lon": 100.132313,
+  "scene": "The striped hills",
+  "description": "Rust-colored stripes rise diagonally toward a ridge under a warm sky.",
+  "hint": "From a designated viewing platform, zoom in on one diagonal ridge at golden hour and leave a thin strip of sky above it.",
+  "analysis": "The stripes cut across the slope in parallel lines and give the bare rock a surprising sense of movement.",
+  "source": "https://www.atlasofwonders.com/2020/06/mulan-filming-locations.html",
+  "credits": {
+    "cinematography": [
+      "Mandy Walker"
+    ],
+    "production": [
+      "Walt Disney Pictures",
+      "Jason T. Reed Productions",
+      "Good Fear Content"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mulan_(2020_film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwnjNVw8E_8GsXIiLIWli-nyUG76PJBMzbh-czhAiuxLaw3Sw0kaLk4MatiFMN3fHnbLfDsMeMoI6FfklvECKnIQRQMM1_cFbKaYXQ5uKwTwapwUPI1bW3fIcE40f2STAUNzNfWznkqv32_7rTroVTsTYEebrOxNLP5p9na9UaKX2nFA/s1600/4.jpg",
+    "source": "https://www.atlasofwonders.com/2020/06/mulan-filming-locations.html",
+    "screenRatio": 2.66667,
+    "alt": "Rust-colored stripes rise diagonally toward a ridge under a warm sky.",
+    "credit": "Mulan (2020) · Atlas of Wonders",
+    "kind": "frame",
+    "screenPosition": "top"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Zhangye_National_Geopark_5.jpg/960px-Zhangye_National_Geopark_5.jpg",
+    "credit": "H2v5o68z · Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Zhangye_National_Geopark_5.jpg",
+    "alt": "Layered red and ochre ridges stretch across the geopark.",
+    "note": "The pin is at the visitor center. The original hillside viewpoint is uncertain."
+  },
+  "caution": "Stay on marked visitor routes."
+}

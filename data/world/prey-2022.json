@@ -1,0 +1,48 @@
+{
+  "id": "prey-2022",
+  "film": "Prey",
+  "year": 2022,
+  "imdb": "tt11866324",
+  "city": "Nordegg",
+  "country": "Canada",
+  "place": "Siffleur Falls, Kootenay Plains",
+  "lat": 52.024167,
+  "lon": -116.369722,
+  "scene": "The rapids after the bear attack",
+  "description": "The pale river squeezes through a gap between steep blocks of dark rock.",
+  "hint": "From the marked trail viewpoint, zoom into the channel with a band of dark rock on each side of the white water.",
+  "analysis": "The sliver of bright current between the rock walls makes the rapids look like the only route out.",
+  "source": "https://www.atlasofwonders.com/2022/08/where-was-prey-filmed.html",
+  "credits": {
+    "cinematography": [
+      "Jeff Cutter"
+    ],
+    "production": [
+      "20th Century Studios",
+      "Lawrence Gordon Productions",
+      "Davis Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Prey_(2022_film)"
+    ]
+  },
+  "ease": 2,
+  "angle": "different",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOCHpPySbU7t83xbY45jBu56Wd9GPyXTlClOO2f-BMFalibr5PcfGoVc9ncIXxJ6TXYFik35GMq6389KuL0kfst_B6STuOk9HIwzVg4qqguoVuDfsNdYA2eiSdIVEq7LBbn2W5HSyupfsLrYJJaQCg6k-wtmkoJ9MdvR1OCDMt7dqS-w/s1600/5.jpg",
+    "source": "https://www.atlasofwonders.com/2022/08/where-was-prey-filmed.html",
+    "alt": "The pale river squeezes through a gap between steep blocks of dark rock.",
+    "credit": "Prey (2022) · Atlas of Wonders",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/SiffleurFalls.JPG/960px-SiffleurFalls.JPG",
+    "credit": "Erik Lizee · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:SiffleurFalls.JPG",
+    "alt": "Water drops between the narrow walls at Siffleur Falls.",
+    "note": "The frame looks downstream of the falls. The photo shows the drop itself."
+  },
+  "caution": "Use only marked viewpoints and check trail conditions before the hike."
+}

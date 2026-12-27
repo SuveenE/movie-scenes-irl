@@ -1,0 +1,52 @@
+{
+  "id": "fast-x-2023",
+  "film": "Fast X",
+  "year": 2023,
+  "imdb": "tt5433140",
+  "city": "Genzano di Roma",
+  "country": "Italy",
+  "place": "Via Italo Belardi",
+  "lat": 41.707009,
+  "lon": 12.690395,
+  "scene": "The runaway bomb",
+  "description": "A metal ball rolls down a straight street between close rows of shops as flames fill the road behind it.",
+  "hint": "From a sidewalk at the lower end, look uphill toward the steps and bring the two rows of windows together in the upper middle.",
+  "analysis": "The steep lines of the street make the ball look as if it will roll straight out of the frame.",
+  "source": "https://www.atlasofwonders.com/2023/05/where-was-fast-x-filmed.html",
+  "credits": {
+    "cinematography": [
+      "Stephen F. Windon"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Original Film",
+      "One Race Films",
+      "Perfect Storm Entertainment",
+      "Roth/Kirschenbaum Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fast_X"
+    ]
+  },
+  "ease": 5,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3JDfSfR8LBjtVvQmKEjJNILA731NYEosFMNiINEZBfYf6b5QnFNazcXcF3deO3U30rHCzmAU-yNb7No_cz13N7tPdHmQAJbPoobP_z2O23LawuacC3vLFvgkDLpmnjEVboWJTw7bebOpv2RbV_eyOGoYUMoK7Sh7OPDCcMP0cWH_h0A/s1600/1.jpg",
+    "source": "https://www.atlasofwonders.com/2023/05/where-was-fast-x-filmed.html",
+    "screenRatio": 2.42424,
+    "alt": "A metal ball rolls down a straight street between close rows of shops as flames fill the road behind it.",
+    "credit": "Fast X (2023) · Atlas of Wonders",
+    "kind": "frame",
+    "screenPosition": "top"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Genzano_Infiorata_Spolvero_20040618.JPG/960px-Genzano_Infiorata_Spolvero_20040618.JPG",
+    "credit": "Ferdinando Chiodo · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Genzano_Infiorata_Spolvero_20040618.JPG",
+    "alt": "The cobbled street before the Infiorata flower festival, looking uphill.",
+    "note": "The cobbles and shops remain visible on either side of the effects."
+  },
+  "caution": "Stay on the pavement and leave the roadway clear."
+}

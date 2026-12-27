@@ -1,0 +1,51 @@
+{
+  "id": "it-2017",
+  "film": "It",
+  "year": 2017,
+  "imdb": "tt1396484",
+  "city": "West Montrose",
+  "country": "Canada",
+  "place": "West Montrose Covered Bridge",
+  "lat": 43.585571,
+  "lon": -80.481473,
+  "scene": "Beverly at the Kissing Bridge",
+  "description": "Beverly faces the camera with a red covered bridge stretching away behind her right shoulder in the picture.",
+  "hint": "From a public riverside vantage, photograph your friend from the chest up just left of center and run the bridge roof behind them to the right.",
+  "analysis": "The red fabric at Beverly’s neck repeats the color of the boards and ties a close portrait to the distant bridge.",
+  "source": "https://www.atlasofwonders.com/2017/09/it-filming-locations.html",
+  "credits": {
+    "cinematography": [
+      "Chung-hoon Chung"
+    ],
+    "production": [
+      "New Line Cinema",
+      "Lin Pictures",
+      "Vertigo Entertainment",
+      "KatzSmith Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/It_(2017_film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyyjtSo--v8X3Uioh90JCyIWaqrne0SLoboICZaECzkK2LKEe5X_p9QN4wkRlYAtfZahKvT0d4iiOSaolLBecWKMn3Hdb4efMGPYrt8VWSSVtSZ3UF_RVGqqlDnjsLOr89Tk5qH9FQqkrPIo7BjFCGmx7BnNJh2SpF6Uol9l2vt6Ix6A/s1600/16.jpg",
+    "source": "https://www.atlasofwonders.com/2017/09/it-filming-locations.html",
+    "screenRatio": 2.3988,
+    "alt": "Beverly faces the camera with a red covered bridge stretching away behind her right shoulder in the picture.",
+    "credit": "It (2017) · Atlas of Wonders",
+    "kind": "frame",
+    "screenPosition": "top"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/The_West_Montrose_Covered_Bridge_%2850399543916%29.jpg/960px-The_West_Montrose_Covered_Bridge_%2850399543916%29.jpg",
+    "credit": "Mustang Joe · Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_West_Montrose_Covered_Bridge_(50399543916).jpg",
+    "alt": "A red timber bridge spans the Grand River on stone piers."
+  },
+  "caution": "Stay on public land away from bridge traffic.",
+  "metatake": "it-2017"
+}

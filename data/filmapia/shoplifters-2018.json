@@ -1,0 +1,43 @@
+{
+  "id": "shoplifters-2018",
+  "film": "Shoplifters",
+  "year": 2018,
+  "imdb": "tt8075192",
+  "credits": {
+    "cinematography": [
+      "Kondo Ryuto"
+    ],
+    "production": [
+      "AOI Pro."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shoplifters_(film)"
+    ]
+  },
+  "country": "Japan",
+  "city": "Tokyo",
+  "place": "Joyful Minowa shopping street",
+  "lat": 35.733722,
+  "lon": 139.78889,
+  "scene": "Croquettes for Shota",
+  "description": "Osamu turns towards Shota beside a glowing counter under the covered arcade.",
+  "analysis": "A row of lights leads past the two figures into the distance while the yellow display glows close on the right.",
+  "hint": "With the stallholder’s approval, shoot along the arcade just above counter height. Put a friend at the left of the case and keep the line of ceiling lights running away over their shoulder.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/shoplifters#the-croquettes",
+  "caution": "Avoid identifiable shoppers and leave space for customers.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Croquettes-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/shoplifters#the-croquettes",
+    "kind": "frame",
+    "credit": "Shoplifters (2018) · Filmapia",
+    "alt": "Osamu turns towards Shota beside a glowing counter under the covered arcade."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Joyful_Minowa-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/joyful-minowa",
+    "credit": "Filmapia",
+    "alt": "The pale blue canopy and receding lights of Joyful Minowa."
+  }
+}

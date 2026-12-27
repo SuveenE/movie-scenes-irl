@@ -1,0 +1,45 @@
+{
+  "id": "fast-furious-presents-hobbs-shaw-2019",
+  "film": "Fast & Furious Presents: Hobbs & Shaw",
+  "year": 2019,
+  "imdb": "tt6806448",
+  "credits": {
+    "cinematography": [
+      "Jonathan Sela"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Chris Morgan Productions",
+      "Seven Bucks Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hobbs_&_Shaw"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "Glasgow",
+  "place": "John Street arches, Glasgow City Chambers",
+  "lat": 55.861,
+  "lon": -4.2486,
+  "scene": "Through the arch",
+  "description": "A dark sports car fills the foreground below the tall central arch on John Street.",
+  "analysis": "The windscreen reflects the pale sky in the opening overhead. Parked vehicles draw two converging lines towards the arch just above the car.",
+  "hint": "From the pavement, aim along John Street so the largest arch fills the upper middle. Put a friend in a dark jacket in the foreground where the car would be and keep the smaller arches visible on either side.",
+  "ease": 4,
+  "angle": "aligned",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/fast-furious-presents-hobbs-shaw#the-chase",
+  "caution": "Remain on the pavement, leave the road clear and never try to recreate the chase.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Chase-d41d8cd98f00b204e9800998ecf8427e_nbdhW3Y.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/fast-furious-presents-hobbs-shaw#the-chase",
+    "kind": "frame",
+    "credit": "Fast & Furious Presents: Hobbs & Shaw (2019) · Filmapia",
+    "alt": "A dark sports car fills the foreground below the tall central arch on John Street."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/John_Street_Archway-_Glasgow-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/john-street-archway-glasgow",
+    "credit": "Filmapia",
+    "alt": "Three arches connect the stone buildings of Glasgow City Chambers."
+  }
+}

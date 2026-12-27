@@ -1,0 +1,47 @@
+{
+  "id": "a-star-is-born-2018",
+  "film": "A Star Is Born",
+  "year": 2018,
+  "imdb": "tt1517451",
+  "credits": {
+    "cinematography": [
+      "Matthew Libatique"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer Pictures",
+      "Live Nation Productions",
+      "Gerber Pictures",
+      "Peters Entertainment",
+      "Joint Effort"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Star_Is_Born_(2018_film)"
+    ]
+  },
+  "country": "United States",
+  "city": "Los Angeles",
+  "place": "Shrine Auditorium",
+  "lat": 34.023333,
+  "lon": -118.281667,
+  "scene": "Ally takes the microphone",
+  "description": "Ally sings in a pale blue dress with warm lights hanging behind her to the left.",
+  "analysis": "A narrow wash of light picks out Ally’s cheek. The small lights in the darkness trace the direction of her gaze.",
+  "hint": "Where photography is allowed, turn a friend in pale blue slightly to the left against distant warm lights. Crop at the chest, keeping their illuminated cheek in the right half of the picture.",
+  "ease": 2,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/a-star-is-born-2018#ill-never-love-again-song",
+  "caution": "Check event access and camera rules. Use lights in the foyer or outside if the auditorium is closed to photography.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Ill_Never_Love_Again_-_Song-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/a-star-is-born-2018#ill-never-love-again-song",
+    "kind": "frame",
+    "credit": "A Star Is Born (2018) · Filmapia",
+    "alt": "Ally sings in a pale blue dress with warm lights hanging behind her to the left."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Shrine_Auditorium-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/shrine-auditorium",
+    "credit": "Filmapia",
+    "alt": "The ornate ceiling and rows of red seats in the Shrine Auditorium."
+  }
+}

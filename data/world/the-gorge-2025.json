@@ -1,0 +1,49 @@
+{
+  "id": "the-gorge-2025",
+  "film": "The Gorge",
+  "year": 2025,
+  "imdb": "tt13654226",
+  "city": "Bowlees",
+  "country": "United Kingdom",
+  "place": "Low Force, River Tees",
+  "lat": 54.646866,
+  "lon": -2.151504,
+  "scene": "At the cascade",
+  "description": "A dark figure stands to the right of a small drop in the river surrounded by trees.",
+  "hint": "Use a riverside path with a clear view and put a companion on the path at right, keeping the cascade behind them to the left.",
+  "analysis": "The narrow stripe of white water separates the dark figure from the even darker woodland.",
+  "source": "https://www.atlasofwonders.com/2025/02/where-was-the-gorge-filmed.html",
+  "credits": {
+    "cinematography": [
+      "Dan Laustsen"
+    ],
+    "production": [
+      "Skydance Media",
+      "Crooked Highway"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Gorge_(film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirnZjLDgkn00DeuAhRsFWx3oNbTOUL3gJ-Ovz1KI9fGxCONwUjABtxAP-rxJcqntjp-4a08Y9lTzWojXB83UzB-JAE7pRaFqBm492j2-KZLrTCuJ7f0sZEsVwhnyhvAKrgE7gWQoclzXG8JzsD458STNc8FdGGohug0aoGjycVLhY8wpI/s1600/11.jpg",
+    "source": "https://www.atlasofwonders.com/2025/02/where-was-the-gorge-filmed.html",
+    "screenRatio": 2.0,
+    "alt": "A dark figure stands to the right of a small drop in the river surrounded by trees.",
+    "credit": "The Gorge (2025) · Atlas of Wonders",
+    "kind": "frame",
+    "screenPosition": "top"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Low-Force-Waterfall-Teesdale-Steven-Iceton.jpg/960px-Low-Force-Waterfall-Teesdale-Steven-Iceton.jpg",
+    "credit": "Icetons · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Low-Force-Waterfall-Teesdale-Steven-Iceton.jpg",
+    "alt": "Water pours over dark rock ledges into a wooded channel.",
+    "note": "The river photo takes in more of the falls."
+  },
+  "caution": "Stay on the marked path and off the rocks."
+}

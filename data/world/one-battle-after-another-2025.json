@@ -1,0 +1,47 @@
+{
+  "id": "one-battle-after-another-2025",
+  "film": "One Battle After Another",
+  "year": 2025,
+  "imdb": "tt30144839",
+  "city": "Sacramento",
+  "country": "United States",
+  "place": "Tower Bridge",
+  "lat": 38.580554,
+  "lon": -121.508362,
+  "scene": "The Sacramento chase",
+  "description": "A car moves through the yellow steel spans slightly to the right of center.",
+  "hint": "From the pedestrian walkway, aim along the nearest span and wait for a car to pass below a yellow crossbeam.",
+  "analysis": "The repeating crossbeams shrink toward the car and give the pursuit an obvious direction.",
+  "source": "https://www.atlasofwonders.com/2025/11/one-battle-after-another-filming-locations.html",
+  "credits": {
+    "cinematography": [
+      "Michael Bauman"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "Ghoulardi Film Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/One_Battle_After_Another"
+    ]
+  },
+  "ease": 4,
+  "angle": "different",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyNIH4OamK9efKPdg766hDZJNC8qIuxSIDwEKoCTWgJWOrb7Uj1jX_RiywLFI1DYaBIuoTIPDTGlV3yEkVkTDTlFrgPXx5JTNNnl9QoARyooU7vfs_AykEPgqBwYdqPCSyM1hW4MaLXJVi9dwQ24WGkjWjSn4PkNgcQ-taKZXnBnfhyNc/s1600/17.jpg",
+    "source": "https://www.atlasofwonders.com/2025/11/one-battle-after-another-filming-locations.html",
+    "alt": "A car moves through the yellow steel spans slightly to the right of center.",
+    "credit": "One Battle After Another (2025) · Atlas of Wonders",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Tower_Bridge_Sacramento_edit.jpg/960px-Tower_Bridge_Sacramento_edit.jpg",
+    "credit": "Michael Grindstaff of Sacramento, CA, edited by Fir0002 · Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_Sacramento_edit.jpg",
+    "alt": "The gold trusses and twin towers of Tower Bridge from the bank of the Sacramento River.",
+    "note": "The bank view shows the whole bridge and the film looks along its deck."
+  },
+  "caution": "Stay on the walkway and out of the driving lanes."
+}
