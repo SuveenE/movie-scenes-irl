@@ -1,0 +1,45 @@
+{
+  "id": "the-irishman-2019",
+  "film": "The Irishman",
+  "year": 2019,
+  "imdb": "tt1302006",
+  "credits": {
+    "cinematography": [
+      "Rodrigo Prieto"
+    ],
+    "production": [
+      "Tribeca Productions",
+      "Sikelia Productions",
+      "Winkler Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Irishman"
+    ]
+  },
+  "country": "United States",
+  "city": "New York",
+  "place": "Bronx County Courthouse",
+  "lat": 40.826111,
+  "lon": -73.924167,
+  "scene": "Hoffa testifies",
+  "description": "A crowd gathers below the chandelier in a high hall lined with square columns.",
+  "analysis": "The central light and the lines of the side galleries point to the far end, with a strip of dark heads across the bottom.",
+  "hint": "In a hall that allows pictures, face the far wall squarely with a ceiling light exactly overhead in the frame. Ask a few friends to face away in the foreground.",
+  "ease": 2,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/the-irishman#hoffa-testifying",
+  "caution": "This is a working courthouse. Get permission before taking any pictures inside or use another public hall.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Hoffa_Testifying-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/the-irishman#hoffa-testifying",
+    "kind": "frame",
+    "credit": "The Irishman (2019) · Filmapia",
+    "alt": "A crowd gathers below the chandelier in a high hall lined with square columns."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Bronx_County_Civil_Court-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/bronx-county-civil-court",
+    "credit": "Filmapia",
+    "alt": "The mural and chandelier in the courthouse lobby above a second view of its broad stone façade."
+  }
+}

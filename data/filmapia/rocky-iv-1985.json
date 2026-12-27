@@ -1,0 +1,45 @@
+{
+  "id": "rocky-iv-1985",
+  "film": "Rocky IV",
+  "year": 1985,
+  "imdb": "tt0089927",
+  "credits": {
+    "cinematography": [
+      "Bill Butler"
+    ],
+    "production": [
+      "United Artists",
+      "Chartoff-Winkler Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rocky_IV"
+    ]
+  },
+  "country": "Canada",
+  "city": "Vancouver",
+  "place": "PNE Agrodome",
+  "lat": 49.28445,
+  "lon": -123.041182,
+  "scene": "The face-off",
+  "description": "Rocky looks up at Drago under a ring of bright arena lights.",
+  "analysis": "A belt of white rope crosses behind both men at the same height, emphasizing the difference between their eyelines.",
+  "hint": "On the public approach, put two friends side by side in profile, looking at each other with their hands down. Shoot from just below shoulder height so the taller person reaches the top edge.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/rocky-iv#rocky-vs-drago-i",
+  "caution": "Check venue access. Keep the pose still and leave room around other visitors.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Rocky_vs_Drago_-_I-fa79a25b21e67c06a3f4e2d67a182529.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/rocky-iv#rocky-vs-drago-i",
+    "kind": "frame",
+    "credit": "Rocky IV (1985) · Filmapia",
+    "alt": "Rocky looks up at Drago under a ring of bright arena lights."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/PNE_Agrodome-99da7191716fe8de89527fc50b7906f0.jpg",
+    "source": "https://www.filmapia.com/scout/places/pne-agrodome",
+    "credit": "Filmapia",
+    "alt": "The low domed roof over the entrance of the PNE Agrodome.",
+    "note": "The arena exterior marks the filming site for the indoor match."
+  }
+}

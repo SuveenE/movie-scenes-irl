@@ -1,0 +1,43 @@
+{
+  "id": "kantara-2022",
+  "film": "Kantara",
+  "year": 2022,
+  "imdb": "tt15327088",
+  "credits": {
+    "cinematography": [
+      "Arvind S. Kashyap"
+    ],
+    "production": [
+      "Hombale Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kantara_(2022_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Mangaluru",
+  "place": "Pilikula Guthu Mane",
+  "lat": 12.9279,
+  "lon": 74.90468,
+  "scene": "The king returns",
+  "description": "A white horse and a procession pass in front of a wide, low tiled house.",
+  "analysis": "A tree partially hides the left end of the roof. The procession follows the long line of the verandah just above the steps.",
+  "hint": "Face the central stairs from the lower lawn where permitted. Keep part of a tree at the left and arrange friends in a loose line to the right of the top step.",
+  "ease": 3,
+  "angle": "aligned",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/kantara#the-arrival-of-peace",
+  "caution": "Check museum opening times and photography rules before arranging a group.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Arrival_of_Peace-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/kantara#the-arrival-of-peace",
+    "kind": "frame",
+    "credit": "Kantara (2022) · Filmapia",
+    "alt": "A white horse and a procession pass in front of a wide, low tiled house."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Pilikula_Guttu_Mane-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/pilikula-guttu-mane",
+    "credit": "Filmapia",
+    "alt": "The long verandah of the heritage house above a short central staircase."
+  }
+}

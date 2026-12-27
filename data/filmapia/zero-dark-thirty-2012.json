@@ -1,0 +1,44 @@
+{
+  "id": "zero-dark-thirty-2012",
+  "film": "Zero Dark Thirty",
+  "year": 2012,
+  "imdb": "tt1790885",
+  "credits": {
+    "cinematography": [
+      "Greig Fraser"
+    ],
+    "production": [
+      "Annapurna Pictures",
+      "First Light"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zero_Dark_Thirty"
+    ]
+  },
+  "country": "India",
+  "city": "Pinjore",
+  "place": "Yadavindra Gardens",
+  "lat": 30.793306,
+  "lon": 76.913292,
+  "scene": "The meeting in the gardens",
+  "description": "Figures stand on each side of a long pale water channel seen from above.",
+  "analysis": "The water divides the frame into two paths. A small group on either side makes the strong symmetry visible at a glance.",
+  "hint": "Use the upper public terrace and hold the camera level over the centerline of the fountains. Ask friends to stand on opposite paths just beyond the first crosswalk.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/zero-dark-thirty#arrest-in-islamabad",
+  "caution": "Check entry and camera rules and leave the channels and planting beds clear.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Arrest_in_Islamabad-b44e7aa4df45b6e41a1f13ca6ab18b2c.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/zero-dark-thirty#arrest-in-islamabad",
+    "kind": "frame",
+    "credit": "Zero Dark Thirty (2012) · Filmapia",
+    "alt": "Figures stand on each side of a long pale water channel seen from above."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/PinjoreYadavindra_Gardens-1202a8abe0081caa4b583fd36301ff50.jpg",
+    "source": "https://www.filmapia.com/scout/places/pinjoreyadavindra-gardens",
+    "credit": "Filmapia",
+    "alt": "A straight fountain channel and paired rows of trees run down the terraced gardens."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "jumanji-the-next-level-2019",
+  "film": "Jumanji: The Next Level",
+  "year": 2019,
+  "imdb": "tt7975244",
+  "credits": {
+    "cinematography": [
+      "Gyula Pados"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Matt Tolmach Productions",
+      "Seven Bucks Productions",
+      "Radar Pictures",
+      "The Detective Agency"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level"
+    ]
+  },
+  "country": "United States",
+  "city": "Glamis",
+  "place": "Imperial Sand Dunes",
+  "lat": 32.97321,
+  "lon": -115.17314,
+  "scene": "Stranded in the dunes",
+  "description": "Bravestone leads the group across open sand with a bare dune behind them.",
+  "analysis": "The low sand ridge sits behind the group’s shoulders and lets the tallest figure stand clear against the sky.",
+  "hint": "From a safe pedestrian area, line up three friends with the tallest one a pace closer to the camera. Shoot from waist height to put the crest of a dune just below their shoulders.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/jumanji-the-next-level#the-dunes",
+  "caution": "Check access and heat conditions. Stay out of vehicle tracks and active riding areas.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Dunes-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/jumanji-the-next-level#the-dunes",
+    "kind": "frame",
+    "credit": "Jumanji: The Next Level (2019) · Filmapia",
+    "alt": "Bravestone leads the group across open sand with a bare dune behind them."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Glemis_Sand_Dunes-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/glemis-sand-dunes",
+    "credit": "Filmapia",
+    "alt": "Wind-sculpted ridges at the Imperial Sand Dunes."
+  }
+}

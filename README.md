@@ -101,7 +101,7 @@ The *Tears of Steel* frame at 00:00:40 is bundled under CC BY 3.0. The other 2,0
 
 ### Help find a missing frame
 
-Across the guides and [Missing frames](http://localhost:4173/#index?missing=1), Explore covers 2,589 distinct titles. **2,000 have guides.** The other 589 are research requests. Start with the [remaining live-action chart titles](http://localhost:4173/#index?missing=1&imdb=250) or search for a film. Open its gallery or comparison page, identify the shot and choose **Suggest a frame** to share links on GitHub. Verify any suggested place before planning a visit.
+Across the guides and [Missing frames](http://localhost:4173/#index?missing=1), Explore covers 2,584 distinct titles. **2,000 have guides.** The other 584 are research requests. Start with the [remaining live-action chart titles](http://localhost:4173/#index?missing=1&imdb=250) or search for a film. Open its gallery or comparison page, identify the shot and choose **Suggest a frame** to share links on GitHub. Verify any suggested place before planning a visit.
 
 ### Finding films from the IMDb Top 250
 
@@ -113,7 +113,7 @@ Try the [steps in Parasite](data/extstreet/parasite-2019.json), [the ferry in Ja
 
 Movie Scenes IRL is free and ad-free. The globe shows a single selected film reference at up to 360 pixels wide alongside the location. The guide shows it at up to 720 pixels wide. The index and saved list show location photos or a map when a publisher combines both images in a single file. The live camera can reuse this reference where the guide permits it. The browser may receive a larger file from its publisher. The app offers no standalone film download.
 
-Run `npm run rights` to review the two images in each guide separately. Of 2,013 guides, one frame has a recorded license and 2,012 require an individual assessment for the intended use. Of the location photos, 1,428 have links to terms or public domain designations and 585 need further review. See [how to interpret the report](COPYRIGHT.md#audit-a-release).
+Run `npm run rights` to review the two images in each guide separately. Of 2,013 guides, one frame has a recorded license and 2,012 require an individual assessment for the intended use. Of the location photos, 1,417 have links to terms or public domain designations and 596 need further review. See [how to interpret the report](COPYRIGHT.md#audit-a-release).
 
 [Report a rights concern](https://github.com/SuveenE/movie-scenes-irl/issues/new?template=copyright.yml) or use the link on the globe or in a guide to include the scene ID. GitHub issues are public. Leave out personal information. The [policy](COPYRIGHT.md) explains removal requests and provides an alternative for viewers without access.
 

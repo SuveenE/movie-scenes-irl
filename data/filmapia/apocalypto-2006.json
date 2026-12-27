@@ -1,0 +1,44 @@
+{
+  "id": "apocalypto-2006",
+  "film": "Apocalypto",
+  "year": 2006,
+  "imdb": "tt0472043",
+  "credits": {
+    "cinematography": [
+      "Dean Semler"
+    ],
+    "production": [
+      "Touchstone Pictures",
+      "Icon Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Apocalypto"
+    ]
+  },
+  "country": "Mexico",
+  "city": "San Andrés Tuxtla",
+  "place": "Salto de Eyipantla",
+  "lat": 18.384944,
+  "lon": -95.207797,
+  "scene": "Jaguar Paw turns",
+  "description": "Jaguar Paw spreads both arms in front of a vast curtain of water.",
+  "analysis": "The tiny dark figure with arms apart gives the falls their scale. Almost the entire top edge is white water.",
+  "hint": "Use an open visitor overlook with a dry, level surface. Frame wide, put a friend in the lower right facing the falls with both arms out and expose for the bright cascade.",
+  "ease": 3,
+  "angle": "aligned",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/apocalypto#jaguar-paw-asserts-himself",
+  "caution": "Stay on marked paths and behind barriers. Never climb onto the wet rocks or enter the water.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Jaguar_Paw_asserts_himself-bd182f28bec0f4369383eef4b71720d2.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/apocalypto#jaguar-paw-asserts-himself",
+    "kind": "frame",
+    "credit": "Apocalypto (2006) · Filmapia",
+    "alt": "Jaguar Paw spreads both arms in front of a vast curtain of water."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/user_on_scene_location/Jaguar_Paw_asserts_himself-64add0f199f5e603cc8336c0f8bdfb91.jpg",
+    "source": "https://www.filmapia.com/scout/places/salto-de-eyipantla",
+    "credit": "Filmapia",
+    "alt": "A visitor holds both arms out before the broad white waterfall."
+  }
+}

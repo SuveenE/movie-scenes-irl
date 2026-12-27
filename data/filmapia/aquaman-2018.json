@@ -1,0 +1,45 @@
+{
+  "id": "aquaman-2018",
+  "film": "Aquaman",
+  "year": 2018,
+  "imdb": "tt1477834",
+  "credits": {
+    "cinematography": [
+      "Don Burgess"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "DC Films",
+      "The Safran Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aquaman_(film)"
+    ]
+  },
+  "country": "Australia",
+  "city": "Gold Coast",
+  "place": "Currumbin Beach",
+  "lat": -28.1306,
+  "lon": 153.4886,
+  "scene": "Back on the beach",
+  "description": "Mera reaches for Arthur as white surf fills the lower half of the shot.",
+  "analysis": "Against the muted sea, Mera’s red hair separates the two figures even when their hands meet in the middle.",
+  "hint": "Stage both people well up on dry sand. From inland, use a little zoom to bring a line of white water up behind them and put the person in red to the left.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/aquaman#rescue-scene",
+  "caution": "Stay well back from the surf and follow beach signs. Do not enter the water for this shot.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Rescue_Scene-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/aquaman#rescue-scene",
+    "kind": "frame",
+    "credit": "Aquaman (2018) · Filmapia",
+    "alt": "Mera reaches for Arthur as white surf fills the lower half of the shot."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Currumbin_Beach-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/currumbin-beach",
+    "credit": "Filmapia",
+    "alt": "A sweeping strip of pale sand beside the blue water at Currumbin Beach."
+  }
+}
