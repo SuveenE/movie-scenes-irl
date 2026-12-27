@@ -34,12 +34,14 @@
     "source": "https://www.filmapia.com/where-is-it-shot/films/the-irishman#hoffa-testifying",
     "kind": "frame",
     "credit": "The Irishman (2019) · Filmapia",
-    "alt": "A crowd gathers below the chandelier in a high hall lined with square columns."
+    "alt": "A crowd gathers below the chandelier in a high hall lined with square columns.",
+    "screenRatio": 2.67,
+    "screenPosition": "top"
   },
   "placeView": {
     "url": "https://www.filmapia.com/media/images/property/Bronx_County_Civil_Court-d41d8cd98f00b204e9800998ecf8427e.jpg",
     "source": "https://www.filmapia.com/scout/places/bronx-county-civil-court",
     "credit": "Filmapia",
-    "alt": "The mural and chandelier in the courthouse lobby above a second view of its broad stone façade."
+    "alt": "A chandelier hangs above a mural framed by square marble columns in the courthouse lobby."
   }
 }
