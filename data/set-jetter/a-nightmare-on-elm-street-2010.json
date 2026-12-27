@@ -1,0 +1,48 @@
+{
+  "id": "a-nightmare-on-elm-street-2010",
+  "film": "A Nightmare on Elm Street",
+  "year": 2010,
+  "imdb": "tt1179056",
+  "credits": {
+    "cinematography": [
+      "Jeff Cutter"
+    ],
+    "production": [
+      "New Line Cinema",
+      "Platinum Dunes"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_(2010_film)"
+    ]
+  },
+  "place": "Gas station, 5147 West Roosevelt Road",
+  "city": "Cicero",
+  "country": "United States",
+  "lat": 41.865707,
+  "lon": -87.753604,
+  "scene": "The gas station at night",
+  "description": "A car passes the glowing stack of roadside signs near a dark forecourt.",
+  "analysis": "The bright rectangles of the price sign let us follow the dark vehicle as it cuts across the foreground.",
+  "hint": "From a public sidewalk across from the station, set the sign in the right third. At dusk expose for the lettering and keep the canopy in the left corner.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/anightmareonelmstreet2010",
+  "caution": "Keep well clear of pumps, entrances and traffic.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1448766564992-TADV2Y7S0OETM95VAD26/Nightmare+2010+comparison+34.jpg",
+    "source": "https://www.set-jetter.com/ontheset/anightmareonelmstreet2010",
+    "screenRatio": 2.4085,
+    "kind": "frame",
+    "alt": "A car passes the glowing stack of roadside signs near a dark forecourt.",
+    "credit": "A Nightmare on Elm Street (2010) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1448766564992-TADV2Y7S0OETM95VAD26/Nightmare+2010+comparison+34.jpg",
+    "source": "https://www.set-jetter.com/ontheset/anightmareonelmstreet2010",
+    "screenRatio": 2.4085,
+    "alt": "Fuel prices and a car wash sign beside Roosevelt Road.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

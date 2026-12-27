@@ -1,0 +1,46 @@
+{
+  "id": "about-schmidt-2002",
+  "film": "About Schmidt",
+  "year": 2002,
+  "imdb": "tt0257360",
+  "credits": {
+    "cinematography": [
+      "James Glennon"
+    ],
+    "production": [
+      "New Line Cinema"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/About_Schmidt"
+    ]
+  },
+  "place": "Johnny’s Cafe, South 27th Street",
+  "city": "Omaha",
+  "country": "United States",
+  "lat": 41.211992,
+  "lon": -95.951495,
+  "scene": "The retirement dinner",
+  "description": "Red lettering glows beside the sharply sloping canopy at night.",
+  "analysis": "The red script floats above the dark building like an invitation, giving the entrance more warmth than the street around it.",
+  "hint": "From the public frontage at dusk, put the sign near the left edge and let the roofline run diagonally into the top right corner.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/aboutschmidt",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1670900575882-1A50HXCNU670SSQKE1T4/About+Schmidt+%28188%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/aboutschmidt",
+    "screenRatio": 1.7917,
+    "kind": "frame",
+    "alt": "Red lettering glows beside the sharply sloping canopy at night.",
+    "credit": "About Schmidt (2002) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1670900575882-1A50HXCNU670SSQKE1T4/About+Schmidt+%28188%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/aboutschmidt",
+    "screenRatio": 1.7917,
+    "alt": "The café name above brickwork and a deep covered entrance.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "carrie-1976",
+  "film": "Carrie",
+  "year": 1976,
+  "imdb": "tt0074285",
+  "credits": {
+    "cinematography": [
+      "Mario Tosi"
+    ],
+    "production": [
+      "Red Bank Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carrie_(1976_film)"
+    ]
+  },
+  "place": "Main Street storefronts near 910 East Main",
+  "city": "Santa Paula",
+  "country": "United States",
+  "lat": 34.353295,
+  "lon": -119.061841,
+  "scene": "The tuxedo shop",
+  "description": "The boys pass dark shop windows beside a pale vertical pier.",
+  "analysis": "The shopfronts divide the walkers into separate panes, making a casual stroll read almost like a sequence of portraits.",
+  "hint": "Look obliquely down the public sidewalk. Keep the nearest pier toward the right and have a pair of friends walk past the windows in the middle distance.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/carrie1976",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1465784849703-R4MMH1PYSEP2LUQQAM6Q/carrie+store+10.jpg",
+    "source": "https://www.set-jetter.com/ontheset/carrie1976",
+    "screenRatio": 1.6953,
+    "kind": "frame",
+    "alt": "The boys pass dark shop windows beside a pale vertical pier.",
+    "credit": "Carrie (1976) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1465784849703-R4MMH1PYSEP2LUQQAM6Q/carrie+store+10.jpg",
+    "source": "https://www.set-jetter.com/ontheset/carrie1976",
+    "screenRatio": 1.6953,
+    "alt": "Display windows and a narrow recessed entrance off Main Street.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

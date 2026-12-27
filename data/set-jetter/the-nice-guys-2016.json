@@ -1,0 +1,49 @@
+{
+  "id": "the-nice-guys-2016",
+  "film": "The Nice Guys",
+  "year": 2016,
+  "imdb": "tt3799694",
+  "credits": {
+    "cinematography": [
+      "Philippe Rousselot"
+    ],
+    "production": [
+      "RatPac-Dune Entertainment",
+      "Silver Pictures",
+      "Waypoint Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Nice_Guys"
+    ]
+  },
+  "place": "City Hall, southwest side",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.0536,
+  "lon": -118.243,
+  "scene": "The gathering at City Hall",
+  "description": "A crowd covers the lawn below the stone doorway and high windows.",
+  "analysis": "The orderly rows of windows make the jumble of bodies on the lawn feel especially unruly.",
+  "hint": "Walk around to the southwest side of City Hall. From a public path, center the doorway and reserve the lower half for seated friends.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/theniceguys",
+  "caution": "Stay on open paths and keep the doorway clear.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1478453965513-VFNPAQGS441SDP5WEIL2/NiceGuys+comparison+57.jpg",
+    "source": "https://www.set-jetter.com/ontheset/theniceguys",
+    "screenRatio": 2.3952,
+    "kind": "frame",
+    "alt": "A crowd covers the lawn below the stone doorway and high windows.",
+    "credit": "The Nice Guys (2016) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1478453965513-VFNPAQGS441SDP5WEIL2/NiceGuys+comparison+57.jpg",
+    "source": "https://www.set-jetter.com/ontheset/theniceguys",
+    "screenRatio": 2.3952,
+    "alt": "A recessed doorway with steps, handrails and patterned windows.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

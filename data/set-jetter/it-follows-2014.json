@@ -1,0 +1,48 @@
+{
+  "id": "it-follows-2014",
+  "film": "It Follows",
+  "year": 2014,
+  "imdb": "tt3235888",
+  "credits": {
+    "cinematography": [
+      "Mike Gioulakis"
+    ],
+    "production": [
+      "Northern Lights Films",
+      "Animal Kingdom",
+      "Two Flints"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/It_Follows"
+    ]
+  },
+  "place": "Redford Theatre, Lahser Road",
+  "city": "Detroit",
+  "country": "United States",
+  "lat": 42.41722,
+  "lon": -83.2575,
+  "scene": "Walking past the marquee",
+  "description": "A couple walks toward us with the yellow cinema marquee across the street.",
+  "analysis": "The bright horizontal sign ties the two figures together while the street opens into the distance beside them.",
+  "hint": "From the opposite sidewalk, put the marquee just above center. Have two friends walk shoulder to shoulder toward you with the taller one on the right.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/itfollows",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1615697478841-9LIU31K5JX2UBKVDMUVC/It+Follows+%2837%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/itfollows",
+    "screenRatio": 2.406,
+    "kind": "frame",
+    "alt": "A couple walks toward us with the yellow cinema marquee across the street.",
+    "credit": "It Follows (2014) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1615697478841-9LIU31K5JX2UBKVDMUVC/It+Follows+%2837%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/itfollows",
+    "screenRatio": 2.406,
+    "alt": "Theater canopy seen diagonally across Lahser Road.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

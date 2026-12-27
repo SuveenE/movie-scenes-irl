@@ -1,0 +1,50 @@
+{
+  "id": "halloween-2018",
+  "film": "Halloween",
+  "year": 2018,
+  "imdb": "tt1502407",
+  "credits": {
+    "cinematography": [
+      "Michael Simmonds"
+    ],
+    "production": [
+      "Miramax",
+      "Blumhouse Productions",
+      "Trancas International Films",
+      "Rough House Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halloween_(2018_film)"
+    ]
+  },
+  "place": "Lancaster Street at Monitor Street",
+  "city": "North Charleston",
+  "country": "United States",
+  "lat": 32.88661,
+  "lon": -79.99094,
+  "scene": "Under the streetlights",
+  "description": "A lone figure faces distant lights on a tree-lined street.",
+  "analysis": "The blue light beyond the shoulders leaves the figure almost completely black, concealing any expression.",
+  "hint": "From the public sidewalk near Monitor Street, aim under the tree canopy at dusk. Put a friend in dark clothing close to you with their back to the camera.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/halloween-michaelhit",
+  "caution": "Stay on the sidewalk and keep neighboring homes out of the shot.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1666079162128-A63J7U2DDMES3K3E0N1X/Michael+Hit+%284%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/halloween-michaelhit",
+    "screenRatio": 2.4,
+    "kind": "frame",
+    "alt": "A lone figure faces distant lights on a tree-lined street.",
+    "credit": "Halloween (2018) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1666079162128-A63J7U2DDMES3K3E0N1X/Michael+Hit+%284%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/halloween-michaelhit",
+    "screenRatio": 2.4,
+    "alt": "A concrete sidewalk running alongside an open stretch of lawn.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

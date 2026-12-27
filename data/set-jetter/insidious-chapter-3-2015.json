@@ -1,0 +1,49 @@
+{
+  "id": "insidious-chapter-3-2015",
+  "film": "Insidious: Chapter 3",
+  "year": 2015,
+  "imdb": "tt3195644",
+  "credits": {
+    "cinematography": [
+      "Brian Pearson"
+    ],
+    "production": [
+      "Blumhouse Productions",
+      "Entertainment One",
+      "Stage 6 Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Insidious:_Chapter_3"
+    ]
+  },
+  "place": "Broadway near 929 South Broadway",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.041936,
+  "lon": -118.256517,
+  "scene": "Quinn approaches the theater",
+  "description": "A figure on the far sidewalk stands out against a wall beside parked cars.",
+  "analysis": "The small figure sits between two bands of traffic and architecture, emphasizing how exposed she is on the broad street.",
+  "hint": "Look across Broadway from the opposite sidewalk. Set the pale wall on the right and frame a friend waiting beside the storefront, with space below for passing cars.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/insidious3",
+  "caution": "Keep both people on the sidewalk for the entire shot.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1591336775247-CX1IXQIFFWKTYDPNGVLL/Insidious3+021.jpg",
+    "source": "https://www.set-jetter.com/ontheset/insidious3",
+    "screenRatio": 2.0,
+    "kind": "frame",
+    "alt": "A figure on the far sidewalk stands out against a wall beside parked cars.",
+    "credit": "Insidious: Chapter 3 (2015) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1591336775247-CX1IXQIFFWKTYDPNGVLL/Insidious3+021.jpg",
+    "source": "https://www.set-jetter.com/ontheset/insidious3",
+    "screenRatio": 2.0,
+    "alt": "Broadway storefronts beneath a parking sign and a pale wall.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

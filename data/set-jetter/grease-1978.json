@@ -1,0 +1,48 @@
+{
+  "id": "grease-1978",
+  "film": "Grease",
+  "year": 1978,
+  "imdb": "tt0077631",
+  "credits": {
+    "cinematography": [
+      "Bill Butler"
+    ],
+    "production": [
+      "Allan Carr Enterprises",
+      "Stigwood Group"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grease_(film)"
+    ]
+  },
+  "place": "Leo Carrillo State Beach",
+  "city": "Malibu",
+  "country": "United States",
+  "lat": 34.04444,
+  "lon": -118.93389,
+  "scene": "Sandy and Danny on the beach",
+  "description": "Sandy faces Danny in front of sunlit rocks, with his shoulder closest to us.",
+  "analysis": "The light stone gives both profiles a clean outline while the near shoulder closes off the right side.",
+  "hint": "Stay on dry sand and put the gap between the rocks just left of center. Frame two friends chest-up facing each other, the nearer one on the right with their back partly turned.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/grease",
+  "caution": "Check tides and beach access. Keep away from breaking waves and cliff edges.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1592330313185-R7IT4WQ5UTYVESIVRXTA/Grease+001.jpg",
+    "source": "https://www.set-jetter.com/ontheset/grease",
+    "screenRatio": 2.417,
+    "kind": "frame",
+    "alt": "Sandy faces Danny in front of sunlit rocks, with his shoulder closest to us.",
+    "credit": "Grease (1978) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1592330313185-R7IT4WQ5UTYVESIVRXTA/Grease+001.jpg",
+    "source": "https://www.set-jetter.com/ontheset/grease",
+    "screenRatio": 2.417,
+    "alt": "A pale rock outcrop and a gap below the sky.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

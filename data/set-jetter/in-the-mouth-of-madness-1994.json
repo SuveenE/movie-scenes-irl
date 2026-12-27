@@ -1,0 +1,48 @@
+{
+  "id": "in-the-mouth-of-madness-1994",
+  "film": "In the Mouth of Madness",
+  "year": 1994,
+  "imdb": "tt0113409",
+  "credits": {
+    "cinematography": [
+      "Gary B. Kibbe"
+    ],
+    "production": [
+      "New Line Cinema"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1214972",
+      "https://en.wikipedia.org/wiki/In_the_Mouth_of_Madness"
+    ]
+  },
+  "place": "West Montrose Covered Bridge",
+  "city": "Woolwich",
+  "country": "Canada",
+  "lat": 43.5855,
+  "lon": -80.4814,
+  "scene": "Under the covered bridge",
+  "description": "The dark timber ribs meet overhead as the road to Hobb’s End passes through the bridge.",
+  "analysis": "The nested triangles compress the view into a narrow tunnel, taking away any glimpse of the landscape outside.",
+  "hint": "From a safe public viewpoint at the approach, zoom into the bridge roof. Keep the ridge down the center and let the diagonal beams meet in repeated peaks.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/inthemouthofmadness",
+  "caution": "Remain off the roadway. Skip the angle if the approach is closed or a clear pedestrian view is unavailable.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1448832467736-HP0EJ31PGLVLKSILH2GG/comparison+51.jpg",
+    "source": "https://www.set-jetter.com/ontheset/inthemouthofmadness",
+    "screenRatio": 2.3943,
+    "kind": "frame",
+    "alt": "The dark timber ribs meet overhead as the road to Hobb’s End passes through the bridge.",
+    "credit": "In the Mouth of Madness (1994) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1448832467736-HP0EJ31PGLVLKSILH2GG/comparison+51.jpg",
+    "source": "https://www.set-jetter.com/ontheset/inthemouthofmadness",
+    "screenRatio": 2.3943,
+    "alt": "Warm wooden rafters meeting at the roof ridge.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

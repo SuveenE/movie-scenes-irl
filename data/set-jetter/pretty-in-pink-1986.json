@@ -1,0 +1,48 @@
+{
+  "id": "pretty-in-pink-1986",
+  "film": "Pretty in Pink",
+  "year": 1986,
+  "imdb": "tt0091790",
+  "credits": {
+    "cinematography": [
+      "Tak Fujimoto"
+    ],
+    "production": [
+      "Paramount Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q777564",
+      "https://en.wikipedia.org/wiki/Pretty_in_Pink"
+    ]
+  },
+  "place": "Third Street Promenade at 1460",
+  "city": "Santa Monica",
+  "country": "United States",
+  "lat": 34.014817,
+  "lon": -118.495175,
+  "scene": "The record shop",
+  "description": "A crowd crosses in front of Trax Records on a corner beneath an upper floor of windows.",
+  "analysis": "The angled shopfront joins two streams of foot traffic, making the store feel like a meeting point.",
+  "hint": "Stand back on the pavement across from the corner and center the shop entrance. Leave the bottom third free for friends walking across the foreground on the sidewalk.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/prettyinpink",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1614526925989-JO4OLP7YM4A1GKMSX3OC/Pretty+In+Pink+%2814%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/prettyinpink",
+    "screenRatio": 1.7645,
+    "kind": "frame",
+    "alt": "A crowd crosses in front of Trax Records on a corner beneath an upper floor of windows.",
+    "credit": "Pretty in Pink (1986) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1614526925989-JO4OLP7YM4A1GKMSX3OC/Pretty+In+Pink+%2814%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/prettyinpink",
+    "screenRatio": 1.7645,
+    "alt": "A brick corner storefront beside the crossing on the promenade.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The Trax sign and record store are gone."
+  }
+}

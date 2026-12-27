@@ -1,0 +1,49 @@
+{
+  "id": "scream-vi-2023",
+  "film": "Scream VI",
+  "year": 2023,
+  "imdb": "tt17663992",
+  "credits": {
+    "cinematography": [
+      "Brett Jutkiewicz"
+    ],
+    "production": [
+      "Spyglass Media Group",
+      "Project X Entertainment",
+      "Radio Silence Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scream_VI"
+    ]
+  },
+  "place": "Bar at 368 rue Notre-Dame Ouest",
+  "city": "Montréal",
+  "country": "Canada",
+  "lat": 45.502028,
+  "lon": -73.558823,
+  "scene": "Outside the bar",
+  "description": "A woman dressed in yellow stands on the phone beside the bar’s glowing doorway.",
+  "analysis": "The lone patch of yellow against the red windows separates the caller from the activity inside.",
+  "hint": "Use the opposite sidewalk to frame the full width of the windows at dusk. Place a friend in a bright coat just left of the doorway with a phone to their ear.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/scream6",
+  "caution": "Work from public sidewalks and keep the entrance clear.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1679030527677-HYH3FTSDHWQNWATNA1GB/Scream+VI+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/scream6",
+    "screenRatio": 2.3022,
+    "kind": "frame",
+    "alt": "A woman dressed in yellow stands on the phone beside the bar’s glowing doorway.",
+    "credit": "Scream VI (2023) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1679030527677-HYH3FTSDHWQNWATNA1GB/Scream+VI+%281%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/scream6",
+    "screenRatio": 2.3022,
+    "alt": "A recessed doorway to the right of the bar windows.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

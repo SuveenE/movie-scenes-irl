@@ -1,0 +1,48 @@
+{
+  "id": "fast-times-at-ridgemont-high-1982",
+  "film": "Fast Times at Ridgemont High",
+  "year": 1982,
+  "imdb": "tt0083929",
+  "credits": {
+    "cinematography": [
+      "Matthew F. Leonetti"
+    ],
+    "production": [
+      "Refugee Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fast_Times_at_Ridgemont_High"
+    ]
+  },
+  "place": "Former bowling alley, 1731 West Manchester Avenue",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 33.960028,
+  "lon": -118.307517,
+  "scene": "The drop-off",
+  "description": "A figure waits by the glass doors under the canopy of the bowling alley.",
+  "analysis": "The canopy and deep doorway place the waiting figure in shadow against the bright outer wall.",
+  "hint": "From the public sidewalk, fit the doorway into the middle third and angle slightly toward the wall on the right. Pose a friend just beside the entrance, facing it.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/fasttimes",
+  "caution": "Use a public exterior view and keep entrances clear.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1597378250607-7P9T3QB6JZXC42TAJXW7/Fast+Times+At+Ridgemont+High+%2813%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/fasttimes",
+    "screenRatio": 1.84,
+    "kind": "frame",
+    "alt": "A figure waits by the glass doors under the canopy of the bowling alley.",
+    "credit": "Fast Times at Ridgemont High (1982) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1597378250607-7P9T3QB6JZXC42TAJXW7/Fast+Times+At+Ridgemont+High+%2813%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/fasttimes",
+    "screenRatio": 1.84,
+    "alt": "A pair of red doors recessed into a brightly painted facade.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The doors and frontage have been remodeled since filming."
+  }
+}

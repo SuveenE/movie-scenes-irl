@@ -1,0 +1,48 @@
+{
+  "id": "sixteen-candles-1984",
+  "film": "Sixteen Candles",
+  "year": 1984,
+  "imdb": "tt0088128",
+  "credits": {
+    "cinematography": [
+      "Bobby Byrne"
+    ],
+    "production": [
+      "Universal Pictures",
+      "Channel Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sixteen_Candles"
+    ]
+  },
+  "place": "Church at 263 Park Avenue",
+  "city": "Glencoe",
+  "country": "United States",
+  "lat": 42.135659,
+  "lon": -87.756565,
+  "scene": "The wedding aisle",
+  "description": "The bride in pink stands near the front of the church with a second figure approaching along the aisle.",
+  "analysis": "The diagonal row of pews draws the eye toward the pink dress, making the slight turn of the bride’s body especially visible.",
+  "hint": "With permission, face toward the front of the empty church from one side of the aisle. Keep the pew ends at lower left and pose two friends at different distances on the right.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/sixteencandles",
+  "caution": "Arrange access and respect worship and private events.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1588554178704-UCA1OMUIA46WATPW0E9E/Sixteen+016.jpg",
+    "source": "https://www.set-jetter.com/ontheset/sixteencandles",
+    "screenRatio": 1.928,
+    "kind": "frame",
+    "alt": "The bride in pink stands near the front of the church with a second figure approaching along the aisle.",
+    "credit": "Sixteen Candles (1984) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1588554178704-UCA1OMUIA46WATPW0E9E/Sixteen+016.jpg",
+    "source": "https://www.set-jetter.com/ontheset/sixteencandles",
+    "screenRatio": 1.928,
+    "alt": "Dark pews to the left of the aisle and an open area at the front.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

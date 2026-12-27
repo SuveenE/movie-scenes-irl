@@ -1,0 +1,47 @@
+{
+  "id": "halloween-ii-1981",
+  "film": "Halloween II",
+  "year": 1981,
+  "imdb": "tt0082495",
+  "credits": {
+    "cinematography": [
+      "Dean Cundey"
+    ],
+    "production": [
+      "Dino De Laurentiis Corporation"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halloween_II_(1981_film)"
+    ]
+  },
+  "place": "Kersting Court",
+  "city": "Sierra Madre",
+  "country": "United States",
+  "lat": 34.162411,
+  "lon": -118.05275,
+  "scene": "The evening drop-off",
+  "description": "A woman stands beside a car near the quiet storefronts after dark.",
+  "analysis": "The bright roof of the car crosses the dark frame and separates the two figures against the dim shops.",
+  "hint": "From the public walkway at dusk, keep the pale storefront to the right. Put a friend on the left near a safely parked car with their back to you.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/halloweenii",
+  "caution": "Use your own legally parked vehicle or omit it. Keep the pose on the sidewalk.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1667109677451-XL50S3DOUZQ4OHKSLOK6/Halloween+II+%2892%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/halloweenii",
+    "screenRatio": 2.3834,
+    "kind": "frame",
+    "alt": "A woman stands beside a car near the quiet storefronts after dark.",
+    "credit": "Halloween II (1981) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1667109677451-XL50S3DOUZQ4OHKSLOK6/Halloween+II+%2892%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/halloweenii",
+    "screenRatio": 2.3834,
+    "alt": "A tree-lined shopping court and low storefronts beside parked cars.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

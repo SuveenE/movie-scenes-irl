@@ -1,0 +1,49 @@
+{
+  "id": "yes-man-2008",
+  "film": "Yes Man",
+  "year": 2008,
+  "imdb": "tt1068680",
+  "credits": {
+    "cinematography": [
+      "Robert D. Yeoman"
+    ],
+    "production": [
+      "Warner Bros. Pictures",
+      "Village Roadshow Pictures",
+      "The Zanuck Company",
+      "Heyday Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yes_Man_(film)"
+    ]
+  },
+  "place": "Telephone Museum, M Street",
+  "city": "Lincoln",
+  "country": "United States",
+  "lat": 40.81123,
+  "lon": -96.691622,
+  "scene": "The telephone museum",
+  "description": "A narrow dark doorway divides two sets of windows under the museum sign.",
+  "analysis": "The dark doorway and isolated pole give the blank facade two small offbeat accents.",
+  "hint": "Stand across M Street and keep the sign level. Center the door, preserving the sliver of street visible around the left corner.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/yesman",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1639707390620-L4LVQYQOS6Q4VKOLF0K7/Yes+Man+%283%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/yesman",
+    "screenRatio": 2.406,
+    "kind": "frame",
+    "alt": "A narrow dark doorway divides two sets of windows under the museum sign.",
+    "credit": "Yes Man (2008) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1639707390620-L4LVQYQOS6Q4VKOLF0K7/Yes+Man+%283%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/yesman",
+    "screenRatio": 2.406,
+    "alt": "Pale museum facade with a dark door and circular emblem.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

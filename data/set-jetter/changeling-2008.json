@@ -1,0 +1,49 @@
+{
+  "id": "changeling-2008",
+  "film": "Changeling",
+  "year": 2008,
+  "imdb": "tt0824747",
+  "credits": {
+    "cinematography": [
+      "Tom Stern"
+    ],
+    "production": [
+      "Imagine Entertainment",
+      "Malpaso Productions",
+      "Relativity Media"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Changeling_(film)"
+    ]
+  },
+  "place": "Santa Fe Depot, West 3rd Street",
+  "city": "San Bernardino",
+  "country": "United States",
+  "lat": 34.103883,
+  "lon": -117.309575,
+  "scene": "Outside the station",
+  "description": "Period cars crowd the pavement below the depot’s triple windows.",
+  "analysis": "The repeated arches join the low line of vintage cars to the high central block and make the station feel busy.",
+  "hint": "Stand back in the public forecourt and aim toward the main entrance from an angle. Keep the canopy just left of center and leave the right wing receding.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/changeling",
+  "caution": "Use the pedestrian forecourt and stay clear of vehicle lanes.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1638156455551-XRXLS9SQ6PG8UORJ0G0Q/Changeling+%2816%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/changeling",
+    "screenRatio": 2.4163,
+    "kind": "frame",
+    "alt": "Period cars crowd the pavement below the depot’s triple windows.",
+    "credit": "Changeling (2008) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1638156455551-XRXLS9SQ6PG8UORJ0G0Q/Changeling+%2816%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/changeling",
+    "screenRatio": 2.4163,
+    "alt": "The station canopy beneath three arched windows and a tall gable.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

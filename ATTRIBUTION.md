@@ -47,7 +47,7 @@ A license for a location image or record does not license the movie. Film images
 
 The location caption links to the photographer’s record and any recorded terms. Images may be resized or cropped to fit a preview. Follow the linked source for the original title, credit and modification history. The [audit](COPYRIGHT.md#audit-a-release) counts appearances in guides, so a shared view may appear more than once.
 
-Of 126 photographs without linked terms in the current catalog, 22 show a CC BY credit on MovieMaps without a license version. For the remaining 104 the catalog has a source and credit but no recorded reuse license. Confirm the grant, replace the photo or withhold it before a public release. Check the scope of the site-wide notice on the 455 Movieloci and LieuxTournage location photos separately from ownership of each film frame.
+Of 232 photographs without linked terms in the current catalog, 22 show a CC BY credit on MovieMaps without a license version. For the remaining 210 the catalog has a source and credit but no recorded reuse license. Confirm the grant, replace the photo or withhold it before a public release. Check the scope of the site-wide notice on the 455 Movieloci and LieuxTournage location photos separately from ownership of each film frame.
 
 ## Typography
 

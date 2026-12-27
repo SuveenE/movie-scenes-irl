@@ -1,0 +1,48 @@
+{
+  "id": "you-dont-mess-with-the-zohan-2008",
+  "film": "You Don't Mess with the Zohan",
+  "year": 2008,
+  "imdb": "tt0960144",
+  "credits": {
+    "cinematography": [
+      "Michael Barrett"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Relativity Media",
+      "Happy Madison Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/You_Don't_Mess_with_the_Zohan"
+    ]
+  },
+  "place": "Palace Theatre, South Broadway",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.046156,
+  "lon": -118.252402,
+  "scene": "A show at the Palace",
+  "description": "The Palace name glows over a marquee advertising a hacky sack event.",
+  "analysis": "The elaborate curves of the theater name lend the absurdly ordinary event below it a grand opening.",
+  "hint": "From the far sidewalk, zoom until the script nearly spans the image. Keep a narrow band of the marquee lettering underneath.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/zohan",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1591471932861-MLZT0RFSPS29BG1X8SCU/Zohan+018.jpg",
+    "source": "https://www.set-jetter.com/ontheset/zohan",
+    "screenRatio": 2.0,
+    "kind": "frame",
+    "alt": "The Palace name glows over a marquee advertising a hacky sack event.",
+    "credit": "You Don't Mess with the Zohan (2008) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1591471932861-MLZT0RFSPS29BG1X8SCU/Zohan+018.jpg",
+    "source": "https://www.set-jetter.com/ontheset/zohan",
+    "screenRatio": 2.0,
+    "alt": "Red ornament and blue script above the white marquee.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

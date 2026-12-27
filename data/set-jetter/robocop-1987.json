@@ -1,0 +1,47 @@
+{
+  "id": "robocop-1987",
+  "film": "RoboCop",
+  "year": 1987,
+  "imdb": "tt0093870",
+  "credits": {
+    "cinematography": [
+      "Jost Vacano"
+    ],
+    "production": [
+      "Orion Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/RoboCop"
+    ]
+  },
+  "place": "Dallas City Hall, Marilla Street",
+  "city": "Dallas",
+  "country": "United States",
+  "lat": 32.776236,
+  "lon": -96.796838,
+  "scene": "The towering OCP facade",
+  "description": "The OCP building looms over the camera with a circular emblem high on the wall.",
+  "analysis": "The low angle turns the projecting slabs into a heavy ceiling, making the corporation feel physically imposing.",
+  "hint": "Stand in the public plaza near the end of the overhang. Angle upward so the pale end wall fills the right half and the projecting ledges recede to the left.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/robocop",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1467785666557-HPYG756LA0IINSAKHOAP/Robocop+comparison+106.jpg",
+    "source": "https://www.set-jetter.com/ontheset/robocop",
+    "screenRatio": 1.8408,
+    "kind": "frame",
+    "alt": "The OCP building looms over the camera with a circular emblem high on the wall.",
+    "credit": "RoboCop (1987) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1467785666557-HPYG756LA0IINSAKHOAP/Robocop+comparison+106.jpg",
+    "source": "https://www.set-jetter.com/ontheset/robocop",
+    "screenRatio": 1.8408,
+    "alt": "Dallas City Hall’s sloping facade seen across the plaza.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The film changes the building’s scale. Use the overhanging lower floors for alignment."
+  }
+}

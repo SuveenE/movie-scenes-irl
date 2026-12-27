@@ -1,0 +1,48 @@
+{
+  "id": "tron-1982",
+  "film": "Tron",
+  "year": 1982,
+  "imdb": "tt0084827",
+  "credits": {
+    "cinematography": [
+      "Bruce Logan"
+    ],
+    "production": [
+      "Walt Disney Productions",
+      "Lisberger-Kushner Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tron"
+    ]
+  },
+  "place": "9543 Culver Boulevard",
+  "city": "Culver City",
+  "country": "United States",
+  "lat": 34.023318,
+  "lon": -118.395095,
+  "scene": "Flynn’s corner arcade",
+  "description": "Neon lettering lights up the rounded corner of Flynn’s arcade at night.",
+  "analysis": "The curved corner catches the strongest light, pulling attention from the passing cars to the arcade door.",
+  "hint": "From the sidewalk opposite the corner, put the rounded bay just right of center. Leave the receding street visible on the right and use dusk for contrast.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/tron",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1594306010380-2BPZYY4KPMH1ZAL7IT60/107810509_2514366915333348_81043756746925746_o.jpg",
+    "source": "https://www.set-jetter.com/ontheset/tron",
+    "screenRatio": 2.2309,
+    "kind": "frame",
+    "alt": "Neon lettering lights up the rounded corner of Flynn’s arcade at night.",
+    "credit": "Tron (1982) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1594306010380-2BPZYY4KPMH1ZAL7IT60/107810509_2514366915333348_81043756746925746_o.jpg",
+    "source": "https://www.set-jetter.com/ontheset/tron",
+    "screenRatio": 2.2309,
+    "alt": "The curved corner building beside a palm and a traffic signal.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The arcade sign was created for the movie."
+  }
+}

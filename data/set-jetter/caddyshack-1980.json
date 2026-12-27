@@ -1,0 +1,49 @@
+{
+  "id": "caddyshack-1980",
+  "film": "Caddyshack",
+  "year": 1980,
+  "imdb": "tt0080487",
+  "credits": {
+    "cinematography": [
+      "Stevan Larner"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Orion Pictures"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q311638",
+      "https://en.wikipedia.org/wiki/Caddyshack"
+    ]
+  },
+  "place": "Mission Street at Meridian Avenue",
+  "city": "South Pasadena",
+  "country": "United States",
+  "lat": 34.115793,
+  "lon": -118.157047,
+  "scene": "The van at the crossing",
+  "description": "A green van passes the storefront behind painted crossing lines.",
+  "analysis": "The strongly marked crosswalk cuts across the van’s path, making the small movement across the frame easy to follow.",
+  "hint": "Stand back from the curb and face diagonally across the crossing. Keep the painted stripes low on the left and wait for a vehicle to enter from the right.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/caddyshack",
+  "caution": "Stay on the public sidewalk and off the tracks.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1731269696741-093M2VG2KDAS49NHJXRT/Caddyshack+Pasadena+%285%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/caddyshack",
+    "screenRatio": 1.7608,
+    "kind": "frame",
+    "alt": "A green van passes the storefront behind painted crossing lines.",
+    "credit": "Caddyshack (1980) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1731269696741-093M2VG2KDAS49NHJXRT/Caddyshack+Pasadena+%285%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/caddyshack",
+    "screenRatio": 1.7608,
+    "alt": "The crossing in front of corner shops and a shaded pavement.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

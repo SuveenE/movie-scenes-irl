@@ -1,0 +1,48 @@
+{
+  "id": "american-pie-2-2001",
+  "film": "American Pie 2",
+  "year": 2001,
+  "imdb": "tt0252866",
+  "credits": {
+    "cinematography": [
+      "Mark Irwin"
+    ],
+    "production": [
+      "LivePlanet",
+      "Zide/Perry Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Pie_2"
+    ]
+  },
+  "place": "Seal Beach Pier",
+  "city": "Seal Beach",
+  "country": "United States",
+  "lat": 33.736962,
+  "lon": -118.107842,
+  "scene": "Looking down the pier",
+  "description": "Rows of lamps recede down a pier beyond the traffic lights.",
+  "analysis": "Each pair of lamps gets smaller at the same rate, pulling the eye from the busy intersection toward the water.",
+  "hint": "Begin at the landward end of the pier and center the walkway. Keep equal space between the two lamp rows and tilt down slightly to include the deck.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/americanpie2",
+  "caution": "Use the open pedestrian approach. The film camera is higher and farther inland.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1596314937797-SJAWM324QWJOE1Y8AJXX/American+Pie+2+%2821%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/americanpie2",
+    "screenRatio": 1.85,
+    "kind": "frame",
+    "alt": "Rows of lamps recede down a pier beyond the traffic lights.",
+    "credit": "American Pie 2 (2001) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1596314937797-SJAWM324QWJOE1Y8AJXX/American+Pie+2+%2821%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/americanpie2",
+    "screenRatio": 1.85,
+    "alt": "The pier deck between rows of lamps and railings.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

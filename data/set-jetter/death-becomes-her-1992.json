@@ -1,0 +1,47 @@
+{
+  "id": "death-becomes-her-1992",
+  "film": "Death Becomes Her",
+  "year": 1992,
+  "imdb": "tt0104070",
+  "credits": {
+    "cinematography": [
+      "Dean Cundey"
+    ],
+    "production": [
+      "South Side Amusement Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Death_Becomes_Her"
+    ]
+  },
+  "place": "Wilshire Ebell Theatre",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.060421,
+  "lon": -118.324868,
+  "scene": "The stage from the seats",
+  "description": "A performer stands in a pool of light with rows of heads in the foreground.",
+  "analysis": "The dark foreground heads make the stage look distant, giving the audience almost as much weight as the performance.",
+  "hint": "During an authorized visit, aim diagonally across the seats toward the stage. Put the near rows along the lower third and keep the brightest area to the right.",
+  "angle": "similar",
+  "ease": 2,
+  "source": "https://www.set-jetter.com/ontheset/deathbecomesher",
+  "caution": "Arrange interior access and photography permission. Avoid photographing a performance.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1596178668002-9QXX7EIOQEWIJ537C3IW/083.jpg",
+    "source": "https://www.set-jetter.com/ontheset/deathbecomesher",
+    "screenRatio": 1.787,
+    "kind": "frame",
+    "alt": "A performer stands in a pool of light with rows of heads in the foreground.",
+    "credit": "Death Becomes Her (1992) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1596178668002-9QXX7EIOQEWIJ537C3IW/083.jpg",
+    "source": "https://www.set-jetter.com/ontheset/deathbecomesher",
+    "screenRatio": 1.787,
+    "alt": "Empty auditorium seats below a lit stage.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

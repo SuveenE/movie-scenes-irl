@@ -1,0 +1,48 @@
+{
+  "id": "the-naked-gun-212-the-smell-of-fear-1991",
+  "film": "The Naked Gun 2½: The Smell of Fear",
+  "year": 1991,
+  "imdb": "tt0102510",
+  "credits": {
+    "cinematography": [
+      "Robert M. Stevens"
+    ],
+    "production": [
+      "Paramount Pictures",
+      "Zucker/Abrahams/Zucker Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Naked_Gun_2½:_The_Smell_of_Fear"
+    ]
+  },
+  "place": "Baxter Street at Lemoyne Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.09047,
+  "lon": -118.25255,
+  "scene": "The van on the slope",
+  "description": "A red van angles across a steep street beside a hedge.",
+  "analysis": "The level rooflines behind the van exaggerate its tilt and turn the steep street into a visual gag.",
+  "hint": "From the public sidewalk, hold the phone level to keep the steep grade visible. Let the curb rise to the right and wait for an ordinary passing vehicle.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/nakedgun2",
+  "caution": "Stay on level pedestrian ground and keep clear of blind corners.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1593368962935-D7L9OX0G1WZGV900IJFU/Naked+Gun+2+031.jpg",
+    "source": "https://www.set-jetter.com/ontheset/nakedgun2",
+    "screenRatio": 1.788,
+    "kind": "frame",
+    "alt": "A red van angles across a steep street beside a hedge.",
+    "credit": "The Naked Gun 2½: The Smell of Fear (1991) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1593368962935-D7L9OX0G1WZGV900IJFU/Naked+Gun+2+031.jpg",
+    "source": "https://www.set-jetter.com/ontheset/nakedgun2",
+    "screenRatio": 1.788,
+    "alt": "A hedge along the sloping curb near the top of the hill.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

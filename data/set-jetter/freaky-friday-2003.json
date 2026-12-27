@@ -1,0 +1,48 @@
+{
+  "id": "freaky-friday-2003",
+  "film": "Freaky Friday",
+  "year": 2003,
+  "imdb": "tt0322330",
+  "credits": {
+    "cinematography": [
+      "Oliver Wood"
+    ],
+    "production": [
+      "Walt Disney Pictures",
+      "Gunn Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Freaky_Friday_(2003_film)"
+    ]
+  },
+  "place": "Former coffee shop at 1725 Broadway",
+  "city": "Santa Monica",
+  "country": "United States",
+  "lat": 34.02558,
+  "lon": -118.480699,
+  "scene": "Across the counter",
+  "description": "A smiling barista leans forward against a row of cups and café equipment.",
+  "analysis": "The near shoulder blocks the edge of the counter and turns a service exchange into an intimate conversation.",
+  "hint": "With permission, shoot over a friend’s left shoulder toward a second friend behind a table. Keep their face in the center with a short band of menu boards above.",
+  "angle": "similar",
+  "ease": 2,
+  "source": "https://www.set-jetter.com/ontheset/freakyfriday",
+  "caution": "Check the current business and ask before staging a scene. Use a customer table and stay out of staff areas.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1596691187127-BDSD1GC4Q8VGFDJRMCE8/011.jpg",
+    "source": "https://www.set-jetter.com/ontheset/freakyfriday",
+    "screenRatio": 1.336,
+    "kind": "frame",
+    "alt": "A smiling barista leans forward against a row of cups and café equipment.",
+    "credit": "Freaky Friday (2003) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1596691187127-BDSD1GC4Q8VGFDJRMCE8/011.jpg",
+    "source": "https://www.set-jetter.com/ontheset/freakyfriday",
+    "screenRatio": 1.336,
+    "alt": "A counter and display case under menu boards.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

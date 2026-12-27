@@ -1,0 +1,50 @@
+{
+  "id": "step-brothers-2008",
+  "film": "Step Brothers",
+  "year": 2008,
+  "imdb": "tt0838283",
+  "credits": {
+    "cinematography": [
+      "Oliver Wood"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Relativity Media",
+      "The Apatow Company",
+      "Mosaic Media Group",
+      "Gary Sanchez Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Step_Brothers_(film)"
+    ]
+  },
+  "place": "Meridian Avenue at Mission Street",
+  "city": "South Pasadena",
+  "country": "United States",
+  "lat": 34.115793,
+  "lon": -118.157047,
+  "scene": "The sidewalk conversation",
+  "description": "Two men in dark jackets stand near bikes and bins with a busy pavement behind them.",
+  "analysis": "The repeating bins and trees draw the eye into depth while the two figures block the near end of the path.",
+  "hint": "Stand on the broad sidewalk near the corner and put the bikes on the left. Have two friends stand close to you, one facing forward and one turned toward him.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/stepbrothers",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1595654109448-MW3WM2J6IVOXU6Z8BPIV/013.jpg",
+    "source": "https://www.set-jetter.com/ontheset/stepbrothers",
+    "screenRatio": 2.4,
+    "kind": "frame",
+    "alt": "Two men in dark jackets stand near bikes and bins with a busy pavement behind them.",
+    "credit": "Step Brothers (2008) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1595654109448-MW3WM2J6IVOXU6Z8BPIV/013.jpg",
+    "source": "https://www.set-jetter.com/ontheset/stepbrothers",
+    "screenRatio": 2.4,
+    "alt": "A row of bike racks, bins and trees beside the sidewalk.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

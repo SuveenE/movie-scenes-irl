@@ -1,0 +1,46 @@
+{
+  "id": "scream-1996",
+  "film": "Scream",
+  "year": 1996,
+  "imdb": "tt0117571",
+  "credits": {
+    "cinematography": [
+      "Mark Irwin"
+    ],
+    "production": [
+      "Woods Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scream_(1996_film)"
+    ]
+  },
+  "place": "Healdsburg Plaza",
+  "city": "Healdsburg",
+  "country": "United States",
+  "lat": 38.610336,
+  "lon": -122.870215,
+  "scene": "After school in Woodsboro",
+  "description": "A student in close-up fills the right half with sunlit paths stretching behind him.",
+  "analysis": "The soft patch of sunlight on the path leaves a pocket of space beside the face, suggesting someone just off screen.",
+  "hint": "Enter the plaza from Matheson Street. With the path running away on the left, put a friend close to the camera on the right and focus on their face.",
+  "angle": "similar",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/scream",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1477533538932-PQQI33AJICLHVJUXWZVK/Scream+comparison+33.jpg",
+    "source": "https://www.set-jetter.com/ontheset/scream",
+    "screenRatio": 2.353,
+    "kind": "frame",
+    "alt": "A student in close-up fills the right half with sunlit paths stretching behind him.",
+    "credit": "Scream (1996) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1477533538932-PQQI33AJICLHVJUXWZVK/Scream+comparison+33.jpg",
+    "source": "https://www.set-jetter.com/ontheset/scream",
+    "screenRatio": 2.353,
+    "alt": "A shaded path past a lamppost and lawn in the plaza.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

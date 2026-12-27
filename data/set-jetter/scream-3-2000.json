@@ -1,0 +1,47 @@
+{
+  "id": "scream-3-2000",
+  "film": "Scream 3",
+  "year": 2000,
+  "imdb": "tt0134084",
+  "credits": {
+    "cinematography": [
+      "Peter Deming"
+    ],
+    "production": [
+      "Konrad Pictures",
+      "Craven/Maddalena Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scream_3"
+    ]
+  },
+  "place": "Capitol Records Building, Vine Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.102707,
+  "lon": -118.326619,
+  "scene": "The Capitol tower after dark",
+  "description": "The illuminated circular floors rise out of a dark Hollywood street.",
+  "analysis": "The repeated lit curves read almost like stacked saucers in the dark, a quick way to mark the Hollywood setting.",
+  "hint": "From the sidewalk across Vine Street, tilt upward to fill most of the picture with the bands of the tower. Shift the tower left and retain a sliver of the building beyond.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/scream3",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1477262547001-XYMYKQ730YL9PEU9APND/Scream+3+comparison+04.jpg",
+    "source": "https://www.set-jetter.com/ontheset/scream3",
+    "screenRatio": 2.3597,
+    "kind": "frame",
+    "alt": "The illuminated circular floors rise out of a dark Hollywood street.",
+    "credit": "Scream 3 (2000) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1477262547001-XYMYKQ730YL9PEU9APND/Scream+3+comparison+04.jpg",
+    "source": "https://www.set-jetter.com/ontheset/scream3",
+    "screenRatio": 2.3597,
+    "alt": "Rounded stacked balconies on the tower above Vine Street.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

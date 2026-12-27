@@ -1,0 +1,48 @@
+{
+  "id": "christine-1983",
+  "film": "Christine",
+  "year": 1983,
+  "imdb": "tt0085333",
+  "credits": {
+    "cinematography": [
+      "Donald M. Morgan"
+    ],
+    "production": [
+      "Polar Film Corporation",
+      "Columbia-Delphi Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Christine_(1983_film)"
+    ]
+  },
+  "place": "Lyons Avenue storefront, Newhall",
+  "city": "Santa Clarita",
+  "country": "United States",
+  "lat": 34.38039,
+  "lon": -118.53388,
+  "scene": "At the liquor store",
+  "description": "A dark car stands outside the shop with figures on either side and bright lights across the road.",
+  "analysis": "The canopy cuts off the sky, so the distant shop lights trace the car’s roof against the darkness.",
+  "hint": "From the sidewalk beside the shops, use the near wall as the right edge. Leave the center open for the silhouette of a stationary car and the distant signs.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/christine",
+  "caution": "Use a pedestrian viewpoint and avoid parking aisles.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1607575288368-T2686QVYXI36NF961X3F/009.jpg",
+    "source": "https://www.set-jetter.com/ontheset/christine",
+    "screenRatio": 2.3627,
+    "kind": "frame",
+    "alt": "A dark car stands outside the shop with figures on either side and bright lights across the road.",
+    "credit": "Christine (1983) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1607575288368-T2686QVYXI36NF961X3F/009.jpg",
+    "source": "https://www.set-jetter.com/ontheset/christine",
+    "screenRatio": 2.3627,
+    "alt": "A shaded shopfront looking toward businesses across Lyons Avenue.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

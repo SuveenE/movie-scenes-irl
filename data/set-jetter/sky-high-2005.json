@@ -1,0 +1,48 @@
+{
+  "id": "sky-high-2005",
+  "film": "Sky High",
+  "year": 2005,
+  "imdb": "tt0405325",
+  "credits": {
+    "cinematography": [
+      "Shelly Johnson"
+    ],
+    "production": [
+      "Walt Disney Pictures",
+      "Gunn Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sky_High_(2005_film)"
+    ]
+  },
+  "place": "University Library, California State University, Northridge",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.235546,
+  "lon": -118.527628,
+  "scene": "The steps of Sky High",
+  "description": "Students stream down a broad flight of steps under a row of columns.",
+  "analysis": "The evenly spaced columns give the school a monumental scale against the crowd pouring down the steps.",
+  "hint": "On a permitted campus visit, face the library from across the lawn. Align the center doors with the middle of the stairs and leave a shallow band of grass at the bottom.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/skyhigh",
+  "caution": "Check campus photography rules and visit outside busy times. Keep students out of the shot.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1722144659432-WXA372L4U0VUAAASPKHW/Sky+High+%284%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/skyhigh",
+    "screenRatio": 2.4,
+    "kind": "frame",
+    "alt": "Students stream down a broad flight of steps under a row of columns.",
+    "credit": "Sky High (2005) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1722144659432-WXA372L4U0VUAAASPKHW/Sky+High+%284%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/skyhigh",
+    "screenRatio": 2.4,
+    "alt": "A lawn in front of the library and its wide central stairs.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

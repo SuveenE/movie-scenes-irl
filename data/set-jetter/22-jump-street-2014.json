@@ -1,0 +1,54 @@
+{
+  "id": "22-jump-street-2014",
+  "film": "22 Jump Street",
+  "year": 2014,
+  "imdb": "tt2294449",
+  "credits": {
+    "cinematography": [
+      "Barry Peterson"
+    ],
+    "production": [
+      "Columbia Pictures",
+      "Metro-Goldwyn-Mayer Pictures",
+      "LStar Capital",
+      "MRC",
+      "Original Film",
+      "Cannell Studios",
+      "Storyville",
+      "75 Year Plan Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/22_Jump_Street"
+    ]
+  },
+  "place": "St. James AME Church, North Roman Street",
+  "city": "New Orleans",
+  "country": "United States",
+  "lat": 29.961406,
+  "lon": -90.07856,
+  "scene": "Back at Jump Street",
+  "description": "The pointed church tower rises above the patterned front and a round window.",
+  "analysis": "The wires pull diagonally against the upright spire and tie the symmetrical facade to an ordinary street.",
+  "hint": "From the opposite pavement, aim up with the round window on the center line. Leave a slim strip of sky above the spire and the utility pole at left.",
+  "angle": "aligned",
+  "ease": 5,
+  "source": "https://www.set-jetter.com/ontheset/22jumpstreet",
+  "caution": "Photograph the exterior without disturbing worshippers.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1592105962451-BJ0IJGU1TP6Z9PHQ9B7D/22JumpStreet+001.jpg",
+    "source": "https://www.set-jetter.com/ontheset/22jumpstreet",
+    "screenRatio": 2.414,
+    "kind": "frame",
+    "alt": "The pointed church tower rises above the patterned front and a round window.",
+    "credit": "22 Jump Street (2014) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1592105962451-BJ0IJGU1TP6Z9PHQ9B7D/22JumpStreet+001.jpg",
+    "source": "https://www.set-jetter.com/ontheset/22jumpstreet",
+    "screenRatio": 2.414,
+    "alt": "A narrow open belfry above the pale facade.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

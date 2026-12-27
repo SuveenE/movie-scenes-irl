@@ -1,0 +1,47 @@
+{
+  "id": "drag-me-to-hell-2009",
+  "film": "Drag Me to Hell",
+  "year": 2009,
+  "imdb": "tt1127180",
+  "credits": {
+    "cinematography": [
+      "Peter Deming"
+    ],
+    "production": [
+      "Ghost House Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Drag_Me_to_Hell"
+    ]
+  },
+  "place": "Union Station, Alameda Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.05515,
+  "lon": -118.23525,
+  "scene": "A suitcase at Union Station",
+  "description": "A blonde traveler pulls a case toward the station between yellow cabs.",
+  "analysis": "The traveler breaks the symmetry of the two cabs, pointing the eye straight through the central doorway.",
+  "hint": "From a pedestrian approach, square up the arch above the entrance. Put a friend with a bag slightly right of center, walking away from you.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/dragmetohell",
+  "caution": "Follow station photography rules and keep out of the taxi lanes.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1636791647384-E4OKDS759W4KC8Y9S0IB/Drag+Me+To+Hell+%284%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/dragmetohell",
+    "screenRatio": 2.3529,
+    "kind": "frame",
+    "alt": "A blonde traveler pulls a case toward the station between yellow cabs.",
+    "credit": "Drag Me to Hell (2009) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1636791647384-E4OKDS759W4KC8Y9S0IB/Drag+Me+To+Hell+%284%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/dragmetohell",
+    "screenRatio": 2.3529,
+    "alt": "The entrance canopy and arched window facing the forecourt.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

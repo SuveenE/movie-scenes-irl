@@ -1,0 +1,47 @@
+{
+  "id": "terminator-3-rise-of-the-machines-2003",
+  "film": "Terminator 3: Rise of the Machines",
+  "year": 2003,
+  "imdb": "tt0181852",
+  "credits": {
+    "cinematography": [
+      "Don Burgess"
+    ],
+    "production": [
+      "Intermedia",
+      "C2 Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Terminator_3:_Rise_of_the_Machines"
+    ]
+  },
+  "place": "Jim’s, East 1st Street",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.046566,
+  "lon": -118.217337,
+  "scene": "The burger sign at night",
+  "description": "A stack of glowing food signs hangs over the wet street.",
+  "analysis": "The stacked signs cut a bright vertical line through the darkness and give the small figures below a sense of scale.",
+  "hint": "From the sidewalk at dusk, place the sign in the right third. Include a slice of street at the bottom to catch reflected light.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/terminator3",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1593715661222-T6WXP0RKGQ9D3JUAW8OP/T3+022.jpg",
+    "source": "https://www.set-jetter.com/ontheset/terminator3",
+    "screenRatio": 2.433,
+    "kind": "frame",
+    "alt": "A stack of glowing food signs hangs over the wet street.",
+    "credit": "Terminator 3: Rise of the Machines (2003) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1593715661222-T6WXP0RKGQ9D3JUAW8OP/T3+022.jpg",
+    "source": "https://www.set-jetter.com/ontheset/terminator3",
+    "screenRatio": 2.433,
+    "alt": "The tall roadside sign and two lamps against blue sky.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

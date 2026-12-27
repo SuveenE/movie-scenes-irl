@@ -1,0 +1,51 @@
+{
+  "id": "friday-the-13th-2009",
+  "film": "Friday the 13th",
+  "year": 2009,
+  "imdb": "tt0758746",
+  "credits": {
+    "cinematography": [
+      "Daniel C. Pearl"
+    ],
+    "production": [
+      "New Line Cinema",
+      "Paramount Pictures",
+      "Platinum Dunes",
+      "Crystal Lake Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Friday_the_13th_(2009_film)"
+    ]
+  },
+  "place": "Roadside store location at 11606 FM 1826",
+  "city": "Austin",
+  "country": "United States",
+  "lat": 30.194461,
+  "lon": -97.923613,
+  "scene": "Pulling in at the gas station",
+  "description": "A dark vehicle crosses in front of a low shop seen through rough fence posts.",
+  "analysis": "The out-of-focus timber breaks up the open view and makes the arrival look watched from cover.",
+  "hint": "With permission from the property, use a post close to the right edge and keep the long storefront low on the left. Leave the center open for a stationary vehicle.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/fridaythe13th2009",
+  "caution": "Arrange access before visiting. Skip this setup if you cannot work well away from the highway.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1550120780100-RVE2WSPGF95I388R1YS1/Friday+the+13th+012.jpg",
+    "source": "https://www.set-jetter.com/ontheset/fridaythe13th2009",
+    "screenRatio": 2.4,
+    "kind": "frame",
+    "alt": "A dark vehicle crosses in front of a low shop seen through rough fence posts.",
+    "credit": "Friday the 13th (2009) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1550120780100-RVE2WSPGF95I388R1YS1/Friday+the+13th+012.jpg",
+    "source": "https://www.set-jetter.com/ontheset/fridaythe13th2009",
+    "screenRatio": 2.4,
+    "alt": "A broad store porch under a green roof and a timber fence.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The station was dressed for the film."
+  }
+}

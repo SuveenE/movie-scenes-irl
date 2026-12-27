@@ -1,0 +1,48 @@
+{
+  "id": "the-long-kiss-goodnight-1996",
+  "film": "The Long Kiss Goodnight",
+  "year": 1996,
+  "imdb": "tt0116908",
+  "credits": {
+    "cinematography": [
+      "Guillermo Navarro"
+    ],
+    "production": [
+      "Forge",
+      "The Steve Tisch Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Long_Kiss_Goodnight"
+    ]
+  },
+  "place": "Church at 160 Pine Street",
+  "city": "Collingwood",
+  "country": "Canada",
+  "lat": 44.498961,
+  "lon": -80.218238,
+  "scene": "Rounding the church",
+  "description": "A lit sign stands out beside a dark brick church and snow-covered sidewalk.",
+  "analysis": "The small bright sign provides a fixed point in the dark as the view swings around the corner.",
+  "hint": "From the pavement, put the church on the right and let the street lead away leftward. Try blue hour to bring out the sign against the brick.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/longkissgoodnight",
+  "caution": "Use a dry, accessible sidewalk and avoid services.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1545882062018-CS4R3WR1TYUK1ISC8VUL/The+Long+Kiss+Goodnight+74.jpg",
+    "source": "https://www.set-jetter.com/ontheset/longkissgoodnight",
+    "screenRatio": 2.4,
+    "kind": "frame",
+    "alt": "A lit sign stands out beside a dark brick church and snow-covered sidewalk.",
+    "credit": "The Long Kiss Goodnight (1996) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1545882062018-CS4R3WR1TYUK1ISC8VUL/The+Long+Kiss+Goodnight+74.jpg",
+    "source": "https://www.set-jetter.com/ontheset/longkissgoodnight",
+    "screenRatio": 2.4,
+    "alt": "The side wall and sign at the red brick church on the corner.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "annabelle-2014",
+  "film": "Annabelle",
+  "year": 2014,
+  "imdb": "tt3322940",
+  "credits": {
+    "cinematography": [
+      "James Kniest"
+    ],
+    "production": [
+      "New Line Cinema",
+      "RatPac-Dune Entertainment",
+      "Atomic Monster",
+      "The Safran Company"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Annabelle_(film)"
+    ]
+  },
+  "place": "Church at 310 South Van Ness Avenue",
+  "city": "Los Angeles",
+  "country": "United States",
+  "lat": 34.068723,
+  "lon": -118.315082,
+  "scene": "At the pulpit",
+  "description": "A priest stands between candles beneath the tall church arches.",
+  "analysis": "The high arches and dark empty space dwarf the lone speaker despite the low viewpoint.",
+  "hint": "If a visit is permitted, point slightly upward from the pews. Keep the pulpit low and a narrow statue niche on the right side.",
+  "angle": "similar",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/annabelle",
+  "caution": "Arrange permission in advance and skip services and private gatherings.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1791002941213-2RNZZOTJRVH1O16TL0XR/Annabelle+%2812%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/annabelle",
+    "screenRatio": 2.4,
+    "kind": "frame",
+    "alt": "A priest stands between candles beneath the tall church arches.",
+    "credit": "Annabelle (2014) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1791002941213-2RNZZOTJRVH1O16TL0XR/Annabelle+%2812%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/annabelle",
+    "screenRatio": 2.4,
+    "alt": "Stone arches, a statue and a carved pulpit.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "the-ring-2002",
+  "film": "The Ring",
+  "year": 2002,
+  "imdb": "tt0298130",
+  "credits": {
+    "cinematography": [
+      "Bojan Bazelli"
+    ],
+    "production": [
+      "MacDonald/Parkes Productions",
+      "BenderSpink",
+      "Amblin"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Ring_(2002_film)"
+    ]
+  },
+  "place": "Former photo shop, 1923 Fifth Avenue",
+  "city": "Seattle",
+  "country": "United States",
+  "lat": 47.613126,
+  "lon": -122.338232,
+  "scene": "Under the umbrella",
+  "description": "A lone umbrella cuts into the blue haze beside a long stone wall.",
+  "analysis": "The dark umbrella merges with the figure and makes a single silhouette against the empty wall.",
+  "hint": "Aim along the building line from the pavement. Place an umbrella just left of the corner and expose for the brighter background.",
+  "angle": "aligned",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/thering",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1714356293143-YTXRZJRPKHKSIAMM5MHT/The+Ring+%2815%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thering",
+    "screenRatio": 2.03,
+    "kind": "frame",
+    "alt": "A lone umbrella cuts into the blue haze beside a long stone wall.",
+    "credit": "The Ring (2002) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1714356293143-YTXRZJRPKHKSIAMM5MHT/The+Ring+%2815%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thering",
+    "screenRatio": 2.03,
+    "alt": "The edge of a stone wall facing the downtown sidewalk.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The photo shop has closed. Use the corner of the building as the landmark."
+  }
+}

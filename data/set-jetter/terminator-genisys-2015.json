@@ -1,0 +1,48 @@
+{
+  "id": "terminator-genisys-2015",
+  "film": "Terminator Genisys",
+  "year": 2015,
+  "imdb": "tt1340138",
+  "credits": {
+    "cinematography": [
+      "Kramer Morgenthau"
+    ],
+    "production": [
+      "Skydance Productions",
+      "Annapurna Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Terminator_Genisys"
+    ]
+  },
+  "place": "Market Street Power Plant",
+  "city": "New Orleans",
+  "country": "United States",
+  "lat": 29.929583,
+  "lon": -90.065162,
+  "scene": "Tail lights at the plant",
+  "description": "Red lights mark the rear of a vehicle between dark brick walls and steel frames.",
+  "analysis": "The bridge of steel closes off the strip of sky and makes the vehicle look boxed in.",
+  "hint": "From a public sidewalk near South Peters Street, line up the brick wall on the left and the truss across the upper third. Use late light to bring out the metalwork.",
+  "angle": "aligned",
+  "ease": 3,
+  "source": "https://www.set-jetter.com/ontheset/terminatorgenisys",
+  "caution": "Stay outside the fences and clear of work areas. Access and structures may change.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1641067642021-HQBZYBLIND5BXOF13VVY/Terminator+Genisys+%2832%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/terminatorgenisys",
+    "screenRatio": 2.3762,
+    "kind": "frame",
+    "alt": "Red lights mark the rear of a vehicle between dark brick walls and steel frames.",
+    "credit": "Terminator Genisys (2015) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1641067642021-HQBZYBLIND5BXOF13VVY/Terminator+Genisys+%2832%29.jpg",
+    "source": "https://www.set-jetter.com/ontheset/terminatorgenisys",
+    "screenRatio": 2.3762,
+    "alt": "A steel truss crosses the gap between old industrial buildings.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "childs-play-1988",
+  "film": "Child's Play",
+  "year": 1988,
+  "imdb": "tt0094862",
+  "credits": {
+    "cinematography": [
+      "Bill Butler"
+    ],
+    "production": [
+      "United Artists",
+      "David Kirschner Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Child's_Play_(1988_film)"
+    ]
+  },
+  "place": "418 South Wabash Avenue",
+  "city": "Chicago",
+  "country": "United States",
+  "lat": 41.876416,
+  "lon": -87.62612,
+  "scene": "The toy store windows",
+  "description": "Bright toy displays and a doorway line a dark downtown street.",
+  "analysis": "The repeating rectangles of light give the dark street an inviting rhythm that makes the shadow at the door more conspicuous.",
+  "hint": "Stand on the public sidewalk looking obliquely along the facade. Angle up a little, keeping the entrance at the right and the windows narrowing leftward.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/childsplay",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1604983631099-CDTL58X9DR4FSILLYTPM/ChildsPlay+02.jpg",
+    "source": "https://www.set-jetter.com/ontheset/childsplay",
+    "screenRatio": 1.958,
+    "kind": "frame",
+    "alt": "Bright toy displays and a doorway line a dark downtown street.",
+    "credit": "Child's Play (1988) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1604983631099-CDTL58X9DR4FSILLYTPM/ChildsPlay+02.jpg",
+    "source": "https://www.set-jetter.com/ontheset/childsplay",
+    "screenRatio": 1.958,
+    "alt": "A glazed storefront on South Wabash with the entrance to the right.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top",
+    "note": "The storefront has changed since the toy shop scene."
+  }
+}

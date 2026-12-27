@@ -1,0 +1,50 @@
+{
+  "id": "the-happening-2008",
+  "film": "The Happening",
+  "year": 2008,
+  "imdb": "tt0949731",
+  "credits": {
+    "cinematography": [
+      "Tak Fujimoto"
+    ],
+    "production": [
+      "20th Century Fox",
+      "UTV Motion Pictures",
+      "Spyglass Entertainment",
+      "Blinding Edge Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Happening_(2008_film)"
+    ]
+  },
+  "place": "Rittenhouse Square near 1818 Rittenhouse Square",
+  "city": "Philadelphia",
+  "country": "United States",
+  "lat": 39.948525,
+  "lon": -75.171372,
+  "scene": "Between the cars",
+  "description": "A uniformed man stands between rows of cars by the park.",
+  "analysis": "The two lines of vehicles close in on the upright figure and make the open street feel narrow.",
+  "hint": "Look along the edge of the square with the trees on your right. Recreate the pose on the sidewalk, placing a friend with their back to you against the distant gap.",
+  "angle": "similar",
+  "ease": 4,
+  "source": "https://www.set-jetter.com/ontheset/thehappening",
+  "caution": "Use the sidewalk for both the camera and the pose.",
+  "still": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1547352429446-3KHDY6I9S4QEPBXPQQVP/Happening+030.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thehappening",
+    "screenRatio": 1.85,
+    "kind": "frame",
+    "alt": "A uniformed man stands between rows of cars by the park.",
+    "credit": "The Happening (2008) · Set-Jetter",
+    "screenPosition": "bottom"
+  },
+  "placeView": {
+    "url": "https://images.squarespace-cdn.com/content/v1/555f43ace4b09cfed988524e/1547352429446-3KHDY6I9S4QEPBXPQQVP/Happening+030.jpg",
+    "source": "https://www.set-jetter.com/ontheset/thehappening",
+    "screenRatio": 1.85,
+    "alt": "Buildings on the left and park trees on the right of the street.",
+    "credit": "Robert Patterson · Set-Jetter",
+    "screenPosition": "top"
+  }
+}
