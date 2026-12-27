@@ -2,7 +2,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, MapPin, Shuffle } from '
 import { useEffect } from 'react'
 import { scenes } from '../catalog'
 import type { Scene } from '../catalog'
-import { cityLink, globeLink, region, route, sceneLink, sequence } from './discovery'
+import { cityLink, globeLink, region, route, sceneLink, sceneTotal, sequence } from './discovery'
 import Globe from './Globe'
 import { Ease } from './Ease'
 import { Preview } from './Media'
@@ -62,7 +62,7 @@ export function Explore(props: Selection) {
         <div className="paging">
           <button className="round" title="Random scene" aria-label="Random scene" onClick={() => step(1 + Math.floor(Math.random() * (sequence.length - 1)))}><Shuffle /></button>
           <button className="round" aria-label="Previous scene" aria-keyshortcuts="ArrowLeft" onClick={() => step(-1)}><ArrowLeft /></button>
-          <span>{String(position + 1).padStart(2, '0')} / {sequence.length}</span>
+          <span>{String(position + 1).padStart(2, '0')} / {sceneTotal}</span>
           <button className="round" aria-label="Next scene" aria-keyshortcuts="ArrowRight" onClick={() => step(1)}><ArrowRight /></button>
         </div>
       </div>

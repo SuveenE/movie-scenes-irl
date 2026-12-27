@@ -20,10 +20,12 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/hhk.fdkq18.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
+    "credit": "Wychwood Library · Jeff Hitchcock via MovieMaps",
     "alt": "Wychwood Library in Toronto.",
-    "source": "https://moviemaps.org/images/hhk",
-    "note": "The film shows an interior. The location photo identifies the venue from outside."
+    "source": "https://www.flickr.com/photos/arbron/23701935956/",
+    "note": "The film shows an interior. The location photo identifies the venue from outside.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "imdb": "tt0446029",
   "analysis": "The shelves leave a broad aisle between Scott and Knives. His hands are full, while her outstretched arm suggests that the stack of books might still get taller.",

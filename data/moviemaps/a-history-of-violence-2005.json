@@ -22,9 +22,11 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/110n.fmz5q1.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "source": "https://moviemaps.org/images/110n",
-    "alt": "Royal Oak Inn in Toronto."
+    "credit": "Royal Oakville Inn · Jeff Hitchcock via MovieMaps",
+    "source": "https://www.flickr.com/photos/arbron/37123778970/",
+    "alt": "Royal Oak Inn in Toronto.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "credits": {
     "cinematography": [

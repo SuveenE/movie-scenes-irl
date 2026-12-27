@@ -35,7 +35,8 @@
     "alt": "The Empress marquee projects from a brick storefront as a blast hits the upper facade.",
     "credit": "Ghostbusters: Afterlife (2021) · Atlas of Wonders",
     "kind": "frame",
-    "screenPosition": "bottom"
+    "screenPosition": "bottom",
+    "otherPanel": "film"
   },
   "placeView": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Exterior_of_the_Empress_Theatre_in_Fort_MacLeod%2C_Alberta.jpg/960px-Exterior_of_the_Empress_Theatre_in_Fort_MacLeod%2C_Alberta.jpg",

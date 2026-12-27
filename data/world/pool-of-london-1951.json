@@ -25,7 +25,7 @@
   "hint": "From the public pavement by one tower, shoot through the arch at the other one. Keep the near wall large on the left. Ask a friend to walk towards you and take the picture as they pass under the curve.",
   "caution": "Leave space for pedestrians. Stay well back from traffic and observe bridge closures.",
   "ease": 4,
-  "angle": "aligned",
+  "angle": "context",
   "source": "https://www.bfi.org.uk/features/pool-london-locations",
   "still": {
     "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2021-04/pool-of-london-1951-man-running-tower-bridge.jpeg/1500x0/pool-of-london-1951-man-running-tower-bridge.jpeg",
@@ -35,10 +35,12 @@
     "kind": "frame"
   },
   "placeView": {
-    "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2021-04/location-pool-of-london-1951-tower-bridge.jpg/1500x0/location-pool-of-london-1951-tower-bridge.jpg",
-    "source": "https://www.bfi.org.uk/features/pool-london-locations",
-    "alt": "The opposite tower of Tower Bridge appears under a stone arch beside a blue suspension chain.",
-    "credit": "Adam Scovell · British Film Institute, Then and now",
-    "note": "Align the upper curve over the distant tower. The vertical edge of the arch fills the left of both frames."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tower_Bridge_at_Dawn.jpg/960px-Tower_Bridge_at_Dawn.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
+    "credit": "Tower Bridge at Dawn · Fuzzypiggy",
+    "alt": "Tower Bridge and its reflection in the Thames at dawn.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "note": "The photo shows the bridge from the riverbank. The film looks along the pavement under the arch."
   }
 }

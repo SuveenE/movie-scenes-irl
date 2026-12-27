@@ -25,7 +25,7 @@
   "analysis": "The tower on the far left balances the much larger tree on the right. Cool twilight reduces the walker to a dark outline.",
   "hint": "From the Ridge, put the tower near the left edge. At dusk, expose for the bright sky and let a friend in a dark coat cross the open space.",
   "ease": 4,
-  "angle": "similar",
+  "angle": "context",
   "source": "https://www.filmapia.com/where-is-it-shot/films/black#michelles-graduation-venue",
   "caution": "Choose a clear, dry route and avoid slippery slopes.",
   "still": {
@@ -36,9 +36,12 @@
     "alt": "A figure in silhouette crosses the snow near the church tower."
   },
   "placeView": {
-    "url": "https://www.filmapia.com/media/images/property/Christ_Church-dc17925b6c4d96527ab853c9e3bf4538.jpg",
-    "source": "https://www.filmapia.com/scout/places/christ-church",
-    "credit": "Filmapia",
-    "alt": "Christ Church above a grassy slope and tall trees."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Ridge_Shimla_3.jpg/960px-The_Ridge_Shimla_3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Ridge_Shimla_3.jpg",
+    "credit": "Virusism · Wikimedia Commons",
+    "alt": "Pedestrians cross the Ridge in front of the yellow church tower and red roofs in Shimla.",
+    "note": "The view across the Ridge shows the church tower without the snow in the film.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   }
 }

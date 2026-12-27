@@ -97,7 +97,7 @@ nav a[aria-current]::after { position: absolute; bottom: 0; content: ''; backgro
 .action { gap: 16px; background: var(--ink); border-radius: 6px; width: fit-content; color: white; font-size: 15px; font-weight: 550; padding: 13px 21px; min-height: 48px; justify-content: center; }
 .action:hover { background: #294664; }
 .paging { gap: 4px; font: 13px/1 ui-monospace, monospace; white-space: nowrap; }
-.paging span { width: 11ch; text-align: center; }
+.paging span { width: 13ch; text-align: center; }
 .paging button:first-child { color: var(--muted); }
 .paging button:last-child { margin-right: -10px; }
 footer { gap: 26px; padding: 18px 0; min-height: 72px; border-top: 1px solid var(--rule); font-size: 13px; color: var(--muted); }
@@ -187,6 +187,10 @@ footer a:hover, .suggest button:hover, .suggest button[aria-pressed=true], .resu
 @media (max-width: 410px) {
   .peek .ease-label { display: none; }
   .peek-end .action { padding-inline: 10px; gap: 4px; }
+}
+@container (max-width: 365px) {
+  .peek-end .action { white-space: nowrap; }
+  .peek-end .action svg { display: none; }
 }
 @media (max-width: 370px) {
   .peek-end { flex-wrap: wrap; }

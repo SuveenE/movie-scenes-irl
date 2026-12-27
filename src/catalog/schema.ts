@@ -88,6 +88,10 @@ const imageManifest = z.record(sceneSchema.shape.id, remotePhoto)
 const filmImage = remoteImage.extend({
   kind: z.enum(['frame', 'still']),
   linkedPreview: z.literal(true).optional(),
+  otherPanel: z.union([
+    z.enum(['film', 'location']),
+    z.strictObject({ source: url, credit: text, license: text, licenseUrl: url }),
+  ]).optional(),
   ...panel,
 }).refine(image => !image.screenPosition || image.screenRatio !== undefined, {
   message: 'Include a screen ratio when selecting a frame',
@@ -106,6 +110,7 @@ export type Scene = z.infer<typeof catalogEntrySchema> & {
   setup?: string
   photo?: z.infer<typeof photoSchema>
   withheld?: ('film' | 'location')[]
+  sourceOnly?: Partial<Record<'film' | 'location', { source: string; credit: string; reason: string }>>
 }
 
 export function isPanelPair({ still, placeView }: Scene) {

@@ -24,7 +24,7 @@
   "analysis": "Charlie’s head rises above the others and the light shirt draws the eye straight to him under the enormous signs.",
   "hint": "On the pedestrian plaza, have a tall friend in an open dark jacket walk towards you. Stand still at chest height and leave the top half of the picture to the billboards.",
   "ease": 4,
-  "angle": "similar",
+  "angle": "context",
   "source": "https://www.filmapia.com/where-is-it-shot/films/marriage-story#the-layers-call",
   "caution": "Keep clear of crossings and frame any passersby from a distance.",
   "still": {
@@ -35,9 +35,12 @@
     "alt": "Charlie walks through the Times Square crowd with a pale shirt showing between the edges of his jacket."
   },
   "placeView": {
-    "url": "https://www.filmapia.com/media/images/property/Times_Square-ee76190798d7ea9f1a74be16950cc143.jpg",
-    "source": "https://www.filmapia.com/scout/places/times-square",
-    "credit": "Filmapia",
-    "alt": "Bright billboards flank the road through Times Square."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/New_york_times_square-terabass.jpg/960px-New_york_times_square-terabass.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg",
+    "credit": "New york times square-terabass · Terabass (Oto Godfrey)",
+    "alt": "Broadway and Seventh Avenue meet below illuminated signs in Times Square.",
+    "note": "The view shows the changing signs of Times Square. The film places Charlie in the crowd below them.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   }
 }

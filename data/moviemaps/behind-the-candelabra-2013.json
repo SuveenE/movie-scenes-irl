@@ -22,10 +22,12 @@
   },
   "placeView": {
     "url": "https://storage.googleapis.com/moviemaps/img/25wc.cofw3h.940.jpg",
-    "credit": "(CC BY) Jeff Hitchcock",
-    "source": "https://moviemaps.org/images/25wc",
+    "credit": "Casa de Monte Vista · Jeff Hitchcock via MovieMaps",
+    "source": "https://www.flickr.com/photos/arbron/52614048628/",
     "alt": "Casa de Monte Vista in Palm Springs.",
-    "note": "The venue photo shows the entrance. Stay on public ground and respect event closures."
+    "note": "The venue photo shows the entrance. Stay on public ground and respect event closures.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   "credits": {
     "cinematography": [

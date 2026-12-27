@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { basename, join } from 'node:path'
+import { publicationCatalog } from './publication.mjs'
 import { applyHolds } from './holds.mjs'
 import { checkCommentary } from './editorial.mjs'
 import { angleReviews, setupNotes, easeRatings, photoSchema, catalogEntrySchema, withRemoteImages } from '../src/catalog/schema.ts'
@@ -76,7 +77,7 @@ for (const entry of entries) {
 }
 const joined = withRemoteImages(entries, readManifest('data-stills.json'), readManifest('data-views.json'))
 checkCommentary(joined)
-const catalog = applyHolds(joined, JSON.parse(readFileSync('data-holds.json', 'utf8')))
+const catalog = publicationCatalog(applyHolds(joined, JSON.parse(readFileSync('data-holds.json', 'utf8'))))
 const distinct = key => new Set(catalog.map(key)).size
 const frames = catalog.filter(s => s.frame || s.still?.kind === 'frame').length
 const stills = catalog.filter(s => s.still?.kind === 'still').length

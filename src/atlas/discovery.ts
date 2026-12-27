@@ -48,6 +48,7 @@ export function filterParams({ query, sort, framesOnly, ease, decade, angle, imd
 const featured = ['rocky-1976', 'the-hangover-part-ii', 'la-la-land-cathys-corner', 'the-sound-of-music-mirabell-steps', 'good-will-hunting-1997', 'joker-2019', 'tears-of-steel', 'crazy-rich-asians', 'the-bridge-on-the-river-kwai', 'amelie-2001', 'equals', '28-days-later-2002']
 const byId = new Map(scenes.map(s => [s.id, s]))
 export const sequence = Array.from(new Set([...featured.flatMap(id => byId.get(id) ?? []), ...scenes]))
+export const sceneTotal = scenes.length >= 1000 ? Math.floor(scenes.length / 1000) + ',000+' : String(scenes.length)
 export const alphabetical = [...scenes].sort((a, b) => a.film.localeCompare(b.film, 'en'))
 export const region = (scene: Scene) => [...new Set([scene.city, scene.country])].join(', ')
 export function cityLink(scene: Scene) {

@@ -35,7 +35,8 @@
     "alt": "A dark tanker faces the beach between scattered sunbathers and a tall lifeguard chair.",
     "credit": "Leave the World Behind (2023) · Atlas of Wonders",
     "kind": "frame",
-    "screenPosition": "bottom"
+    "screenPosition": "bottom",
+    "otherPanel": "film"
   },
   "placeView": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Sunken_meadow_boardwalk_sunset.jpg/960px-Sunken_meadow_boardwalk_sunset.jpg",

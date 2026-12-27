@@ -35,7 +35,13 @@
     "alt": "A child walks toward the camera between rusted steel trusses on a wooded trail.",
     "credit": "A Quiet Place (2018) · Atlas of Wonders",
     "kind": "frame",
-    "screenPosition": "top"
+    "screenPosition": "top",
+    "otherPanel": {
+      "source": "https://commons.wikimedia.org/wiki/File:Springtown_Truss_Bridge,_New_Paltz,_NY.jpg",
+      "credit": "Daniel Case · Springtown Truss Bridge, New Paltz, NY",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
   },
   "placeView": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Wallkill_River_Bridge.jpg/960px-Wallkill_River_Bridge.jpg",

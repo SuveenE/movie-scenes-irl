@@ -24,7 +24,42 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run check
+      - run: node tools/report-rights.mjs
+      - run: node tools/pages.mjs
       - run: npm ci --prefix mcp
       - run: npm test --prefix mcp
       - run: npx playwright install --with-deps chromium
       - run: npm run e2e
+      - name: Upload the tested site
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'SuveenE/movie-scenes-irl'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'SuveenE/movie-scenes-irl'
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - name: Check that this commit is still on top of main
+        id: current
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq '.sha')
+          if [ "$latest" = "$GITHUB_SHA" ]; then echo "publish=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Publish the verified build
+        if: steps.current.outputs.publish == 'true'
+        id: pages
+        uses: actions/deploy-pages@v5

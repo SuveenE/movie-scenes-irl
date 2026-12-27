@@ -36,7 +36,8 @@
     "alt": "People pass the arched entry of a long Gothic building in the black-and-white opening footage.",
     "credit": "Killers of the Flower Moon (2023) · Atlas of Wonders",
     "kind": "frame",
-    "screenPosition": "top"
+    "screenPosition": "top",
+    "otherPanel": "location"
   },
   "placeView": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/University_of_Oklahoma_September_2014_01_%28Carpenter_Hall%29.jpg/960px-University_of_Oklahoma_September_2014_01_%28Carpenter_Hall%29.jpg",

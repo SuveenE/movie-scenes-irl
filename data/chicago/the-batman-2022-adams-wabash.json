@@ -39,7 +39,8 @@
     "kind": "frame",
     "alt": "An elevated train approaches the platform at night, flanked by illuminated buildings.",
     "screenRatio": 2.5,
-    "screenPosition": "top"
+    "screenPosition": "top",
+    "otherPanel": "location"
   },
   "placeView": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/CTA_Night.jpg/960px-CTA_Night.jpg",

@@ -24,7 +24,7 @@
   "analysis": "The dark coats on both sides make a frame inside the picture. The person in red occupies the opening.",
   "hint": "From the pedestrian walkway, have a friend in red walk towards you with the cables behind them. Zoom slightly to bring the distant tower closer.",
   "ease": 4,
-  "angle": "different",
+  "angle": "context",
   "source": "https://www.filmapia.com/where-is-it-shot/films/kabhi-alvida-naa-kehna#tumhi-dekho-na-song-v",
   "caution": "Keep moving with pedestrian traffic and avoid photographing strangers up close.",
   "still": {
@@ -35,9 +35,12 @@
     "alt": "A bright red coat stands out in a crowd beneath the bridge cables."
   },
   "placeView": {
-    "url": "https://www.filmapia.com/media/images/property/Brooklyn_Bridge-2c9d40b36e77181d1fa1d2947cc4402e.jpg",
-    "source": "https://www.filmapia.com/scout/places/brooklyn-bridge",
-    "credit": "Filmapia",
-    "alt": "The Manhattan skyline behind the Brooklyn Bridge seen from the waterfront."
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Brooklyn_Bridge_Upper_Deck_Walkway.jpg/960px-Brooklyn_Bridge_Upper_Deck_Walkway.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_Upper_Deck_Walkway.jpg",
+    "credit": "Rodolfo Zosel (Realpicr) · Wikimedia Commons",
+    "alt": "Sunlight falls on the timber walkway and orange metal railings of the Brooklyn Bridge.",
+    "note": "Look along the walkway to find the span with cables behind the crowd.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 }
