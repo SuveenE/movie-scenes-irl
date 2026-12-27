@@ -1,0 +1,43 @@
+{
+  "id": "marriage-story-2019",
+  "film": "Marriage Story",
+  "year": 2019,
+  "imdb": "tt7653254",
+  "credits": {
+    "cinematography": [
+      "Robbie Ryan"
+    ],
+    "production": [
+      "Heyday Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marriage_Story"
+    ]
+  },
+  "country": "United States",
+  "city": "New York",
+  "place": "Times Square",
+  "lat": 40.7575,
+  "lon": -73.9858,
+  "scene": "A call from Nora",
+  "description": "Charlie walks through the Times Square crowd with a pale shirt showing between the edges of his jacket.",
+  "analysis": "Charlie’s head rises above the others and the light shirt draws the eye straight to him under the enormous signs.",
+  "hint": "On the pedestrian plaza, have a tall friend in an open dark jacket walk towards you. Stand still at chest height and leave the top half of the picture to the billboards.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/marriage-story#the-layers-call",
+  "caution": "Keep clear of crossings and frame any passersby from a distance.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Layers_Call-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/marriage-story#the-layers-call",
+    "kind": "frame",
+    "credit": "Marriage Story (2019) · Filmapia",
+    "alt": "Charlie walks through the Times Square crowd with a pale shirt showing between the edges of his jacket."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Times_Square-ee76190798d7ea9f1a74be16950cc143.jpg",
+    "source": "https://www.filmapia.com/scout/places/times-square",
+    "credit": "Filmapia",
+    "alt": "Bright billboards flank the road through Times Square."
+  }
+}

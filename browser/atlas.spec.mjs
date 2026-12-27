@@ -216,6 +216,7 @@ test('the matching angle filter uses reviewed pairs and keeps the link shareable
 
 test('search, regional filters and saved scenes survive navigation', async ({page}) => {
   await page.goto('/')
+  await expect(page.locator('.map-pin.selected')).toBeVisible()
   await page.keyboard.press('/')
   const search = page.getByRole('textbox')
   await search.fill('Amelie Paris')
