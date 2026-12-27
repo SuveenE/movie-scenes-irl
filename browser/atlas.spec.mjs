@@ -333,7 +333,7 @@ test('the contributor form downloads a valid scene and preserves edits', async (
     lat: '1.23', lon: '103.8', scene: 'A quiet afternoon', description: 'A fixture for the form.',
     source: 'https://example.org/location',
   }
-  for (const [name, value] of Object.entries(values)) await page.locator(`[name="${name}"]`).fill(value)
+  for (const [name, value] of Object.entries(values)) await page.locator(`form [name="${name}"]`).fill(value)
   await page.getByLabel('Ease of recreation').selectOption('4')
   await page.getByText('Preview scene').click()
   await expect(page.locator('.draft .ease')).toContainText('Ease of recreation 4/5')
@@ -369,7 +369,15 @@ test('frame-only search filters out stills and preserves the selection in the UR
 
 test('a linked preview opens its excerpt and stays out of the camera', async ({page}) => {
   const entry = catalog.find(s => s.still?.linkedPreview)
-  test.skip(!entry, 'No active excerpt preview')
+  if (!entry) {
+    const clip = catalog.find(s => s.sourceOnly?.film?.source.startsWith('https://www.youtube.com/'))
+    expect(clip).toBeTruthy()
+    await page.goto('/#scene/' + clip.id)
+    await expect(page.locator('.pair-film .absent a')).toHaveAttribute('href', clip.sourceOnly.film.source)
+    await expect(page.locator('.pair-film canvas')).toHaveCount(0)
+    await expect(page.getByText('Match the shot')).toHaveCount(0)
+    return
+  }
   await page.goto('/#scene/' + entry.id)
   await expect(page.locator('.pair-film[aria-busy=false] a:has(canvas)')).toHaveAttribute('href', entry.still.source)
   await expect(page.getByText('Slide to compare')).toHaveCount(0)
@@ -697,7 +705,7 @@ test('the station comparison displays only the upper film panel on the globe and
   }
 })
 
-test('a comparison shows the frame and location separately on the globe and in the guide', async ({page}) => {
+test('a comparison shows licensed panels separately and leaves unverified panels on the source site', async ({page}) => {
   const comparisons = catalog.filter(s => s.placeView?.screenPosition)
   async function checkPanel(selector, color, maxWidth) {
     const panel = page.locator(selector + '[data-ready]')
@@ -730,7 +738,39 @@ test('a comparison shows the frame and location separately on the globe and in t
     await checkPanel('.pair-place canvas.in-person', 2, 720)
     await expect(page.locator('.pair-label a')).toHaveCount(0)
   }
-  expect(comparisons.length).toBeGreaterThan(0)
+  const pairedLink = catalog.find(s => s.sourceOnly?.film?.reason === 'shared photo file')
+  expect(pairedLink).toBeTruthy()
+  await page.goto('/#globe/' + pairedLink.id)
+  await expect(page.locator('.preview-pair .mat').first()).toHaveAttribute('href', pairedLink.sourceOnly.film.source)
+  await expect(page.locator('.preview-pair .locator')).toBeVisible()
+  await expect(page.locator('.preview-pair canvas, .preview-pair img')).toHaveCount(0)
+  await page.goto('/#scene/' + pairedLink.id)
+  await expect(page.locator('.pair-film .absent a')).toHaveAttribute('href', pairedLink.sourceOnly.film.source)
+  await expect(page.locator('.pair-place figcaption a')).toHaveAttribute('href', pairedLink.sourceOnly.location.source)
+  await expect(page.locator('.pair-place .locator')).toBeVisible()
+  await expect(page.locator('.pair canvas, .pair img')).toHaveCount(0)
+  await expect(page.getByText('Match the shot')).toHaveCount(0)
+})
+
+test('a separate film stays inline next to the map and photo source', async ({page}) => {
+  const scene = catalog.find(s => s.still && s.sourceOnly?.location)
+  const urls = []
+  page.on('request', r => { if (r.resourceType() === 'image') urls.push(r.url()) })
+  await page.goto('/#scene/' + scene.id)
+  await expect(page.locator('.pair-film canvas[data-ready]')).toBeVisible()
+  await expect(page.locator('.pair-place .locator')).toBeVisible()
+  await expect(page.locator('.pair-place figcaption a')).toHaveAttribute('href', scene.sourceOnly.location.source)
+  expect(urls).toEqual([scene.still.url])
+})
+
+test('rounded catalog totals leave filtered counts exact', async ({page}) => {
+  await page.goto('/')
+  const total = Math.floor(catalog.length / 1000) + ',000+'
+  await expect(page.locator('.paging')).toContainText(total)
+  await page.goto('/#index')
+  await expect(page.locator('h1')).toContainText(total)
+  await page.goto('/#index?q=Rocky+1976')
+  await expect(page.locator('h1 .year')).toHaveText('1')
 })
 
 for (const width of [320, 390, 768, 1360]) {

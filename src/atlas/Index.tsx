@@ -8,7 +8,7 @@ import { FilterBar } from './FilterBar'
 import { locationImage, Locator } from './Media'
 import { Ease } from './Ease'
 import { BookmarkButton } from './Explore'
-import { alphabetical, cityFilms, filterParams, location, sceneLink, sequence, type Filters } from './discovery'
+import { alphabetical, cityFilms, filterParams, location, sceneLink, sceneTotal, sequence, type Filters } from './discovery'
 
 type Props = {
   saved: Set<string>
@@ -22,7 +22,7 @@ type Props = {
 }
 
 function Thumbnail({ scene }: {scene: Scene}) {
-  if (scene.placeView?.screenPosition) return <span className="thumb"><Locator scene={scene} compact /></span>
+  if (scene.sourceOnly?.location || scene.placeView?.screenPosition) return <span className="thumb"><Locator scene={scene} compact /></span>
   const url = locationImage(scene)
   return <span className="thumb">
     {url && <img key={url} loading="lazy" alt="" src={url} onError={e => { e.currentTarget.hidden = true }} />}
@@ -86,7 +86,7 @@ export function Index({ saved, toggleSaved, completed, onlySaved, done, popular,
       </span></h1>
       {!!savedHere && <a className="saved-here" href={'#saved?' + new URLSearchParams({ q: query })}>Saved here ({savedHere})</a>}
     </div> :
-      <h1>{onlySaved ? 'My scenes' : popular ? 'Popular reshoots' : 'Explore'} <span className="year">{results.length}</span></h1>}
+      <h1>{onlySaved ? 'My scenes' : popular ? 'Popular reshoots' : 'Explore'} <span className="year">{!onlySaved && !popular && results.length === alphabetical.length ? sceneTotal : results.length}</span></h1>}
     {onlySaved && <>
       <div className="library-tabs">
         <a href={remaining ? `#saved?${remaining}` : "#saved"} aria-current={!done ? 'page' : undefined}><Bookmark /> Saved <strong>{saved.size}</strong></a>

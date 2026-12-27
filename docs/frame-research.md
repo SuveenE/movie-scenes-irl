@@ -57,7 +57,7 @@ Three titles still need a match. We could not verify the exact lake in *Children
 
 ### Reaching 2,000 films
 
-Starting with 1,314 films, we matched 102 of the 686 requests and added 584 more films from other searches. We prioritized the chart gaps, used IMDb vote counts to find widely seen films and included regional hits. Each new guide has a distinct IMDb title ID. The atlas now has 2,013 guides for 2,000 films.
+Starting with 1,314 films, we matched 102 of the 686 requests and added 584 more films from other searches. We prioritized the chart gaps, used IMDb vote counts to find widely seen films and included regional hits. Each new guide has a distinct IMDb title ID. The atlas reached 2,000+ scenes across 2,000 films.
 
 Of those 686 additions, 183 show a matching angle and 318 show a similar angle. Another 94 show the same place from a different angle. The remaining 91 offer location context. For example, [The Hunger Games](../data/world/the-hunger-games-2012.json) shows how the falls line up behind Katniss. [Knives Out](../data/filmapia/knives-out-2019.json) pairs a room in the film with a view of the mansion used for interiors. The [image credits](../ATTRIBUTION.md) and [rights report](../COPYRIGHT.md#audit-a-release) cover these sources separately.
 

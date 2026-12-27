@@ -100,7 +100,7 @@ export default function Globe({ scenes, selected, choose }: Props) {
           onBlur={() => setHover(null)}
           onClick={() => count > 1 ? show(pin) : choose(scene)}>
           <span className={count > 1 ? 'pin-count' : 'pin-dot'}>{count > 1 ? count : null}</span>
-          {active && !tip && pin.y > 52 && scene.city.length < (size < 400 ? 14 : 22) && <span className={pin.x > size * .63 ? 'callout flipped' : 'callout'}>{scene.city}</span>}
+          {active && !tip && pin.y > 52 && scene.city.length < (size < 400 ? 14 : 22) && <span className={pin.x > size / 2 ? 'callout flipped' : 'callout'}>{scene.city}</span>}
         </button>
       })}
       {tip && <PinTip pin={tip} size={size} />}
