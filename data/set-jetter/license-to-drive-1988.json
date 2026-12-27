@@ -14,11 +14,11 @@
       "https://en.wikipedia.org/wiki/License_to_Drive"
     ]
   },
-  "place": "El Rey Theatre, 5517 Wilshire Boulevard",
+  "place": "El Rey Theatre, 5515 Wilshire Boulevard",
   "city": "Los Angeles",
   "country": "United States",
-  "lat": 34.062448,
-  "lon": -118.349596,
+  "lat": 34.062447,
+  "lon": -118.349576,
   "scene": "Theater crowds",
   "description": "People spill out onto the pavement beneath a glowing red theater name.",
   "analysis": "The lit canopy runs across the frame like a ceiling over the crowd.",
@@ -42,5 +42,6 @@
     "alt": "A projecting marquee seen from a low angle.",
     "credit": "Robert Patterson · Set-Jetter",
     "screenPosition": "top"
-  }
+  },
+  "reference": "https://www.theelrey.com/"
 }
