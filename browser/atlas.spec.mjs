@@ -660,7 +660,7 @@ test('the station comparison displays only the upper film panel on the globe and
 })
 
 test('a comparison shows the frame and location separately on the globe and in the guide', async ({page}) => {
-  const scene = catalog.find(s => s.placeView?.screenPosition)
+  const comparisons = catalog.filter(s => s.placeView?.screenPosition)
   async function checkPanel(selector, color, maxWidth) {
     const panel = page.locator(selector + '[data-ready]')
     await expect(panel).toBeVisible()
@@ -670,19 +670,27 @@ test('a comparison shows the frame and location separately on the globe and in t
       const image = new Image()
       image.src = 'data:image/png;base64,' + png
       await image.decode()
-      const canvas = document.createElement('canvas')
-      const ctx = canvas.getContext('2d')
-      ctx.drawImage(image, 0, 0, 1, 1)
+      const ctx = document.createElement('canvas').getContext('2d')
+      // Sample inside the picture. Letterboxing varies with the film aspect ratio.
+      const x = Math.floor(image.width / 2)
+      const y = Math.floor(image.height / 2)
+      ctx.drawImage(image, x, y, 1, 1, 0, 0, 1, 1)
       return [...ctx.getImageData(0, 0, 1, 1).data]
     }, (await panel.screenshot()).toString('base64'))
     expect(sample[color]).toBeGreaterThan(240)
     expect(sample[2 - color]).toBeLessThan(15)
   }
-  await page.goto('/#globe/' + scene.id)
-  await checkPanel('.preview-pair canvas.on-screen', 0, 360)
-  await checkPanel('.preview-pair canvas.location-photo', 2, 360)
-  await page.goto('/#scene/' + scene.id)
-  await checkPanel('.pair-film canvas.on-screen', 0, 720)
-  await checkPanel('.pair-place canvas.in-person', 2, 720)
-  await expect(page.locator('.pair-label a')).toHaveCount(0)
+  for (const position of ['top', 'bottom']) {
+    const scene = comparisons.filter(s => s.still.screenPosition === position)
+      .sort((a, b) => b.still.screenRatio - a.still.screenRatio)[0]
+    if (!scene) continue
+    await page.goto('/#globe/' + scene.id)
+    await checkPanel('.preview-pair canvas.on-screen', 0, 360)
+    await checkPanel('.preview-pair canvas.location-photo', 2, 360)
+    await page.goto('/#scene/' + scene.id)
+    await checkPanel('.pair-film canvas.on-screen', 0, 720)
+    await checkPanel('.pair-place canvas.in-person', 2, 720)
+    await expect(page.locator('.pair-label a')).toHaveCount(0)
+  }
+  expect(comparisons.length).toBeGreaterThan(0)
 })
