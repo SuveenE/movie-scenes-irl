@@ -1,16 +1,13 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { framingNotes } from '../src/catalog/schema.ts'
+import { setupNotes } from '../src/catalog/schema.ts'
 import { framingSteps, panelLayout } from '../src/guide/framing.ts'
 
-test('framing points use the full displayed image and require independent captions', () => {
-  const film = { x: 30, y: 26, label: 'Keep the tower left' }
-  const location = { x: 61, y: 51, label: 'Aim for the bridge' }
-  assert.ok(framingNotes.safeParse({ rome: { film, location } }).success)
-  for (const patch of [{x: 101}, {y: -1}, {label: ' '}, {label: 'a'.repeat(41)}]) {
-    assert.equal(framingNotes.safeParse({ rome: { film, location: { ...location, ...patch } } }).success, false)
+test('setup notes require nonblank text of at most 180 characters per scene', () => {
+  assert.ok(setupNotes.safeParse({ rome: 'a'.repeat(180) }).success)
+  for (const setup of [' ', 'a'.repeat(181), { setup: 'Center the bridge.' }]) {
+    assert.equal(setupNotes.safeParse({ rome: setup }).success, false)
   }
-  assert.equal(framingNotes.safeParse({ rome: { film } }).success, false)
 })
 
 test('numbered directions preserve the author’s order, restrictions and punctuation', () => {
@@ -21,8 +18,8 @@ test('numbered directions preserve the author’s order, restrictions and punctu
   assert.match(framingSteps({ ...single, angle: 'context' })[0], /film frame/)
   assert.equal(framingSteps(single)[1], single.hint)
   const setup = 'Center the railing post.'
-  assert.deepEqual(framingSteps({ ...single, framing: { setup } }), [setup, single.hint])
-  assert.deepEqual(framingSteps({ hint: 'Stay on the path. Look up.', framing: { setup } }),
+  assert.deepEqual(framingSteps({ ...single, setup }), [setup, single.hint])
+  assert.deepEqual(framingSteps({ hint: 'Stay on the path. Look up.', setup }),
     [setup, 'Stay on the path.', 'Look up.'])
 })
 

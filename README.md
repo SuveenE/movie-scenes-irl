@@ -33,10 +33,10 @@ Start with [*Rocky* (1976)](data/world/rocky-1976.json). On the [Philadelphia Mu
 *The app opens with Rocky. This screenshot shows the Amsterdam example. Film frame © Blender Foundation, [mango.blender.org](https://mango.blender.org/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Canal photo by Fons Heijnsbroek, CC0.*
 
 1. Spin the globe. Hover over a pin or focus it with Tab to see the places it covers. Tap a group to choose a scene. Use the search box in larger groups to find a city or country. The globe pairs the selected film frame with a location photo. Open **Explore** or press `/` to search by place, movie or year. Select several scores, decades or photo angles. Use **Sort by** to put the easiest or hardest shots first while keeping every matching scene. A scene can match any choice in each menu and must match every active menu. Choose **Easy shots only** for scenes rated 4 or 5 that support live capture. Check **Film frames only** to limit the results to sourced screen captures.
-2. Open a guide. Use **Show map** to check the area or **Open in Google Maps** for directions. The pin marks the location and may be some distance from the camera position.
-3. Compare the film frame and location photo. Tap an image for a closer look or **Hide notes** for an unobstructed view. Check off the numbered steps as you line up your shot. Each caption links to its source. Open **Scene notes & credits** to read about the composition and see who filmed it.
+2. Open a guide. On a phone, tap the venue name to expand the map. On desktop, choose **Show map**. Select **Google Maps** for directions or tap the coordinates below it to copy them. The pin marks the location and may be some distance from the camera position.
+3. Compare the film frame and location photo. Tap an image for a closer look. Check off the numbered steps as you line up your shot. Each caption links to its source. Open **Scene notes** to see how the shot works. **Credits & sources** lists the filmmakers and the references for that scene.
 4. Where filming is allowed, choose **Match the shot** to line up the camera with a translucent guide.
-5. Save your cropped JPEG. Your photos stay on your device. The film image and guide marks stay out of the download.
+5. Save your cropped JPEG. Your photos stay on your device. The saved photo excludes the film image.
 
 ### Connect your AI assistant
 
@@ -65,16 +65,16 @@ Choose [Matching angle](http://localhost:4173/#index?angle=aligned) for photos w
 
 Bookmark places you want to try. After the shot, select **Mark as recreated**. The **Saved** page keeps separate lists of bookmarks and completed shots in this browser. It stores scene IDs only. Clearing site data removes the lists.
 
-![Tears of Steel beside a present-day photograph of the Amsterdam canal, with two alignment points and framing instructions](docs/screenshots/amsterdam.png)
+![Tears of Steel beside a present-day photograph of the Amsterdam canal, with coordinates and framing instructions](docs/screenshots/amsterdam.png)
 
-*Film frame © Blender Foundation, [mango.blender.org](https://mango.blender.org/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Canal photo by Fons Heijnsbroek, CC0. The app overlays the two markers. [Screenshot credits](docs/screenshots/README.md).*
+*Film frame © Blender Foundation, [mango.blender.org](https://mango.blender.org/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Canal photo by Fons Heijnsbroek, CC0. [Screenshot credits](docs/screenshots/README.md).*
 
 ## Explore on a phone
 
 <p>
   <img src="docs/screenshots/globe-mobile.png" width="32%" alt="The globe with the film frame and location photo side by side on a phone">
   <img src="docs/screenshots/sri-lanka.png" width="32%" alt="Four Sri Lankan filming locations in the index">
-  <img src="docs/screenshots/amsterdam-mobile.png" width="32%" alt="The film and location photos stacked on a phone">
+  <img src="docs/screenshots/amsterdam-mobile.png" width="32%" alt="The film and location photos side by side on a phone">
 </p>
 
 | Search | Places to try |
@@ -155,7 +155,7 @@ For a pull request, choose **Add a scene** in the app footer. Preview the detail
 | [Catalog](tools/catalog.mjs) | Validates individual scene files with [Zod](src/catalog/schema.ts), checks frame hashes and joins [photo credits](data-credits/) at build time. |
 | [Contributions](src/contribute/) | Uses the same scene schema in the browser to generate a file for review. |
 
-The catalog and globe are built locally. The browser requests external images directly from their hosts, which can see normal request information such as the visitor’s IP address. Choosing **Show map** loads an embedded [OpenStreetMap](https://www.openstreetmap.org/copyright) view for the selected scene. Source links and Google Maps open third-party pages when selected.
+The catalog and globe are built locally. The browser requests external images directly from their hosts, which can see normal request information such as the visitor’s IP address. Expanding the map loads an embedded [OpenStreetMap](https://www.openstreetmap.org/copyright) view for the selected scene. Source links and Google Maps open third-party pages when selected.
 
 ## Verify a change
 

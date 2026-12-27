@@ -45,22 +45,9 @@ For an existing pair, update [data-angles.json](data-angles.json) whenever eithe
 
 Add a short `note` to the photo record when an important detail falls outside the picture. Keep the photographer, source and license with the replacement.
 
-## Mark the details to line up
+## Write the framing steps
 
-Write the framing instructions in `hint`, one sentence per step. Keep access restrictions in `caution` so visitors see them before the checklist. For a one-sentence hint, you can add a short first step in `setup` (up to 180 characters).
-
-To add hand-drawn notes, find one useful detail in each image. Add the scene ID to [data-framing.json](data-framing.json) with both points. For example, the Rome guide uses this entry.
-
-```json
-{
-  "bonnie-and-clyde-italian-style-1983": {
-    "film": { "x": 30, "y": 26, "label": "Keep the tower left" },
-    "location": { "x": 61, "y": 51, "label": "Aim for the bridge" }
-  }
-}
-```
-
-Measure whole percentages within each displayed image after cropping, excluding any padding. Measure `x` from the left and `y` from the top. Use at most 40 characters per label. If the viewpoints differ, describe a detail visible in that specific image. Recheck both marks on a phone and a large screen whenever a source or crop changes. Omit the entry if you cannot verify both images.
+Write one sentence per step in `hint`. Keep access restrictions in `caution` so visitors see them before the checklist. For a one-sentence hint, you can add a first step in [data-framing.json](data-framing.json). Use the scene ID as the key and a single instruction of up to 180 characters as the value.
 
 ## What to record
 

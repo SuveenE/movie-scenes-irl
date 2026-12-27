@@ -13,12 +13,8 @@
 .pair-image { width: 100%; position: relative; display: grid; place-items: center; border-radius: 6px; overflow: hidden; background: var(--wash); }
 .pair-film .pair-image { background: #131518; }
 .picture { position: absolute; }
-.picture > img, .picture canvas, .picture .locator, .picture > a, .sketch {
+.picture > img, .picture canvas, .picture .locator, .picture > a {
   display: block; width: 100%; height: 100%; position: absolute; inset: 0; object-fit: contain;
-}
-.sketch {
-  fill: none; stroke: #ffea69; stroke-width: .85; stroke-linecap: round; stroke-linejoin: round;
-  pointer-events: none; filter: drop-shadow(0 1px 1.3px #292015a1);
 }
 .enlarge { position: absolute; inset: 0; justify-content: end; align-items: end; border-radius: 6px; }
 .enlarge .lucide { height: 32px; width: 32px; padding: 7px; color: white; background: #111b; margin: 10px; border-radius: 5px; }
@@ -29,34 +25,20 @@
 .pair figcaption { padding-top: 9px; overflow-wrap: anywhere; font-size: 13px; line-height: 1.5; color: var(--muted); }
 .pair figcaption a { display: inline; }
 .pair figcaption a .lucide { width: 13px; height: 13px; vertical-align: middle; }
-.pair figcaption p:not(.pencil) { margin-top: 3px; color: var(--muted); font-size: inherit; }
-.pencil { font: 620 clamp(22px, 2vw, 29px)/1.1 var(--hand); color: var(--accent); margin-bottom: 6px; }
+.pair figcaption p { margin-top: 3px; color: var(--muted); font-size: inherit; }
 .loading, .absent { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--wash); padding: 6px; gap: 6px; font-size: 14px; text-align: center; }
 .absent a { text-decoration: underline; }
 .guide-zoom { max-width: calc(100vw - 20px); color: var(--ink); background: var(--paper); border: none; padding: 0 8px 8px; border-radius: 9px; }
 .guide-zoom::backdrop { background: #111926ce; }
 .guide-zoom .round { margin-left: auto; display: flex; }
-.guide-zoom > div { position: relative; }
-.guide-zoom canvas { display: block; width: 100%; }
-.guide-zoom .pencil { margin: 10px 6px 4px; }
-.target { position: absolute; z-index: 1; width: 44px; height: 44px; transform: translate(-50%, -50%); }
-.target::before { content: ''; width: 21px; height: 21px; border-radius: 50%; border: 2px solid white; box-shadow: 0 0 0 1px #142336a8, inset 0 0 0 1px #142336a8; }
-.target[aria-pressed=true]::before { border-color: #ffcf78; }
-.target span { position: absolute; bottom: 68%; right: 68%; box-shadow: 0 0 0 2px white, 0 0 6px #0006; }
-.target.on-left span { right: auto; left: 68%; }
-.target.at-top span { bottom: auto; top: 68%; }
+.guide-zoom canvas { display: block; }
 @media (max-width: 740px) {
   .pair { column-gap: 10px; }
   .pair-heading { flex-direction: column; align-items: start; justify-content: start; font-size: 14px; gap: 2px; padding: 11px 0 7px; }
   .pair-heading span + span { font-size: 12px; }
   .pair-heading .lucide, .absent > .lucide { display: none; }
   .pair figcaption { font-size: 12px; padding-top: 7px; }
-  .pencil { font-size: clamp(18px, 5.3vw, 24px); }
   .enlarge .lucide { margin: 4px; width: 23px; height: 23px; padding: 4px; }
-  .picture .sketch { stroke-width: 1.45; }
-  .target { width: 30px; height: 30px; }
-  .guide .target span { font-size: 12px; width: 18px; height: 18px; }
-  .target::before { width: 13px; height: 13px; }
   .absent, .loading { gap: 1px; font-size: 12px; line-height: 1.2; }
 }
 @media (max-width: 380px) {

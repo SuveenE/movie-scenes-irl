@@ -1,13 +1,14 @@
 import { useEffect, useState } from 'react'
-import { ArrowLeft, CodeXml, Globe2, Bookmark, Search, Plus, Github } from 'lucide-react'
+import { ArrowLeft, ArrowUpRight, CodeXml, Globe2, Bookmark, Search, Plus, Github } from 'lucide-react'
 import { destination } from './catalog'
-import { filterParams, github, globeLink, region, route, type Filters } from './atlas/discovery'
+import { filterParams, github, globeLink, newScene, region, route, type Filters } from './atlas/discovery'
 import { Explore } from './atlas/Explore'
 import { MissingFrames } from './atlas/MissingFrames'
 import { Index } from './atlas/Index'
 import { Copyright } from './guide/Copyright'
 import { Developer } from './developer/Developer'
 import { Guide, GuideTools } from './guide/Guide'
+import { AtlasCredits } from './guide/GuideDetails'
 import { AddScene } from './contribute/AddScene'
 import { useCollection } from './atlas/useCollection'
 import './style.css'
@@ -71,8 +72,11 @@ export default function App() {
       research ? <MissingFrames filters={filters} change={change} /> :
       <Index saved={saved.items} toggleSaved={saved.toggle} completed={completed.items} popular={popular} done={done}
         onlySaved={view === 'saved'} filters={filters} change={change} />}
-    <footer>
-      <span><a href="https://metatake.net/">Metatake</a> · <a href="https://moviemaps.org/">MovieMaps</a> · <a href="https://movieloci.com/">Movieloci</a> · <a href={github + '/blob/main/ATTRIBUTION.md'}>All credits</a> · <a href={view === 'scene' || view === 'globe' ? '#copyright/' + scene.id : '#copyright'}>Copyright &amp; takedowns</a></span>
+    <footer className={view === 'scene' ? 'guide-footer' : undefined}>
+      {view === 'scene' ? <div className="guide-feedback">
+        <a href={newScene + '&title=' + encodeURIComponent('Correction for ' + scene.film)}>Suggest a correction <ArrowUpRight /></a>
+        <a href={'#copyright/' + scene.id}>Report a rights concern</a>
+      </div> : <span><AtlasCredits /> · <a href={view === 'globe' ? '#copyright/' + scene.id : '#copyright'}>Copyright &amp; takedowns</a></span>}
       {view === 'scene' && developer}
       <a href="#add"><Plus /> Add a scene</a>
       <a href={github} aria-label="GitHub"><Github /></a>
