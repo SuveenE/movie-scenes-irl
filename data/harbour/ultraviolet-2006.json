@@ -1,0 +1,46 @@
+{
+  "id": "ultraviolet-2006",
+  "film": "Ultraviolet",
+  "year": 2006,
+  "imdb": "tt0370032",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Connaught Road walkway by Jardine House",
+  "lat": 22.282936456671706,
+  "lon": 114.15885508060455,
+  "scene": "The stairs to Jardine House",
+  "description": "A steep flight of steps rises to the elevated walkway in Central.",
+  "hint": "Face the staircase from the side of the public approach and align its middle rail with the towers above.",
+  "analysis": "The lit handrail divides the frame into two nearly identical halves. Blue reflections on the walls make the short ascent look surprisingly deep.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2017/01/ultraviolet-milla-jovovich-2006_22.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJEZPjt3cIpxZYsbbqwBgiJGR7MRTfZKqVhqE8vf2OOCk4hMcVnLTtxbOUltFhYXi1wrj1CHXs72ssifks1cCQ8WdpA0DUMdRC1T7tSK4RodQoyq5NsR9Tj9tkoHCccl9RExAYMXAN4XIn/s400-rw/vlcsnap-00013.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2017/01/ultraviolet-milla-jovovich-2006_22.html",
+    "credit": "Ultraviolet (2006) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A steep flight of steps rises to the elevated walkway in Central.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/HK_Jardine_House.jpg/960px-HK_Jardine_House.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:HK_Jardine_House.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "WiNG · Wikimedia Commons",
+    "alt": "Circular windows cover the tall, pale façade of Jardine House.",
+    "note": "The photograph identifies the round-windowed building served by the walkway."
+  },
+  "credits": {
+    "cinematography": [
+      "Arthur Wong"
+    ],
+    "production": [
+      "Screen Gems",
+      "Ultravi Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ultraviolet_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "context"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "mr-vampire-1985",
+  "film": "Mr. Vampire",
+  "year": 1985,
+  "imdb": "tt0089371",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Tang Chung Ling Ancestral Hall",
+  "lat": 22.4974519,
+  "lon": 114.1527371,
+  "scene": "Torches outside the hall",
+  "description": "Villagers gather beside the ancestral hall after a vampire attack.",
+  "hint": "Compare the roof profile against the sky and let the foreground remain dark in a twilight photograph.",
+  "analysis": "Pools of warm torchlight punctuate the dark courtyard. Smoke picks up that light just above the figures and separates them from the tiled roof.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2024/04/mr-vampire-lam-ching-ying-1985-lung.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgz_1esJOnP5Rd3fve6n6S6B1Axbm2Y1UjrtdyIbbVj4Nr4sCc-07IQwjYImkGuHzfnJaoCFGZ9lid_3fAmBXweLiiPXqgXJAStFy2FmI0BLMKde5t7GMaAjvrxLT_qOhAiMQOprVzbpe1H0qaqjZcPB2eVEIdyfKHTrieZdtGElxLdGt-6WMPOqJMy3CQ/w400-h225-rw/vlcsnap-2024-04-24-23h34m11s297.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2024/04/mr-vampire-lam-ching-ying-1985-lung.html",
+    "credit": "Mr. Vampire (1985) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Villagers gather beside the ancestral hall after a vampire attack.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Tang_Chung_Ling_Ancestral_Hall.JPG/960px-Tang_Chung_Ling_Ancestral_Hall.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Tang_Chung_Ling_Ancestral_Hall.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "Isaac Wong ( 惡德神父 ) ( Father Vice (惡德神父) ) · Wikimedia Commons",
+    "alt": "A carved stone gateway stands beneath the tiled roofs of Tang Chung Ling Ancestral Hall.",
+    "note": "The comparison looks directly toward the hall. The open ground has become a car park."
+  },
+  "caution": "Stay in public space and respect the hall’s worship areas.",
+  "credits": {
+    "cinematography": [
+      "Peter Ngor"
+    ],
+    "production": [
+      "Bo Ho Films Co., Ltd.",
+      "Paragon Films Ltd."
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mr._Vampire"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "election-2005",
+  "film": "Election",
+  "year": 2005,
+  "imdb": "tt0434008",
+  "credits": {
+    "cinematography": [
+      "Cheng Siu-Keung"
+    ],
+    "production": [
+      "Milkyway Image",
+      "One Hundred Years of Film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Election_(2005_film)"
+    ]
+  },
+  "place": "Kowloon Reservoir main dam",
+  "country": "Hong Kong",
+  "city": "Hong Kong",
+  "lat": 22.35381,
+  "lon": 114.15323,
+  "scene": "Leaving the reservoir",
+  "description": "A car rounds the bend on the dam after Lok takes his son fishing.",
+  "hint": "From the tree-lined approach, look along the curve of the dam. Keep the pale structure near the left edge and leave gaps between the branches.",
+  "analysis": "A narrow sweep of pale concrete cuts through an almost continuous blue-green landscape. The tree trunks briefly hide the road as it curves away.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2021/01/election-simon-yam-2005-kowloon.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbO4ovJnu2F6QPgO05D6rRFhYwnzjFHIjRY7eWX3_9FMvXB7v4BNo2ojHf-cpjcBTJmEkRRgkL9pZG2xKcAcMosEFWLWS1fDKRjP8R9d6HYYRuX8YEtO-maz46xT-cyEQWMwVrRFT1ic_w/w400-h170-rw/vlcsnap-2021-01-03-12h57m52s202.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2021/01/election-simon-yam-2005-kowloon.html",
+    "kind": "frame",
+    "credit": "Election (2005) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A car rounds the bend on the dam after Lok takes his son fishing."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Kowloon_Reservoir_Main_Dam_02.jpg/960px-Kowloon_Reservoir_Main_Dam_02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kowloon_Reservoir_Main_Dam_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Underwaterbuffalo · Wikimedia Commons",
+    "alt": "A low concrete wall runs along the top of the dam beside Kowloon Reservoir.",
+    "note": "The photograph looks across the dam from the path. The film shows the road through the trees."
+  },
+  "ease": 4,
+  "angle": "different",
+  "caution": "Stay on the marked path and keep clear of traffic and the water."
+}

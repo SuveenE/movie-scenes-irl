@@ -1,0 +1,50 @@
+{
+  "id": "the-guardians-1995",
+  "film": "The Guardians",
+  "year": 1995,
+  "imdb": "tt0112366",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Hung Hom Ferry Pier",
+  "lat": 22.30140560207383,
+  "lon": 114.19013500213623,
+  "scene": "The pursuit resumes",
+  "description": "The men pursue their quarry outside Hung Hom Ferry Pier.",
+  "hint": "From the public pavement, line up the roof of a parked car below two companions with the pier roof behind them.",
+  "analysis": "A strip of car roof cuts across the actors at chest height. The terminal’s straight roofline repeats that division behind them.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2018/07/les-anges-gardiens-gerard-depardieu_59.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3UD3rrM6tKpwyJrYQlrZH_dRVS_66L5xe34AjUWciXMpqBoJ44b18TNLzJD4ckHqJ3eBTAaAZCebgzzgbPaPlt6dReDku873CkKU7WA2oGRPwcdeDDbyc1uhWf_-DNaSVLRHWUZZqqf_H/s400-rw/vlcsnap-00017.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2018/07/les-anges-gardiens-gerard-depardieu_59.html",
+    "credit": "The Guardians (1995) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The men pursue their quarry outside Hung Hom Ferry Pier.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Hung_Hom_Ferry_Piers_viewed_from_Victoria_Harbour.jpg/960px-Hung_Hom_Ferry_Piers_viewed_from_Victoria_Harbour.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hung_Hom_Ferry_Piers_viewed_from_Victoria_Harbour.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Ceeseven · Wikimedia Commons",
+    "alt": "A flat-roofed pier projects from the Hung Hom waterfront below a block of blue windows.",
+    "note": "The terminal is seen from the water. The sequence cuts between two different piers."
+  },
+  "credits": {
+    "cinematography": [
+      "Christophe Beaucarne",
+      "Jean-Yves Le Mener",
+      "Christophe Legal"
+    ],
+    "production": [
+      "Gaumont",
+      "TF1 Films Production",
+      "Funny Films",
+      "Vaudeville Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Les_Anges_gardiens"
+    ]
+  },
+  "ease": 3,
+  "angle": "different"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "company-2002",
+  "film": "Company",
+  "year": 2002,
+  "imdb": "tt0296574",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Aberdeen Harbour",
+  "lat": 22.245562,
+  "lon": 114.1548592,
+  "scene": "Business on the water",
+  "description": "Mallik and his companions talk aboard a boat in Aberdeen Harbour.",
+  "hint": "From the promenade, crouch low and keep a companion on the right with the towers rising behind.",
+  "analysis": "The low angle gives one figure nearly the full height of the frame. The boat’s white canopy divides the party from the skyline.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2025/08/company-ajay-devgan-2002-aberdeen.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYihwuSe3_5NNwEHXEkpMwndXxof6eI2_ubv3X0v2LNAii4Fb7dyFtlG0FWxl4kiqHvc2Kh8zryU4Po164UCWEHUWpxq1qeAjnEIYTzljP9TRmMwq7iLJxkZNyXweKB327GQ10XSvqbEIlE6BLfzAplD4kTfOwWyv4myHedhM6izV1wA2lT8xu2sEgE-c/w400-h168-rw/Screenshot%202025-06-01%20220854.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2025/08/company-ajay-devgan-2002-aberdeen.html",
+    "credit": "Company (2002) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Mallik and his companions talk aboard a boat in Aberdeen Harbour.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Aberdeen_Harbour_in_2016.jpg/960px-Aberdeen_Harbour_in_2016.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aberdeen_Harbour_in_2016.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Ceeseven · Wikimedia Commons",
+    "alt": "Crowded moorings and residential towers around the basin at Aberdeen Harbour.",
+    "note": "An overview of the channel where the boat sequence was filmed."
+  },
+  "credits": {
+    "cinematography": [
+      "Hemant Chaturvedi"
+    ],
+    "production": [
+      "Varma Corporation",
+      "Vyjayanthi Movies",
+      "Bayview Projects LLP"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Company_(2002_film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "different"
+}

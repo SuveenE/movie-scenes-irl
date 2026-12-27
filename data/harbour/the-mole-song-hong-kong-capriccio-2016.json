@@ -1,0 +1,45 @@
+{
+  "id": "the-mole-song-hong-kong-capriccio-2016",
+  "film": "The Mole Song: Hong Kong Capriccio",
+  "year": 2016,
+  "imdb": "tt5328802",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Victoria Peak",
+  "lat": 22.271456730881805,
+  "lon": 114.15119842838978,
+  "scene": "Arrival over the city",
+  "description": "The story moves to Hong Kong with a view over the towers from the Peak.",
+  "hint": "At a public lookout, line up the harbour across the upper half. Use a low railing in place of the stone wall.",
+  "analysis": "A rough band of stone dominates the foreground while the city fades to pale gold. The film added the wall to the skyline view.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2020/03/the-mole-song-hong-kong-capriccio-toma.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkUlvMNVSkr1W0-CHSjuiKgtgMxtgzoOYQS3BGeqTk1yySSpgVzKlzrULpidoh2dA7AD9J9zJvOPxAaXpaGdU3_oICXPnflLlOgCxlseyobtLqJ3g9oeHz82cDjsDwfndlyZUdEmDV-Lz1/s400-rw/vlcsnap-00001.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2020/03/the-mole-song-hong-kong-capriccio-toma.html",
+    "credit": "The Mole Song: Hong Kong Capriccio (2016) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The story moves to Hong Kong with a view over the towers from the Peak.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Hong_Kong_Skyline_view_from_the_peak_2017.jpg/960px-Hong_Kong_Skyline_view_from_the_peak_2017.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline_view_from_the_peak_2017.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Simeon W from Wellington, New Zealand · Wikimedia Commons",
+    "alt": "A daylight view down the wooded slopes of the Peak to the city and harbour.",
+    "note": "The photograph shows the view without the stone wall added for the film."
+  },
+  "credits": {
+    "cinematography": [
+      "Nobuyasu Kita"
+    ],
+    "production": [
+      "Oriental Light and Magic"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Mole_Song:_Hong_Kong_Capriccio"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar"
+}

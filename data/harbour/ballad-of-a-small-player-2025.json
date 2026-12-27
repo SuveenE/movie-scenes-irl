@@ -1,0 +1,48 @@
+{
+  "id": "ballad-of-a-small-player-2025",
+  "film": "Ballad of a Small Player",
+  "year": 2025,
+  "imdb": "tt32063098",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Pak Nai shore",
+  "lat": 22.4398004,
+  "lon": 113.9475691,
+  "scene": "A bench in the dark",
+  "description": "Doyle and Dao Ming sit in the darkness facing the lights across Deep Bay.",
+  "hint": "Keep a dark foreground and run the lighted shoreline just above the middle.",
+  "analysis": "A thin band of distant lights separates sky from water. Two small reflections draw attention to the almost invisible bench below.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2026/01/ballad-of-small-player-colin-farrell_01867486111.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkdC9svgAOHNE6X7ZoyuGjalYM_DBYXb_YkLO_gIYbHu0CTnBtpEYACY0_IgEdCmDJ0AQDJwx4uTYlo1I4XbND3anbl9t5WzKO0U-TZt0cUxDAr8P_8zp_3l5Z-bUxCEyW63g3D9o3uB3kpb30z3b0Dyzxb5d5ovVPqc5sYyTkOseBw62BU1EFFDeqHow/w400-h181-rw/vlcsnap-2025-11-10-20h34m02s811.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2026/01/ballad-of-small-player-colin-farrell_01867486111.html",
+    "credit": "Ballad of a Small Player (2025) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Doyle and Dao Ming sit in the darkness facing the lights across Deep Bay.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Sheung_Pak_Lai_2011.jpg/960px-Sheung_Pak_Lai_2011.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sheung_Pak_Lai_2011.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Wing1990hk · Wikimedia Commons",
+    "alt": "Greenery borders the tidal shore at Pak Nai with Deep Bay stretching out on the right.",
+    "note": "A daylight view of the tidal shore."
+  },
+  "caution": "Stay on firm public paths. Keep off tidal mudflats.",
+  "credits": {
+    "cinematography": [
+      "James Friend"
+    ],
+    "production": [
+      "Good Chaos",
+      "Nine Hours",
+      "Stigma Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ballad_of_a_Small_Player"
+    ]
+  },
+  "ease": 3,
+  "angle": "context"
+}

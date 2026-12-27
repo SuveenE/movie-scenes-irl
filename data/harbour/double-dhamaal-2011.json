@@ -1,0 +1,45 @@
+{
+  "id": "double-dhamaal-2011",
+  "film": "Double Dhamaal",
+  "year": 2011,
+  "imdb": "tt1728239",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Central Piers",
+  "lat": 22.2860301,
+  "lon": 114.1624355,
+  "scene": "A plan by the water",
+  "description": "The friends discuss how to get back at Kabir on the waterfront.",
+  "hint": "Place a companion just left of centre with the pier lights in the gap to the right.",
+  "analysis": "An outstretched arm leads away from the bright face into the deepest shadow. Small blue lights suggest how far the harbour extends.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2026/09/double-dhamaal-sanjay-dutt-2011-central.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifF1-u2BZ3tfxjec-UFQKPTKqTA1ImOogZz-ApRlJ3IhqNwS6s5WRtdkwlhJUAvr-e6JhGXJAfjhd5bwWhXLwtKAOkLS0gJ4-W4WJUBA3Xh4gSgTGuDwrmdAyc03AlKSowTxM3VP2wXxGkr1WUJU8A5I7Wxak2I7iAAMb_a4kgttDy3-bjW1r5adfJD9c/w400-h171-rw/Screenshot%202026-08-10%20125853.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2026/09/double-dhamaal-sanjay-dutt-2011-central.html",
+    "credit": "Double Dhamaal (2011) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The friends discuss how to get back at Kabir on the waterfront.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Central_Piers_Overview_2010.jpg/960px-Central_Piers_Overview_2010.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Central_Piers_Overview_2010.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "WiNG · Wikimedia Commons",
+    "alt": "An elevated view of the piers projecting from the Central waterfront into Victoria Harbour.",
+    "note": "The photograph shows the whole row of piers by day."
+  },
+  "credits": {
+    "cinematography": [
+      "Aseem Bajaj"
+    ],
+    "production": [
+      "Maruti Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Double_Dhamaal"
+    ]
+  },
+  "ease": 4,
+  "angle": "different"
+}

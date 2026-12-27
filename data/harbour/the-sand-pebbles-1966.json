@@ -1,0 +1,46 @@
+{
+  "id": "the-sand-pebbles-1966",
+  "film": "The Sand Pebbles",
+  "year": 1966,
+  "imdb": "tt0060934",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Sam Pui Chau, Three Fathoms Cove",
+  "lat": 22.432688870648587,
+  "lon": 114.27244663238525,
+  "scene": "An ambush on the river",
+  "description": "Shots come from a small island in what the film presents as a river.",
+  "hint": "Centre the small island beneath the far ridge with a band of water below it.",
+  "analysis": "The dark island sits low against a pale strip of water. Behind it a ridge veiled in cloud hides the true breadth of the inlet.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2017/01/the-sand-pebbles-steve-mcqueen-1966_24.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilTQjn33sTUISYVExzlMt28M0tyPhFME6wnmZVl2qrO5VYaI51xFJ6qqcTgk5n8ANTl0I_XHMPZbkmZIlbY1yxtBoJ735XD3LScs-WwFpYsDtrbgQfGu-bg5AJAdT8zhZ-S1S0ad3TIuvH/s400-rw/vlcsnap-00013.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2017/01/the-sand-pebbles-steve-mcqueen-1966_24.html",
+    "credit": "The Sand Pebbles (1966) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Shots come from a small island in what the film presents as a river.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Three_Fathoms_Cove_202012.jpg/960px-Three_Fathoms_Cove_202012.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Three_Fathoms_Cove_202012.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Wpcpey · Wikimedia Commons",
+    "alt": "A green island lies beneath wooded hills across Three Fathoms Cove.",
+    "note": "An elevated view across the cove, with the island in the foreground."
+  },
+  "credits": {
+    "cinematography": [
+      "Joseph MacDonald"
+    ],
+    "production": [
+      "Argyle Enterprises",
+      "Solar Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Sand_Pebbles_(film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "different"
+}

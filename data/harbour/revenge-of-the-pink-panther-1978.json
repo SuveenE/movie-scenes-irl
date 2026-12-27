@@ -1,0 +1,46 @@
+{
+  "id": "revenge-of-the-pink-panther-1978",
+  "film": "Revenge of the Pink Panther",
+  "year": 1978,
+  "imdb": "tt0078163",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Pottinger Street",
+  "lat": 22.282314429952027,
+  "lon": 114.15492351216426,
+  "scene": "Down the market steps",
+  "description": "Cato’s unlikely motorcycle route reaches the stalls of Pottinger Street.",
+  "hint": "Face uphill at the foot of the steps with a line of stalls on each edge.",
+  "analysis": "The stalls almost close off the view. A pale central strip of stone remains open just wide enough to suggest a route through the crowd.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2015/09/revenge-of-pink-panther-peter-sellers_61.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhY_0r6G1DNuQQ5-nkw0M_7SqDK-Wy1NwVwKxW4qcVihIEnzS_2YzzUKHI8yhhL9WEaAnXPkJ5H2bbSugur1U9LD4ed7_RwKQz8lZcK7Gtj2GyiZdQO661_Axa-sLyMPXXLGfiQlzGEyVo/s400-rw/20150901-vlcsnap-2015-09-01-23h22m03s226.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2015/09/revenge-of-pink-panther-peter-sellers_61.html",
+    "credit": "Revenge of the Pink Panther (1978) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Cato’s unlikely motorcycle route reaches the stalls of Pottinger Street.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Pottinger_Street.JPG/960px-Pottinger_Street.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Pottinger_Street.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "No machine-readable author provided. Terence assumed (based on copyright claims). · Wikimedia Commons",
+    "alt": "Rows of stalls line the steep stone steps of Pottinger Street.",
+    "note": "The steep market street is now lined with different merchandise."
+  },
+  "credits": {
+    "cinematography": [
+      "Ernest Day"
+    ],
+    "production": [
+      "Metro-Goldwyn-Mayer"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1142181",
+      "https://en.wikipedia.org/wiki/Revenge_of_the_Pink_Panther"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar"
+}

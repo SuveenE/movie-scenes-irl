@@ -1,0 +1,46 @@
+{
+  "id": "black-mask-1996",
+  "film": "Black Mask",
+  "year": 1996,
+  "imdb": "tt0115693",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Kwun Tong Promenade",
+  "lat": 22.3101771,
+  "lon": 114.2197778,
+  "scene": "To the gang meeting",
+  "description": "Ricky Tai’s cars pass along the industrial waterfront in Kwun Tong.",
+  "hint": "Look down the pedestrian promenade beneath the flyover and align its edge with the distant shore.",
+  "analysis": "A wash of amber light turns the cranes into silhouettes. The line of the flyover bends toward the cars and narrows the open waterfront.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2024/08/black-mask-jet-li-1996-kwung-tong.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkhkvL8-Pstibh_4SKRgFhTOIr61X1qW0OMaKNreDP4QjBY-JYruFcA1ej7MNMMUWsR1Yg-AfIk73jCFiY6-RtGuH0qW0dgRSP-DUa-IRINdMn1UEJw-PCaKzHjcrGkGnOWURTKbI6LZtliUOe1gi78HWK-c8sNG4HjpzAUJcQz14ldyWxJ2TJJdHn2kQ/w400-h300-rw/vlcsnap-00006.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2024/08/black-mask-jet-li-1996-kwung-tong.html",
+    "credit": "Black Mask (1996) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Ricky Tai’s cars pass along the industrial waterfront in Kwun Tong.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Kwun_Tong_Promenade_Lawn_overview_2016.jpg/960px-Kwun_Tong_Promenade_Lawn_overview_2016.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kwun_Tong_Promenade_Lawn_overview_2016.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Wpcpey · Wikimedia Commons",
+    "alt": "The flyover curves above a waterfront park with a broad lawn and harbour views.",
+    "note": "The former working waterfront is now a landscaped promenade."
+  },
+  "credits": {
+    "cinematography": [
+      "Tony Cheung"
+    ],
+    "production": [
+      "Win's Entertainment",
+      "Film Workshop"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Black_Mask_(1996_film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "different"
+}

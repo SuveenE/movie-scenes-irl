@@ -1,0 +1,46 @@
+{
+  "id": "anak-2000",
+  "film": "Anak",
+  "year": 2000,
+  "imdb": "tt0246425",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Victoria Park",
+  "lat": 22.2823565,
+  "lon": 114.1886969,
+  "scene": "Morning exercise",
+  "description": "Groups exercise on the open courts of Victoria Park.",
+  "hint": "Set a line of willing participants below the high-rise skyline with the court fence on the left.",
+  "analysis": "The straight fence gives the eye a fixed measure of height. Repeated gestures in the open space create a rhythm against the irregular skyline.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2025/06/anak-vilma-santos-2000-victoria-park.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe4vnQ5vzgqZ0YusBQCzLjJDbxzMNBhV7ys_P5Aehm8tcyilALMWBnoR7RPvi8KhEihFsdyvUaI5L1zLKQzabaSubO2T0S5M7N18C_O3R6J1y3g1vNX7z74bfKwfuFwWCOGD2B3rFGOeTExBOAFcl57OyyQQ3w1bFcN_gx5FRMIEvR5vEFJdWn07gZosQ/w400-h291-rw/Screenshot%202025-05-03%20102216.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2025/06/anak-vilma-santos-2000-victoria-park.html",
+    "credit": "Anak (2000) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Groups exercise on the open courts of Victoria Park.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Victoria_Park_0606.JPG/960px-Victoria_Park_0606.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Victoria_Park_0606.JPG",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "credit": "Baycrest · Wikimedia Commons",
+    "alt": "Palm trees frame the open courts of Victoria Park below the towers of Causeway Bay.",
+    "note": "The daytime comparison shows the park’s open courts."
+  },
+  "credits": {
+    "cinematography": [
+      "Joe Batac"
+    ],
+    "production": [
+      "Star Cinema"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anak_(film)"
+    ]
+  },
+  "ease": 5,
+  "angle": "similar",
+  "caution": "Keep clear of games and photograph only willing participants."
+}

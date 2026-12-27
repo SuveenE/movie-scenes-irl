@@ -1,0 +1,45 @@
+{
+  "id": "kickboxer-1989",
+  "film": "Kickboxer",
+  "year": 1989,
+  "imdb": "tt0097659",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Nai Chung",
+  "lat": 22.4313599904892,
+  "lon": 114.25875663757324,
+  "scene": "The village errand",
+  "description": "A mountain view introduces a village in Thailand filmed at Nai Chung.",
+  "hint": "Place the high point of the ridge on the right and keep the foreground foliage dark.",
+  "analysis": "Grey clouds pick out the mountain’s double crest. Almost all surface detail falls into shadow, leaving just the shape of the ridge.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2016/05/kickboxer-jean-claude-van-damme-1989.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivCkzJLyHqVpyHlbYtZCGKwGEf43vHcUolCvNV0THAm2n08RC6K36l5l5PQUyKsTRVMuuB-NOQHydxGVzQWCpRqvKSf9oN483l_2aUZc_DAftytWvW96TZLdj_kNsnM9s4r2IiNO_Kvz2R/s400-rw/vlcsnap-2016-05-23-14h05m53s242.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2016/05/kickboxer-jean-claude-van-damme-1989.html",
+    "credit": "Kickboxer (1989) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A mountain view introduces a village in Thailand filmed at Nai Chung.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Sai_Sha_Cafe.jpg/960px-Sai_Sha_Cafe.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sai_Sha_Cafe.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "credit": "Baycrest · Wikimedia Commons",
+    "alt": "The roadside café among the trees at Nai Chung.",
+    "note": "The photograph shows the roadside approach to the settlement below the ridge. The summit is out of view."
+  },
+  "credits": {
+    "cinematography": [
+      "Jon Kranhouse"
+    ],
+    "production": [
+      "Kings Road Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kickboxer_(1989_film)"
+    ]
+  },
+  "ease": 3,
+  "angle": "context"
+}

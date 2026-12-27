@@ -1,0 +1,47 @@
+{
+  "id": "the-art-of-war-2000",
+  "film": "The Art of War",
+  "year": 2000,
+  "imdb": "tt0160009",
+  "credits": {
+    "cinematography": [
+      "Pierre Gill"
+    ],
+    "production": [
+      "Franchise Pictures",
+      "Amen Ra Films",
+      "Filmline International"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Art_of_War_(film)"
+    ]
+  },
+  "place": "Victoria Peak, view over Central",
+  "country": "Hong Kong",
+  "city": "Hong Kong",
+  "lat": 22.278386,
+  "lon": 114.146633,
+  "scene": "Fireworks above the harbour",
+  "description": "Fireworks burst over a Hong Kong skyline in the opening New Year sequence.",
+  "hint": "Use a public overlook at the Peak after dark. Keep the harbour high and fill the foreground with the lights from Central.",
+  "analysis": "The bright bursts almost swallow the smaller lights in the windows. The dark spaces between them keep the distance across the harbour visible.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2017/11/the-art-of-war-wesley-snipes-2000.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0q_fLMPYyPto3_TTuOsWK7BPTEVHh-tYq9zFzR2mlq0UzMnSYRrg7tcqyjhgMvpqltREJTV070oVVr-N4Zsfe1atcdJoPtQTbnBn_WmvmXSNN7J4QvqtnSwEI4MTWySg5WOy-nZPNRpd8/s400-rw/vlcsnap-00005.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2017/11/the-art-of-war-wesley-snipes-2000.html",
+    "kind": "frame",
+    "credit": "The Art of War (2000) via Hong Kong and Macau Film & TV Locations",
+    "alt": "Fireworks burst over a Hong Kong skyline in the opening New Year sequence."
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Hong_Kong_Night_Skyline.jpg/960px-Hong_Kong_Night_Skyline.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Night_Skyline.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Base64 , retouched by CarolSpears · Wikimedia Commons",
+    "alt": "Night view from the Peak over the lights of Central and Victoria Harbour.",
+    "note": "The view from the Peak matches the city backdrop. The fireworks and the tower in the action sequence appear to have been added to skyline footage."
+  },
+  "ease": 3,
+  "angle": "similar"
+}

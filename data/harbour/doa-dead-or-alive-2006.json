@@ -1,0 +1,48 @@
+{
+  "id": "doa-dead-or-alive-2006",
+  "film": "DOA: Dead or Alive",
+  "year": 2006,
+  "imdb": "tt0398913",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Avenue of Stars",
+  "lat": 22.29304738766678,
+  "lon": 114.17473912239075,
+  "scene": "Stars underfoot",
+  "description": "A flash of the promenade appears in the contestants’ in-flight broadcast.",
+  "hint": "Angle down at the paving and let a moving shoe blur past a fixed detail on the ground.",
+  "analysis": "A few sharp lines of paving are enough to make the rapid movement legible. The low crop briefly removes the skyline entirely.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2018/07/doa-dead-or-alive-devon-aoki-2006.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNXiE8-Ckk32TUO816DfAuFmPp_e3F0zsWByHcdH3-RBqUlPMn2JDbvBDIG6nsCDAu0rWsam-snuP16YZM6M7l6hwqfnV_66WB1cbYsnLET4IyHdBShSV-Vcw52C5XHo46vPGeMHaFQAQu/s400-rw/vlcsnap-00022.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2018/07/doa-dead-or-alive-devon-aoki-2006.html",
+    "credit": "DOA: Dead or Alive (2006) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A flash of the promenade appears in the contestants’ in-flight broadcast.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Avenue_of_Stars_201901.jpg/960px-Avenue_of_Stars_201901.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Avenue_of_Stars_201901.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Wpcpey · Wikimedia Commons",
+    "alt": "Railings and sculpted canopies line the rebuilt Avenue of Stars on the waterfront.",
+    "note": "The handprints have moved from the paving to the handrails since the promenade was rebuilt."
+  },
+  "credits": {
+    "cinematography": [
+      "Venus Keung",
+      "Chan Chi Ying"
+    ],
+    "production": [
+      "Impact Pictures",
+      "VIP 4 Medienfonds",
+      "Mindfire Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/DOA:_Dead_or_Alive"
+    ]
+  },
+  "ease": 4,
+  "angle": "context"
+}

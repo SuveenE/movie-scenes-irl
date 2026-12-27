@@ -1,0 +1,46 @@
+{
+  "id": "dragon-the-bruce-lee-story-1993",
+  "film": "Dragon: The Bruce Lee Story",
+  "year": 1993,
+  "imdb": "tt0106770",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Lo Pan Temple",
+  "lat": 22.283015877732268,
+  "lon": 114.13189888000488,
+  "scene": "At the temple",
+  "description": "A dark temple façade frames a moment in Bruce Lee’s story.",
+  "hint": "Stay on the public approach and tilt up until the carved roof edge runs across the upper third.",
+  "analysis": "Only small patches of light catch the carved forms beneath the tiles. The near-black recess helps the roofline stand out against the blue.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2015/07/dragon-bruce-lee-story-jason-scott-lee_46.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2nmZJKHN2ae_l7MRznGeuOtHwc3wm7pwPyaGi7Fn09eYxP91xA01l-sChLdWBh_MX1Ul1ElzA2DkRCwomU6TuObgkliv3h78uPQQKpmv3I5cpO5ZzKg_o70xgTsAzTdHnJweTAiV7IE8/s400-rw/20150417-vlcsnap-2015-04-17-21h40m49s90.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2015/07/dragon-bruce-lee-story-jason-scott-lee_46.html",
+    "credit": "Dragon: The Bruce Lee Story (1993) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A dark temple façade frames a moment in Bruce Lee’s story.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Lo_Pan_Temple_-_May_2026.jpg/960px-Lo_Pan_Temple_-_May_2026.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lo_Pan_Temple_-_May_2026.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "姒姓賢寧 · Wikimedia Commons",
+    "alt": "Carved figures and painted tiles on the roof above the entrance to Lo Pan Temple.",
+    "note": "The temple entrance is shown in daylight."
+  },
+  "caution": "Compare from public space and respect the privacy of worshippers.",
+  "credits": {
+    "cinematography": [
+      "David Eggby"
+    ],
+    "production": [
+      "Universal Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dragon:_The_Bruce_Lee_Story"
+    ]
+  },
+  "ease": 3,
+  "angle": "similar"
+}

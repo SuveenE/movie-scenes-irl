@@ -1,0 +1,50 @@
+{
+  "id": "6-underground-2019",
+  "film": "6 Underground",
+  "year": 2019,
+  "imdb": "tt8106534",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Stonecutters Bridge",
+  "lat": 22.326132959056938,
+  "lon": 114.11770086722605,
+  "scene": "Across the channel",
+  "description": "The Hong Kong sequence opens with a look along Stonecutters Bridge.",
+  "hint": "In a skyline image, line up the two pylons diagonally with the sun reflecting beneath the deck.",
+  "analysis": "One tower cuts through the bright haze as a near-black stripe. The cables catch just enough light to fan out toward the distant tower.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2020/06/6-underground-ryan-reynolds-2019_25.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA3SZMv0VZ4p4xS0hoiBPu76RtvHM9aidWu38mrDR2joRriXywvnVh2kn4Qc_luc1lpNTIZFwBcBxyujDugasg4ILKk9hhwi2Y7kDX4EVYuM2C2TjGuIxbzDY99BfgcMY663AIevNlumxAlGeRFAKDBVh7IvGXes8Rmqvyp_Wonx-lb9UICpKsOl0hm6s/w400-h166-rw/vlcsnap-00003.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2020/06/6-underground-ryan-reynolds-2019_25.html",
+    "credit": "6 Underground (2019) via Hong Kong and Macau Film & TV Locations",
+    "alt": "The Hong Kong sequence opens with a look along Stonecutters Bridge.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Stonecutters%27_Bridge.jpg/960px-Stonecutters%27_Bridge.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Stonecutters%27_Bridge.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Exploringlife · Wikimedia Commons",
+    "alt": "Stonecutters Bridge spans the channel in daylight with mountains in the distance.",
+    "note": "A broadside view of the span between the hills."
+  },
+  "caution": "This aerial angle cannot be reached from the carriageway. Use existing images only.",
+  "filesOnly": true,
+  "credits": {
+    "cinematography": [
+      "Bojan Bazelli"
+    ],
+    "production": [
+      "Skydance",
+      "Bay Films",
+      "Reese Wernick Productions",
+      "Ian Bryce Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/6_Underground_(film)"
+    ]
+  },
+  "ease": 1,
+  "angle": "different"
+}

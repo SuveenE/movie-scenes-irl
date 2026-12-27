@@ -1,0 +1,46 @@
+{
+  "id": "peninsula-2020",
+  "film": "Peninsula",
+  "year": 2020,
+  "imdb": "tt8850222",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Sai Yeung Choi Street South",
+  "lat": 22.3211891,
+  "lon": 114.1697353,
+  "scene": "A night in Mong Kok",
+  "description": "A glimpse of the city shows overlapping signs above a narrow street.",
+  "hint": "Layer brightly lit signs at different distances along one side of the pavement.",
+  "analysis": "The lights almost close off the dark gap between buildings. Their changing scale gives the shot its depth.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2023/03/peninsula-gang-dong-won-2020-sai-yeung.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBrCkV1kCAeA5feBGLg2XvJuAIqeciy3HWCMdfmPhzd-FDzUIhKjTOtalRuAGtaCZkuKBgGUaqJCS74iYjOECgFQN7SsafEwuGB4Bj3Z8VDiZmsAe2AD8Lrvgm7XVaU_bXK2D_TlDTcmPmyK8Rwf7CMzoIB_n9LIxta2x4-kJPaOPy_jtLibtyhTiw/w400-h170-rw/vlcsnap-2023-02-27-13h24m45s510.png",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2023/03/peninsula-gang-dong-won-2020-sai-yeung.html",
+    "credit": "Peninsula (2020) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A glimpse of the city shows overlapping signs above a narrow street.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Hong_Kong_street_in_daytime_featuring_a_myriad_of_overhead_signs%2C_1993.jpg/960px-Hong_Kong_street_in_daytime_featuring_a_myriad_of_overhead_signs%2C_1993.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_street_in_daytime_featuring_a_myriad_of_overhead_signs,_1993.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "GeorgeLouis · Wikimedia Commons",
+    "alt": "Overhead signs at different heights fill a busy Hong Kong street in daylight.",
+    "note": "This 1993 street photograph shows how the signs overlapped. Many of these signboards have since disappeared."
+  },
+  "credits": {
+    "cinematography": [
+      "Lee Hyung-deok"
+    ],
+    "production": [
+      "RedPeter Films",
+      "Contents Panda"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peninsula_(film)"
+    ]
+  },
+  "ease": 4,
+  "angle": "similar"
+}

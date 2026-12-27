@@ -1,0 +1,46 @@
+{
+  "id": "banzai-1983",
+  "film": "Banzaï",
+  "year": 1983,
+  "imdb": "tt0083618",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "place": "Aberdeen Harbour",
+  "lat": 22.24608518501567,
+  "lon": 114.15475130081177,
+  "scene": "A floating hospital",
+  "description": "A small boat heads across the harbour toward the floating hospital.",
+  "hint": "Align the little boat below a gap between the hillside and the waterfront towers.",
+  "analysis": "The boat cuts a white wake through a band of green water. The wall of towers on the left makes the tiny craft look especially vulnerable.",
+  "source": "https://hkmacaufilmtvlocations.blogspot.com/2019/06/banzai-coluche-1983-aberdeen-harbour.html",
+  "still": {
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtxAz20kYnkXRqfXI_GfynUYMGzB6YPRrMT_KLTo_Vrd1FQynjOxbrGUVDEYtFMcO-eH_2CECbSGzPj4FSIc16MniriWeFS69p-o06zGcetIJIXfamXBBXkHUOK9eDHJJ5u1OE4EhyH-i3/s400-rw/vlcsnap-00026.jpg",
+    "source": "https://hkmacaufilmtvlocations.blogspot.com/2019/06/banzai-coluche-1983-aberdeen-harbour.html",
+    "credit": "Banzaï (1983) via Hong Kong and Macau Film & TV Locations",
+    "alt": "A small boat heads across the harbour toward the floating hospital.",
+    "kind": "frame"
+  },
+  "placeView": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Aberdeen_Harbour_in_2016.jpg/960px-Aberdeen_Harbour_in_2016.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aberdeen_Harbour_in_2016.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Ceeseven · Wikimedia Commons",
+    "alt": "Towers and moored vessels line the busy channel in Aberdeen.",
+    "note": "The later harbour view shows many small boats. The hospital ship seen in the film is absent."
+  },
+  "credits": {
+    "cinematography": [
+      "Jean-Jacques Tarbes"
+    ],
+    "production": [
+      "Renn Productions",
+      "Carthago film"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Banzaï"
+    ]
+  },
+  "ease": 3,
+  "angle": "different"
+}
