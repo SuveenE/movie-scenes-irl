@@ -1,0 +1,44 @@
+{
+  "id": "raees-2017",
+  "film": "Raees",
+  "year": 2017,
+  "imdb": "tt3405236",
+  "credits": {
+    "cinematography": [
+      "K. U. Mohanan"
+    ],
+    "production": [
+      "Red Chillies Entertainment",
+      "Excel Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raees_(2017_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Adalaj",
+  "place": "Adalaj Stepwell",
+  "lat": 23.16707,
+  "lon": 72.58012,
+  "scene": "Light in the stepwell",
+  "description": "Two figures stand below a shaft of light framed by a wide stone arch.",
+  "analysis": "The dark curved ceiling closes off the upper corners and leaves a pool of light for the couple.",
+  "hint": "From a permitted landing, frame the next opening with the shadow of an arch. Keep two friends small under the central light and expose for their faces.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/raees#tu-hai-sanam-song",
+  "caution": "Keep to visitor routes behind barriers. Avoid blocking the steps.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Tu_Hai_Sanam_song-ca91a1a2095848a092d5856e616bad9d.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/raees#tu-hai-sanam-song",
+    "kind": "frame",
+    "credit": "Raees (2017) · Filmapia",
+    "alt": "Two figures stand below a shaft of light framed by a wide stone arch."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/user_on_scene_location/Tu_Hai_Sanam_song-8f4609d4b39b7e333d0e445a6dbac42a.jpg",
+    "source": "https://www.filmapia.com/scout/places/adalaj-stepwell",
+    "credit": "Filmapia",
+    "alt": "The carved openings of the stepwell seen across the water."
+  }
+}

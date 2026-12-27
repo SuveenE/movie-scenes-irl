@@ -1,0 +1,45 @@
+{
+  "id": "animal-2023",
+  "film": "Animal",
+  "year": 2023,
+  "imdb": "tt13751694",
+  "credits": {
+    "cinematography": [
+      "Amit Roy"
+    ],
+    "production": [
+      "T-Series Films",
+      "Bhadrakali Pictures",
+      "Cine1 Studios"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Animal_(2023_Indian_film)"
+    ]
+  },
+  "country": "India",
+  "city": "New Delhi",
+  "place": "DLF Promenade, Vasant Kunj",
+  "lat": 28.54237,
+  "lon": 77.15627,
+  "scene": "Crossing the plaza",
+  "description": "A group in dark suits strides across the paved forecourt in a staggered line.",
+  "analysis": "The side view stretches the group across the full width of the plaza. The leading figure turns back against the movement.",
+  "hint": "From a pedestrian area, ask friends to walk in single file parallel to the camera. Shoot from waist height as the first person glances back. Leave a strip of paving beneath their feet.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/animal#ranvijay-singh-on-a-rampage",
+  "caution": "Check mall photography rules and stay clear of vehicle lanes. Skip the weapons.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/RanVijay_Singh_on_a_Rampage-d41d8cd98f00b204e9800998ecf8427e.jfif",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/animal#ranvijay-singh-on-a-rampage",
+    "kind": "frame",
+    "credit": "Animal (2023) · Filmapia",
+    "alt": "A group in dark suits strides across the paved forecourt in a staggered line."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/DLF_Promenade-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/dlf-promenade",
+    "credit": "Filmapia",
+    "alt": "The curved glass entrance and paving outside DLF Promenade."
+  }
+}

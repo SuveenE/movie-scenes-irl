@@ -1,0 +1,43 @@
+{
+  "id": "veer-zaara-2004",
+  "film": "Veer Zaara",
+  "year": 2004,
+  "imdb": "tt0420332",
+  "credits": {
+    "cinematography": [
+      "Anil Mehta"
+    ],
+    "production": [
+      "Yash Raj Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Veer-Zaara"
+    ]
+  },
+  "country": "India",
+  "city": "Amritsar",
+  "place": "Khalsa College",
+  "lat": 31.6339,
+  "lon": 74.8356,
+  "scene": "Outside the court",
+  "description": "A lone figure crosses a lawn with the red college building stretching behind.",
+  "analysis": "A band of grass separates the small figure from the high arches, making the building seem even larger.",
+  "hint": "From an approved visitor viewpoint, turn slightly along the façade and keep the central dome right of center. Put a friend low on the right against the grass.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/veer-zaara#court-exterior-shots",
+  "caution": "The campus is in use. Arrange permission before visiting or photographing.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Court_exterior_shots-d45fe0048f61c2ba4c5fc0808ddee3da.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/veer-zaara#court-exterior-shots",
+    "kind": "frame",
+    "credit": "Veer Zaara (2004) · Filmapia",
+    "alt": "A lone figure crosses a lawn with the red college building stretching behind."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Khalsa_College-60431b1c501d15b28bf72a3ea7b14255.jpeg",
+    "source": "https://www.filmapia.com/scout/places/khalsa-college",
+    "credit": "Filmapia",
+    "alt": "The central arch, balconies and domes of Khalsa College."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "welcome-2007",
+  "film": "Welcome",
+  "year": 2007,
+  "imdb": "tt0488798",
+  "credits": {
+    "cinematography": [
+      "Sanjay F. Gupta"
+    ],
+    "production": [
+      "Base Industries Group"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Welcome_(2007_film)"
+    ]
+  },
+  "country": "South Africa",
+  "city": "Cape Town",
+  "place": "Boulders Beach",
+  "lat": -34.197,
+  "lon": 18.451,
+  "scene": "On the granite shore",
+  "description": "Two dancers in contrasting clothes face each other on the rocky coastline.",
+  "analysis": "Pale granite makes a platform across the foreground and separates the two small figures from the waves.",
+  "hint": "From a visitor area at the beach, put two friends on dry sand beside a large boulder. Keep the horizon high and leave a clear gap between their silhouettes.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/welcome#uncha-lamba-kadh-song-i",
+  "caution": "Check park admission and tides. Give penguins space and avoid climbing wet rocks.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Uncha_lamba_kadh_song_-_I-85041b2bd05ecee5ce86401a2bb16d3d.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/welcome#uncha-lamba-kadh-song-i",
+    "kind": "frame",
+    "credit": "Welcome (2007) · Filmapia",
+    "alt": "Two dancers in contrasting clothes face each other on the rocky coastline."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Boulders_Beach-8003ccaebf8aacf2acf1acacd0fc56bb.jpg",
+    "source": "https://www.filmapia.com/scout/places/boulders-beach",
+    "credit": "Filmapia",
+    "alt": "Swimmers in a sheltered cove between rounded granite boulders."
+  }
+}

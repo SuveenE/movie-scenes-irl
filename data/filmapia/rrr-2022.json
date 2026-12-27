@@ -1,0 +1,44 @@
+{
+  "id": "rrr-2022",
+  "film": "RRR",
+  "year": 2022,
+  "imdb": "tt8178634",
+  "credits": {
+    "cinematography": [
+      "Senthil Kumar"
+    ],
+    "production": [
+      "DVV Entertainment"
+    ],
+    "sources": [
+      "https://www.wikidata.org/wiki/Q60424165",
+      "https://en.wikipedia.org/wiki/RRR"
+    ]
+  },
+  "country": "Ukraine",
+  "city": "Kyiv",
+  "place": "Mariinskyi Palace",
+  "lat": 50.448333,
+  "lon": 30.5375,
+  "scene": "Naatu Naatu",
+  "description": "Two dancers lift their arms in unison on the palace forecourt, with wedding guests lined up behind them.",
+  "analysis": "The two lead dancers leave a narrow gap for the palace entrance. The taller central block holds the pair together.",
+  "hint": "For a safe stand-in, face a symmetrical building from across an open square. Center a doorway between two friends, keep their shoes in view and have them match each other’s bent knees.",
+  "ease": 1,
+  "angle": "aligned",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/rrr#naatu-naatu-song",
+  "caution": "This is a government site in a war zone. Recreate the dance locally and avoid travel to this site.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Naatu_Naatu_Song_-_I-d41d8cd98f00b204e9800998ecf8427e_sFF4XLG.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/rrr#naatu-naatu-song",
+    "kind": "frame",
+    "credit": "RRR (2022) · Filmapia",
+    "alt": "Two dancers lift their arms in unison on the palace forecourt, with wedding guests lined up behind them."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Mariinskyi_Palace-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/mariinskyi-palace",
+    "credit": "Filmapia",
+    "alt": "The turquoise palace faces the camera across the formal gardens."
+  }
+}

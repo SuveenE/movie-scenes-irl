@@ -1,0 +1,43 @@
+{
+  "id": "uri-the-surgical-strike-2019",
+  "film": "Uri: The Surgical Strike",
+  "year": 2019,
+  "imdb": "tt8291224",
+  "credits": {
+    "cinematography": [
+      "Mitesh Mirchandani"
+    ],
+    "production": [
+      "RSVP Movies"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uri:_The_Surgical_Strike"
+    ]
+  },
+  "country": "Serbia",
+  "city": "Belgrade",
+  "place": "Stari Dvor, City Hall",
+  "lat": 44.81083,
+  "lon": 20.4625,
+  "scene": "A request in the corridor",
+  "description": "Major Vihaan stands beside a bright window in a red-carpeted corridor.",
+  "analysis": "The window outlines one side of the uniform. A bright arch at the far end repeats the shape of the doorway.",
+  "hint": "For a public variation, use the garden path to place a friend just off center against the stone façade. In a permitted hallway elsewhere, keep a window on their right and a distant doorway on their left.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/uri-the-surgical-strike#major-vihaans-deputation",
+  "caution": "The interior is a working government building. Stay in public areas and follow local photography restrictions.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Major_Vihaans_Deputation-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/uri-the-surgical-strike#major-vihaans-deputation",
+    "kind": "frame",
+    "credit": "Uri: The Surgical Strike (2019) · Filmapia",
+    "alt": "Major Vihaan stands beside a bright window in a red-carpeted corridor."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Stari_Dvor_-_City_Hall-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/stari-dvor-city-hall",
+    "credit": "Filmapia",
+    "alt": "The exterior of the Old Palace seen across a flower bed."
+  }
+}

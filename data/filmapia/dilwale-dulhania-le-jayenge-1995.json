@@ -1,0 +1,43 @@
+{
+  "id": "dilwale-dulhania-le-jayenge-1995",
+  "film": "Dilwale Dulhania Le Jayenge",
+  "year": 1995,
+  "imdb": "tt0112870",
+  "credits": {
+    "cinematography": [
+      "Manmohan Singh"
+    ],
+    "production": [
+      "Yash Raj Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "London",
+  "place": "Trafalgar Square",
+  "lat": 51.508056,
+  "lon": -0.128056,
+  "scene": "Baldev in Trafalgar Square",
+  "description": "Baldev stands among the pigeons between rows of stone posts on a wet square.",
+  "analysis": "The wet pavement reflects the gallery columns while the bollards draw a line into the square.",
+  "hint": "Face the National Gallery from the south side of the square. Keep the dome on the right and place a lone figure just left of center. Include a long stretch of paving after rain.",
+  "ease": 5,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/dilwale-dulhania-le-jayenge#baldev-singh-feeding-the-pigeons",
+  "caution": "Leave the birds alone and keep clear of the fountains.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Baldev_Singh_feeding_the_pigeons-56688479c7983f7518149803032e4838.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/dilwale-dulhania-le-jayenge#baldev-singh-feeding-the-pigeons",
+    "kind": "frame",
+    "credit": "Dilwale Dulhania Le Jayenge (1995) · Filmapia",
+    "alt": "Baldev stands among the pigeons between rows of stone posts on a wet square."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Trafalgar_Square-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/trafalgar-square",
+    "credit": "Filmapia",
+    "alt": "One of the bronze lions in front of the National Gallery."
+  }
+}

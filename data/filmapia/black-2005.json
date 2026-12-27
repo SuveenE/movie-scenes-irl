@@ -1,0 +1,44 @@
+{
+  "id": "black-2005",
+  "film": "Black",
+  "year": 2005,
+  "imdb": "tt0375611",
+  "credits": {
+    "cinematography": [
+      "Ravi K. Chandran"
+    ],
+    "production": [
+      "Applause Entertainment",
+      "SLB Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Black_(2005_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Shimla",
+  "place": "Christ Church",
+  "lat": 31.104,
+  "lon": 77.176,
+  "scene": "On the way to graduation",
+  "description": "A figure in silhouette crosses the snow near the church tower.",
+  "analysis": "The tower on the far left balances the much larger tree on the right. Cool twilight reduces the walker to a dark outline.",
+  "hint": "From the Ridge, put the tower near the left edge. At dusk, expose for the bright sky and let a friend in a dark coat cross the open space.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/black#michelles-graduation-venue",
+  "caution": "Choose a clear, dry route and avoid slippery slopes.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Michelles_graduation_venue-3aca9c89a5984fddffd61a5082e3cf81.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/black#michelles-graduation-venue",
+    "kind": "frame",
+    "credit": "Black (2005) · Filmapia",
+    "alt": "A figure in silhouette crosses the snow near the church tower."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Christ_Church-dc17925b6c4d96527ab853c9e3bf4538.jpg",
+    "source": "https://www.filmapia.com/scout/places/christ-church",
+    "credit": "Filmapia",
+    "alt": "Christ Church above a grassy slope and tall trees."
+  }
+}

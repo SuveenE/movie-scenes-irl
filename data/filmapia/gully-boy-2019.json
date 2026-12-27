@@ -1,0 +1,44 @@
+{
+  "id": "gully-boy-2019",
+  "film": "Gully Boy",
+  "year": 2019,
+  "imdb": "tt2395469",
+  "credits": {
+    "cinematography": [
+      "Jay Oza"
+    ],
+    "production": [
+      "Excel Entertainment",
+      "Tiger Baby Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gully_Boy"
+    ]
+  },
+  "country": "India",
+  "city": "Mumbai",
+  "place": "Kurla railway station",
+  "lat": 19.065221,
+  "lon": 72.879375,
+  "scene": "A glimpse on the platform",
+  "description": "Two women sit on a bench, with a row of passengers on the opposite platform above their heads.",
+  "analysis": "Two horizontal bands of people tell the eye where the foreground ends. The bench forms a quieter third line below.",
+  "hint": "At a permitted seating area, face a bench from across the walkway. Put two friends near its middle and leave the space above their heads clear for a second row of seats.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/gully-boy#sneak-peek",
+  "caution": "Check railway rules. Stay far from platform edges, keep paths clear and avoid photographing commuters.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Sneak_Peek-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/gully-boy#sneak-peek",
+    "kind": "frame",
+    "credit": "Gully Boy (2019) · Filmapia",
+    "alt": "Two women sit on a bench, with a row of passengers on the opposite platform above their heads."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Kurla_Station-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/kurla-station",
+    "credit": "Filmapia",
+    "alt": "The footbridge and platforms at Kurla."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "dilwale-2015",
+  "film": "Dilwale",
+  "year": 2015,
+  "imdb": "tt4535650",
+  "credits": {
+    "cinematography": [
+      "Dudley"
+    ],
+    "production": [
+      "Red Chillies Entertainment",
+      "Rohit Shetty Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dilwale_(2015_film)"
+    ]
+  },
+  "country": "Iceland",
+  "city": "Skógar",
+  "place": "Skógafoss Waterfalls",
+  "lat": 63.532111,
+  "lon": -19.511139,
+  "scene": "Gerua at Skógafoss",
+  "description": "A red dress stands out against green rock to the right of a waterfall and rainbow.",
+  "analysis": "The bright red fabric stays visible against a wall of spray. The curve of the rainbow links the two halves of the image.",
+  "hint": "From a dry marked area near the base, put a friend in red on the right third. Zoom until the waterfall fills the left. Look for spray in soft sun.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/dilwale#gerua-song-v",
+  "caution": "The hillside pose is inaccessible from the visitor path. Avoid cliffs, slippery rocks and closed trails.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Gerua_Song_-_V-1d7f1bbe010221a6310b9dc53fb4d98b.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/dilwale#gerua-song-v",
+    "kind": "frame",
+    "credit": "Dilwale (2015) · Filmapia",
+    "alt": "A red dress stands out against green rock to the right of a waterfall and rainbow."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Sk_gafoss_Waterfalls-999c5ba1d6d4c34c9813f7bfc518f1ba.jpg",
+    "source": "https://www.filmapia.com/scout/places/skogafoss-waterfalls",
+    "credit": "Filmapia",
+    "alt": "The white curtain of Skógafoss framed by dark cliffs on both sides."
+  }
+}

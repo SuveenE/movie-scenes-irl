@@ -1,0 +1,43 @@
+{
+  "id": "kuch-kuch-hota-hai-1998",
+  "film": "Kuch Kuch Hota Hai",
+  "year": 1998,
+  "imdb": "tt0172684",
+  "credits": {
+    "cinematography": [
+      "Santosh Thundiyil"
+    ],
+    "production": [
+      "Dharma Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kuch_Kuch_Hota_Hai"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "Dornie",
+  "place": "Eilean Donan Castle",
+  "lat": 57.274028,
+  "lon": -5.516111,
+  "scene": "A dance by the castle",
+  "description": "A dancer lifts an arm on the rocky shore with the castle beyond.",
+  "analysis": "The dancer’s arm rises against the pale sky in the gap between the stone walls.",
+  "hint": "Stay on a permitted path near the shore. Put the tallest tower on the right and have a friend on the left lift an arm into the patch of sky beside it.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/kuch-kuch-hota-hai#tum-paas-aaye-song-i",
+  "caution": "Check access and admission. Keep to dry, stable ground.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Tum_paas_aaye_song_-_I-310165423a81a0959ea69f70e8c20f7b.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/kuch-kuch-hota-hai#tum-paas-aaye-song-i",
+    "kind": "frame",
+    "credit": "Kuch Kuch Hota Hai (1998) · Filmapia",
+    "alt": "A dancer lifts an arm on the rocky shore with the castle beyond."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/user_on_scene_location/Tum_paas_aaye_song_-_I-f340fa02ee10ab2d882cf2cd65d3c5da.jpg",
+    "source": "https://www.filmapia.com/scout/places/eilean-donan-castle",
+    "credit": "Filmapia",
+    "alt": "The castle and causeway stretch across a loch behind a visitor."
+  }
+}

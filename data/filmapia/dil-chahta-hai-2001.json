@@ -1,0 +1,43 @@
+{
+  "id": "dil-chahta-hai-2001",
+  "film": "Dil Chahta Hai",
+  "year": 2001,
+  "imdb": "tt0292490",
+  "credits": {
+    "cinematography": [
+      "Ravi K. Chandran"
+    ],
+    "production": [
+      "Excel Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dil_Chahta_Hai"
+    ]
+  },
+  "country": "India",
+  "city": "Vagator",
+  "place": "Chapora Fort",
+  "lat": 15.606111,
+  "lon": 73.736389,
+  "scene": "Friends above the sea",
+  "description": "Three friends look out from the red stone fort over the curve of the Goan coast.",
+  "analysis": "The low wall separates the pale sea and the dark foreground. The figures face outwards, leaving the view to tell the story.",
+  "hint": "From inside the fort, find a stretch of low wall with the coast behind it. Keep two friends on the right and a third a few steps to the left, all facing away from you.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/dil-chahta-hai#three-of-them-sitting-on-the-fort",
+  "caution": "Stay on level ground inside the walls. Keep off the masonry and away from drops.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Three_of_them_sitting_on_the_fort-56fbf6844147ec434dfca31f0dc53310.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/dil-chahta-hai#three-of-them-sitting-on-the-fort",
+    "kind": "frame",
+    "credit": "Dil Chahta Hai (2001) · Filmapia",
+    "alt": "Three friends look out from the red stone fort over the curve of the Goan coast."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Chapora_Fort-bc6d8935150c5717b3975714b05f4140.jpg",
+    "source": "https://www.filmapia.com/scout/places/chapora-fort",
+    "credit": "Filmapia",
+    "alt": "The weathered red walls of Chapora Fort seen from the grassy interior."
+  }
+}

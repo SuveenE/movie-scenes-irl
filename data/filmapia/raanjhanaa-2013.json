@@ -1,0 +1,44 @@
+{
+  "id": "raanjhanaa-2013",
+  "film": "Raanjhanaa",
+  "year": 2013,
+  "imdb": "tt2359810",
+  "credits": {
+    "cinematography": [
+      "Natarajan Subramaniam",
+      "Vishal Sinha"
+    ],
+    "production": [
+      "Colour Yellow Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raanjhanaa"
+    ]
+  },
+  "country": "India",
+  "city": "Varanasi",
+  "place": "Ramnagar Fort",
+  "lat": 25.26972,
+  "lon": 83.02472,
+  "scene": "Meeting on the terrace",
+  "description": "Zoya in white stands between a small domed pavilion and the fort wall.",
+  "analysis": "The pale scarf picks up the light of the sky. A narrow strip of stone at the left makes the view feel enclosed.",
+  "hint": "Choose a permitted open spot by the walls and frame a friend from the waist up. Leave a small roof or pavilion visible beyond their left shoulder.",
+  "ease": 3,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/raanjhanaa#kundan-and-zoya-meeting-place",
+  "caution": "The original terrace may be closed. Use a visitor area behind the parapet and follow photo restrictions.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Kundan_and_Zoya_meeting_place-ebada7fa479fe167a3ab1c3df2c2eefc.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/raanjhanaa#kundan-and-zoya-meeting-place",
+    "kind": "frame",
+    "credit": "Raanjhanaa (2013) · Filmapia",
+    "alt": "Zoya in white stands between a small domed pavilion and the fort wall."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Ramnagar_Fort_Palace-f45281ed90cf9685bffe310aa7548714.jpg",
+    "source": "https://www.filmapia.com/scout/places/ramnagar-fort-palace",
+    "credit": "Filmapia",
+    "alt": "Stone galleries curve above the exterior wall of Ramnagar Fort."
+  }
+}

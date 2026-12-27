@@ -1,0 +1,44 @@
+{
+  "id": "srikanth-2024",
+  "film": "Srikanth",
+  "year": 2024,
+  "imdb": "tt23790740",
+  "credits": {
+    "cinematography": [
+      "Pratham Mehta"
+    ],
+    "production": [
+      "Chalk and Cheese Films",
+      "T-Series Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Srikanth_(film)"
+    ]
+  },
+  "country": "India",
+  "city": "Hyderabad",
+  "place": "Telangana High Court",
+  "lat": 17.369181,
+  "lon": 78.472039,
+  "scene": "The case",
+  "description": "Two people sit beside each other under a shaded arch with trees beyond.",
+  "analysis": "The bright foliage between the two faces gives the otherwise dark portrait its depth.",
+  "hint": "Use a permitted public garden elsewhere. Sit two friends in open shade at opposite edges with a strip of bright greenery behind them. Focus on the nearer face.",
+  "ease": 2,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/srikanth#the-case",
+  "caution": "This is a working court. Respect security restrictions and use an alternative spot for photography.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Case-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/srikanth#the-case",
+    "kind": "frame",
+    "credit": "Srikanth (2024) · Filmapia",
+    "alt": "Two people sit beside each other under a shaded arch with trees beyond."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/High_Court_for_the_State_of_Telangana-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/high-court-for-the-state-of-telangana",
+    "credit": "Filmapia",
+    "alt": "Pink stone towers and red domes at the High Court."
+  }
+}

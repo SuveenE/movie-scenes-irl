@@ -1,0 +1,43 @@
+{
+  "id": "bhool-bhulaiyaa-2007",
+  "film": "Bhool Bhulaiyaa",
+  "year": 2007,
+  "imdb": "tt0995031",
+  "credits": {
+    "cinematography": [
+      "Tirru"
+    ],
+    "production": [
+      "T-Series Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bhool_Bhulaiyaa"
+    ]
+  },
+  "country": "India",
+  "city": "Chomu",
+  "place": "Chomu Palace",
+  "lat": 27.1694,
+  "lon": 75.7208,
+  "scene": "A fright outside the palace",
+  "description": "Aditya leans away as the balconies of the palace rise behind him.",
+  "analysis": "The tilted shoulders cut across the level rows of balconies and make the picture seem off balance.",
+  "hint": "From the courtyard with permission, aim upwards and place a friend near the right edge. Ask them to turn their head towards the upper left while leaning slightly away.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/bhool-bhulaiyaa#dr-aditya-scared-in-front-of-the-house",
+  "caution": "The palace operates as a hotel. Ask about entry, events and photography before visiting.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Dr._Aditya_scared_in_front_of_the_house-e4831296198143ddd08b31d1d8bbf117.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/bhool-bhulaiyaa#dr-aditya-scared-in-front-of-the-house",
+    "kind": "frame",
+    "credit": "Bhool Bhulaiyaa (2007) · Filmapia",
+    "alt": "Aditya leans away as the balconies of the palace rise behind him."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Chomu_Palace-56ff6b77df0b408e8efb4ae86ce4f1ea.jpg",
+    "source": "https://www.filmapia.com/scout/places/chomu-palace",
+    "credit": "Filmapia",
+    "alt": "The courtyard façade of Chomu Palace between rows of planters."
+  }
+}

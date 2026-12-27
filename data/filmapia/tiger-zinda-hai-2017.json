@@ -1,0 +1,43 @@
+{
+  "id": "tiger-zinda-hai-2017",
+  "film": "Tiger Zinda Hai",
+  "year": 2017,
+  "imdb": "tt5956100",
+  "credits": {
+    "cinematography": [
+      "Marcin Laskawiec"
+    ],
+    "production": [
+      "Yash Raj Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tiger_Zinda_Hai"
+    ]
+  },
+  "country": "Austria",
+  "city": "Innsbruck",
+  "place": "The Golden Roof",
+  "lat": 47.268583,
+  "lon": 11.393264,
+  "scene": "Lanterns under the Golden Roof",
+  "description": "Tiger and Zoya look up as paper lanterns drift above them in the square.",
+  "analysis": "The dark coats occupy the lower corners. The bright rectangles of the roof and windows draw attention upwards.",
+  "hint": "From the pedestrian street, face the Golden Roof and hold the phone just below shoulder height. Place friends on either side looking up, with the balcony between them.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/tiger-zinda-hai#dil-di-galliyan-song-iii",
+  "caution": "Use the existing streetlights at dusk. Leave the lanterns out.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Dil_Di_Galliyan-_Song_III-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/tiger-zinda-hai#dil-di-galliyan-song-iii",
+    "kind": "frame",
+    "credit": "Tiger Zinda Hai (2017) · Filmapia",
+    "alt": "Tiger and Zoya look up as paper lanterns drift above them in the square."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/The_Golden_Roof-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/the-golden-roof",
+    "credit": "Filmapia",
+    "alt": "The Golden Roof between colorful façades with mountains beyond."
+  }
+}

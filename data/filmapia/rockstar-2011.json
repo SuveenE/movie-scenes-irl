@@ -1,0 +1,44 @@
+{
+  "id": "rockstar-2011",
+  "film": "Rockstar",
+  "year": 2011,
+  "imdb": "tt1839596",
+  "credits": {
+    "cinematography": [
+      "Anil Mehta"
+    ],
+    "production": [
+      "Eros International",
+      "Shree Ashtavinayak Cine Vision"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rockstar_(2011_film)"
+    ]
+  },
+  "country": "Czechia",
+  "city": "Prague",
+  "place": "Charles Bridge",
+  "lat": 50.086389,
+  "lon": 14.411944,
+  "scene": "Tum Ho over the Vltava",
+  "description": "Two figures stand apart along the parapet with the river between them.",
+  "analysis": "A lamp anchors the far left. The broad opening between the figures lets the eye travel along the river.",
+  "hint": "Face across the parapet towards the Vltava. Put friends at opposite edges of the frame and keep the river horizon low to show the clouds.",
+  "ease": 5,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/rockstar#tum-ho-song-i",
+  "caution": "Keep to the walkway and leave the parapet clear.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Tum_Ho_song_-_I-9a2ff76a83c53738b3072f39d2c37e76.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/rockstar#tum-ho-song-i",
+    "kind": "frame",
+    "credit": "Rockstar (2011) · Filmapia",
+    "alt": "Two figures stand apart along the parapet with the river between them."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Charles_Bridge-a9a71208c55ae1ec93d0f3630537eaf6.jpg",
+    "source": "https://www.filmapia.com/scout/places/charles-bridge",
+    "credit": "Filmapia",
+    "alt": "The Old Town Bridge Tower and a statue on Charles Bridge."
+  }
+}

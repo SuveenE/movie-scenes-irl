@@ -1,0 +1,48 @@
+{
+  "id": "83-2021",
+  "film": "'83",
+  "year": 2021,
+  "imdb": "tt7518786",
+  "credits": {
+    "cinematography": [
+      "Aseem Mishra"
+    ],
+    "production": [
+      "Reliance Entertainment",
+      "Phantom Films",
+      "Vibri Media",
+      "KA Productions",
+      "Nadiadwala Grandson Entertainment",
+      "Kabir Khan Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/83_(film)"
+    ]
+  },
+  "country": "United Kingdom",
+  "city": "London",
+  "place": "Lord's Cricket Ground",
+  "lat": 51.5294,
+  "lon": -0.1727,
+  "scene": "The World Cup pavilion",
+  "description": "The camera looks over the green outfield towards the full stands and the pavilion at Lord’s.",
+  "analysis": "A sweep of green separates us from the crowded balconies and leads straight to the pale central roof.",
+  "hint": "From an authorized seat opposite the pavilion, keep the central clock area on the midline. Tilt down until grass covers the bottom half.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/83#the-moment",
+  "caution": "Check ticket and photography rules. Stay within spectator areas.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Moment-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/83#the-moment",
+    "kind": "frame",
+    "credit": "'83 (2021) · Filmapia",
+    "alt": "The camera looks over the green outfield towards the full stands and the pavilion at Lord’s."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Lords_Cricket_Ground-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/lords-cricket-ground",
+    "credit": "Filmapia",
+    "alt": "The red pavilion seen across the grass from a lower angle."
+  }
+}

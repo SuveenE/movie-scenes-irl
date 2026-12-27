@@ -1,0 +1,46 @@
+{
+  "id": "airlift-2016",
+  "film": "Airlift",
+  "year": 2016,
+  "imdb": "tt4387040",
+  "credits": {
+    "cinematography": [
+      "Priya Seth"
+    ],
+    "production": [
+      "T-Series Films",
+      "Cape of Good Films",
+      "Emmay Entertainment",
+      "Abundantia Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Airlift_(film)"
+    ]
+  },
+  "country": "United Arab Emirates",
+  "city": "Ras Al Khaimah",
+  "place": "Sheikh Zayed Mosque",
+  "lat": 25.7915,
+  "lon": 55.9512,
+  "scene": "Minarets after dark",
+  "description": "Four illuminated minarets rise out of the night above the mosque.",
+  "analysis": "The warm towers look almost detached from the low roof. Empty black sky sharpens their outlines.",
+  "hint": "From a permitted public footway, walk sideways until the four towers separate. Frame the tips against the evening sky and lower the exposure to keep the lights from washing out.",
+  "ease": 4,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/airlift#iraqs-invasion-of-kuwait-iii",
+  "caution": "Follow local photography rules and avoid framing worshippers.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Iraqs_invasion_of_Kuwait_-_III-88552e219f0e787652417f25b10eac51.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/airlift#iraqs-invasion-of-kuwait-iii",
+    "kind": "frame",
+    "credit": "Airlift (2016) · Filmapia",
+    "alt": "Four illuminated minarets rise out of the night above the mosque."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Shaikh_Zayed_Mosque-14ab92e5a6d48ef2365e5be1b5dab80c.jpg",
+    "source": "https://www.filmapia.com/scout/places/shaikh-zayed-mosque",
+    "credit": "Filmapia",
+    "alt": "The white mosque and its slender minarets in daylight."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "the-lunchbox-2013",
+  "film": "The Lunchbox",
+  "year": 2013,
+  "imdb": "tt2350496",
+  "credits": {
+    "cinematography": [
+      "Michael Simmonds"
+    ],
+    "production": [
+      "DAR Motion Pictures",
+      "NFDC",
+      "Essel Vision Productions",
+      "Sikhya Entertainment",
+      "AKFPL",
+      "The Match Factory",
+      "Rohfilm",
+      "ASAP Films",
+      "Arte France Cinéma",
+      "Medienboard Berlin Brandenburg",
+      "Aide Aux Cinemas Du Monde",
+      "CNC",
+      "Ministère des Affaires étrangères",
+      "Institut Français"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Lunchbox"
+    ]
+  },
+  "country": "India",
+  "city": "Mumbai",
+  "place": "Koolar & Co., Matunga",
+  "lat": 19.02606,
+  "lon": 72.85504,
+  "scene": "Waiting at the café",
+  "description": "Ila waits at a table near the light while other diners talk in front of the mirrors.",
+  "analysis": "The gaps between two seated customers reveal the solitary woman. Reflections in the glass repeat the bustle around her.",
+  "hint": "With permission, seat one friend by a window and another closer to you, facing away. From table height focus past the near shoulder on the person waiting, with mirrors behind.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/the-lunchbox#the-wait",
+  "caution": "Check opening hours. Ask the staff before taking pictures and keep other customers out of view.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/The_Wait-d41d8cd98f00b204e9800998ecf8427e_vqSeJCx.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/the-lunchbox#the-wait",
+    "kind": "frame",
+    "credit": "The Lunchbox (2013) · Filmapia",
+    "alt": "Ila waits at a table near the light while other diners talk in front of the mirrors."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Koolar_and_Co-d41d8cd98f00b204e9800998ecf8427e_CV9QKKX.jpg",
+    "source": "https://www.filmapia.com/scout/places/koolar-and-co",
+    "credit": "Filmapia",
+    "alt": "Bentwood chairs, checkerboard tiles and a mirrored wall inside the café."
+  }
+}

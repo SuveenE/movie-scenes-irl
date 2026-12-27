@@ -1,0 +1,43 @@
+{
+  "id": "pathaan-2023",
+  "film": "Pathaan",
+  "year": 2023,
+  "imdb": "tt12844910",
+  "credits": {
+    "cinematography": [
+      "Satchith Paulose"
+    ],
+    "production": [
+      "Yash Raj Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pathaan_(film)"
+    ]
+  },
+  "country": "Spain",
+  "city": "Cádiz",
+  "place": "Cádiz Cathedral",
+  "lat": 36.529135,
+  "lon": -6.295254,
+  "scene": "Open arms in Cádiz",
+  "description": "Pathaan holds his arms wide with a streetlamp and the cathedral stonework behind him.",
+  "analysis": "The pale wall makes the dark sunglasses and vest stand out. A narrow streetlamp gives the pose its scale.",
+  "hint": "From the plaza, frame your friend from the hips up. Shift sideways until a lamp appears beside one shoulder and let the outstretched hands reach the edges.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/pathaan#jhoome-jo-pathaan-song-iv",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Jhoome_Jo_Pathaan_Song_-_IV-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/pathaan#jhoome-jo-pathaan-song-iv",
+    "kind": "frame",
+    "credit": "Pathaan (2023) · Filmapia",
+    "alt": "Pathaan holds his arms wide with a streetlamp and the cathedral stonework behind him."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Cadiz_Cathedral_-_Santa_Cruz_Church-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/cadiz-cathedral-santa-cruz-church",
+    "credit": "Filmapia",
+    "alt": "The cathedral’s gold dome and twin towers rise above the waterfront.",
+    "note": "The waterfront photo shows the whole cathedral from the opposite side."
+  }
+}

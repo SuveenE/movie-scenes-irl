@@ -1,0 +1,46 @@
+{
+  "id": "maidaan-2024",
+  "film": "Maidaan",
+  "year": 2024,
+  "imdb": "tt10869778",
+  "credits": {
+    "cinematography": [
+      "Tushar Kanti Ray",
+      "Fyodor Lyass (sports)"
+    ],
+    "production": [
+      "Zee Studios",
+      "Bayview Projects",
+      "Fresh Lime Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maidaan"
+    ]
+  },
+  "country": "India",
+  "city": "Chandannagar",
+  "place": "Institut de Chandernagor",
+  "lat": 22.85659,
+  "lon": 88.36933,
+  "scene": "Outside the football office",
+  "description": "A man walks past a row of pale columns beneath the years on screen.",
+  "analysis": "The pale columns behind the walker stand out against the deep shade. Their even spacing echoes his stride.",
+  "hint": "From a permitted spot across the lawn, zoom into two bays of the colonnade. Frame a walking friend waist up between two columns, facing to the left.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/maidaan#ffi-office",
+  "caution": "Check museum access and outdoor photography rules first.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/FFI_Office-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/maidaan#ffi-office",
+    "kind": "frame",
+    "credit": "Maidaan (2024) · Filmapia",
+    "alt": "A man walks past a row of pale columns beneath the years on screen."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Chandannagar_Museum-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/chandannagar-museum",
+    "credit": "Filmapia",
+    "alt": "A low colonnaded museum building seen across the garden."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "raazi-2018",
+  "film": "Raazi",
+  "year": 2018,
+  "imdb": "tt7098658",
+  "credits": {
+    "cinematography": [
+      "Jay I. Patel"
+    ],
+    "production": [
+      "Junglee Pictures",
+      "Dharma Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raazi"
+    ]
+  },
+  "country": "India",
+  "city": "Patiala",
+  "place": "Baradari Palace",
+  "lat": 30.336746,
+  "lon": 76.39061,
+  "scene": "Sehmat on the veranda",
+  "description": "Sehmat stands beside a white column above a seated figure on the veranda.",
+  "analysis": "The contrast is unusually low. A dark window opening draws the outline of the pale outfit.",
+  "hint": "Ask permission for a bright veranda. Place a friend against the darker doorway and sit just below their eye line with a second friend at the lower right edge.",
+  "ease": 3,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/raazi#sehmat-at-baigs-house",
+  "caution": "The palace is a hotel. Check with staff and keep guests out of frame.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Sehmat_at_Baigs_house-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/raazi#sehmat-at-baigs-house",
+    "kind": "frame",
+    "credit": "Raazi (2018) · Filmapia",
+    "alt": "Sehmat stands beside a white column above a seated figure on the veranda."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/The_Baradari_Palace-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/Hotel13",
+    "credit": "Filmapia",
+    "alt": "An interior with tall arched windows and dark wooden paneling."
+  }
+}

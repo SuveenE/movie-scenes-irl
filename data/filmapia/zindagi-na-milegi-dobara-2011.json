@@ -1,0 +1,43 @@
+{
+  "id": "zindagi-na-milegi-dobara-2011",
+  "film": "Zindagi Na Milegi Dobara",
+  "year": 2011,
+  "imdb": "tt1562872",
+  "credits": {
+    "cinematography": [
+      "Carlos Catalan"
+    ],
+    "production": [
+      "Excel Entertainment"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zindagi_Na_Milegi_Dobara"
+    ]
+  },
+  "country": "Spain",
+  "city": "Ronda",
+  "place": "Puente Nuevo and the old town",
+  "lat": 36.740747,
+  "lon": -5.165903,
+  "scene": "The bridge over the gorge",
+  "description": "The high arch of Puente Nuevo cuts through a hillside packed with white buildings.",
+  "analysis": "The dark gap under the bridge interrupts the pale roofs. That break reveals how deep the ravine is.",
+  "hint": "From a signed public viewpoint facing the bridge, keep the arch near the lower center. Zoom until the houses fill the top edge. A ground view will show more sky.",
+  "ease": 2,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/zindagi-na-milegi-dobara#salman-habibs-village",
+  "caution": "Stay on marked paths behind the barriers. The film uses an elevated viewpoint.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Salman_Habibs_village-d83cb652aa036412051ff4f6ecaa0e42.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/zindagi-na-milegi-dobara#salman-habibs-village",
+    "kind": "frame",
+    "credit": "Zindagi Na Milegi Dobara (2011) · Filmapia",
+    "alt": "The high arch of Puente Nuevo cuts through a hillside packed with white buildings."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Ronda_White_Village-9e9f5a20cdf1b74c3f78e4fafd1775ca.jpg",
+    "source": "https://www.filmapia.com/scout/places/ronda-white-village",
+    "credit": "Filmapia",
+    "alt": "Closely spaced white houses climb the hillside in Ronda."
+  }
+}

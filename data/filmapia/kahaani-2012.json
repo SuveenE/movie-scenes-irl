@@ -1,0 +1,44 @@
+{
+  "id": "kahaani-2012",
+  "film": "Kahaani",
+  "year": 2012,
+  "imdb": "tt1821480",
+  "credits": {
+    "cinematography": [
+      "Satyajit Pande (Setu)"
+    ],
+    "production": [
+      "Pen India Private Limited",
+      "Boundscript Motion Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kahaani"
+    ]
+  },
+  "country": "India",
+  "city": "Kolkata",
+  "place": "Kumartuli",
+  "lat": 22.6,
+  "lon": 88.3614,
+  "scene": "Between the figures",
+  "description": "Vidya walks down a narrow lane flanked by statues in the makers’ quarter.",
+  "analysis": "The figures nearly touch the edges of the frame and the bright gap at the back outlines the walkers.",
+  "hint": "Ask the artisans first. From a public lane, frame two friends walking towards you between rows of figures. Hold the phone upright at chest height so the statues loom overhead.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/kahaani#in-search-of-arnab",
+  "caution": "Check local photo permissions and fees. Keep work areas clear and leave sculptures untouched.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/In_search_of_Arnab-1884354af272ce15e872807ea47cf5cc.jpeg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/kahaani#in-search-of-arnab",
+    "kind": "frame",
+    "credit": "Kahaani (2012) · Filmapia",
+    "alt": "Vidya walks down a narrow lane flanked by statues in the makers’ quarter."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Kumartuli-d0671b19f06cb2bae6eb45a3d76960d5.jpg",
+    "source": "https://www.filmapia.com/scout/places/kumartuli",
+    "credit": "Filmapia",
+    "alt": "Unfinished clay figures line a workshop lane in Kumartuli."
+  }
+}

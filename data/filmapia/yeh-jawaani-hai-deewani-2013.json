@@ -1,0 +1,43 @@
+{
+  "id": "yeh-jawaani-hai-deewani-2013",
+  "film": "Yeh Jawaani Hai Deewani",
+  "year": 2013,
+  "imdb": "tt2178470",
+  "credits": {
+    "cinematography": [
+      "V. Manikandan"
+    ],
+    "production": [
+      "Dharma Productions"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yeh_Jawaani_Hai_Deewani"
+    ]
+  },
+  "country": "India",
+  "city": "Manali",
+  "place": "Hidimba Devi Temple",
+  "lat": 32.24228,
+  "lon": 77.187366,
+  "scene": "Friends among the cedars",
+  "description": "A group of friends pauses under tall trees outside the temple.",
+  "analysis": "The tree trunks divide the group into pairs. A bright backpack breaks up the dark coats.",
+  "hint": "Choose a permitted spot on the wooded approach with a trunk at each edge. Ask two friends to face one another close to the camera and a third to look over their shoulders.",
+  "ease": 4,
+  "angle": "context",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/yeh-jawaani-hai-deewani#friends-together-i",
+  "caution": "Stay outside worship areas and leave the approach clear.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Friends_together_-_I-7307d4eac69cc11aa92506b1a4c56e24.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/yeh-jawaani-hai-deewani#friends-together-i",
+    "kind": "frame",
+    "credit": "Yeh Jawaani Hai Deewani (2013) · Filmapia",
+    "alt": "A group of friends pauses under tall trees outside the temple."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Hidamba_Temple-c53daa17fe32d09fd4305d6c23fe0bc4.JPG",
+    "source": "https://www.filmapia.com/scout/places/hadimba-temple",
+    "credit": "Filmapia",
+    "alt": "Stacked temple roofs surrounded by a cedar grove."
+  }
+}

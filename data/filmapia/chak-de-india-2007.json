@@ -1,0 +1,43 @@
+{
+  "id": "chak-de-india-2007",
+  "film": "Chak De! India",
+  "year": 2007,
+  "imdb": "tt0871510",
+  "credits": {
+    "cinematography": [
+      "Sudeep Chatterjee"
+    ],
+    "production": [
+      "Yash Raj Films"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chak_De!_India"
+    ]
+  },
+  "country": "Australia",
+  "city": "Melbourne",
+  "place": "Webb Bridge",
+  "lat": -37.82384,
+  "lon": 144.94774,
+  "scene": "Training run",
+  "description": "The team jogs towards the camera under repeating steel ribs in Badal Pe Paaon Hai.",
+  "analysis": "Each successive rib gets smaller behind the runners, making their approach easier to read.",
+  "hint": "Use the pedestrian side of the curved span. Put two friends under the ribs, keep the steel arcs above their heads and let them walk towards a stationary camera.",
+  "ease": 4,
+  "angle": "different",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/chak-de-india#badal-pe-paaon-hai-song-ii",
+  "caution": "Keep the shared route clear and watch for cyclists.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Badal_Pe_Paaon_Hai_song_-_II-85af1b3a37ec0b006333d5a55a8c13c3.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/chak-de-india#badal-pe-paaon-hai-song-ii",
+    "kind": "frame",
+    "credit": "Chak De! India (2007) · Filmapia",
+    "alt": "The team jogs towards the camera under repeating steel ribs in Badal Pe Paaon Hai."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/The_Webb_Bridge-5ea383ca90997b0c3f06b75ba9553de4.jpg",
+    "source": "https://www.filmapia.com/scout/places/the-webb-bridge",
+    "credit": "Filmapia",
+    "alt": "The lit metal shell of Webb Bridge reflects in the river at night."
+  }
+}

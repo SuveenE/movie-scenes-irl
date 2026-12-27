@@ -1,0 +1,43 @@
+{
+  "id": "paan-singh-tomar-2012",
+  "film": "Paan Singh Tomar",
+  "year": 2012,
+  "imdb": "tt1620933",
+  "credits": {
+    "cinematography": [
+      "Aseem Mishra"
+    ],
+    "production": [
+      "UTV Spotboy"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paan_Singh_Tomar_(film)"
+    ]
+  },
+  "country": "India",
+  "city": "Roorkee",
+  "place": "IIT Roorkee",
+  "lat": 29.864444,
+  "lon": 77.896389,
+  "scene": "A conversation on the lawn",
+  "description": "Three figures stand in front of a long white building at the cantonment.",
+  "analysis": "The two shoulders cropped at the edges frame the standing figure. Pale walls make the dark clothing read clearly.",
+  "hint": "With permission, set two friends close to the camera at the edges. Place a third several steps away in front of the white façade and focus on that person.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/paan-singh-tomar#paan-singhs-army-cantonment",
+  "caution": "The campus stood in for a military setting. Arrange visitor and photography permission first.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Paan_Singhs_army_cantonment-1accdf764cdb6b66a3ed6badc5fbbc62.jpg",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/paan-singh-tomar#paan-singhs-army-cantonment",
+    "kind": "frame",
+    "credit": "Paan Singh Tomar (2012) · Filmapia",
+    "alt": "Three figures stand in front of a long white building at the cantonment."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Indian_Institute_of_Technology_Roorkee-c16c6805ad574ce0b7123a6349c65e97.jpg",
+    "source": "https://www.filmapia.com/scout/places/indian-institute-of-technology-roorkee",
+    "credit": "Filmapia",
+    "alt": "A white domed campus building overlooks a broad lawn."
+  }
+}

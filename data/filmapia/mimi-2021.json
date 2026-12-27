@@ -1,0 +1,44 @@
+{
+  "id": "mimi-2021",
+  "film": "Mimi",
+  "year": 2021,
+  "imdb": "tt10895576",
+  "credits": {
+    "cinematography": [
+      "Akash Agarwal"
+    ],
+    "production": [
+      "Jio Studios",
+      "Maddock Originals"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mimi_(2021_Hindi_film)"
+    ]
+  },
+  "country": "India",
+  "city": "Jaipur",
+  "place": "Nahargarh Fort Stepwell",
+  "lat": 26.937255,
+  "lon": 75.81549,
+  "scene": "A walk above the water",
+  "description": "Visitors dot the ochre steps above the green water during Phuljhadiyo.",
+  "analysis": "The zigzag of narrow steps carries the eye from the water to the figures above.",
+  "hint": "From the designated viewing area, aim down and crop out the sky. Let one corner of the pool enter at lower left and follow the steps up the opposite edge.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/mimi#phuljhadiyo-song",
+  "caution": "Check entry conditions and stay behind barriers. Leave the lower steps alone.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Phuljhadiyo_-_Song_I-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/mimi#phuljhadiyo-song",
+    "kind": "frame",
+    "credit": "Mimi (2021) · Filmapia",
+    "alt": "Visitors dot the ochre steps above the green water during Phuljhadiyo."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Nahargarh_Fort_Stepwell-d41d8cd98f00b204e9800998ecf8427e.JPG",
+    "source": "https://www.filmapia.com/scout/places/nahargarh-fort-stepwell-jaipur-district",
+    "credit": "Filmapia",
+    "alt": "The terraced walls of Nahargarh’s stepwell below a ridge."
+  }
+}

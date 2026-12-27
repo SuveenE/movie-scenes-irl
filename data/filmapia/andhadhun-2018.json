@@ -1,0 +1,44 @@
+{
+  "id": "andhadhun-2018",
+  "film": "Andhadhun",
+  "year": 2018,
+  "imdb": "tt8108198",
+  "credits": {
+    "cinematography": [
+      "K. U. Mohanan"
+    ],
+    "production": [
+      "Viacom 18 Motion Pictures",
+      "Matchbox Pictures"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andhadhun"
+    ]
+  },
+  "country": "India",
+  "city": "Mumbai",
+  "place": "Gymkhana 91",
+  "lat": 18.99318,
+  "lon": 72.82481,
+  "scene": "Akash at the piano",
+  "description": "Akash sits in profile at the keys in the warm light of a restaurant.",
+  "analysis": "A dark upright near the center divides the pianist from the illuminated room beyond him.",
+  "hint": "With permission, choose a table with a wooden partition behind it. Frame a seated friend from the side on the left third, hands on the tabletop, with the amber lamps visible beyond.",
+  "ease": 3,
+  "angle": "similar",
+  "source": "https://www.filmapia.com/where-is-it-shot/films/andhadhun#laila-laila-song",
+  "caution": "Confirm the restaurant is open and ask before photographing. The piano may be absent.",
+  "still": {
+    "url": "https://www.filmapia.com/media/images/scenes/Laila_Laila_Song-d41d8cd98f00b204e9800998ecf8427e.PNG",
+    "source": "https://www.filmapia.com/where-is-it-shot/films/andhadhun#laila-laila-song",
+    "kind": "frame",
+    "credit": "Andhadhun (2018) · Filmapia",
+    "alt": "Akash sits in profile at the keys in the warm light of a restaurant."
+  },
+  "placeView": {
+    "url": "https://www.filmapia.com/media/images/property/Gymkhana_91-d41d8cd98f00b204e9800998ecf8427e.jpg",
+    "source": "https://www.filmapia.com/scout/places/gymkhana-91",
+    "credit": "Filmapia",
+    "alt": "Warm pendant lights and rows of tables under the restaurant’s exposed beams."
+  }
+}
