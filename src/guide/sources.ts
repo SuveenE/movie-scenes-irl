@@ -43,6 +43,7 @@ export function guideSources(scene: Scene) {
   }
 
   add(scene.source, 'Location')
+  add(scene.cameraSpot?.source, 'Camera spot')
   if (scene.still?.source === scene.source) {
     add(scene.source, scene.still.kind === 'still' ? 'Film still' : 'Film frame')
   }

@@ -30,6 +30,14 @@ For a ready-to-review file, select **Add a scene** in the site footer. Enter the
 
 For a documented fan recreation, add a `recreation` object with a short `title` and an HTTPS `source` describing the visitor example. Put the pose and camera steps in `hint` and restrictions in `caution`. Add an optional `rules` link for the venue. To point to a specific pose in an excerpt, supply both `clip` and its `offset` in m:ss. A film timestamp belongs in a separate `cue`. See the [Bangkok example](data/asia/the-hangover-part-ii.json). Link to fan work and leave personal photos out of the repository.
 
+## Camera positions and film walks
+
+1. Open **Community** on a guide. Share a public link to your own recreation with everyone’s permission. For a better camera position, mark the shot as recreated, tap the map or enter decimal coordinates, and describe the landmark and direction. Review the public GitHub draft. Avoid private addresses and personal information.
+2. Before accepting a `cameraSpot`, check public evidence for the photographer’s position independently of the venue. Record latitude, longitude, HTTPS source, the date you checked it in `verifiedOn` and a short `note` explaining what the source establishes. Include a heading in degrees clockwise from north only when supported. Leave the field out when uncertain. [The Batman](data/chicago/the-batman-2022-adams-wabash.json) uses a geotagged reference photo. Current access and the film camera’s exact position remain unconfirmed.
+3. For role-specific instructions, add an optional `handoff` list of 2–10 short cues with `role` and `instruction`. Start with the photographer’s position and explain the subject’s pose. See [the Joker crossing](data/chicago/the-dark-knight-2008-franklin.json). Other guides use their regular framing steps. Include access restrictions in `caution`.
+4. Propose a walk in [walks.ts](src/trips/walks.ts) with a unique URL slug, city, country, area, a local photo’s scene ID for the preview and an ordered list of distinct scene IDs and short stop names. Check proximity, public approaches, accessibility and venue restrictions. Flag unconfirmed details. The preview must show a place on the route and have documented redistribution terms.
+5. Run `npm run check`, then `npm run e2e`. Check the share link from another browser and inspect the offline copy with networking disabled. Keep film frames, personal photographs and remote location images out of offline copies and share cards.
+
 ## Compare the camera angles
 
 Look at the full film image and location photo together. Check which way the camera faces, how foreground objects overlap the background, and where lines such as steps or rails converge. Prefer a credited view taken from the same side and height. A crop or a mirror image can hide a mismatch.

@@ -20,6 +20,20 @@
   "scene": "Duncan’s Toy Chest",
   "description": "Kevin’s limousine pulls up outside Duncan’s Toy Chest. Chicago’s Rookery Building plays the New York toy store.",
   "analysis": "The white limousine stretches across the bottom of the frame. Most of the shoppers barely rise above it, so the arch full of toys looks enormous even before Kevin goes inside.",
+  "handoff": [
+    {
+      "role": "Where to stand",
+      "instruction": "Stand on the opposite sidewalk on LaSalle and hold your phone sideways."
+    },
+    {
+      "role": "Line it up",
+      "instruction": "Keep the stone arch just right of center. Leave the streetlamp at the left edge."
+    },
+    {
+      "role": "Before you shoot",
+      "instruction": "Leave space for a car along the bottom. The toy display was built for the scene."
+    }
+  ],
   "hint": "From the opposite sidewalk on South LaSalle Street, face the round arch and hold your phone sideways. Keep the arch just right of center and the nearest streetlamp at the left edge. Leave room for a car at the bottom.",
   "caution": "Stay on the sidewalk and keep the building entrance clear.",
   "source": "https://www.chicagohistory.org/home-alone-2-new-york-via-chicago/",

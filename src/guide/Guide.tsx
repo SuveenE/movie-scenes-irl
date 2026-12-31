@@ -1,5 +1,5 @@
 import { useCallback, useState } from 'react'
-import { ArrowUpRight, Camera, Check, CircleCheck, Copy, MapPin } from 'lucide-react'
+import { ArrowUpRight, Camera, Check, CircleCheck, Copy, MapPin, Users } from 'lucide-react'
 import { cityLink, region } from '../atlas/discovery'
 import { Ease } from '../atlas/Ease'
 import { BookmarkButton } from '../atlas/Explore'
@@ -7,9 +7,9 @@ import type { Selection } from '../atlas/Explore'
 import { filmLabel } from '../atlas/Media'
 import Pair from './Pair'
 import { GuideDetails } from './GuideDetails'
-import { CopyCoordinates, MapActions, SceneMap } from './SceneMap'
-import { framingSteps } from './framing'
-import Capture from '../capture/Capture'
+import { CameraSpot, CopyCoordinates, MapActions, SceneMap } from './SceneMap'
+import { guideSteps } from './framing'
+import Capture, { type CaptureMode } from '../capture/Capture'
 import type { Scene } from '../catalog'
 import './guide.css'
 
@@ -35,8 +35,7 @@ export function GuideTools(props: Selection) {
 
 function Steps({ scene }: { scene: Scene }) {
   const [checked, setChecked] = useState<number[]>([])
-  const steps = framingSteps(scene)
-  for (const { label, instruction } of scene.frame?.anchors ?? []) steps.push(`${label}. ${instruction}`)
+  const steps = guideSteps(scene)
   return <ol className="steps">
     {steps.map((step, i) => {
       const active = checked.includes(i)
@@ -50,25 +49,38 @@ function Steps({ scene }: { scene: Scene }) {
   </ol>
 }
 
-export function Guide(props: Selection<Scene> & { completed: boolean; toggleDone: () => void }) {
+export function Guide(props: Selection<Scene> & { completed: boolean; toggleDone: () => void; embedded?: boolean }) {
+  const Root = props.embedded ? 'section' : 'main'
+  const Title = props.embedded ? 'h2' : 'h1'
   const { scene } = props
   const { recreation } = scene
   const [failed, fail] = useState(false)
   const [reference, setReference] = useState<HTMLCanvasElement>()
   const onFail = useCallback(() => fail(true), [])
-  const [capturing, capture] = useState(false)
-  const cameraFrame = !scene.filesOnly && !scene.still?.linkedPreview && !failed ? reference : undefined
+  const [capturing, capture] = useState<CaptureMode>()
+  const canCapture = !!(scene.frame || scene.still) && !scene.filesOnly && !scene.still?.linkedPreview && !failed
+  const cameraFrame = canCapture ? reference : undefined
   const [showMap, setMap] = useState(false)
 
-  return <main className="guide">
+  const cameraActions = canCapture && <>
+    <button className="action" disabled={!cameraFrame} onClick={() => capture('phone')} aria-describedby="photo-privacy">
+      <Users /> Pass the phone
+    </button>
+    <button className="recreated" disabled={!cameraFrame} onClick={() => capture('camera')} aria-describedby="photo-privacy">
+      <Camera /> Match the shot
+    </button>
+  </>
+
+  return <Root className="guide">
     <div className="guide-heading">
       <div>
-        <h1>{scene.film} <span className="year">{scene.year}</span></h1>
+        <Title>{scene.film} <span className="year">{scene.year}</span></Title>
         <p className="address">
           <MapPin />
           <span>
             <span className="address-place">{scene.place} · </span>
             <a className="city-link" href={cityLink(scene)} aria-label={'Films shot in ' + region(scene)}>{region(scene)}</a>
+            <span className="pin-kind"> · {scene.photo?.area || scene.ease === 1 ? 'Approximate area' : 'Venue pin'}</span>
           </span>
         </p>
       </div>
@@ -79,9 +91,20 @@ export function Guide(props: Selection<Scene> & { completed: boolean; toggleDone
       <CopyCoordinates scene={scene} />
     </div>
     <div id="scene-map">{showMap && <SceneMap scene={scene} />}</div>
+    {scene.cameraSpot && <CameraSpot spot={scene.cameraSpot} />}
+    {props.embedded && canCapture && <div className="guide-actions walk-camera">
+      {cameraActions}
+    </div>}
     <Pair scene={scene} failed={failed} onFail={onFail} reference={reference} onReady={setReference} />
     <section className="framing">
-      <div>
+      <div className="guide-actions">
+        {!props.embedded && cameraActions}
+        <button className="recreated" aria-pressed={props.completed} onClick={props.toggleDone}>
+          <CircleCheck /> {props.completed ? 'Recreated' : 'Mark as recreated'}
+        </button>
+        {canCapture && <p id="photo-privacy">Your photo stays on this device.</p>}
+      </div>
+      <div className="instructions">
         <h2>{recreation?.title ?? 'How to frame it'}</h2>
         {(scene.caution || recreation?.rules) && <p className="access-note">
           {scene.caution}{' '}
@@ -89,20 +112,12 @@ export function Guide(props: Selection<Scene> & { completed: boolean; toggleDone
         </p>}
         <Steps scene={scene} />
       </div>
-      <div className="guide-actions">
-        {cameraFrame && <button className="action" onClick={() => capture(true)} aria-describedby="photo-privacy">
-          <Camera /> Match the shot
-        </button>}
-        <button className="recreated" aria-pressed={props.completed} onClick={props.toggleDone}>
-          <CircleCheck /> {props.completed ? 'Recreated' : 'Mark as recreated'}
-        </button>
-        {cameraFrame && <p id="photo-privacy">Your photo stays on this device.</p>}
-      </div>
     </section>
-    <GuideDetails scene={scene} />
+    <GuideDetails scene={scene} completed={props.completed} />
     {capturing && cameraFrame && <Capture
       frame={cameraFrame} label={filmLabel(scene)}
-      film={scene.film} onClose={() => capture(false)}
+      scene={scene} mode={capturing} onClose={() => capture(undefined)}
+      completed={props.completed} toggleDone={props.toggleDone}
     />}
-  </main>
+  </Root>
 }

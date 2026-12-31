@@ -19,6 +19,16 @@ export function MapActions({ scene, open, onToggle }: { scene: Scene; open: bool
   </div>
 }
 
+export function CameraSpot({ spot }: { spot: NonNullable<Scene['cameraSpot']> }) {
+  const href = `https://www.google.com/maps/search/?api=1&query=${spot.lat},${spot.lon}`
+  const directions = ['north', 'northeast', 'east', 'southeast', 'south', 'southwest', 'west', 'northwest']
+  return <div className="camera-spot">
+    <a href={href} target="_blank" rel="noreferrer">Camera spot <ArrowUpRight /></a>
+    <span>{spot.note}{spot.heading != null && ` Face ${directions[Math.round(spot.heading / 45) % 8]} (${spot.heading}°).`}</span>
+    <a className="spot-source" href={spot.source} target="_blank" rel="noreferrer">Source checked {spot.verifiedOn}</a>
+  </div>
+}
+
 export function CopyCoordinates({ scene }: { scene: Scene }) {
   const { lat, lon } = scene
   const value = `${lat}, ${lon}`
@@ -57,6 +67,7 @@ export function SceneMap({ scene }: { scene: Scene }) {
   return <section className="scene-map" aria-label="Location map">
     <iframe title={`Map of ${scene.place}, ${scene.city}`}
       src={`https://www.openstreetmap.org/export/embed.html?${query}`} referrerPolicy="no-referrer" />
-    <p>Approximate pin · The exact camera position is unverified.</p>
+    <p>{scene.cameraSpot ? 'This pin marks the venue. Use the camera spot for framing.' :
+      'Approximate pin · The exact camera position is unverified.'}</p>
   </section>
 }

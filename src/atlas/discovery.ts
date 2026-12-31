@@ -25,6 +25,7 @@ export function readFilters(params: URLSearchParams): Filters {
   return {
     query: params.get('q') ?? '',
     sort: easeOrders.find(key => key === params.get('sort')),
+    quick: params.get('quick') === '1',
     framesOnly: params.get('frames') === '1',
     ease: !ease.length && params.get('easy') === '1' ? 'easy' : ease,
     decade: selected('decade', decades),
@@ -33,9 +34,10 @@ export function readFilters(params: URLSearchParams): Filters {
   }
 }
 
-export function filterParams({ query, sort, framesOnly, ease, decade, angle, imdb }: Filters) {
+export function filterParams({ query, sort, quick, framesOnly, ease, decade, angle, imdb }: Filters) {
   const params = new URLSearchParams()
   if (query) params.set('q', query)
+  if (quick) params.set('quick', '1')
   if (framesOnly) params.set('frames', '1')
   if (ease === 'easy') params.set('easy', '1')
   else for (const score of ease) params.append('ease', String(score))
@@ -56,26 +58,13 @@ export function cityLink(scene: Listing) {
   return '#index?' + new URLSearchParams({ q })
 }
 
-const cityHighlights = [...featured, 'the-dark-knight-2008', 'batman-begins-2005',
-  'the-batman-2022-adams-wabash', 'ferris-bueller-s-day-off-1986', 'home-alone-2-rookery-building-1992',
-  'the-blues-brothers-1980', 'the-untouchables-1987']
+const cityHighlights = ['the-dark-knight-2008-franklin', 'home-alone-2-rookery-building-1992',
+  'ferris-bueller-s-day-off-1986', ...featured, 'the-dark-knight-2008', 'batman-begins-2005',
+  'the-batman-2022-adams-wabash', 'the-blues-brothers-1980', 'the-untouchables-1987']
 
-export function cityFilms(results: Listing[], preserveOrder = false) {
-  const films = new Map<string, Listing[]>()
-  for (const scene of results) {
-    const key = scene.imdb ?? scene.film + '|' + scene.year
-    const group = films.get(key)
-    if (group) group.push(scene)
-    else films.set(key, [scene])
-  }
-  const priority = (scene: Listing) => {
-    const pick = cityHighlights.indexOf(scene.id)
-    return pick >= 0 ? pick : cityHighlights.length + 5 - (scene.ease ?? 0)
-  }
-  const groups = [...films.values()]
-  if (preserveOrder) return groups
-  for (const group of groups) group.sort((a, b) => priority(a) - priority(b))
-  return groups.sort((a, b) => priority(a[0]) - priority(b[0]))
+export function cityPriority(scene: Listing) {
+  const pick = cityHighlights.indexOf(scene.id)
+  return pick >= 0 ? pick : cityHighlights.length + 5 - (scene.ease ?? 0)
 }
 
 export const location = (scene: Listing) => [scene.place, region(scene)].join(' · ')
@@ -90,11 +79,12 @@ export function route(hash: string) {
   const match = byId.get(id)
   return {
     report: view === 'copyright' ? match : undefined,
-    view: view === 'copyright' ? 'copyright' : view === 'add' ? 'add' : view === 'scene' ? match ? 'scene' : 'missing' : view === 'saved' || view === 'index' || view === 'developer' ? view : 'globe',
+    view: view === 'copyright' ? 'copyright' : view === 'add' ? 'add' : view === 'scene' ? match ? 'scene' : 'missing' : view === 'trip' || view === 'saved' || view === 'index' || view === 'developer' ? view : 'globe',
     scene: match ?? sequence[0],
     popular: view === 'index' && params.get('popular') === '1' && params.get('missing') !== '1',
     research: view === 'index' && params.get('missing') === '1',
     done: view === 'saved' && params.get('done') === '1',
+    country: view === 'saved' && params.get('done') === '1' ? params.get('country') ?? undefined : undefined,
     filters: readFilters(params),
   }
 }

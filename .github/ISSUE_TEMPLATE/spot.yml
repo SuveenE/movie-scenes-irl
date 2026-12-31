@@ -1,0 +1,41 @@
+name: Share a recreation or camera spot
+description: Suggest a public link to a fan recreation or a better camera position for a scene.
+title: "[Community] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Share only public viewpoints or a link to your own recreation with everyone's permission.
+        Leave out private addresses, personal details and image uploads. Maintainers review suggestions before publication.
+  - type: input
+    id: guide
+    attributes:
+      label: Scene ID or guide URL
+    validations:
+      required: true
+  - type: input
+    id: contribution
+    attributes:
+      label: Fan recreation or camera position
+    validations:
+      required: true
+  - type: input
+    id: latitude
+    attributes:
+      label: Camera latitude in decimal degrees (camera positions only)
+  - type: input
+    id: longitude
+    attributes:
+      label: Camera longitude in decimal degrees (camera positions only)
+  - type: input
+    id: landmark
+    attributes:
+      label: Landmark and direction (camera positions only)
+      description: Describe where to stand, which way to face and any access restrictions.
+  - type: input
+    id: source
+    attributes:
+      label: Public link
+      description: Link to your recreation or evidence for the suggested camera position.
+    validations:
+      required: true

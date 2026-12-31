@@ -1,0 +1,90 @@
+import { test, expect } from '@playwright/test'
+import { pathToFileURL } from 'node:url'
+
+test.beforeEach(async ({ page }) => {
+  await page.route(/^https:\/\//, route => route.fulfill({ path: 'public/places/rocky-1976.webp' }))
+})
+
+test('a city opens directly and keeps its place when navigating from a static URL', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.goto('/cities/chicago/')
+  await expect(page.locator('#search')).toHaveValue('Chicago')
+  const first = page.locator('.city-stop a').first()
+  await expect(first).toContainText('The Joker waits at the corner')
+  await first.click()
+  await expect(page).toHaveURL(/^https?:\/\/[^/]+\/#scene\/the-dark-knight-2008-franklin$/)
+  await page.goBack()
+  await expect(page).toHaveURL(/\/cities\/chicago\/$/)
+  await expect(first).toBeFocused()
+  await page.getByRole('link', { name: /Chicago film walk/ }).click()
+  await expect(page.getByRole('link', { name: /Stop 1/ })).toHaveAttribute('aria-current', 'step')
+  await page.setViewportSize({ width: 320, height: 660 })
+  await expect(page.getByRole('button', { name: 'Pass the phone' })).toBeInViewport({ ratio: 1 })
+  await page.getByRole('link', { name: /Stop 2/ }).click()
+  await page.reload()
+  await expect(page.locator('.guide-heading')).toContainText('Home Alone 2')
+})
+
+test('the directory, walking order and licensed social preview work without JavaScript', async ({ browser, baseURL, request }) => {
+  const page = await browser.newPage({ javaScriptEnabled: false, baseURL, viewport: { width: 320, height: 690 } })
+  await page.goto('/cities/')
+  await page.getByRole('link', { name: /Chicago · The Loop/ }).click()
+  await expect(page).toHaveURL(/\/walks\/chicago\/?$/)
+  const preview = page.locator('meta[property="og:image"]')
+  await expect(preview).toHaveAttribute('content', /\/places\/ferris-bueller-s-day-off-1986.webp$/)
+  await expect(page.locator('li')).toHaveCount(3)
+  await expect(page.locator('li').first()).toContainText('Keep both people on the sidewalk')
+  await expect(page.locator('li').last()).toContainText('Ferris Bueller')
+  expect(await page.evaluate(() => document.body.scrollWidth)).toBeLessThanOrEqual(320)
+  await page.close()
+  const sitemap = await (await request.get('/sitemap.xml')).text()
+  for (const url of ['/cities/singapore/', '/cities/colombo/', '/walks/paris/', '/walks/chicago/']) expect(sitemap).toContain(url)
+})
+
+test('an offline copy opens in airplane mode with credits, cautions and no network access', async ({ page, context }, info) => {
+  await page.goto('/walks/chicago/')
+  await expect(page.locator('.guide-heading')).toContainText('The Dark Knight')
+  const pending = page.waitForEvent('download')
+  await page.getByRole('button', { name: 'Offline guide' }).click()
+  const file = info.outputPath('walk.html')
+  await (await pending).saveAs(file)
+  const copy = await context.newPage()
+  const requests = []
+  copy.on('request', request => { if (/^http/.test(request.url())) requests.push(request.url()) })
+  await context.setOffline(true)
+  await copy.goto(pathToFileURL(file).href)
+  await expect(copy.locator('section')).toHaveCount(3)
+  await expect(copy.locator('section').first()).toContainText('Keep both people on the sidewalk')
+  await expect(copy.locator('section').first()).toContainText('mask low in your left hand')
+  await expect(copy.locator('figure img')).toHaveAttribute('src', /^data:image\/webp;base64,/)
+  await copy.locator('figure img').evaluate(img => img.decode())
+  await expect(copy.locator('figcaption a')).toHaveCount(2)
+  expect(requests).toEqual([])
+})
+
+test('passport counts films once, scopes completed scenes by country and survives reload', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('movie-scenes-irl.completed',
+    JSON.stringify(['the-dark-knight-2008-franklin', 'the-dark-knight-2008', 'inception-2010'])))
+  await page.goto('/#saved?done=1')
+  const passport = page.getByRole('region', { name: 'Movie passport' })
+  await expect(passport).toContainText('2 films · 2 cities · 2 countries')
+  await passport.getByRole('link', { name: 'France' }).click()
+  await page.reload()
+  await expect(page.locator('.scene-cards li')).toHaveCount(1)
+  await expect(page.locator('.scene-cards')).toContainText('Inception')
+})
+
+test('country stamps filter by the filming country even when a title contains the name', async ({ page }) => {
+  await page.goto('/#saved?done=1')
+  await page.evaluate(() => localStorage.setItem('movie-scenes-irl.completed',
+    JSON.stringify(['12th-fail-2023', 'indiana-jones-and-the-temple-of-doom'])))
+  await page.reload()
+  await page.getByRole('link', { name: 'India', exact: true }).click()
+  await expect(page.locator('.scene-cards li')).toHaveCount(1)
+  await expect(page.locator('.scene-cards')).toContainText('12th Fail')
+  await page.getByRole('textbox').fill('12th')
+  await page.reload()
+  await expect(page.getByRole('link', { name: 'India', exact: true })).toHaveAttribute('aria-current', 'page')
+  await page.getByRole('link', { name: 'All countries' }).click()
+  await expect(page.locator('.scene-cards li')).toHaveCount(2)
+})

@@ -25,6 +25,20 @@
   "source": "https://metatake.net/film/locations/rocky-1976",
   "imdb": "tt0075148",
   "metatake": "rocky-1976",
+  "handoff": [
+    {
+      "role": "Where to stand",
+      "instruction": "Face the skyline from the upper landing. Put your runner a little left of center."
+    },
+    {
+      "role": "For your friend",
+      "instruction": "Turn away from the camera and raise both fists in a wide V."
+    },
+    {
+      "role": "Before you shoot",
+      "instruction": "Line up the monument below the right fist. Keep a strip of paving below the shoes."
+    }
+  ],
   "hint": "On the upper landing, face the skyline. Put your runner just left of center with their back to the camera. Raise both fists in a wide V. Leave a strip of paving under the shoes and line up the monument just below the right fist.",
   "shot": "https://www.sceen-it.com/sceen/1398/Rocky/The-stairs-of-the-Philadelphia-Museum-of-Art",
   "recreation": {

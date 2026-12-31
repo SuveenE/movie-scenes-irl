@@ -7,6 +7,10 @@
   "country": "Singapore",
   "lat": 1.312,
   "lon": 103.8395,
+  "recreation": {
+    "title": "Share a hawker supper at Newton",
+    "source": "https://www.youtube.com/watch?v=myAF2lA9byQ"
+  },
   "scene": "Rachel’s first supper in Singapore",
   "description": "Straight from the airport, Nick and Rachel join Colin and Araminta at the hawker centre for a feast of satay and seafood.",
   "analysis": "The bright signs stretch across the background, but the glasses meeting just off center gather all four friends into one gesture. The low view leaves a seat at the table for us.",
@@ -29,6 +33,20 @@
   "source": "https://www.cntraveler.com/gallery/where-was-crazy-rich-asians-filmed",
   "shot": "https://www.sceen-it.com/sceen/2922/Crazy-Rich-Asians/Newton-Food-Centre",
   "imdb": "tt3104988",
+  "handoff": [
+    {
+      "role": "Where to sit",
+      "instruction": "Sit opposite your friends and keep the phone at table height."
+    },
+    {
+      "role": "For your friends",
+      "instruction": "Bring your glasses together above the table."
+    },
+    {
+      "role": "Line it up",
+      "instruction": "Keep the glasses just right of center and the bright stall signs above everyone’s heads."
+    }
+  ],
   "hint": "Sit at table height opposite the group. Keep the lit stall signs above their heads and bring the glasses together just right of center.",
   "caution": "Keep the stall queues clear and ask before photographing diners."
 }

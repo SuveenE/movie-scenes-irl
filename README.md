@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://moviescenesirl.suveenellawela.com/">Open the globe</a> · <a href="#try-a-shot">Try a shot</a> · <a href="#explore-on-a-phone">Mobile</a> · <a href="#what-the-catalog-contains">Catalog</a> · <a href="#run-locally">Quick start</a> · <a href="mcp/README.md">MCP</a> · <a href="#add-a-scene">Contribute</a> · <a href="COPYRIGHT.md">Copyright</a>
+  <a href="https://moviescenesirl.suveenellawela.com/">Open the globe</a> · <a href="#try-a-shot">Try a shot</a> · <a href="#plan-a-trip">Plan a trip</a> · <a href="#explore-on-a-phone">Mobile</a> · <a href="#what-the-catalog-contains">Catalog</a> · <a href="#run-locally">Quick start</a> · <a href="mcp/README.md">MCP</a> · <a href="#add-a-scene">Contribute</a> · <a href="COPYRIGHT.md">Copyright</a>
 </p>
 
 ---
@@ -46,13 +46,19 @@ Open [Developer](https://moviescenesirl.suveenellawela.com/#developer) for copya
 
 ### Plan a trip
 
-Search for [Chicago](https://moviescenesirl.suveenellawela.com/#index?q=Chicago) to see the films shot there. Each film shows one stop. Expand **more locations** to see the rest. Bookmark a stop and choose **Saved here** to get your list for the city. Your bookmarks stay in this browser. Select the city on the globe preview or a scene guide to get back to all its films.
+[Choose a city](https://moviescenesirl.suveenellawela.com/cities/) or use **Near me** in Explore. Each result names the shot, its location, the effort to recreate it and how well the photo matches. **Quick picks** keeps scenes rated 4 or 5 with a matching or similar photo angle and an eligible camera overlay. Near me asks permission first and calculates straight-line distances on your device. Your coordinates stay out of trip links and browser storage.
+
+Start the [Chicago walk](https://moviescenesirl.suveenellawela.com/walks/chicago/) at the Joker’s crossing or follow the [Paris walk](https://moviescenesirl.suveenellawela.com/walks/paris/) from the Opéra to the Seine. These are suggested routes using venue pins. We haven’t walked them or checked current access. Check the guide and venue rules before you go.
+
+- **Pick stops.** Bookmark shots, then open [Plan a trip](https://moviescenesirl.suveenellawela.com/#trip/new). Arrange up to 12 stops. **Copy trip** shares the order without your bookmarks, progress, location or photos.
+- **Take the guide offline.** While connected, choose **Offline guide** and open the downloaded HTML in a browser. It includes coordinates, instructions, cautions and credited local photos where available. Film frames, maps and external sources need a connection.
+- **Pass the phone.** Open an eligible scene and give your friend the phone. Step through the cues before turning on the camera. Adjust the overlay to line up the shot. Save the photo and mark the scene as recreated separately.
 
 Try [Batman Chicago](https://moviescenesirl.suveenellawela.com/#index?q=Batman+Chicago) for seven stops from *Batman Begins*, *The Dark Knight* and *The Batman*, including [the Joker at the crossing](https://moviescenesirl.suveenellawela.com/#scene/the-dark-knight-2008-franklin) and [the elevated train at Adams/Wabash](https://moviescenesirl.suveenellawela.com/#scene/the-batman-2022-adams-wabash). If a film shares a name with a city, add the year to find the [movie](https://moviescenesirl.suveenellawela.com/#index?q=Chicago+2002).
 
 ### Popular reshoots
 
-The [12 fan favorites](https://moviescenesirl.suveenellawela.com/#index?popular=1) link to visitor accounts, photographs or reporting on real recreations. Open **Explore** and choose **Popular reshoots**. **Ease of recreation** estimates the effort needed to recreate the shot safely at the original location. A 5 takes little more than a phone. A 3 calls for planning, and a 1 means the original setup is unavailable or unsafe. [Full scale](CONTRIBUTING.md#rate-the-shot).
+The [fan favorites](https://moviescenesirl.suveenellawela.com/#index?popular=1) link to visitor accounts, photographs or reporting on real recreations. Open **Explore** and choose **Popular reshoots**. **Ease of recreation** estimates the effort needed to recreate the shot safely at the original location. A 5 takes little more than a phone. A 3 calls for planning, and a 1 means the original setup is unavailable or unsafe. [Full scale](CONTRIBUTING.md#rate-the-shot).
 
 In the index, pick an exact score from 1 to 5 or choose the easy shots rated 4 or 5. Combine it with the film’s release decade, a place or a title. [Browse 1990s films rated 4/5](https://moviescenesirl.suveenellawela.com/#index?ease=4&decade=1990). The URL keeps the filters when you share it.
 
@@ -65,7 +71,9 @@ Choose [Matching angle](https://moviescenesirl.suveenellawela.com/#index?angle=a
 | [La La Land](https://moviescenesirl.suveenellawela.com/#scene/la-la-land-cathys-corner) | 3/5 | Bring a partner and catch the last light at Cathy’s Corner. |
 | [The Hangover Part II](https://moviescenesirl.suveenellawela.com/#scene/the-hangover-part-ii) | 2/5 | Put Phil on the left and seat Stu and Alan at different heights on the right. Ask staff about photography and use other steps for the seated pose. |
 
-Bookmark places you want to try. After the shot, select **Mark as recreated**. The **Saved** page keeps separate lists of bookmarks and completed shots in this browser. It stores scene IDs only. Clearing site data removes the lists.
+Bookmark places you want to try. After the shot, select **Mark as recreated**. The **Saved** page keeps separate lists of bookmarks and completed shots in this browser. It stores scene IDs only. The [movie passport](https://moviescenesirl.suveenellawela.com/#saved?done=1) counts completed films, cities and countries. Clearing site data removes the lists.
+
+Choose **Community** on a guide to suggest a public link to your own recreation. After marking a scene as recreated, you can also place a camera pin manually. Review your draft on GitHub before submitting a public issue. [How we review contributions](CONTRIBUTING.md#camera-positions-and-film-walks).
 
 Open [the Amsterdam guide](https://moviescenesirl.suveenellawela.com/#scene/tears-of-steel) to see where to stand and how to frame the shot.
 
@@ -147,7 +155,7 @@ npm run check
 npm run preview
 ```
 
-Open [the local preview](http://localhost:4173/). The `dist/` directory is a static web export. Serve it at the root of an HTTPS site. Scene links use URL fragments so they work on a static host.
+Open [the local preview](http://localhost:4173/). The `dist/` directory is a static web export. Serve it at the root of an HTTPS site. Scene and custom trip links use URL fragments. The production build also generates a city directory, standalone city and walk pages, social previews and a sitemap. Use the production preview to test these paths.
 
 ## Add a scene
 
@@ -165,7 +173,7 @@ For a pull request, choose **Add a scene** in the app footer. Preview the detail
 | [Catalog](tools/catalog.mjs) | Validates individual scene files with [Zod](src/catalog/schema.ts), checks frame hashes and joins [photo credits](data-credits/) at build time. |
 | [Contributions](src/contribute/) | Uses the same scene schema in the browser to generate a file for review. |
 
-The globe starts with a searchable index and 12 featured guides. The [catalog builder](tools/web-catalog.mjs) groups the other guides into small files that load as you browse. Explore shows 32 results at a time and draws maps as you scroll. The browser requests external images directly from their hosts, which can see normal request information such as the visitor’s IP address. Expanding the map loads an embedded [OpenStreetMap](https://www.openstreetmap.org/copyright) view for the selected scene. Source links and Google Maps open third-party pages when selected.
+The globe starts with a searchable index and 12 featured guides. The [catalog builder](tools/web-catalog.mjs) groups the other guides into small files that load as you browse. Explore shows 32 results at a time and draws maps as you scroll. The browser requests external images directly from their hosts, which can see normal request information such as the visitor’s IP address. Expanding the map loads an embedded [OpenStreetMap](https://www.openstreetmap.org/copyright) view for the selected scene. Opting into a camera correction loads map tiles around the venue from OpenStreetMap. Source links and Google Maps open third-party pages when selected.
 
 ## Verify a change
 

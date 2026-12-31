@@ -28,6 +28,14 @@ export const sceneSchema = z.strictObject({
   country: text,
   lat: z.number().min(-90).max(90),
   lon: z.number().min(-180).max(180),
+  cameraSpot: z.strictObject({
+    lat: z.number().min(-90).max(90),
+    lon: z.number().min(-180).max(180),
+    heading: z.number().min(0).lt(360).optional(),
+    verifiedOn: z.iso.date(),
+    source: url,
+    note: text,
+  }).optional(),
   scene: text,
   description: text,
   analysis: text.optional(),
@@ -57,6 +65,7 @@ export const sceneSchema = z.strictObject({
     rules: url.optional(),
   }).refine(r => Boolean(r.clip) === Boolean(r.offset), 'Provide both a clip and its offset').optional(),
   hint: text.optional(),
+  handoff: z.array(z.strictObject({ role: text.max(48), instruction: text.max(220) })).min(2).max(10).optional(),
   caution: text.optional(),
   frame: frame.optional(),
 })
@@ -115,6 +124,7 @@ export type Scene = z.infer<typeof catalogEntrySchema> & {
 
 export type Listing = Pick<Scene, 'id' | 'film' | 'year' | 'imdb' | 'city' | 'country' | 'place' | 'lat' | 'lon'
   | 'ease' | 'angle' | 'scene' | 'recreation' | 'filesOnly' | 'withheld'> & {
+  quick?: boolean
   hasFrame?: boolean
   thumbnail?: string
   page?: number

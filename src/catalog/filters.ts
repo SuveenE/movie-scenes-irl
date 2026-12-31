@@ -7,6 +7,7 @@ export const easeOrders = ['easiest', 'hardest'] as const
 export type Filters = {
   query: string
   sort?: typeof easeOrders[number]
+  quick?: boolean
   framesOnly: boolean
   ease: number[] | 'easy'
   angle: NonNullable<Scene['angle']>[]
@@ -18,6 +19,7 @@ export function filterScenes<T extends Listing & Pick<Scene, 'frame' | 'still'>>
   const { framesOnly, ease, angle, decade, imdb } = filters
   const rank = (s: T) => imdbRank(s.imdb) ?? Infinity
   const results = matches.filter(s => {
+    if (filters.quick && !s.quick) return false
     if (framesOnly && !(s.hasFrame ?? (s.frame || s.still?.kind === 'frame'))) return false
     if (angle.length && (!s.angle || !angle.includes(s.angle))) return false
     if (decade.length && !decade.includes(s.year - s.year % 10)) return false

@@ -32,13 +32,13 @@ test('order a country by ease without losing any scenes or the search', async ({
   await expect(page.getByRole('textbox')).toHaveValue('Sri Lanka')
 })
 
-test('sort city groups and each film’s other stops with IMDb active', async ({page}) => {
+test('sort all city stops by ease with IMDb active', async ({page}) => {
   await page.goto('/#explore?q=Chicago&sort=hardest&imdb=250')
-  const groups = await page.locator('.city-results li').evaluateAll(rows =>
-    rows.map(row => Array.from(row.querySelectorAll('.ease'), label => Number(label.textContent.match(/(\d)\/5/)[1]))))
-  expect(groups.length).toBeGreaterThan(1)
-  expect(groups.some(list => list.length > 1)).toBeTruthy()
-  for (const scores of [...groups, groups.map(g => g[0])]) expect(scores).toEqual([...scores].sort())
+  const scores = await page.locator('.city-results li .ease').evaluateAll(labels =>
+    labels.map(label => Number(label.textContent.match(/(\d)\/5/)[1])))
+  expect(scores.length).toBeGreaterThan(1)
+  expect(scores).toEqual([...scores].sort())
+  await expect(page.locator('.city-results li a[href^="#scene/the-dark-knight-2008"]')).toHaveCount(3)
   await page.getByRole('button',{name:'Clear filters'}).click()
   await expect(page.getByRole('textbox')).toHaveValue('Chicago')
   await expect(page.getByRole('button', {name:/^Sort by/})).toHaveText('Default order')
