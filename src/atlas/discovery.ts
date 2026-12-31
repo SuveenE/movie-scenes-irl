@@ -84,6 +84,7 @@ export function route(hash: string) {
     popular: view === 'index' && params.get('popular') === '1' && params.get('missing') !== '1',
     research: view === 'index' && params.get('missing') === '1',
     done: view === 'saved' && params.get('done') === '1',
+    country: view === 'saved' && params.get('done') === '1' ? params.get('country') ?? undefined : undefined,
     filters: readFilters(params),
   }
 }

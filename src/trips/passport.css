@@ -2,4 +2,5 @@
 .passport strong { font: 600 21px var(--serif); }
 .passport small { color: var(--muted); }
 .passport div { display: flex; flex-wrap: wrap; gap: 0 16px; flex-basis: 100%; }
+.passport a[aria-current] { color: var(--ink); font-weight: 650; }
 .passport a { color: var(--accent); line-height: 44px; text-decoration: underline; text-underline-offset: 4px; }

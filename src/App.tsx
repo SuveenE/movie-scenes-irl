@@ -30,7 +30,7 @@ function readPage() {
 }
 
 export default function App() {
-  const [{ view, scene, filters, report, popular, research, done, hash }, setRoute] = useState(readPage)
+  const [{ view, scene, filters, report, popular, research, done, country, hash }, setRoute] = useState(readPage)
   const saved = useCollection('saved')
   const completed = useCollection('completed')
   const total = new Set([...saved.items, ...completed.items]).size
@@ -41,6 +41,7 @@ export default function App() {
     if (research) params.set('missing', '1')
     if (popular) params.set('popular', '1')
     if (done) params.set('done', '1')
+    if (country) params.set('country', country)
     history.replaceState(null, '', '/#' + view + (params.size ? '?' + params.toString() : ''))
     setRoute(readPage())
   }
@@ -98,7 +99,7 @@ export default function App() {
       <h1>Scene unavailable</h1><a href="#index" className="action"><ArrowLeft /> Explore scenes</a>
     </main>
     if (research) return <MissingFrames filters={filters} change={change} />
-    return <Index saved={saved.items} toggleSaved={saved.toggle} completed={completed.items} popular={popular} done={done}
+    return <Index saved={saved.items} toggleSaved={saved.toggle} completed={completed.items} popular={popular} done={done} country={country}
       onlySaved={view === 'saved'} filters={filters} change={change} />
   }
 

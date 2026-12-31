@@ -22,6 +22,7 @@ type Props = {
   completed: Set<string>
   popular: boolean
   done: boolean
+  country?: string
   onlySaved: boolean
   filters: Filters
   change: (patch: Partial<Filters>) => void
@@ -177,7 +178,7 @@ export function Index(props: Props) {
   return <Directory key={props.onlySaved ? 'saved' : props.popular ? 'popular' : 'all'} {...props} />
 }
 
-function Directory({ saved, toggleSaved, completed, onlySaved, done, popular, filters, change }: Props) {
+function Directory({ saved, toggleSaved, completed, onlySaved, done, country, popular, filters, change }: Props) {
   const { query, ease, imdb } = filters
   const explore = !onlySaved && !popular
   const nearby = useNearby()
@@ -188,7 +189,8 @@ function Directory({ saved, toggleSaved, completed, onlySaved, done, popular, fi
   const library = done ? completed : saved
   const base = onlySaved ? alphabetical.filter(s => library.has(s.id))
     : popular ? sequence.filter(s => s.recreation) : alphabetical
-  const area = distances ? base.filter(s => distances.get(s.id)! <= radius) : base
+  const area = distances ? base.filter(s => distances.get(s.id)! <= radius)
+    : country ? base.filter(s => s.country === country) : base
   const matches = search(area, query)
   const results = filterScenes(matches, filters, imdbRank)
   const city = explore && !distances ? destination(query) : undefined
@@ -217,7 +219,7 @@ function Directory({ saved, toggleSaved, completed, onlySaved, done, popular, fi
         <a href={remaining ? `#saved?${remaining}` : "#saved"} aria-current={!done ? 'page' : undefined}><Bookmark /> Saved <strong>{saved.size}</strong></a>
         <a href={remaining ? `#saved?done=1&${remaining}` : "#saved?done=1"} aria-current={done ? 'page' : undefined}><CircleCheck /> Recreated <strong>{completed.size}</strong></a>
       </div>
-      {done ? <Passport completed={completed} /> : <SavedTrips saved={saved} />}
+      {done ? <Passport completed={completed} selected={country} /> : <SavedTrips saved={saved} />}
       <p className="library-note">Kept in this browser. Your photos stay on your device.</p>
     </>}
     {!onlySaved && !local && <Collections filters={filters} popular={popular} />}
@@ -243,12 +245,13 @@ function Directory({ saved, toggleSaved, completed, onlySaved, done, popular, fi
     </>}
     {popular && <p className="library-note">Each guide links to a fan example or visitor story. A higher score means an easier shot.</p>}
     {ease === 'easy' && results.length > 0 && <p>Rated 4 or 5 for ease. Check each guide for timing and access.</p>}
-    <Results key={`${onlySaved}/${done}/${popular}/${remaining}/${distances ? radius : 0}`} local={local} distances={distances} radius={radius} results={results} ranked={ranked}
+    <Results key={`${onlySaved}/${done}/${country}/${popular}/${remaining}/${distances ? radius : 0}`} local={local} distances={distances} radius={radius} results={results} ranked={ranked}
       saved={saved} toggleSaved={toggleSaved} completed={completed} popular={popular} onlySaved={onlySaved} />
     {!results.length && <div className="empty">
       {distances && !area.length ? <><p>No scenes within {radius} km. Try a wider radius or search a city.</p>
         <button className="action" onClick={nearby.toggle}>Search everywhere</button></> :
         matches.length ? <><p>No scenes match these filters.</p><button className="action" onClick={clearFilters}>Show all scenes</button></> :
+        country && !area.length ? <p>No completed scenes in {country}. <a href="#saved?done=1">Show all countries</a></p> :
         base.length ? <><p>No scenes match “{query}”.</p>{explore && !distances && <a className="check-requests" href={missingLink(filters)}>Check missing frames</a>}<button className="action" onClick={() => change({query: ''})}>Clear search</button></> :
         done ? <><p>Choose “Mark as recreated” on a guide after you take the shot.</p><a className="action" href="#index?popular=1">Find a pose</a></> :
         <><p>Use the bookmark on a scene to keep it here.</p><a href="#index" className="action">Browse all scenes</a></>}

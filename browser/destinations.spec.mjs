@@ -73,3 +73,18 @@ test('passport counts films once, scopes completed scenes by country and survive
   await expect(page.locator('.scene-cards li')).toHaveCount(1)
   await expect(page.locator('.scene-cards')).toContainText('Inception')
 })
+
+test('country stamps filter by the filming country even when a title contains the name', async ({ page }) => {
+  await page.goto('/#saved?done=1')
+  await page.evaluate(() => localStorage.setItem('movie-scenes-irl.completed',
+    JSON.stringify(['12th-fail-2023', 'indiana-jones-and-the-temple-of-doom'])))
+  await page.reload()
+  await page.getByRole('link', { name: 'India', exact: true }).click()
+  await expect(page.locator('.scene-cards li')).toHaveCount(1)
+  await expect(page.locator('.scene-cards')).toContainText('12th Fail')
+  await page.getByRole('textbox').fill('12th')
+  await page.reload()
+  await expect(page.getByRole('link', { name: 'India', exact: true })).toHaveAttribute('aria-current', 'page')
+  await page.getByRole('link', { name: 'All countries' }).click()
+  await expect(page.locator('.scene-cards li')).toHaveCount(2)
+})
