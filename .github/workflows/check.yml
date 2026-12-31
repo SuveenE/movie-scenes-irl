@@ -25,7 +25,6 @@ jobs:
       - run: npm ci
       - run: npm run check
       - run: node tools/report-rights.mjs
-      - run: node tools/pages.mjs
       - run: npm ci --prefix mcp
       - run: npm test --prefix mcp
       - run: npx playwright install --with-deps chromium

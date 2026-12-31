@@ -1,0 +1,5 @@
+.trip-links { display: flex; flex-wrap: wrap; gap: 0 20px; align-items: center; font-size: 14px; color: var(--muted); }
+.trip-links a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 600; }
+.trip-links a:first-child { color: var(--accent); }
+.trip-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.trip-links span { padding-bottom: 3px; }

@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, MapPin, Shuffle } from 'lucide-react'
+import { ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, MapPin, Search, Shuffle } from 'lucide-react'
 import { useEffect } from 'react'
 import { scenes } from '../catalog'
 import type { Listing, Scene } from '../catalog'
@@ -49,6 +49,7 @@ export function Explore(props: Selection & { guide?: Scene; failed: boolean }) {
     <section className="peek" aria-label="Selected scene">
       <div className="peek-top">
         <a href={cityLink(scene)} className="city-link" aria-label={'Films shot in ' + region(scene)}><MapPin /> {region(scene)}</a>
+        <a className="round find-city" href="#index" aria-label="Find a city" title="Find a city (/)"><Search /></a>
         <BookmarkButton {...props} />
       </div>
       {guide ? <Preview key={guide.id} scene={guide} /> :

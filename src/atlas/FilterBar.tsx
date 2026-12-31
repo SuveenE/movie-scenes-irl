@@ -82,15 +82,16 @@ function orderLabel(order: Filters['sort']) {
   return 'Default order'
 }
 
-export function FilterBar({ filters, change, clear, research = false }: {
+export function FilterBar({ filters, change, clear, research = false, local = false }: {
   filters: Filters
   change: (patch: Partial<Filters>) => void
   clear: () => void
   research?: boolean
+  local?: boolean
 }) {
   const { ease, angle, decade, imdb, framesOnly, sort } = filters
   const selected = ease === 'easy' ? [5, 4] : ease
-  const active = decade.length || imdb || (!research && (selected.length || angle.length || framesOnly || sort))
+  const active = filters.quick || decade.length || imdb || (!research && (selected.length || angle.length || framesOnly || sort))
   return <div className={research ? 'scene-filters research-filters' : 'scene-filters'}>
     {!research && <FilterMenu label="Ease of recreation" active={!!selected.length} clear={() => change({ease: []})}
       summary={ease === 'easy' ? '4–5 · Easy' : !selected.length ? 'All scores' :
@@ -124,6 +125,10 @@ export function FilterBar({ filters, change, clear, research = false }: {
     {!research && <label className="filter-frames">
       <input type="checkbox" checked={framesOnly} onChange={e => change({framesOnly: e.target.checked})} />
       Film frames only
+    </label>}
+    {!research && !local && <label className="filter-quick">
+      <input type="checkbox" checked={!!filters.quick} onChange={e => change({quick: e.target.checked})} />
+      Quick picks
     </label>}
     {!!active && <button className="filter-reset" onClick={clear}>Clear filters</button>}
   </div>

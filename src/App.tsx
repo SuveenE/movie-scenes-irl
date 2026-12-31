@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useState } from 'react'
 import { ArrowLeft, ArrowUpRight, CodeXml, Globe2, Bookmark, Search, Plus, Github } from 'lucide-react'
 import { destination } from './catalog'
+import { walks } from './trips/walks'
 import { useGuide } from './catalog/useGuide'
 import { filterParams, github, globeLink, newScene, region, route, type Filters } from './atlas/discovery'
 import { Explore } from './atlas/Explore'
@@ -19,11 +20,17 @@ function LoadFailure() {
   </main>
 }
 
+const Trip = lazy(() => import('./trips/Trip').then(m => ({ default: m.Trip }), () => ({ default: LoadFailure })))
 const AddScene = lazy(() => import('./contribute/AddScene').then(m => ({ default: m.AddScene }), () => ({ default: LoadFailure })))
 const MissingFrames = lazy(() => import('./atlas/MissingFrames').then(m => ({ default: m.MissingFrames }), () => ({ default: LoadFailure })))
 
+function readPage() {
+  const hash = location.hash || (location.pathname !== '/' && document.getElementById('root')?.dataset.initialRoute) || ''
+  return { ...route(hash), hash }
+}
+
 export default function App() {
-  const [{ view, scene, filters, report, popular, research, done }, setRoute] = useState(() => route(location.hash))
+  const [{ view, scene, filters, report, popular, research, done, hash }, setRoute] = useState(readPage)
   const saved = useCollection('saved')
   const completed = useCollection('completed')
   const total = new Set([...saved.items, ...completed.items]).size
@@ -34,11 +41,15 @@ export default function App() {
     if (research) params.set('missing', '1')
     if (popular) params.set('popular', '1')
     if (done) params.set('done', '1')
-    history.replaceState(null, '', '#' + view + (params.size ? '?' + params.toString() : ''))
-    setRoute(route(location.hash))
+    history.replaceState(null, '', '/#' + view + (params.size ? '?' + params.toString() : ''))
+    setRoute(readPage())
   }
   useEffect(() => {
-    const navigate = () => setRoute(route(location.hash))
+    const navigate = () => {
+      if (location.hash && location.pathname !== '/') history.replaceState(history.state, '', '/' + location.hash)
+      const next = readPage()
+      setRoute(previous => previous.hash === next.hash ? previous : next)
+    }
     const shortcut = (e: KeyboardEvent) => {
       if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey || document.querySelector('dialog[open]') || e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return
       e.preventDefault()
@@ -46,9 +57,11 @@ export default function App() {
       if (field) field.focus()
       else location.hash = '#index'
     }
+    window.addEventListener('popstate', navigate)
     window.addEventListener('hashchange', navigate)
     window.addEventListener('keydown', shortcut)
     return () => {
+      window.removeEventListener('popstate', navigate)
       window.removeEventListener('hashchange', navigate)
       window.removeEventListener('keydown', shortcut)
     }
@@ -56,10 +69,13 @@ export default function App() {
   useEffect(() => {
     if (view === 'scene' || view === 'globe') remember(scene)
     const city = view === 'index' && !research && !popular && destination(filters.query)
-    const title = research ? 'Missing frames' : city ? 'Filmed in ' + city.city : view === 'developer' ? 'Developer' : view === 'copyright' ? 'Copyright & takedowns' : view === 'add' ? 'Add a scene' : view === 'scene' ? scene.film + ' · ' + region(scene) : done ? 'Recreated' : view === 'saved' ? 'Saved' : popular ? 'Popular reshoots' : view === 'index' ? 'Explore' : ''
+    const walk = view === 'trip' && walks.find(w => '#trip/' + w.slug === hash.split('?')[0])
+    const title = walk ? walk.city + ' film walk' : view === 'trip' ? 'Film trip' : research ? 'Missing frames' : city ? 'Filmed in ' + city.city : view === 'developer' ? 'Developer' : view === 'copyright' ? 'Copyright & takedowns' : view === 'add' ? 'Add a scene' : view === 'scene' ? scene.film + ' · ' + region(scene) : done ? 'Recreated' : view === 'saved' ? 'Saved' : popular ? 'Popular reshoots' : view === 'index' ? 'Explore' : ''
     document.title = (title && title + ' | ') + 'Movie Scenes IRL'
-  }, [scene, view, popular, research, done, filters.query])
-  useEffect(() => { window.scrollTo(0, 0) }, [view, research])
+  }, [scene, view, hash, popular, research, done, filters.query])
+  useEffect(() => {
+    if (!history.state?.atlasResult) window.scrollTo(0, 0)
+  }, [view, research])
 
   const { guide, failed } = useGuide(view === 'scene' || view === 'globe' ? scene : undefined)
   const loading = <main className="directory" role="status">Loading…</main>
@@ -67,6 +83,8 @@ export default function App() {
   const developer = <a className="developer-link" href="#developer" aria-current={view === 'developer' ? 'page' : undefined}><CodeXml /> Developer</a>
 
   function currentPage() {
+    if (view === 'trip') return <Trip hash={hash} saved={saved.items} completed={completed.items}
+      toggleSaved={saved.toggle} toggleDone={completed.toggle} />
     if (view === 'developer') return <Developer />
     if (view === 'copyright') return <Copyright scene={report} />
     if (view === 'add') return <AddScene />
@@ -102,6 +120,7 @@ export default function App() {
         <a href={'#copyright/' + scene.id}>Report a rights concern</a>
       </div> : <span><AtlasCredits /> · <a href={view === 'globe' ? '#copyright/' + scene.id : '#copyright'}>Copyright &amp; takedowns</a></span>}
       {view === 'scene' && developer}
+      {view !== 'scene' && <a href={__DEV__ ? 'https://moviescenesirl.suveenellawela.com/cities/' : '/cities/'}>Cities</a>}
       <a href="#add"><Plus /> Add a scene</a>
       <a href={github} aria-label="GitHub"><Github /></a>
     </footer>

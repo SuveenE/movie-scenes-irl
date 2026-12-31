@@ -1,0 +1,79 @@
+.peek-top .find-city { margin-left: auto; display: grid; place-items: center; }
+.peek-top .city-link { overflow-wrap: anywhere; }
+.search-row, .local-filters, .radius, .radius > div, .filter-quick {
+  display: flex;
+  align-items: center;
+}
+.search-row { gap: 20px; }
+.search-row .finder { flex: 1; min-width: 0; }
+.search-row .locate, .local-filters button, .radius button {
+  min-height: 44px;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 550;
+}
+.search-row .locate[aria-pressed=true], .local-filters button[aria-pressed=true], .radius button[aria-pressed=true] {
+  color: var(--ink);
+  box-shadow: inset 0 -2px var(--accent);
+}
+.local-filters button:last-child { margin-left: auto; }
+.local-filters, .radius, .radius > div { gap: 20px; flex-wrap: wrap; }
+.local-filters button:hover, .search-row .locate:hover, .radius button:hover { color: var(--accent); }
+.filter-quick { min-height: 42px; cursor: pointer; gap: 10px; font-size: 14px; }
+.directory .nearby-note, .directory .radius { font-size: 14px; color: var(--muted); margin-top: 6px; }
+.directory .local-filters + .city-results { margin-top: 0; }
+.city-results .shot-film { display: block; margin-top: 4px; }
+.city-stop .shot-film strong { font: 550 16px/1.35 var(--sans); letter-spacing: normal; }
+.city-stop .shot-film .chart-rank { display: inline-block; margin: 0 6px 0 0; }
+.city-stop .shot-info .ease { margin: 0 0 4px; color: var(--ink); }
+.city-stop .shot-info { display: flex; align-items: flex-start; flex-direction: column; }
+@media (min-width: 681px) {
+  .city-results .city-stop a { grid-template-columns: min(20%, 144px) 1fr 192px; }
+}
+@media (min-width: 741px) and (max-width: 990px) {
+  .scene-filters .filter-quick { grid-column: 2; grid-row: 2; }
+  .scene-filters:has(.filter-quick) .filter-frames { grid-column: 1; }
+}
+@media (max-width: 740px) {
+  .scene-filters .filter-quick { grid-column: 1; grid-row: 4; min-height: 38px; gap: 6px; font-size: 13px; }
+}
+@media (max-width: 680px) {
+  .search-row, .search-row .finder { gap: 8px; }
+  .search-row .locate, .local-filters button, .radius button { font-size: 14px; }
+  .radius, .radius > div, .local-filters { gap: 4px 14px; }
+  .city-results .city-stop { align-items: flex-start; }
+  .city-stop .shot { line-height: 1.25; }
+  .city-stop .shot-film strong { font-size: 15px; }
+  .city-stop .shot-info { margin-top: 4px; }
+  .city-stop .shot-info .ease-scale { display: none; }
+  .city-stop .shot-info .ease { margin: 0; }
+  .city-stop .shot-info small { font-size: 13px; }
+  .city-results .city-stop .thumb { align-self: start; }
+  .city-results .city-stop .save { margin-top: 5px; }
+}
+@media (max-width: 380px) {
+  .local-filters button:last-child svg { display: none; }
+  .search-row .finder > svg { display: none; }
+}
+.local-directory .country, .local-filters small { color: var(--muted); }
+.local-directory .country { display: block; margin-bottom: 6px; font-size: 14px; }
+.local-directory .trip-links, .local-directory .suggest, .local-directory .local-filters { margin-top: 10px; }
+@media (min-width: 900px) {
+  .directory.local-directory { display: grid; align-content: start; grid-template-columns: 1.1fr 1fr; column-gap: 40px; }
+  .local-directory .city-heading { grid-column: 1; }
+  .local-directory .search-row { grid-column: 2; align-self: end; margin-top: 0; }
+  .local-directory > :not(.city-heading, .search-row) { grid-column: 1 / -1; }
+  .directory.local-directory > .suggest { grid-column: 2; grid-row: 2; justify-content: end; }
+  .directory.local-directory > .trip-links { grid-column: 1; grid-row: 2; }
+}
+@media (max-width: 680px) {
+  .directory.local-directory { padding-top: 18px; }
+  .local-directory .search-row { margin-top: 8px; }
+  .local-directory .finder input { padding: 10px 0; font-size: 17px; }
+  .local-directory .destination { font-size: 31px; gap: 3px 12px; }
+  .local-directory .destination .year { flex-basis: auto; font-size: 13px; }
+  .local-directory .suggest { font-size: 13px; }
+  .local-directory .local-filters, .local-directory .trip-links { margin-top: 4px; }
+  .local-directory .trip-links span { display: none; }
+}

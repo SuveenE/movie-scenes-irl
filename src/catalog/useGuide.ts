@@ -16,6 +16,13 @@ function load(page: number) {
   return request
 }
 
+export async function readGuide(scene: Listing) {
+  if (!guides.has(scene.id) && scene.page !== undefined) await load(scene.page)
+  const guide = guides.get(scene.id)
+  if (!guide) throw new Error('Guide unavailable')
+  return guide
+}
+
 export function warmGuide(scene: Listing) {
   if (scene.page !== undefined && !guides.has(scene.id)) void load(scene.page).catch(() => {})
 }

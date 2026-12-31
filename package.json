@@ -10,6 +10,7 @@
     "catalog": "node tools/catalog.mjs",
     "start": "npm run catalog && expo start --web",
     "build": "npm run catalog && node --env-file=tools/export.env node_modules/expo/bin/cli export --platform web",
+    "postbuild": "node tools/pages.mjs",
     "typecheck": "npm run catalog && tsc --noEmit",
     "test": "node tools/catalog.mjs --quiet && node --experimental-strip-types --test",
     "check": "npm run typecheck && npm test && npm run build",

@@ -12,13 +12,15 @@ export function webCatalog(catalog, featured) {
     const thumbnail = scene.photo ? '/places/' + scene.photo.file
       : scene.placeView?.screenPosition ? undefined : scene.placeView?.url
     const hasFrame = Boolean(scene.frame || scene.still?.kind === 'frame')
+    const quick = hasFrame && !filesOnly && !scene.still?.linkedPreview && ease >= 4 &&
+      Boolean(scene.photo || scene.placeView) && (angle === 'aligned' || angle === 'similar')
     if (!first.has(id)) {
       if (!pages.length || pages.at(-1).length === pageSize) pages.push([])
       pages.at(-1).push(scene)
     }
     return {
       id, film, year, imdb, city, country, place, lat, lon, ease, angle, recreation, filesOnly, withheld,
-      scene: scene.scene, thumbnail, hasFrame, page: first.has(id) ? undefined : pages.length - 1,
+      scene: scene.scene, thumbnail, hasFrame, quick: quick || undefined, page: first.has(id) ? undefined : pages.length - 1,
     }
   })
   return { listings, initial: catalog.filter(s => first.has(s.id)), pages }
