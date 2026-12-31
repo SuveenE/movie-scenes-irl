@@ -1,4 +1,4 @@
-import type { Scene } from './schema'
+import type { Listing } from './schema'
 
 export const normalize = (s: string) => s.toLowerCase().normalize('NFD').replace(/\p{Mark}/gu, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
 
@@ -20,16 +20,16 @@ register([
   'tt0143145', 'tt0246460', 'tt0381061', 'tt0830515', 'tt1074638', 'tt2379713', 'tt2382320',
 ], 'James Bond', '007')
 
-function filmAliases(scene: Scene) {
+function filmAliases(scene: Listing) {
   return aliases.get(scene.imdb ?? '')?.names ?? []
 }
 
-export function seriesName(scene: Scene) {
+export function seriesName(scene: Listing) {
   return aliases.get(scene.imdb ?? '')?.series
 }
 
 const seriesTerms = new Set([...aliases.values()].flatMap(entry => entry.names.map(normalize)))
-type Destination = Pick<Scene, 'city' | 'country'> & { term?: string }
+type Destination = Pick<Listing, 'city' | 'country'> & { term?: string }
 const cityNames = [
   ['Chicago', 'Chicago IL', 'Chicago Illinois'],
   ['New York City', 'New York', 'NYC', 'New York NY'],
@@ -54,7 +54,7 @@ function queryText(text: string) {
   )
 }
 
-export function createSearch(catalog: Scene[]) {
+export function createSearch(catalog: Listing[]) {
   const places = new Map<string, Destination | undefined>()
   const titles = new Set<string>()
   const entries = new Map<string, { city: string, words: string }>()
@@ -96,7 +96,7 @@ export function createSearch(catalog: Scene[]) {
     }
   }
 
-  function search(collection: Scene[], text: string) {
+  function search(collection: Listing[], text: string) {
     const query = queryText(text)
     if (!query) return collection
     const country = countryNames.get(query)

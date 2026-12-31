@@ -1,4 +1,4 @@
-import type { Scene } from './schema'
+import type { Listing, Scene } from './schema'
 
 export const chartLimits = [200, 220, 250] as const
 
@@ -14,11 +14,11 @@ export type Filters = {
   imdb: typeof chartLimits[number] | undefined
 }
 
-export function filterScenes(matches: Scene[], filters: Filters, imdbRank: (id?: string) => number | undefined) {
+export function filterScenes<T extends Listing & Pick<Scene, 'frame' | 'still'>>(matches: T[], filters: Filters, imdbRank: (id?: string) => number | undefined) {
   const { framesOnly, ease, angle, decade, imdb } = filters
-  const rank = (s: Scene) => imdbRank(s.imdb) ?? Infinity
+  const rank = (s: T) => imdbRank(s.imdb) ?? Infinity
   const results = matches.filter(s => {
-    if (framesOnly && !s.frame && s.still?.kind !== 'frame') return false
+    if (framesOnly && !(s.hasFrame ?? (s.frame || s.still?.kind === 'frame'))) return false
     if (angle.length && (!s.angle || !angle.includes(s.angle))) return false
     if (decade.length && !decade.includes(s.year - s.year % 10)) return false
     if (imdb && rank(s) > imdb) return false

@@ -22,6 +22,8 @@ const tags = [
   ['name', 'twitter:image', url + 'cover.png'],
 ].map(([type, key, value]) => `<meta ${type}="${key}" content="${value}">`).join('\n    ')
 
+const fonts = ['dm-sans.woff2', 'Gelasio.ttf', 'caveat.woff2']
+  .map(file => `<link rel="preload" href="/fonts/${file}" as="font" crossorigin>`).join('\n    ')
 const path = 'dist/index.html'
 const html = readFileSync(path, 'utf8')
 assert(html.includes(`<title>${title}</title>`), 'Expected the Expo web export')
@@ -29,5 +31,5 @@ copyFileSync('assets/cover.png', 'dist/cover.png')
 copyFileSync('LICENSE', 'dist/LICENSE.txt')
 if (!html.includes(tags)) {
   assert(!html.includes('property="og:url"'), 'Rebuild dist before preparing the Pages export')
-  writeFileSync(path, html.replace('</title>', '</title>\n    ' + tags))
+  writeFileSync(path, html.replace('</title>', '</title>\n    ' + fonts + '\n    ' + tags))
 }

@@ -2,15 +2,15 @@ import { geoMercator, geoPath, geoGraticule } from 'd3-geo'
 import { memo, useCallback, useId, useState } from 'react'
 import { ArrowUpRight } from 'lucide-react'
 import ReferenceImage from '../guide/ReferenceImage'
-import type { Scene } from '../catalog'
+import type { Listing, Scene } from '../catalog'
 import land from './land.json'
 import { angleLabels, sceneLink } from './discovery'
 
-export function coordinates(s: Scene) {
+export function coordinates(s: Listing) {
   return `${Math.abs(s.lat).toFixed(4)}°${s.lat >= 0 ? 'N' : 'S'}  ${Math.abs(s.lon).toFixed(4)}°${s.lon >= 0 ? 'E' : 'W'}`
 }
 
-export const Locator = memo(function Locator({ scene, compact }: { scene: Scene; compact?: boolean }) {
+export const Locator = memo(function Locator({ scene, compact }: { scene: Listing; compact?: boolean }) {
   const hatch = useId()
   const map = geoMercator().rotate([-scene.lon, 0]).center([0, scene.lat]).translate([300, 125])
     .clipExtent([[0, 0], [600, 250]]).scale(600)
@@ -53,7 +53,10 @@ export function LocationPhoto({ scene, src, alt, className, onFail, onReady }: {
       screenPosition={photo.screenPosition} screenRatio={photo.screenRatio}
       maxWidth={className === 'in-person' ? 720 : 360} onFail={onFail} onReady={onReady} />
   }
-  return <img src={src} alt={alt} className={className} onError={onFail} onLoad={onReady && (event => onReady(event.currentTarget))} />
+  return <img src={src} alt={alt} className={className} onError={onFail} onLoad={event => {
+    event.currentTarget.dataset.ready = 'true'
+    onReady?.(event.currentTarget)
+  }} />
 }
 
 export function Preview({ scene }: {scene: Scene}) {

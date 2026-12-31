@@ -1,17 +1,26 @@
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { ArrowLeft, ArrowUpRight, CodeXml, Globe2, Bookmark, Search, Plus, Github } from 'lucide-react'
 import { destination } from './catalog'
+import { useGuide } from './catalog/useGuide'
 import { filterParams, github, globeLink, newScene, region, route, type Filters } from './atlas/discovery'
 import { Explore } from './atlas/Explore'
-import { MissingFrames } from './atlas/MissingFrames'
 import { Index } from './atlas/Index'
 import { Copyright } from './guide/Copyright'
 import { Developer } from './developer/Developer'
 import { Guide, GuideTools } from './guide/Guide'
 import { AtlasCredits } from './guide/GuideDetails'
-import { AddScene } from './contribute/AddScene'
 import { useCollection } from './atlas/useCollection'
 import './style.css'
+
+function LoadFailure() {
+  return <main className="directory" role="alert">
+    <p>This page couldn’t load.</p>
+    <button className="action" onClick={() => location.reload()}>Reload page</button>
+  </main>
+}
+
+const AddScene = lazy(() => import('./contribute/AddScene').then(m => ({ default: m.AddScene }), () => ({ default: LoadFailure })))
+const MissingFrames = lazy(() => import('./atlas/MissingFrames').then(m => ({ default: m.MissingFrames }), () => ({ default: LoadFailure })))
 
 export default function App() {
   const [{ view, scene, filters, report, popular, research, done }, setRoute] = useState(() => route(location.hash))
@@ -52,8 +61,29 @@ export default function App() {
   }, [scene, view, popular, research, done, filters.query])
   useEffect(() => { window.scrollTo(0, 0) }, [view, research])
 
+  const { guide, failed } = useGuide(view === 'scene' || view === 'globe' ? scene : undefined)
+  const loading = <main className="directory" role="status">Loading…</main>
   const selection = { scene, saved: saved.items.has(scene.id), toggle: () => saved.toggle(scene.id) }
   const developer = <a className="developer-link" href="#developer" aria-current={view === 'developer' ? 'page' : undefined}><CodeXml /> Developer</a>
+
+  function currentPage() {
+    if (view === 'developer') return <Developer />
+    if (view === 'copyright') return <Copyright scene={report} />
+    if (view === 'add') return <AddScene />
+    if (view === 'scene') {
+      if (!guide) return failed ? <LoadFailure /> : loading
+      return <Guide key={scene.id} {...selection} scene={guide}
+        completed={completed.items.has(scene.id)} toggleDone={() => completed.toggle(scene.id)} />
+    }
+    if (view === 'globe') return <Explore {...selection} guide={guide} failed={failed} />
+    if (view === 'missing') return <main className="directory">
+      <h1>Scene unavailable</h1><a href="#index" className="action"><ArrowLeft /> Explore scenes</a>
+    </main>
+    if (research) return <MissingFrames filters={filters} change={change} />
+    return <Index saved={saved.items} toggleSaved={saved.toggle} completed={completed.items} popular={popular} done={done}
+      onlySaved={view === 'saved'} filters={filters} change={change} />
+  }
+
   return <div className="page">
     <header className={view === 'scene' ? 'mast scene-mast' : 'mast'}>
       <a href="#globe" className="brand" aria-label="Movie Scenes IRL home">Movie Scenes <em>irl</em></a>
@@ -65,13 +95,7 @@ export default function App() {
       {view === 'scene' ? <GuideTools key={scene.id} {...selection} /> : developer}
     </header>
     {(saved.temporary || completed.temporary) && <div role="status">Storage unavailable. Changes last until you reload.</div>}
-    {view === 'developer' ? <Developer /> : view === 'copyright' ? <Copyright scene={report} /> :
-      view === 'add' ? <AddScene /> : view === 'scene' ? <Guide key={scene.id} {...selection} completed={completed.items.has(scene.id)} toggleDone={() => completed.toggle(scene.id)} /> :
-      view === 'globe' ? <Explore {...selection} /> :
-      view === 'missing' ? <main className="directory"><h1>Scene unavailable</h1><a href="#index" className="action"><ArrowLeft /> Explore scenes</a></main> :
-      research ? <MissingFrames filters={filters} change={change} /> :
-      <Index saved={saved.items} toggleSaved={saved.toggle} completed={completed.items} popular={popular} done={done}
-        onlySaved={view === 'saved'} filters={filters} change={change} />}
+    <Suspense fallback={loading}>{currentPage()}</Suspense>
     <footer className={view === 'scene' ? 'guide-footer' : undefined}>
       {view === 'scene' ? <div className="guide-feedback">
         <a href={newScene + '&title=' + encodeURIComponent('Correction for ' + scene.film)}>Suggest a correction <ArrowUpRight /></a>

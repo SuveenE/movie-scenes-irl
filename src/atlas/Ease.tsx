@@ -1,8 +1,8 @@
-import type { Scene } from '../catalog'
+import type { Listing } from '../catalog'
 
 const easeLabels = ['Unavailable on site', 'Difficult', 'Plan ahead', 'Straightforward', 'Very easy']
 
-export function Ease({ scene, compact = false }: { scene: Scene; compact?: boolean }) {
+export function Ease({ scene, compact = false }: { scene: Listing; compact?: boolean }) {
   const n = scene.ease
   if (!n) return null
   const label = easeLabels[n - 1]

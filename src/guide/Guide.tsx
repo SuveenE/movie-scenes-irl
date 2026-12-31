@@ -50,7 +50,7 @@ function Steps({ scene }: { scene: Scene }) {
   </ol>
 }
 
-export function Guide(props: Selection & { completed: boolean; toggleDone: () => void }) {
+export function Guide(props: Selection<Scene> & { completed: boolean; toggleDone: () => void }) {
   const { scene } = props
   const { recreation } = scene
   const [failed, fail] = useState(false)

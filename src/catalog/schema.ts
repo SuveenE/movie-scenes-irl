@@ -113,6 +113,13 @@ export type Scene = z.infer<typeof catalogEntrySchema> & {
   sourceOnly?: Partial<Record<'film' | 'location', { source: string; credit: string; reason: string }>>
 }
 
+export type Listing = Pick<Scene, 'id' | 'film' | 'year' | 'imdb' | 'city' | 'country' | 'place' | 'lat' | 'lon'
+  | 'ease' | 'angle' | 'scene' | 'recreation' | 'filesOnly' | 'withheld'> & {
+  hasFrame?: boolean
+  thumbnail?: string
+  page?: number
+}
+
 export function isPanelPair({ still, placeView }: Scene) {
   return !!(still?.screenPosition && placeView?.screenPosition && !still.linkedPreview
     && still.kind === 'frame' && placeView.url === still.url

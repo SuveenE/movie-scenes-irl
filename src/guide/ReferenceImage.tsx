@@ -38,6 +38,7 @@ export default function ReferenceImage({
       onReady?.(canvas)
     }
     image.onerror = onFail
+    image.decoding = 'async'
     image.src = src
     return () => { image.onload = image.onerror = null }
   }, [src, screenRatio, screenPosition, half, maxWidth, onReady, onFail])

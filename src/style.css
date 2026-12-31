@@ -58,7 +58,7 @@ nav a[aria-current]::after { position: absolute; bottom: 0; content: ''; backgro
 .save { margin-right: -10px; }
 .save[aria-pressed=true] { color: var(--accent); }
 .preview-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 1.4vw, 22px); margin-bottom: 16px; }
-.preview-pair figcaption { margin-top: 10px; font: 550 14px/1.5 var(--sans); }
+.preview-pair figcaption { margin-top: 10px; min-height: calc(1lh + 18px); font: 550 14px/1.5 var(--sans); }
 .preview-pair figcaption > a { display: inline-flex; align-items: center; gap: 3px; }
 .preview-pair figcaption .lucide { width: 13px; height: 13px; }
 .preview-pair figcaption a:hover { text-decoration: underline; }
@@ -257,3 +257,21 @@ footer a:hover, .suggest button:hover, .suggest button[aria-pressed=true], .resu
   .peek .peek-end { margin-top: 8px; }
 }
 .thumb img[src$="/the-hangover-part-ii.webp"] { object-position: center bottom; }
+
+.mat :is(canvas, img):not([data-ready]), .picture canvas:not([data-ready]) { opacity: 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes reveal-photo { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes show-panel { from { opacity: .55; translate: 0 4px; } to { opacity: 1; translate: 0 0; } }
+  @keyframes mark-item { 50% { scale: 1.12; } }
+  @keyframes select-tab { from { scale: .35 1; } to { scale: 1; } }
+  .mat [data-ready], .picture [data-ready] { animation: reveal-photo 150ms ease-out; }
+  .peek h1, .preview-pair figcaption, .guide-heading, .directory > h1,
+  .guide-details > section:not([hidden]), .filter-menu-panel, .scene-map, .sheet[open] {
+    animation: show-panel 150ms ease-out;
+  }
+  nav [aria-current]::after { animation: select-tab 150ms ease-out; }
+  .save[aria-pressed=true] svg, .steps [aria-pressed=true] span { animation: mark-item 180ms ease-out; }
+  .detail-toggles svg, .map-toggle > svg, .filter-trigger svg { transition: transform 160ms ease-out; }
+  nav a, .action, .round, .steps button span { transition: background-color 130ms, color 130ms; }
+}

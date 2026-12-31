@@ -16,7 +16,7 @@ function measure(points: Map<number, Point>) {
   return { center, distance: Math.hypot(x2 - x1, y2 - y1) }
 }
 
-export function useGlobeGestures(size: number, view: View, update: Dispatch<SetStateAction<View>>) {
+export function useGlobeGestures(size: number, view: View, update: Dispatch<SetStateAction<View>>, interrupt: () => void) {
   const ref = useRef<HTMLDivElement>(null)
   const pointers = useRef(new Map<number, Point>())
   const pinch = useRef<Pinch | null>(null)
@@ -25,6 +25,7 @@ export function useGlobeGestures(size: number, view: View, update: Dispatch<SetS
   function onPointerDown(e: Contact) {
     const points = pointers.current
     if (e.button !== 0 || points.size >= 2 || (points.size && e.pointerType !== 'touch')) return
+    interrupt()
     points.set(e.pointerId, localPoint(e.currentTarget, e))
     if (points.size === 2) {
       for (const id of points.keys()) e.currentTarget.setPointerCapture(id)
@@ -66,6 +67,7 @@ export function useGlobeGestures(size: number, view: View, update: Dispatch<SetS
   useEffect(() => {
     const globe = ref.current!
     function magnify(event: MouseEvent, factor: number) {
+      interrupt()
       const point = localPoint(globe, event)
       turn(true)
       update(v => zoomAt(v, size, factor, point))
@@ -95,7 +97,7 @@ export function useGlobeGestures(size: number, view: View, update: Dispatch<SetS
       globe.removeEventListener('gesturestart', gesture)
       globe.removeEventListener('gesturechange', gesture)
     }
-  }, [size, update])
+  }, [size, update, interrupt])
 
   return {
     turned, pointers,

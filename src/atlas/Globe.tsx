@@ -1,20 +1,20 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { ArrowLeft, ArrowRight, Crosshair, Minus, Plus, X } from 'lucide-react'
 import { search } from '../catalog'
 import { location, region } from './discovery'
-import type { Scene } from '../catalog'
+import type { Listing } from '../catalog'
 import { centered, cluster, globeProjection, renderMap, zoomAt } from './map'
-import type { Pin } from './map'
+import type { Pin, View } from './map'
 import { useGlobeGestures } from './useGlobeGestures'
 import './globe.css'
 
 interface Props {
-  scenes: Scene[]
-  selected: Scene
-  choose: (scene: Scene) => void
+  scenes: Listing[]
+  selected: Listing
+  choose: (scene: Listing) => void
 }
 
-function describePin(items: Scene[]) {
+function describePin(items: Listing[]) {
   const first = items[0]
   if (items.length === 1) return { title: location(first), detail: first.film }
   const cities = [...new Set(items.map(region))]
@@ -38,14 +38,20 @@ export default function Globe({ scenes, selected, choose }: Props) {
   const surface = useRef<HTMLCanvasElement>(null)
   const [size, setSize] = useState(0)
   const [view, update] = useState(() => centered(selected))
-  const { turned, pointers, bindings } = useGlobeGestures(size, view, update)
+  const flight = useRef<{ frame: number; target: View } | null>(null)
+  const stop = useCallback(() => {
+    if (flight.current) cancelAnimationFrame(flight.current.frame)
+    flight.current = null
+  }, [])
+  const { turned, pointers, bindings } = useGlobeGestures(size, view, update, stop)
   const [hover, setHover] = useState<Pin | null>(null)
   const [group, show] = useState<Pin | null>(null)
   const picker = useRef<HTMLDialogElement>(null)
   const [filter, setFilter] = useState('')
   const listed = group ? search(group.items, filter) : []
   const project = useMemo(() => globeProjection(size, view), [view, size])
-  const pins = useMemo(() => size ? cluster([selected, ...scenes.filter(s => s.id !== selected.id)], size, view, project) : [], [scenes, size, selected, view, project])
+  const places = useMemo(() => [selected, ...scenes.filter(s => s.id !== selected.id)], [scenes, selected])
+  const pins = useMemo(() => size ? cluster(places, size, view, project) : [], [places, size, view, project])
 
   useLayoutEffect(() => {
     const canvas = surface.current!
@@ -58,9 +64,49 @@ export default function Globe({ scenes, selected, choose }: Props) {
   useLayoutEffect(() => {
     if (size && surface.current) renderMap(surface.current, size, project)
   }, [size, project])
-  useEffect(() => {
-    update(v => centered(selected, v.zoom))
-  }, [selected])
+  function move(target: View) {
+    stop()
+    const delta = view.lon - target.lon
+    const lon = delta - 360 * Math.round(delta / 360)
+    const lat = view.lat - target.lat
+    const distance = Math.hypot(lon, lat) * target.zoom
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || (distance < .01 && target.zoom === view.zoom)) {
+      update(target)
+      return
+    }
+    // For distant scenes, settle into the destination instead of spinning through an entire hemisphere.
+    const travel = distance > 42 ? 12 / distance : 1
+    const start = performance.now()
+    const step = (now: number) => {
+      const remaining = Math.max(0, 1 - Math.max(0, now - start) / 200) ** 3
+      if (!remaining) {
+        flight.current = null
+        update(target)
+        return
+      }
+      update({
+        lon: target.lon + remaining * lon * travel,
+        lat: target.lat + remaining * lat * travel,
+        zoom: target.zoom + remaining * (view.zoom - target.zoom),
+      })
+      flight.current = { frame: requestAnimationFrame(step), target }
+    }
+    if (travel < 1) step(start)
+    else flight.current = { frame: requestAnimationFrame(step), target }
+  }
+  useLayoutEffect(() => stop, [stop])
+  const previous = useRef({ id: selected.id, time: -Infinity })
+  useLayoutEffect(() => {
+    if (previous.current.id === selected.id) return
+    const target = centered(selected, flight.current?.target.zoom ?? view.zoom)
+    const time = performance.now()
+    // Keep up with held arrow keys without restarting an animation on every repeat.
+    if (time - previous.current.time < 100) {
+      stop()
+      update(target)
+    } else move(target)
+    previous.current = { id: selected.id, time }
+  }, [selected.id])
   useEffect(() => {
     if (group) {
       picker.current?.showModal()
@@ -76,8 +122,11 @@ export default function Globe({ scenes, selected, choose }: Props) {
     return () => window.removeEventListener('keydown', dismiss)
   }, [tip])
 
-  const spin = (angle: number) => update(v => ({ ...v, lon: v.lon + angle / v.zoom }))
-  const zoom = (factor: number) => update(v => zoomAt(v, size, factor))
+  const spin = (angle: number) => {
+    const base = flight.current?.target ?? view
+    move({ ...base, lon: base.lon + angle / base.zoom })
+  }
+  const zoom = (factor: number) => move(zoomAt(flight.current?.target ?? view, size, factor))
 
   return <div className="atlas-map">
     <div className="globe" {...bindings} onPointerDownCapture={() => setHover(null)}>
@@ -96,7 +145,7 @@ export default function Globe({ scenes, selected, choose }: Props) {
           aria-label={title + ', ' + detail} style={{ left: pin.x, top: pin.y }}
           onPointerEnter={e => { if (e.pointerType !== 'touch' && !pointers.current.size) setHover(pin) }}
           onPointerLeave={() => setHover(null)}
-          onFocus={() => { if (!pointers.current.size) setHover(pin) }}
+          onFocus={() => { stop(); if (!pointers.current.size) setHover(pin) }}
           onBlur={() => setHover(null)}
           onClick={() => count > 1 ? show(pin) : choose(scene)}>
           <span className={count > 1 ? 'pin-count' : 'pin-dot'}>{count > 1 ? count : null}</span>
@@ -108,7 +157,7 @@ export default function Globe({ scenes, selected, choose }: Props) {
     <div className="map-controls">
       <button aria-label="Rotate west" onClick={() => spin(-30)}><ArrowLeft /></button>
       <button aria-label="Zoom out" disabled={view.zoom === 1} onClick={() => zoom(.5)}><Minus /></button>
-      <button aria-label="Recenter on selected scene" title="Recenter" onClick={() => update(centered(selected))}><Crosshair /></button>
+      <button aria-label="Recenter on selected scene" title="Recenter" onClick={() => move(centered(selected))}><Crosshair /></button>
       <button aria-label="Zoom in" disabled={view.zoom === 8} onClick={() => zoom(2)}><Plus /></button>
       <button aria-label="Rotate east" onClick={() => spin(30)}><ArrowRight /></button>
     </div>

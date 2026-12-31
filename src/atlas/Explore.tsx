@@ -1,14 +1,14 @@
 import { ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, MapPin, Shuffle } from 'lucide-react'
 import { useEffect } from 'react'
 import { scenes } from '../catalog'
-import type { Scene } from '../catalog'
+import type { Listing, Scene } from '../catalog'
 import { cityLink, globeLink, region, route, sceneLink, sceneTotal, sequence } from './discovery'
 import Globe from './Globe'
 import { Ease } from './Ease'
 import { Preview } from './Media'
 
-export interface Selection {
-  scene: Scene
+export interface Selection<T = Listing> {
+  scene: T
   saved: boolean
   toggle: () => void
 }
@@ -27,8 +27,8 @@ function step(delta: number) {
   window.location.hash = globeLink(sequence[(position + delta + sequence.length) % sequence.length])
 }
 
-export function Explore(props: Selection) {
-  const { scene } = props
+export function Explore(props: Selection & { guide?: Scene; failed: boolean }) {
+  const { scene, guide, failed } = props
   const position = sequence.indexOf(scene)
   const titleSize = scene.film.length > 43 ? 'long' : scene.film.length > 18 ? 'medium' : 'short'
   useEffect(() => {
@@ -51,11 +51,18 @@ export function Explore(props: Selection) {
         <a href={cityLink(scene)} className="city-link" aria-label={'Films shot in ' + region(scene)}><MapPin /> {region(scene)}</a>
         <BookmarkButton {...props} />
       </div>
-      <Preview key={scene.id} scene={scene} />
+      {guide ? <Preview key={guide.id} scene={guide} /> :
+        <div className="preview-pair loading-pair" role="status" aria-label={failed ? "Scene unavailable" : "Loading scene"}>
+          <figure>
+            <div className="mat">{failed && <button onClick={() => window.location.reload()}>Reload scene</button>}</div>
+            <figcaption aria-hidden="true" />
+          </figure>
+          <figure><div className="mat" /></figure>
+        </div>}
       <div aria-live="polite">
-        <h1 data-size={titleSize} title={scene.film}>{scene.film} <span className="year">{scene.year}</span></h1>
+        <h1 key={scene.id} data-size={titleSize} title={scene.film}>{scene.film} <span className="year">{scene.year}</span></h1>
         <Ease scene={scene} />
-        <p>{scene.description}</p>
+        <p>{guide?.description}</p>
       </div>
       <div className="peek-end">
         <a className="action" href={sceneLink(scene)}>View scene <ArrowUpRight /></a>
