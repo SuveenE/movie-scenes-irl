@@ -13,6 +13,12 @@ export function framingSteps(scene: Pick<Scene, 'hint' | 'filesOnly' | 'angle' |
   return [first, hint]
 }
 
+export function guideSteps(scene: Scene) {
+  const steps = framingSteps(scene)
+  for (const { label, instruction } of scene.frame?.anchors ?? []) steps.push(`${label}. ${instruction}`)
+  return steps
+}
+
 export function panelLayout(film: number, location: number) {
   const clamp = (ratio: number) => Math.min(2.5, Math.max(1.15, ratio))
   const left = clamp(film)

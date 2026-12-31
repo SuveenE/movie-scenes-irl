@@ -23,6 +23,14 @@
   "place": "Adams/Wabash station",
   "lat": 41.879826,
   "lon": -87.626116,
+  "cameraSpot": {
+    "lat": 41.879826,
+    "lon": -87.626116,
+    "heading": 0,
+    "verifiedOn": "2026-12-31",
+    "source": "https://commons.wikimedia.org/wiki/File:CTA_Night.jpg",
+    "note": "Daniel Schwen’s 2009 photo looks north from this spot. The film crew’s position is unconfirmed."
+  },
   "scene": "The elevated train in Gotham",
   "description": "A train approaches between the platforms at Adams/Wabash. The station exterior is in Chicago. The subway action was filmed on a set in London.",
   "analysis": "The platform roofs form a dark wedge on either side of the tracks. The two approaching headlights stand out in the gap even as the office windows and streetlights crowd the rest of the frame.",

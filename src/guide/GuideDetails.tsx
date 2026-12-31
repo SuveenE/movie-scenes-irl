@@ -2,6 +2,7 @@ import { useLayoutEffect, useRef, useState } from 'react'
 import { ArrowUpRight, ChevronDown } from 'lucide-react'
 import { github } from '../atlas/discovery'
 import type { Scene } from '../catalog'
+import { Community } from './Community'
 import { guideSources } from './sources'
 import './details.css'
 
@@ -68,11 +69,13 @@ function Credits({ scene }: { scene: Scene }) {
 
 const panels = [
   { id: 'scene-notes', label: 'Scene notes', Content: Notes },
+  { id: 'scene-community', label: 'Community', Content: Community },
   { id: 'scene-credits', label: 'Credits & sources', Content: Credits },
 ] as const
 
-export function GuideDetails({ scene }: { scene: Scene }) {
+export function GuideDetails({ scene, completed }: { scene: Scene; completed: boolean }) {
   const [open, setOpen] = useState<typeof panels[number]['id']>()
+  const [suggest, setSuggest] = useState(false)
   const details = useRef<HTMLDivElement>(null)
   useLayoutEffect(() => {
     if (open) details.current?.scrollIntoView({ block: 'nearest' })
@@ -84,14 +87,21 @@ export function GuideDetails({ scene }: { scene: Scene }) {
       setOpen(undefined)
     }
   }}>
+    {completed && open !== 'scene-community' && <button className="share-spot" onClick={() => {
+      setSuggest(true)
+      setOpen('scene-community')
+    }}>Stood somewhere else? Suggest a camera spot</button>}
     <div className="detail-toggles">
       {panels.map(({ id, label }) => <button key={id} id={id + '-toggle'}
-        aria-expanded={open === id} aria-controls={id} onClick={() => setOpen(open === id ? undefined : id)}>
+        aria-expanded={open === id} aria-controls={id} onClick={() => {
+          setSuggest(false)
+          setOpen(open === id ? undefined : id)
+        }}>
         {label} <ChevronDown />
       </button>)}
     </div>
     {panels.map(({ id, Content }) => <section key={id} id={id} hidden={open !== id} aria-labelledby={id + '-toggle'}>
-      <Content scene={scene} />
+      {(id !== 'scene-community' || open === id) && <Content scene={scene} completed={completed} suggest={suggest} />}
     </section>)}
   </div>
 }

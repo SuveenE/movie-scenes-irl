@@ -7,6 +7,10 @@
   "country": "France",
   "lat": 48.8556,
   "lon": 2.2876,
+  "recreation": {
+    "title": "Frame a walk under the steel arches",
+    "source": "https://www.tripzilla.ph/recreating-movie-scenes-while-travelling/9849"
+  },
   "scene": "A lesson in dream architecture",
   "description": "Cobb and Ariadne walk under the railway on this bridge as she experiments with mirrors inside the dream.",
   "analysis": "Each steel arch repeats the shape of the one before it on a smaller scale. Ariadne’s walk gives that long perspective a human measure, making it easier to spot the moment the dream begins to bend the rules.",
@@ -26,6 +30,20 @@
   "source": "https://metatake.net/film/locations/inception-2010",
   "imdb": "tt1375666",
   "metatake": "inception-2010",
+  "handoff": [
+    {
+      "role": "Where to stand",
+      "instruction": "Stay on the pedestrian path and look straight along the columns."
+    },
+    {
+      "role": "For your friends",
+      "instruction": "Stand close on the left with your back to the camera. Ask the second walker to go a few paces ahead."
+    },
+    {
+      "role": "Line it up",
+      "instruction": "Turn slightly right until the columns meet just right of center, beyond the walkers."
+    }
+  ],
   "hint": "From the pedestrian path, face along the columns. Put a friend close on the left with their back to you and a second walker farther ahead. Angle slightly right so the columns meet beyond the walkers, right of center.",
   "shot": "https://www.sceen-it.com/sceen/433/Inception/Pont-de-Bir-Hakeim",
   "cue": {

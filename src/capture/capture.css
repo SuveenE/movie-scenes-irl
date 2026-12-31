@@ -1,4 +1,5 @@
 .capture {
+  --frame-height: 50dvh;
   --capture-ink: #152438;
   --capture-muted: #546073;
   --capture-line: #d8d8d5;
@@ -127,4 +128,50 @@
   .capture .capture-fade { max-width: 54%; }
   .capture .capture-actions { margin-top: 6px; }
   .capture .capture-info { margin-top: 6px; }
+}
+
+.capture .capture-safety { margin-top: 10px; font-size: 14px; line-height: 1.45; }
+.capture .capture-safety a { display: inline; text-decoration: underline; white-space: nowrap; }
+.capture-tools { min-width: 0; overflow-wrap: anywhere; }
+.capture .capture-actions [aria-pressed=true] svg { fill: var(--capture-ink); color: var(--paper); }
+.capture[data-mode=phone] {
+  --frame-height: 36dvh;
+  --capture-ink: #fff;
+  --capture-muted: #c7d1dc;
+  --capture-line: #46596a;
+  --highlight: #ffc580;
+  background: #132335;
+}
+.capture[data-mode=phone] .capture-primary { color: #132335; }
+.capture[data-mode=phone] .capture-primary:hover { background: var(--highlight); }
+.capture[data-mode=phone] [role=status]:not(:empty) { color: var(--highlight); }
+.capture[data-mode=phone] :focus-visible { outline-color: var(--highlight); }
+.capture[data-mode=phone] .capture-actions [aria-pressed=true] svg { color: #132335; }
+.capture[data-mode=phone] .capture-actions { margin-top: 14px; }
+.capture[data-mode=phone] .capture-info { margin-top: 10px; }
+.capture .handoff-instruction { padding: 12px 0; }
+.handoff-instruction strong { color: var(--highlight); font-size: 14px; font-weight: 600; }
+.capture .handoff-instruction p { margin-top: 6px; font-size: clamp(18px, 2vw, 22px); line-height: 1.4; color: inherit; }
+.handoff-controls { display: flex; justify-content: space-between; gap: 8px; }
+.handoff-controls button { border: 1px solid var(--capture-line); padding: 0 16px; border-radius: 6px; }
+.handoff-controls button:last-child { color: var(--highlight); }
+@media (min-width: 851px), (orientation: landscape) and (max-height: 520px) {
+  .capture .capture-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1.45fr) minmax(260px, 1fr);
+    gap: 0 clamp(16px, 4vw, 54px);
+    align-items: start;
+  }
+  .capture .capture-header { grid-column: 1 / -1; }
+  .capture .capture-fade { max-width: 100%; }
+  .capture .handoff-instruction { padding-top: 0; }
+  .capture .capture-stage { position: sticky; top: 12px; }
+  .capture .capture-panel { --frame-height: calc(100dvh - 80px); }
+}
+@media (max-height: 650px) {
+  .capture .capture-panel { padding-block: 8px; }
+  .capture .capture-header { margin-bottom: 6px; }
+  .capture .handoff-instruction p { font-size: 16px; margin-top: 2px; }
+  .capture .handoff-instruction { padding-block: 6px; }
+  .capture .capture-info, .capture .capture-safety { font-size: 13px; }
 }

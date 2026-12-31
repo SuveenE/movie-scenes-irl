@@ -26,6 +26,20 @@
   "source": "https://metatake.net/film/locations/ferris-bueller-s-day-off-1986",
   "imdb": "tt0091042",
   "metatake": "ferris-bueller-s-day-off-1986",
+  "handoff": [
+    {
+      "role": "Where to stand",
+      "instruction": "Stand on the sidewalk below the steps. Tilt up until the bronze lion sits above your friends."
+    },
+    {
+      "role": "For your friends",
+      "instruction": "Walk up the steps together, leaving a few steps clear in front of you."
+    },
+    {
+      "role": "Before you shoot",
+      "instruction": "Wait until everyone is below the lion. Keep the people and the statue in the same frame."
+    }
+  ],
   "hint": "From the sidewalk, look up along the steps and keep the bronze lion above the group. Leave a few clear steps in front of the first person and keep the entrance clear.",
   "shot": "https://www.sceen-it.com/sceen/1860/Ferris-Bueller-s-Day-Off/Art-Institute-of-Chicago",
   "cue": {
